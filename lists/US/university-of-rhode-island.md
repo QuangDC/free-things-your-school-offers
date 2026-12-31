@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://web.uri.edu/commuter-housing/)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[RIPTA bus rides (U-Pass)](https://web.uri.edu/commuter-housing/)**: Free rides on RIPTA buses at any time. Show your URI ID card when boarding. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

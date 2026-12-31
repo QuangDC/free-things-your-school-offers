@@ -5,8 +5,10 @@ website = "https://nshe.nevada.edu/"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
+summary = "Each Nevada public college runs its own counseling; this page links to them."
 who = "Students."
+how = "Open your college's counseling page from the NSHE list."
+limits = "Free is stated only for College of Southern Nevada."
 source = "https://nshe.nevada.edu/system-administration/departments/asa/students/counseling-and-support/"
 checked = 2026-12-30
 found_by = "script"

@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.stmarytx.edu/academics/resources/rattler-success/writing-tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.stmarytx.edu/academics/resources/rattler-success/writing-tutoring/)**: Tutoring outside class to help with your courses. Drop in, or email the Rattler Success Center for an appointment (Blume Library, third floor). *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -17,12 +17,12 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.radford.edu/highlander-success/tutoring.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.radford.edu/highlander-success/tutoring.html)**: Free 24/7 online tutoring through ThinkingStorm, plus the Highlander Success Center. Log into OneCampus and search 'online tutoring'. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.radford.edu/student-counseling/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.radford.edu/student-counseling/index.html)**: Talk with a counsellor through the school. Email scs@radford.edu, call 540-831-5226 or stop by Davis Hall 008; bring a photo ID. *For: Eligible Radford students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.radford.edu/career/students/career-closet.html)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.radford.edu/career/students/career-closet.html)**: Professional clothes for interviews and career events. Stop by Russell Hall, 3rd floor, Monday to Friday 9am to 5pm; no appointment needed. *For: Students.* Checked 2026-12-30 ✅ 🤖

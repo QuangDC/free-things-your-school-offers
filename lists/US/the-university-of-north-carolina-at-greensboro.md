@@ -17,12 +17,12 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.uncg.edu/about-us/library-departments/access-services-department/technology-checkout/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.uncg.edu/about-us/library-departments/access-services-department/technology-checkout/)**: Laptops provided by the school. Laptop checkout is available Monday to Friday. Ask at the 6-TECH Walk-In Service Center, room 131C in the Main Library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.uncg.edu/academics-support/academic-support/tutoring-academic-support-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.uncg.edu/academics-support/academic-support/tutoring-academic-support-services/)**: Tutoring outside class to help with your courses. Selected courses, mostly 100 to 300 level. View supported courses and make an appointment, or drop in. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.uncg.edu/campus-life-resources/student-community-resources/parking-transportation/)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.uncg.edu/campus-life-resources/student-community-resources/parking-transportation/)**: Rides on a campus shuttle or local public transport. Ride Spartan Chariot shuttles; for city (GTA) buses use your UMO code. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

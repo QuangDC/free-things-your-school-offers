@@ -11,10 +11,6 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
-
-- **[Camera and equipment loans](https://library.wayne.edu/spaces-tech/computing)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
-
 ## Science, maths and data · 1
 
 - **[SPSS for Students](https://shop.prod.wayne.edu/helpdesk/helpdesk/faq)**: SPSS statistics software at no cost from the campus help desk store. Medical residents have to buy a licence instead. Find it under the Student Software tab in the Help Desk online store. *For: Students in an enrolled course, or graduate students doing research.* Checked 2026-12-30 ✅
@@ -23,9 +19,10 @@ Details for each one are under its field below.
 
 - **[Microsoft 365](https://tech.wayne.edu/software-hardware/software/microsoft-office)**: A free full copy of Microsoft Office for Apple and PC computers and some mobile devices. Install on up to five devices and five computers. *For: Most enrolled Wayne State students (most full-time staff also qualify).* Checked 2026-12-31 ✅ 🤖
 
-## Laptops and equipment to borrow · 1
+## Laptops and equipment to borrow · 2
 
-- **[Laptops for students](https://library.wayne.edu/spaces-tech/computing)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Equipment loans](https://library.wayne.edu/spaces-tech/computing)**: Borrow equipment such as chargers, graphing calculators or anatomy models. Availability varies by location. Ask at the UGL, Purdy/Kresge, Shiffman or Applebaum circulation desks. *For: Current students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.wayne.edu/spaces-tech/computing)**: Laptops provided by the school. Availability varies by location. Laptop locker loans last up to 5 hours. Check out at library circulation desks, or use a OneCard at the laptop lockers in the Undergraduate Library. *For: Current students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 

@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://unity.edu/pineland/student-resources/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://unity.edu/pineland/student-resources/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students at Unity at Pineland.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://unity.edu/distance-education/student-resources/student-wellness-support/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://unity.edu/distance-education/student-resources/student-wellness-support/)**: Free, unlimited therapy and on-demand crisis counseling through Uwill. Connect at app.uwill.com or call 833.646.1526. *For: Enrolled Distance Education students.* Checked 2026-12-30 ✅ 🤖

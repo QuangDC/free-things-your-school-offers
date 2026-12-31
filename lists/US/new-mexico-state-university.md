@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.nmsu.edu/services/computing-printing.html)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.nmsu.edu/services/computing-printing.html)**: Laptops provided by the school. Check out at the Service Desks in Zuhl or Branson Library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 

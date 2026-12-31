@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://louisiana.edu/tutoring/about-us)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://louisiana.edu/tutoring/about-us)**: Tutoring outside class to help with your courses. Visit the Learning Center, Lee Hall 2nd floor; walk-ins welcome, appointments advised. *For: Current UL Lafayette students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://louisiana.edu/current-students)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://louisiana.edu/current-students)**: Talk with a counsellor through the school. Short-term psychotherapy. Call 337-482-6480 or email counseling@louisiana.edu; OK Allen Hall. *For: UL Lafayette students.* Checked 2026-12-30 ✅ 🤖

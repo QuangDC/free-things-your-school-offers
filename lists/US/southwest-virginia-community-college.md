@@ -7,4 +7,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.sw.edu/resources/laptop)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.sw.edu/resources/laptop)**: Laptops provided by the school. Limited number, loaned for one semester, first come, first served. Apply online; once approved, pick up with your student ID. *For: Students who need a laptop for coursework.* Checked 2026-12-30 ❔ 🤖

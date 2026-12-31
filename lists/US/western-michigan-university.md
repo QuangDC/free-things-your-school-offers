@@ -19,7 +19,7 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Welltrack Boost](https://wmich.edu/healthcenter/counseling/useful-apps/welltrack)**: Self-help tools for stress, mood and anxiety. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Welltrack Boost](https://wmich.edu/healthcenter/counseling/useful-apps/welltrack)**: Self-help tools for stress, mood and anxiety. Download the WellTrack Boost app (iOS or Android) and sign in with your BroncoNetID. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 

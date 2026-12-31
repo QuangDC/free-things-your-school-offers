@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Engineering and architecture · 1
 
-- **[Penn Software Licensing (MATLAB, SPSS, Qualtrics)](https://www.med.upenn.edu/bgs/research-resources-and-policies.html)**: Penn Software Licensing gives students statistical and other software, including MATLAB, SPSS and Qualtrics. *For: Penn students.* Also for: Science, maths and data, Business, economics and marketing. Checked 2026-12-31 ✅ 🤖
+- **[Penn Software Licensing (MATLAB, SPSS, Qualtrics)](https://www.med.upenn.edu/bgs/research-resources-and-policies.html)**: Penn Software Licensing gives students statistical and other software, including MATLAB, SPSS and Qualtrics. Email licenses@upenn.edu for a MATLAB license. *For: Penn students.* Also for: Science, maths and data, Business, economics and marketing. Checked 2026-12-31 ✅ 🤖
 
 ## Business, economics and marketing · 1
 
@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://transportation.upenn.edu/getting-around-campus)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://transportation.upenn.edu/getting-around-campus)**: Rides on a campus shuttle or local public transport. Ride Penn buses; request evening shuttles in the PennTransit app. Show your PennCard on LUCY. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

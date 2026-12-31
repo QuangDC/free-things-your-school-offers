@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://ws.edu/student-services/tutoring/index.aspx)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://ws.edu/student-services/tutoring/index.aspx)**: Tutoring outside class to help with your courses. Walk in, or book in-person or online tutoring through TracCloud or the Tutoring Office. *For: All students.* Checked 2026-12-30 ✅ 🤖

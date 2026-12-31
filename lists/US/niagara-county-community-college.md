@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://sunyniagara.edu/academics/highschool/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://sunyniagara.edu/academics/highschool/tutoring/)**: Tutoring outside class to help with your courses. Use in-person tutoring at the Academic Center (A-242) or SUNY Niagara online tutoring. *For: Students in the College Acceleration Program (CAP), taken in high school.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://sunyniagara.edu/wellness/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://sunyniagara.edu/wellness/counseling/)**: Talk with a counsellor through the school. Short-term: 4 to 5 individual sessions a semester; more at the counselor's discretion. Call the Health & Wellness Center at 716-614-6275 or stop by room G217. *For: Currently enrolled SUNY Niagara students, part or full time.* Checked 2026-12-30 ✅ 🤖

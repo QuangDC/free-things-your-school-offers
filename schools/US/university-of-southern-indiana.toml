@@ -7,16 +7,8 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Walk in to the Academic Success Center or book in the Tutoring Portal on myUSI."
 source = "https://www.usi.edu/university-division/academic-success-center/tutoring"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Counselling"
-category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
-source = "https://www.usi.edu/rfw/wellness"
 checked = 2026-12-30
 found_by = "script"
 
@@ -25,6 +17,8 @@ name = "TimelyCare"
 category = "health"
 summary = "Online counselling and health support."
 who = "Students."
+how = "Open TimelyCare through myUSI or the TimelyCare app."
+limits = "Scheduled counseling is limited to 6 sessions."
 source = "https://www.usi.edu/counseling-and-psychological-services/what-is-timelycare"
 checked = 2026-12-30
 found_by = "script"

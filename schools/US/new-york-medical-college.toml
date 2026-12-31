@@ -7,6 +7,7 @@ name = "Wall Street Journal"
 category = "news"
 summary = "Digital access to the Wall Street Journal."
 who = "Students and staff."
+how = "Register through the library's Databases page with your nymc.edu email."
 source = "https://ask.library.nymc.edu/faq/377632"
 checked = 2026-12-30
 found_by = "script"

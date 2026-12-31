@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://it.northweststate.edu/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://it.northweststate.edu/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Follow the Office 365 Installation Instructions on the NSCC I.T. page. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
@@ -21,12 +21,12 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://northweststate.edu/student-supports/)**: Groceries from the school's food pantry. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://northweststate.edu/student-supports/)**: Groceries from the school's food pantry. Visit room C110 with your NSCC ID or N number and a photo ID. *For: Current NSCC students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://northweststate.edu/student-activities/)**: Use of the campus fitness or recreation center. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://northweststate.edu/student-activities/)**: Use of the campus fitness or recreation center. Visit the Fitness Center in Room E2005. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://northweststate.edu/student-resources/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://northweststate.edu/student-resources/)**: Professional clothes for interviews and career events. *For: NSCC students in need.* Checked 2026-12-30 ✅ 🤖

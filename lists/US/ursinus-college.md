@@ -21,8 +21,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.ursinus.edu/offices/institute-for-student-success/tutoring-services/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.ursinus.edu/offices/institute-for-student-success/tutoring-services/tutoring/)**: Tutoring outside class to help with your courses. Up to 2 sessions a week per course, 1 hour each; mostly 100 and 200 level courses. Book a peer tutor in the online scheduling system at least 48 hours ahead. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.ursinus.edu/offices/wellness-center/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.ursinus.edu/offices/wellness-center/counseling/)**: Talk with a counsellor through the school. Email wellness@ursinus.edu for an appointment or visit drop-in hours at the Wellness Center. *For: Current full-time students; drop-in hours are open to any student.* Checked 2026-12-30 ✅ 🤖

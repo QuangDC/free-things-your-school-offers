@@ -5,8 +5,10 @@ website = "https://vermontstate.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Free drop-in and scheduled tutoring, plus Tutor.com around the clock."
 who = "Students."
+how = "Use drop-in tutors, or open Tutor.com from any Canvas course."
+limits = "Regular sessions can be requested after trying Tutor.com or drop-in tutoring twice for a course."
 source = "https://vermontstate.edu/academics/student-success/academic-support/tutoring/"
 checked = 2026-12-30
 found_by = "script"

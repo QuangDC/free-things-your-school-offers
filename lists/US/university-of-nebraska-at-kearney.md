@@ -14,8 +14,8 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 2
 
 - **[Endpoint protection (antivirus)](https://www.unk.edu/offices/its/help_desk/dreamspark_onthehub.php)**: Endpoint protection for your computers to guard against viruses and malware. *For: Students, faculty and staff at UNK.* Checked 2026-12-31 ✅ 🤖
-- **[Microsoft 365](https://www.unk.edu/offices/its/help_desk/dreamspark_onthehub.php)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.unk.edu/offices/its/help_desk/dreamspark_onthehub.php)**: Microsoft Office apps such as Word, Excel and PowerPoint. At least one credit hour; install on up to five devices. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.unk.edu/about_us/about_us.php)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.unk.edu/about_us/about_us.php)**: Laptops provided by the school. See checkout details on the library's Software & Technology page. *For: Students.* Checked 2026-12-30 ❔ 🤖

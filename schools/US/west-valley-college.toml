@@ -7,15 +7,19 @@ name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
 who = "Students."
+how = "Use the library's Textbooks 'n' Technology (TnT) program."
+limits = "Lent for the semester; laptops must be returned in person."
 source = "https://www.westvalley.edu/library/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Camera loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
-who = "Students."
+summary = "Borrow a camera and accessories from the library."
+who = "WVC students, staff and faculty."
+how = "Bring ID to the Information desk and sign an equipment loan agreement."
+limits = "One camera at a time, 10 days, renewable once."
 source = "https://www.westvalley.edu/library/"
 checked = 2026-12-30
 found_by = "script"

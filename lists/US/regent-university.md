@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.regent.edu/student-life/student-housing/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.regent.edu/student-life/student-housing/)**: Free shuttle between Regent Village housing and the main campus. *For: Students living in Regent Village.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
@@ -25,7 +25,7 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.regent.edu/resources/student-resources/mental-health/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.regent.edu/resources/student-resources/mental-health/)**: Talk with a counsellor through the school. Free counselling is at the Virginia Beach campus; TimelyCare serves online students. *For: Students enrolled in at least one class.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

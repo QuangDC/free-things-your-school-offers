@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.vsu.edu/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.vsu.edu/counseling/)**: Talk with a counsellor through the school. Visit Memorial Hall, 4th floor, or email counselingcenter@vsu.edu; 24-hour line 804-524-5939. *For: Students.* Checked 2026-12-30 ✅ 🤖

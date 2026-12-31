@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://trinity.edu/counseling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://trinity.edu/counseling)**: Talk with a counsellor through the school. Make an appointment with the Office of Counseling Services. *For: Students.* Checked 2026-12-30 ✅ 🤖

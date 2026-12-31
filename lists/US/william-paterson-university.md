@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.wpunj.edu/commuter/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.wpunj.edu/commuter/)**: Free NJ Transit rides during one student "Free Ride" week each semester. One week per semester only. Show your University ID when boarding during the announced week. *For: Current William Paterson students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.wpunj.edu/career-center/career-closet)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.wpunj.edu/career-center/career-closet)**: Professional clothes for interviews and career events. Up to eight items a semester. Check in with career staff in Student Center room 301 for the closet in room 335. *For: Students.* Checked 2026-12-30 ✅ 🤖

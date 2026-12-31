@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.hartford.edu/academics/center-for-student-success/default.aspx)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.hartford.edu/academics/center-for-student-success/default.aspx)**: Tutoring outside class to help with your courses. Stop by the Center for Student Success, Gengras Student Union 230, or call 860.768.4999. *For: University of Hartford students.* Checked 2026-12-30 ✅ 🤖

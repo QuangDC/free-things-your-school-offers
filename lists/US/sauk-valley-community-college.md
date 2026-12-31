@@ -22,8 +22,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.svcc.edu/departments/learning-commons/tutoring.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.svcc.edu/departments/learning-commons/tutoring.html)**: Tutoring outside class to help with your courses. Walk in to Room 3M01, email tutoring@svcc.edu or call 815-835-6293. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.svcc.edu/students/technology/computer-lab-hours.html)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.svcc.edu/students/technology/computer-lab-hours.html)**: $10 of free printing each semester, about 100-200 pages. $10 a semester, no carry-over; computer lab printers only, not photocopies. Log in with your Sauk login in any computer lab. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -12,15 +12,6 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-source = "https://libguides.slcc.edu/faqs/hotspots"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."

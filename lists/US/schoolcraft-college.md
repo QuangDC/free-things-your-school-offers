@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.schoolcraft.edu/information-technology/technology/microsoft-365/ms365-first-time-access/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.schoolcraft.edu/information-technology/technology/microsoft-365/ms365-first-time-access/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Only during semesters you are enrolled in a credit course. Sign in at office.com with your Schoolcraft email and password. *For: Students enrolled in credit courses.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Campus Cupboard food pantry](https://www.schoolcraft.edu/hinkle-center/campus-cupboard/)**: Free food pantry run by the Hinkle Student Resource Center, giving groceries and other essentials to students in need. Contact the Campus Cupboard through the Hinkle Student Resource Center pages on the school website. *For: Currently enrolled Schoolcraft students experiencing food insecurity.* Checked 2026-12-31 ✅ 🤖
+- **[Campus Cupboard food pantry](https://www.schoolcraft.edu/hinkle-center/campus-cupboard/)**: Free food pantry run by the Hinkle Student Resource Center, giving groceries and other essentials to students in need. Make an appointment or visit the Campus Cupboard on the Livonia campus. *For: Currently enrolled Schoolcraft students experiencing food insecurity.* Checked 2026-12-31 ✅ 🤖

@@ -17,6 +17,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps licensed by the university through its Microsoft Office Distribution Program."
 who = "Currently enrolled and future NCCU students (employees also eligible)"
+how = "Sign in at portal.office.com as username@AD.nccu.edu and click Install Office."
 limits = "Up to 5 desktops or laptops, 5 tablets and 5 smartphones; annual subscription renewed each year; for NCCU-related use only."
 source = "https://nccu.edu/administration/its/microsoftatnccu.cfm"
 checked = 2026-12-31

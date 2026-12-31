@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1225 offers · 1082 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1217 offers · 1075 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [AlgoExpert questions](https://education.github.com/pack): Practice questions for programming job interviews.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 826 schools
+## United States · 819 schools
 
 - **Adelphi University**: [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Adirondack Community College**: [Tutoring](https://www.sunyacc.edu/student-success/academic-support/tutoring) 🤖
@@ -490,7 +490,6 @@
 - **Northeastern State University**: [Tutoring](https://offices.nsuok.edu/studentsupportservices/default.aspx) 🤖
 - **Northern Essex Community College**: [LinkedIn Learning](https://necc.edu/workforce/career-services/linkedin-learning/) 🤖, [Tutoring](https://necc.edu/academics/academic-support-services/tutoring-center/) 🤖, [ThinkingStorm](https://necc.edu/academics/online-programs-courses/online-learning-help/) 🤖
 - **Northern Illinois University**: [Tutoring](https://www.niu.edu/student-life/huskie-guides/index.shtml) 🤖, [Kaplan All Access platform](https://www.niu.edu/online/student-support/newsletters/niu-online-newsletter-april2025.html) 🤖
-- **Northern Maine Community College**: [Tutoring](https://www.nmcc.edu/press_release/tutoring-evolves-at-nmcc-alongside-changing-student-needs/) 🤖
 - **Northern Michigan University**: [Tutoring](https://nmu.edu/success/) 🤖
 - **Northern Oklahoma College**: [Tutoring](https://www.noc.edu/students/current-students/tutoringservices/tutorcom/) 🤖
 - **Northern Virginia Community College**: [Tutoring](https://www.nvcc.edu/student-resources/tutoring/index.html) 🤖
@@ -552,7 +551,6 @@
 - **Quinnipiac University**: [Coursera](https://qilt.qu.edu/technology/explore/coursera) 🤖
 - **Radford University**: [Tutoring](https://www.radford.edu/highlander-success/tutoring.html) 🤖
 - **Randolph Community College**: [Tutoring](https://www.randolph.edu/student-success/tutoring-services.aspx) 🤖
-- **Ranger College**: [Tutoring](https://www.rangercollege.edu/student-services/upward-bound/index.php) 🤖
 - **Raritan Valley Community College**: [Tutoring](https://www.raritanval.edu/student-experience/support/tutoring-center/) 🤖
 - **Red Rocks Community College**: [Tutoring](https://www.rrcc.edu/learning-commons) 🤖
 - **Redlands Community College**: [Tutoring](https://www.redlandscc.edu/about/partnerships/student-support.php) 🤖
@@ -587,7 +585,6 @@
 - **Saddleback College**: [Tutoring](https://www.saddleback.edu/student-support/tutoring-center) 🤖
 - **Saint Xavier University**: [Tutoring](https://www.sxu.edu/academics/clae/liberal-arts-and-humanities-division/math/tutoring.html) 🤖
 - **Salem University**: [Tutor.com](https://www.salemu.edu/student-support) 🤖
-- **Salisbury University**: [Tutoring](https://www.salisbury.edu/academic-offices/education/may-literacy-center/tutoring.aspx) 🤖
 - **Salish Kootenai College**: [Tutoring](https://www.skc.edu/tutoring/) 🤖
 - **Salt Lake Community College**: [Tutoring](https://www.slcc.edu/tutoring/index.aspx) 🤖
 - **San Diego City College**: [Tutoring](https://www.sdcity.edu/students/services/tlc/index.aspx) 🤖
@@ -604,7 +601,7 @@
 - **Schiller International University**: [Tutoring](https://www.schiller.edu/study-with-us/library/) 🤖
 - **School of the Art Institute of Chicago**: [LinkedIn Learning](https://www.saic.edu/crit/resources/linkedin-learning-online-training) 🤖, [Writing tutorials](https://www.saic.edu/writing-center) 🤖
 - **Seattle Central College**: [Tutoring](https://seattlecentral.edu/programs/basic-and-transitional-studies/tutoring/faqs) 🤖
-- **Seattle University**: [Tutoring](https://www.seattleu.edu/business/departments/economics/tutoring/) 🤖
+- **Seattle University**: [Economics Tutoring Lab](https://www.seattleu.edu/business/departments/economics/tutoring/) 🤖
 - **Seminole State College**: [Tutoring](https://www.sscok.edu/life-at-ssc/tutoring-resource-center/index.html) 🤖
 - **Seward County Community College and Area Technical School**: [Tutoring](https://sccc.edu/academics/tutoring/) 🤖
 - **Shasta College**: [Virtual peer tutoring](https://www.shastacollege.edu/student-resources/campus-centers/tutoring-learning-centers/tutoring-services/) 🤖
@@ -621,13 +618,12 @@
 - **Sinclair Community College**: [Sinclair Talks sessions](https://www.sinclair.edu/student-life/parents-in-college-resources/resources-for-single-parents/) 🤖
 - **Smith College**: [LinkedIn Learning](https://www.smith.edu/your-campus/offices-services/lazarus-center-career-development/resources/linkedin-learning-industry) 🤖
 - **Snead State Community College**: [Tutoring](https://snead.edu/student-life/tutoring/) 🤖
-- **Somerset Community College**: [Tutoring](https://madisonville.kctcs.edu/current-students/academic-resources/tutoring.aspx) 🤖
 - **Sonoran University of Health Sciences**: [Tutoring](https://www.sonoran.edu/student-life/student-resources/learning-resources/) 🤖
 - **South Carolina State University**: [Kaplan test prep courses](https://scsu.edu/news/2026_03_25_kaplan_test_prep.php) 🤖
 - **South Central College**: [Tutoring](https://www.southcentral.edu/my-scc/current-students.html) 🤖
 - **South Dakota State University**: [Tutoring](https://www.sdstate.edu/wintrode-student-success-opportunity-center) 🤖, [Coursera](https://www.sdstate.edu/center-online-professional-education/continuing-education/career-academy-plus-coursera) 🤖
 - **South Florida State College**: [Tutoring](https://www.southflorida.edu/current-students/student-support-resources/tutoring-learning-center) 🤖
-- **South Piedmont Community College**: [Tutoring](https://spcc.edu/student-life-resources/off-campus-support-services/) 🤖, [Digital literacy classes](https://spcc.edu/programs/digital-literacy/) 🤖
+- **South Piedmont Community College**: [Literacy tutoring](https://spcc.edu/student-life-resources/off-campus-support-services/) 🤖, [Digital literacy classes](https://spcc.edu/programs/digital-literacy/) 🤖
 - **South Suburban College**: [Tutoring](https://www.ssc.edu/services/student-services/academic-assistance-center/tutoring/) 🤖
 - **Southeast Arkansas College**: [Tutoring](https://www.seark.edu/tutoring) 🤖
 - **Southeast Community College Area**: [Tutoring (Academic Success Center)](https://www.southeast.edu/current-students/tutoring-and-transitions.php) 🤖
@@ -666,7 +662,7 @@
 - **Stark State College**: [Tutoring](https://www.starkstate.edu/academics/explore-all-programs/tax/) 🤖
 - **State College of Florida, Manatee–Sarasota**: [Tutoring and student support](https://www.scf.edu/explore/student-services/) 🤖
 - **State University of New York at Albany**: [Tutoring](https://www.albany.edu/tutoring) 🤖
-- **State University of New York at Farmingdale**: [Tutoring](https://www.farmingdale.edu/asap/step/tutoring.shtml) 🤖, [LinkedIn Learning](https://support.farmingdale.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/2230/Software-for-Home-Use) 🤖
+- **State University of New York at Farmingdale**: [LinkedIn Learning](https://support.farmingdale.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/2230/Software-for-Home-Use) 🤖
 - **State University of New York at Plattsburgh**: [Tutoring](https://www.plattsburgh.edu/plattslife/student-support/index.html) 🤖
 - **State University of New York College at Potsdam**: [Tutoring](https://www.potsdam.edu/academics/resources/tutoring) 🤖
 - **Stephens College**: [Tutoring at Student Success Center](https://stephens.edu/why-stephens/leadership/office-of-academic-affairs/academic-services-support/) 🤖
@@ -730,7 +726,6 @@
 - **University of Arkansas at Little Rock**: [Tutoring](https://ualr.edu/studentsuccess/services/) 🤖
 - **University of Arkansas Community College at Batesville**: [Tutoring](https://www.uaccb.edu/student-life/) 🤖
 - **University of Arkansas Grantham**: [Tutoring](https://www.uagrantham.edu/student-support/) 🤖
-- **University of California, Los Angeles**: [LinkedIn Learning via UCLA Anderson](https://www.anderson.ucla.edu/news-and-events/free-access-linkedin-learning) 🤖
 - **University of California, Riverside**: [LinkedIn Learning](https://careers.ucr.edu/linkedin-learning) 🤖
 - **University of Central Florida**: [Genio Notes note-taking app license](https://sas.sswb.ucf.edu/free-technology-resources/) 🤖
 - **University of Chicago**: [Maroon Mental Health Matters training](https://wellness.uchicago.edu/mental-health/) 🤖
@@ -750,7 +745,6 @@
 - **University of Louisiana at Lafeyette**: [Tutoring](https://louisiana.edu/tutoring/about-us) 🤖
 - **University of Louisiana at Monroe**: [Tutoring](https://www.ulm.edu/studentsuccess/tutoring.html) 🤖
 - **University of Louisville**: [LinkedIn Learning](https://louisville.edu/digital-transformation/learn/linkedin-learning/students/students) 🤖
-- **University of Lynchburg**: [LinkedIn Learning](https://www.lynchburg.edu/linkedin-learning-available-at-no-cost-to-lynchburg-students-faculty-and-staff/) 🤖
 - **University of Maryland (Asian Division)**: [Google Career Certificates](https://www.umgc.edu/it-computer-science/google-career-certificates) 🤖
 - **University of Massachusetts at Dartmouth**: [LinkedIn Learning](https://www.umassd.edu/cits/training/) 🤖
 - **University of Massachusetts Boston**: [Tutoring](https://www.umb.edu/academics/seas/center-for-academic-excellence/tutoring-programs/) 🤖
@@ -795,7 +789,7 @@
 - **University of Wyoming**: [Tutoring](https://www.uwyo.edu/step/index.html) 🤖
 - **Urban College of Boston**: [Tutoring](https://urbancollege.edu/student-services) 🤖
 - **Ursinus College**: [Tutoring](https://www.ursinus.edu/offices/institute-for-student-success/tutoring-services/tutoring/) 🤖
-- **Utah Tech University**: [Tutoring](https://utahtech.edu/adcenter/adc-tutoring/) 🤖
+- **Utah Tech University**: [Tutoring for disability-center registered students](https://utahtech.edu/adcenter/adc-tutoring/) 🤖
 - **Valdosta State University**: [Tutoring](https://www.valdosta.edu/academic-support-center/tutoring.php) 🤖
 - **Valor Christian College**: [Academic coaching and writing help](http://www.valorcollege.edu/student-life-accessibility) 🤖
 - **Valparaiso University**: [Tutoring](https://www.valpo.edu/academics/learning-centers/academic-success/peer-tutoring/) 🤖
@@ -803,8 +797,7 @@
 - **Virginia Highlands Community College**: [Tutoring](https://www.vhcc.edu/online-tutoring) 🤖
 - **Virginia Tech**: [Tutoring](https://studentsuccess.vt.edu/tutoring-program.html) 🤖
 - **Virginia Western Community College**: [Tutoring](https://www.virginiawestern.edu/trio/tutoring/) 🤖
-- **Voorhees University**: [Tutoring](https://voorhees.edu/division-of-academic-affairs/trio-student-support-services/) 🤖
-- **Wake Forest University**: [LinkedIn Learning](https://canvas.wfu.edu/category/announcements/page/2/) 🤖
+- **Voorhees University**: [Tutoring for TRIO Student Support Services members](https://voorhees.edu/division-of-academic-affairs/trio-student-support-services/) 🤖
 - **Wake Technical Community College**: [Tutoring](https://www.waketech.edu/student-services/tutoring-learning-center) 🤖
 - **Walsh College**: [Tutoring](https://walshcollege.edu/tutoring-services/) 🤖
 - **Walters State Community College**: [Tutoring](https://ws.edu/student-services/tutoring/index.aspx) 🤖

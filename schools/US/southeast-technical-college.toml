@@ -3,18 +3,9 @@ country = "US"
 website = "https://www.southeasttech.edu/"
 
 [[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-source = "https://www.southeasttech.edu/student-life/it-support/technology-requirements/laptop-required.php"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
+summary = "Free, confidential counselling, in person, by phone or at a distance."
 who = "Students."
 source = "https://www.southeasttech.edu/student-life/index_archive.php"
 checked = 2026-12-30
@@ -24,7 +15,8 @@ found_by = "script"
 name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
-who = "Students."
+who = "Students in bring-your-own-laptop (BYOL) programs."
+limits = "Free while enrolled in classes."
 source = "https://www.southeasttech.edu/student-life/it-support/technology-requirements/byol.php"
 checked = 2026-12-30
 found_by = "script"
@@ -33,7 +25,8 @@ found_by = "script"
 name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
-who = "Students and staff."
+who = "All enrolled students."
+how = "Walk in at the Academic Resource Center (TC 103) or get tutoring over Microsoft Teams."
 source = "https://my.southeasttech.edu/ICS/Student/Student_Support__Services/Student_Success_Center/Academic_Resource_Center/"
 checked = 2026-12-30
 found_by = "script"

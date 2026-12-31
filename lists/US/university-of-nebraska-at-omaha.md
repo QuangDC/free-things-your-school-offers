@@ -11,11 +11,11 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.unomaha.edu/counseling-and-psychological-services/index.php)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.unomaha.edu/counseling-and-psychological-services/index.php)**: Talk with a counsellor through the school. Call 402.554.2409 or stop by CAPS in the H&K building to schedule. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.unomaha.edu/student-life/student-safety/student-legal-services/index.php)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Legal help](https://www.unomaha.edu/student-life/student-safety/student-legal-services/index.php)**: Basic legal advice or help. No walk-in appointments at this time; enrolled students only. Register as a new client online or call 402.554.4859. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Museums, films, sport and fun · 1
 

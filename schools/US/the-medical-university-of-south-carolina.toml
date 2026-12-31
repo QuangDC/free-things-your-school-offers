@@ -7,6 +7,7 @@ name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
 who = "Students and staff."
+how = "Check out on the 4th floor of the MUSC Library."
 source = "https://www.library.musc.edu/"
 checked = 2026-12-30
 found_by = "script"

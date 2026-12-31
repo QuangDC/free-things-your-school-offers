@@ -29,4 +29,4 @@ Details for each one are under its field below.
 
 ## Legal, tax and money help · 1
 
-- **[Tax return help](https://www.qcc.edu/support/specialized-support/income-tax-assistance)**: Help with preparing a tax return. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tax return help](https://www.qcc.edu/support/specialized-support/income-tax-assistance)**: Free VITA tax return preparation by IRS-certified volunteers. Income and eligibility rules apply; the program runs January to April. *For: People with household income of $69,000 or less, elderly, disabled or limited English speakers.* Checked 2026-12-30 ✅ 🤖

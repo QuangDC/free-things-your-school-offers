@@ -7,21 +7,13 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Request an appointment on the Counseling and Wellness Center page, or call 202-274-6000."
 source = "https://www.udc.edu/students/counseling-wellness/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-source = "https://www.udc.edu/students/student-success/resources/laptop-loaner-program"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Welltrack Boost"
+name = "WellTrack self-help app"
 category = "health"
 summary = "Self-help tools for stress, mood and anxiety."
 who = "Students."

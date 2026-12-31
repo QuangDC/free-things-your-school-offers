@@ -7,12 +7,12 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.valpo.edu/equip/laptops.html)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.valpo.edu/equip/laptops.html)**: Laptops provided by the school. Five laptops: two for one-week loans, three for library use only; late fees apply. Show your Valpo OneCard at the library's Media Circulation Desk. *For: Currently enrolled students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.valpo.edu/academics/learning-centers/academic-success/peer-tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.valpo.edu/academics/learning-centers/academic-success/peer-tutoring/)**: Tutoring outside class to help with your courses. Many undergraduate courses only; limited availability. Submit a peer tutor request through the Academic Success Center. *For: Students enrolled in the course they need help with.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.valpo.edu/student-life/health-wellness/counseling-center/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.valpo.edu/student-life/health-wellness/counseling-center/)**: Talk with a counsellor through the school. Individual counselling only while you are in Indiana; others get help finding resources. Contact the Counseling Center to schedule an intake appointment. *For: Full-time undergraduate, graduate and DARC students located in Indiana.* Checked 2026-12-30 ✅ 🤖

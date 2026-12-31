@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Submit the Tutor Request Form in Etrieve, or use ThinkingStorm from the MyRCC Portal."
 source = "https://www.randolph.edu/student-success/tutoring-services.aspx"
 checked = 2026-12-30
 found_by = "script"

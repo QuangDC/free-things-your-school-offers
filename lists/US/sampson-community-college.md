@@ -7,4 +7,4 @@
 
 ## Food · 1
 
-- **[Food pantry](https://sampsoncc.edu/students/student-resources/food-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://sampsoncc.edu/students/student-resources/food-pantry/)**: Groceries from the school's food pantry. One bag per week. Show your SCC Student ID at Student Services or the Student Success Center. *For: Students.* Checked 2026-12-30 ✅ 🤖

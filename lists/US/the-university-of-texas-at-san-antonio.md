@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 2
 
-- **[Adobe Creative Cloud](https://innovation.utsa.edu/strategic-initiatives/adobe/)**: Adobe apps for design, photo and video. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Adobe Creative Cloud](https://innovation.utsa.edu/strategic-initiatives/adobe/)**: Adobe apps for design, photo and video. Activate your Adobe access on UTSA's student software page. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[Adobe Express](https://www.utsa.edu/techsolutions/students/software/)**: Web and app tool for quick graphics, videos, web pages and other content. Activate your Adobe Access (steps on the page). *For: UTSA students.* Checked 2026-12-31 ✅ 🤖
 
 ## Engineering and architecture · 1
@@ -26,11 +26,11 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.utsa.edu/techsolutions/gateway/office-pro-plus-for-students.html)**: Office Professional Plus suite (Word, Excel, PowerPoint and similar) for UTSA students to install on personal devices. Install on up to five personal devices; Microsoft Teams is not licensed for students. *For: All UTSA students.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.utsa.edu/techsolutions/gateway/office-pro-plus-for-students.html)**: Office Professional Plus suite (Word, Excel, PowerPoint and similar) for UTSA students to install on personal devices. Install on up to five personal devices; Microsoft Teams is not licensed for students. Sign in at portal.office.com with your my.utsa.edu email and choose Install Office. *For: All UTSA students.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.utsa.edu/studentsuccess/academic-support/tutoring.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.utsa.edu/studentsuccess/academic-support/tutoring.html)**: Tutoring outside class to help with your courses. Selected courses only; Brainfuse is limited to 10 hours per week. Drop in or make an appointment at MS 2.02.18, or use Brainfuse in Canvas. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
@@ -39,4 +39,4 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 2
 
 - **[Counseling and mental health (Wellness 360)](https://www.utsa.edu/students/wellbeing/services/counseling.html)**: Counseling and mental health services from Wellness 360 at UTSA. Individual short-term counseling is up to 6 sessions per semester. Contact Wellness 360 Counseling and Psychiatry Services. *For: Registered UTSA students.* Checked 2026-12-31 ✅ 🤖
-- **[TimelyCare](https://www.utsa.edu/students/wellbeing/services/timelycare.html)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.utsa.edu/students/wellbeing/services/timelycare.html)**: Online counselling and health support. 24/7 on-demand support; 9 scheduled counselling visits per year. Download the TimelyCare app and select your school. *For: Students.* Checked 2026-12-30 ✅ 🤖

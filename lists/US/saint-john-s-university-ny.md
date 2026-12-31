@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.stjohns.edu/life-st-johns/health-and-wellness/counseling-and-psychological-services)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.stjohns.edu/life-st-johns/health-and-wellness/counseling-and-psychological-services)**: Talk with a counsellor through the school. Full services need 6+ credits; others get consultation and referral. *For: Students.* Checked 2026-12-30 ✅ 🤖

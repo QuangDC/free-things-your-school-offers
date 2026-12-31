@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://willamette.edu/academics/law/student-services)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://willamette.edu/academics/law/student-services)**: Free, confidential counseling for law students. Ask the law school's Office of Student Services. *For: Willamette law students.* Checked 2026-12-30 ✅ 🤖

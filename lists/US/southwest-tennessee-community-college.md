@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[Grammarly](https://www.southwest.tn.edu:443/infonet-library/grammarly/)**: Paid version of the writing assistant. *For: Students and staff.* Also for: AI tools. Checked 2026-12-30 ✅ 🤖
+- **[Grammarly](https://www.southwest.tn.edu:443/infonet-library/grammarly/)**: Paid version of the writing assistant. Register for Grammarly with your Southwest email address and verify it. *For: Students and faculty.* Also for: AI tools. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

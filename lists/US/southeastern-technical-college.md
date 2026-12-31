@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.southeasterntech.edu/student-support/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.southeasterntech.edu/student-support/)**: Tutoring outside class to help with your courses. Check the current tutoring schedule with the Student Success Center. *For: Students.* Checked 2026-12-30 ✅ 🤖

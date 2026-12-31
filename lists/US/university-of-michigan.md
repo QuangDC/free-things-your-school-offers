@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[Wall Street Journal and New York Times](https://www.csg.umich.edu/subscriptions)**: Personal newspaper accounts paid for by student government, including NYT Cooking and Games. Funded by Central Student Government, so it depends on that funding continuing. Follow the activation links on the Central Student Government page. *For: U-M students.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ❔
+- **[Wall Street Journal and New York Times](https://www.csg.umich.edu/subscriptions)**: Personal newspaper accounts paid for by student government, including NYT Cooking and Games. Until you graduate; Cooking and Games access is renewed each year. Follow the activation links on the Central Student Government page. *For: U-M students.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ❔

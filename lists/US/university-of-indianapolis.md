@@ -18,4 +18,4 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 2
 
 - **[Counselling](https://uindy.edu/campus-life/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://uindy.edu/studentcounseling/timelycare)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://uindy.edu/studentcounseling/timelycare)**: Online counselling and health support. Visit timelycare.com/UIndy or the app and sign in with your .edu email. *For: All enrolled UIndy students.* Checked 2026-12-30 ✅ 🤖

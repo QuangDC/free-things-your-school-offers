@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.lsuneworleans.edu/it/software)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.lsuneworleans.edu/it/software)**: Microsoft Office apps such as Word, Excel and PowerPoint. Log in at myapps.uno.edu and select the Office 365 Suite app. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
@@ -25,12 +25,12 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.lsuneworleans.edu/privateerpantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.lsuneworleans.edu/privateerpantry)**: Groceries from the school's food pantry. One order a week, about 10-12 items. Submit the order form, then pick up your bag in UC 248 with your Privateer ID. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
 - **[Career counselling and testing](https://www.lsuneworleans.edu/counseling-services/student-services)**: One-on-one career counselling with assessment of interests, skills and priorities. Make an appointment with Counseling Services. *For: Currently enrolled students.* Also for: Finding a job. Checked 2026-12-31 ✅ 🤖
-- **[Counselling](https://www.lsuneworleans.edu/counseling-services/faq)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.lsuneworleans.edu/counseling-services/faq)**: Talk with a counsellor through the school. Short-term counseling; longer-term needs are referred out. Call 504.280.6683 or drop by UC 226. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Museums, films, sport and fun · 1
 

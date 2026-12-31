@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.whitworth.edu/cms/administration/counseling-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.whitworth.edu/cms/administration/counseling-services/)**: Talk with a counsellor through the school. Short-term: up to 10 individual sessions per academic year. Call 509.777.3259 (press 2) or visit Schumacher Hall. *For: Full-time day, Whitworth Online, master's and doctoral students.* Checked 2026-12-30 ✅ 🤖

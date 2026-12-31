@@ -15,4 +15,4 @@
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.sbcc.edu/eopscare/legalinformation.php)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Legal help](https://www.sbcc.edu/eopscare/legalinformation.php)**: Free immigration legal services through EOPS. Immigration only; 2nd Tuesday and 4th Friday; application fees may apply. *For: Students.* Checked 2026-12-30 ✅ 🤖

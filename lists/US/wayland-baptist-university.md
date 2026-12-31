@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.wbu.edu/academics/writing-center/index.htm)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.wbu.edu/academics/writing-center/index.htm)**: Tutoring outside class to help with your courses. Book through the Tutorial Services page or visit the 2nd floor of the Mabee Learning Resources Center. *For: All Wayland students, on campus or remote.* Checked 2026-12-30 ✅ 🤖

@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.oberlin.edu/cit/software-downloads)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[Microsoft 365](https://www.oberlin.edu/cit/software-downloads)**: Microsoft Office apps such as Word, Excel and PowerPoint. Visit portal.office.com and sign in with your ObieID to download. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖

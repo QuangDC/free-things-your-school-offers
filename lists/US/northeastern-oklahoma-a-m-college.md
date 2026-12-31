@@ -17,10 +17,10 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://neo.edu/current-students/success-center/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://neo.edu/current-students/success-center/tutoring/)**: Tutoring outside class to help with your courses. Online tutoring up to 10 hours a semester; ask if you need more. Visit the tutoring center, book an appointment, or use the 24/7 online tutoring. *For: All NEO students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 3
 
-- **[Campus gym](https://neo.edu/current-students/student-life/wellness/)**: Use of the campus fitness or recreation center. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
-- **[Counselling](https://neo.edu/current-students/mental-health-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://neo.edu/current-students/mental-health-services/timelycare/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://neo.edu/current-students/student-life/wellness/)**: Use of the campus fitness or recreation center. You must be at least 16 to use the fitness equipment. Bring your NEO ID to the Wellness Center in the Student Activity Center. *For: NEO students with a valid ID (also faculty and staff).* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://neo.edu/current-students/mental-health-services/)**: Talk with a counsellor through the school. Contact Lori Kurtz at 918-540-6229 or lkurtz@neo.edu, or visit Shipley Hall room 304. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://neo.edu/current-students/mental-health-services/timelycare/)**: Online counselling and health support. Up to 6 scheduled counseling sessions a school year. Go to timelycare.com/neo and sign in with your NEO student email. *For: Enrolled NEO students.* Checked 2026-12-30 ✅ 🤖

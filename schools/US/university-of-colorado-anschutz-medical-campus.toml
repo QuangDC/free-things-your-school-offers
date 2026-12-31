@@ -6,7 +6,9 @@ website = "https://www.cuanschutz.edu/"
 name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."
-who = "Students and staff."
+who = "CU Anschutz students, faculty and staff."
+how = "Stop by Strauss Health Sciences Library, Room 3105."
+limits = "Visit as often as needed; most items limited to one to three per visit."
 source = "https://www.cuanschutz.edu/student/support/student-food-pantry"
 checked = 2026-12-30
 found_by = "script"
@@ -21,31 +23,11 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "CU Anschutz Rail Shuttle"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free shuttle between Fitzsimons Station and campus."
 who = "Students."
+how = "Board at Fitzsimons Station on the R Line."
 source = "https://library.cuanschutz.edu/about/visit"
 checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Microsoft 365"
-category = "software"
-summary = "Microsoft 365 desktop and online Office apps, provided at no charge to students."
-who = "Students at CU Anschutz with a university email account"
-how = "Sign in at office.com with your university email"
-limits = "Installable on up to five devices"
-source = "https://www.cuanschutz.edu/web-central/sitefinity-knowledge-base/content-types-widgets/newsroom/office-of-information-technology-take-advantage-of-reduced-price-or-free-software"
-checked = 2026-12-31
-found_by = "script"
-
-[[offers]]
-name = "Adobe Creative Cloud for students"
-category = "software"
-summary = "Adobe creative apps and tools, provided at no cost to current students."
-who = "Current CU Anschutz students"
-limits = "Only current students qualify"
-source = "https://www.cuanschutz.edu/web-central/sitefinity-knowledge-base/content-types-widgets/newsroom/office-of-information-technology-take-advantage-of-reduced-price-or-free-software"
-checked = 2026-12-31
 found_by = "script"

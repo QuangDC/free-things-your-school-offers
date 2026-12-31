@@ -27,7 +27,6 @@ name = "Physical therapy"
 category = "health"
 summary = "Physical therapy sessions listed among the services included for students."
 who = "UMass Lowell students."
-how = "Ask at the Campus Recreation Center; the page does not explain booking."
 limits = "Listed as included in tuition; the page gives no session limits."
 source = "https://www.uml.edu/admissions/whats-included.aspx"
 checked = 2026-12-30
@@ -46,7 +45,9 @@ checked = 2026-12-30
 name = "Career closet"
 category = "career"
 summary = "Professional clothes for interviews and career events."
-who = "Students."
+who = "Manning School of Business undergraduate students."
+how = "Visit Manning Career Closet or email manningschoolofbusiness@uml.edu."
+limits = "Items can be kept for up to one month."
 source = "https://www.uml.edu/msb/students/manning-career-closet.aspx"
 checked = 2026-12-30
 found_by = "script"
@@ -55,29 +56,11 @@ found_by = "script"
 name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
-who = "Students."
+who = "UMass Lowell undergraduate students."
+how = "Drop in using the tutoring schedule; book writing tutoring via the Writing Center."
+limits = "Graduate students are not served by this center."
 source = "https://www.uml.edu/class/tutoring/"
 checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Kanopy streaming videos"
-category = "library"
-summary = "Free streaming films and videos through the UML Library's Kanopy service."
-who = "UMass Lowell students"
-how = "Use the streaming service provided by the UML Library."
-source = "https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx"
-checked = 2026-12-31
-found_by = "script"
-
-[[offers]]
-name = "River Hawk Division I sporting events"
-category = "culture"
-summary = "Free admission to River Hawk Division I sporting events with a UCard."
-who = "UMass Lowell students with a UCard"
-how = "Show your UCard at the event."
-source = "https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx"
-checked = 2026-12-31
 found_by = "script"
 
 [[offers]]

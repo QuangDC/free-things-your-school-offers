@@ -7,16 +7,8 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Book in the MyHealth portal, call 320-308-3191 or visit 305 Eastman Hall."
 source = "https://www.stcloudstate.edu/counseling/default.aspx"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Microsoft 365"
-category = "software"
-summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
-who = "Students."
-source = "https://www.stcloudstate.edu/campuslife/student-services.aspx"
 checked = 2026-12-30
 found_by = "script"
 
@@ -25,6 +17,8 @@ name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."
 who = "Students."
+how = "Visit Miller Center, Room 135."
+limits = "One visit per week."
 source = "https://www.stcloudstate.edu/huskiesfoodpantry/default.aspx"
 checked = 2026-12-30
 found_by = "script"
@@ -32,7 +26,7 @@ found_by = "script"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free, unlimited Metro Bus rides throughout St. Cloud."
 who = "Students."
 source = "https://www.stcloudstate.edu/campuslife/getting-around-campus.aspx"
 checked = 2026-12-30

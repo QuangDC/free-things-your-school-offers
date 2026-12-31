@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.nsula.edu/student-resources/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.nsula.edu/student-resources/)**: Talk with a counsellor through the school. *For: NSU students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Big Interview](https://www.nsula.edu/student-resources/career-center/)**: Practise job interviews online. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Big Interview](https://www.nsula.edu/student-resources/career-center/)**: Practise job interviews online. Register at nsula.biginterview.com with your NSU email, then log in. *For: NSU students.* Checked 2026-12-30 ✅ 🤖

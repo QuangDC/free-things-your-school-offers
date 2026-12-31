@@ -11,7 +11,7 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.waketech.edu/student-services/tutoring-learning-center)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.waketech.edu/student-services/tutoring-learning-center)**: Tutoring outside class to help with your courses. Closed when classes are canceled for students. Visit a campus Tutoring and Learning Center or book online tutoring. *For: Students enrolled and taking a class that semester.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 

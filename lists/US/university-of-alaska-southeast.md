@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Printing · 1
 
-- **[Free printing](https://uas.alaska.edu/helpdesk/printing.html)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://uas.alaska.edu/helpdesk/printing.html)**: A number of free printed pages or free printing on campus. Limited free pages; black and white, double-sided only; no printing from mobile devices. Connect to the UAS network and print at the Egan Library. *For: UAS students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

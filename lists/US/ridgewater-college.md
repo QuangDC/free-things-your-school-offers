@@ -13,11 +13,11 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://ridgewater.edu/student-services-activities/technology-services/microsoft/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://ridgewater.edu/student-services-activities/technology-services/microsoft/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to five PCs or Macs and five tablets, while you are a current student. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://ridgewater.edu/library/library-services/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://ridgewater.edu/library/library-services/)**: Laptops provided by the school. Ask the library technicians on your campus. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 

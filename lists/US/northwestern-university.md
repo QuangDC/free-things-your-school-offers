@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Printing · 1
 
-- **[Free printing](https://www.northwestern.edu/msa/grow/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.northwestern.edu/msa/grow/)**: A number of free printed pages or free printing on campus. Up to 500 pages per student per quarter. Print at the computer labs in the Black House or Multicultural Center (MSA). *For: Students.* Checked 2026-12-30 ✅ 🤖

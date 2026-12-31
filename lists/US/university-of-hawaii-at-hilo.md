@@ -11,22 +11,22 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
-
-- **[Camera and equipment loans](https://hilo.hawaii.edu/sssp/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
-
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://hilo.hawaii.edu/distancelearning/technology/microsoft365.php)**: Browser-based Microsoft Office apps offered free to students and educators at UH Hilo. Browser version only. *For: UH Hilo students with a UH email address.* Checked 2026-12-31 ✅ 🤖
 
+## Laptops and equipment to borrow · 1
+
+- **[Equipment loans for Student Support Services members](https://hilo.hawaii.edu/sssp/)**: Borrow MiFi units, calculators and digital voice recorders. Only for accepted SSSP participants, who must be eligible. *For: Current participants in the federal TRiO Student Support Services Program.* Checked 2026-12-30 ❔ 🤖
+
 ## Help with classes · 1
 
-- **[Tutoring](https://hilo.hawaii.edu/sssp/tutoring.php)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://hilo.hawaii.edu/sssp/tutoring.php)**: Free walk-in tutoring at the Math Center and Science Center. Science tutoring covers 100-200 level courses; SSSP tutoring is for program members only. Math Center in CH-5 (math); Science and Tech Building 117 (lower-division science). *For: UH Hilo students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://hilo.hawaii.edu/sssp/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://hilo.hawaii.edu/sssp/)**: A number of free printed pages or free printing on campus. Only for SSSP participants, during office hours. Use the student workroom, Student Services Center E-215, during office hours. *For: Current participants in the TRiO Student Support Services Program.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://hilo.hawaii.edu/studentaffairs/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://hilo.hawaii.edu/studentaffairs/counseling/)**: Talk with a counsellor through the school. Walk in, call (808) 932-7465 or email uhhcouns@hawaii.edu; SSC E-203. *For: All UH Hilo students.* Checked 2026-12-30 ✅ 🤖

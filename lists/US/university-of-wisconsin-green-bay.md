@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.uwgb.edu/sustainability/initiatives/transportation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.uwgb.edu/sustainability/initiatives/transportation/)**: Rides on a campus shuttle or local public transport. Get a bus pass at the University Ticketing and Information Center in the University Union. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

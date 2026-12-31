@@ -47,6 +47,7 @@ name = "Welltrack Boost"
 category = "health"
 summary = "Self-help tools for stress, mood and anxiety."
 who = "Students and staff."
+how = "Download the WellTrack Boost app (iOS or Android) and sign in with your BroncoNetID."
 source = "https://wmich.edu/healthcenter/counseling/useful-apps/welltrack"
 checked = 2026-12-30
 found_by = "script"

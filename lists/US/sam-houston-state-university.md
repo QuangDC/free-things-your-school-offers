@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.shsu.edu/offices-departments/student-wellness/timelycare)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.shsu.edu/offices-departments/student-wellness/timelycare)**: Online counselling and health support. Nine scheduled counselling visits a year (Aug 1 to July 31); fees apply beyond that. Visit TimelyCare.com/SHSU or the app and register with your SHSU email. *For: Students.* Checked 2026-12-30 ✅ 🤖

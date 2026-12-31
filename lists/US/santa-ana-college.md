@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.sac.edu/studentservices/digitaldons/laptop)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.sac.edu/studentservices/digitaldons/laptop)**: Laptops provided by the school. Credit students: 2.0 GPA and 9 units (3 in summer); $550 if lost or damaged. Bring your Student ID to Digital Dons and sign the loan agreement. *For: Credit and Continuing Education students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
@@ -25,4 +25,4 @@ Details for each one are under its field below.
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.sac.edu/studentservices/thrivecenter/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.sac.edu/studentservices/thrivecenter/)**: Professional clothes for interviews and career events. Visit the Thrive Center, VL-110. *For: Students.* Checked 2026-12-30 ✅ 🤖

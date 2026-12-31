@@ -17,16 +17,16 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.nwtc.edu/student-experience/help-for-students)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.nwtc.edu/student-experience/help-for-students)**: Weekly groceries from the on-campus Shared Harvest Pantry. Visit the Shared Harvest Pantry on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.nwtc.edu/student-experience/counseling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.nwtc.edu/student-experience/counseling)**: Talk with a counsellor through the school. After-hours BetterMynd: 6 free sessions a semester. Schedule with NWTC counselors (SC231, 920-498-5507) or sign up on BetterMynd with your NWTC login. *For: Current NWTC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.nwtc.edu/student-experience/career-services/career-closet)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.nwtc.edu/student-experience/career-services/career-closet)**: Professional clothes for interviews and career events. Stop in during business hours: Green Bay SC128, Marinette SC101K or Sturgeon Bay SC106A. *For: Enrolled NWTC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.nwtc.edu/student-experience/help-for-students)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Legal help](https://www.nwtc.edu/student-experience/help-for-students)**: Free legal advice from independent lawyers through Law for Learners. Start from the Law for Learners link on NWTC's student help page. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.vcsu.edu/student-life/health-wellness/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.vcsu.edu/student-life/health-wellness/counseling/)**: Talk with a counsellor through the school. Call (701) 845-7427, visit McFarland 327 or email counseling.services@vcsu.edu. *For: Enrolled VCSU students.* Checked 2026-12-30 ✅ 🤖

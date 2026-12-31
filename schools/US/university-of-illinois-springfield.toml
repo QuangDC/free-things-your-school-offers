@@ -6,7 +6,9 @@ website = "https://www.uis.edu/"
 name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
-who = "Students."
+who = "Currently enrolled UIS students."
+how = "Check out at ITS Client Services, BRK 180 (Brookens Library), with your I-Card."
+limits = "Up to 14 days, wait a week before the next loan; first-come; fines or suspensions make you ineligible."
 source = "https://www.uis.edu/its/services-uis/equipment-check-out"
 checked = 2026-12-30
 found_by = "script"
@@ -15,17 +17,10 @@ found_by = "script"
 name = "Camera and equipment loans"
 category = "hardware"
 summary = "Borrow equipment such as cameras, projectors or calculators."
-who = "Students."
+who = "Currently enrolled UIS students."
+how = "Check out at ITS Client Services, BRK 180, with your I-Card."
+limits = "Up to 7 days; academic use; you pay for loss or damage."
 source = "https://www.uis.edu/its/services-uis/equipment-check-out"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Microsoft 365"
-category = "software"
-summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
-who = "Students and staff."
-source = "https://uis.edu/its/services-uis/microsoft-copilot"
 checked = 2026-12-30
 found_by = "script"
 

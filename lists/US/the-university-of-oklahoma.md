@@ -7,4 +7,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://libraries.ou.edu)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://libraries.ou.edu)**: Laptops provided by the school. Check one out at the Circulation Desk. *For: Students.* Checked 2026-12-30 ❔ 🤖

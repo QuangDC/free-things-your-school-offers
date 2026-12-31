@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # New York Institute of Technology
 
-**7 offers** · [School website](https://www.nyit.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/new-york-institute-of-technology.toml)
+**6 offers** · [School website](https://www.nyit.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/new-york-institute-of-technology.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -13,15 +13,11 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.nyit.edu/library/print-borrow-create/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://www.nyit.edu/library/print-borrow-create/)**: Borrow equipment such as cameras, projectors or calculators. Borrow from the New York Tech libraries' lending tech service. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Business, economics and marketing · 1
 
 - **[LinkedIn Learning](https://www.nyit.edu/about/offices/academic-affairs/forms-and-resources/linkedin-learning/)**: Online video courses on business, software and creative skills. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
-
-## Writing, languages, journalism and humanities · 1
-
-- **[Student tickets to the Met museum](https://www.nyit.edu/student-life/support/financial-success-and-wellness/student-freebies-and-discounts/)**: Student tickets to The Metropolitan Museum of Art are free for NYIT students. *For: New York Tech students.* Also for: Museums, films, sport and fun. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -29,12 +25,12 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.nyit.edu/library/print-borrow-create/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.nyit.edu/library/print-borrow-create/)**: Laptops provided by the school. Borrow from the New York Tech libraries' lending tech service. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.nyit.edu/student-life/long-island/commuting/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.nyit.edu/student-life/long-island/commuting/)**: Free shuttle between Hicksville LIRR station and the Long Island campus, plus an on-campus loop. Weekdays in fall and spring only; students get seats first. Show a valid New York Tech ID when boarding. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.nyit.edu/student-life/counseling-and-wellness/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.nyit.edu/student-life/counseling-and-wellness/)**: Talk with a counsellor through the school. Referrals to outside providers may cost money. Email counseling@nyit.edu to book. *For: Students.* Checked 2026-12-30 ✅ 🤖

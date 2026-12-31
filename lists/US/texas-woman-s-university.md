@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Engineering and architecture · 1
 
-- **[Makerspace and 3D printing](https://twu.edu/housing/resources/makerspace/)**: Use of a makerspace or 3D printers. *For: Students.* Also for: Laptops and equipment to borrow, Printing. Checked 2026-12-30 ✅ 🤖
+- **[Makerspace and 3D printing](https://twu.edu/housing/resources/makerspace/)**: Use of a makerspace or 3D printers. Residents only, by appointment; some projects have material costs. Fill in the Makerspace appointment request form. *For: Students living in TWU Housing.* Also for: Laptops and equipment to borrow, Printing. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 2
 
@@ -22,11 +22,11 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://twu.edu/firstgen/first-gen-laptop-loaner-program/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://twu.edu/firstgen/first-gen-laptop-loaner-program/)**: Laptops provided by the school. Semester loans of up to 16 weeks, for academic use only. Complete the online application form. *For: First-generation students, undergraduate or graduate.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://twu.edu/social-work/food-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://twu.edu/social-work/food-pantry/)**: Groceries from the school's food pantry. Call 940-898-2071, then visit OMB 406 on weekdays. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
@@ -34,4 +34,4 @@ Details for each one are under its field below.
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://twu.edu/legal-services/)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Legal help](https://twu.edu/legal-services/)**: Basic legal advice or help. Call 940-898-2968 to make an appointment and fill in the Appointment Information Sheet. *For: Current students.* Checked 2026-12-30 ✅ 🤖

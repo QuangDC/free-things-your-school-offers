@@ -17,20 +17,20 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://it.rutgers.edu/microsoft-office/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://it.rutgers.edu/microsoft-office/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to five computers, tablets and phones while enrolled; no student OneDrive. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://learningcenters.rutgers.edu/student-services/peer-tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://learningcenters.rutgers.edu/student-services/peer-tutoring)**: Tutoring outside class to help with your courses. Rutgers–New Brunswick. Find and book sessions in the Penji app with your NetID, or drop in. *For: Rutgers–New Brunswick students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://studentaffairs.newark.rutgers.edu/health-wellness/pantry-ru-n)**: Groceries from the school's food pantry. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://studentaffairs.newark.rutgers.edu/health-wellness/pantry-ru-n)**: Groceries from the school's food pantry. Once a week; RU–Newark. Order online or visit PRCC room 226. *For: Rutgers–Newark students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://studentaffairs.newark.rutgers.edu/health-wellness/counseling-center)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://studentaffairs.newark.rutgers.edu/health-wellness/counseling-center)**: Talk with a counsellor through the school. Short-term counselling; Newark campus. *For: Rutgers University–Newark students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://rusls.rutgers.edu/)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Legal help](https://rusls.rutgers.edu/)**: Basic legal advice or help. Request an appointment with Student Legal Services, Tillett Hall 247. *For: Eligible Rutgers–New Brunswick students.* Checked 2026-12-30 ✅ 🤖

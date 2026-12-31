@@ -36,6 +36,7 @@ name = "LinkedIn Learning courses"
 category = "learning"
 summary = "Online video courses and certificates on work, software and technical skills from LinkedIn Learning."
 who = "UNCW students"
+how = "Activate with your UNCW credentials; see \"How do I log into LinkedIn Learning?\"."
 limits = "Activation uses UNCW credentials."
 source = "https://uncw.edu/myuncw/academics/deel/online-teaching-strategies/linkedin-learning"
 checked = 2026-12-31

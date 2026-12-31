@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.regis.edu/academics/student-success/learning-commons/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.regis.edu/academics/student-success/learning-commons/)**: Tutoring outside class to help with your courses. Appointments required; 10 free Tutor.com hours a year. Book online with The Learning Commons; use Tutor.com through WorldClass if no slot is available. *For: Students.* Checked 2026-12-30 ✅ 🤖

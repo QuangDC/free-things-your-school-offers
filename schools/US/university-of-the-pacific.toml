@@ -7,6 +7,7 @@ name = "TimelyCare"
 category = "health"
 summary = "Online counselling and health support."
 who = "Students."
+how = "Sign in to TimelyCare with your Pacific credentials."
 source = "https://www.pacific.edu/student-life/health-and-wellness"
 checked = 2026-12-30
 found_by = "script"

@@ -26,15 +26,15 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://louisville.edu/digital-transformation/learn/linkedin-learning/students/students)**: Online video courses on tech, business, software and creative skills, offered through the university's digital learning center. Access is for current members of the university. A LinkedIn profile is optional. *For: Current UofL students, signed in with their UofL email.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
+- **[LinkedIn Learning](https://louisville.edu/digital-transformation/learn/linkedin-learning/students/students)**: Online video courses on tech, business, software and creative skills, offered through the university's digital learning center. Access is for current members of the university. A LinkedIn profile is optional. Sign in to LinkedIn Learning with userId@louisville.edu. *For: Current UofL students, signed in with their UofL email.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
+
+## Laptops and equipment to borrow · 1
+
+- **[Recreation center equipment loans](https://student.louisville.edu/campus-recreation/play/campus-recreation-sport-equipment-availability)**: Borrow balls, rackets, yoga mats, towels, locks and more at the Student Recreation Center. Unreturned items can get your account suspended. Ask the SRC front desk and return items when done. *For: Students.* Also for: Health, counselling and gym. Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
 - **[Free TARC buses](https://student.louisville.edu/student-success-center/savyguide)**: Ride any TARC city bus free, including the 94 Cardinal Shuttle. The free ride requires the Token Transit app. Redeem the UofL pass in the Token Transit app and show or scan it on boarding. *For: UofL students and employees.* Checked 2026-12-30 ✅
-
-## Health, counselling and gym · 1
-
-- **[Campus gym](https://student.louisville.edu/campus-recreation/play/campus-recreation-sport-equipment-availability)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 2
 

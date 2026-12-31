@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.robeson.edu/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.robeson.edu/tutoring/)**: Tutoring outside class to help with your courses. Visit the Tutoring Center in the library (Bldg 4) or use Upswing. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.robeson.edu/timelycare/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.robeson.edu/timelycare/)**: Online counselling and health support. Six scheduled counselling visits per year; TalkNow is 24/7. Go to timelycare.com/robeson or the TimelyCare app and use your school email. *For: Students.* Checked 2026-12-30 ✅ 🤖

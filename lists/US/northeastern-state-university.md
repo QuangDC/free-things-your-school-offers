@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://offices.nsuok.edu/studentsupportservices/default.aspx)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://offices.nsuok.edu/studentsupportservices/default.aspx)**: Tutoring outside class to help with your courses. Use NSU Tutoring Services, or tutor.com online 24/7. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://offices.nsuok.edu/studentsupportservices/default.aspx)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://offices.nsuok.edu/studentsupportservices/default.aspx)**: Talk with a counsellor through the school. Contact HawkReach: Tahlequah 918-444-2042 or Broken Arrow 918-449-6135, hawkreach@nsuok.edu. *For: All enrolled NSU students.* Checked 2026-12-30 ✅ 🤖

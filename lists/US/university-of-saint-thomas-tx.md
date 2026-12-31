@@ -7,12 +7,12 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://stthom.edu/campus-life/success/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://stthom.edu/campus-life/success/)**: Laptops provided by the school. Visit the Celt Success Center, 3900 Montrose Blvd, or email ssc@stthom.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://stthom.edu/campus-life/counseling-and-wellness-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://stthom.edu/campus-life/counseling-and-wellness-services/)**: Talk with a counsellor through the school. About five sessions a semester; students must reside in Texas. Call 713-525-2169, email cws@stthom.edu or visit Crooker 206. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://stthom.edu/campus-life/career-services/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://stthom.edu/campus-life/career-services/)**: Professional clothes for interviews and career events. Ask Career Services in Crooker 208 or email career.services@stthom.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖

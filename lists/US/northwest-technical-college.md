@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.ntcmn.edu/myntc/academic-resources/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.ntcmn.edu/myntc/academic-resources/tutoring/)**: Tutoring outside class to help with your courses. Tutor.com: 15 free hours, plus 10 more on request. Open Tutor.com from D2L, or visit the Student Success Center. *For: NTC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

@@ -7,8 +7,8 @@
 
 ## Printing · 1
 
-- **[Free printing](https://www.wcjc.edu/support/trio-student-support-services.aspx)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.wcjc.edu/support/trio-student-support-services.aspx)**: Free printing and copying for students in the TRiO Student Support Services program. Only 144 students a year; application and selection required; US citizens or permanent residents. Apply to TRiO SSS online or by email. *For: Accepted TRiO SSS participants only (low-income, first-generation or disabled).* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://wcjc.edu/support/health-and-safety/counseling-and-mental-health.aspx)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://wcjc.edu/support/health-and-safety/counseling-and-mental-health.aspx)**: Free short-term counseling and referrals. Short-term only; outside referrals are at your own cost. Email counseling@wcjc.edu or call your campus counselor, e.g. (979) 532-6441. *For: Enrolled WCJC students.* Checked 2026-12-30 ✅ 🤖

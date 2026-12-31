@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.stlawu.edu/offices/world-languages-cultures-and-media/equipment)**: Borrow equipment such as cameras, projectors or calculators. *For: Students and staff.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://www.stlawu.edu/offices/world-languages-cultures-and-media/equipment)**: Borrow a video camera and tripod from the Language Resource Center. Students: 24 hours, only for coursework related to the World Languages department. Check out cameras and tripods at the Language Resource Center. *For: Students and faculty.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Business, economics and marketing · 1
 
@@ -30,4 +30,4 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.stlawu.edu/offices/world-languages-cultures-and-media/equipment)**: Laptops provided by the school. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.stlawu.edu/offices/world-languages-cultures-and-media/equipment)**: Laptops provided by the school. Three laptops, for use within Carnegie Hall only. Borrow one at the Language Resource Center. *For: Students and faculty.* Checked 2026-12-30 ❔ 🤖

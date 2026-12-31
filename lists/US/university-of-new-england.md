@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.une.edu/sasc/services/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.une.edu/sasc/services/tutoring)**: Tutoring outside class to help with your courses. Schedule via Navigate 360 (Biddeford) or TutorTrac (Portland and online), or drop in. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.une.edu/studentlife/security/transportation)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.une.edu/studentlife/security/transportation)**: Rides on a campus shuttle or local public transport. Show or swipe your UNE ID card on campus shuttles and Portland-area buses. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

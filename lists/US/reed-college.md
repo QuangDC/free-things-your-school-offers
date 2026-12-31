@@ -29,11 +29,11 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.reed.edu/services/computers.html)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.reed.edu/services/computers.html)**: Laptops provided by the school. Check out at the Instructional Media Center or the Performing Arts Resource Center. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.reed.edu/academic_support/tutoring.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.reed.edu/academic_support/tutoring.html)**: Tutoring outside class to help with your courses. One free one-to-one hour per course per week, plus one writing hour; drop-in hours unlimited. Book a tutoring appointment online or use drop-in hours. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
@@ -41,4 +41,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.reed.edu/health-and-counseling-services/counseling_services/faq.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.reed.edu/health-and-counseling-services/counseling_services/faq.html)**: Talk with a counsellor through the school. Not available during the long winter and summer breaks. Book an appointment or walk in, Monday to Friday 9am to 5pm. *For: Students.* Checked 2026-12-30 ✅ 🤖

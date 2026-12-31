@@ -7,6 +7,7 @@ name = "Career closet"
 category = "career"
 summary = "Professional clothes for interviews and career events."
 who = "Students."
+limits = "Pop-up events only; the latest listed was August 26, 2026."
 source = "https://www.smu.edu/provost/saes/academic-support/hegi-career-center/career-closet"
 checked = 2026-12-30
 found_by = "script"

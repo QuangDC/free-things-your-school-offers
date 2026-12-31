@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.usao.edu/academics/ssc.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.usao.edu/academics/ssc.html)**: Tutoring outside class to help with your courses. Schedule an appointment with the Student Success Center (405-574-1360, ssc@usao.edu). *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

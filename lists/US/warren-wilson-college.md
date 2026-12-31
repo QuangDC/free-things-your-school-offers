@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.warren-wilson.edu/student-life/health-and-safety/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.warren-wilson.edu/student-life/health-and-safety/counseling/)**: Talk with a counsellor through the school. 12 free counselling sessions a year. Call (828) 771-3799; the center is in the Murden Health Center. *For: All enrolled students.* Checked 2026-12-30 ✅ 🤖

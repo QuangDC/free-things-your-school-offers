@@ -17,11 +17,11 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.nr.edu/here4u/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.nr.edu/here4u/)**: Laptops provided by the school. Fill out the loaner laptop form, or contact here4u@nr.edu, 540-674-3636. *For: Students who qualify.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.nr.edu/asc/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.nr.edu/asc/)**: Tutoring outside class to help with your courses. Walk-ins depend on availability. Submit a tutor request online, or walk in at Martin Hall 226 or the Christiansburg site. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
@@ -29,5 +29,5 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.nr.edu/here4u/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.nr.edu/here4u/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.nr.edu/here4u/)**: Talk with a counsellor through the school. On-campus therapy is low or no cost depending on your health insurance. Contact Liz Green in Godbey 83: nrvcs@nr.edu, 540-944-8420. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.nr.edu/here4u/)**: Online counselling and health support. Register on TimelyCare with your name and school email. *For: All New River Community College students.* Checked 2026-12-30 ✅ 🤖

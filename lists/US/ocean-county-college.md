@@ -17,12 +17,12 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.ocean.edu/student-resources/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.ocean.edu/student-resources/tutoring/)**: Tutoring outside class to help with your courses. Up to 3 appointments per course per week, 1 per course per day. Book in TracCloud (traccloud.go-redrock.com/ocean); in person in INST 218 or online. *For: OCC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.ocean.edu/campus-life/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.ocean.edu/campus-life/)**: Groceries from the school's food pantry. Visit the Russell Building (\#7), Room 125. *For: OCC students in need.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.ocean.edu/student-resources/counseling-center/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.ocean.edu/student-resources/counseling-center/)**: Talk with a counsellor through the school. Short-term counseling. Walk in to Library Building \#3, Room 010, call 732-255-0386 or email counselingservices@ocean.edu. *For: Currently enrolled OCC and Kean-Ocean students.* Checked 2026-12-30 ✅ 🤖

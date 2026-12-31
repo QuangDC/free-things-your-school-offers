@@ -11,9 +11,9 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://www.sfasu.edu/aarc/student-resources)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Calculator, laptop and tablet loans](https://www.sfasu.edu/aarc/student-resources)**: Borrow calculators, laptops and drawing tablets at the AARC. Items stay in the AARC; calculators may be borrowed for an exam. Leave your driver licence at the AARC welcome desk while borrowing. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 

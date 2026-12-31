@@ -17,11 +17,11 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[The Economist](https://library.unh.edu/find/newspapers-microforms)**: Digital access to The Economist. *For: Students and staff.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ❔ 🤖
+- **[The Economist](https://library.unh.edu/find/newspapers-microforms)**: Digital access to The Economist. Create an account with your UNH email through the library's page. *For: Students and staff.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ❔ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://library.unh.edu/find/newspapers-microforms)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[New York Times](https://library.unh.edu/find/newspapers-microforms)**: Digital access to the New York Times. Visit bit.ly/NYTOnlineAccess and create an account under University of New Hampshire. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 

@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.nwfsc.edu/free-tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.nwfsc.edu/free-tutoring/)**: Tutoring outside class to help with your courses. Schedule through the ConexED / Zoghby Learning Commons card in RaiderNet, or call (850) 729-5389. *For: Currently enrolled NWFSC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.nwfsc.edu/pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.nwfsc.edu/pantry/)**: Groceries from the school's food pantry. Orders take up to 48 hours; items depend on donations. Submit the online request in RaiderNet; collect in building 410, Niceville, with your Student ID. *For: Currently enrolled students.* Checked 2026-12-30 ✅ 🤖

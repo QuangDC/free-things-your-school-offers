@@ -7,13 +7,13 @@
 
 ## Software and subscriptions · 2
 
-[Adobe Creative Cloud](https://www.umassd.edu/cits/software/), [LinkedIn Learning](https://www.umassd.edu/cits/training/)
+[Adobe Creative Cloud in computer labs](https://www.umassd.edu/cits/software/), [LinkedIn Learning](https://www.umassd.edu/cits/training/)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Adobe Creative Cloud](https://www.umassd.edu/cits/software/)**: Adobe apps for design, photo and video. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[Adobe Creative Cloud in computer labs](https://www.umassd.edu/cits/software/)**: Adobe Creative Cloud apps on public computer lab machines. Not for installation on personal computers; faculty and staff licensing differs. Use the computers in the public labs. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Business, economics and marketing · 1
 

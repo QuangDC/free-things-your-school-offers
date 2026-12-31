@@ -7,4 +7,4 @@
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://studentlife.tamu.edu/program-areas/)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Legal help](https://studentlife.tamu.edu/program-areas/)**: Basic legal advice or help. Make an appointment with Student Legal Services. *For: Students.* Checked 2026-12-30 ✅ 🤖

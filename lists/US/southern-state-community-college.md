@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.sscc.edu/academics/student-technology-resources.shtml)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.sscc.edu/academics/student-technology-resources.shtml)**: Microsoft Office apps such as Word, Excel and PowerPoint. Full version on up to 5 devices. Follow the college's "Install free Microsoft Office 365 Software" instructions. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.sscc.edu/library/kajeet-hotspot.shtml)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.sscc.edu/library/kajeet-hotspot.shtml)**: Laptops provided by the school. Limited number; up to one semester. Fee up to $500 if a laptop is lost, damaged or not returned. Fill out the Hotspot/Laptop Reservation Form, then check out at the Library with a signed consent form. *For: Registered students without a laptop or home internet.* Checked 2026-12-30 ✅ 🤖

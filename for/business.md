@@ -3,13 +3,13 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-269 offers · 244 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+266 offers · 241 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [JMP Student Edition](https://www.jmp.com/en/academic/jmp-student-edition): Menu-driven statistics and data visualization software for Windows and macOS.
 
-## United States · 178 schools
+## United States · 175 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖, [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Angelo State University**: [Coursera](https://www.angelo.edu/academics/coursera.php) 🤖
@@ -95,7 +95,6 @@
 - **New York University**: [New York Times, WSJ and PressReader](https://library.nyu.edu/popular/)
 - **North Carolina Agricultural and Technical State University**: [LinkedIn Learning](https://hub.ncat.edu/administration/its/ittd/facilities-lab-reservation.php) 🤖
 - **Northern Essex Community College**: [LinkedIn Learning](https://necc.edu/workforce/career-services/linkedin-learning/) 🤖
-- **Northwestern College of Iowa**: [NYT and WSJ digital access via library](https://library.nwciowa.edu/news/458/nyt--wsj-subscriptions) 🤖
 - **Northwestern Michigan College**: [Wall Street Journal](https://www.nmc.edu/library/index.html) 🤖
 - **Nova Southeastern University**: [LinkedIn Learning](https://libguides.nova.edu/LinkedIn) 🤖
 - **Occidental College**: [Canva Pro](https://www.oxy.edu/offices-services/its/services/software/canva-pro-students) 🤖
@@ -117,6 +116,7 @@
 - **Saint Cloud State University**: [JMP Pro](https://www.stcloudstate.edu/its/services/software/default.aspx) 🤖
 - **Saint Louis University**: [Wall Street Journal](https://www.slu.edu/business/current-students/wall-street-journal.php) 🤖
 - **School of the Art Institute of Chicago**: [LinkedIn Learning](https://www.saic.edu/crit/resources/linkedin-learning-online-training) 🤖
+- **Seattle University**: [Economics Tutoring Lab](https://www.seattleu.edu/business/departments/economics/tutoring/) 🤖
 - **Simmons University**: [LinkedIn Learning](https://internal.simmons.edu/students/technology/service-catalogue) 🤖
 - **Skidmore College**: [Canva Pro for students](https://libanswers.skidmore.edu/faq/409543) 🤖
 - **Skyline College**: [Wall Street Journal](https://guides.skylinecollege.edu/WSJ) 🤖
@@ -133,7 +133,7 @@
 - **Syracuse University**: [LinkedIn Learning](https://ot.atlassian.syr.edu/wiki/spaces/ITHELP/pages/159941448/LinkedIn+Learning+at+Syracuse+University)
 - **Texas A&M University-Corpus Christi**: [Coursera](https://www.tamucc.edu/student-success-initiatives/coursera-career-academy.php) 🤖
 - **Texas Southern University**: [LinkedIn Learning](https://cpc.tsu.edu/resources/linkedin-learning/) 🤖
-- **Texas State University**: [Canva](https://brand.txst.edu/resources/templates/canva.html) 🤖, [LinkedIn Learning online courses](https://services.txst.edu/TDClient/39/ITAC/Requests/ServiceDet?ID=138) 🤖
+- **Texas State University**: [Canva Pro](https://brand.txst.edu/resources/templates/canva.html) 🤖, [LinkedIn Learning online courses](https://services.txst.edu/TDClient/39/ITAC/Requests/ServiceDet?ID=138) 🤖
 - **The University of Iowa**: [LinkedIn Learning](https://its.uiowa.edu/news/2024/07/boost-skills-linkedin-learning-free) 🤖
 - **The University of North Carolina at Greensboro**: [LinkedIn Learning](https://learningtech.uncg.edu/resources/instructional-resources/) 🤖
 - **the University of South Florida**: [LinkedIn Learning](https://www.usf.edu/student-affairs/student-government/tampa-sg/tampa-services-involvement/academic-toolbox.aspx) 🤖
@@ -145,7 +145,6 @@
 - **University of Arkansas**: [LinkedIn Learning, New York Times and Wall Street Journal](https://librariesblog.uark.edu/free-resources-at-the-university-of-arkansas-i-wish-i-knew-about-as-a-freshman/)
 - **University of California, Berkeley**: [New York Times and Wall Street Journal access](https://studentaffairs.berkeley.edu/navigate-berkeley/subscriptions-software-and-technology/) 🤖
 - **University of California, Irvine**: [Wall Street Journal](https://www.lib.uci.edu/get-help/getting-started-at-the-libraries) 🤖
-- **University of California, Los Angeles**: [LinkedIn Learning via UCLA Anderson](https://www.anderson.ucla.edu/news-and-events/free-access-linkedin-learning) 🤖
 - **University of California, Riverside**: [LinkedIn Learning](https://careers.ucr.edu/linkedin-learning) 🤖
 - **University of California, Santa Barbara**: [JMP](https://www.software.ucsb.edu/software-catalog/jmp) 🤖
 - **University of Cincinnati**: [LinkedIn Learning](https://www.online.uc.edu/student-experience/career-professional-development.html), [Coursera for Campus](https://www.online.uc.edu/student-experience/career-professional-development.html)
@@ -155,7 +154,6 @@
 - **University of Florida**: [LinkedIn Learning](https://it.ufl.edu/training/linkedin/) 🤖
 - **University of Kentucky**: [New York Times and Wall Street Journal digital access](https://libraries.uky.edu/find-borrow/find-library-materials/find-materials-type/newspapers-microforms/digital-newspaper)
 - **University of Louisville**: [LinkedIn Learning](https://louisville.edu/digital-transformation/learn/linkedin-learning/students/students) 🤖
-- **University of Lynchburg**: [LinkedIn Learning](https://www.lynchburg.edu/linkedin-learning-available-at-no-cost-to-lynchburg-students-faculty-and-staff/) 🤖
 - **University of Massachusetts at Dartmouth**: [LinkedIn Learning](https://www.umassd.edu/cits/training/) 🤖
 - **University of Massachusetts Lowell**: [Microsoft Office, Zoom Premium and LinkedIn Learning](https://www.uml.edu/admissions/whats-included.aspx)
 - **University of Michigan**: [Wall Street Journal and New York Times](https://www.csg.umich.edu/subscriptions)
@@ -181,7 +179,6 @@
 - **University of Wisconsin-Stevens Point**: [LinkedIn Learning](https://www.uwsp.edu/tutoring-learning-center/student-resources/) 🤖
 - **University of Wisconsin-Whitewater**: [LinkedIn Learning](https://www.uww.edu/career/student-alumni-resources/linkedin-learning) 🤖
 - **Virginia Commonwealth University**: [Personal accounts for four major newspapers](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder)
-- **Wake Forest University**: [LinkedIn Learning](https://canvas.wfu.edu/category/announcements/page/2/) 🤖
 - **West Chester University of Pennsylvania**: [LinkedIn Learning account](https://www.wcupa.edu/hr/online-orientation/module-9.aspx) 🤖
 - **Western Governors University**: [LinkedIn Learning access](https://www.wgu.edu/student-experience/student-resources.html) 🤖
 - **Widener University**: [LinkedIn Learning](https://mysuccess.widener.edu/s/career-success/career-growth-transitions) 🤖

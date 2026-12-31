@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://jewell.edu/technology-resources/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://jewell.edu/technology-resources/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Activate your Jewell account at www.office.com. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://jewell.edu/student-wellness/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://jewell.edu/student-wellness/)**: Free, confidential counseling on campus and by telehealth. Visit Counseling Services in Curry Hall, or drop in during Let's Talk hours. *For: Students.* Checked 2026-12-30 ✅ 🤖

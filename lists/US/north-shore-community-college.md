@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.northshore.edu/support/tutoring/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.northshore.edu/support/tutoring/index.html)**: Tutoring outside class to help with your courses. Usually by appointment; walk-ins only if a tutor is free. Book in Navigate, or email tutoring@northshore.edu; Danvers room DB-244 and Lynn LE-232. *For: NSCC students enrolled in at least one class.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.northshore.edu/support/wellness/food-insecurities.html)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.northshore.edu/support/wellness/food-insecurities.html)**: Groceries from the school's food pantry. Closed over winter break. Visit the Campus Cupboard on campus. *For: All enrolled North Shore students.* Checked 2026-12-30 ✅ 🤖

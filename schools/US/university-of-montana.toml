@@ -7,6 +7,8 @@ name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."
 who = "Students."
+how = "Walk in at University Center first floor and fill out a short intake form."
+limits = "Limits apply mainly to high-demand items such as meat and dairy."
 source = "https://www.umt.edu/asum/agencies/food-pantry/default.php"
 checked = 2026-12-30
 found_by = "script"
@@ -15,17 +17,9 @@ found_by = "script"
 name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
-who = "Students and staff."
+who = "UM undergraduate students."
+limits = "Covers selected high-DFW and gateway courses."
 source = "https://www.umt.edu/study-jam/tutors/tutors.php"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Counselling"
-category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
-source = "https://www.umt.edu/student-life/"
 checked = 2026-12-30
 found_by = "script"
 

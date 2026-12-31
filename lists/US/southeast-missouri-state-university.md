@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Science, maths and data · 1
 
-- **[SPSS Statistics](https://it.semo.edu/TDClient/93/IT/KB/Category/255/Software-Installation-Troubleshooting)**: Statistics software for surveys, experiments and reports. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[SPSS Statistics](https://it.semo.edu/TDClient/93/IT/KB/Category/255/Software-Installation-Troubleshooting)**: Statistics software for surveys, experiments and reports. Windows PCs and Macs only, not Chromebooks. *For: Active students and faculty.* Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -29,4 +29,4 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://semo.edu/student-support/health-wellness/pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://semo.edu/student-support/health-wellness/pantry/)**: Groceries from the school's food pantry. Guests can use the pantry once a month. Bring your SEMO ID to the Redhawk Food Pantry. *For: Currently enrolled students and employees.* Checked 2026-12-30 ✅ 🤖

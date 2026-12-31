@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.spcollege.edu/current-students/learning-resources/microsoft-free-for-students)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.spcollege.edu/current-students/learning-resources/microsoft-free-for-students)**: Microsoft Office apps such as Word, Excel and PowerPoint. If you stop attending before graduating, you must remove the downloaded software. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://studentsupport.spcollege.edu/hc/en-us)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://studentsupport.spcollege.edu/hc/en-us)**: Free rides on Pinellas Suncoast Transit Authority (PSTA) buses. Show your SPC photo ID on PSTA buses. *For: Students.* Checked 2026-12-30 ✅ 🤖

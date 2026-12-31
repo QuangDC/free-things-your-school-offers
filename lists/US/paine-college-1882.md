@@ -7,8 +7,8 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://paine.edu/academics/offices/library/library-services/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://paine.edu/academics/offices/library/library-services/)**: Laptops provided by the school. Laptops are for use inside the library building only. Ask at the Learning Resources Center Desk, second floor of the library. *For: Paine College students with a valid ID.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://paine.edu/student-success/student-support/counseling-and-wellness/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://paine.edu/student-success/student-support/counseling-and-wellness/)**: Talk with a counsellor through the school. Walk in to Suite 215, Peters Campus Center, or call 706-821-8388. *For: Paine College students.* Checked 2026-12-30 ✅ 🤖

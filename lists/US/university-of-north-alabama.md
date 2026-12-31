@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.una.edu/student-success/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.una.edu/student-success/)**: Tutoring outside class to help with your courses. Open Tutor.com from any Canvas course, or use the Math Learning Center (256-765-4213). *For: Students.* Checked 2026-12-30 ✅ 🤖

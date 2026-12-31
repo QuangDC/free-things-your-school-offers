@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.stonehill.edu/academics/centers-institutes/nav/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.stonehill.edu/academics/centers-institutes/nav/tutoring/)**: Tutoring outside class to help with your courses. Visit Tutoring Services, MacPhaidin Library room 314, or email tutoring-services@stonehill.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖

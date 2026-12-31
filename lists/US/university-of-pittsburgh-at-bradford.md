@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://library.pitt.edu/media-services)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and audio equipment loans (Pittsburgh)](https://library.pitt.edu/media-services)**: Borrow cameras, audio recorders, lighting kits and tripods from Hillman Library. Located in Pittsburgh, not on the Bradford campus. Borrow with a valid Pitt ID from Media Services, Hillman Library G41. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Science, maths and data · 1
 
@@ -25,13 +25,13 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 3
 
-- **[Microsoft 365](https://www.upb.pitt.edu/techfaq)**: Microsoft Office apps that Pitt students can use at no cost through their Pitt account. *For: Pitt-Bradford students with a Pitt account.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.upb.pitt.edu/techfaq)**: Microsoft Office apps that Pitt students can use at no cost through their Pitt account. Log into my.pitt.edu and select Software Downloads. *For: Pitt-Bradford students with a Pitt account.* Checked 2026-12-31 ✅ 🤖
 - **[Microsoft Windows](https://services.pitt.edu/TDClient/33/Portal/KB/Article/387/Options-for-Purchasing-Software-and-Free-Software-Downloads)**: Windows downloadable at no cost from the Software Download Service. Download from the Software Download Service via my.pitt.edu. *For: Pitt students.* Checked 2026-12-31 ✅ 🤖
 - **[OneDrive cloud storage](https://www.upb.pitt.edu/techfaq)**: Free Microsoft OneDrive cloud storage for students, reached through their Pitt account. Access it through your Pitt account in My Pitt. *For: All students with a Pitt account.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.upb.pitt.edu/maps-directions/transportation-services)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.upb.pitt.edu/maps-directions/transportation-services)**: Rides on a campus shuttle or local public transport. Fall and spring terms only. Use your Pitt-Bradford ID on ATA buses. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

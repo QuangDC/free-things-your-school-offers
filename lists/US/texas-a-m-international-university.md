@@ -11,4 +11,4 @@
 
 ## Printing · 1
 
-- **[Free printing](https://www.tamiu.edu/oit/wireless-printing.shtml)**: A number of free printed pages or free printing on campus. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.tamiu.edu/oit/wireless-printing.shtml)**: A number of free printed pages or free printing on campus. 500 free pages per semester for students (250 for staff), then $0.05 per page. Upload files at uprint.tamiu.edu and release them with your TAMIU ID. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

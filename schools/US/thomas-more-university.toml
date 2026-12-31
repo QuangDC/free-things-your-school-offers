@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Schedule online, or walk in for select subjects at the Benedictine Library."
 source = "https://www.thomasmore.edu/academics/student-success/thomas-more-success-center/icg-peer-tutoring/"
 checked = 2026-12-30
 found_by = "script"

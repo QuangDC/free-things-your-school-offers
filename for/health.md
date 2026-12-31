@@ -3,9 +3,9 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-1940 offers · 1563 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1929 offers · 1557 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 861 schools
+## United States · 855 schools
 
 - **A.T. Still University**: [Counselling](https://www.atsu.edu/student-affairs/student-services) 🤖, [TimelyCare](https://www.atsu.edu/student-affairs/student-services) 🤖, [Gym membership (Ross Farnsworth YMCA)](https://www.atsu.edu/student-affairs/student-services) 🤖
 - **Adams State University**: [Counselling](https://www.adams.edu/students/counseling-center/emergencies/) 🤖
@@ -487,7 +487,6 @@
 - **Napa Valley College**: [On-campus therapy (MENTIS)](https://www.napavalley.edu/student-services-and-resources/basic-needs-center/health-and-wellness.html) 🤖
 - **Naropa University**: [TimelyCare](https://www.naropa.edu/life-at-naropa/student-support/telehealth-counseling/) 🤖
 - **National Park College**: [Counselling](https://np.edu/student-life-services/health-wellness/) 🤖
-- **National University**: [Counselling](https://www.nu.edu/our-university/the-university/partnerships/via-metropolitan-transit/) 🤖
 - **Navajo Technical University**: [Counselling](https://counseling-services.navajotech.edu) 🤖
 - **Nazareth University**: [Help to quit smoking or vaping](https://www2.naz.edu/wellness-naz/tobacco-and-vape-free-campus/) 🤖
 - **Neumann University**: [Counselling](https://www.neumann.edu/life/counseling) 🤖
@@ -572,15 +571,15 @@
 - **Randolph-Macon College**: [Counselling](https://www.rmc.edu/campus-life/health-wellness/) 🤖
 - **Rappahannock Community College**: [TimelyCare](https://www.rappahannock.edu/services-and-support/support-programs/mental-health.html) 🤖
 - **Raritan Valley Community College**: [Counselling](https://www.raritanval.edu/student-experience/support/counseling/) 🤖
-- **Red Rocks Community College**: [Campus gym](https://www.rrcc.edu/student-recreation-center/sport-programs) 🤖
-- **Redlands Community College**: [Counselling](https://www.redlandscc.edu/campus-life/support/index.php) 🤖, [Fitness Center access](http://www.redlandscc.edu/fitness-center) 🤖
+- **Red Rocks Community College**: [Free intramurals and drop-in sports](https://www.rrcc.edu/student-recreation-center/sport-programs) 🤖
+- **Redlands Community College**: [Fitness Center access](http://www.redlandscc.edu/fitness-center) 🤖
 - **Reed College**: [Counselling](https://www.reed.edu/health-and-counseling-services/counseling_services/faq.html) 🤖
 - **Regent University**: [Counselling](https://www.regent.edu/resources/student-resources/mental-health/) 🤖
 - **Rend Lake College**: [TimelyCare virtual health care](https://rlc.edu/rl-cares) 🤖, [BetterMynd self-help and workshops](https://rlc.edu/rl-cares) 🤖
 - **Rhode Island College**: [Counselling](https://www.ric.edu/student-life/health-wellness) 🤖
 - **Richard Bland College of the College of William and Mary**: [Counselling](https://www.rbc.edu/academics/counseling-services/) 🤖
 - **Richard Stockton College of New Jersey**: [Counselling](https://www.stockton.edu/counseling/index.html) 🤖
-- **Richland Community College**: [Counselling](https://www.richland.edu/richland-community-college-partners-with-crossing-healthcare-to-provide-mental-health-counseling/) 🤖, [Campus gym](https://www.richland.edu/student-resources/) 🤖, [TimelyCare](https://www.richland.edu/student-resources/mental-health-services/) 🤖
+- **Richland Community College**: [Campus gym](https://www.richland.edu/student-resources/) 🤖, [TimelyCare](https://www.richland.edu/student-resources/mental-health-services/) 🤖
 - **Ridgewater College**: [Mental health counselling](https://ridgewater.edu/student-services-activities/student-health-counseling/personal-counseling/) 🤖
 - **Riverland Community College**: [Counselling](https://www.riverland.edu/student-services/mental-health/index.html) 🤖, [Togetherall](https://www.riverland.edu/student-services/mental-health/index.html) 🤖
 - **Rivier University**: [Counselling](https://www.rivier.edu/student-life/health-and-well-being/counseling-wellness/) 🤖
@@ -616,7 +615,7 @@
 - **Sandhills Community College**: [Counselling](https://www.sandhills.edu/student-services/counseling/index.html) 🤖
 - **Savannah State University**: [Counselling](https://savannahstate.edu/student-affairs/counseling/) 🤖
 - **School of the Art Institute of Chicago**: [Counselling](https://www.saic.edu/wellness/counseling-services) 🤖
-- **Seattle University**: [Counselling](https://www.seattleu.edu/education/counseling/) 🤖, [TimelyCare](https://www.seattleu.edu/life-at-seattle-u/health-wellness/timelycare/) 🤖
+- **Seattle University**: [TimelyCare](https://www.seattleu.edu/life-at-seattle-u/health-wellness/timelycare/) 🤖
 - **Seton Hall University**: [Counselling](https://www.shu.edu/graduate-affairs/student-resources.html) 🤖
 - **Sewanee: The University of the South**: [ScreenU (substance use screening)](https://new.sewanee.edu/campus-life/flourishing/wellness-commons/) 🤖
 - **Seward County Community College and Area Technical School**: [Campus gym](https://sccc.edu/fitness/) 🤖
@@ -632,7 +631,6 @@
 - **Skidmore College**: [Counselling](https://www.skidmore.edu/student-life/health-wellness.php) 🤖, [TimelyCare](https://www.skidmore.edu/counseling/timelycare/index.php) 🤖
 - **Slippery Rock University of Pennsylvania**: [Counselling](https://www.sru.edu/life-at-sru/health-and-wellness/counseling-center) 🤖
 - **Soka University of America**: [On-campus health clinic](https://www.soka.edu/student-life/living-sua) 🤖, [Counselling](https://www.soka.edu/student-life/living-sua) 🤖
-- **Somerset Community College**: [Counselling](https://somerset.kctcs.edu/current-students/counseling/bit.aspx) 🤖
 - **Sonoran University of Health Sciences**: [Online medical services](https://www.sonoran.edu/student-life/student-resources/student-wellness/) 🤖, [Campus gym and yoga studio](https://www.sonoran.edu/student-life/student-resources/student-wellness/) 🤖
 - **South Carolina State University**: [TimelyCare](https://www.scsu.edu/counseling_center/index.php) 🤖
 - **South Central College**: [Social worker services](https://southcentral.edu/Student-Life/student-support-services.html) 🤖
@@ -681,7 +679,7 @@
 - **SUNY Maritime College**: [Counselling](https://www.sunymaritime.edu/student-life) 🤖
 - **SUNY Westchester Community College**: [Counselling](https://www.sunywcc.edu/about/offices-resources/student-affairs/student-life/department-of-mental-health-counseling-services/) 🤖, [Togetherall](https://www.sunywcc.edu/about/offices-resources/student-affairs/student-life/department-of-mental-health-counseling-services/) 🤖
 - **Surry Community College**: [Counselling](https://surry.edu/student-experience/support-services) 🤖
-- **Sussex County Community College**: [Campus gym](https://www.sussex.edu/community/fitness-court/) 🤖, [Counselling](https://www.sussex.edu/student-support/student-success-center/) 🤖
+- **Sussex County Community College**: [Outdoor Fitness Court](https://www.sussex.edu/community/fitness-court/) 🤖, [Counselling](https://www.sussex.edu/student-support/student-success-center/) 🤖
 - **Swarthmore College**: [TimelyCare](https://www.swarthmore.edu/counseling-and-psychological-services/timelycare-virtual-mental-health-care) 🤖
 - **Syracuse University**: [Headspace](https://experience.syracuse.edu/bewell/mental-health/headspace/) 🤖, [Wellness Portal app](https://experience.syracuse.edu/new-students/be-involved/digital-resources/) 🤖
 - **Talladega College**: [Counselling](https://www.talladega.edu/counseling-wellness-services/) 🤖
@@ -736,7 +734,6 @@
 - **University of Chicago**: [TimelyCare](https://wellness.uchicago.edu/mental-health/timelycare/) 🤖, [Let's Talk drop-in consultations](https://wellness.uchicago.edu/mental-health/) 🤖, [Student Wellness mental health services](https://wellness.uchicago.edu/mental-health/) 🤖, [BASICS alcohol education](https://wellness.uchicago.edu/mental-health/) 🤖, [Nurse Advice Line (24/7)](https://wellness.uchicago.edu/mental-health/) 🤖
 - **University of Colorado Anschutz Medical Campus**: [Counselling](https://www.cuanschutz.edu/student/support/student-food-pantry) 🤖
 - **University of Colorado Boulder**: [Counselling](https://www.colorado.edu/counseling) 🤖
-- **University of Colorado Colorado Springs**: [Counselling](https://recwellness.uccs.edu/nutrition-services) 🤖
 - **University of Colorado Denver**: [Counselling](https://www.cudenver.edu/student-experience/an-urban-campus/health-well-being) 🤖, [TELUS Health Student Support](https://www.cudenver.edu/counseling-center/resources/telus-health-student-support) 🤖, [Virtual fitness sessions (LIFT)](https://www.cudenver.edu/counseling-center/resources/telus-health-student-support) 🤖, [Nod](https://www.cudenver.edu/counseling-center/resources) 🤖
 - **University of Delaware**: [TimelyCare](https://www.udel.edu/students/health-wellbeing/mental-health/timelycare/) 🤖
 - **University of Detroit Mercy**: [Counselling](https://www.udmercy.edu/current-students/index.php) 🤖
@@ -749,8 +746,7 @@
 - **University of Idaho**: [Counselling](https://www.uidaho.edu/student-resources/health-wellness/counseling-mental-health-center) 🤖
 - **University of Indianapolis**: [Counselling](https://uindy.edu/campus-life/) 🤖, [TimelyCare](https://uindy.edu/studentcounseling/timelycare) 🤖
 - **University of Louisiana at Lafeyette**: [Counselling](https://louisiana.edu/current-students) 🤖
-- **University of Louisville**: [Campus gym](https://student.louisville.edu/campus-recreation/play/campus-recreation-sport-equipment-availability) 🤖
-- **University of Lynchburg**: [TimelyCare](https://www.lynchburg.edu/university-of-lynchburg-partners-with-timelycare-to-provide-additional-health-and-well-being-services/) 🤖
+- **University of Louisville**: [Recreation center equipment loans](https://student.louisville.edu/campus-recreation/play/campus-recreation-sport-equipment-availability) 🤖
 - **University of Maine at Augusta**: [Counselling](https://www.uma.edu/academics/student-services/counseling-services/) 🤖
 - **University of Mary Hardin–Baylor**: [Counselling](https://www.umhb.edu/resources/counseling/home) 🤖
 - **University of Massachusetts Boston**: [Campus gym](https://www.umb.edu/campus-life/health-wellness/) 🤖
@@ -758,7 +754,6 @@
 - **University of Mississippi Medical Center**: [Campus gym](https://umc.edu/studentunion/Student-Recreation.html) 🤖
 - **University of Missouri**: [Counselling](https://wellbeing.missouri.edu/mental-health-appointments/) 🤖, [TimelyCare](https://wellbeing.missouri.edu/timelycare/) 🤖
 - **University of Missouri-Kansas City**: [Counselling](https://www.umkc.edu/wellness/services/counseling/types-of-therapy.php) 🤖
-- **University of Montana**: [Counselling](https://www.umt.edu/student-life/) 🤖
 - **University of Mount Saint Vincent**: [Counselling](https://mountsaintvincent.edu/campus-life/campus-services/counseling-center/) 🤖
 - **University of Nebraska at Omaha**: [Counselling](https://www.unomaha.edu/counseling-and-psychological-services/index.php) 🤖
 - **University of Nebraska-Lincoln**: [Counselling](https://ncta.unl.edu/counseling-and-mental-health/) 🤖
@@ -784,14 +779,14 @@
 - **University of South Carolina Aiken**: [Counselling](https://www.usca.edu/departments/counseling-center/) 🤖
 - **University of South Carolina Upstate**: [Peer Wellness Coaching (Spartans Helping Spartans)](https://uscupstate.edu/student-experience/student-services-resources/counseling-services/peer-wellness-coaching/) 🤖, [Let's Talk consultation](https://uscupstate.edu/student-experience/student-services-resources/counseling-services/lets-talk/) 🤖, [Counseling Services (individual, couples, group)](https://uscupstate.edu/student-experience/student-services-resources/counseling-services/) 🤖, [Welltrack Boost](https://uscupstate.edu/student-experience/student-services-resources/counseling-services/peer-wellness-coaching/) 🤖
 - **University of South Dakota**: [Counselling](https://www.usd.edu/About/Departments-Offices-and-Resources/Student-Counseling-Center) 🤖
-- **University of Southern Indiana**: [Counselling](https://www.usi.edu/rfw/wellness) 🤖, [TimelyCare](https://www.usi.edu/counseling-and-psychological-services/what-is-timelycare) 🤖
+- **University of Southern Indiana**: [TimelyCare](https://www.usi.edu/counseling-and-psychological-services/what-is-timelycare) 🤖
 - **University of St. Francis**: [Counselling](https://stfrancis.edu/student-life/counseling-wellness-center/) 🤖
 - **University of Tennessee at Chattanooga**: [Counselling](https://www.utc.edu/enrollment-management-and-student-affairs/counseling-center/faq) 🤖
-- **University of Tennessee, Knoxville**: [Counselling](https://volsonline.utk.edu/student-experience-student-resources/) 🤖
+- **University of Tennessee, Knoxville**: [Telus Health counselling for online students](https://volsonline.utk.edu/student-experience-student-resources/) 🤖
 - **University of Texas at Rio Grande Valley**: [Counselling](https://www.utrgv.edu/student-life/wellness-and-support/index.htm) 🤖, [Campus gym](https://www.utrgv.edu/student-life/wellness-and-support/index.htm) 🤖, [TimelyCare](https://www.utrgv.edu/counseling/services/timelycare/index.htm) 🤖
 - **University of Texas Southwestern Medical Center**: [Counselling](https://www.utsouthwestern.edu/education/students/wellness/faq.html) 🤖, [TimelyCare](https://www.utsouthwestern.edu/education/students/wellness/timelycare.html) 🤖
 - **University of the Cumberlands**: [Counselling](https://www.ucumberlands.edu/student-life/student-services/health-wellness/counseling-services) 🤖, [TimelyCare](https://www.ucumberlands.edu/student-life/student-services/health-wellness/counseling-services) 🤖
-- **University of the District of Columbia**: [Counselling](https://www.udc.edu/students/counseling-wellness/) 🤖, [Welltrack Boost](https://www.udc.edu/students/counseling-wellness/services) 🤖
+- **University of the District of Columbia**: [Counselling](https://www.udc.edu/students/counseling-wellness/) 🤖, [WellTrack self-help app](https://www.udc.edu/students/counseling-wellness/services) 🤖
 - **University of the Pacific**: [TimelyCare](https://www.pacific.edu/student-life/health-and-wellness) 🤖
 - **University of the Southwest**: [HealthiestYou](https://www.usw.edu/student-life/counseling-services) 🤖
 - **University of Virginia, Charlottesville**: [TimelyCare](https://students.virginia.edu/resources?topic=13) 🤖
@@ -831,14 +826,13 @@
 - **Wesleyan College**: [Counselling](https://www.wesleyancollege.edu/studentlife/campusservices/health-services.cfm) 🤖, [Health services](https://www.wesleyancollege.edu/studentlife/Campus-Life-Home-Page.cfm) 🤖
 - **Wesleyan University**: [Counselling (CAPS)](https://www.wesleyan.edu/caps/about/counseling.html) 🤖
 - **West Texas A&M University**: [Counselling](https://www.wtamu.edu/student-support/medical-services/index.html) 🤖
-- **West Virginia University at Parkersburg**: [Counselling](https://westliberty.edu/campus-life/student-services/counseling-services/) 🤖
 - **West Virginia Wesleyan College**: [Counselling](https://www.wvwc.edu/counseling/) 🤖
 - **Western Connecticut State University**: [Counselling](https://www.wcsu.edu/counseling/) 🤖, [TalkCampus](https://www.wcsu.edu/counseling/) 🤖
 - **Western Illinois University**: [Counselling](https://www.wiu.edu/student_success/mentalhealth.php) 🤖
 - **Western Michigan University**: [Welltrack Boost](https://wmich.edu/healthcenter/counseling/useful-apps/welltrack) 🤖
 - **Western Oklahoma State College**: [Counselling](https://www.wosc.edu/index.php?page=counseling) 🤖, [TimelyCare](https://www.wosc.edu/index.php?page=counseling) 🤖
 - **Western Piedmont Community College**: [TimelyCare](https://www.wpcc.edu/personal-counseling/) 🤖
-- **Western University of Health Sciences**: [Counselling](https://www.westernu.edu/students/services/counseling) 🤖, [Campus gym](https://www.westernu.edu/students/fitness/) 🤖
+- **Western University of Health Sciences**: [Counselling](https://www.westernu.edu/students/services/counseling) 🤖
 - **Westminster University**: [TimelyCare](https://westminsteru.edu/student-life/integrated-wellness/timelycare.html) 🤖
 - **Wharton County Junior College**: [Counselling](https://wcjc.edu/support/health-and-safety/counseling-and-mental-health.aspx) 🤖
 - **White Mountains Community College**: [Counselling](https://www.wmcc.edu/student-experience/services-at-a-glance/) 🤖, [Campus gym](https://www.wmcc.edu/student-experience/services-at-a-glance/) 🤖

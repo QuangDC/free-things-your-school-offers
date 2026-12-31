@@ -13,15 +13,15 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://northeast.edu/support-services/academic-support/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://northeast.edu/support-services/academic-support/tutoring/)**: Tutoring outside class to help with your courses. Offered spring, summer and fall; drop-in only for certain subjects and hours. Drop in at Union 73 in Norfolk, use the Request a Tutor form, or meet by Zoom. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://northeast.edu/support-services/library/rules-guidelines)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://northeast.edu/support-services/library/rules-guidelines)**: A number of free printed pages or free printing on campus. A set free amount each semester; more pages cost money. Print from college computers using your student print account. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://northeast.edu/support-services/student-health-counseling/food-hygiene-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://northeast.edu/support-services/student-health-counseling/food-hygiene-pantry)**: Groceries from the school's food pantry. Weekdays 8 to 5 (summer Monday to Thursday, 8 to 4). Visit Union 73, upper level, room 215, and fill in a short form. *For: Currently enrolled Northeast students and UNMC Norfolk campus students.* Checked 2026-12-30 ✅ 🤖
 
 ## Museums, films, sport and fun · 1
 

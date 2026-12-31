@@ -7,4 +7,4 @@
 
 ## Food · 1
 
-- **[Food pantry](https://basicneeds.ucsd.edu/food-security/pantry/index.html)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://basicneeds.ucsd.edu/food-security/pantry/index.html)**: Groceries from the school's food pantry. Once a week; 20 points per visit (25 at One Miramar Street). Shop at Student Center A, Malk Hall or One Miramar Street. *For: All registered UC San Diego students.* Checked 2026-12-30 ✅ 🤖

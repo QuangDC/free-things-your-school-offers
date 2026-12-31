@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[Grammarly](https://guides.norwich.edu/grammarly)**: Paid version of the writing assistant. *For: Students and staff.* Also for: AI tools. Checked 2026-12-30 ✅ 🤖
+- **[Grammarly](https://guides.norwich.edu/grammarly)**: Paid version of the writing assistant. Sign up on the library guide and log in with your Norwich username and password. *For: Students and staff.* Also for: AI tools. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

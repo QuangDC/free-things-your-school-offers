@@ -3,19 +3,11 @@ country = "US"
 website = "https://www.redlandscc.edu/"
 
 [[offers]]
-name = "Counselling"
-category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
-source = "https://www.redlandscc.edu/campus-life/support/index.php"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Walk in to the Redlands Academic Center for Enhancement."
 source = "https://www.redlandscc.edu/about/partnerships/student-support.php"
 checked = 2026-12-30
 found_by = "script"

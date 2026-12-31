@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.trinidadstate.edu/library/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.trinidadstate.edu/library/index.html)**: Free tutoring on writing projects at the library's Writing Lab. Visit the Writing Lab on the library's main floor, weekdays 8-5. *For: Students.* Checked 2026-12-30 ✅ 🤖

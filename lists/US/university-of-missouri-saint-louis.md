@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://www.umsl.edu/library/)**: Digital access to the New York Times. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[New York Times](https://www.umsl.edu/library/)**: Digital access to the New York Times. Follow the library's News Resources link to activate. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.umsl.edu/outreach-and-support/utc/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.umsl.edu/outreach-and-support/utc/index.html)**: Tutoring outside class to help with your courses. No drop-in tutoring until the Spring 2027 semester. Use drop-in, paired peer tutoring or NetTutor; visit 225 Millennium Student Center. *For: Students.* Checked 2026-12-30 ✅ 🤖

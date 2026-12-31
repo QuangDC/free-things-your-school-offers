@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.oaklandcc.edu/student-resources/student-technical-helpdesk/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.oaklandcc.edu/student-resources/student-technical-helpdesk/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Online (web) version only. Sign in to Office 365 with your OCC student email. *For: OCC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.oaklandcc.edu/library/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.oaklandcc.edu/library/)**: A number of free printed pages or free printing on campus. Up to 100 pages per semester. Print with your One Card. *For: OCC students.* Checked 2026-12-30 ✅ 🤖

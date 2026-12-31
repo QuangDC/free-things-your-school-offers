@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.stcc.edu/resources/quick-links/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Chromebook loans](https://www.stcc.edu/resources/quick-links/)**: Borrow a Chromebook from the STCC Library. Ask at the STCC Library. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://www.stcc.edu/campus-life/fitness/)**: Use of the campus fitness or recreation center. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.stcc.edu/campus-life/fitness/)**: Use of the campus fitness or recreation center. Bring your active RamCard to the Fitness Center, Scibelli Hall (B2) room 117. *For: Currently enrolled students, faculty and staff.* Checked 2026-12-30 ✅ 🤖

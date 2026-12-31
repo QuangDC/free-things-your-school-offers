@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Massachusetts Lowell
 
-**13 offers** · [School website](https://www.uml.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-massachusetts-lowell.toml)
+**11 offers** · [School website](https://www.uml.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-massachusetts-lowell.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 7
+## Software and subscriptions · 6
 
-[Copilot Chat](https://www.uml.edu/it), [Kanopy streaming videos](https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx), [LabVIEW](https://www.uml.edu/it/software/), [Mathematica](https://www.uml.edu/it/software/), [Microsoft Office, Zoom Premium and LinkedIn Learning](https://www.uml.edu/admissions/whats-included.aspx), [Multisim](https://www.uml.edu/it/software/), [SOLIDWORKS](https://www.uml.edu/it/software/)
+[Copilot Chat](https://www.uml.edu/it), [LabVIEW](https://www.uml.edu/it/software/), [Mathematica](https://www.uml.edu/it/software/), [Microsoft Office, Zoom Premium and LinkedIn Learning](https://www.uml.edu/admissions/whats-included.aspx), [Multisim](https://www.uml.edu/it/software/), [SOLIDWORKS](https://www.uml.edu/it/software/)
 
 Details for each one are under its field below.
 
@@ -30,11 +30,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.uml.edu/class/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
-
-## Books and library · 1
-
-- **[Kanopy streaming videos](https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx)**: Free streaming films and videos through the UML Library's Kanopy service. Use the streaming service provided by the UML Library. *For: UMass Lowell students.* Also for: Museums, films, sport and fun. Checked 2026-12-31 ✅ 🤖
+- **[Tutoring](https://www.uml.edu/class/tutoring/)**: Tutoring outside class to help with your courses. Graduate students are not served by this center. Drop in using the tutoring schedule; book writing tutoring via the Writing Center. *For: UMass Lowell undergraduate students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 2
 
@@ -43,15 +39,11 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Physical therapy](https://www.uml.edu/admissions/whats-included.aspx)**: Physical therapy sessions listed among the services included for students. Listed as included in tuition; the page gives no session limits. Ask at the Campus Recreation Center; the page does not explain booking. *For: UMass Lowell students.* Checked 2026-12-30 ✅
+- **[Physical therapy](https://www.uml.edu/admissions/whats-included.aspx)**: Physical therapy sessions listed among the services included for students. Listed as included in tuition; the page gives no session limits. *For: UMass Lowell students.* Checked 2026-12-30 ✅
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.uml.edu/msb/students/manning-career-closet.aspx)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
-
-## Museums, films, sport and fun · 1
-
-- **[River Hawk Division I sporting events](https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx)**: Free admission to River Hawk Division I sporting events with a UCard. Show your UCard at the event. *For: UMass Lowell students with a UCard.* Checked 2026-12-31 ✅ 🤖
+- **[Career closet](https://www.uml.edu/msb/students/manning-career-closet.aspx)**: Professional clothes for interviews and career events. Items can be kept for up to one month. Visit Manning Career Closet or email manningschoolofbusiness@uml.edu. *For: Manning School of Business undergraduate students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.wdt.edu/current-students/tech-support/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.wdt.edu/current-students/tech-support/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Only while you are a current student. Log in at office.com with your student email and password. *For: Current students.* Checked 2026-12-30 ✅ 🤖

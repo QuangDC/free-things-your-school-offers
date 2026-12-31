@@ -16,6 +16,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Use the Tutor.com link in any of your Canvas courses; available 24/7."
 source = "https://www.suscc.edu/students/online-tutoring"
 checked = 2026-12-30
 found_by = "script"

@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.css.edu/campus-life/student-services/counseling-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.css.edu/campus-life/student-services/counseling-services/)**: Talk with a counsellor through the school. Make an appointment; walk-in crisis appointments are available. *For: Degree-seeking students at Duluth or BlueStone; others ask about eligibility.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

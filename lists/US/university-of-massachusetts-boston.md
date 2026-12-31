@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Engineering and architecture · 1
 
-- **[MATLAB with 16 modules](http://www.umb.edu/it/software-systems/student-it-discounts/)**: MATLAB plus 16 add-on modules, provided free by the university for its students. Only for UMass Boston students. Download through umb.onthehub.com. *For: UMass Boston students.* Also for: Science, maths and data. Checked 2026-12-31 ✅ 🤖
+- **[MATLAB with 16 modules](http://www.umb.edu/it/software-systems/student-it-discounts/)**: MATLAB plus 16 add-on modules, provided free by the university for its students. Only for UMass Boston students. *For: UMass Boston students.* Also for: Science, maths and data. Checked 2026-12-31 ✅ 🤖
 
 ## Science, maths and data · 2
 
@@ -22,15 +22,15 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.umb.edu/it/software-systems/email/office-365/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.umb.edu/it/software-systems/email/office-365/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to five devices; student access lasts two years after leaving. Claim your account, then follow the installation instructions. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.umb.edu/academics/seas/center-for-academic-excellence/tutoring-programs/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.umb.edu/academics/seas/center-for-academic-excellence/tutoring-programs/)**: Tutoring outside class to help with your courses. Covers many 100, 200 and select 300 level courses. Make a tutoring appointment or drop in; email subject.tutor@umb.edu with questions. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.umb.edu/transportation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus shuttle bus](https://www.umb.edu/transportation/)**: Free shuttle bus run by UMass Boston. The free service is the shuttle only; the MBTA is not stated to be free. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
@@ -38,4 +38,4 @@ Details for each one are under its field below.
 
 ## Everything else · 1
 
-- **[Windows 11 Education Edition](http://www.umb.edu/it/software-systems/student-it-discounts/)**: Windows 11 Education operating system that active students can download for free. Download it at um b.onthehub.com. *For: Active UMass Boston students.* Checked 2026-12-31 ✅ 🤖
+- **[Windows 11 Education Edition](http://www.umb.edu/it/software-systems/student-it-discounts/)**: Windows 11 Education operating system that active students can download for free. Download it at umb.onthehub.com. *For: Active UMass Boston students.* Checked 2026-12-31 ✅ 🤖

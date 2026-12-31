@@ -7,7 +7,7 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://np.edu/student-life-services/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://np.edu/student-life-services/tutoring/)**: Tutoring outside class to help with your courses. Online Tutor.com tutoring: 7 hours a semester; more on request by email. Visit the Academic Success Center (room 254), book at AcademicSuccess@np.edu, or use Tutor.com. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

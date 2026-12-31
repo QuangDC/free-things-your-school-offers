@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.niagara.edu/current-students/student-resources/academic-success-center/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.niagara.edu/current-students/student-resources/academic-success-center/tutoring/)**: Tutoring outside class to help with your courses. Many 100-level and some 200-level courses; small groups meet one hour twice a week. Use Request a Tutor on the Academic Success Center page. *For: Niagara University undergraduate students.* Checked 2026-12-30 ✅ 🤖

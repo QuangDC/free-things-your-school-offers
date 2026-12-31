@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.sulross.edu/counseling-and-accessibility-services/mental-health-counseling-services/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.sulross.edu/counseling-and-accessibility-services/mental-health-counseling-services/)**: Online counselling and health support. Nine free sessions; after that $75 per session. Visit timelycare.com/srsu. *For: SRSU students.* Checked 2026-12-30 ✅ 🤖

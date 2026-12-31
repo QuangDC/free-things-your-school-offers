@@ -13,19 +13,19 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.otterbein.edu/information-technology/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.otterbein.edu/information-technology/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 computers and 5 tablets. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://otterbein.edu/asc/academic-support-center/content-tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://otterbein.edu/asc/academic-support-center/content-tutoring/)**: Tutoring outside class to help with your courses. Up to 2 hours of tutoring a week per course; no Music. Schedule in Navigate360 24 hours to 21 days ahead; Courtright Memorial Library. *For: All Otterbein students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.otterbein.edu/information-technology/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.otterbein.edu/information-technology/)**: A number of free printed pages or free printing on campus. 600 black and white copies a semester, then $0.06 each; color is charged. Print in public computer labs or the Library, or from your own computer with PaperCut. *For: Otterbein students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://www.otterbein.edu/fitness-recreation/facilities/)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.otterbein.edu/fitness-recreation/facilities/)**: Use of the campus fitness or recreation center. Swipe your Cardinal Card at the Clements Recreation Center front desk. *For: Current Cardinal Card holders.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

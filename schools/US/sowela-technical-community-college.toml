@@ -43,6 +43,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Office 365 accounts that SOWELA gives its students, including Word, Excel and other Office apps."
 who = "SOWELA students"
+how = "Email help@sowela.edu from your student email to activate, then sign in at office.com."
 source = "https://libguides.sowela.edu/accounting/microsoft"
 checked = 2026-12-31
 found_by = "script"

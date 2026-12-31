@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.randolph.edu/student-success/tutoring-services.aspx)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.randolph.edu/student-success/tutoring-services.aspx)**: Tutoring outside class to help with your courses. Submit the Tutor Request Form in Etrieve, or use ThinkingStorm from the MyRCC Portal. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -17,12 +17,12 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.nccc.edu/technology-help-desk/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.nccc.edu/technology-help-desk/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Sign in to Webmail at owa.nccc.edu and download Office 365 from there. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Online tutoring (STAR-NY evening sessions)](https://www.nccc.edu/lac/)**: Evening online tutoring sessions run through the STAR-NY service for NCCC students. Listed hours apply to a specific term and may change. *For: NCCC students.* Checked 2026-12-31 ✅ 🤖
+- **[Online tutoring (STAR-NY evening sessions)](https://www.nccc.edu/lac/)**: Evening online tutoring sessions run through the STAR-NY service for NCCC students. Sunday to Thursday, 7 pm to midnight, during the term; subjects vary by night. On the STAR-NY site click Request a Tutor, choose North Country and sign in with your NCCC login. *For: NCCC students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.nccc.edu/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.nccc.edu/counseling/)**: Talk with a counsellor through the school. Email counseling@nccc.edu, call 518-891-5191 ext. 1206, or drop in during walk-in hours. *For: Students.* Checked 2026-12-30 ✅ 🤖

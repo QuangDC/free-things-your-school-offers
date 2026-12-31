@@ -11,4 +11,4 @@
 
 ## Food · 1
 
-- **[Food pantry](https://www.utmb.edu/studentlife/student-food-pantry1)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.utmb.edu/studentlife/student-food-pantry1)**: Groceries from the school's food pantry. Open weekdays only, at set hours. Check in with your Student ID and fill out a one-time food bank questionnaire. *For: Students.* Checked 2026-12-30 ✅ 🤖

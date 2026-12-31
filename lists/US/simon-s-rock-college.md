@@ -11,4 +11,4 @@
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://simons-rock.edu/campus-life/)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Immigration travel legal consultation](https://simons-rock.edu/campus-life/)**: Free legal consultation about international travel and immigration status. Only for travel and immigration status questions. *For: Students concerned about travel or immigration status.* Checked 2026-12-30 ✅ 🤖

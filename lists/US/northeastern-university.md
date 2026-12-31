@@ -13,11 +13,11 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Adobe Creative Cloud suite](https://adobe.northeastern.edu)**: Full Adobe Creative Cloud software suite for Northeastern students, installed on their own computers. *For: Northeastern students.* Checked 2026-12-31 ✅ 🤖
+- **[Adobe Creative Cloud suite](https://adobe.northeastern.edu)**: Full Adobe Creative Cloud software suite for Northeastern students, installed on their own computers. Fill out the student license request in the Service Portal (up to 24 hours), then sign in at adobe.com. *For: Northeastern students.* Checked 2026-12-31 ✅ 🤖
 
 ## Engineering and architecture · 2
 
-- **[Microsoft software (College of Engineering)](https://coe.northeastern.edu/computer/student-resources/engineering-software/)**: Free Microsoft software for academic, non-commercial use on personal computers, through the College of Engineering. Academic, non-commercial use on personal computers only. *For: College of Engineering students, faculty and staff.* Also for: Papers, notes and storage. Checked 2026-12-31 ✅ 🤖
+- **[Microsoft software (College of Engineering)](https://coe.northeastern.edu/computer/student-resources/engineering-software/)**: Free Microsoft software for academic, non-commercial use on personal computers, through the College of Engineering. Academic, non-commercial use on personal computers only. Log in to the Azure Dev Tools for Teaching web store with your username@northeastern.edu account. *For: College of Engineering students, faculty and staff.* Also for: Papers, notes and storage. Checked 2026-12-31 ✅ 🤖
 - **[SOLIDWORKS](https://coe.northeastern.edu/computer/student-resources/engineering-software/)**: 3D CAD software for engineering and product design. Windows only; Mac and Linux users need a virtual machine or virtual desktop. COE students: connect to the VPN, log in with your COE account, then get the Student Engineering Kit and activation code. *For: COE students; non-COE students (download or virtual desktop).* Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
@@ -26,8 +26,8 @@ Details for each one are under its field below.
 
 ## AI tools · 1
 
-- **[Claude for Education](https://its.northeastern.edu/ai/)**: AI chat assistant through the school. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[Claude for Education](https://its.northeastern.edu/ai/)**: Claude AI assistant with enterprise-level access through your Northeastern account. Open the Claude link on the ITS AI page and sign in with your Northeastern account. *For: Active Northeastern students, faculty and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.northeastern.edu/undergraduate-student/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.northeastern.edu/undergraduate-student/)**: Laptops provided by the school. Borrow from Northeastern's Information Technology Services. *For: Students.* Checked 2026-12-30 ❔ 🤖

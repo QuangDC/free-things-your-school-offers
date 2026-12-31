@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.trincoll.edu/studentlife/transportation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.trincoll.edu/studentlife/transportation/)**: A free bus pass for local CT Transit buses, given to all students each semester. Use the Bantam Bus Pass card you get at the start of the semester. *For: Students.* Checked 2026-12-30 ✅ 🤖

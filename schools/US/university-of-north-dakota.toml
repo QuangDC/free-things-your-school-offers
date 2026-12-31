@@ -37,6 +37,7 @@ name = "LinkedIn Learning"
 category = "learning"
 summary = "Online video training library for courses on software, design, business and career skills."
 who = "UND faculty, staff and students"
+how = "Log in with your UND email, then your NDUS identifier and password."
 source = "https://und.edu/academics/ttada/academic-technologies/linkedin-learning.html"
 checked = 2026-12-31
 found_by = "script"

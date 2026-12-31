@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-449 offers · 237 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+468 offers · 257 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [PopSQL Premium](https://education.github.com/pack): Write and share database queries.
 - [Appfigures](https://education.github.com/pack): Statistics about apps in the app stores.
 
-## United States · 133 schools
+## United States · 153 schools
 
 - **American River College**: [Calculator and Chromebook loans](https://arc.losrios.edu/student-resources/library/about-the-library/computers-printing-scanning-and-wifi) 🤖
 - **Anne Arundel Community College**: [SASP textbook and calculator loans](https://www.aacc.edu/resources/student-success/) 🤖
@@ -97,20 +97,36 @@
 - **Northern Virginia Community College**: [Maple](https://www.nvcc.edu/student-resources/technology/computer-labs.html) 🤖
 - **Oberlin College**: [Mathematica](https://www.oberlin.edu/cit/software-downloads) 🤖
 - **Oklahoma State University**: [ArcGIS Pro mapping software and training](https://info.library.okstate.edu/dsc/software)
+- **Onondaga Community College**: [Calculator, hotspot and webcam loans](https://www.sunyocc.edu/library/calculators-wifi-hotspots) 🤖
+- **Orange Coast College**: [Calculator, hotspot and headphone loans](https://orangecoastcollege.edu/academics/library/student_resources.html) 🤖
 - **Pacific Lutheran University**: [SPSS Statistics](https://kb.plu.edu/software-licenses) 🤖, [Qualtrics](https://kb.plu.edu/software-licenses) 🤖
 - **Park University**: [SPSS Statistics](https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/) 🤖
+- **Pasadena City College**: [Term-long laptop and calculator loans](https://www.pasadena.edu/current-students/guide-to-winter.php) 🤖
+- **Pueblo Community College**: [Calculator and technology loans](https://pueblocc.edu/Library/Information) 🤖
+- **Queens College, CUNY**: [Calculator and charger loans](https://www.qc.cuny.edu/library/borrowing/) 🤖
+- **Ranger College**: [Calculator and Chromebook loans](https://library.rangercollege.edu/homepage/aboutus) 🤖
+- **Red Rocks Community College**: [Calculator and board game loans](https://www.rrcc.edu/student-life) 🤖
 - **Reed College**: [ArcGIS copy for one year](https://www.reed.edu/it/help/software/gis.html) 🤖, [Mathematica](https://www.reed.edu/it/help/software/index.html) 🤖
+- **Richmond Community College**: [Calculator and charger loans](https://library.richmondcc.edu/services/borrow-items) 🤖
 - **Rochester Institute of Technology**: [JMP](https://www.rit.edu/its/software-personal-computers) 🤖, [MATLAB](https://www.rit.edu/its/software-personal-computers) 🤖, [Minitab](https://www.rit.edu/its/software-personal-computers) 🤖, [SAS](https://www.rit.edu/its/software-personal-computers) 🤖
 - **Roosevelt University**: [SPSS and Mathematica via Remote Lab](https://mobile.roosevelt.edu/students/new_student_tech_guide/index) 🤖
 - **Rowan University**: [MATLAB, Simulink and Microsoft 365](https://irt.rowan.edu/service-catalog/software/downloads/)
+- **Rowan-Cabarrus Community College**: [Graphing calculator loans](https://www.rccc.edu/lrc/equipment/) 🤖
 - **Saint Cloud State University**: [JMP Pro](https://www.stcloudstate.edu/its/services/software/default.aspx) 🤖, [Maple](https://www.stcloudstate.edu/its/services/software/default.aspx) 🤖, [SAS](https://www.stcloudstate.edu/its/services/software/default.aspx) 🤖, [SPSS Statistics](https://www.stcloudstate.edu/its/services/software/default.aspx) 🤖
 - **Saint Edward's University**: [SPSS Statistics](https://support.stedwards.edu/TDClient/96/Portal/KB/ArticleDet?ID=1125) 🤖
+- **San Diego City College**: [Laptop and calculator loans (Yo Soy STEM)](https://www.sdcity.edu/about/leadership/student-services/hsi.aspx) 🤖
+- **Santa Rosa Junior College**: [Calculator loans](https://libraries.santarosa.edu/computers) 🤖
 - **Schiller International University**: [SAS software for students](https://www.schiller.edu/programs/master-of-science-in-data-science/) 🤖
 - **Shippensburg University of Pennsylvania**: [MATLAB](https://www.ship.edu/about/offices/technology/software2/students/) 🤖, [NVivo](https://www.ship.edu/about/offices/technology/software2/students/) 🤖, [SPSS Statistics](https://www.ship.edu/about/offices/technology/software2/students/) 🤖, [Minitab](https://www.ship.edu/about/offices/technology/student/software_access/) 🤖
 - **South Dakota State University**: [MATLAB](https://www.sdstate.edu/information-technology/technology-support-desk/student-software) 🤖
 - **Southeast Missouri State University**: [ArcGIS](https://it.semo.edu/TDClient/93/IT/KB/Category/255/Software-Installation-Troubleshooting) 🤖, [SPSS Statistics](https://it.semo.edu/TDClient/93/IT/KB/Category/255/Software-Installation-Troubleshooting) 🤖
+- **Southeastern Louisiana University**: [Calculator, webcam and headphone loans](https://www.southeastern.edu/library/borrow/faqs/) 🤖
 - **Southern Methodist University**: [SAS](https://www.smu.edu/OIT/Services/StudentSoftwareInstalls) 🤖
+- **Southern Utah University**: [Calculator and headphone loans](https://www.suu.edu/library/map.html) 🤖
+- **St. Mary's College of Maryland**: [Calculator, headphone and Chromebook loans](https://library.smcm.edu/services/borrow-renew-request/) 🤖
 - **State University of New York at Farmingdale**: [Qualtrics](https://support.farmingdale.edu/TDClient/277/Portal/Requests/ServiceCatalog/Category/2230/Software-for-Home-Use) 🤖
+- **State University of New York College at Cortland**: [Graphing calculator loans](https://www2.cortland.edu/library/resources/) 🤖
+- **Stephen F. Austin State University**: [Calculator, laptop and tablet loans](https://www.sfasu.edu/aarc/student-resources) 🤖
 - **Sweet Briar College**: [JMP](https://www.sbc.edu/technology-services/resources/) 🤖
 - **The University of Arizona**: [ChemDraw](https://lib.arizona.edu/study/tech/software) 🤖, [MATLAB](https://lib.arizona.edu/study/tech/software) 🤖
 - **The University of Memphis**: [McWherter Library technology checkout](https://www.memphis.edu/libraries/technology/checkouttech.php)
@@ -123,20 +139,24 @@
 - **University of California, Riverside**: [LabVIEW](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders) 🤖, [ArcGIS](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders) 🤖, [MATLAB](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders) 🤖
 - **University of California, Santa Barbara**: [MATLAB](https://www.software.ucsb.edu/software-catalog/matlab) 🤖, [JMP](https://www.software.ucsb.edu/software-catalog/jmp) 🤖
 - **University of Delaware**: [Qualtrics](https://www.udel.edu/content/udel/en/home/it/ask-it/for-students/technology-resources) 🤖
+- **University of Findlay**: [Calculator loaner program](https://www.findlay.edu/campus-life/health-insurance/) 🤖
 - **University of Houston**: [MATLAB](https://www.uh.edu/infotech/services/softwaresc/) 🤖, [Mathematica](https://www.uh.edu/infotech/services/softwaresc/) 🤖
 - **University of Louisville**: [Supplies for Success, Free Store and Hire Attire](https://student.louisville.edu/student-success-center/savyguide), [MATLAB](https://louisville.edu/its/services/software) 🤖
 - **University of Massachusetts Boston**: [MATLAB with 16 modules](http://www.umb.edu/it/software-systems/student-it-discounts/) 🤖, [Mathematica through Wolfram agreement](http://www.umb.edu/it/software-systems/student-it-discounts/) 🤖, [NVivo](http://www.umb.edu/it/software-systems/student-it-discounts/) 🤖
 - **University of Massachusetts Lowell**: [LabVIEW](https://www.uml.edu/it/software/) 🤖, [Mathematica](https://www.uml.edu/it/software/) 🤖
 - **University of Missouri**: [SPSS Statistics](https://doit.missouri.edu/services/software/supported-software/) 🤖, [SAS](https://doit.missouri.edu/services/software/supported-software/) 🤖
+- **University of Missouri-Kansas City**: [Headphone, calculator and charger loans](https://library.umkc.edu/mnl/) 🤖
 - **University of Montana**: [SPSS Statistics](https://umt.teamdynamix.com/TDClient/2032/Portal/Requests/ServiceCatalog?CategoryID=8394) 🤖, [Maple](https://umt.teamdynamix.com/TDClient/2032/Portal/Requests/ServiceCatalog?CategoryID=8394) 🤖
 - **University of New Hampshire**: [Library of Things, including a telescope](https://library.unh.edu/services/computers-printing/equipment)
 - **University of New Orleans**: [Qualtrics](https://www.lsuneworleans.edu/it/software) 🤖
 - **University of North Carolina Asheville**: [MATLAB](https://kb.unca.edu/kb/matlab-campus-license) 🤖
 - **University of North Texas**: [Willis Library equipment desk](https://guides.library.unt.edu/equipment-guide/checkout-info), [SPSS Statistics](https://it.unt.edu/helpdesk/software-downloads.html) 🤖, [SAS](https://it.unt.edu/helpdesk/software-downloads.html) 🤖, [MATLAB and Simulink](https://it.unt.edu/helpdesk/software-downloads.html) 🤖, [Mathematica](https://it.unt.edu/helpdesk/software-downloads.html) 🤖, [Qualtrics](https://it.unt.edu/helpdesk/software-downloads.html) 🤖
 - **University of Pennsylvania**: [Penn Software Licensing (MATLAB, SPSS, Qualtrics)](https://www.med.upenn.edu/bgs/research-resources-and-policies.html) 🤖
+- **University of Pikeville**: [Calculator loans for ACE students](https://www.upike.edu/undergraduate/student-success/ace-program/) 🤖
 - **University of Pittsburgh at Bradford**: [Qualtrics](https://teaching.pitt.edu/educational-software-consulting/how-to-resources/) 🤖
 - **University of Rochester**: [ArcGIS](https://tech.rochester.edu/software/arcgis/) 🤖
 - **University of Southern California**: [JMP Pro](https://software.usc.edu/free-to-campus/) 🤖, [SAS](https://software.usc.edu/free-to-campus/) 🤖, [Mathematica](https://software.usc.edu/free-to-campus/) 🤖, [MATLAB](https://software.usc.edu/free-to-campus/) 🤖, [Qualtrics](https://software.usc.edu/free-to-campus/) 🤖
+- **University of Tampa**: [Calculator, media and podcast equipment loans](https://utopia.ut.edu/about/checkout) 🤖
 - **University of Vermont**: [Qualtrics](https://www.uvm.edu/it/recommended-software) 🤖
 - **University of Wisconsin - Green Bay**: [MATLAB for personal computers](https://www.uwgb.edu/it/student-resources/discounts/) 🤖, [SPSS Statistics](https://www.uwgb.edu/it/student-resources/discounts/) 🤖
 - **University of Wisconsin-Madison**: [Specialized software in InfoLabs](https://it.wisc.edu/user-services/departmental-support/free-access-to-computers-printing-equipment-on-campus-infolabs-explained/)
@@ -144,7 +164,7 @@
 - **University of Wyoming**: [ChemOffice Professional and Autodesk](https://www.uwyo.edu/software/), [Mathematica](https://www.uwyo.edu/software/students/) 🤖, [MATLAB](https://www.uwyo.edu/software/) 🤖, [SAS](https://www.uwyo.edu/software/) 🤖
 - **Utah State University**: [Adobe, MATLAB and SolidWorks for personal computers](https://engineering.usu.edu/students/engineering-computer-lab/index)
 - **Utah Valley University**: [ArcGIS Pro](https://www.uvu.edu/euts/software/index.html) 🤖, [NVivo](https://www.uvu.edu/euts/software/index.html) 🤖, [SAS](https://www.uvu.edu/euts/software/index.html) 🤖, [Mathematica](https://www.uvu.edu/euts/software/index.html) 🤖, [SPSS Statistics](https://www.uvu.edu/euts/software/index.html) 🤖, [Minitab](https://www.uvu.edu/euts/software/index.html) 🤖, [MATLAB](https://www.uvu.edu/euts/software/index.html) 🤖
-- **Valdosta State University**: [Autodesk and Wolfram Mathematica software](https://www.valdosta.edu/about/news/releases/2024/10/technology-assistance-for-students-and-employees-during-virtual-instruction.php) 🤖, [SPSS Statistics](https://www.valdosta.edu/technology-services-resources/apps.php) 🤖
+- **Valdosta State University**: [SPSS Statistics](https://www.valdosta.edu/technology-services-resources/apps.php) 🤖
 - **Virginia Commonwealth University**: [The Workshop equipment loans](https://library.vcu.edu/spaces-tech/the-workshop/equipment-loan/)
 - **Wabash College**: [Mathematica for students](https://wabash.edu/technology/software) 🤖
 - **Washington and Lee University**: [MATLAB](https://www.wlu.edu/information-technology-services/services/research-computing/matlab-and-simulink) 🤖

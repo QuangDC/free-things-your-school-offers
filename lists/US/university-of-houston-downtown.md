@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.uhd.edu/computing/uss/laptop-checkout.html)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.uhd.edu/computing/uss/laptop-checkout.html)**: Laptops provided by the school. On campus only, one per student, return same day; $25 a day late, $1,400 if lost. Use a self-checkout kiosk, such as in OMB N480, with your GatorCard. *For: Students.* Checked 2026-12-30 ✅ 🤖

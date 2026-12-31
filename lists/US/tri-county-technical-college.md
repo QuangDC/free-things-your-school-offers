@@ -7,4 +7,4 @@
 
 ## Food · 1
 
-- **[Food pantry](http://www.tctc.edu/life-at-tctc/student-services-and-support/student-support/student-support-food-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](http://www.tctc.edu/life-at-tctc/student-services-and-support/student-support/student-support-food-pantry/)**: Groceries from the school's food pantry. No walk-ins; by appointment. Fill in the Food Pantry Digital Application to set up a pick-up appointment. *For: All TCTC students.* Checked 2026-12-30 ❔ 🤖

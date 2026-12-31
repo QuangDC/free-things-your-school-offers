@@ -11,7 +11,7 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.uwplatt.edu/department/transportation)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.uwplatt.edu/department/transportation)**: Rides on a campus shuttle or local public transport. The city bus runs five days a week on a fixed schedule. Show your campus ID on the Platteville Public Bus. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

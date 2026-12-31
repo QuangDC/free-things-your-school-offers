@@ -5,8 +5,9 @@ website = "https://www.trincoll.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "A free bus pass for local CT Transit buses, given to all students each semester."
 who = "Students."
+how = "Use the Bantam Bus Pass card you get at the start of the semester."
 source = "https://www.trincoll.edu/studentlife/transportation/"
 checked = 2026-12-30
 found_by = "script"

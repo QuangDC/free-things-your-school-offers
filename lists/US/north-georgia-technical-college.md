@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://northgatech.edu/student-resources/student-success-centers/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://northgatech.edu/student-resources/student-success-centers/)**: Tutoring outside class to help with your courses. Visit a campus Student Success Center, book a Teams session, or use Tutor.com in Blackboard. *For: Currently enrolled North Georgia Technical College students.* Checked 2026-12-30 ✅ 🤖

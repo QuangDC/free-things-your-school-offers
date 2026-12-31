@@ -7,8 +7,8 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.swccd.edu/student-life/learning-communities/index.aspx)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptop loan in the CHEL Learning Community](https://www.swccd.edu/student-life/learning-communities/index.aspx)**: Laptop on loan for students in the year-long CHEL Learning Community. First 15 students only, while they are in the programme. Join the CHEL Learning Community. *For: The first 15 students in the CHEL Learning Community.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.swccd.edu/student-support/jag-kitchen/index.aspx)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.swccd.edu/student-support/jag-kitchen/index.aspx)**: Groceries from the school's food pantry. Sign in with your student ID; no forms or proof of income needed. *For: Currently enrolled SWC students.* Checked 2026-12-30 ✅ 🤖

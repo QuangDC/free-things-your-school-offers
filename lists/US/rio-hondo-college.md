@@ -7,4 +7,4 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.riohondo.edu/about-us/directions-maps-transportation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.riohondo.edu/about-us/directions-maps-transportation/)**: Free on-campus tram, plus free or low-cost transit through the GO RIO U-Pass. Some GO RIO transit is low-cost rather than free; the tram runs Monday to Friday. *For: Students.* Checked 2026-12-30 ✅ 🤖

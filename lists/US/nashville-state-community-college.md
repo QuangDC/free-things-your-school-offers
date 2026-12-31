@@ -7,7 +7,7 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.nscc.edu/academics/online-education/d2l-resources-for-students.php)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.nscc.edu/academics/online-education/d2l-resources-for-students.php)**: Tutoring outside class to help with your courses. Help is for courses you are currently enrolled in. Drop in at the Learning Center, or use the free online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 

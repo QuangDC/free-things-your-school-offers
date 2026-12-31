@@ -13,10 +13,10 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 3
 
-- **[New York Times](https://www.sbu.edu/academics/library)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[New York Times](https://www.sbu.edu/academics/library)**: Digital access to the New York Times. The pass must be renewed every year. Get your pass at nytimes.com/passes. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 - **[The Buffalo News](https://www.sbu.edu/academics/library/library-guides/new-to-sbu)**: Free newspaper subscription to The Buffalo News. Subscribe with your SBU e-mail address via the library's New to SBU page. *For: St. Bonaventure students.* Checked 2026-12-31 ✅ 🤖
 - **[The Chronicle of Higher Education](https://www.sbu.edu/academics/library/library-guides/new-to-sbu)**: Free access to The Chronicle of Higher Education through the university's subscription. Click LOGIN at chronicle.com using your SBU e-mail; do not click Subscribe. *For: St. Bonaventure students.* Checked 2026-12-31 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.sbu.edu/life-at-sbu/student-services/technology-services)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.sbu.edu/life-at-sbu/student-services/technology-services)**: Microsoft Office apps such as Word, Excel and PowerPoint. Download it from your student Office 365 account; instructions are on mysbu under Tech Assistance. *For: Students.* Checked 2026-12-30 ✅ 🤖

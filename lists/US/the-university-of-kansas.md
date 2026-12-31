@@ -7,10 +7,10 @@
 
 ## Software and subscriptions · 1
 
-[Microsoft 365](https://technology.ku.edu/email)
+[Microsoft Outlook](https://technology.ku.edu/email)
 
 Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://technology.ku.edu/email)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft Outlook](https://technology.ku.edu/email)**: Microsoft Outlook for your own devices through KU's Office 365. Sign in with your KU Online ID; see the Knowledge Base for setup. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

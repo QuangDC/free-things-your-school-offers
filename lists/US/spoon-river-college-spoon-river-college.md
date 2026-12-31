@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.src.edu/student-services/student-success)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.src.edu/student-services/student-success)**: Tutoring outside class to help with your courses. Online Brainfuse tutoring: 5 hours per semester; more on request. Call a Learning Resource Center or book in TracCloud. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.src.edu/student-services/counseling-and-mental-health-support)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.src.edu/student-services/counseling-and-mental-health-support)**: Online counselling and health support. Scheduled counselling: 6 visits per year. TalkNow support is 24/7. Log in to My Portal to open TimelyCare. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 
-- **[TRIO Student Support Services](https://www.src.edu/student-services/trio-student-support-services)**: Federal TRIO program offering tutoring, advising, transfer help, and borrowable learning aids. The college says there is no cost to the student. Must be enrolled in credit courses working toward a degree or certificate; intake interview required. *For: Credit students meeting TRIO rules: first-generation, income-eligible, or with a documented disability on file.* Checked 2026-12-31 ❔ 🤖
+- **[TRIO Student Support Services](https://www.src.edu/student-services/trio-student-support-services)**: Federal TRIO program offering tutoring, advising, transfer help, and borrowable learning aids. The college says there is no cost to the student. Must be enrolled in credit courses working toward a degree or certificate; intake interview required. Complete the online TRIO application, then attend an intake interview. *For: Credit students meeting TRIO rules: first-generation, income-eligible, or with a documented disability on file.* Checked 2026-12-31 ❔ 🤖

@@ -25,11 +25,11 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://chapel.syracuse.edu/student-support/food-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://chapel.syracuse.edu/student-support/food-pantry/)**: Groceries from the school's food pantry. Bring your student ID to the lower level of Hendricks Chapel. *For: Syracuse University and SUNY ESF students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Headspace](https://experience.syracuse.edu/bewell/mental-health/headspace/)**: Meditation, sleep and stress app. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Headspace](https://experience.syracuse.edu/bewell/mental-health/headspace/)**: Meditation, sleep and stress app. Offered first come, first served; first sign-up must be on the web. Enrol on the Syracuse Headspace webpage and verify with your @syr.edu email. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[Wellness Portal app](https://experience.syracuse.edu/new-students/be-involved/digital-resources/)**: Digital platform and app to register for wellness activities, fitness classes and reservations. Log in with your NetID through the university's Wellness Portal. *For: Syracuse students and campus community members, signed in with their NetID.* Checked 2026-12-31 ✅ 🤖
 
 ## Legal, tax and money help · 1

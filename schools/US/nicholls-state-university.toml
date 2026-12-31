@@ -5,8 +5,10 @@ website = "https://www.nicholls.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Online tutoring on Tutor.com; in-person tutoring is free only for some math courses."
 who = "Students."
+how = "Open tutor.com through the Tutoring Center course in Canvas."
+limits = "10 free Tutor.com hours; in-person is $25 a semester except Math 100, 115 and 116."
 source = "https://www.nicholls.edu/academic-services-center/tutorial-and-academic-enhancement-center/"
 checked = 2026-12-30
 found_by = "script"

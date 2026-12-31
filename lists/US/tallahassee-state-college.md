@@ -7,12 +7,12 @@
 
 ## Help with classes · 1
 
-- **[Tutoring at Learning Commons](https://www.tsc.fl.edu/academics/academic-divisions/learning-commons/)**: One-on-one tutoring and study support from the Learning Commons, offered at no charge to students. Visit the Learning Commons at TSC. *For: Tallahassee State College students.* Checked 2026-12-31 ✅ 🤖
+- **[Tutoring at Learning Commons](https://www.tsc.fl.edu/academics/academic-divisions/learning-commons/)**: One-on-one tutoring and study support from the Learning Commons, offered at no charge to students. Conferences, except reading, last up to 30 minutes. Visit the Learning Commons at TSC. *For: Tallahassee State College students.* Checked 2026-12-31 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.tsc.fl.edu/student-life/student-resource-center/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.tsc.fl.edu/student-life/student-resource-center/)**: Groceries from the school's food pantry. Up to six times per semester, by appointment. Book an appointment at Talon's Market, Student Union Suite 154. *For: Students facing food insecurity, enrolled that semester.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.tsc.fl.edu/student-life/career-services/talons-career-closet/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.tsc.fl.edu/student-life/career-services/talons-career-closet/)**: Professional clothes for interviews and career events. Up to 4 items per semester. Drop in Mondays 10-12 or Thursdays 1-3 at Student Union room 237, or book via Futurelink. *For: Students taking classes that semester.* Checked 2026-12-30 ✅ 🤖

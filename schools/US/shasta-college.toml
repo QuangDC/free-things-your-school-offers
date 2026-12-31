@@ -7,15 +7,17 @@ name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."
 who = "Students."
+limits = "Up to two visits a month."
 source = "https://www.shastacollege.edu/about/shasta-college-foundation/support-the-student-food-pantry/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Legal help"
+name = "Free immigration legal services"
 category = "other"
-summary = "Basic legal advice or help."
-who = "Students and staff."
+summary = "Free immigration legal help such as DACA and naturalization advice."
+who = "California community college students, staff and faculty."
+how = "Use findyourally.com or contact CHIRLA."
 source = "https://www.shastacollege.edu/student-resources/student-services/undocually-central/legal-resources/"
 checked = 2026-12-30
 found_by = "script"

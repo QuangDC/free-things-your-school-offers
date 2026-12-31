@@ -3,19 +3,11 @@ country = "US"
 website = "https://www.lynchburg.edu/"
 
 [[offers]]
-name = "LinkedIn Learning"
-category = "learning"
-summary = "Online video courses on business, software and creative skills."
-who = "Students and staff."
-source = "https://www.lynchburg.edu/linkedin-learning-available-at-no-cost-to-lynchburg-students-faculty-and-staff/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."
-who = "Students and staff."
+who = "Students, faculty, staff and community members in need."
+how = "Take items from the pantry outside the Spiritual Life Center, 500 Brevard Street, any time."
 source = "https://www.lynchburg.edu/student-life/belonging/spiritual-life/"
 checked = 2026-12-30
 found_by = "script"
@@ -25,16 +17,8 @@ name = "New York Times"
 category = "news"
 summary = "Digital access to the New York Times."
 who = "Students."
+how = "Activate your access from the library's print publications guide."
 source = "https://libraryguides.lynchburg.edu/printpubs"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "TimelyCare"
-category = "health"
-summary = "Online counselling and health support."
-who = "Students."
-source = "https://www.lynchburg.edu/university-of-lynchburg-partners-with-timelycare-to-provide-additional-health-and-well-being-services/"
 checked = 2026-12-30
 found_by = "script"
 
@@ -43,6 +27,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Full Microsoft Office desktop apps for actively enrolled students. The PC and Mac versions include different apps."
 who = "Actively enrolled University of Lynchburg students"
+how = "Use your University of Lynchburg account."
 limits = "Access is for actively enrolled students. Accounts are deactivated 60 days after leaving the university."
 source = "https://www.lynchburg.edu/student-life/student-services/"
 checked = 2026-12-31

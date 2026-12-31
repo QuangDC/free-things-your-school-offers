@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.sccollege.edu/students/laptop-loaner-program)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.sccollege.edu/students/laptop-loaner-program)**: Laptops provided by the school. For students without technology at home. Visit the Ramirez Library Circulation Desk; noncredit students submit a request form. *For: Credit students in 6+ units and eligible noncredit students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 

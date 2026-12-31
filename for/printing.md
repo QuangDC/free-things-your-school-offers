@@ -3,9 +3,9 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-235 offers · 233 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+233 offers · 231 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 176 schools
+## United States · 174 schools
 
 - **A.T. Still University**: [Free printing](https://guides.atsu.edu/print) 🤖
 - **Albert Einstein College of Medicine**: [Comb binding service](https://library.einsteinmed.edu/c.php?g=320741&p=7782043) 🤖
@@ -138,7 +138,6 @@
 - **Shawnee Community College**: [Free printing](https://www.shawneecc.edu/trio/) 🤖
 - **Sierra College**: [Makerspace and 3D printing](https://www.sierracollege.edu/campus-life/things-to-do-on-campus/makerspace/) 🤖
 - **Skidmore College**: [Black-and-white printing in library](https://www.skidmore.edu/it/computingandprinting/index.php) 🤖
-- **Somerset Community College**: [Free printing](https://westkentucky.kctcs.edu/about/student-life/resources/index.aspx) 🤖
 - **Southern Crescent Technical College**: [Free printing](https://www.sctech.edu/library/) 🤖
 - **Southwestern Oregon Community College**: [Free printing](https://www.socc.edu/resources/tutoring/) 🤖
 - **Southwestern University**: [$30 free printing credit each semester](https://www.southwestern.edu/it/printing-and-copying/get-printers/) 🤖
@@ -174,7 +173,6 @@
 - **University of Wisconsin-Whitewater**: [Free printing](https://www.uww.edu/its/services/printing) 🤖
 - **University of Wyoming**: [Free printing](https://microlab.uwyo.edu/print/) 🤖
 - **Ursinus College**: [Makerspace and 3D printing](https://www.ursinus.edu/academics/u-imagine/makerspace/) 🤖
-- **Vermilion Community College**: [Free printing](https://www.vcc.edu/students) 🤖
 - **Washburn University**: [Printing](https://www.washburn.edu/its/services/student-printing-services.html) 🤖
 - **Washtenaw Community College**: [Free printing](https://www.wccnet.edu/succeed/academic-success-center/) 🤖
 - **Wayne Community College**: [Free printing](https://library.waynecc.edu/dental) 🤖

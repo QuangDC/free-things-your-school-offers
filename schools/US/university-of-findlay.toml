@@ -3,15 +3,6 @@ country = "US"
 website = "https://www.findlay.edu/"
 
 [[offers]]
-name = "Career closet"
-category = "career"
-summary = "Professional clothes for interviews and career events."
-who = "Students."
-source = "https://www.findlay.edu/campus-life/careers/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
@@ -24,7 +15,8 @@ found_by = "script"
 name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
-who = "Students."
+who = "UF (Findlay) students."
+how = "Email counselingservices@findlay.edu, call (419) 434-4526, or walk in Tue 2-4, Fri 9-11."
 source = "https://www.findlay.edu/campus-life/counseling/"
 checked = 2026-12-30
 found_by = "script"
@@ -39,10 +31,11 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Calculator loaner program"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Borrow a calculator through a University of Findlay loaner program."
 who = "Students."
+how = "Contact the Office of Student Affairs, Old Main 104."
 source = "https://www.findlay.edu/campus-life/health-insurance/"
 checked = 2026-12-30
 found_by = "script"
@@ -51,7 +44,9 @@ found_by = "script"
 name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
-who = "Students."
+who = "All University of Findlay students."
+how = "Book through Starfish, or use drop-in hours for chemistry and 100-level math."
+limits = "Group sessions of up to 4; two a week per course; one-on-one is not guaranteed."
 source = "https://www.findlay.edu/campus-life/academic-support/"
 checked = 2026-12-30
 found_by = "script"

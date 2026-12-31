@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.potsdam.edu/academics/resources/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.potsdam.edu/academics/resources/tutoring)**: Tutoring outside class to help with your courses. Request a tutor in Starfish: Raise Your Hand, then I Need a Tutor. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.potsdam.edu/current/bear-shuttle)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.potsdam.edu/current/bear-shuttle)**: Free rides on the Bear Shuttle and St. Lawrence County Public Transit buses. No service on some holidays, or June 1-July 31 (public transit schedule). Show your SUNY Potsdam student ID. *For: Students.* Checked 2026-12-30 ✅ 🤖

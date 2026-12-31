@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.troy.edu/student-life-resources/student-resources/counseling-services/index.html)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[TimelyCare](https://www.troy.edu/student-life-resources/student-resources/counseling-services/index.html)**: Online counselling and health support. Call (334) 670-3700 for counselling, or use the TimelyCare app. *For: Troy campus students with at least 1 credit hour.* Checked 2026-12-30 ❔ 🤖

@@ -7,6 +7,7 @@ name = "Campus gym"
 category = "health"
 summary = "Use of the campus fitness or recreation center."
 who = "Students."
+limits = "Open recreation is free; free fitness center access needs enrolment in 8 or more credits."
 source = "https://students.uwrf.edu/recreation"
 checked = 2026-12-30
 found_by = "script"

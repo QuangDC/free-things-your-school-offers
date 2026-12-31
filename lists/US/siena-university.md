@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.siena.edu/offices/student-life/transportation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.siena.edu/offices/student-life/transportation/)**: Free rides on any CDTA public bus. Swipe your SAINT card when boarding. *For: Students.* Checked 2026-12-30 ✅ 🤖

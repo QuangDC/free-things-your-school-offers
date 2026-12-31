@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://education.uflib.ufl.edu/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://education.uflib.ufl.edu/)**: Borrow GoPro cameras, noise-canceling headphones and chargers. Check out at the Education Library, 1500 Norman Hall. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Business, economics and marketing · 1
 
@@ -25,7 +25,7 @@ Details for each one are under its field below.
 
 ## Printing · 1
 
-- **[Free printing](https://guides.law.ufl.edu/tech)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://guides.law.ufl.edu/tech)**: A number of free printed pages or free printing on campus. 250 free impressions a semester; the SGA printer is black and white only. Use the SGA printer in the Legal Information Center Copy Room. *For: UF students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

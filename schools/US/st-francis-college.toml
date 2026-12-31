@@ -5,8 +5,9 @@ website = "https://www.sfc.edu/"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "A loaner laptop or iPad through the SFC Tech program."
 who = "Students."
+how = "Email the Center for Learning and Leadership for the SFC Tech application."
 source = "https://www.sfc.edu/student-life/cll"
 checked = 2026-12-30
 found_by = "script"

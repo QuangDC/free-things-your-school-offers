@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.stevenscollege.edu/student-support/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.stevenscollege.edu/student-support/)**: Tutoring outside class to help with your courses. Drop in at the Academic Center in the Learning Resources Center; no appointment needed. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.stevenscollege.edu/student-support/mental-health-counseling-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.stevenscollege.edu/student-support/mental-health-counseling-services/)**: Talk with a counsellor through the school. Call 717-391-7213, email mentalhealth@stevenscollege.edu, or visit Brenner Hall, Room 101. *For: Current students.* Checked 2026-12-30 ✅ 🤖

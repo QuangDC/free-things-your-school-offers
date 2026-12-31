@@ -7,4 +7,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.wwu.edu/computers-wifi-and-printing)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.wwu.edu/computers-wifi-and-printing)**: Borrow a laptop or other equipment from the Student Technology Center. Ask at the Student Technology Center (STC) in Haggard Hall. *For: Current students, faculty and staff.* Checked 2026-12-30 ❔ 🤖

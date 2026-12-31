@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.siue.edu/lovejoy-library/services/equipment-lending.shtml)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.siue.edu/lovejoy-library/services/equipment-lending.shtml)**: Laptops provided by the school. One semester. Spring 2027 applications close January 8, 2027; priority for limited computer access. Fill out the Lovejoy Library Laptop Loan Program application. *For: Eligible SIUE students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 2
 

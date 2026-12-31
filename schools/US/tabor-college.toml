@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Fill out the Request Tutor form, email tutoring@tabor.edu or stop by Student Success in the library."
 source = "https://tabor.edu/undergraduate/student-life/student-success/"
 checked = 2026-12-30
 found_by = "script"

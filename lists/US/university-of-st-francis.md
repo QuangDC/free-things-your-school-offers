@@ -7,8 +7,8 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://stfrancis.edu/student-life/counseling-wellness-center/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://stfrancis.edu/student-life/counseling-wellness-center/)**: Talk with a counsellor through the school. Call 800-236-3231 for virtual help, or 815-740-3713 / counseling@stfrancis.edu for in-person. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://stfrancis.edu/student-life/house/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://stfrancis.edu/student-life/house/)**: Professional clothes for interviews and career events. Visit Bernie's Closet; ask Dr. Donna Metlicka (dmetlicka@stfrancis.edu) with questions. *For: Students.* Checked 2026-12-30 ✅ 🤖

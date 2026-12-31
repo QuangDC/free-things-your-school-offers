@@ -3,15 +3,6 @@ country = "US"
 website = "https://www.transy.edu/"
 
 [[offers]]
-name = "Tax return help"
-category = "other"
-summary = "Help with preparing a tax return."
-who = "Students."
-source = "https://www.transy.edu/campus/student-life/campus-engagement/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Google Workspace: Drive, Docs, Calendar, Sites"
 category = "cloud"
 summary = "Online cloud storage (Google Drive) plus Docs, Calendar and Sites, through the school's Google Workspace account."

@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[EasyRide transit pass](https://www.tccd.edu/services/campus-resources/public-transportation/bus-program/)**: A free monthly pass for Trinity Metro buses and on-demand vans, plus part of the TRE train line. TRE is free only between Fort Worth T&P and CentrePort; dual credit and early college students are excluded. The pass also covers TEXRail trains. Link a GoPass account to your student login; the pass loads automatically. *For: Students in 3+ credit hours or 48+ continuing education contact hours.* Checked 2026-12-30 ✅
+- **[EasyRide transit pass](https://www.tccd.edu/services/campus-resources/public-transportation/bus-program/)**: A free monthly pass for Trinity Metro buses and on-demand vans, plus part of the TRE train line. TRE only Monday to Saturday between Fort Worth T&P and CentrePort; dual credit and early college students are excluded. Link a GoPass account to your student login; the pass loads automatically. *For: Students in 3+ credit hours or 48+ continuing education contact hours.* Checked 2026-12-30 ✅
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.tccd.edu/services/support-services/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.tccd.edu/services/support-services/counseling/)**: Talk with a counsellor through the school. Short-term: 4 to 6 sessions per semester. Schedule through the college's booking portal. *For: Current students.* Checked 2026-12-30 ✅ 🤖

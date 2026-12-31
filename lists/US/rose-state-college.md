@@ -7,11 +7,11 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://rose.edu/current-students/student-resources/tutoring-center/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://rose.edu/current-students/student-resources/tutoring-center/)**: Tutoring outside class to help with your courses. Many general-education courses only, depending on tutor availability. Drop in at the Tutoring Center, LRC 250. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://rose.edu/current-students/student-services/raider-care/counseling/)**: Talk with a counsellor through the school. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://rose.edu/current-students/student-services/raider-care/counseling/)**: Short-term counselling at no cost, plus free online therapy through TimelyCare. Short-term only; longer-term referrals may charge a fee. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Museums, films, sport and fun · 1
 

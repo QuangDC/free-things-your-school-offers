@@ -5,26 +5,20 @@ website = "https://www.rangercollege.edu/"
 [[offers]]
 name = "Microsoft 365"
 category = "software"
-summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+summary = "Free web versions of Word, Excel, PowerPoint and other apps, plus OneDrive storage."
 who = "Students."
+how = "Turn on the free Office 365 Education subscription with your Ranger College email."
+limits = "Online versions only; no desktop installs. Free while you are a student."
 source = "https://www.rangercollege.edu/student-services/student-resources/office-365-for-students/office365-for-students.php"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Calculator and Chromebook loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Semester-long loans of graphing calculators, scientific calculators and Chromebooks from the library."
 who = "Students."
+how = "Ask at the Golemon Library."
 source = "https://library.rangercollege.edu/homepage/aboutus"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Tutoring"
-category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
-source = "https://www.rangercollege.edu/student-services/upward-bound/index.php"
 checked = 2026-12-30
 found_by = "script"

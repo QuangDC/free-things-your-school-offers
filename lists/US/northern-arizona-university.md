@@ -30,8 +30,8 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://nau.edu/flagstaff-campus/transportation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://nau.edu/flagstaff-campus/transportation/)**: Rides on a campus shuttle or local public transport. Shuttle runs 7 a.m. to 8 p.m. in the academic year. Board the campus shuttle; track it in the NAU Mobile App or AXExpress tracker. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://nau.edu/flagstaff-campus/health-wellness/mental-health-support/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://nau.edu/flagstaff-campus/health-wellness/mental-health-support/)**: Talk with a counsellor through the school. Call 928-523-2131 or visit the Health and Learning Center. *For: Registered NAU students.* Checked 2026-12-30 ✅ 🤖

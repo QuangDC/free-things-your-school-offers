@@ -6,16 +6,18 @@ website = "https://www.stcc.edu/"
 name = "Campus gym"
 category = "health"
 summary = "Use of the campus fitness or recreation center."
-who = "Students and staff."
+who = "Currently enrolled students, faculty and staff."
+how = "Bring your active RamCard to the Fitness Center, Scibelli Hall (B2) room 117."
 source = "https://www.stcc.edu/campus-life/fitness/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Laptops for students"
+name = "Chromebook loans"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Borrow a Chromebook from the STCC Library."
 who = "Students."
+how = "Ask at the STCC Library."
 source = "https://www.stcc.edu/resources/quick-links/"
 checked = 2026-12-30
 found_by = "script"

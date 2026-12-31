@@ -7,7 +7,8 @@ name = "Green Mountain Transit fare-free pass"
 category = "transport"
 summary = "Unlimited rides on the regional bus network."
 who = "Current full-time students, faculty and staff."
-how = "Follow the steps on the university's page."
+how = "Follow the GMT website directions and download the Ride Ready By GMT app."
+limits = "Full-time students only."
 source = "https://www.uvm.edu/transportation/green-mountain-transit"
 checked = 2026-12-30
 

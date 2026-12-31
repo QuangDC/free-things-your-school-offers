@@ -46,16 +46,20 @@ checked = 2026-12-30
 name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
-who = "Students."
+who = "Current students."
+how = "Check out at library circulation desks, or use a OneCard at the laptop lockers in the Undergraduate Library."
+limits = "Availability varies by location. Laptop locker loans last up to 5 hours."
 source = "https://library.wayne.edu/spaces-tech/computing"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Equipment loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
-who = "Students."
+summary = "Borrow equipment such as chargers, graphing calculators or anatomy models."
+who = "Current students."
+how = "Ask at the UGL, Purdy/Kresge, Shiffman or Applebaum circulation desks."
+limits = "Availability varies by location."
 source = "https://library.wayne.edu/spaces-tech/computing"
 checked = 2026-12-30
 found_by = "script"

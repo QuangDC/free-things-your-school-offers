@@ -7,6 +7,7 @@ name = "Bus, shuttle or transit rides"
 category = "transport"
 summary = "Rides on a campus shuttle or local public transport."
 who = "Students."
+how = "Get a bus pass at the University Ticketing and Information Center in the University Union."
 source = "https://www.uwgb.edu/sustainability/initiatives/transportation/"
 checked = 2026-12-30
 found_by = "script"

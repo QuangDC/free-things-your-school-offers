@@ -12,10 +12,11 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Legal help"
+name = "Immigration travel legal consultation"
 category = "other"
-summary = "Basic legal advice or help."
-who = "Students."
+summary = "Free legal consultation about international travel and immigration status."
+who = "Students concerned about travel or immigration status."
+limits = "Only for travel and immigration status questions."
 source = "https://simons-rock.edu/campus-life/"
 checked = 2026-12-30
 found_by = "script"

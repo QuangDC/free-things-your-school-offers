@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.stockton.edu/counseling/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.stockton.edu/counseling/index.html)**: Talk with a counsellor through the school. Call for an appointment, walk in for urgent concerns, or use Uwill online. *For: Students.* Checked 2026-12-30 ✅ 🤖

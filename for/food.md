@@ -3,9 +3,9 @@
 
 **Good for:** Groceries and meals when money is short.
 
-439 offers · 422 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+437 offers · 420 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 318 schools
+## United States · 316 schools
 
 - **Abraham Baldwin Agricultural College**: [Food pantry](https://www.abac.edu/campus_life/pantry.html) 🤖
 - **Adelphi University**: [Food pantry](https://www.adelphi.edu/student-life/health-wellness-safety/) 🤖
@@ -176,7 +176,7 @@
 - **NHTI-Concord's Community College**: [Food pantry](https://lynx.nhti.edu/student-services/wellness-resources/) 🤖
 - **Norfolk State University**: [Spartan Food Pantry](https://www.nsu.edu/Campus-Life/Services-and-Resources/Campus-Life-and-Diversity/Spartan-Food-Pantry-Program)
 - **North Carolina Central University**: [Basic Needs Hub pantries](https://www.nccu.edu/dsa/nccu-resources/basic-needs-hub)
-- **North Dakota State College of Science**: [Food pantry](https://ndscs.edu/student-support/wellness-belonging/) 🤖
+- **North Dakota State College of Science**: [Wildcats Care Pantry hygiene products](https://ndscs.edu/student-support/wellness-belonging/) 🤖
 - **North Dakota State University**: [Food pantry](https://www.ndsu.edu/deanofstudents/basicneeds/food/little_free_pantry) 🤖
 - **North Hennepin Community College**: [Food pantry](https://www.nhcc.edu/student-resources) 🤖
 - **North Shore Community College**: [Food pantry](https://www.northshore.edu/support/wellness/food-insecurities.html) 🤖
@@ -204,7 +204,6 @@
 - **Parker University**: [Food pantry](https://www.parker.edu/give/) 🤖
 - **Pasadena City College**: [Food pantry](https://www.pasadena.edu/campus-life/lancer-pantry/index.php) 🤖
 - **Pasco-Hernando State College**: [Food pantry](https://phsc.edu/bobcat-pantry) 🤖
-- **Pearl River Community College**: [Food pantry](https://prcc.edu/prcc-opens-food-pantry-on-campus/) 🤖
 - **Pierce College at Puyallup**: [Food pantry](https://www.pierce.ctc.edu/student-life-support/student-life/food-hygiene-pantry.html) 🤖
 - **Pitt Community College**: [Food pantry](https://pittcc.edu/academics/student-development-services/counseling/food-pantry/) 🤖
 - **Porterville College**: [Food pantry](https://www.portervillecollege.edu/student-services/basic-needs-center/pirate-pantry.html) 🤖
@@ -316,7 +315,6 @@
 - **Weber State University**: [Food pantry](https://www.weber.edu/student-access-success/essentials.html) 🤖
 - **West Valley College**: [Meal Plan](https://www.westvalley.edu/freemeals/index.html) 🤖, [Food pantry](https://www.westvalley.edu/freemeals/index.html) 🤖
 - **West Virginia State University**: [Food pantry](https://wvstateu.edu/students/current-students/counseling-and-wellness-services/wvsu-food-pantry/) 🤖
-- **West Virginia University at Parkersburg**: [Food pantry](https://westliberty.edu/campus-life/student-services/food-pantry/) 🤖
 - **White Mountains Community College**: [The Cabinet food staples](https://www.wmcc.edu/student-experience/services-at-a-glance/) 🤖
 - **Whittier College**: [Food pantry](https://www.whittier.edu/the-rock/winter-2025/poet-pantry-grand-reopening) 🤖
 - **Widener University**: [Food pantry](https://www.widener.edu/profile/pride-pantry) 🤖

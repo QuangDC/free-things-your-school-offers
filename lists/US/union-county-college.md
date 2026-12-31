@@ -7,4 +7,4 @@
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.ucc.edu/campus-life/student-services/owls-career-closet/)**: Professional clothes for interviews and career events. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.ucc.edu/campus-life/student-services/owls-career-closet/)**: Professional clothes for interviews and career events. Walk in: Cranford, MacDonald Hall A104, or Elizabeth, Kellogg Building 111. *For: All students who need professional attire.* Checked 2026-12-30 ✅ 🤖

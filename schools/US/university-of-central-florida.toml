@@ -36,7 +36,9 @@ checked = 2026-12-30
 name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
-who = "Students."
+who = "Currently registered students who have paid the health fee."
+how = "Schedule online or call 407-UCF-2811; same-day drop-in is available."
+limits = "Short-term counseling."
 source = "https://caps.sswb.ucf.edu"
 checked = 2026-12-30
 found_by = "script"
@@ -46,19 +48,9 @@ name = "TalkCampus"
 category = "health"
 summary = "Online peer support between students."
 who = "Students."
+how = "Create a TalkCampus account with your UCF email address."
 source = "https://caps.sswb.ucf.edu/talkcampus/"
 checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "UCF Apps virtual software lab"
-category = "software"
-summary = "UCF Apps lets students run many academic programs, such as SPSS and Microsoft Office, from any device through a virtual lab."
-who = "UCF students"
-how = "Sign up at it.ucf.edu/ucf-apps/ as the news story describes."
-limits = "Some programs are only for certain courses and need an instructor request."
-source = "https://www.ucf.edu/news/excuses-ucf-apps-brings-learning-software-anytime-anywhere/"
-checked = 2026-12-31
 found_by = "script"
 
 [[offers]]
@@ -66,6 +58,7 @@ name = "Kurzweil 3000 literacy software"
 category = "software"
 summary = "Student Accessibility Services offers Kurzweil 3000, a reading and note-taking tool that reads text aloud and helps with writing."
 who = "UCF students (download request goes through Student Accessibility Services)"
+how = "Complete the Kurzweil Software Request form from Student Accessibility Services."
 source = "https://sas.sswb.ucf.edu/free-technology-resources/"
 checked = 2026-12-31
 found_by = "script"
@@ -75,6 +68,7 @@ name = "Genio Notes note-taking app license"
 category = "learning"
 summary = "Genio Notes is a note-taking app that records and annotates class audio. Student Accessibility Services offers a free license."
 who = "UCF students"
+how = "Complete the Genio Notes License Request form."
 source = "https://sas.sswb.ucf.edu/free-technology-resources/"
 checked = 2026-12-31
 found_by = "script"

@@ -7,4 +7,4 @@
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.wisconsin.edu/legal-support/)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Legal help](https://www.wisconsin.edu/legal-support/)**: Basic legal advice or help. Only for legal issues based in Wisconsin. Submit the Request for Assistance Form on the Law for Learners website. *For: Students.* Checked 2026-12-30 ✅ 🤖

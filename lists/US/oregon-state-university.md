@@ -25,7 +25,7 @@ Details for each one are under its field below.
 
 ## Printing · 1
 
-- **[Free printing](https://basicneeds.oregonstate.edu/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://basicneeds.oregonstate.edu/)**: A number of free printed pages or free printing on campus. Visit the Basic Needs Center, Champinefu Lodge, 1030 SW Madison Ave, Corvallis. *For: OSU students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 

@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.touro.edu/departments/wellness--counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.touro.edu/departments/wellness--counseling/)**: Talk with a counsellor through the school. Email wellness@touro.edu or call 646-565-6115. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -7,7 +7,7 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.buffalostate.edu/home/equipmentloan)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.buffalostate.edu/home/equipmentloan)**: Laptops provided by the school. Up to 30 days, no renewal. $5 per day if overdue; you pay for loss or damage. Reserve with the Equipment Loan form using your Buffalo State email. *For: Students, faculty and staff with a Bengal ID.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 

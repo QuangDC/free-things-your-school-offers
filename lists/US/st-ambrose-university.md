@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://sau.edu/academic-programs/bachelors/information-technology/ba-cybersecurity/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://sau.edu/academic-programs/bachelors/information-technology/ba-cybersecurity/)**: Tutoring outside class to help with your courses. Contact the Academic Coaching and Enrichment Center. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://sau.edu/life-at-sau/student-counseling-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://sau.edu/life-at-sau/student-counseling-services/)**: Talk with a counsellor through the school. Short-term counselling, usually a session every 2 to 3 weeks during the semester. *For: Students.* Checked 2026-12-30 ✅ 🤖

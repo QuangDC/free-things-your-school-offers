@@ -7,4 +7,4 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.uwstout.edu/life-stout/sustainability-stout/transportation/bus)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.uwstout.edu/life-stout/sustainability-stout/transportation/bus)**: Rides on a campus shuttle or local public transport. Campus route Monday to Friday in the school year; Community Route Monday to Saturday. Show your UW-Stout ID on the StoutRoute or Community Route bus. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

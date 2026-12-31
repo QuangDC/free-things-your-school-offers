@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Campus gym](https://www.sussex.edu/community/fitness-court/)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Counselling](https://www.sussex.edu/student-support/student-success-center/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.sussex.edu/student-support/student-success-center/)**: Talk with a counsellor through the school. Short-term counselling. Email the Personal Counseling Services contact on the Student Success Center page. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Outdoor Fitness Court](https://www.sussex.edu/community/fitness-court/)**: Outdoor bodyweight gym with seven exercise stations, plus a free app. Ages 14 and older. *For: Students and employees; also open to the community.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

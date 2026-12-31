@@ -17,12 +17,12 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.oakland.edu/erl/equipment/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.oakland.edu/erl/equipment/)**: Laptops provided by the school. Daily checkout for use in Pawley Hall; borrower pays for loss or damage. Reserve at the Educational Resources Lab; email sehstech@oakland.edu for a Windows or Mac laptop. *For: School of Education and Human Services students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.oakland.edu/online/online-student-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.oakland.edu/online/online-student-services/)**: Tutoring outside class to help with your courses. Use Academic Success Center drop-in tutoring, in person or online. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.oakland.edu/osi/pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.oakland.edu/osi/pantry/)**: Groceries from the school's food pantry. Walk in to the pantry in the Oakland Center; first-time shoppers are encouraged to fill the intake form. *For: Current OU students, staff and faculty.* Checked 2026-12-30 ✅ 🤖

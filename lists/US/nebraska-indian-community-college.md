@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.thenicc.edu/current-students/student-resources/office-365-faqs.php)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.thenicc.edu/current-students/student-resources/office-365-faqs.php)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 PCs or Macs and 5 tablets; ends when you graduate. Sign in to Office 365 with your school login and install from there. *For: Students.* Checked 2026-12-30 ✅ 🤖

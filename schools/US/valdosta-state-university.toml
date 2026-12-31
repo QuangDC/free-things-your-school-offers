@@ -5,8 +5,9 @@ website = "https://www.valdosta.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Free one-on-one peer tutoring through the Knack platform."
 who = "Students."
+how = "Sign in to VSU's Knack website with your MyVSU account and request a course."
 source = "https://www.valdosta.edu/academic-support-center/tutoring.php"
 checked = 2026-12-30
 found_by = "script"
@@ -15,7 +16,8 @@ found_by = "script"
 name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
-who = "Students."
+who = "Enrolled VSU students."
+how = "Call (229) 333-5940 for an appointment."
 source = "https://www.valdosta.edu/campus-life/health-recreation-and-wellness/counseling-center/faqs.php"
 checked = 2026-12-30
 found_by = "script"
@@ -24,7 +26,8 @@ found_by = "script"
 name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
-who = "Students."
+who = "Active VSU students."
+limits = "Up to 5 computers and 5 mobile devices; uninstall when you leave VSU."
 source = "https://www.valdosta.edu/technology-services-resources/microsoft365.php"
 checked = 2026-12-30
 found_by = "script"
@@ -36,17 +39,6 @@ summary = "Use of the campus fitness or recreation center."
 who = "Students."
 source = "https://www.valdosta.edu/campus-life/health-recreation-and-wellness/"
 checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Autodesk and Wolfram Mathematica software"
-category = "software"
-summary = "Free Autodesk design apps and Wolfram Mathematica software for students to install."
-who = "VSU students who verify with their VSU email address"
-how = "Enter your VSU email address on the school's verification step to get access."
-limits = "Needs VSU email verification. The notice is from 2024, so the steps may have changed."
-source = "https://www.valdosta.edu/about/news/releases/2024/10/technology-assistance-for-students-and-employees-during-virtual-instruction.php"
-checked = 2026-12-31
 found_by = "script"
 
 [[offers]]

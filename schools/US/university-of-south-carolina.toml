@@ -7,6 +7,8 @@ name = "Wall Street Journal"
 category = "news"
 summary = "Digital access to the Wall Street Journal."
 who = "Students and staff."
+how = "Register on WSJ.com with your university email address."
+limits = "For USC Columbia students, faculty and staff."
 source = "https://guides.library.sc.edu/az/databases"
 checked = 2026-12-30
 found_by = "script"
@@ -25,15 +27,7 @@ name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
 who = "Students."
+how = "Check out with your CarolinaCard at the Thomas Cooper Library Checkout Desk."
 source = "https://sc.edu/about/offices_and_divisions/university_libraries/find_services/borrow/index.php"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Tax return help"
-category = "other"
-summary = "Help with preparing a tax return."
-who = "Students."
-source = "https://www.sc.edu/study/colleges_schools/law/centers/taxpayer_assistance/vita/index.php"
 checked = 2026-12-30
 found_by = "script"

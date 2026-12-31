@@ -22,4 +22,4 @@ Details for each one are under its field below.
 
 ## Museums, films, sport and fun · 1
 
-- **[Kanopy](https://answers.sc4.edu/faq/355009)**: Stream films and documentaries. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[Kanopy](https://answers.sc4.edu/faq/355009)**: Stream films and documentaries. Selected titles only. Choose your college in Kanopy and sign in with your SC4 email. *For: Students and faculty.* Checked 2026-12-30 ❔ 🤖

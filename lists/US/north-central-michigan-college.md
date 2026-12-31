@@ -13,9 +13,9 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.ncmich.edu/academics/learning-support-services/)**: Microsoft Office 365 apps, including OneNote, available through the student Portal at no cost. Access Office 365 from your student Portal. *For: Enrolled North Central Michigan College students (page does not state eligibility in full).* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.ncmich.edu/academics/learning-support-services/)**: Microsoft Office 365 apps, including OneNote, available through the student Portal at no cost. Access Office 365 from your student Portal. *For: North Central Michigan College students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Campus gym](https://www.ncmich.edu/student-life/campus-housing/amenities.html)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Counselling](https://www.ncmich.edu/student-life/resources-for-success/counseling-services.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.ncmich.edu/student-life/campus-housing/amenities.html)**: Free gym and fitness center for students living in campus housing. The free offer on this page is for residents only. Attend the equipment and facility orientation first. *For: Students living in campus housing.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.ncmich.edu/student-life/resources-for-success/counseling-services.html)**: Talk with a counsellor through the school. Short-term counseling; referrals for longer-term needs. Call 231-348-6605 or book under Appointments \> Mental Health Counseling in your NCMC portal. *For: Currently enrolled NCMC students.* Checked 2026-12-30 ✅ 🤖

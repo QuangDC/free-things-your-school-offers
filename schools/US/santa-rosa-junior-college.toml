@@ -5,8 +5,9 @@ website = "https://www.santarosa.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free rides on Sonoma County Transit, Santa Rosa CityBus and Petaluma Transit."
 who = "Students."
+how = "Show your SRJC ID card with the current semester sticker."
 source = "https://maps.santarosa.edu/getting-to-campus"
 checked = 2026-12-30
 found_by = "script"
@@ -16,15 +17,18 @@ name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
 who = "Students and staff."
+how = "Show your SRJC ID card at the Tech Gear Desk in either library."
+limits = "Semester or 4-hour loans; $750 replacement fee if lost or damaged."
 source = "https://libraries.santarosa.edu/computers"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Calculator loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
-who = "Students."
+summary = "Short-term or semester-long calculator checkout from both libraries."
+who = "Current students with an SRJC ID."
+limits = "Cameras are for faculty and staff only."
 source = "https://libraries.santarosa.edu/computers"
 checked = 2026-12-30
 found_by = "script"

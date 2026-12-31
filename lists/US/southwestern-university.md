@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.southwestern.edu/library/infodesk/borrower-services/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.southwestern.edu/library/infodesk/borrower-services/)**: Laptops provided by the school. 7-day loans. Overdue fine $10 per day. Check one out at the library InfoDesk. *For: Southwestern students, faculty and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Printing · 1
 

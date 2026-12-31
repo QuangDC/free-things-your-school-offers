@@ -21,8 +21,8 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.rappahannock.edu/services-and-support/support-programs/transportation.html)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.rappahannock.edu/services-and-support/support-programs/transportation.html)**: Free Bay Transit rides to and from RCC campuses. Availability varies by county; repeated no-shows or same-day cancellations can suspend riding. Call Bay Transit at 877-869-6046 at least 24 hours ahead and show your RCC student ID. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.rappahannock.edu/services-and-support/support-programs/mental-health.html)**: Online counselling and health support. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.rappahannock.edu/services-and-support/support-programs/mental-health.html)**: Online counselling and health support. Students under 18 need parental permission. Log into myRCC and click the TimelyCare tile. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

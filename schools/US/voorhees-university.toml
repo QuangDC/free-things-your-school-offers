@@ -3,10 +3,11 @@ country = "US"
 website = "https://voorhees.edu/"
 
 [[offers]]
-name = "Tutoring"
+name = "Tutoring for TRIO Student Support Services members"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
-who = "Students."
+who = "TRIO SSS members: full-time, first-generation, low-income or disabled students who qualify."
+how = "Apply to TRIO SSS, then use its Self-Help Lab or book free tutoring."
 source = "https://voorhees.edu/division-of-academic-affairs/trio-student-support-services/"
 checked = 2026-12-30
 found_by = "script"

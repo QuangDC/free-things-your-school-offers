@@ -11,17 +11,14 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
-
-- **[Camera and equipment loans](https://www.utpb.edu/library/services/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
-
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.utpb.edu/university-offices/information-technology/students/software-distribution)**: Microsoft Office 365 apps, listed on UTPB's software distribution page as a free student product. *For: UTPB students.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.utpb.edu/university-offices/information-technology/students/software-distribution)**: Microsoft Office 365 apps, listed on UTPB's software distribution page as a free student product. Log in with your UTPB email and click Install Now on the software page. *For: UTPB students.* Checked 2026-12-31 ✅ 🤖
 
-## Laptops and equipment to borrow · 1
+## Laptops and equipment to borrow · 2
 
-- **[Laptops for students](https://www.utpb.edu/library/study-space-technology/borrow-laptop)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.utpb.edu/library/study-space-technology/borrow-laptop)**: Laptops provided by the school. 3 days, renewable twice for 3 more days. Ask at the Library Services Desk with your student ID and sign the agreement. *For: Currently enrolled students in good standing.* Checked 2026-12-30 ❔ 🤖
+- **[Wi-Fi hotspot loans](https://www.utpb.edu/library/services/)**: Borrow a mobile hotspot from the library for a week or a semester. Not available between semesters. Fill out the Library Equipment Lending User Agreement Form. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 

@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://www.unco.edu/library/)**: Digital access to the New York Times. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[New York Times](https://www.unco.edu/library/)**: Digital access to the New York Times. Download the NYT app and sign in with your UNC email and password. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.unco.edu/information-management-technology/services/hardware-software-printing/microsoft-office-365/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.unco.edu/information-management-technology/services/hardware-software-printing/microsoft-office-365/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Install on up to five computers and five mobile devices. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.unco.edu/campus-life/health-well-being/)**: Talk with a counsellor through the school. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.unco.edu/campus-life/health-well-being/)**: Talk with a counsellor through the school. *For: UNC students.* Checked 2026-12-30 ✅ 🤖

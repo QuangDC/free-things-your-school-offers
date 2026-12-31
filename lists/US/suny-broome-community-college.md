@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://sunybroome.edu/studentsuccesscenter/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://sunybroome.edu/studentsuccesscenter/)**: Tutoring outside class to help with your courses. Visit the Student Success Center, Library Room 017, or call 607-778-5038. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
@@ -25,5 +25,5 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://sunybroome.edu/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Togetherall](https://sunybroome.edu/counseling/togetherall/)**: Anonymous online peer support for mental health. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://sunybroome.edu/counseling/)**: Talk with a counsellor through the school. Short-term counselling. Visit Counseling Services, The Commons, Room 102. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Togetherall](https://sunybroome.edu/counseling/togetherall/)**: Anonymous online peer support for mental health. On Togetherall choose Register, then I'm from a university or college, and use your student email. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.wallawalla.edu/academics/libraries/more/borrowing-materials)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://www.wallawalla.edu/academics/libraries/more/borrowing-materials)**: Borrow equipment such as cameras, projectors or calculators. Borrow at the Library Information Desk with your WWU ID; large equipment needs a signed agreement. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 

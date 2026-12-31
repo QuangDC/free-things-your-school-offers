@@ -5,8 +5,9 @@ website = "https://uapb.edu/"
 [[offers]]
 name = "Camera and equipment loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Use library equipment such as laptops, digital cameras and LCD projectors."
 who = "Students."
+how = "Ask at the library with a current UAPB ID, username and password."
 source = "https://uapb.edu/academics/john-brown-watson-memorial-library/"
 checked = 2026-12-30
 found_by = "script"

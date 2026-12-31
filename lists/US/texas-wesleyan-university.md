@@ -13,15 +13,15 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[Grammarly](https://westlibrary.txwes.edu/research/tools/grammarly)**: Paid version of the writing assistant. *For: Students and staff.* Also for: AI tools. Checked 2026-12-30 ✅ 🤖
+- **[Grammarly](https://westlibrary.txwes.edu/research/tools/grammarly)**: Paid version of the writing assistant. Use the Grammarly SSO sign-in with your TXWES email. *For: Students and staff.* Also for: AI tools. Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.txwes.edu/academics/academic-advising-and-student-success/lyons-success-center/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.txwes.edu/academics/academic-advising-and-student-success/lyons-success-center/tutoring)**: Tutoring outside class to help with your courses. Book a tutor through the Lyons Success Center page, or use Brainfuse in Canvas. *For: Undergraduates; graduate students can use Brainfuse online.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://westlibrary.txwes.edu/tech/printing)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://westlibrary.txwes.edu/tech/printing)**: A number of free printed pages or free printing on campus. $25 per semester; unused balance does not carry over. Print through your PaperCut account. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

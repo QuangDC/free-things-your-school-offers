@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.unthealth.edu/students/care-and-civility/mental-health-counseling-community-resources.html)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.unthealth.edu/students/care-and-civility/mental-health-counseling-community-resources.html)**: Online counselling and health support. Nine scheduled counseling visits per academic year. Register with your school email at timelycare.com/unthsc or in the TimelyCare app. *For: UNT Health Fort Worth students.* Checked 2026-12-30 ✅ 🤖

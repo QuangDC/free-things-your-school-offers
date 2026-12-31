@@ -3,10 +3,11 @@ country = "US"
 website = "https://www.sussex.edu/"
 
 [[offers]]
-name = "Campus gym"
+name = "Outdoor Fitness Court"
 category = "health"
-summary = "Use of the campus fitness or recreation center."
-who = "Students."
+summary = "Outdoor bodyweight gym with seven exercise stations, plus a free app."
+who = "Students and employees; also open to the community."
+limits = "Ages 14 and older."
 source = "https://www.sussex.edu/community/fitness-court/"
 checked = 2026-12-30
 found_by = "script"
@@ -16,6 +17,8 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Email the Personal Counseling Services contact on the Student Success Center page."
+limits = "Short-term counselling."
 source = "https://www.sussex.edu/student-support/student-success-center/"
 checked = 2026-12-30
 found_by = "script"

@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.oakton.edu/academics/academic-services/learning-center/tutoring.php)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.oakton.edu/academics/academic-services/learning-center/tutoring.php)**: Tutoring outside class to help with your courses. Up to two appointments (90 minutes) a day and four future bookings. Log in to myOakton for schedules; drop in or book at Des Plaines, Skokie or online. *For: Oakton students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.oakton.edu/life-at-oakton/health-and-wellness/counseling.php)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.oakton.edu/life-at-oakton/health-and-wellness/counseling.php)**: Talk with a counsellor through the school. Single-session and short-term counseling. Complete the online request form, or call 847-635-1885 or email wellness@oakton.edu. *For: Currently enrolled Oakton students.* Checked 2026-12-30 ✅ 🤖

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Wisconsin-Whitewater
 
-**7 offers** · [School website](https://www.uww.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-wisconsin-whitewater.toml)
+**6 offers** · [School website](https://www.uww.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-wisconsin-whitewater.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Printing · 1
 
-- **[Free printing](https://www.uww.edu/its/services/printing)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.uww.edu/its/services/printing)**: Free black-and-white printing in the General Access computer labs. Black and white only for university-related materials; use is monitored. Print in the General Access labs with an active Net-ID. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
@@ -29,9 +29,8 @@ Details for each one are under its field below.
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.uww.edu/students)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.uww.edu/students)**: Free professional clothing, shoes and accessories for internships and jobs. Visit the Warhawk Success Closet, McCutchan Hall room 226, Whitewater campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Legal, tax and money help · 2
+## Legal, tax and money help · 1
 
 - **[Legal help](https://www.uww.edu/students)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Tax return help](https://www.uww.edu/cobe/knowledge-centers/volunteer-income-tax-assistance)**: Help with preparing a tax return. *For: Students.* Checked 2026-12-30 ✅ 🤖

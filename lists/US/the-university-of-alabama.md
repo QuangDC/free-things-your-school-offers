@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.lib.ua.edu/using-the-library/equipment/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.lib.ua.edu/using-the-library/equipment/)**: Laptops provided by the school. 72-hour checkout needs a reservation; otherwise 4 hours in the library unless noted. Reserve 72-hour laptops online or check one out at a library desk. *For: Students.* Checked 2026-12-30 ❔ 🤖

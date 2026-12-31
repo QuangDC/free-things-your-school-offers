@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://springarbor.edu/about/offices-and-schools/academic-support-center/tutoring-and-academic-support-programs.php)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://springarbor.edu/about/offices-and-schools/academic-support-center/tutoring-and-academic-support-programs.php)**: Tutoring outside class to help with your courses. Call ext. 1481 or visit the Academic Support Center, lower level of the Student Center. *For: Traditional undergraduate students.* Checked 2026-12-30 ✅ 🤖

@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 2
 
-- **[Brainfuse](https://www.southernwv.edu/current-students/student-services/)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ❔ 🤖
-- **[Tutoring](https://www.southernwv.edu/current-students/student-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Brainfuse](https://www.southernwv.edu/current-students/student-services/)**: Live online tutoring. Sign in to Brightspace and open the Brainfuse link on your course homepage. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Tutoring](https://www.southernwv.edu/current-students/student-services/)**: Tutoring outside class to help with your courses. Drop by the Learning Studio or email tutor@southernwv.edu for Zoom tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

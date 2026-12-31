@@ -26,4 +26,4 @@ Details for each one are under its field below.
 
 ## Legal, tax and money help · 1
 
-- **[Tax return help](https://www.pace.edu/iss/legal-and-financial-resources/international-student-and-scholar-tax-obligations)**: Help with preparing a tax return. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tax return help](https://www.pace.edu/iss/legal-and-financial-resources/international-student-and-scholar-tax-obligations)**: Free Sprintax tax preparation software for international students and scholars. You print, sign and mail the return yourself. Register for Sprintax and enter the unique code Pace emails each February. *For: International students and scholars.* Checked 2026-12-30 ✅ 🤖

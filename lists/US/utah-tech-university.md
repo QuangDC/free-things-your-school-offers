@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://utahtech.edu/adcenter/adc-tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring for disability-center registered students](https://utahtech.edu/adcenter/adc-tutoring/)**: Free math, biology and English writing tutoring from the Accessibility and Disability Center. Only for listed math and biology courses and English writing; limitations may apply. Schedule sessions in advance on Navigate. *For: Students registered with the Accessibility and Disability Center.* Checked 2026-12-30 ✅ 🤖

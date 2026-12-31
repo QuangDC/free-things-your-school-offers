@@ -17,15 +17,15 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.park.edu/resources/equipmentcheckout)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.park.edu/resources/equipmentcheckout)**: Laptops provided by the school. Loan lasts the semester. Request at the information desk in Norrington Center with your ParkID. *For: Currently enrolled Park students.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.park.edu/life-park/parkville/park-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.park.edu/life-park/parkville/park-pantry/)**: Groceries from the school's food pantry. Set opening hours: Mon, Tue, Sat 1-5; Fri 9-12. Use your Student ID card at Labor Hall/Intramural Field House next to the Breckon domes. *For: Enrolled Park students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.park.edu/life-park/counseling-center-health-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.park.edu/life-park/counseling-center-health-services/)**: Talk with a counsellor through the school. Only for students who live in Missouri or Kansas. Email counselingappointments@park.edu or stop by Mackay Hall, Room 27. *For: Park students living in Missouri or Kansas.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

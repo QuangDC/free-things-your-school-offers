@@ -5,8 +5,10 @@ website = "https://www.ucla.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Fare-free rides on select LA County transit, plus the free BruinBus."
+who = "Undergraduates (Bruin U-Pass) and eligible graduate students (Bruin Grad Pass)."
+how = "Request the pass through UCLA Transportation; board BruinBus at any stop."
+limits = "Only participating transit agencies; graduate pass is funded by student fees."
 source = "https://transportation.ucla.edu/getting-to-ucla/public-transit"
 checked = 2026-12-30
 found_by = "script"
@@ -17,14 +19,5 @@ category = "software"
 summary = "Microsoft 365 Office apps and services, provided free to current UCLA students through the university."
 who = "Current UCLA students"
 source = "https://career.ucla.edu/resources/student-access-to-microsoft-office-365-education/"
-checked = 2026-12-31
-found_by = "script"
-
-[[offers]]
-name = "LinkedIn Learning via UCLA Anderson"
-category = "learning"
-summary = "LinkedIn Learning course licenses that UCLA Anderson School of Management provides for its students and staff."
-who = "UCLA Anderson students and staff"
-source = "https://www.anderson.ucla.edu/news-and-events/free-access-linkedin-learning"
 checked = 2026-12-31
 found_by = "script"

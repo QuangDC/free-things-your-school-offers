@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.shawnee.edu/academics/tutoring/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.shawnee.edu/academics/tutoring/index.html)**: Tutoring outside class to help with your courses. Request a tutor or visit the Math Success or Writing Center. *For: Currently registered students, including College Credit Plus.* Checked 2026-12-30 ✅ 🤖

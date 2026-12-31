@@ -15,4 +15,4 @@ Details for each one are under its field below.
 
 - **[Campus gym](https://www.utrgv.edu/student-life/wellness-and-support/index.htm)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[Counselling](https://www.utrgv.edu/student-life/wellness-and-support/index.htm)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.utrgv.edu/counseling/services/timelycare/index.htm)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.utrgv.edu/counseling/services/timelycare/index.htm)**: Online counselling and health support. 9 scheduled counseling visits a year, only within the U.S. Go to timelycare.com/utrgv or download the TimelyCare app. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring included with tuition](https://my.uiw.edu/wlc/frequently-asked-questions.html)**: Writing and Learning Center tutoring, which the FAQ says costs nothing extra beyond tuition. Covers undergraduate courses at the Broadway campus only; graduate coursework is referred elsewhere. *For: Current undergraduate students taking courses at the Broadway campus.* Checked 2026-12-31 ✅ 🤖
+- **[Tutoring included with tuition](https://my.uiw.edu/wlc/frequently-asked-questions.html)**: Writing and Learning Center tutoring, which the FAQ says costs nothing extra beyond tuition. Covers undergraduate courses at the Broadway campus only; graduate coursework is referred elsewhere. Book via GoUIW, call 210-829-3870, or email wlc@uiwtx.edu. *For: Current undergraduate students taking courses at the Broadway campus.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.uiw.edu/studentlife/via-u-pass-benefit.html)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free VIA semester bus pass (limited)](https://www.uiw.edu/studentlife/via-u-pass-benefit.html)**: A limited number of free VIA bus passes for students who struggle with transportation. Limited number; renew each semester; special events excluded. Email campuslife@uiwtx.edu with your name and student ID for the eligibility form. *For: Full-time main campus students with transportation insecurity.* Checked 2026-12-30 ✅ 🤖

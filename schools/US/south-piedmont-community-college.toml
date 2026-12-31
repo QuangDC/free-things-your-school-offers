@@ -5,17 +5,21 @@ website = "https://spcc.edu/"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Borrow a library laptop for the semester or the day."
 who = "Students."
+how = "Ask at either campus library."
+limits = "First come, first served; some are on-campus day loans."
 source = "https://spcc.edu/student-life-resources/libraries/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Tutoring"
+name = "Literacy tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Free one-on-one tutoring to improve literacy skills."
 who = "Students."
+how = "Email rlightsey@spcc.edu."
+limits = "Literacy skills only."
 source = "https://spcc.edu/student-life-resources/off-campus-support-services/"
 checked = 2026-12-30
 found_by = "script"

@@ -11,10 +11,6 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
-
-- **[Camera and equipment loans](https://library.ucr.edu/using-the-library/technology-equipment)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
-
 ## Engineering and architecture · 5
 
 - **[ANSYS](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders)**: Engineering simulation software, free to BCOE students through the Student Technology Fee. Find it in the ITS Software Catalog in the IT service portal. *For: BCOE (engineering) students.* Checked 2026-12-31 ✅ 🤖
@@ -31,17 +27,18 @@ Details for each one are under its field below.
 
 - **[Microsoft 365](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders)**: UCR's IT blog says students can get academic software such as Microsoft Office 365, ArcGIS and MATLAB from the ITS catalog at no charge. Only titles in the catalog are offered. Find the titles in the ITS Software Catalog in the IT service portal and download them. *For: UC Riverside students.* Checked 2026-12-31 ✅ 🤖
 
-## Laptops and equipment to borrow · 1
+## Laptops and equipment to borrow · 2
 
-- **[Laptops for students](https://library.ucr.edu/about/faqs)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.ucr.edu/about/faqs)**: Laptops provided by the school. Check one out at an ITS Laptop Kiosk in Rivera or Orbach Library. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Library equipment loans](https://library.ucr.edu/using-the-library/technology-equipment)**: Borrow chargers, calculators, headphones, bike locks and gaming consoles. Ask at the Orbach or Rivera Circulation Desk with a valid R'Card or library card. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.ucr.edu/current-students)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.ucr.edu/current-students)**: Free rides on Riverside Transit Agency buses. Show your R'Card on RTA buses. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Period products](https://studentwellness.ucr.edu/)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Period products](https://studentwellness.ucr.edu/)**: Pads and tampons on campus. Pick them up at The Well (well.ucr.edu). *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

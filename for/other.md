@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-487 offers · 363 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+486 offers · 363 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 116 schools
 
@@ -94,7 +94,7 @@
 - **University of California, Irvine**: [AWS Credits Portal for cloud computing](https://www.oit.uci.edu/tag/aws/) 🤖
 - **University of California, Riverside**: [COMSOL](https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders) 🤖
 - **University of Central Arkansas**: [ReadSpeaker text-to-speech software](https://uca.edu/oars/understanding-accessibility/assistive-technology/) 🤖
-- **University of Central Florida**: [UCF Apps virtual software lab](https://www.ucf.edu/news/excuses-ucf-apps-brings-learning-software-anytime-anywhere/) 🤖, [Kurzweil 3000 literacy software](https://sas.sswb.ucf.edu/free-technology-resources/) 🤖
+- **University of Central Florida**: [Kurzweil 3000 literacy software](https://sas.sswb.ucf.edu/free-technology-resources/) 🤖
 - **University of Colorado Denver**: [Interpersonal violence support (Phoenix Center)](https://www.cudenver.edu/counseling-center/resources) 🤖
 - **University of Florida**: [UFApps software collection](https://it.ufl.edu/services/for-students/) 🤖
 - **University of Louisville**: [Google Workspace](https://louisville.edu/its/its-students) 🤖, [One-on-one tech help (iTech Connect)](https://louisville.edu/its/support/helpdesk) 🤖

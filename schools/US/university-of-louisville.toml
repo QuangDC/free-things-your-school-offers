@@ -43,10 +43,12 @@ source = "https://student.louisville.edu/student-success-center/savyguide"
 checked = 2026-12-30
 
 [[offers]]
-name = "Campus gym"
+name = "Recreation center equipment loans"
 category = "health"
-summary = "Use of the campus fitness or recreation center."
+summary = "Borrow balls, rackets, yoga mats, towels, locks and more at the Student Recreation Center."
 who = "Students."
+how = "Ask the SRC front desk and return items when done."
+limits = "Unreturned items can get your account suspended."
 source = "https://student.louisville.edu/campus-recreation/play/campus-recreation-sport-equipment-availability"
 checked = 2026-12-30
 found_by = "script"
@@ -56,6 +58,7 @@ name = "LinkedIn Learning"
 category = "learning"
 summary = "Online video courses on tech, business, software and creative skills, offered through the university's digital learning center."
 who = "Current UofL students, signed in with their UofL email."
+how = "Sign in to LinkedIn Learning with userId@louisville.edu."
 limits = "Access is for current members of the university. A LinkedIn profile is optional."
 source = "https://louisville.edu/digital-transformation/learn/linkedin-learning/students/students"
 checked = 2026-12-31

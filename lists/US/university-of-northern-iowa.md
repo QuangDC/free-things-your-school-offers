@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning courses](https://it.uni.edu/elearning/tools/linkedin-learning)**: Online courses on software, business and creative skills from LinkedIn Learning, with access through the UNI login. *For: UNI students, faculty and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
+- **[LinkedIn Learning courses](https://it.uni.edu/elearning/tools/linkedin-learning)**: Online courses on software, business and creative skills from LinkedIn Learning, with access through the UNI login. Log in from the UNI eLearning LinkedIn Learning page. *For: UNI students, faculty and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://library.uni.edu)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[New York Times](https://library.uni.edu)**: Digital access to the New York Times. Use the "Claim Your Access" link on the Rod Library website. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

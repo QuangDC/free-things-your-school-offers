@@ -13,19 +13,19 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.normandale.edu/student-experience/health.html)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.normandale.edu/student-experience/health.html)**: The Student Resource Center can explain how to get a free laptop. Help is through basic-needs financial assistance; a laptop is not promised to everyone. Contact the Student Resource Center. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.normandale.edu/current-students/tutoring-and-support/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.normandale.edu/current-students/tutoring-and-support/index.html)**: Tutoring outside class to help with your courses. Visit the Tutoring Center in C2190, or email tutoringcenter@normandale.edu (952-358-8624). *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.normandale.edu/current-students/get-involved/kopp-center.html)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.normandale.edu/current-students/get-involved/kopp-center.html)**: Rides on a campus shuttle or local public transport. Pick up the Universal Bus Pass at the Information Desk in the Kopp Center. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://www.normandale.edu/current-students/get-involved/wellness-recreation.html)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.normandale.edu/current-students/get-involved/wellness-recreation.html)**: Use of the campus fitness or recreation center. Under 17 and PSEO students need a parent's signature. Bring your student ID and gym shoes; sign a liability waiver on your first visit. *For: Currently enrolled Normandale students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

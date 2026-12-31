@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://sites.rhodes.edu/barret/how-do-i-install-microsoft-office)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://sites.rhodes.edu/barret/how-do-i-install-microsoft-office)**: Microsoft Office apps such as Word, Excel and PowerPoint. Only while you are at Rhodes. Go to office.rhodes.edu and log in with your Rhodes email. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 2
 
@@ -26,4 +26,4 @@ Details for each one are under its field below.
 
 ## Finding a job · 1
 
-- **[Career closet](https://sites.rhodes.edu/careerservices/information-students/rhodes-career-closet)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://sites.rhodes.edu/careerservices/information-students/rhodes-career-closet)**: Professional clothes for interviews and career events. One whole outfit per semester; single items as needed. Visit weekdays 8:30am to 5pm or book through Handshake. *For: Students.* Checked 2026-12-30 ✅ 🤖

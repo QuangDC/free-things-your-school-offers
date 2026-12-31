@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.nwmissouri.edu/wellness/counseling/index.htm)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.nwmissouri.edu/wellness/counseling/index.htm)**: Talk with a counsellor through the school. Call Wellness Services at 660.562.1348, Monday to Friday 8am to 5pm. *For: Students in on-campus classes; Online Professional students opt in.* Checked 2026-12-30 ✅ 🤖

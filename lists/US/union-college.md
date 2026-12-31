@@ -17,9 +17,9 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.union.edu/schaffer-library/student-resources)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.union.edu/schaffer-library/student-resources)**: Laptops provided by the school. First-come, first-served; availability may vary. Check out at the Schaffer Library Service Desk. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.union.edu/counseling-center)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.union.edu/counseling-center)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.union.edu/counseling-center)**: Talk with a counsellor through the school. No long-term counseling; $30 fee for an intake or follow-up not canceled 24 hours ahead. Call (518) 388-6161 to schedule a consultation appointment. *For: Currently enrolled students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.union.edu/counseling-center)**: Online counselling and health support. Six hour-long counseling appointments a year; TalkNow immediate support is unlimited. Use the TimelyCare website or app. *For: Enrolled students.* Checked 2026-12-30 ✅ 🤖

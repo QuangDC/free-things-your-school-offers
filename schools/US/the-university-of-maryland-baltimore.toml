@@ -16,6 +16,7 @@ name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."
 who = "Students."
+how = "Order with the online form, then pick up from lockers in the SMC Campus Center."
 source = "https://www.umaryland.edu/ssle/student-pantry/"
 checked = 2026-12-30
 found_by = "script"

@@ -14,26 +14,20 @@ found_by = "script"
 [[offers]]
 name = "Free printing"
 category = "printing"
-summary = "A number of free printed pages or free printing on campus."
+summary = "Free black-and-white printing in the General Access computer labs."
 who = "Students."
+how = "Print in the General Access labs with an active Net-ID."
+limits = "Black and white only for university-related materials; use is monitored."
 source = "https://www.uww.edu/its/services/printing"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Tax return help"
-category = "other"
-summary = "Help with preparing a tax return."
-who = "Students."
-source = "https://www.uww.edu/cobe/knowledge-centers/volunteer-income-tax-assistance"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
 name = "Career closet"
 category = "career"
-summary = "Professional clothes for interviews and career events."
+summary = "Free professional clothing, shoes and accessories for internships and jobs."
 who = "Students."
+how = "Visit the Warhawk Success Closet, McCutchan Hall room 226, Whitewater campus."
 source = "https://www.uww.edu/students"
 checked = 2026-12-30
 found_by = "script"

@@ -7,4 +7,4 @@
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.brockport.edu/support/student-affairs/basic-needs/clothing/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.brockport.edu/support/student-affairs/basic-needs/clothing/)**: Professional clothes for interviews and career events. Visit Dailey Hall, 2nd floor (Mon-Fri 9-5), or email career@brockport.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -25,4 +25,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://students.uwrf.edu/recreation)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://students.uwrf.edu/recreation)**: Use of the campus fitness or recreation center. Open recreation is free; free fitness center access needs enrolment in 8 or more credits. *For: Students.* Checked 2026-12-30 ✅ 🤖

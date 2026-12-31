@@ -3,15 +3,6 @@ country = "US"
 website = "https://www.rockford.edu/"
 
 [[offers]]
-name = "Career closet"
-category = "career"
-summary = "Professional clothes for interviews and career events."
-who = "Students."
-source = "https://www.rockford.edu/calendar-item/ru-career-closet/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Microsoft 365"
 category = "software"
 summary = "Student email plus the cloud Microsoft suite and digital Office 365 downloads."

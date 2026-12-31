@@ -23,7 +23,7 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://ncwu.edu/campus-life/student-resources/transit/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://ncwu.edu/campus-life/student-resources/transit/)**: Free shuttle to shops and banks around Rocky Mount. Mondays 3 pm and Tuesdays 6:30 pm in term; first 14 students in line. Bring your NC Wesleyan ID to the library parking lot pickup. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

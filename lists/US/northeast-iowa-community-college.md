@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.nicc.edu/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.nicc.edu/counseling/)**: Talk with a counsellor through the school. Contact a counselor at the Calmar or Peosta campus, in person or by phone (563-562-3263). *For: Students.* Checked 2026-12-30 ✅ 🤖

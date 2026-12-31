@@ -13,16 +13,16 @@ Details for each one are under its field below.
 
 ## Engineering and architecture · 1
 
-- **[ArcGIS](https://tech.rochester.edu/software/arcgis/)**: Make maps and analyse spatial data. *For: Students and staff.* Also for: Science, maths and data. Checked 2026-12-30 ❔ 🤖
+- **[ArcGIS](https://tech.rochester.edu/software/arcgis/)**: Make maps and analyse spatial data. Others pay $450. *For: Arts and Sciences and Hajim School students and staff.* Also for: Science, maths and data. Checked 2026-12-30 ❔ 🤖
 
 ## Business, economics and marketing · 1
 
-- **[Coursera for Campus courses](https://careereducation.rochester.edu/resources/coursera/)**: Online course catalog from Coursera with over 3,000 free courses for students to take on their own time. *For: All University of Rochester students.* Also for: Help with classes. Checked 2026-12-31 ✅ 🤖
+- **[Coursera for Campus courses](https://careereducation.rochester.edu/resources/coursera/)**: Online course catalog from Coursera with over 3,000 free courses for students to take on their own time. Over 3,000 free courses; other courses are paid. Use the "Log Into Coursera" button on the Greene Center page. *For: All University of Rochester students.* Also for: Help with classes. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://tech.rochester.edu/services/microsoft-365/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://tech.rochester.edu/services/microsoft-365/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Install on up to five computers or devices. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://adminfinance.rochester.edu/parking-transportation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Safe Ride late-night transportation](https://adminfinance.rochester.edu/parking-transportation/)**: Free late-night rides between campus and residential areas. Only when shuttles are not running. *For: Students.* Checked 2026-12-30 ✅ 🤖

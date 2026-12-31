@@ -5,8 +5,10 @@ website = "https://www.scsu.edu/"
 [[offers]]
 name = "TimelyCare"
 category = "health"
-summary = "Online counselling and health support."
-who = "Students."
+summary = "Free 24/7 virtual mental health support through TimelyCare."
+who = "Current SC State students."
+how = "Register on the TimelyCare app with your SCSU email."
+limits = "Not for emergencies or crisis situations."
 source = "https://www.scsu.edu/counseling_center/index.php"
 checked = 2026-12-30
 found_by = "script"

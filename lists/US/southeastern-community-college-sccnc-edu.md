@@ -11,7 +11,7 @@
 
 ## Food · 1
 
-- **[Food pantry](https://sccnc.edu/rams-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://sccnc.edu/rams-pantry/)**: Groceries from the school's food pantry. Twice a month; only one student per household. Email to book an appointment and bring your current SCC ID. *For: Currently enrolled students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

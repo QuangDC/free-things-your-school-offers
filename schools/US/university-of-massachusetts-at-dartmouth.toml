@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.umassd.edu/"
 
 [[offers]]
-name = "Adobe Creative Cloud"
+name = "Adobe Creative Cloud in computer labs"
 category = "software"
-summary = "Adobe apps for design, photo and video."
-who = "Students and staff."
+summary = "Adobe Creative Cloud apps on public computer lab machines."
+who = "Students."
+how = "Use the computers in the public labs."
+limits = "Not for installation on personal computers; faculty and staff licensing differs."
 source = "https://www.umassd.edu/cits/software/"
 checked = 2026-12-30
 found_by = "script"

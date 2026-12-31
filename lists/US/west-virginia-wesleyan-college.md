@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.wvwc.edu/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.wvwc.edu/counseling/)**: Free consultation, crisis support and short-term counseling. Short-term. Community Care therapist sessions are billed to your insurance. Email counseling@wvwc.edu to set up a session. *For: All undergraduate and graduate students.* Checked 2026-12-30 ✅ 🤖

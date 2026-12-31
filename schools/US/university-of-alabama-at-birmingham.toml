@@ -35,6 +35,7 @@ name = "Adobe Creative Cloud"
 category = "software"
 summary = "Adobe Creative Cloud apps, provided free to UAB students through UAB IT."
 who = "UAB students"
+how = "Sign in at adobe.com with your UAB email, choosing Company or School Account."
 limits = "Student access lasts while you are enrolled or employed at UAB."
 source = "https://www.uab.edu/it/home/tech-solutions/adobe"
 checked = 2026-12-31

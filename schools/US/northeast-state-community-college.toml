@@ -3,19 +3,12 @@ country = "US"
 website = "https://www.northeaststate.edu/"
 
 [[offers]]
-name = "Microsoft 365"
-category = "software"
-summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
-who = "Students."
-source = "https://www.northeaststate.edu/students/adult-learners.html"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
-who = "Students."
+who = "Enrolled Northeast State students aged 18 and over."
+how = "Email counseling@northeaststate.edu or call 423-354-2587 for an intake appointment."
+limits = "Short-term counseling."
 source = "https://www.northeaststate.edu/student-services/counseling/"
 checked = 2026-12-30
 found_by = "script"
@@ -24,7 +17,9 @@ found_by = "script"
 name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
-who = "Students."
+who = "Currently enrolled Northeast State students."
+how = "Email TLC@NortheastState.edu, or open Tutor.com from your D2L course page."
+limits = "Not every subject is offered at every campus."
 source = "https://www.northeaststate.edu/academic-affairs/academic-services/tutoring-schedule.html"
 checked = 2026-12-30
 found_by = "script"

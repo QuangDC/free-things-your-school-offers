@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.stedwards.edu/campus-life/student-support/campus-safety/parking-commute-options)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.stedwards.edu/campus-life/student-support/campus-safety/parking-commute-options)**: Free CapMetro bus pass for students living in campus housing. Commuters only get discounted paid passes. Fill out the Bus Pass Request Form. *For: Students living in campus housing.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

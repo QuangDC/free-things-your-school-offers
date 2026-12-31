@@ -35,19 +35,19 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.uwyo.edu/step/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.uwyo.edu/step/index.html)**: Free one-on-one tutoring by students in more than 100 classes. Book through the Penji app or visit the STEP Tutor Center, Coe Library Level 1. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://microlab.uwyo.edu/print/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://microlab.uwyo.edu/print/)**: 150 free black-and-white pages of lab printing each semester. 150 pages per semester; unused credit rolls over; extra pages are paid. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.uwyo.edu/dos/student-resources/food-pantry.html)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.uwyo.edu/dos/student-resources/food-pantry.html)**: Groceries from the school's food pantry. Appointment based; walk-in spots are not guaranteed. Make a PantrySoft account and book a visit; Wyoming Union Room 012. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.uwyo.edu/ucc/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.uwyo.edu/ucc/index.html)**: Talk with a counsellor through the school. Call (307) 766-2187 or visit Knight Hall 341 to schedule. *For: UW students enrolled on campus.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 

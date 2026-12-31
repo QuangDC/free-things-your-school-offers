@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.taylor.edu/about/offices/counseling-center/faqs)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.taylor.edu/about/offices/counseling-center/faqs)**: Talk with a counsellor through the school. Email the counseling center or call 765-998-5222. *For: Students.* Checked 2026-12-30 ✅ 🤖

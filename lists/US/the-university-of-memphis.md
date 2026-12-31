@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365 with Copilot](https://www.memphis.edu/umtech/solutions/software/software.php)**: Word, Excel, Outlook, Teams and Copilot on personal computers under the campus licence. University sign-in required; the licence is funded by a compulsory student technology fee. Sign in with your UofM account and install from the umTech software page. *For: UofM students, faculty and staff.* Also for: AI tools. Checked 2026-12-30 ❔
+- **[Microsoft 365 with Copilot](https://www.memphis.edu/umtech/solutions/software/software.php)**: Word, Excel, Outlook, Teams and Copilot on personal computers under the campus licence. University sign-in required. Sign in with your UofM account and install from the umTech software page. *For: UofM students, faculty and staff.* Also for: AI tools. Checked 2026-12-30 ❔
 
 ## Help with classes · 1
 
@@ -25,8 +25,8 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.memphis.edu/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.memphis.edu/counseling/)**: Talk with a counsellor through the school. Psychological assessments cost a fee. Visit 214 Wilder Tower or the virtual waiting room; no appointment needed for a first visit. *For: Students with 6+ credit hours (1+ in summer), and full-time dissertation students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.memphis.edu/firstgen/careercloset/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.memphis.edu/firstgen/careercloset/)**: Professional clothes for interviews and career events. By appointment only; checkout suits must be returned within four days. Book a Calendly appointment and bring your student ID. *For: Current undergraduate and graduate students.* Checked 2026-12-30 ✅ 🤖

@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 2
 
-- **[Microsoft 365](https://www.upt.pitt.edu/students/student-life/computer-center)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.upt.pitt.edu/students/student-life/computer-center)**: Microsoft Office apps such as Word, Excel and PowerPoint. Use the University's Software Download Service. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[OneDrive](https://www.titusville.pitt.edu/students/student-life/computer-center)**: Free Microsoft OneDrive cloud storage through your Pitt account. Sign in with your Pitt account. *For: All students.* Checked 2026-12-31 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.upt.pitt.edu/students/student-life/computer-center)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.upt.pitt.edu/students/student-life/computer-center)**: A number of free printed pages or free printing on campus. 900 pages per semester. Print at the Broadhurst Science Center computer labs. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 

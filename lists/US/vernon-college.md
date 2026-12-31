@@ -7,4 +7,4 @@
 
 ## Food · 1
 
-- **[Food pantry](https://www.vernoncollege.edu/food-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.vernoncollege.edu/food-pantry)**: Groceries from the school's food pantry. Once a month. Submit the online order form and wait about 48 hours for your pickup time. *For: Students enrolled that semester.* Checked 2026-12-30 ✅ 🤖

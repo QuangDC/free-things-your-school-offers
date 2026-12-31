@@ -5,8 +5,10 @@ website = "https://www.wvwc.edu/"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
+summary = "Free consultation, crisis support and short-term counseling."
+who = "All undergraduate and graduate students."
+how = "Email counseling@wvwc.edu to set up a session."
+limits = "Short-term. Community Care therapist sessions are billed to your insurance."
 source = "https://www.wvwc.edu/counseling/"
 checked = 2026-12-30
 found_by = "script"

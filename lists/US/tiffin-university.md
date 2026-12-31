@@ -17,23 +17,23 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.tiffin.edu/student-support/pfeiffer-library/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.tiffin.edu/student-support/pfeiffer-library/)**: Laptops provided by the school. Check out at the library's main desk. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.tiffin.edu/student-support/murphy-academic-support-center/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.tiffin.edu/student-support/murphy-academic-support-center/tutoring/)**: Tutoring outside class to help with your courses. Fall and spring semesters only. Fill in the Tutor Request Form or call 419.448.3324. *For: Enrolled undergraduate students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.tiffin.edu/student-support/pfeiffer-library/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.tiffin.edu/student-support/pfeiffer-library/)**: A number of free printed pages or free printing on campus. Black and white only. Print on the library computers. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.tiffin.edu/life-at-tu/airport-shuttle-service/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Airport shuttle to Detroit (DTW)](https://www.tiffin.edu/life-at-tu/airport-shuttle-service/)**: A free university shuttle to Detroit airport around the start and end of semesters. Set dates only; $75 charge if you don't show up. Send the airport shuttle request form before the deadline. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.tiffin.edu/life-at-tu/dragon-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.tiffin.edu/life-at-tu/dragon-pantry/)**: Groceries from the school's food pantry. Up to 10 items per order, two orders a week. Order with the form on the TU Portal and pick up at the Gillmor Student Center. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

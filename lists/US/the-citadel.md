@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.citadel.edu/its/multimedia-services/multimedia-equipment-for-checkout/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Multimedia equipment loans](https://www.citadel.edu/its/multimedia-services/multimedia-equipment-for-checkout/)**: Borrow projectors and other multimedia equipment for college activities. Citadel-related use only; up to one week. Email multimedia@citadel.edu at least one week ahead. *For: Actively enrolled students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,8 +21,8 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.citadel.edu/its/multimedia-services/multimedia-equipment-for-checkout/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Presentation laptop loans](https://www.citadel.edu/its/multimedia-services/multimedia-equipment-for-checkout/)**: Borrow a laptop for an on-campus presentation when no equipped classroom is available. Not for personal use; cadets can't borrow overnight; up to one week. Email multimedia@citadel.edu at least one week ahead. *For: Actively enrolled students.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.citadel.edu/veterans/veteran-and-active-duty-student-resources/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.citadel.edu/veterans/veteran-and-active-duty-student-resources/)**: Groceries from the school's food pantry. Visit the Veteran Student Success Center at 573 Huger Street. *For: Veteran and active duty students.* Checked 2026-12-30 ✅ 🤖

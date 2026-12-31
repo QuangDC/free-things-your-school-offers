@@ -7,4 +7,4 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://ww1.oswego.edu/transportation)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://ww1.oswego.edu/transportation)**: Free campus shuttle loop; free city buses with a Student Association sticker. City routes need a paid SA sticker. Syracuse trips cost $2 each way. Show your SUNY Oswego ID; buy the SA sticker at the Campus Center Box Office for city buses. *For: Students.* Checked 2026-12-30 ✅ 🤖

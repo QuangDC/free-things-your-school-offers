@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.catholic.edu/student-experience/advising-student-support)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.catholic.edu/student-experience/advising-student-support)**: Tutoring outside class to help with your courses. Contact the Center for Academic and Career Success. *For: Students.* Checked 2026-12-30 ✅ 🤖

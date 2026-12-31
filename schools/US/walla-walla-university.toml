@@ -7,6 +7,7 @@ name = "Camera and equipment loans"
 category = "hardware"
 summary = "Borrow equipment such as cameras, projectors or calculators."
 who = "Students."
+how = "Borrow at the Library Information Desk with your WWU ID; large equipment needs a signed agreement."
 source = "https://www.wallawalla.edu/academics/libraries/more/borrowing-materials"
 checked = 2026-12-30
 found_by = "script"

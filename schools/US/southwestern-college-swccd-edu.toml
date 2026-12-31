@@ -6,16 +6,19 @@ website = "https://www.swccd.edu/"
 name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."
-who = "Students."
+who = "Currently enrolled SWC students."
+how = "Sign in with your student ID; no forms or proof of income needed."
 source = "https://www.swccd.edu/student-support/jag-kitchen/index.aspx"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Laptops for students"
+name = "Laptop loan in the CHEL Learning Community"
 category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
+summary = "Laptop on loan for students in the year-long CHEL Learning Community."
+who = "The first 15 students in the CHEL Learning Community."
+how = "Join the CHEL Learning Community."
+limits = "First 15 students only, while they are in the programme."
 source = "https://www.swccd.edu/student-life/learning-communities/index.aspx"
 checked = 2026-12-30
 found_by = "script"

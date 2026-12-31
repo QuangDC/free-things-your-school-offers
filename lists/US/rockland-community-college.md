@@ -21,8 +21,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://sunyrockland.edu/services/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://sunyrockland.edu/services/tutoring/)**: Tutoring outside class to help with your courses. Drop in or book through myRCC's Tutoring icon; 24/7 online support is available. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://sunyrockland.edu/services/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://sunyrockland.edu/services/counseling/)**: Talk with a counsellor through the school. Short-term counselling. Email the Counseling Center for an in-person or virtual appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖

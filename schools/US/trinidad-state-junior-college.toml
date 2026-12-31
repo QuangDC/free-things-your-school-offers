@@ -5,8 +5,9 @@ website = "https://www.trinidadstate.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Free tutoring on writing projects at the library's Writing Lab."
 who = "Students."
+how = "Visit the Writing Lab on the library's main floor, weekdays 8-5."
 source = "https://www.trinidadstate.edu/library/index.html"
 checked = 2026-12-30
 found_by = "script"

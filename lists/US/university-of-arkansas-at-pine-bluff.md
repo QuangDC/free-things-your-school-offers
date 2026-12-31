@@ -7,4 +7,4 @@
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://uapb.edu/academics/john-brown-watson-memorial-library/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://uapb.edu/academics/john-brown-watson-memorial-library/)**: Use library equipment such as laptops, digital cameras and LCD projectors. Ask at the library with a current UAPB ID, username and password. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖

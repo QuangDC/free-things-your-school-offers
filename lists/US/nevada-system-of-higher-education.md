@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://nshe.nevada.edu/system-administration/departments/asa/students/counseling-and-support/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://nshe.nevada.edu/system-administration/departments/asa/students/counseling-and-support/)**: Each Nevada public college runs its own counseling; this page links to them. Free is stated only for College of Southern Nevada. Open your college's counseling page from the NSHE list. *For: Students.* Checked 2026-12-30 ✅ 🤖

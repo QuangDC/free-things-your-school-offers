@@ -5,8 +5,10 @@ website = "https://www.pace.edu/"
 [[offers]]
 name = "Tax return help"
 category = "other"
-summary = "Help with preparing a tax return."
-who = "Students."
+summary = "Free Sprintax tax preparation software for international students and scholars."
+who = "International students and scholars."
+how = "Register for Sprintax and enter the unique code Pace emails each February."
+limits = "You print, sign and mail the return yourself."
 source = "https://www.pace.edu/iss/legal-and-financial-resources/international-student-and-scholar-tax-obligations"
 checked = 2026-12-30
 found_by = "script"

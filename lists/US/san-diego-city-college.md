@@ -11,9 +11,9 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://www.sdcity.edu/about/leadership/student-services/hsi.aspx)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Laptop and calculator loans (Yo Soy STEM)](https://www.sdcity.edu/about/leadership/student-services/hsi.aspx)**: Daily laptop and calculator checkout on campus for Yo Soy STEM students. Yo Soy STEM students only. *For: Yo Soy STEM students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 
@@ -25,7 +25,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.sdcity.edu/students/services/tlc/index.aspx)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.sdcity.edu/students/services/tlc/index.aspx)**: Tutoring outside class to help with your courses. For students enrolled in City courses. Visit L-205 or use eTutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
@@ -38,4 +38,4 @@ Details for each one are under its field below.
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.sdcity.edu/about/leadership/student-services/undocumented-resource-center.aspx)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Legal help](https://www.sdcity.edu/about/leadership/student-services/undocumented-resource-center.aspx)**: Referrals to free immigration legal services through the Undocumented Resource Center. Immigration matters only; not general legal advice. Visit the URC or make an appointment. *For: Undocumented or mixed-status students.* Checked 2026-12-30 ✅ 🤖

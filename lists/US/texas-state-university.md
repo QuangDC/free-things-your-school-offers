@@ -7,13 +7,13 @@
 
 ## Software and subscriptions · 3
 
-[Canva](https://brand.txst.edu/resources/templates/canva.html), [LinkedIn Learning online courses](https://services.txst.edu/TDClient/39/ITAC/Requests/ServiceDet?ID=138), [TimelyCare](https://www.counseling.txst.edu/timelycare.html)
+[Canva Pro](https://brand.txst.edu/resources/templates/canva.html), [LinkedIn Learning online courses](https://services.txst.edu/TDClient/39/ITAC/Requests/ServiceDet?ID=138), [TimelyCare](https://www.counseling.txst.edu/timelycare.html)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Canva](https://brand.txst.edu/resources/templates/canva.html)**: Easy online design tool. *For: Students.* Also for: Business, economics and marketing. Checked 2026-12-30 ✅ 🤖
+- **[Canva Pro](https://brand.txst.edu/resources/templates/canva.html)**: Easy online design tool. Contact the IT Assistance Center (ITAC) for login information. *For: Students.* Also for: Business, economics and marketing. Checked 2026-12-30 ✅ 🤖
 
 ## Business, economics and marketing · 1
 
@@ -29,7 +29,7 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.counseling.txst.edu/timelycare.html)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.counseling.txst.edu/timelycare.html)**: Online counselling and health support. 24/7 on-demand support; 9 scheduled counselling visits per year, reset on August 1. Go to timelycare.com/txst or download the TimelyCare app. *For: Enrolled and incoming students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 

@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.tntech.edu/library/learning-center.php)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.tntech.edu/library/learning-center.php)**: Tutoring outside class to help with your courses. By appointment only. Book an appointment in Navigate360. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.tntech.edu/studentlife/campus.php)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.tntech.edu/studentlife/campus.php)**: Rides on a campus shuttle or local public transport. Show your student ID on CATS buses. *For: Students.* Checked 2026-12-30 ✅ 🤖

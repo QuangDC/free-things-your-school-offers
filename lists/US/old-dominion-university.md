@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.odu.edu/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.odu.edu/tutoring)**: Tutoring outside class to help with your courses. Graduate students are directed to course professors. Use BrainFuse inside any Canvas course, or visit the on-campus tutoring centers. *For: ODU Main Campus students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.odu.edu/career-leadership/pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://www.odu.edu/career-leadership/pantry)**: Groceries from the school's food pantry. Once per week; open Tuesdays 10 a.m. to 3 p.m. Walk in at 1525 Webb Student Center, or pre-order online by noon the day before pickup. *For: Students enrolled in the current semester.* Checked 2026-12-30 ❔ 🤖

@@ -15,4 +15,4 @@
 
 ## Museums, films, sport and fun · 1
 
-- **[Wednesday movie tickets](https://umaine.edu/mainecard/use/)**: A free film every Wednesday at Black Bear Cinemas. Wednesdays only. Show your mobile ID at the box office. *For: Students with a MaineCard.* Checked 2026-12-30 ✅
+- **[Wednesday movie tickets](https://umaine.edu/mainecard/use/)**: A free show every Wednesday at Black Bear Cinemas. Wednesdays only. Show your mobile ID at the box office. *For: Students with a MaineCard.* Checked 2026-12-30 ✅

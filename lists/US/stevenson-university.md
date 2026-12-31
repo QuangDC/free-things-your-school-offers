@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.stevenson.edu/academics/student-success/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.stevenson.edu/academics/student-success/)**: Tutoring outside class to help with your courses. Log in to TutorTrac with your SU Single Sign-On to book. *For: Students.* Checked 2026-12-30 ✅ 🤖

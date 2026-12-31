@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[Wall Street Journal](https://www.slu.edu/business/current-students/wall-street-journal.php)**: Digital access to the Wall Street Journal. *For: Students and staff.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ❔ 🤖
+- **[Wall Street Journal](https://www.slu.edu/business/current-students/wall-street-journal.php)**: Digital access to the Wall Street Journal. *For: Chaifetz School of Business students and faculty.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ❔ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 
@@ -29,5 +29,5 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.slu.edu/current-students/index.php)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.slu.edu/current-students/index.php)**: Talk with a counsellor through the school. Call 314-977-8255 (TALK). *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[TimelyCare](https://www.slu.edu/life-at-slu/campus-recreation-wellness/mental-health-resources.php)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖

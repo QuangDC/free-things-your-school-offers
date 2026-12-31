@@ -7,6 +7,7 @@ name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
 who = "Students."
+how = "Borrow at the Clark Library service desk with your UP ID."
 source = "https://www.up.edu/library/borrow-request/index.html"
 checked = 2026-12-30
 found_by = "script"

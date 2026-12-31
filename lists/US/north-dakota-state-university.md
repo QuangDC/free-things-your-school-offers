@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 2
 
-- **[Microsoft 365](https://kb.ndsu.edu/100617)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
-- **[Non-Microsoft software and anti-virus](https://kb.ndsu.edu/it/99782)**: NDSU licenses several programs, including anti-virus, anti-spam and utility software, that students can download at no charge. *For: Students, faculty and staff with an NDSU login.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://kb.ndsu.edu/100617)**: Microsoft Office apps such as Word, Excel and PowerPoint. Must connect to the internet every 30 days to verify eligibility. Log in to Microsoft 365 with your NDUS email, then use Install and more. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Non-Microsoft software and anti-virus](https://kb.ndsu.edu/it/99782)**: NDSU licenses several programs, including anti-virus, anti-spam and utility software, that students can download at no charge. Log in at NDSU's Software Downloads page. *For: Students, faculty and staff with an NDSU login.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
@@ -22,7 +22,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.ndsu.edu/ace/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.ndsu.edu/ace/tutoring)**: Tutoring outside class to help with your courses. Mainly 100 and 200-level courses; no ACE tutoring in summer (use Brainfuse). Book through Bison Advise or drop in at the lower level of West Dining. *For: Currently enrolled NDSU students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
@@ -30,8 +30,8 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.ndsu.edu/deanofstudents/basicneeds/food/little_free_pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.ndsu.edu/deanofstudents/basicneeds/food/little_free_pantry)**: Groceries from the school's food pantry. While items last. Take items from the Little Free Pantry in the Memorial Union or Barry Hall 104; no application. *For: Anyone in need.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Tax return help](https://www.ndsu.edu/business/tax-prep)**: Help with preparing a tax return. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tax return help](https://www.ndsu.edu/business/tax-prep)**: Help with preparing a tax return. Spring dates only; no Schedule C or F; nonresident international students not eligible. Walk in to Barry Hall 272 on the listed Tuesday evenings, 6 to 9 pm; bring ID and tax documents. *For: Students and community members with basic returns who are US citizens or resident aliens.* Checked 2026-12-30 ✅ 🤖

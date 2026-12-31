@@ -37,6 +37,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Book online, call 408-924-2587 or email peerconnections@sjsu.edu."
 source = "https://www.sjsu.edu/peerconnections/programs/tutoring.php"
 checked = 2026-12-30
 found_by = "script"

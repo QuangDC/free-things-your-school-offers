@@ -7,7 +7,7 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.sfc.edu/student-life/cll)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.sfc.edu/student-life/cll)**: A loaner laptop or iPad through the SFC Tech program. Email the Center for Learning and Leadership for the SFC Tech application. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 

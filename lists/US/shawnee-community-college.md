@@ -11,8 +11,8 @@
 
 ## Printing · 1
 
-- **[Free printing](https://www.shawneecc.edu/trio/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.shawneecc.edu/trio/)**: Free printing in the TRiO Student Support Services computer lab. Program takes 160 students; waiting list. *For: Students in the TRiO SSS program (first-generation, low-income or disabled).* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://shawneecc.edu/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://shawneecc.edu/counseling/)**: Talk with a counsellor through the school. Short-term individual counselling. *For: Students.* Checked 2026-12-30 ✅ 🤖

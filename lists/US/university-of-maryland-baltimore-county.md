@@ -7,7 +7,7 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.umbc.edu/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptop and Chromebook loans](https://library.umbc.edu/)**: Borrow a laptop or Chromebook from the library. Loans last seven days. Place a hold or ask at the Circulation Desk. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 1
 
@@ -15,4 +15,4 @@
 
 ## Food · 1
 
-- **[Retriever Essentials food and care items](https://campuslife.umbc.edu/belonging/commuters/)**: Non-perishable food, fresh produce and personal care items. Intended for students who need the support. Contact or visit Retriever Essentials on campus. *For: Students in need.* Checked 2026-12-30 ✅
+- **[Retriever Essentials food and care items](https://campuslife.umbc.edu/belonging/commuters/)**: Non-perishable food, fresh produce and personal care items. Intended for students who need the support. Use the Retriever Essentials program on campus. *For: Students in need.* Checked 2026-12-30 ✅

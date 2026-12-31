@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.thomasmore.edu/academics/student-success/thomas-more-success-center/icg-peer-tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.thomasmore.edu/academics/student-success/thomas-more-success-center/icg-peer-tutoring/)**: Tutoring outside class to help with your courses. Schedule online, or walk in for select subjects at the Benedictine Library. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.southflorida.edu/current-students/student-support-resources/tutoring-learning-center)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.southflorida.edu/current-students/student-support-resources/tutoring-learning-center)**: Free tutoring in math, writing, and anatomy and physiology. Brainfuse: two free hours per term; more on request. Walk in or book at libcal.southflorida.edu; Brainfuse is in Brightspace. *For: Students.* Checked 2026-12-30 ✅ 🤖

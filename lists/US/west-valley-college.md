@@ -7,11 +7,11 @@
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.westvalley.edu/library/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera loans](https://www.westvalley.edu/library/)**: Borrow a camera and accessories from the library. One camera at a time, 10 days, renewable once. Bring ID to the Information desk and sign an equipment loan agreement. *For: WVC students, staff and faculty.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.westvalley.edu/library/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.westvalley.edu/library/)**: Laptops provided by the school. Lent for the semester; laptops must be returned in person. Use the library's Textbooks 'n' Technology (TnT) program. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 2
 

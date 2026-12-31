@@ -17,5 +17,5 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.nctc.edu/lions/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.nctc.edu/lions/timelycare/)**: Online counselling and health support. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.nctc.edu/lions/counseling/)**: Talk with a counsellor through the school. Short-term counseling, by appointment. Email counseling@nctc.edu or book with a counselor on the Corinth or Gainesville campus. *For: Currently enrolled students aged 18 and over.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.nctc.edu/lions/timelycare/)**: Online counselling and health support. 9 scheduled counseling and 6 psychiatry sessions a year; TalkNow unlimited. Create an account with your NCTC email and date of birth, on the web or in the TimelyCare app. *For: Current NCTC students (and part-time employees).* Checked 2026-12-30 ✅ 🤖

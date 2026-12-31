@@ -22,4 +22,4 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 2
 
 - **[Nutrition resources for special diets](https://www.albany.edu/residential-life/policies-procedures/housing-license)**: Nutrition help for food allergies, medical or psychological conditions and dietary preferences. See the dining Health and Wellness webpage. *For: Students with allergies, conditions or special dietary preferences.* Checked 2026-12-31 ✅ 🤖
-- **[TimelyCare](https://www.albany.edu/health-well-being/timelycare)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.albany.edu/health-well-being/timelycare)**: Online counselling and health support. Scheduled counselling: 12 visits per year. No scheduled counselling or medical care while studying abroad. Create a TimelyCare account with your UAlbany email address. *For: Currently enrolled students.* Checked 2026-12-30 ✅ 🤖

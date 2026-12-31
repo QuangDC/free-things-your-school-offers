@@ -14,8 +14,10 @@ found_by = "script"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Free CapMetro bus pass for students living in campus housing."
+who = "Students living in campus housing."
+how = "Fill out the Bus Pass Request Form."
+limits = "Commuters only get discounted paid passes."
 source = "https://www.stedwards.edu/campus-life/student-support/campus-safety/parking-commute-options"
 checked = 2026-12-30
 found_by = "script"

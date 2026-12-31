@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.esf.edu/computing/services/software.php)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.esf.edu/computing/services/software.php)**: Microsoft Office apps such as Word, Excel and PowerPoint. Download on up to 5 devices. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.esf.edu/graduate/life/transportation.php)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.esf.edu/graduate/life/transportation.php)**: Free rides on campus area buses. Show your ESF ID card on the bus. *For: Students.* Checked 2026-12-30 ✅ 🤖

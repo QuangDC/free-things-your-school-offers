@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.sullivan.edu/student-services/counseling-center)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.sullivan.edu/student-services/counseling-center)**: Talk with a counsellor through the school. Up to 7 free individual sessions per calendar year; group sessions are unlimited. Contact the counsellor at 502-451-8262 or treeves@waynecorp.com. *For: Students.* Checked 2026-12-30 ✅ 🤖

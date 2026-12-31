@@ -3,28 +3,12 @@ country = "US"
 website = "https://www.salisbury.edu/"
 
 [[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-source = "https://www.salisbury.edu/administration/administration-and-finance-offices/financial-services/inventory-control/equipment-procedures.aspx"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Tutoring"
-category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
-source = "https://www.salisbury.edu/academic-offices/education/may-literacy-center/tutoring.aspx"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "TimelyCare"
 category = "health"
 summary = "Online counselling and health support."
 who = "Students."
+how = "Use the TimelyCare app or site and register with your gulls.salisbury.edu email."
+limits = "Up to 12 scheduled sessions per academic year; TalkNow is 24/7."
 source = "https://www.salisbury.edu/administration/student-affairs/counseling-center/timelycare/"
 checked = 2026-12-30
 found_by = "script"

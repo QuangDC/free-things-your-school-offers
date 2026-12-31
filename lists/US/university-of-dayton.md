@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://udayton.edu/success/learning-resources/tutoring.php)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://udayton.edu/success/learning-resources/tutoring.php)**: Tutoring outside class to help with your courses. Selected courses only; by appointment. Book a one-on-one appointment through the Student Success Network. *For: UD students.* Checked 2026-12-30 ✅ 🤖

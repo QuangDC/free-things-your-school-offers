@@ -13,10 +13,11 @@ source = "https://web.uri.edu/ecc/guide-to-services/"
 checked = 2026-12-30
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "RIPTA bus rides (U-Pass)"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free rides on RIPTA buses at any time."
 who = "Students and staff."
+how = "Show your URI ID card when boarding."
 source = "https://web.uri.edu/commuter-housing/"
 checked = 2026-12-30
 found_by = "script"

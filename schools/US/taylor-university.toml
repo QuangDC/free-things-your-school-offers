@@ -7,6 +7,7 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Email the counseling center or call 765-998-5222."
 source = "https://www.taylor.edu/about/offices/counseling-center/faqs"
 checked = 2026-12-30
 found_by = "script"

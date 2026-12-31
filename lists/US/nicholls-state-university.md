@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.nicholls.edu/academic-services-center/tutorial-and-academic-enhancement-center/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.nicholls.edu/academic-services-center/tutorial-and-academic-enhancement-center/)**: Online tutoring on Tutor.com; in-person tutoring is free only for some math courses. 10 free Tutor.com hours; in-person is $25 a semester except Math 100, 115 and 116. Open tutor.com through the Tutoring Center course in Canvas. *For: Students.* Checked 2026-12-30 ✅ 🤖

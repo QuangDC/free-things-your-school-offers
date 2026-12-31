@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.sheltonstate.edu/instruction-workforce-development/elearning/technology-recommendations/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.sheltonstate.edu/instruction-workforce-development/elearning/technology-recommendations/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Download it from your MyShelton homepage. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.sheltonstate.edu/instruction-workforce-development/instruction-services-resources/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.sheltonstate.edu/instruction-workforce-development/instruction-services-resources/tutoring/)**: Free tutoring and 24/7 online tutoring through Brainfuse. *For: Currently enrolled Shelton State students.* Checked 2026-12-30 ✅ 🤖

@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Go through the Advising & Career Development Center."
 source = "https://www.wku.edu/studentlife/academicresources.php"
 checked = 2026-12-30
 found_by = "script"

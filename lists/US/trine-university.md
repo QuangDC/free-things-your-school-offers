@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.trine.edu/library/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://www.trine.edu/library/)**: Borrow equipment such as cameras, projectors or calculators. Equipment for 7 days; calculators for 2 hours. Use your Trine ID at the library. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -29,5 +29,5 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Campus gym](https://www.trine.edu/student-affairs/campus-life/athletic-facilities/index.aspx)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Counselling](https://www.trine.edu/student-affairs/student-support-services/counseling.aspx)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.trine.edu/student-affairs/campus-life/athletic-facilities/index.aspx)**: Use of the campus fitness or recreation center. Only when the facilities are not used by Trine teams. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.trine.edu/student-affairs/student-support-services/counseling.aspx)**: Talk with a counsellor through the school. Email counseling@trine.edu to schedule an appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖

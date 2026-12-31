@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.usm.edu/dean-students/eagles-nest-food-pantry.php)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://www.usm.edu/dean-students/eagles-nest-food-pantry.php)**: Groceries from the school's food pantry. Visit The Hub basement on Fridays from 9 AM to 4 PM. *For: Students and staff in need.* Checked 2026-12-30 ❔ 🤖

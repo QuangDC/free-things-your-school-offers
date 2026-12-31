@@ -8,6 +8,6 @@ category = "news"
 summary = "Personal newspaper accounts paid for by student government, including NYT Cooking and Games."
 who = "U-M students."
 how = "Follow the activation links on the Central Student Government page."
-limits = "Funded by Central Student Government, so it depends on that funding continuing."
+limits = "Until you graduate; Cooking and Games access is renewed each year."
 source = "https://www.csg.umich.edu/subscriptions"
 checked = 2026-12-30

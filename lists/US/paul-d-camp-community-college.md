@@ -13,9 +13,9 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.pdc.edu/student-services/campus-resources/microsoft-student-advantage-program)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.pdc.edu/student-services/campus-resources/microsoft-student-advantage-program)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 devices; no college help desk support. Go to the Office 365 download site and sign in with your student email. *For: Current students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 2
 
-- **[Brainfuse](https://www.pdc.edu/student-services/academic-support/brainfuse-online-tutoring)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Tutoring](https://www.pdc.edu/student-services/academic-support/brainfuse-online-tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Brainfuse](https://www.pdc.edu/student-services/academic-support/brainfuse-online-tutoring)**: Live online tutoring. Open Brainfuse from your Canvas course site. *For: Camp Community College students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.pdc.edu/student-services/academic-support/brainfuse-online-tutoring)**: Tutoring outside class to help with your courses. Open Brainfuse from your Canvas course site. *For: Camp Community College students.* Checked 2026-12-30 ✅ 🤖

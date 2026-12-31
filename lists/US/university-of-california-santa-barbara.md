@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Engineering and architecture · 2
 
-- **[Makerspace and 3D printing](https://www.library.ucsb.edu/makerspace)**: Use of a makerspace or 3D printers. *For: Students and staff.* Also for: Laptops and equipment to borrow, Printing. Checked 2026-12-30 ✅ 🤖
+- **[Makerspace and 3D printing](https://www.library.ucsb.edu/makerspace)**: Use of a makerspace or 3D printers. Equipment such as 3D printers needs extra Canvas modules and a short in-person training. Complete the Makerspace Canvas introduction module, then drop in. *For: UCSB students, faculty and staff.* Also for: Laptops and equipment to borrow, Printing. Checked 2026-12-30 ✅ 🤖
 - **[MATLAB](https://www.software.ucsb.edu/software-catalog/matlab)**: Programming and maths software for numerical computing and plotting. Only UCSB employees and students may download MATLAB to personal computers. Open the UCSB MathWorks download page and create a MathWorks account with your UCSB email. *For: UCSB students, faculty and staff.* Also for: Science, maths and data. Checked 2026-12-31 ❔ 🤖
 
 ## Science, maths and data · 1
@@ -22,4 +22,4 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Graduate student laptop loan](https://basicneeds.ucsb.edu/resources/technology-resources)**: Free laptop loan for graduate students whose own laptop is damaged or unusable, run with the Graduate Student Association. Loan lasts 10 weeks or until the end of the quarter; can be renewed for 10 more weeks. *For: Enrolled UCSB graduate students who meet the program rules.* Checked 2026-12-31 ✅ 🤖
+- **[Graduate student laptop loan](https://basicneeds.ucsb.edu/resources/technology-resources)**: Free laptop loan for graduate students whose own laptop is damaged or unusable, run with the Graduate Student Association. 10 laptops; enrolled 4+ units; loan up to 10 weeks or the quarter, renewable for 10 weeks. Submit the Basic Needs Tech Request form. *For: Enrolled UCSB graduate students who meet the program rules.* Checked 2026-12-31 ✅ 🤖

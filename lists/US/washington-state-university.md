@@ -26,7 +26,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://vancouver.wsu.edu/student-life-support/basic-needs/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://vancouver.wsu.edu/student-life-support/basic-needs/)**: Laptops provided by the school. WSU Vancouver only; first come, first served. Call or visit the WSU Vancouver Library to check availability. *For: WSU Vancouver students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
@@ -34,12 +34,12 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://vancouver.wsu.edu/student-life-support/basic-needs/cougar-food-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://vancouver.wsu.edu/student-life-support/basic-needs/cougar-food-pantry/)**: Groceries from the school's food pantry. WSU Vancouver campus only; one visit a week. Visit during open hours with your CougarCard. *For: WSU Vancouver students and Clark College nursing students at that campus.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Campus gym](https://vancouver.wsu.edu/student-life-support/campus-facilities/fitness-center/)**: Use of the campus fitness or recreation center. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
-- **[Counselling](https://vancouver.wsu.edu/student-life-support/student-wellness/counseling-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://vancouver.wsu.edu/student-life-support/campus-facilities/fitness-center/)**: Use of the campus fitness or recreation center. WSU Vancouver campus. Bring a valid CougarCard to the Fitness Center. *For: Current WSU Vancouver students, faculty and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://vancouver.wsu.edu/student-life-support/student-wellness/counseling-services/)**: Talk with a counsellor through the school. Short-term counselling; WSU Vancouver. Call 360-546-9238, email van.counseling@wsu.edu or visit the Student Wellness Center. *For: Currently enrolled WSU Vancouver students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 

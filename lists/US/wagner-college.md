@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://wagner.edu/campus-life/resources/sexual-misconduct/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://wagner.edu/campus-life/resources/sexual-misconduct/)**: Talk with a counsellor through the school. See an on-campus counselor at Wagner's Center for Health and Wellness. *For: Enrolled students.* Checked 2026-12-30 ✅ 🤖

@@ -3,20 +3,13 @@ country = "US"
 website = "https://www.uvu.edu/"
 
 [[offers]]
-name = "Laptops for students"
+name = "Laptop and hotspot loans"
 category = "hardware"
 summary = "Laptops provided by the school."
-who = "Students."
+who = "Current semester UVU students."
+how = "Borrow at the Fulton Library Circulation Desk with photo ID and a signed Borrower Agreement."
+limits = "First come, first served; return at semester end; you pay for damage."
 source = "https://www.uvu.edu/library/services/equipment/laptop.html"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Grammarly"
-category = "software"
-summary = "Paid version of the writing assistant."
-who = "Students."
-source = "https://www.uvu.edu/euts/software/index.html"
 checked = 2026-12-30
 found_by = "script"
 

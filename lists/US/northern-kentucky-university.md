@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Engineering and architecture · 1
 
-- **[Makerspace and 3D printing](https://www.nku.edu/library/spaces/makerspace/index.html)**: Use of a makerspace or 3D printers. *For: Students and staff.* Also for: Laptops and equipment to borrow, Printing. Checked 2026-12-30 ✅ 🤖
+- **[Makerspace and 3D printing](https://www.nku.edu/library/spaces/makerspace/index.html)**: Use of a makerspace or 3D printers. NKU All Card may be checked; 3D prints up to 12 hours; limited free materials; no commercial work. Fill in the access and usage agreement form; walk in during open hours in LA 524. *For: Students and staff.* Also for: Laptops and equipment to borrow, Printing. Checked 2026-12-30 ✅ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 
@@ -21,8 +21,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://servicedesk.nku.edu/TDClient/2436/Portal/KB/ArticleDet?ID=122641)**: Free Microsoft Office 365 licence for Word, Excel, PowerPoint and OneNote, usable on personal computers and tablets. Up to five Windows or Mac computers or tablets; licence ends when you leave the university. Install on your own computers and tablets. *For: Current NKU students, faculty and staff.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://servicedesk.nku.edu/TDClient/2436/Portal/KB/ArticleDet?ID=122641)**: Free Microsoft Office 365 licence for Word, Excel, PowerPoint and OneNote, usable on personal computers and tablets. Up to five Windows or Mac computers or tablets; licence ends when you leave the university. Sign in to NKU Webmail, open the apps panel and install from Office apps & devices. *For: Current NKU students, faculty and staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.nku.edu/counseling-services/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.nku.edu/counseling-services/index.html)**: Talk with a counsellor through the school. The free price is stated for individual counseling sessions. Schedule an appointment: (859) 572-5650 or counselingservices@nku.edu, University Center 440. *For: NKU students.* Checked 2026-12-30 ✅ 🤖

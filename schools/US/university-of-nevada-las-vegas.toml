@@ -37,6 +37,7 @@ name = "LinkedIn Learning"
 category = "learning"
 summary = "Online video training library for courses on software, design, business and career skills."
 who = "UNLV students, faculty and staff"
+how = "Log in to LinkedIn Learning from the UNLV IT membership page."
 source = "https://www.it.unlv.edu/institutional-memberships/linkedinlearning"
 checked = 2026-12-31
 found_by = "script"

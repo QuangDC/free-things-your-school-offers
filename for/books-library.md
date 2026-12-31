@@ -3,9 +3,9 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-247 offers · 233 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+245 offers · 231 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 48 schools
+## United States · 46 schools
 
 - **Albert Einstein College of Medicine**: [Interlibrary loan](https://library.einsteinmed.edu/FAQs) 🤖
 - **Albright College**: [Interlibrary Loan](https://library.albright.edu/interlibraryloan) 🤖
@@ -43,12 +43,10 @@
 - **Rush University**: [Interlibrary Loan](https://library.rush.edu/borrowing/ill) 🤖
 - **Saint Francis University**: [Interlibrary loan](https://libguides.francis.edu/c.php?g=1131657&p=8261090) 🤖
 - **Samuel Merritt University**: [Interlibrary loan delivery](https://www.samuelmerritt.edu/library/site-and-remote-access) 🤖
-- **South Dakota State University**: [VitalSource e-textbooks](https://help.sdstate.edu/TDClient/2744/Portal/KB/Article/147608/Free-Software) 🤖
 - **Southeastern Oklahoma State University**: [Interlibrary loan](https://www.se.edu/library/library-faqs/) 🤖
 - **Southern Wesleyan University**: [Interlibrary loan (articles)](https://www.swu.edu/academics/library/interlibrary-loan/) 🤖
 - **St. Mary's Seminary and University**: [Interlibrary loan](https://stmarys.edu/the-knott-library/information-policies/about-the-library-policies/) 🤖
 - **Tabor College**: [Rental textbooks](https://tabor.edu/undergraduate/student-life/fast-pass/) 🤖
-- **University of Massachusetts Lowell**: [Kanopy streaming videos](https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx) 🤖
 - **University of New Hampshire**: [Library of Things, including a telescope](https://library.unh.edu/services/computers-printing/equipment)
 - **University of the West**: [Interlibrary loan](https://lib.uwest.edu/services-requests/document-delivery-interlibrary-loan) 🤖
 - **Virginia Tech**: [Equipment lending at Studios lending desk](https://lib.vt.edu/create-share/studios-tech-lending-desk.html) 🤖

@@ -7,7 +7,7 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://uwsuper.edu/academics/academic-support/educational-success-center/services-and-programs/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://uwsuper.edu/academics/academic-support/educational-success-center/services-and-programs/tutoring/)**: Tutoring outside class to help with your courses. Drop in, book a peer tutor on Navigate, or use NetTutor online. *For: All enrolled students, on campus and online.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

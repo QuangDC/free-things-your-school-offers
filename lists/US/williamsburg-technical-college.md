@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.wiltech.edu/current-students/student-success-center/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.wiltech.edu/current-students/student-success-center/)**: Tutoring outside class to help with your courses. Other subjects depend on demand and tutor availability. Schedule at 844.355.4136 or visit the Student Success Center, Bldg A, Room 22. *For: All WTC students, including online and off-site.* Checked 2026-12-30 ✅ 🤖

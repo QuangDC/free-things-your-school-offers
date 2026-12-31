@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 2
 
-- **[NetTutor](https://www.uwp.edu/learn/academicsupport/parc/nettutor/)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Tutoring](https://www.uwp.edu/learn/academicsupport/parc/nettutor/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[NetTutor](https://www.uwp.edu/learn/academicsupport/parc/nettutor/)**: Live online tutoring. Open NetTutor from Canvas. *For: Currently enrolled UW-Parkside students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.uwp.edu/learn/academicsupport/parc/nettutor/)**: Free online tutoring through NetTutor in over 30 subjects, around the clock. Open NetTutor from Canvas. *For: Currently enrolled UW-Parkside students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 

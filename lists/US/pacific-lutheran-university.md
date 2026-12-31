@@ -22,6 +22,6 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 3
 
-- **[Campus gym](https://www.plu.edu/recreations/faq/)**: Use of the campus fitness or recreation center. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
-- **[Counselling](https://www.plu.edu/commuter/commuter-resources/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.plu.edu/counseling/timelycare/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.plu.edu/recreations/faq/)**: Use of the campus fitness or recreation center. Waiver takes 1 business day; closed some holiday breaks. Complete the liability waiver, then use your Lute Card at Names Fitness Center. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.plu.edu/commuter/commuter-resources/)**: Talk with a counsellor through the school. Contact Counseling Services (part of Wellbeing Services and Resources). *For: Currently enrolled PLU students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.plu.edu/counseling/timelycare/)**: Online counselling and health support. Scheduled counseling: 12 visits a year. Sign up at timelycare.com/LuteTelehealth with your plu.edu email. *For: PLU students.* Checked 2026-12-30 ✅ 🤖

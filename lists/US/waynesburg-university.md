@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.waynesburg.edu/academics/academic-resources/tutoring-center)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.waynesburg.edu/academics/academic-resources/tutoring-center)**: Tutoring outside class to help with your courses. Offered for most classes; students can ask for courses to be added. Schedule at waynesburg.mywconline.com; tutoring is in Room B15, lower level of Eberly Library. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.waynesburg.edu/campus-life/career-development)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.waynesburg.edu/campus-life/career-development)**: Professional clothes for interviews and career events. Ask Career Development in the Pathways Center, Eberly Library. *For: Students.* Checked 2026-12-30 ✅ 🤖

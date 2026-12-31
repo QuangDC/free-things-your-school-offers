@@ -7,6 +7,7 @@ name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
 who = "Students."
+how = "Borrow one from Ingram Library."
 source = "https://www.westga.edu/library/borrowing.php"
 checked = 2026-12-30
 found_by = "script"

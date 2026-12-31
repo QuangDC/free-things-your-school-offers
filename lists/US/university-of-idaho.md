@@ -17,11 +17,11 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.uidaho.edu/student-resources/academic-support/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.uidaho.edu/student-resources/academic-support/tutoring)**: Tutoring outside class to help with your courses. Undergraduates only; some upper-division courses have limited support. Drop in 3-8 p.m. Mon-Thu, second floor of the Library; online via Zoom too. *For: University of Idaho undergraduates.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.uidaho.edu/parking/alternative-transportation)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.uidaho.edu/parking/alternative-transportation)**: Fare-free SMART Transit city buses in Moscow, Idaho, with stops on campus. Monday-Friday 6:40 a.m.-7 p.m. and Saturday 7:30 a.m.-2 p.m. Board at one of the campus stops; no fare. *For: University of Idaho students (open to all riders).* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

@@ -3,14 +3,14 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-122 offers · 111 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+120 offers · 109 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [GitHub Copilot Student](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students): AI coding assistant with unlimited code completions plus a set allowance for chat and agent use.
 - [Camber Student plan](https://education.github.com/pack): An AI agent for data and scientific work.
 
-## United States · 63 schools
+## United States · 61 schools
 
 - **Alvernia University**: [Grammarly Premium](https://www.alvernia.edu/current-students/academic-success-center) 🤖
 - **Arizona State University**: [ChatGPT Edu](https://ai.asu.edu/ai-tools/chatgpt-edu)
@@ -51,7 +51,6 @@
 - **South Central College**: [Grammarly](https://www.southcentral.edu/my-scc/current-students.html) 🤖
 - **Southern College**: [Grammarly](https://www.southern.edu/mckee-library/Help-Services/Grammarly.html) 🤖
 - **Southwest Tennessee Community College**: [Grammarly](https://www.southwest.tn.edu:443/infonet-library/grammarly/) 🤖
-- **Southwestern Illinois College**: [Grammarly](https://www.swic.edu/students/services/student-life/college-activities/swic-student-discounts/) 🤖
 - **St. Thomas University**: [Grammarly](https://library.stu.edu/tutoring) 🤖
 - **Tennessee Technological University**: [Microsoft Copilot](https://www.tntech.edu/citl/tech-services/copilot.php) 🤖
 - **Texas A&M University-Corpus Christi**: [Grammarly](https://www.tamucc.edu/dlai/resources/grammarly.php) 🤖
@@ -68,7 +67,6 @@
 - **University of Massachusetts Lowell**: [Copilot Chat](https://www.uml.edu/it) 🤖
 - **University of Pittsburgh at Johnstown**: [Claude for Education](https://www.digital.pitt.edu/) 🤖, [Google Gemini](https://www.digital.pitt.edu/) 🤖
 - **University of the Cumberlands**: [ChatGPT Edu](https://www.ucumberlands.edu/student-life/student-services/information-technology-services/chatgpt-edu) 🤖
-- **Utah Valley University**: [Grammarly](https://www.uvu.edu/euts/software/index.html) 🤖
 - **Valdosta State University**: [Microsoft Copilot](https://www.valdosta.edu/technology-services-resources/apps-software/m365/copilot.php) 🤖
 - **Wake Forest University**: [Microsoft Copilot](https://is.wfu.edu/software/) 🤖
 - **Washington State University**: [Copilot Chat](https://its.wsu.edu/student-technology-at-wsu/) 🤖

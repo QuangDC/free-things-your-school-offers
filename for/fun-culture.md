@@ -3,9 +3,9 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-139 offers · 117 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+137 offers · 116 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 47 schools
+## United States · 46 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **Allegheny College**: [Game room and board game loans](https://allegheny.edu/student-life/campus-center-and-store/) 🤖
@@ -32,11 +32,11 @@
 - **Missouri University of Science and Technology**: [Leach Theatre shows](https://www.mst.edu/students/) 🤖
 - **Mount Holyoke College**: [Friends of Art student membership](https://artmuseum.mtholyoke.edu/students/free-student-membership/) 🤖
 - **Mount Mercy University**: [Organ and bells music lessons](https://www.mtmercy.edu/undergraduate/campus-life/activities/music) 🤖
-- **New York Institute of Technology**: [Student tickets to the Met museum](https://www.nyit.edu/student-life/support/financial-success-and-wellness/student-freebies-and-discounts/) 🤖
 - **New York University**: [Museum Gateway](https://meet.nyu.edu/life/city-life/discover-10-museums-you-can-visit-for-free-as-an-nyu-student/)
 - **North Greenville University**: [Fine arts and theatre tickets](https://www.ngu.edu/life-at-ngu/campus-life/arts-culture/fine-arts-tickets/) 🤖
 - **Northeast Community College**: [Kanopy](https://northeast.edu/support-services/library/databases) 🤖
 - **Quinsigamond Community College**: [Worcester Art Museum admission](https://www.qcc.edu/news/2026/02/04/free-admission-worcester-art-museum-dont-miss-out)
+- **Red Rocks Community College**: [Calculator and board game loans](https://www.rrcc.edu/student-life) 🤖
 - **Rochester Community and Technical College**: [Athletics game tickets](https://www.rctc.edu/studentlife/student-life-events/) 🤖
 - **Rose State College**: [Theatre tickets](https://rose.edu/student-life/the-arts/) 🤖
 - **St. Clair County Community College**: [Kanopy](https://answers.sc4.edu/faq/355009) 🤖
@@ -47,7 +47,6 @@
 - **University of Chicago**: [ArtsPass](https://artshumanities.uchicago.edu/uchicago-arts/artspass)
 - **University of Louisville**: [Free entry to the Speed Art Museum](https://louisville.edu/news/key-perks-city-your-cardinal-card)
 - **University of Maine**: [Wednesday movie tickets](https://umaine.edu/mainecard/use/)
-- **University of Massachusetts Lowell**: [Kanopy streaming videos](https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx) 🤖, [River Hawk Division I sporting events](https://www.uml.edu/news/stories/2024/financial-life-hacks-for-river-hawks.aspx) 🤖
 - **University of Missouri-Kansas City**: [National Museum of Toys and Miniatures entry](https://www.umkc.edu/get-involved/events/stress-less-fest.php)
 - **University of Nebraska at Omaha**: [Home sports tickets](https://www.unomaha.edu/milo-bail-student-center/mavcard/index.php)
 - **University of Nevada, Las Vegas**: [Student sports tickets](https://www.unlv.edu/gpsa/recreational-resources)

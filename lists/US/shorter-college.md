@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.shorter.edu/ses/tutoring-center.php)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.shorter.edu/ses/tutoring-center.php)**: Tutoring outside class to help with your courses. Offered during fall and spring semesters. *For: Rome campus traditional-course students and online students.* Checked 2026-12-30 ✅ 🤖

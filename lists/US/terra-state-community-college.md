@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.terra.edu/life_at_terra_state/student_services/mental_health_counseling.php)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.terra.edu/life_at_terra_state/student_services/mental_health_counseling.php)**: Talk with a counsellor through the school. Free through the student assistance program; other services may cost. Call 866-327-3759 (24/7) for in-person, phone or video sessions. *For: Students.* Checked 2026-12-30 ✅ 🤖

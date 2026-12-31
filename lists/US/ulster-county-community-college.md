@@ -7,7 +7,7 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.sunyulster.edu/campus-life/campus-resources/computers-internet.php)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.sunyulster.edu/campus-life/campus-resources/computers-internet.php)**: Loaner laptops and Chromebooks from the library. Check one out at the library, or use it there. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 

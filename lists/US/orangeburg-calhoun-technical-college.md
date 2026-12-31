@@ -13,13 +13,13 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.octech.edu/student-resources/new-student-guide/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.octech.edu/student-resources/new-student-guide/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Sign in at myapplications.microsoft.com/octech.edu with your college account. *For: OCtech students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 2
 
-- **[Brainfuse](https://libguides.octech.edu/c.php?g=486151&p=10477404)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ❔ 🤖
-- **[Tutoring](https://www.octech.edu/student-resources/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Brainfuse](https://libguides.octech.edu/c.php?g=486151&p=10477404)**: Live online tutoring. Open a class in D2L Brightspace and use the Brainfuse link under Resources. *For: OCtech students.* Checked 2026-12-30 ❔ 🤖
+- **[Tutoring](https://www.octech.edu/student-resources/)**: Tutoring outside class to help with your courses. Make an appointment online or stop by the Student Learning Commons, Building S. *For: OCtech students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.octech.edu/student-resources/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.octech.edu/student-resources/)**: Talk with a counsellor through the school. Call 1.800.633.3353 or request an appointment through MYgroup's Student Assistance Program. *For: OCtech students.* Checked 2026-12-30 ✅ 🤖

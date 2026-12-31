@@ -21,15 +21,6 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "LinkedIn Learning"
-category = "learning"
-summary = "Online video courses on business, software and creative skills."
-who = "Students and staff."
-source = "https://canvas.wfu.edu/category/announcements/page/2/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Adobe Creative Cloud"
 category = "software"
 summary = "Full Adobe Creative Cloud suite, including Photoshop, Illustrator and Premiere Pro, for design and video work."

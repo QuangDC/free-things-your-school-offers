@@ -17,11 +17,11 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.saintpaul.edu/putting-student-basic-needs-at-the-forefront-a-top-priority-at-spc/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.saintpaul.edu/putting-student-basic-needs-at-the-forefront-a-top-priority-at-spc/)**: Free bus cards through the college's basic needs services. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.saintpaul.edu/campus/basic-needs/)**: Groceries from the school's food pantry. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.saintpaul.edu/campus/basic-needs/)**: Groceries from the school's food pantry. One shopping visit per week, item limits by availability. Visit LL567. *For: Students, staff, faculty and community members.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

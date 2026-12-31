@@ -7,4 +7,4 @@
 
 ## Food · 1
 
-- **[Food pantry](https://www.ncf.edu/life-at-new/health-well-being/food-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://www.ncf.edu/life-at-new/health-well-being/food-pantry/)**: Groceries from the school's food pantry. Get your ID card encoded via Housing or an encoding day, then visit X-3150, open 24/7. *For: Any New College student in need.* Checked 2026-12-30 ❔ 🤖

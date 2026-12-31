@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Campus bike loan](https://www.scciowa.edu/meet/student-life/blackhawk-bike-share.aspx)**: Students can borrow a campus bike at no cost during the school year through the Blackhawk Bike Share program. Available during the school year only. Borrow through the Blackhawk Bike Share program on campus. *For: Current students of Southeastern Community College.* Checked 2026-12-31 ✅ 🤖
+- **[Campus bike loan](https://www.scciowa.edu/meet/student-life/blackhawk-bike-share.aspx)**: Students can borrow a campus bike at no cost during the school year through the Blackhawk Bike Share program. Aug 1-Oct 31, Mar 1-May 15 and Jun 1-Jul 24 only. Replacement fees if lost or damaged. Borrow through the Blackhawk Bike Share program on campus. *For: Current students of Southeastern Community College.* Checked 2026-12-31 ✅ 🤖

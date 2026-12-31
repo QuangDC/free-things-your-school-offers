@@ -7,4 +7,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.sju.edu/library/about)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.sju.edu/library/about)**: Laptops provided by the school. Use the IT loaner laptop request form, not the library. *For: Students.* Checked 2026-12-30 ❔ 🤖

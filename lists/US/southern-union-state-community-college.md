@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.suscc.edu/students/online-tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.suscc.edu/students/online-tutoring)**: Tutoring outside class to help with your courses. Use the Tutor.com link in any of your Canvas courses; available 24/7. *For: Students.* Checked 2026-12-30 ✅ 🤖

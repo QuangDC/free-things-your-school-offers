@@ -17,16 +17,16 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Fusion with JAWS and ZoomText](https://www.nova.edu/it-help/)**: Screen reader and magnification software for students who need help with vision, reading or speech. Annual license good until 12/31/2026. Meant for personal computers. *For: NSU students who need vision, reading or speech access support.* Checked 2026-12-31 ✅ 🤖
+- **[Fusion with JAWS and ZoomText](https://www.nova.edu/it-help/)**: Screen reader and magnification software for students who need help with vision, reading or speech. Annual licence; the one listed runs to 31 December 2026. Personal computers only. Follow the Instructions and download link on the NSU IT Help page. *For: NSU students who need vision, reading or speech access support.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.nova.edu/tutoring-testing/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.nova.edu/tutoring-testing/index.html)**: Tutoring outside class to help with your courses. Schedule appointments through SharkLink; Alvin Sherman Library, Room 4035, or by Zoom. *For: NSU students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.nova.edu/student-life/shark-food-pantry.html)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.nova.edu/student-life/shark-food-pantry.html)**: Groceries from the school's food pantry. Recommended maximum 10 lbs of food and 5 toiletry items a week. Bring your NSU ID to the 2nd floor of the Don Taft University Center. *For: Current NSU students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.nova.edu/student-counseling/faq.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.nova.edu/student-counseling/faq.html)**: Talk with a counsellor through the school. 10 free sessions a year plus screening and assessment; psychiatry carries a fee. Book online through the counseling center and upload ID, school ID and class schedule. *For: Full and part-time enrolled students.* Checked 2026-12-30 ✅ 🤖

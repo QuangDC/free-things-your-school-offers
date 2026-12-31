@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://nmu.edu/success/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://nmu.edu/success/)**: Tutoring outside class to help with your courses. Use Connect with Tutoring on the NMU Success page. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://nmu.edu/counselingandconsultation/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://nmu.edu/counselingandconsultation/)**: Talk with a counsellor through the school. Brief counseling support. Call (906) 227-2980; located in the WellBeing Center. *For: Currently enrolled NMU students.* Checked 2026-12-30 ✅ 🤖

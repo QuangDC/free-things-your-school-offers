@@ -7,6 +7,7 @@ name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."
 who = "Students."
+how = "Swipe in with your SUNY Cortland ID card; no application needed."
 source = "https://www2.cortland.edu/information/cortland-cupboard/"
 checked = 2026-12-30
 found_by = "script"
@@ -14,17 +15,20 @@ found_by = "script"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Borrow a laptop for use inside Memorial Library."
 who = "Students."
+how = "Ask at the Help Center in Memorial Library."
+limits = "In-library use only."
 source = "https://www2.cortland.edu/library/resources/"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Graphing calculator loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Borrow a graphing calculator from the library."
 who = "Students."
+how = "Ask at the Help Center in Memorial Library."
 source = "https://www2.cortland.edu/library/resources/"
 checked = 2026-12-30
 found_by = "script"

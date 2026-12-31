@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.ulm.edu/studentsuccess/tutoring.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.ulm.edu/studentsuccess/tutoring.html)**: Tutoring outside class to help with your courses. Listed math, biology, chemistry and physics courses; other subjects on request. Call or visit the Student Success Center (318-342-3667) for an appointment. *For: ULM students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.ulm.edu/recserv/ulmfoodpantry.html)**: Groceries from the school's food pantry. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://www.ulm.edu/recserv/ulmfoodpantry.html)**: Groceries from the school's food pantry. Mon-Thu 8-5, Fri 8-11:15; form to fill in once a year. At the Activity Center front desk, 210 Warhawk Way, swipe your ULM ID; sign in each visit. *For: ULM students and staff.* Checked 2026-12-30 ❔ 🤖

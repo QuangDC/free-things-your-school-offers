@@ -3,28 +3,12 @@ country = "US"
 website = "https://www.ssc.edu/"
 
 [[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-source = "https://www.ssc.edu/students-who-register-for-12-week-virtual-classes-at-ssc-may-benefit-from-free-class-waiver-free-laptops/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Bus, shuttle or transit rides"
-category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
-source = "https://www.ssc.edu/getting-to-ssc/bus-service/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Free peer, professional and faculty tutoring, on campus or online."
 who = "Students."
+how = "Walk in to Room 2264 or book through TracCloud; Brainfuse is in D2L."
+limits = "Appointments are one hour at most."
 source = "https://www.ssc.edu/services/student-services/academic-assistance-center/tutoring/"
 checked = 2026-12-30
 found_by = "script"

@@ -13,15 +13,15 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://cpc.tsu.edu/resources/linkedin-learning/)**: Online video courses on business, software and creative skills. *For: Students.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
+- **[LinkedIn Learning](https://cpc.tsu.edu/resources/linkedin-learning/)**: Online video courses on business, software and creative skills. Log in to LinkedIn Learning with your TSU single sign-on. *For: Students and alumni.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://tsu.edu/academics/library/libspace.php)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://tsu.edu/academics/library/libspace.php)**: Laptops provided by the school. Register for a loaner laptop with IT Services through the link on the library page. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[UpSwing online tutoring](https://tsu.edu/academics/tigeradvisingandsupport/tutoring.php)**: Free online tutoring for TSU students, provided through a partnership with UpSwing. *For: All enrolled TSU students.* Checked 2026-12-31 ✅ 🤖
+- **[UpSwing online tutoring](https://tsu.edu/academics/tigeradvisingandsupport/tutoring.php)**: Free online tutoring for TSU students, provided through a partnership with UpSwing. Log in to Upswing online; tutoring is available 24/7. *For: All enrolled TSU students.* Checked 2026-12-31 ✅ 🤖
 
 ## Food · 1
 
@@ -29,4 +29,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://tsu.edu/student-services/departments/counseling-center/index.php)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://tsu.edu/student-services/departments/counseling-center/index.php)**: Talk with a counsellor through the school. Visit the Counseling Center in the University Health Center or call 713-313-7804. *For: Enrolled students.* Checked 2026-12-30 ✅ 🤖

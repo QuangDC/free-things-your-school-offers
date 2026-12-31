@@ -17,15 +17,15 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.ric.edu/technology-lending)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://library.ric.edu/technology-lending)**: Laptops provided by the school. 4-week loans; the loan agreement is renewed each June. Complete a Technology Loan Agreement online and borrow at Adams Library. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://library.ric.edu/print-copy-scan)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://library.ric.edu/print-copy-scan)**: $12.50 of print credit each semester, about 250 black-and-white pages, in Adams Library. Black-and-white $0.05 a page, colour $0.25; you are billed beyond the credit. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.ric.edu/student-life/live-campus)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.ric.edu/student-life/live-campus)**: Free campus shuttle between buildings and to nearby grocery stores and pharmacies. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

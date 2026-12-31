@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.panola.edu/resources)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.panola.edu/resources)**: Talk with a counsellor through the school. On campus in Carthage; walk-ins Tue and Wed, 10-12 and 1-4. Schedule online, or walk in to Room 1408, Martha Miller Administration Building, Tuesday or Wednesday. *For: Panola students on the Carthage campus.* Checked 2026-12-30 ✅ 🤖

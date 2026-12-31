@@ -11,9 +11,9 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://www.southeastern.edu/library/borrow/faqs/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Calculator, webcam and headphone loans](https://www.southeastern.edu/library/borrow/faqs/)**: Borrow calculators, webcams, headphones and other tech from the library. Daily overdue fines; replacement cost charged if seven days late. Show your university ID at the library circulation desk. *For: Current students, faculty and staff.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,8 +21,8 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.southeastern.edu/library/borrow/faqs/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Chromebook loans](https://www.southeastern.edu/library/borrow/faqs/)**: Borrow a Chromebook from the library. Overdue fine $5 per business day up to $60; full replacement billed after seven days late. Show your university ID at the library circulation desk. *For: Current students, faculty and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.southeastern.edu/admin/counseling/)**: Talk with a counsellor through the school. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.southeastern.edu/admin/counseling/)**: Talk with a counsellor through the school. After two no-shows, counselling may be suspended for the semester. Visit the University Counseling Center, 303 A Union Avenue, to fill in intake paperwork. *For: Students, faculty and staff.* Checked 2026-12-30 ✅ 🤖

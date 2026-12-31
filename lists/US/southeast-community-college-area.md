@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.southeast.edu/helpdesk/index.php)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.southeast.edu/helpdesk/index.php)**: Microsoft Office apps such as Word, Excel and PowerPoint. Install on up to five devices. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counseling (CAPS)](https://www.southeast.edu/current-students/caps/index.php)**: Confidential counseling for students through the college's Counseling and Assistance Program for Students (CAPS). Only for students enrolled in credit-earning courses. Contact CAPS through the college's student services pages. *For: Students currently enrolled in a credit-earning course.* Checked 2026-12-31 ✅ 🤖
+- **[Counseling (CAPS)](https://www.southeast.edu/current-students/caps/index.php)**: Confidential counseling for students through the college's Counseling and Assistance Program for Students (CAPS). Up to 15 sessions and 10 group sessions a year; credit students only. Contact CAPS through the college's student services pages. *For: Students currently enrolled in a credit-earning course.* Checked 2026-12-31 ✅ 🤖

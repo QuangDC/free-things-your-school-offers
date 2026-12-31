@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://studentsuccess.vt.edu/tutoring-program.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://studentsuccess.vt.edu/tutoring-program.html)**: Tutoring outside class to help with your courses. SSC tutoring runs in fall and spring, for listed courses only. Book through Navigate or come to weekly drop-in tutoring at Gilbert Place. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://ucc.vt.edu/timelycare.html)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://ucc.vt.edu/timelycare.html)**: Free 24/7 virtual care: on-demand support, scheduled therapy and health coaching. Up to 12 free therapy appointments per academic year; no therapy at Cook Counseling at the same time. *For: Students.* Checked 2026-12-30 ✅ 🤖

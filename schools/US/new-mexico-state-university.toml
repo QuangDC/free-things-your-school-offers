@@ -7,6 +7,7 @@ name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
 who = "Students."
+how = "Check out at the Service Desks in Zuhl or Branson Library."
 source = "https://library.nmsu.edu/services/computing-printing.html"
 checked = 2026-12-30
 found_by = "script"

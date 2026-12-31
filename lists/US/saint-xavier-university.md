@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.sxu.edu/academics/clae/liberal-arts-and-humanities-division/math/tutoring.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.sxu.edu/academics/clae/liberal-arts-and-humanities-division/math/tutoring.html)**: Tutoring outside class to help with your courses. Math walk-in help covers MATH 100-level, 200, 201 and 202. Walk in to the Math Center (WAC S-102), or book subject tutoring at L-110. *For: Students.* Checked 2026-12-30 ✅ 🤖

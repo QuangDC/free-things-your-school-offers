@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.sfasu.edu/"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Calculator, laptop and tablet loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Borrow calculators, laptops and drawing tablets at the AARC."
 who = "Students."
+how = "Leave your driver licence at the AARC welcome desk while borrowing."
+limits = "Items stay in the AARC; calculators may be borrowed for an exam."
 source = "https://www.sfasu.edu/aarc/student-resources"
 checked = 2026-12-30
 found_by = "script"

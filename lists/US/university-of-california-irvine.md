@@ -13,15 +13,15 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.lib.uci.edu/get-help/getting-started-at-the-libraries)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://www.lib.uci.edu/get-help/getting-started-at-the-libraries)**: Borrow cameras, sound and recording equipment and laptops from the libraries. Check out at Langson or Science Library with your student ID. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Business, economics and marketing · 1
 
-- **[Wall Street Journal](https://www.lib.uci.edu/get-help/getting-started-at-the-libraries)**: Digital access to the Wall Street Journal. *For: Students.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ✅ 🤖
+- **[Wall Street Journal](https://www.lib.uci.edu/get-help/getting-started-at-the-libraries)**: Digital access to the Wall Street Journal. Create a free account through the UC Irvine Libraries newspaper instructions. *For: Students.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ✅ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://www.lib.uci.edu/get-help/getting-started-at-the-libraries)**: Digital access to the New York Times. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[New York Times](https://www.lib.uci.edu/get-help/getting-started-at-the-libraries)**: Digital access to the New York Times. Create a free account through the UC Irvine Libraries newspaper instructions. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -29,11 +29,11 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.lib.uci.edu/locations-hours/grunigen-medical-library)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.lib.uci.edu/locations-hours/grunigen-medical-library)**: Laptop loans at the Grunigen Medical Library. Borrow one at the Grunigen Medical Library on the UCI Health Orange campus. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://basicneeds.uci.edu/fresh-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://basicneeds.uci.edu/fresh-pantry/)**: Groceries from the school's food pantry. One visit a week, one basket per visit; closed over winter break. Book a pantry appointment or join the virtual walk-in line. *For: Current UCI undergraduate and graduate students.* Checked 2026-12-30 ❔ 🤖
 
 ## Everything else · 1
 

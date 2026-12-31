@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[Wall Street Journal](https://ask.library.nymc.edu/faq/377632)**: Digital access to the Wall Street Journal. *For: Students and staff.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ✅ 🤖
+- **[Wall Street Journal](https://ask.library.nymc.edu/faq/377632)**: Digital access to the Wall Street Journal. Register through the library's Databases page with your nymc.edu email. *For: Students and staff.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

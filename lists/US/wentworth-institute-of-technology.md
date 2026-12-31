@@ -7,8 +7,8 @@
 
 ## Engineering and architecture · 1
 
-- **[Accelerate makerspace tools and equipment](https://wit.edu/accelerate)**: Makerspace with free tools, equipment and materials for student projects, with maker workshops. One-on-one sessions need a booked time slot. *For: All Wentworth students, any major.* Also for: Laptops and equipment to borrow. Checked 2026-12-31 ✅ 🤖
+- **[Accelerate makerspace tools and equipment](https://wit.edu/accelerate)**: Makerspace with free tools, equipment and materials for student projects, with maker workshops. One-on-one sessions need a booked time slot. Go to the Accelerate makerspace, or sign up for a workshop or a one-on-one slot with the Lab Technician. *For: All Wentworth students, any major.* Also for: Laptops and equipment to borrow. Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://wit.edu/student-life/campus-services)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://wit.edu/student-life/campus-services)**: Free live online tutoring, one-on-one or in small groups. *For: Students.* Checked 2026-12-30 ✅ 🤖

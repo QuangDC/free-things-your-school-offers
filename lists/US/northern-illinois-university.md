@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.niu.edu/university-libraries/rooms/technology.shtml)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.niu.edu/university-libraries/rooms/technology.shtml)**: Laptops provided by the school. Limited supply, first come, first served; August to May; fees for late, lost or damaged laptops. Ask at the Checkout Desk in Founders Memorial Library or the Music Library with your OneCard. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 2
 
@@ -30,11 +30,11 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Togetherall](https://www.niu.edu/student-life/huskie-guides/health-wellness-safety/togetherall-mental-health-support.shtml)**: Anonymous online peer support for mental health. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Togetherall](https://www.niu.edu/student-life/huskie-guides/health-wellness-safety/togetherall-mental-health-support.shtml)**: Anonymous online peer support for mental health. Create a Togetherall account from the Counseling and Consultation Services website. *For: All NIU students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Huskie Closet](https://www.niu.edu/student-assistance/care-support/resource-toolkit.shtml)**: Free business and casual clothing and shoes. The toolkit page does not state an item limit. Visit the Huskie Closet, linked from the campus resource toolkit. *For: Northern Illinois University students.* Checked 2026-12-30 ✅
+- **[Huskie Closet](https://www.niu.edu/student-assistance/care-support/resource-toolkit.shtml)**: Free business and casual clothing and shoes. Visit the Huskie Closet, linked from the campus resource toolkit. *For: Northern Illinois University students.* Checked 2026-12-30 ✅
 
 ## Legal, tax and money help · 1
 

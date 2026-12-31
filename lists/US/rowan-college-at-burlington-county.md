@@ -7,7 +7,7 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://rcbc.edu/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://rcbc.edu/tutoring)**: Tutoring outside class to help with your courses. Walk in or book with your BaronOne account; email tutoring@rcbc.edu for Brainfuse time. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
@@ -15,4 +15,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://rcbc.edu/counseling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://rcbc.edu/counseling)**: Short-term mental health counselling, plus free teletherapy through Uwill. Short-term counselling. Book an appointment, or sign up for Uwill with your RCBC email. *For: Students.* Checked 2026-12-30 ✅ 🤖

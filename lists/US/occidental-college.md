@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 2
 
-- **[Adobe Creative Cloud](https://www.oxy.edu/offices-services/its)**: Adobe apps for design, photo and video. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Adobe Creative Cloud](https://www.oxy.edu/offices-services/its)**: Adobe apps for design, photo and video. Personal access only for the length of a designated course. Use it in designated courses, the oMac Lab or Creative Stations outside the ITS offices. *For: Students in designated courses; others via lab computers.* Checked 2026-12-30 ❔ 🤖
 - **[Canva Pro](https://www.oxy.edu/offices-services/its/services/software/canva-pro-students)**: Premium Canva design tool with Pro features, given to all Occidental students at no cost. License expires when your Oxy login is disabled. Designs are visible only to you unless shared. Go to canva.com, choose login, pick Continue with Google, and sign in with your Oxy credentials. *For: All Occidental College students, automatically, with an oxy.edu login.* Also for: Business, economics and marketing. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
@@ -22,4 +22,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.oxy.edu/about-oxy/sustainability/sustainable-operations/transportation)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.oxy.edu/about-oxy/sustainability/sustainable-operations/transportation)**: Free unlimited Metro rides with a U-pass, plus free and low-cost Bengal Bus rides. Some Bengal Bus rides cost money; Metro Silver Line and Express buses cost extra. Register for a U-pass, then stop by the Student Activities Center; text (213) 349-5464 for Bengal Bus. *For: Occidental students.* Checked 2026-12-30 ✅ 🤖

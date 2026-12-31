@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://studentaffairs.temple.edu/sfc/hsc-cherry-pantry)**: Groceries from the school's food pantry. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://studentaffairs.temple.edu/sfc/hsc-cherry-pantry)**: Groceries from the school's food pantry. 16 points per week, one request per week. Submit the online request form, then pick up your bag at the Student Faculty Center. *For: Current students in the Health Sciences Center schools.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 

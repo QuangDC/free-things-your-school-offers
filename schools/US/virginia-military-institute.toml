@@ -5,8 +5,8 @@ website = "https://www.vmi.edu/"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
+summary = "Free, confidential individual counselling at the Center for Cadet Counseling."
+who = "VMI cadets."
 source = "https://www.vmi.edu/life-on-post/health-wellness-and-safety-at-vmi/"
 checked = 2026-12-30
 found_by = "script"

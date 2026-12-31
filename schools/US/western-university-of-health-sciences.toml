@@ -6,25 +6,20 @@ website = "https://www.westernu.edu/"
 name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
-who = "Students."
+who = "Full-time students and members of their household."
+how = "Call 1-800-234-5465, or book an on-campus Optum counselor listed on the page."
+limits = "Up to six free sessions per incident or situation."
 source = "https://www.westernu.edu/students/services/counseling"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Campus gym"
-category = "health"
-summary = "Use of the campus fitness or recreation center."
-who = "Students."
-source = "https://www.westernu.edu/students/fitness/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Camera and equipment loans"
+name = "Projector and study equipment"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Borrow a projector, or use anatomy models, OMM tables and whiteboards at the library."
 who = "Students."
+how = "Ask at the Library Services desk."
+limits = "Projector: 1 day loan, inside the library only. Models may not be checked out."
 source = "https://www.westernu.edu/library/services/study-aids-equipment/"
 checked = 2026-12-30
 found_by = "script"
@@ -34,6 +29,8 @@ name = "LEAD peer tutoring"
 category = "learning"
 summary = "LEAD Department offers academic counselling and peer tutoring to WesternU students."
 who = "All WesternU students"
+how = "Book a LEAD Learning Skills Specialist online, then request a tutor."
+limits = "Meet a Learning Skills Specialist before getting a tutor. Tutoring is in small groups."
 source = "https://www.westernu.edu/lead/lead-about"
 checked = 2026-12-31
 found_by = "script"

@@ -18,12 +18,12 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.ramapo.edu/library/computers-and-laptops/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.ramapo.edu/library/computers-and-laptops/)**: Laptops provided by the school. In-library use only, 2 hours (renewable if demand allows); $10 per hour overdue and replacement costs. Check out at the Circulation Desk of the Potter Library. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.ramapo.edu/its/mobile-printing/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.ramapo.edu/its/mobile-printing/)**: 200 free printed pages per academic year. 200 pages a year (100 if you transfer in spring), no rollover; extra pages $0.10 per side. Print from your device and swipe your Ramapo ID at a printer in the Learning Commons or Fishbowl. *For: Active students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.ramapo.edu/about/transportation-services/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.ramapo.edu/about/transportation-services/)**: Free campus shuttles to Ramsey Route 17 train station, Garden State Plaza and local places. Schedule-based; NJ Transit and Coach USA NYC tickets are discounted, not free. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -21,15 +21,15 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Writing tutorials](https://www.saic.edu/writing-center)**: The Writing Center offers free fifty-minute writing tutorials with tutors who help with prompts, arguments and citations. Tutors help students solve problems themselves rather than editing papers. Book through the Writing Center (writingcenter@saic.edu or 312.499.4138); tutorials are in person or online. *For: SAIC degree-seeking and currently enrolled students.* Checked 2026-12-31 ✅ 🤖
+- **[Writing tutorials](https://www.saic.edu/writing-center)**: The Writing Center offers free fifty-minute writing tutorials with tutors who help with prompts, arguments and citations. One appointment a day, two a week; two no-shows in a term block further bookings. Book through the Writing Center (writingcenter@saic.edu or 312.499.4138); tutorials are in person or online. *For: SAIC degree-seeking and currently enrolled students.* Checked 2026-12-31 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.saic.edu/life-saic/mind-body/supporting-students/getting-and-giving-help)**: SAIC's Food Pantry gives prepackaged bags of nonperishable groceries to students who struggle to get food. *For: Current SAIC students facing a financial emergency or ongoing financial constraints.* Checked 2026-12-31 ✅ 🤖
+- **[Food pantry](https://www.saic.edu/life-saic/mind-body/supporting-students/getting-and-giving-help)**: SAIC's Food Pantry gives prepackaged bags of nonperishable groceries to students who struggle to get food. Complete the request form, or contact studenthelp@saic.edu. *For: Current SAIC students facing a financial emergency or ongoing financial constraints.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.saic.edu/wellness/counseling-services)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.saic.edu/wellness/counseling-services)**: Talk with a counsellor through the school. Short-term counselling per degree program; longer care is referred off campus. *For: Currently enrolled degree-seeking students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
@@ -37,4 +37,4 @@ Details for each one are under its field below.
 
 ## Legal, tax and money help · 1
 
-- **[Tax return help](https://www.saic.edu/international-affairs/current-students)**: Help with preparing a tax return. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tax return help](https://www.saic.edu/international-affairs/current-students)**: Free Sprintax tax-preparation software for international students. Federal non-resident returns; international students only. Create a Sprintax account with your @saic.edu email. *For: Current international and OPT students.* Checked 2026-12-30 ✅ 🤖

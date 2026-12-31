@@ -11,7 +11,7 @@
 
 ## Food · 1
 
-- **[Food pantry](https://www.rctc.edu/services/student-affairs/basic-needs/hivesupply/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.rctc.edu/services/student-affairs/basic-needs/hivesupply/)**: Groceries from the school's food pantry. Once a week, up to 15 items per visit. Visit the Hive Supply with your Stinger ID. *For: Students in need.* Checked 2026-12-30 ✅ 🤖
 
 ## Museums, films, sport and fun · 1
 

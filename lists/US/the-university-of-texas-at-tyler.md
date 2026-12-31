@@ -11,4 +11,4 @@
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.uttyler.edu/offices/academic-affairs/career-success/career-closet/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.uttyler.edu/offices/academic-affairs/career-success/career-closet/)**: Professional clothes for interviews and career events. Items for one suit per academic year, depending on availability. Visit University Center 3150, Monday to Friday, 9 AM to 4 PM. *For: Currently enrolled students.* Checked 2026-12-30 ✅ 🤖

@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://www.washington.edu/accesstech/linkedin-learning/)**: Online video courses on career and technical skills, available to all UW students at no cost. Custom learning paths require logging in with your UWNetID. *For: UW students (also staff and faculty).* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
+- **[LinkedIn Learning](https://www.washington.edu/accesstech/linkedin-learning/)**: Online video courses on career and technical skills, available to all UW students at no cost. Custom learning paths require logging in with your UWNetID. Sign in through the UW LinkedIn Learning page of the Career & Internship Center. *For: UW students (also staff and faculty).* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
@@ -21,8 +21,8 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.washington.edu/studentlife/digital-wellness-101-sr/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.washington.edu/studentlife/digital-wellness-101-sr/)**: Talk with a counsellor through the school. Contact the UW Counseling Center, or try its Let's Talk program at campus locations. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Student Legal Services consultations](https://hub.washington.edu/sls/services/consultations/)**: A free 40-minute consultation on any legal concern at the on-campus law office. Funded by a student fee; one free consultation per separate issue, with no free follow-up. Complete the online intake form and wait for the booking link. *For: Current degree-seeking UW Seattle, Tacoma and Bothell students who paid the Services and Activities Fee.* Checked 2026-12-30 ✅
+- **[Student Legal Services consultations](https://hub.washington.edu/sls/services/consultations/)**: A free 40-minute consultation on any legal concern at the on-campus law office. One free 40-minute consultation per unrelated legal issue; no free follow-up. Complete the online intake form and wait for the booking link. *For: Eligible current UW Seattle, Tacoma and Bothell students.* Checked 2026-12-30 ✅

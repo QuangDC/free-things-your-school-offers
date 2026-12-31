@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # South Dakota State University
 
-**9 offers** · [School website](https://www.sdstate.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/south-dakota-state-university.toml)
+**8 offers** · [School website](https://www.sdstate.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/south-dakota-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -33,11 +33,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.sdstate.edu/wintrode-student-success-opportunity-center)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
-
-## Books and library · 1
-
-- **[VitalSource e-textbooks](https://help.sdstate.edu/TDClient/2744/Portal/KB/Article/147608/Free-Software)**: Free access to selected e-textbooks from VitalSource and participating publishers. Up to seven titles. *For: SDSU students and faculty.* Checked 2026-12-31 ✅ 🤖
+- **[Tutoring](https://www.sdstate.edu/wintrode-student-success-opportunity-center)**: Free tutoring and supplemental instruction for select courses. Tutoring covers select courses only. Schedule an appointment or walk in. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

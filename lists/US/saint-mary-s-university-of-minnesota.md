@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://wellness.smumn.edu/counseling-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://wellness.smumn.edu/counseling-services/)**: Talk with a counsellor through the school. Book in Penji under the Wellness Center, or register for Uwill. *For: Winona Campus undergraduate students.* Checked 2026-12-30 ✅ 🤖

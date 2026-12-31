@@ -18,9 +18,9 @@ Details for each one are under its field below.
 ## Help with classes · 2
 
 - **[Tutor.com](https://www.riverland.edu/student-services/index.html)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Tutoring](https://www.riverland.edu/student-services/tutoring-services/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.riverland.edu/student-services/tutoring-services/index.html)**: Tutoring outside class to help with your courses. Schedule a tutor, drop in at the Learning Studio, or use Tutor.com in Brightspace. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.riverland.edu/student-services/mental-health/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.riverland.edu/student-services/mental-health/index.html)**: Free virtual therapy through the Care Hub (Mantra Health) and paid-for in-person sessions. 12 virtual sessions a year; five 30-minute in-person sessions a semester while funding lasts. Use the Care Hub, or call Althing Clinic at 507-320-7474 and say you are a Riverland student. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[Togetherall](https://www.riverland.edu/student-services/mental-health/index.html)**: Anonymous online peer support for mental health. *For: Students.* Checked 2026-12-30 ✅ 🤖

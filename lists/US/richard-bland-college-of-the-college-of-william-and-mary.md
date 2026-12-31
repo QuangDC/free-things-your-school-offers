@@ -7,16 +7,16 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.rbc.edu/my-rbc/stac/chromebook/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.rbc.edu/my-rbc/stac/chromebook/)**: Laptops provided by the school. Loans up to one semester; you pay for loss or damage ($1,200 if not returned). Reserve at the library with your college ID and sign the loan agreement. *For: Full-time degree-seeking students with a high school diploma or equivalent.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.rbc.edu/academics/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.rbc.edu/academics/tutoring/)**: Tutoring outside class to help with your courses. Visit McNeer 101 or email mystic@rbc.edu for a virtual session. *For: Full- and part-time students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.rbc.edu/library/library-services/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.rbc.edu/library/library-services/)**: 75 free prints each semester at the library. 75 per semester, then $0.10 a page. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.rbc.edu/academics/counseling-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.rbc.edu/academics/counseling-services/)**: Talk with a counsellor through the school. See the Director of Counseling, Room 208, Richard Bland College Library. *For: Students.* Checked 2026-12-30 ✅ 🤖

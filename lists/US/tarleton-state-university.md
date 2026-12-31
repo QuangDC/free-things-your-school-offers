@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.tarleton.edu/library/facilities/computers/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.tarleton.edu/library/facilities/computers/)**: Laptops provided by the school. 4-hour loans. Check one out at the laptop vending machines in the Dick Smith Library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.tarleton.edu/srbn/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.tarleton.edu/srbn/)**: Groceries from the school's food pantry. Visit the Purple Pantry on campus, open 24/7. *For: Students.* Checked 2026-12-30 ✅ 🤖

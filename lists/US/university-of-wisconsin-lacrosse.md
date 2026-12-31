@@ -7,11 +7,11 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.uwlax.edu/tutoring-and-learning-center/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.uwlax.edu/tutoring-and-learning-center/)**: Tutoring outside class to help with your courses. Drop in at the Tutoring & Learning Center, Room 251, Murphy Library. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.uwlax.edu/info/campus-life/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.uwlax.edu/info/campus-life/)**: Rides on a campus shuttle or local public transport. City buses in La Crosse; unlimited rides all year. Show your UWL student ID to the city bus driver. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
@@ -19,8 +19,8 @@
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.uwlax.edu/info/campus-life/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus Thread clothing closet](https://www.uwlax.edu/info/campus-life/)**: Free gently used clothing, including casual, career and UWL apparel. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.uwlax.edu/student-life/our-services/legalservices/)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Legal help](https://www.uwlax.edu/student-life/our-services/legalservices/)**: Free legal information and advice through the Lawyers for Learners partnership. Request help at lawyersforlearners.org; UWL does not schedule appointments. *For: Students.* Checked 2026-12-30 ✅ 🤖

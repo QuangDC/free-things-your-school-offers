@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Legal, tax and money help · 1
 
-- **[Tax return help](https://business.sdsu.edu/engage/vita)**: Help with preparing a tax return. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tax return help](https://business.sdsu.edu/engage/vita)**: Help with preparing a tax return. Income and eligibility rules; no crypto returns. Book a virtual appointment through Schedule Now. *For: Mainly non-resident international students and scholars.* Checked 2026-12-30 ✅ 🤖

@@ -17,15 +17,15 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://www.sbc.edu/library/)**: Digital access to the New York Times. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[New York Times](https://www.sbc.edu/library/)**: Digital access to the New York Times. Register through "New York Times first-time user registration" on the library page. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.sbc.edu/technology-services/resources/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.sbc.edu/technology-services/resources/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Free while you are at Sweet Briar. Register at portal.office.com, then email helpdesktickets@sbc.edu to get your licence. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.sbc.edu/technology-services/faqs/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.sbc.edu/technology-services/faqs/)**: A short-term loaner laptop while your computer is being repaired. Short-term only, 1-2 weeks. Ask Technology Services. *For: Students whose computer is being diagnosed or repaired.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 

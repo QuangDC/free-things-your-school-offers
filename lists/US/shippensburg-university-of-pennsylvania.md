@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Science, maths and data · 3
 
-- **[Minitab](https://www.ship.edu/about/offices/technology/student/software_access/)**: Statistics software often used in quality and business courses. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Minitab](https://www.ship.edu/about/offices/technology/student/software_access/)**: Statistics software often used in quality and business courses. Desktop app is Windows only; Mac uses the web app. Sign in at app.minitab.com with your Ship email. *For: Students.* Checked 2026-12-30 ❔ 🤖
 - **[NVivo](https://www.ship.edu/about/offices/technology/software2/students/)**: Sort and code interviews, texts and other research data. *For: Students and staff.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-30 ❔ 🤖
 - **[SPSS Statistics](https://www.ship.edu/about/offices/technology/software2/students/)**: Statistics software for surveys, experiments and reports. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
 

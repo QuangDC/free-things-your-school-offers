@@ -3,15 +3,6 @@ country = "US"
 website = "https://prcc.edu/"
 
 [[offers]]
-name = "Food pantry"
-category = "food"
-summary = "Groceries from the school's food pantry."
-who = "Students and staff."
-source = "https://prcc.edu/prcc-opens-food-pantry-on-campus/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."

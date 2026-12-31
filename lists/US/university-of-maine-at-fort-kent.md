@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.umfk.edu/releases/hannaford-grant/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://www.umfk.edu/releases/hannaford-grant/)**: Groceries from the school's food pantry. No proof of need required. Contact Student Support Services to request items. *For: Any enrolled UMFK student.* Checked 2026-12-30 ❔ 🤖

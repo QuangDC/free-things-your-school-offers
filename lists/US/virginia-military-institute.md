@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.vmi.edu/life-on-post/health-wellness-and-safety-at-vmi/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.vmi.edu/life-on-post/health-wellness-and-safety-at-vmi/)**: Free, confidential individual counselling at the Center for Cadet Counseling. *For: VMI cadets.* Checked 2026-12-30 ✅ 🤖

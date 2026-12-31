@@ -11,9 +11,9 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://www.rccc.edu/lrc/equipment/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅ 🤖
+- **[Graphing calculator loans](https://www.rccc.edu/lrc/equipment/)**: Semester loans of TI-84 calculators from the library. Due at semester end; unreturned calculators are billed $135. Show a printed copy of your current class schedule at the library. *For: Students enrolled in a math or related course, such as chemistry or physics.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,8 +21,8 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.rccc.edu/lrc/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.rccc.edu/lrc/)**: Laptops provided by the school. Use the Request link under Laptops and Hotspots on the library page. *For: Current students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.rccc.edu/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.rccc.edu/tutoring/)**: Tutoring outside class to help with your courses. Repeated no-shows lose you access to the Tutoring Center; drop-ins not guaranteed. Schedule online or in person (North, South or Online). *For: Students.* Checked 2026-12-30 ✅ 🤖

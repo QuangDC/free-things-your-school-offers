@@ -25,12 +25,12 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.towson.edu/transportation/shuttle/)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.towson.edu/transportation/shuttle/)**: Rides on a campus shuttle or local public transport. On-campus shuttles run only in fall and spring terms; no service on closure days. See routes and live times on TUTigerRide. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Campus gym](https://www.towson.edu/studentlife/activities/recreation/)**: Use of the campus fitness or recreation center. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
-- **[Counselling](https://www.towson.edu/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.towson.edu/studentlife/activities/recreation/)**: Use of the campus fitness or recreation center. Visit the Campus Recreation Center in Burdick Hall. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.towson.edu/counseling/)**: Talk with a counsellor through the school. $25 fee if you miss an appointment. Book online through the Tiger Health Portal or call 410-704-2512. *For: Current students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 2
 

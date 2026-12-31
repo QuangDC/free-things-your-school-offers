@@ -17,16 +17,16 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.sctech.edu/loanerlaptops/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.sctech.edu/loanerlaptops/)**: Laptops provided by the school. Limited pool, first come, first served; returned at the end of each term; justification required. Submit the Laptop Loaner Program application with your student email. *For: Enrolled students without a laptop for academic use.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.sctech.edu/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.sctech.edu/tutoring/)**: Tutoring outside class to help with your courses. Two 30-minute sessions per week per subject; 2 free Tutor.com hours, more on request. Book with the Tutoring Center, or open Tutor.com from your Blackboard course. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.sctech.edu/library/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.sctech.edu/library/)**: A one-time $15 printing credit in your first semester. One-time credit; afterwards 10¢ per black and white page and 25¢ per colour page, cash only. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Uwill free counselling](https://www.sctech.edu/personal-counseling/)**: Free teletherapy and crisis support through the Uwill partner service. *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[Uwill free counselling](https://www.sctech.edu/personal-counseling/)**: Free teletherapy and crisis support through the Uwill partner service. Register with Uwill and pick a therapist and time. *For: Students.* Checked 2026-12-31 ✅ 🤖

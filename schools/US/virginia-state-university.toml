@@ -16,6 +16,7 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Visit Memorial Hall, 4th floor, or email counselingcenter@vsu.edu; 24-hour line 804-524-5939."
 source = "https://www.vsu.edu/counseling/"
 checked = 2026-12-30
 found_by = "script"

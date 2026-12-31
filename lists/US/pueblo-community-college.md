@@ -11,9 +11,9 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://pueblocc.edu/Library/Information)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Calculator and technology loans](https://pueblocc.edu/Library/Information)**: Borrow calculators, headphones, chargers, laptops and other technology from the PCC Library. Show a current PCC Student ID at the library. *For: Currently enrolled students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 

@@ -11,4 +11,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.library.musc.edu/)**: Laptops provided by the school. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.library.musc.edu/)**: Laptops provided by the school. Check out on the 4th floor of the MUSC Library. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖

@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://voorhees.edu/division-of-academic-affairs/trio-student-support-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring for TRIO Student Support Services members](https://voorhees.edu/division-of-academic-affairs/trio-student-support-services/)**: Tutoring outside class to help with your courses. Apply to TRIO SSS, then use its Self-Help Lab or book free tutoring. *For: TRIO SSS members: full-time, first-generation, low-income or disabled students who qualify.* Checked 2026-12-30 ✅ 🤖

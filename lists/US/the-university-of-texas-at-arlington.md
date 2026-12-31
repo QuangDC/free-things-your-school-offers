@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.uta.edu/student-success/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.uta.edu/student-success/tutoring)**: Tutoring outside class to help with your courses. Book through TutorTrac with your UTA login, or use eTutoring in Canvas. *For: Undergraduate students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
@@ -25,5 +25,5 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.uta.edu/student-affairs/caps/services)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.uta.edu/student-affairs/caps)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.uta.edu/student-affairs/caps/services)**: Talk with a counsellor through the school. 6 free sessions per semester, then $10 each; you must be in Texas. Call 817-272-3671 to schedule. *For: Currently enrolled students who pay the medical services fee.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.uta.edu/student-affairs/caps)**: Online counselling and health support. Go to timelycare.com/UTA and sign up with your UTA email. *For: Students.* Checked 2026-12-30 ✅ 🤖

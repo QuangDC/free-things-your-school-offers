@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.neumann.edu/life/counseling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.neumann.edu/life/counseling)**: Talk with a counsellor through the school. Short-term counseling, by appointment only. Fill in the online intake form; the center is at 603B Convent Road. *For: Students.* Checked 2026-12-30 ✅ 🤖

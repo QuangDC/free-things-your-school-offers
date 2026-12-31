@@ -14,8 +14,10 @@ found_by = "script"
 [[offers]]
 name = "Free printing"
 category = "printing"
-summary = "A number of free printed pages or free printing on campus."
-who = "Students."
+summary = "Free laser and wireless printing at the Erwin Library."
+who = "Wayne Community College students."
+how = "Print at Erwin Library, third floor of the Wayne Learning Center."
+limits = "No page limit for students."
 source = "https://library.waynecc.edu/dental"
 checked = 2026-12-30
 found_by = "script"

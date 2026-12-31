@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://nccu.edu/administration/its/microsoftatnccu.cfm)**: Microsoft Office apps licensed by the university through its Microsoft Office Distribution Program. Up to 5 desktops or laptops, 5 tablets and 5 smartphones; annual subscription renewed each year; for NCCU-related use only. *For: Currently enrolled and future NCCU students (employees also eligible).* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://nccu.edu/administration/its/microsoftatnccu.cfm)**: Microsoft Office apps licensed by the university through its Microsoft Office Distribution Program. Up to 5 desktops or laptops, 5 tablets and 5 smartphones; annual subscription renewed each year; for NCCU-related use only. Sign in at portal.office.com as username@AD.nccu.edu and click Install Office. *For: Currently enrolled and future NCCU students (employees also eligible).* Checked 2026-12-31 ✅ 🤖
 
 ## Food · 1
 

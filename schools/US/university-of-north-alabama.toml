@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Open Tutor.com from any Canvas course, or use the Math Learning Center (256-765-4213)."
 source = "https://www.una.edu/student-success/"
 checked = 2026-12-30
 found_by = "script"

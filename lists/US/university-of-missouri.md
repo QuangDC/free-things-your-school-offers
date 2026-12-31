@@ -18,9 +18,9 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://wellbeing.missouri.edu/mental-health-appointments/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://wellbeing.missouri.edu/timelycare/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://wellbeing.missouri.edu/mental-health-appointments/)**: Talk with a counsellor through the school. Brief individual counseling only; other needs are referred. Covered by student fees. Call 573-882-6601 to schedule a brief screening. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://wellbeing.missouri.edu/timelycare/)**: Online counselling and health support. Download TimelyCare or go to timelycare.com/Mizzou and log in with your umsystem.edu email. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 
-- **[Software Anywhere (online university software)](https://doit.missouri.edu/services/software/supported-software/)**: Online access to university software that runs from any internet-connected computer. *For: Enrolled Mizzou students and staff.* Checked 2026-12-31 ✅ 🤖
+- **[Software Anywhere (online university software)](https://doit.missouri.edu/services/software/supported-software/)**: Online access to university software that runs from any internet-connected computer. Use Software Anywhere online from any internet-connected computer. *For: Enrolled Mizzou students and staff.* Checked 2026-12-31 ✅ 🤖

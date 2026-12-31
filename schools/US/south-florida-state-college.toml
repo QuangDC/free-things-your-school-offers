@@ -5,8 +5,10 @@ website = "https://www.southflorida.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
+summary = "Free tutoring in math, writing, and anatomy and physiology."
 who = "Students."
+how = "Walk in or book at libcal.southflorida.edu; Brainfuse is in Brightspace."
+limits = "Brainfuse: two free hours per term; more on request."
 source = "https://www.southflorida.edu/current-students/student-support-resources/tutoring-learning-center"
 checked = 2026-12-30
 found_by = "script"

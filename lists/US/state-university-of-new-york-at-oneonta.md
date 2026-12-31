@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://suny.oneonta.edu/why-oneonta/student-life/health-wellbeing)**: Groceries from the school's food pantry. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://suny.oneonta.edu/why-oneonta/student-life/health-wellbeing)**: Groceries from the school's food pantry. Visit Hunt Union room 6B (bottom floor). *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://suny.oneonta.edu/counseling-center/faqs)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://suny.oneonta.edu/counseling-center/faqs)**: Talk with a counsellor through the school. Short-term counselling, about 8-10 sessions. *For: Students.* Checked 2026-12-30 ✅ 🤖

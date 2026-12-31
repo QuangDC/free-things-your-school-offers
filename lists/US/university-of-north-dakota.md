@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://und.edu/academics/ttada/academic-technologies/linkedin-learning.html)**: Online video training library for courses on software, design, business and career skills. *For: UND faculty, staff and students.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
+- **[LinkedIn Learning](https://und.edu/academics/ttada/academic-technologies/linkedin-learning.html)**: Online video training library for courses on software, design, business and career skills. Log in with your UND email, then your NDUS identifier and password. *For: UND faculty, staff and students.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 2
 

@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://millerlibrary.wnmu.edu/research-guides/)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[New York Times](https://millerlibrary.wnmu.edu/research-guides/)**: Digital access to the New York Times. Access it through WNMU's Miller Library. *For: Enrolled WNMU students and employees.* Checked 2026-12-30 ✅ 🤖

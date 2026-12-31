@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www2.naz.edu/dept/social-work/oak-tree-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www2.naz.edu/dept/social-work/oak-tree-pantry/)**: Groceries from the school's food pantry. Up to 10 items each week. Visit the pantry in Smyth 40, or order online with a Nazareth email and pick up there. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

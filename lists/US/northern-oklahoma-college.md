@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.noc.edu/it/loaner-laptop-program/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.noc.edu/it/loaner-laptop-program/)**: Laptops provided by the school. Requires FAFSA and Pell approval (veterans apply separately); educational use only. Take the signed loaner laptop agreement to the Financial Aid Department; veterans see the Veteran Coordinator. *For: Enrolled students approved for a Pell Grant; military veterans.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.noc.edu/students/current-students/tutoringservices/tutorcom/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.noc.edu/students/current-students/tutoringservices/tutorcom/)**: Tutoring outside class to help with your courses. Five free hours per semester; contact Kathleen Swain (580.628.6258) for more. Log in to Blackboard, open a course, then Books and Tools. *For: All NOC students.* Checked 2026-12-30 ✅ 🤖

@@ -6,17 +6,9 @@ website = "https://www.njc.edu/"
 name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
-who = "Students."
+who = "Northeastern Junior College students."
+how = "Email NjcMlcTutoring@njc.edu, call 970-521-6791, or drop in at the Excel Center in the Monahan Learning Center."
 source = "https://www.njc.edu/mlc-tutoring"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-source = "https://www.njc.edu/-0"
 checked = 2026-12-30
 found_by = "script"
 
@@ -25,6 +17,8 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students."
+how = "Log in to the Access NJC portal and open Class Tools and Technology."
+limits = "While you are a Northeastern student."
 source = "https://www.njc.edu/it/frequently-asked-technology-questions"
 checked = 2026-12-30
 found_by = "script"

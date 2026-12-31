@@ -7,7 +7,7 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.valenciacollege.edu/students/library/services/study-areas.php)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops to use in campus libraries](https://www.valenciacollege.edu/students/library/services/study-areas.php)**: Borrow a laptop at the library desk to use in study rooms. For use in the library; student ID required. Ask at the library circulation or information desk with your student ID. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 1
 

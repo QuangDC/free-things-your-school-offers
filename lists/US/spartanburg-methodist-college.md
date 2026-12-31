@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.smcsc.edu/admissions/school-counselors/)**: Tutoring outside class to help with your courses. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.smcsc.edu/admissions/school-counselors/)**: Tutoring outside class to help with your courses. *For: All students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.smcsc.edu/admissions/school-counselors/)**: Talk with a counsellor through the school. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.smcsc.edu/admissions/school-counselors/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖

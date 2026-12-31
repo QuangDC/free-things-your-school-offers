@@ -7,6 +7,7 @@ name = "Grammarly"
 category = "software"
 summary = "Paid version of the writing assistant."
 who = "Students and staff."
+how = "Sign up on the library guide and log in with your Norwich username and password."
 source = "https://guides.norwich.edu/grammarly"
 checked = 2026-12-30
 found_by = "script"

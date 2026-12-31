@@ -5,8 +5,10 @@ website = "https://www.wilkes.edu/"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
+summary = "Free, confidential counseling."
 who = "Students."
+how = "Call 570-408-4100 to book; graduate students can also register with Uwill."
+limits = "Waits of one to three weeks; long-term therapy is referred out."
 source = "https://www.wilkes.edu/campus-life/counseling-center/index.aspx"
 checked = 2026-12-30
 found_by = "script"

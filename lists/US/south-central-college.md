@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.southcentral.edu/department-of-information-technology/it-services.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.southcentral.edu/department-of-information-technology/it-services.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 devices; access removed after you leave. *For: Current students and permanent employees.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 

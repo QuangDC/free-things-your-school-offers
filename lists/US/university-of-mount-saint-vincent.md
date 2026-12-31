@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://mountsaintvincent.edu/campus-life/campus-services/computer-services/computer-recommendations-and-free-downloads/)**: Microsoft Office 365 apps such as Word, Excel and PowerPoint, installed on a student computer. *For: UMSV students.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://mountsaintvincent.edu/campus-life/campus-services/computer-services/computer-recommendations-and-free-downloads/)**: Microsoft Office 365 apps such as Word, Excel and PowerPoint, installed on a student computer. Follow the installation instructions on the Computer Recommendations page. *For: UMSV students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://mountsaintvincent.edu/campus-life/campus-services/counseling-center/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://mountsaintvincent.edu/campus-life/campus-services/counseling-center/)**: Talk with a counsellor through the school. Individual counseling typically runs about six weekly sessions. Email counseling@umsv.edu or call 718-405-3332; Founders Hall 231. *For: Students.* Checked 2026-12-30 ✅ 🤖

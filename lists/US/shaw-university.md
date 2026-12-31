@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.shawu.edu/student-life/health-wellness/counseling-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.shawu.edu/student-life/health-wellness/counseling-services/)**: Free, confidential short-term individual and group counselling. Individual counselling is short-term. Call (919) 546-8525 for an appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖

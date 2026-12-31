@@ -5,8 +5,9 @@ website = "https://www.sacredheart.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free shuttle between campus, university housing and selected service sites, seven days a week."
 who = "Students."
+limits = "Runs on a set schedule."
 source = "https://www.sacredheart.edu/about-shu/transportation-information/"
 checked = 2026-12-30
 found_by = "script"

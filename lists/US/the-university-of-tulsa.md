@@ -17,12 +17,12 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://utulsa.edu/academics/tutoring-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://utulsa.edu/academics/tutoring-services/)**: Tutoring outside class to help with your courses. Six free one-hour sessions a week; $25 fee after a first no-show or late cancel. Book through Starfish, or use a walk-in tutoring lab. *For: Undergraduate students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://utulsa.edu/student-life/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://utulsa.edu/student-life/)**: Rides on a campus shuttle or local public transport. Get a sticker at the Campus Services Office each semester and show your TU ID. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://utulsa.edu/student-life/counseling-services/timelycare/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://utulsa.edu/student-life/counseling-services/timelycare/)**: Online counselling and health support. Up to 12 scheduled counselling sessions per academic year; on-demand support is separate. Log in to TimelyCare or use its app. *For: Students.* Checked 2026-12-30 ✅ 🤖

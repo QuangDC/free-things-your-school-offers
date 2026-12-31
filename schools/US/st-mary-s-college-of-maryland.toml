@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.smcm.edu/"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Calculator, headphone and Chromebook loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Borrow calculators, headphones, chargers and Chromebooks from the library."
 who = "Students."
+how = "Ask at the library Circulation Desk."
+limits = "Chromebooks: one semester, $10 a day if overdue. Headphones and chargers: six hours."
 source = "https://library.smcm.edu/services/borrow-renew-request/"
 checked = 2026-12-30
 found_by = "script"

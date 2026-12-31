@@ -14,8 +14,9 @@ found_by = "script"
 [[offers]]
 name = "TimelyCare"
 category = "health"
-summary = "Online counselling and health support."
+summary = "Free 24/7 virtual mental health support and scheduled counselling."
 who = "Students."
+limits = "Up to 12 scheduled counselling visits."
 source = "https://www.skidmore.edu/counseling/timelycare/index.php"
 checked = 2026-12-30
 found_by = "script"

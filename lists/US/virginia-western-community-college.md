@@ -7,12 +7,12 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.virginiawestern.edu/library/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.virginiawestern.edu/library/)**: Laptops provided by the school. Check one out at Brown Library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.virginiawestern.edu/trio/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.virginiawestern.edu/trio/tutoring/)**: Tutoring outside class to help with your courses. Book through Navigate in the MyVWCC portal, or visit the Link Learning Commons in Brown Library. *For: Students; TRIO students get priority and extra hours.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://www.virginiawestern.edu/student-life/wellness/)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.virginiawestern.edu/student-life/wellness/)**: Free group fitness classes and monthly wellness workshops at the Fitness Center. Drop in to a group class at the Fitness Center; no sign-up needed. *For: Students.* Checked 2026-12-30 ✅ 🤖

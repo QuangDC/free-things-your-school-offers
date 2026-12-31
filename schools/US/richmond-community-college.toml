@@ -7,15 +7,17 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Get a Tutor Request Packet at the Academic Success Center, or use Upswing online."
 source = "https://richmondcc.edu/Student-Resources/Student-Services-and-Supports/Learning-Resources-Center/Tutoring-Services"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Calculator and charger loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
-who = "Students."
+summary = "Borrow calculators and, inside the library, chargers."
+who = "Students with a current college ID."
+limits = "Calculators one week, renewable once; chargers four hours a day in the library."
 source = "https://library.richmondcc.edu/services/borrow-items"
 checked = 2026-12-30
 found_by = "script"
@@ -23,8 +25,9 @@ found_by = "script"
 [[offers]]
 name = "Free printing"
 category = "printing"
-summary = "A number of free printed pages or free printing on campus."
+summary = "300 free printed pages per semester in the library."
 who = "Students."
+limits = "300 pages a semester (600 for nursing); each colour page counts twice."
 source = "https://library.richmondcc.edu/services/use-spaces"
 checked = 2026-12-30
 found_by = "script"

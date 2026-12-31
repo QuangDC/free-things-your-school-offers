@@ -40,10 +40,11 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Calculator and technology loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
-who = "Students."
+summary = "Borrow calculators, headphones, chargers, laptops and other technology from the PCC Library."
+who = "Currently enrolled students."
+how = "Show a current PCC Student ID at the library."
 source = "https://pueblocc.edu/Library/Information"
 checked = 2026-12-30
 found_by = "script"

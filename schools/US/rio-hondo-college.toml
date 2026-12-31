@@ -5,8 +5,9 @@ website = "https://www.riohondo.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free on-campus tram, plus free or low-cost transit through the GO RIO U-Pass."
 who = "Students."
+limits = "Some GO RIO transit is low-cost rather than free; the tram runs Monday to Friday."
 source = "https://www.riohondo.edu/about-us/directions-maps-transportation/"
 checked = 2026-12-30
 found_by = "script"

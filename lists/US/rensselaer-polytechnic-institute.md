@@ -25,8 +25,8 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://doso.rpi.edu/campus-services-basic-needs)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://doso.rpi.edu/campus-services-basic-needs)**: Free rides on all CDTA bus routes, plus the RPI campus shuttle. Swipe your RPI ID on the bus. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://doso.rpi.edu/campus-services-basic-needs)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://doso.rpi.edu/campus-services-basic-needs)**: Professional clothes for interviews and career events. Visit CCPD, DCC 209, Monday to Friday 9am to 4pm. *For: Students.* Checked 2026-12-30 ✅ 🤖

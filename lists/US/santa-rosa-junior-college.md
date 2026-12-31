@@ -11,10 +11,13 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 2
+## Design, art, film and media · 1
 
 - **[Adobe Creative Cloud](https://it.santarosa.edu/)**: Adobe creative apps for design, photo and video work. *For: Students (listed under Software for Students).* Checked 2026-12-31 ❔ 🤖
-- **[Camera and equipment loans](https://libraries.santarosa.edu/computers)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅ 🤖
+
+## Science, maths and data · 1
+
+- **[Calculator loans](https://libraries.santarosa.edu/computers)**: Short-term or semester-long calculator checkout from both libraries. Cameras are for faculty and staff only. *For: Current students with an SRJC ID.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -22,8 +25,8 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://libraries.santarosa.edu/computers)**: Laptops provided by the school. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://libraries.santarosa.edu/computers)**: Laptops provided by the school. Semester or 4-hour loans; $750 replacement fee if lost or damaged. Show your SRJC ID card at the Tech Gear Desk in either library. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://maps.santarosa.edu/getting-to-campus)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://maps.santarosa.edu/getting-to-campus)**: Free rides on Sonoma County Transit, Santa Rosa CityBus and Petaluma Transit. Show your SRJC ID card with the current semester sticker. *For: Students.* Checked 2026-12-30 ✅ 🤖

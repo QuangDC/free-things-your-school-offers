@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://library.unca.edu/mdl)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://library.unca.edu/mdl)**: Borrow equipment such as cameras, projectors or calculators. Check them out at the library circulation desk. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Engineering and architecture · 1
 
@@ -25,4 +25,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.unca.edu/hcc/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.unca.edu/hcc/)**: Talk with a counsellor through the school. By appointment only; most services free, some with a nominal fee. Call 828.251.6520 to schedule an appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖

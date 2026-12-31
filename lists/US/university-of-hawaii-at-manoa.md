@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://manoa.hawaii.edu/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://manoa.hawaii.edu/counseling/)**: Talk with a counsellor through the school. Short-term only; you must be in Hawaiʻi for therapy; psychiatry and assessments cost a fee. Call 808-956-7927 for a phone screen; QLC Room 312. *For: Enrolled UH Mānoa students who paid the Health Fee.* Checked 2026-12-30 ✅ 🤖

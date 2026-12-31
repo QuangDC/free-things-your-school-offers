@@ -13,15 +13,15 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://ozarks.edu/current-students/information-technology/)**: Microsoft Office 365 apps and OneDrive storage provided by the school to its students. Free only while the student is enrolled and the Microsoft program continues. *For: Current students of the university.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://ozarks.edu/current-students/information-technology/)**: Microsoft Office 365 apps and OneDrive storage provided by the school to its students. Free only while the student is enrolled and the Microsoft program continues. Sign in at Office.com with your Ozarks email and select install apps. *For: Current students of the university.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Student Success Center support](https://ozarks.edu/academics/student-success-center/)**: Academic support services from the Student Success Center, which the page says are free. *For: All Ozarks students.* Checked 2026-12-31 ✅ 🤖
+- **[Student Success Center support](https://ozarks.edu/academics/student-success-center/)**: Academic support services from the Student Success Center, which the page says are free. Stop by the Student Success Center in the Jones Learning Center. *For: All Ozarks students.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://ozarks.edu/life-at-ozarks/shuttle-services/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://ozarks.edu/life-at-ozarks/shuttle-services/)**: Rides on a campus shuttle or local public transport. Weekly shuttle: set Fridays, 1-6 p.m.; airport rides only at term start and end. Show your Ozarks ID for the weekly shuttle; request airport seats 48 hours ahead. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 

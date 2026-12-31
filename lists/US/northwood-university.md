@@ -7,8 +7,8 @@
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.northwood.edu/student-life/idea-center/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://www.northwood.edu/student-life/idea-center/)**: Borrow equipment such as cameras, projectors or calculators. Reserve equipment at the Northwood Idea Center, 102 E. Main St, Midland; (989) 837-4479. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.northwood.edu/student-life/health/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.northwood.edu/student-life/health/)**: Talk with a counsellor through the school. Short-term counseling. Visit lower Miner Hall, call (989) 837-4506 or request an appointment through My.Northwood. *For: Students enrolled at Northwood University in Midland, MI.* Checked 2026-12-30 ✅ 🤖

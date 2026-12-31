@@ -5,8 +5,9 @@ website = "https://www.siena.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free rides on any CDTA public bus."
 who = "Students."
+how = "Swipe your SAINT card when boarding."
 source = "https://www.siena.edu/offices/student-life/transportation/"
 checked = 2026-12-30
 found_by = "script"

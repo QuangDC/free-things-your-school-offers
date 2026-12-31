@@ -7,7 +7,7 @@
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://stephens.edu/academics/stephens-college-library/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://stephens.edu/academics/stephens-college-library/)**: Borrow projectors, portable screens and DSLR cameras from the library. Reserve on the library's AV Equipment Checkout page. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
@@ -15,4 +15,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://stephens.edu/life-at-stephens/health-wellness/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://stephens.edu/life-at-stephens/health-wellness/)**: Talk with a counsellor through the school. *For: Undergraduate students.* Checked 2026-12-30 ✅ 🤖

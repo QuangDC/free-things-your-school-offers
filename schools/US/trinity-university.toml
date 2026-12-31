@@ -7,6 +7,7 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Make an appointment with the Office of Counseling Services."
 source = "https://trinity.edu/counseling"
 checked = 2026-12-30
 found_by = "script"

@@ -22,4 +22,4 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 2
 
 - **[Counselling](https://www.skidmore.edu/student-life/health-wellness.php)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.skidmore.edu/counseling/timelycare/index.php)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.skidmore.edu/counseling/timelycare/index.php)**: Free 24/7 virtual mental health support and scheduled counselling. Up to 12 scheduled counselling visits. *For: Students.* Checked 2026-12-30 ✅ 🤖

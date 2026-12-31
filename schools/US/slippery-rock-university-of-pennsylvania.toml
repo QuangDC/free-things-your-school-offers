@@ -5,8 +5,10 @@ website = "https://www.sru.edu/"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
+summary = "Free, confidential short-term counselling."
 who = "Students."
+how = "Call 724.738.2034, email or walk in."
+limits = "Brief counselling; closed during breaks and summer."
 source = "https://www.sru.edu/life-at-sru/health-and-wellness/counseling-center"
 checked = 2026-12-30
 found_by = "script"

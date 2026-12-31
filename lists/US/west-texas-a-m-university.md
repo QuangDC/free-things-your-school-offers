@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.wtamu.edu/it/office365.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.wtamu.edu/it/office365.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 computers and 5 mobile devices; ends when you leave the university. Activate your University account and sign in with your WTAMU email. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.wtamu.edu/student-support/medical-services/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.wtamu.edu/student-support/medical-services/index.html)**: Talk with a counsellor through the school. Up to eight counseling sessions per fiscal year, covered by the Student Health Fee. Call Student Medical Services at 806-651-3287. *For: Students who pay the Student Health Fee.* Checked 2026-12-30 ✅ 🤖

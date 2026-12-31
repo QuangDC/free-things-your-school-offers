@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning access](https://www.du.edu/it/services/training/linkedin-learning)**: Online courses on career skills and software, open to all DU students through DU single sign-on. *For: All DU students, faculty and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
+- **[LinkedIn Learning access](https://www.du.edu/it/services/training/linkedin-learning)**: Online courses on career skills and software, open to all DU students through DU single sign-on. Sign in at linkedin.com/learning-login with your DU email, choosing DU SSO. *For: All DU students, faculty and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 2
 
@@ -26,4 +26,4 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.du.edu/cse/food-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.du.edu/cse/food-pantry)**: Groceries from the school's food pantry. Open Thursdays 10 am-4 pm (Fall 2026 hours). Visit Driscoll Commons ground floor with your DU ID and a reusable bag. *For: Anyone with an active DU ID.* Checked 2026-12-30 ✅ 🤖

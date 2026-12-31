@@ -30,11 +30,11 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://library.utdallas.edu/find-materials/digital-media/linkedin-learning/)**: Online video courses on business, software and creative skills. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ❔ 🤖
+- **[LinkedIn Learning](https://library.utdallas.edu/find-materials/digital-media/linkedin-learning/)**: Online video courses on business, software and creative skills. Currently enrolled only; access ends when you graduate. Log in with your UT Dallas NetID. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 2
 
-- **[Microsoft 365](https://oit.utdallas.edu/technologyinitiative/software/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://oit.utdallas.edu/technologyinitiative/software/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Follow the download instructions on the OIT student software page. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[OneDrive](https://oit.utdallas.edu/technologyinitiative/software/)**: Cloud file storage and syncing that comes with Office 365. Access through the Office 365 package (oit.utdallas.edu/o365/). *For: UT Dallas students.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
@@ -47,4 +47,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://counseling.utdallas.edu/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://counseling.utdallas.edu/)**: Online counselling and health support. Download the TimelyCare app and use your UTD email and password. *For: Students.* Checked 2026-12-30 ✅ 🤖

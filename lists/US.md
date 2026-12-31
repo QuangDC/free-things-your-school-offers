@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United States
 
-**5098 offers · 1607 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**5026 offers · 1598 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -855,7 +855,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[Nashua Community College](US/nashua-community-college.md)** · 3 offers
 - **[Nashville State Community College](US/nashville-state-community-college.md)** · 3 offers
 - **[National Park College](US/national-park-college.md)** · 2 offers
-- **[National University](US/national-university.md)** · 2 offers
 - **[Navajo Technical University](US/navajo-technical-university.md)** · 2 offers, 1 software and subscriptions
 - **[Naval War College](US/naval-war-college.md)** · 1 offer
 - **[Nazareth University](US/nazareth-university.md)** · 4 offers, 2 software and subscriptions
@@ -873,7 +872,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[New Orleans Baptist Theological Seminary](US/new-orleans-baptist-theological-seminary.md)** · 2 offers, 1 software and subscriptions
 - **[New River Community and Technical College](US/new-river-community-and-technical-college.md)** · 1 offer
 - **[New River Community College](US/new-river-community-college.md)** · 6 offers, 2 software and subscriptions
-- **[New York Institute of Technology](US/new-york-institute-of-technology.md)** · 7 offers, 2 software and subscriptions
+- **[New York Institute of Technology](US/new-york-institute-of-technology.md)** · 6 offers, 2 software and subscriptions
 - **[New York Medical College](US/new-york-medical-college.md)** · 2 offers, 2 software and subscriptions
 - **[New York University](US/new-york-university.md)** · 2 offers, 1 software and subscriptions
 - **[Nexford University](US/nexford-university.md)** · 1 offer
@@ -906,11 +905,11 @@ Press a school to see what it offers, sorted by field of study.
 - **[Northeast Community College](US/northeast-community-college.md)** · 4 offers, 1 software and subscriptions
 - **[Northeast Iowa Community College](US/northeast-iowa-community-college.md)** · 1 offer
 - **[Northeast Ohio Medical University](US/northeast-ohio-medical-university.md)** · 1 offer
-- **[Northeast State Community College](US/northeast-state-community-college.md)** · 3 offers, 1 software and subscriptions
+- **[Northeast State Community College](US/northeast-state-community-college.md)** · 2 offers
 - **[Northeast Texas Community College](US/northeast-texas-community-college.md)** · 2 offers, 1 software and subscriptions
 - **[Northeast Wisconsin Technical College](US/northeast-wisconsin-technical-college.md)** · 5 offers, 1 software and subscriptions
 - **[Northeastern Illinois University](US/northeastern-illinois-university.md)** · 1 offer
-- **[Northeastern Junior College](US/northeastern-junior-college.md)** · 4 offers, 1 software and subscriptions
+- **[Northeastern Junior College](US/northeastern-junior-college.md)** · 3 offers, 1 software and subscriptions
 - **[Northeastern Oklahoma A&M College](US/northeastern-oklahoma-a-m-college.md)** · 5 offers, 2 software and subscriptions
 - **[Northeastern State University](US/northeastern-state-university.md)** · 2 offers
 - **[Northeastern University](US/northeastern-university.md)** · 6 offers, 5 software and subscriptions
@@ -918,12 +917,11 @@ Press a school to see what it offers, sorted by field of study.
 - **[Northern Essex Community College](US/northern-essex-community-college.md)** · 5 offers, 2 software and subscriptions
 - **[Northern Illinois University](US/northern-illinois-university.md)** · 8 offers, 2 software and subscriptions
 - **[Northern Kentucky University](US/northern-kentucky-university.md)** · 4 offers, 2 software and subscriptions
-- **[Northern Maine Community College](US/northern-maine-community-college.md)** · 1 offer
 - **[Northern Marianas College](US/northern-marianas-college.md)** · 2 offers, 2 software and subscriptions
 - **[Northern Michigan University](US/northern-michigan-university.md)** · 3 offers, 1 software and subscriptions
 - **[Northern Oklahoma College](US/northern-oklahoma-college.md)** · 3 offers, 1 software and subscriptions
 - **[Northern State University](US/northern-state-university.md)** · 1 offer
-- **[Northern Virginia Community College](US/northern-virginia-community-college.md)** · 11 offers, 9 software and subscriptions
+- **[Northern Virginia Community College](US/northern-virginia-community-college.md)** · 10 offers, 9 software and subscriptions
 - **[Northland Community & Technical College](US/northland-community-technical-college.md)** · 2 offers, 1 software and subscriptions
 - **[NorthWest Arkansas Community College](US/northwest-arkansas-community-college.md)** · 5 offers, 1 software and subscriptions
 - **[Northwest Florida State College](US/northwest-florida-state-college.md)** · 2 offers
@@ -933,9 +931,9 @@ Press a school to see what it offers, sorted by field of study.
 - **[Northwest Shoals Community College](US/northwest-shoals-community-college.md)** · 4 offers, 2 software and subscriptions
 - **[Northwest State Community College](US/northwest-state-community-college.md)** · 5 offers, 1 software and subscriptions
 - **[Northwest Technical College](US/northwest-technical-college.md)** · 3 offers, 1 software and subscriptions
-- **[Northwestern College of Iowa](US/northwestern-college-of-iowa.md)** · 6 offers, 2 software and subscriptions
+- **[Northwestern College of Iowa](US/northwestern-college-of-iowa.md)** · 5 offers, 1 software and subscriptions
 - **[Northwestern Health Sciences University](US/northwestern-health-sciences-university.md)** · 1 offer, 1 software and subscriptions
-- **[Northwestern Michigan College](US/northwestern-michigan-college.md)** · 5 offers, 3 software and subscriptions
+- **[Northwestern Michigan College](US/northwestern-michigan-college.md)** · 4 offers, 2 software and subscriptions
 - **[Northwestern Oklahoma State University](US/northwestern-oklahoma-state-university.md)** · 3 offers, 1 software and subscriptions
 - **[Northwestern State University](US/northwestern-state-university.md)** · 2 offers, 1 software and subscriptions
 - **[Northwestern University](US/northwestern-university.md)** · 3 offers, 1 software and subscriptions
@@ -958,11 +956,9 @@ Press a school to see what it offers, sorted by field of study.
 - **[Ohio Northern University](US/ohio-northern-university.md)** · 2 offers
 - **[Ohio State University Agricultural Technical Institute](US/ohio-state-university-agricultural-technical-institute.md)** · 3 offers, 1 software and subscriptions
 - **[Ohio University](US/ohio-university.md)** · 2 offers, 2 software and subscriptions
-- **[Oklahoma Baptist University](US/oklahoma-baptist-university.md)** · 1 offer
 - **[Oklahoma Panhandle State University](US/oklahoma-panhandle-state-university.md)** · 1 offer
 - **[Oklahoma State University](US/oklahoma-state-university.md)** · 2 offers, 1 software and subscriptions
 - **[Old Dominion University](US/old-dominion-university.md)** · 3 offers, 1 software and subscriptions
-- **[Olivet Nazarene University](US/olivet-nazarene-university.md)** · 1 offer
 - **[Onondaga Community College](US/onondaga-community-college.md)** · 4 offers, 1 software and subscriptions
 - **[Orange Coast College](US/orange-coast-college.md)** · 5 offers, 1 software and subscriptions
 - **[Orangeburg-Calhoun Technical College](US/orangeburg-calhoun-technical-college.md)** · 4 offers, 2 software and subscriptions
@@ -977,7 +973,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[Pace University](US/pace-university.md)** · 5 offers, 3 software and subscriptions
 - **[Pacific Lutheran Theological Seminary](US/pacific-lutheran-theological-seminary.md)** · 2 offers, 1 software and subscriptions
 - **[Pacific Lutheran University](US/pacific-lutheran-university.md)** · 6 offers, 4 software and subscriptions
-- **[Pacific University](US/pacific-university.md)** · 1 offer
 - **[Paine College 1882](US/paine-college-1882.md)** · 2 offers
 - **[Palm Beach State College](US/palm-beach-state-college.md)** · 3 offers
 - **[Palomar College](US/palomar-college.md)** · 5 offers, 2 software and subscriptions
@@ -992,7 +987,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Patrick Henry College](US/patrick-henry-college.md)** · 3 offers, 2 software and subscriptions
 - **[Paul D Camp Community College](US/paul-d-camp-community-college.md)** · 3 offers, 2 software and subscriptions
 - **[Peace College](US/peace-college.md)** · 4 offers, 1 software and subscriptions
-- **[Pearl River Community College](US/pearl-river-community-college.md)** · 2 offers, 1 software and subscriptions
+- **[Pearl River Community College](US/pearl-river-community-college.md)** · 1 offer, 1 software and subscriptions
 - **[Pellissippi State Community College](US/pellissippi-state-community-college.md)** · 2 offers
 - **[Pennsylvania College of Technology](US/pennsylvania-college-of-technology.md)** · 3 offers, 1 software and subscriptions
 - **[Pennsylvania Highlands Community College](US/pennsylvania-highlands-community-college.md)** · 2 offers
@@ -1035,11 +1030,11 @@ Press a school to see what it offers, sorted by field of study.
 - **[Ramapo College](US/ramapo-college.md)** · 5 offers, 2 software and subscriptions
 - **[Randolph Community College](US/randolph-community-college.md)** · 1 offer
 - **[Randolph-Macon College](US/randolph-macon-college.md)** · 1 offer
-- **[Ranger College](US/ranger-college.md)** · 3 offers, 1 software and subscriptions
+- **[Ranger College](US/ranger-college.md)** · 2 offers, 1 software and subscriptions
 - **[Rappahannock Community College](US/rappahannock-community-college.md)** · 4 offers, 2 software and subscriptions
 - **[Raritan Valley Community College](US/raritan-valley-community-college.md)** · 5 offers
 - **[Red Rocks Community College](US/red-rocks-community-college.md)** · 5 offers
-- **[Redlands Community College](US/redlands-community-college.md)** · 3 offers
+- **[Redlands Community College](US/redlands-community-college.md)** · 2 offers
 - **[Reed College](US/reed-college.md)** · 8 offers, 3 software and subscriptions
 - **[Regent University](US/regent-university.md)** · 5 offers, 2 software and subscriptions
 - **[Regis University](US/regis-university.md)** · 1 offer
@@ -1050,12 +1045,12 @@ Press a school to see what it offers, sorted by field of study.
 - **[Rice University](US/rice-university.md)** · 1 offer
 - **[Richard Bland College of the College of William and Mary](US/richard-bland-college-of-the-college-of-william-and-mary.md)** · 4 offers
 - **[Richard Stockton College of New Jersey](US/richard-stockton-college-of-new-jersey.md)** · 1 offer
-- **[Richland Community College](US/richland-community-college.md)** · 6 offers, 1 software and subscriptions
+- **[Richland Community College](US/richland-community-college.md)** · 5 offers, 1 software and subscriptions
 - **[Richmond Community College](US/richmond-community-college.md)** · 3 offers
 - **[Rider University](US/rider-university.md)** · 2 offers, 1 software and subscriptions
 - **[Ridgewater College](US/ridgewater-college.md)** · 5 offers, 2 software and subscriptions
 - **[Rio Hondo College](US/rio-hondo-college.md)** · 1 offer
-- **[River Parishes Community College](US/river-parishes-community-college.md)** · 4 offers, 1 software and subscriptions
+- **[River Parishes Community College](US/river-parishes-community-college.md)** · 3 offers, 1 software and subscriptions
 - **[River Valley Community College](US/river-valley-community-college.md)** · 5 offers, 1 software and subscriptions
 - **[Riverland Community College](US/riverland-community-college.md)** · 5 offers, 3 software and subscriptions
 - **[Rivier University](US/rivier-university.md)** · 2 offers
@@ -1066,8 +1061,8 @@ Press a school to see what it offers, sorted by field of study.
 - **[Rochester Christian University](US/rochester-christian-university.md)** · 1 offer
 - **[Rochester Community and Technical College](US/rochester-community-and-technical-college.md)** · 3 offers
 - **[Rochester Institute of Technology](US/rochester-institute-of-technology.md)** · 11 offers, 8 software and subscriptions
-- **[Rock Valley College](US/rock-valley-college.md)** · 7 offers, 1 software and subscriptions
-- **[Rockford University](US/rockford-university.md)** · 2 offers, 1 software and subscriptions
+- **[Rock Valley College](US/rock-valley-college.md)** · 6 offers, 1 software and subscriptions
+- **[Rockford University](US/rockford-university.md)** · 1 offer, 1 software and subscriptions
 - **[Rockingham Community College](US/rockingham-community-college.md)** · 4 offers, 2 software and subscriptions
 - **[Rockland Community College](US/rockland-community-college.md)** · 4 offers, 1 software and subscriptions
 - **[Roger Williams University](US/roger-williams-university.md)** · 5 offers, 2 software and subscriptions
@@ -1087,7 +1082,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Sacred Heart University](US/sacred-heart-university.md)** · 5 offers, 1 software and subscriptions
 - **[Saddleback College](US/saddleback-college.md)** · 4 offers
 - **[Saginaw Valley State University](US/saginaw-valley-state-university.md)** · 1 offer
-- **[Saint Cloud State University](US/saint-cloud-state-university.md)** · 10 offers, 7 software and subscriptions
+- **[Saint Cloud State University](US/saint-cloud-state-university.md)** · 9 offers, 6 software and subscriptions
 - **[Saint Edward's University](US/saint-edward-s-university.md)** · 4 offers, 2 software and subscriptions
 - **[Saint Francis University](US/saint-francis-university.md)** · 4 offers
 - **[Saint John's University (NY)](US/saint-john-s-university-ny.md)** · 1 offer
@@ -1101,11 +1096,10 @@ Press a school to see what it offers, sorted by field of study.
 - **[Saint Xavier University](US/saint-xavier-university.md)** · 1 offer
 - **[Salem Community College](US/salem-community-college.md)** · 1 offer
 - **[Salem University](US/salem-university.md)** · 2 offers, 1 software and subscriptions
-- **[Salisbury University](US/salisbury-university.md)** · 3 offers, 1 software and subscriptions
+- **[Salisbury University](US/salisbury-university.md)** · 1 offer, 1 software and subscriptions
 - **[Salish Kootenai College](US/salish-kootenai-college.md)** · 1 offer
-- **[Salt Lake Community College](US/salt-lake-community-college.md)** · 4 offers, 1 software and subscriptions
+- **[Salt Lake Community College](US/salt-lake-community-college.md)** · 3 offers, 1 software and subscriptions
 - **[Sam Houston State University](US/sam-houston-state-university.md)** · 1 offer, 1 software and subscriptions
-- **[Samford University](US/samford-university.md)** · 2 offers
 - **[Sampson Community College](US/sampson-community-college.md)** · 1 offer
 - **[Samuel Merritt University](US/samuel-merritt-university.md)** · 4 offers, 2 software and subscriptions
 - **[San Diego City College](US/san-diego-city-college.md)** · 8 offers, 3 software and subscriptions
@@ -1127,9 +1121,9 @@ Press a school to see what it offers, sorted by field of study.
 - **[Schiller International University](US/schiller-international-university.md)** · 2 offers, 1 software and subscriptions
 - **[School of the Art Institute of Chicago](US/school-of-the-art-institute-of-chicago.md)** · 7 offers, 3 software and subscriptions
 - **[Schoolcraft College](US/schoolcraft-college.md)** · 2 offers, 1 software and subscriptions
-- **[Schreiner University](US/schreiner-university.md)** · 2 offers
-- **[Seattle Central College](US/seattle-central-college.md)** · 3 offers
-- **[Seattle University](US/seattle-university.md)** · 6 offers, 2 software and subscriptions
+- **[Schreiner University](US/schreiner-university.md)** · 1 offer
+- **[Seattle Central College](US/seattle-central-college.md)** · 2 offers
+- **[Seattle University](US/seattle-university.md)** · 4 offers, 2 software and subscriptions
 - **[Seminole State College](US/seminole-state-college.md)** · 3 offers
 - **[Seminole State College of Florida](US/seminole-state-college-of-florida.md)** · 1 offer, 1 software and subscriptions
 - **[Seton Hall University](US/seton-hall-university.md)** · 3 offers, 1 software and subscriptions
@@ -1145,7 +1139,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Shoreline Community College](US/shoreline-community-college.md)** · 3 offers
 - **[Shorter College](US/shorter-college.md)** · 1 offer
 - **[Siena University](US/siena-university.md)** · 2 offers, 1 software and subscriptions
-- **[Sierra College](US/sierra-college.md)** · 9 offers, 2 software and subscriptions
+- **[Sierra College](US/sierra-college.md)** · 8 offers, 2 software and subscriptions
 - **[Simmons University](US/simmons-university.md)** · 2 offers, 1 software and subscriptions
 - **[Simon's Rock College](US/simon-s-rock-college.md)** · 2 offers
 - **[Simpson University](US/simpson-university.md)** · 2 offers
@@ -1156,20 +1150,20 @@ Press a school to see what it offers, sorted by field of study.
 - **[Smith College](US/smith-college.md)** · 2 offers, 2 software and subscriptions
 - **[Snead State Community College](US/snead-state-community-college.md)** · 2 offers
 - **[Soka University of America](US/soka-university-of-america.md)** · 3 offers
-- **[Somerset Community College](US/somerset-community-college.md)** · 6 offers, 1 software and subscriptions
+- **[Somerset Community College](US/somerset-community-college.md)** · 2 offers, 1 software and subscriptions
 - **[Sonoran University of Health Sciences](US/sonoran-university-of-health-sciences.md)** · 3 offers
 - **[South Carolina State University](US/south-carolina-state-university.md)** · 3 offers, 1 software and subscriptions
 - **[South Central College](US/south-central-college.md)** · 6 offers, 2 software and subscriptions
-- **[South Dakota State University](US/south-dakota-state-university.md)** · 9 offers, 5 software and subscriptions
+- **[South Dakota State University](US/south-dakota-state-university.md)** · 8 offers, 5 software and subscriptions
 - **[South Florida State College](US/south-florida-state-college.md)** · 2 offers, 1 software and subscriptions
 - **[South Piedmont Community College](US/south-piedmont-community-college.md)** · 3 offers
 - **[South Plains College](US/south-plains-college.md)** · 2 offers, 1 software and subscriptions
-- **[South Suburban College](US/south-suburban-college.md)** · 4 offers
+- **[South Suburban College](US/south-suburban-college.md)** · 2 offers
 - **[Southeast Arkansas College](US/southeast-arkansas-college.md)** · 1 offer
 - **[Southeast Community College Area](US/southeast-community-college-area.md)** · 3 offers, 1 software and subscriptions
 - **[Southeast Kentucky Community and Technical College](US/southeast-kentucky-community-and-technical-college.md)** · 2 offers, 2 software and subscriptions
 - **[Southeast Missouri State University](US/southeast-missouri-state-university.md)** · 5 offers, 3 software and subscriptions
-- **[Southeast Technical College](US/southeast-technical-college.md)** · 4 offers, 1 software and subscriptions
+- **[Southeast Technical College](US/southeast-technical-college.md)** · 3 offers, 1 software and subscriptions
 - **[Southeastern Community College](US/southeastern-community-college.md)** · 3 offers, 1 software and subscriptions
 - **[Southeastern Community College (sccnc.edu)](US/southeastern-community-college-sccnc-edu.md)** · 4 offers
 - **[Southeastern Louisiana University](US/southeastern-louisiana-university.md)** · 4 offers, 1 software and subscriptions
@@ -1201,8 +1195,8 @@ Press a school to see what it offers, sorted by field of study.
 - **[Southwestern College (swccd.edu)](US/southwestern-college-swccd-edu.md)** · 2 offers
 - **[Southwestern Community College](US/southwestern-community-college.md)** · 3 offers, 1 software and subscriptions
 - **[Southwestern Community College (southwesterncc.edu)](US/southwestern-community-college-southwesterncc-edu.md)** · 4 offers, 1 software and subscriptions
-- **[Southwestern Illinois College](US/southwestern-illinois-college.md)** · 3 offers, 2 software and subscriptions
-- **[Southwestern Oregon Community College](US/southwestern-oregon-community-college.md)** · 5 offers
+- **[Southwestern Illinois College](US/southwestern-illinois-college.md)** · 2 offers, 1 software and subscriptions
+- **[Southwestern Oregon Community College](US/southwestern-oregon-community-college.md)** · 4 offers
 - **[Southwestern University](US/southwestern-university.md)** · 3 offers, 1 software and subscriptions
 - **[SOWELA Technical Community College](US/sowela-technical-community-college.md)** · 5 offers, 2 software and subscriptions
 - **[Spalding University](US/spalding-university.md)** · 2 offers, 1 software and subscriptions
@@ -1231,7 +1225,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Stark State College](US/stark-state-college.md)** · 2 offers, 1 software and subscriptions
 - **[State College of Florida, Manatee–Sarasota](US/state-college-of-florida-manateesarasota.md)** · 1 offer
 - **[State University of New York at Albany](US/state-university-of-new-york-at-albany.md)** · 4 offers, 1 software and subscriptions
-- **[State University of New York at Farmingdale](US/state-university-of-new-york-at-farmingdale.md)** · 3 offers, 2 software and subscriptions
+- **[State University of New York at Farmingdale](US/state-university-of-new-york-at-farmingdale.md)** · 2 offers, 2 software and subscriptions
 - **[State University of New York at Oneonta](US/state-university-of-new-york-at-oneonta.md)** · 3 offers, 1 software and subscriptions
 - **[State University of New York at Oswego](US/state-university-of-new-york-at-oswego.md)** · 1 offer
 - **[State University of New York at Plattsburgh](US/state-university-of-new-york-at-plattsburgh.md)** · 4 offers, 1 software and subscriptions
@@ -1326,7 +1320,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Tougaloo College](US/tougaloo-college.md)** · 3 offers
 - **[Touro University](US/touro-university.md)** · 1 offer
 - **[Towson University](US/towson-university.md)** · 8 offers, 1 software and subscriptions
-- **[Transylvania University](US/transylvania-university.md)** · 2 offers, 1 software and subscriptions
+- **[Transylvania University](US/transylvania-university.md)** · 1 offer, 1 software and subscriptions
 - **[Trevecca Nazarene University](US/trevecca-nazarene-university.md)** · 1 offer
 - **[Tri-County Technical College](US/tri-county-technical-college.md)** · 1 offer
 - **[Trine University](US/trine-university.md)** · 6 offers, 1 software and subscriptions
@@ -1345,7 +1339,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[Tyler Junior College](US/tyler-junior-college.md)** · 2 offers
 - **[UC Hastings College of the Law](US/uc-hastings-college-of-the-law.md)** · 2 offers, 1 software and subscriptions
 - **[Ulster County Community College](US/ulster-county-community-college.md)** · 2 offers
-- **[Umpqua Community College](US/umpqua-community-college.md)** · 1 offer
 - **[Uniformed Services University of the Health Sciences](US/uniformed-services-university-of-the-health-sciences.md)** · 1 offer
 - **[Union College](US/union-college.md)** · 4 offers, 2 software and subscriptions
 - **[Union County College](US/union-county-college.md)** · 1 offer
@@ -1363,25 +1356,25 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of California San Diego](US/university-of-california-san-diego.md)** · 1 offer
 - **[University of California, Berkeley](US/university-of-california-berkeley.md)** · 7 offers, 2 software and subscriptions
 - **[University of California, Irvine](US/university-of-california-irvine.md)** · 7 offers, 4 software and subscriptions
-- **[University of California, Los Angeles](US/university-of-california-los-angeles.md)** · 3 offers, 2 software and subscriptions
+- **[University of California, Los Angeles](US/university-of-california-los-angeles.md)** · 2 offers, 1 software and subscriptions
 - **[University of California, Riverside](US/university-of-california-riverside.md)** · 12 offers, 8 software and subscriptions
 - **[University of California, Santa Barbara](US/university-of-california-santa-barbara.md)** · 4 offers, 2 software and subscriptions
 - **[University of Central Arkansas](US/university-of-central-arkansas.md)** · 4 offers, 2 software and subscriptions
-- **[University of Central Florida](US/university-of-central-florida.md)** · 8 offers, 3 software and subscriptions
+- **[University of Central Florida](US/university-of-central-florida.md)** · 7 offers, 2 software and subscriptions
 - **[University of Charleston](US/university-of-charleston.md)** · 1 offer, 1 software and subscriptions
 - **[University of Chicago](US/university-of-chicago.md)** · 12 offers, 1 software and subscriptions
 - **[University of Cincinnati](US/university-of-cincinnati.md)** · 5 offers, 2 software and subscriptions
-- **[University of Colorado Anschutz Medical Campus](US/university-of-colorado-anschutz-medical-campus.md)** · 5 offers, 2 software and subscriptions
+- **[University of Colorado Anschutz Medical Campus](US/university-of-colorado-anschutz-medical-campus.md)** · 3 offers
 - **[University of Colorado Boulder](US/university-of-colorado-boulder.md)** · 7 offers, 3 software and subscriptions
-- **[University of Colorado Colorado Springs](US/university-of-colorado-colorado-springs.md)** · 3 offers, 1 software and subscriptions
+- **[University of Colorado Colorado Springs](US/university-of-colorado-colorado-springs.md)** · 2 offers, 1 software and subscriptions
 - **[University of Colorado Denver](US/university-of-colorado-denver.md)** · 6 offers
 - **[University of Connecticut](US/university-of-connecticut.md)** · 2 offers, 1 software and subscriptions
 - **[University of Dayton](US/university-of-dayton.md)** · 1 offer
 - **[University of Delaware](US/university-of-delaware.md)** · 7 offers, 5 software and subscriptions
 - **[University of Denver](US/university-of-denver.md)** · 5 offers, 4 software and subscriptions
-- **[University of Detroit Mercy](US/university-of-detroit-mercy.md)** · 3 offers, 1 software and subscriptions
+- **[University of Detroit Mercy](US/university-of-detroit-mercy.md)** · 2 offers
 - **[University of Evansville](US/university-of-evansville.md)** · 1 offer
-- **[University of Findlay](US/university-of-findlay.md)** · 7 offers, 1 software and subscriptions
+- **[University of Findlay](US/university-of-findlay.md)** · 6 offers, 1 software and subscriptions
 - **[University of Florida](US/university-of-florida.md)** · 9 offers, 3 software and subscriptions
 - **[University of Hartford](US/university-of-hartford.md)** · 3 offers, 2 software and subscriptions
 - **[University of Hawaii at Hilo](US/university-of-hawaii-at-hilo.md)** · 5 offers, 1 software and subscriptions
@@ -1390,14 +1383,14 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Houston-Downtown](US/university-of-houston-downtown.md)** · 3 offers, 2 software and subscriptions
 - **[University of Houston–Clear Lake](US/university-of-houstonclear-lake.md)** · 1 offer, 1 software and subscriptions
 - **[University of Idaho](US/university-of-idaho.md)** · 4 offers, 1 software and subscriptions
-- **[University of Illinois Springfield](US/university-of-illinois-springfield.md)** · 4 offers, 2 software and subscriptions
+- **[University of Illinois Springfield](US/university-of-illinois-springfield.md)** · 3 offers, 1 software and subscriptions
 - **[University of Indianapolis](US/university-of-indianapolis.md)** · 3 offers, 2 software and subscriptions
 - **[University of Jamestown](US/university-of-jamestown.md)** · 1 offer
 - **[University of Kentucky](US/university-of-kentucky.md)** · 4 offers, 2 software and subscriptions
 - **[University of Louisiana at Lafeyette](US/university-of-louisiana-at-lafeyette.md)** · 3 offers, 1 software and subscriptions
 - **[University of Louisiana at Monroe](US/university-of-louisiana-at-monroe.md)** · 3 offers, 1 software and subscriptions
 - **[University of Louisville](US/university-of-louisville.md)** · 9 offers, 4 software and subscriptions
-- **[University of Lynchburg](US/university-of-lynchburg.md)** · 6 offers, 5 software and subscriptions
+- **[University of Lynchburg](US/university-of-lynchburg.md)** · 4 offers, 3 software and subscriptions
 - **[University of Maine](US/university-of-maine.md)** · 3 offers
 - **[University of Maine at Augusta](US/university-of-maine-at-augusta.md)** · 1 offer
 - **[University of Maine at Fort Kent](US/university-of-maine-at-fort-kent.md)** · 2 offers, 1 software and subscriptions
@@ -1406,13 +1399,13 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Maryland, Baltimore County](US/university-of-maryland-baltimore-county.md)** · 3 offers
 - **[University of Massachusetts at Dartmouth](US/university-of-massachusetts-at-dartmouth.md)** · 2 offers, 2 software and subscriptions
 - **[University of Massachusetts Boston](US/university-of-massachusetts-boston.md)** · 8 offers, 5 software and subscriptions
-- **[University of Massachusetts Lowell](US/university-of-massachusetts-lowell.md)** · 13 offers, 7 software and subscriptions
+- **[University of Massachusetts Lowell](US/university-of-massachusetts-lowell.md)** · 11 offers, 6 software and subscriptions
 - **[University of Michigan](US/university-of-michigan.md)** · 1 offer, 1 software and subscriptions
 - **[University of Mississippi Medical Center](US/university-of-mississippi-medical-center.md)** · 2 offers, 1 software and subscriptions
 - **[University of Missouri](US/university-of-missouri.md)** · 5 offers, 4 software and subscriptions
 - **[University of Missouri - Saint Louis](US/university-of-missouri-saint-louis.md)** · 2 offers, 1 software and subscriptions
-- **[University of Missouri-Kansas City](US/university-of-missouri-kansas-city.md)** · 8 offers
-- **[University of Montana](US/university-of-montana.md)** · 5 offers, 2 software and subscriptions
+- **[University of Missouri-Kansas City](US/university-of-missouri-kansas-city.md)** · 7 offers
+- **[University of Montana](US/university-of-montana.md)** · 4 offers, 2 software and subscriptions
 - **[University of Mount Saint Vincent](US/university-of-mount-saint-vincent.md)** · 2 offers, 1 software and subscriptions
 - **[University of Mount Union](US/university-of-mount-union.md)** · 1 offer
 - **[University of Nebraska at Kearney](US/university-of-nebraska-at-kearney.md)** · 3 offers, 2 software and subscriptions
@@ -1451,14 +1444,14 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Saint Thomas (MN)](US/university-of-saint-thomas-mn.md)** · 2 offers, 1 software and subscriptions
 - **[University of Saint Thomas (TX)](US/university-of-saint-thomas-tx.md)** · 3 offers
 - **[University of Science and Arts of Oklahoma](US/university-of-science-and-arts-of-oklahoma.md)** · 2 offers, 1 software and subscriptions
-- **[University of Scranton](US/university-of-scranton.md)** · 4 offers, 1 software and subscriptions
+- **[University of Scranton](US/university-of-scranton.md)** · 3 offers, 1 software and subscriptions
 - **[University of South Alabama](US/university-of-south-alabama.md)** · 3 offers, 2 software and subscriptions
-- **[University of South Carolina](US/university-of-south-carolina.md)** · 4 offers, 2 software and subscriptions
+- **[University of South Carolina](US/university-of-south-carolina.md)** · 3 offers, 2 software and subscriptions
 - **[University of South Carolina Aiken](US/university-of-south-carolina-aiken.md)** · 4 offers
 - **[University of South Carolina Upstate](US/university-of-south-carolina-upstate.md)** · 4 offers, 1 software and subscriptions
 - **[University of South Dakota](US/university-of-south-dakota.md)** · 2 offers, 1 software and subscriptions
 - **[University of Southern California](US/university-of-southern-california.md)** · 12 offers, 11 software and subscriptions
-- **[University of Southern Indiana](US/university-of-southern-indiana.md)** · 6 offers, 3 software and subscriptions
+- **[University of Southern Indiana](US/university-of-southern-indiana.md)** · 5 offers, 3 software and subscriptions
 - **[University of Southern Maine](US/university-of-southern-maine.md)** · 1 offer
 - **[University of St. Francis](US/university-of-st-francis.md)** · 2 offers
 - **[University of Tampa](US/university-of-tampa.md)** · 2 offers
@@ -1469,7 +1462,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Texas Medical Branch](US/university-of-texas-medical-branch.md)** · 2 offers
 - **[University of Texas Southwestern Medical Center](US/university-of-texas-southwestern-medical-center.md)** · 3 offers, 1 software and subscriptions
 - **[University of the Cumberlands](US/university-of-the-cumberlands.md)** · 4 offers, 3 software and subscriptions
-- **[University of the District of Columbia](US/university-of-the-district-of-columbia.md)** · 5 offers, 2 software and subscriptions
+- **[University of the District of Columbia](US/university-of-the-district-of-columbia.md)** · 4 offers, 2 software and subscriptions
 - **[University of the Incarnate Word](US/university-of-the-incarnate-word.md)** · 2 offers
 - **[University of the Ozarks](US/university-of-the-ozarks.md)** · 4 offers, 1 software and subscriptions
 - **[University of the Pacific](US/university-of-the-pacific.md)** · 2 offers, 1 software and subscriptions
@@ -1480,7 +1473,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Virginia's College at Wise](US/university-of-virginia-s-college-at-wise.md)** · 1 offer
 - **[University of Virginia, Charlottesville](US/university-of-virginia-charlottesville.md)** · 1 offer, 1 software and subscriptions
 - **[University of Washington](US/university-of-washington.md)** · 4 offers, 1 software and subscriptions
-- **[University of West Florida](US/university-of-west-florida.md)** · 4 offers, 2 software and subscriptions
+- **[University of West Florida](US/university-of-west-florida.md)** · 3 offers, 2 software and subscriptions
 - **[University of West Georgia](US/university-of-west-georgia.md)** · 3 offers, 1 software and subscriptions
 - **[University of Western States](US/university-of-western-states.md)** · 3 offers
 - **[University of Wisconsin - Eau Claire](US/university-of-wisconsin-eau-claire.md)** · 5 offers, 1 software and subscriptions
@@ -1494,7 +1487,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Wisconsin-River Falls](US/university-of-wisconsin-river-falls.md)** · 4 offers, 2 software and subscriptions
 - **[University of Wisconsin-Stevens Point](US/university-of-wisconsin-stevens-point.md)** · 6 offers, 3 software and subscriptions
 - **[University of Wisconsin-Superior](US/university-of-wisconsin-superior.md)** · 2 offers
-- **[University of Wisconsin-Whitewater](US/university-of-wisconsin-whitewater.md)** · 7 offers, 2 software and subscriptions
+- **[University of Wisconsin-Whitewater](US/university-of-wisconsin-whitewater.md)** · 6 offers, 2 software and subscriptions
 - **[University of Wisconsin–Parkside](US/university-of-wisconsinparkside.md)** · 4 offers, 2 software and subscriptions
 - **[University of Wyoming](US/university-of-wyoming.md)** · 12 offers, 7 software and subscriptions
 - **[Upper Iowa University](US/upper-iowa-university.md)** · 3 offers
@@ -1502,14 +1495,13 @@ Press a school to see what it offers, sorted by field of study.
 - **[Ursinus College](US/ursinus-college.md)** · 4 offers, 1 software and subscriptions
 - **[Utah State University](US/utah-state-university.md)** · 3 offers, 2 software and subscriptions
 - **[Utah Tech University](US/utah-tech-university.md)** · 2 offers, 1 software and subscriptions
-- **[Utah Valley University](US/utah-valley-university.md)** · 22 offers, 21 software and subscriptions
-- **[Valdosta State University](US/valdosta-state-university.md)** · 7 offers, 4 software and subscriptions
+- **[Utah Valley University](US/utah-valley-university.md)** · 21 offers, 20 software and subscriptions
+- **[Valdosta State University](US/valdosta-state-university.md)** · 6 offers, 3 software and subscriptions
 - **[Valencia College](US/valencia-college.md)** · 3 offers
 - **[Valley City State University](US/valley-city-state-university.md)** · 2 offers
 - **[Valor Christian College](US/valor-christian-college.md)** · 1 offer
 - **[Valparaiso University](US/valparaiso-university.md)** · 3 offers
 - **[Vanderbilt University](US/vanderbilt-university.md)** · 2 offers, 1 software and subscriptions
-- **[Vermilion Community College](US/vermilion-community-college.md)** · 1 offer
 - **[Vermont State University](US/vermont-state-university.md)** · 2 offers, 1 software and subscriptions
 - **[Vernon College](US/vernon-college.md)** · 1 offer
 - **[Victor Valley College](US/victor-valley-college.md)** · 1 offer
@@ -1523,7 +1515,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Voorhees University](US/voorhees-university.md)** · 1 offer
 - **[Wabash College](US/wabash-college.md)** · 5 offers, 4 software and subscriptions
 - **[Wagner College](US/wagner-college.md)** · 2 offers, 1 software and subscriptions
-- **[Wake Forest University](US/wake-forest-university.md)** · 4 offers, 4 software and subscriptions
+- **[Wake Forest University](US/wake-forest-university.md)** · 3 offers, 3 software and subscriptions
 - **[Wake Technical Community College](US/wake-technical-community-college.md)** · 4 offers
 - **[Waldorf University](US/waldorf-university.md)** · 1 offer
 - **[Walla Walla University](US/walla-walla-university.md)** · 2 offers, 1 software and subscriptions
@@ -1537,7 +1529,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Washington Bible College/Capital Bible Seminary](US/washington-bible-college-capital-bible-seminary.md)** · 1 offer
 - **[Washington State University](US/washington-state-university.md)** · 11 offers, 4 software and subscriptions
 - **[Washington University, Saint Louis](US/washington-university-saint-louis.md)** · 2 offers, 1 software and subscriptions
-- **[Washtenaw Community College](US/washtenaw-community-college.md)** · 3 offers, 2 software and subscriptions
+- **[Washtenaw Community College](US/washtenaw-community-college.md)** · 2 offers, 1 software and subscriptions
 - **[Waukesha County Technical College](US/waukesha-county-technical-college.md)** · 2 offers
 - **[Wayland Baptist University](US/wayland-baptist-university.md)** · 2 offers, 1 software and subscriptions
 - **[Wayne Community College](US/wayne-community-college.md)** · 2 offers, 1 software and subscriptions
@@ -1554,12 +1546,11 @@ Press a school to see what it offers, sorted by field of study.
 - **[West Texas A&M University](US/west-texas-a-m-university.md)** · 2 offers, 1 software and subscriptions
 - **[West Valley College](US/west-valley-college.md)** · 4 offers
 - **[West Virginia State University](US/west-virginia-state-university.md)** · 3 offers, 1 software and subscriptions
-- **[West Virginia University at Parkersburg](US/west-virginia-university-at-parkersburg.md)** · 2 offers
 - **[West Virginia Wesleyan College](US/west-virginia-wesleyan-college.md)** · 1 offer
 - **[Western Carolina University](US/western-carolina-university.md)** · 3 offers, 2 software and subscriptions
 - **[Western Connecticut State University](US/western-connecticut-state-university.md)** · 4 offers, 1 software and subscriptions
 - **[Western Dakota Technical College](US/western-dakota-technical-college.md)** · 1 offer, 1 software and subscriptions
-- **[Western Governors University](US/western-governors-university.md)** · 2 offers, 1 software and subscriptions
+- **[Western Governors University](US/western-governors-university.md)** · 1 offer, 1 software and subscriptions
 - **[Western Illinois University](US/western-illinois-university.md)** · 5 offers, 3 software and subscriptions
 - **[Western Iowa Tech Community College](US/western-iowa-tech-community-college.md)** · 1 offer
 - **[Western Kentucky University](US/western-kentucky-university.md)** · 3 offers, 2 software and subscriptions
@@ -1569,7 +1560,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Western Oklahoma State College](US/western-oklahoma-state-college.md)** · 5 offers, 1 software and subscriptions
 - **[Western Piedmont Community College](US/western-piedmont-community-college.md)** · 3 offers, 2 software and subscriptions
 - **[Western Technical College](US/western-technical-college.md)** · 3 offers, 1 software and subscriptions
-- **[Western University of Health Sciences](US/western-university-of-health-sciences.md)** · 4 offers
+- **[Western University of Health Sciences](US/western-university-of-health-sciences.md)** · 3 offers
 - **[Western Washington University](US/western-washington-university.md)** · 1 offer
 - **[Westminster University](US/westminster-university.md)** · 4 offers, 1 software and subscriptions
 - **[Wharton County Junior College](US/wharton-county-junior-college.md)** · 2 offers

@@ -18,8 +18,8 @@ Details for each one are under its field below.
 ## Help with classes · 3
 
 - **[BeeLine Reader reading software](https://www.wesleyan.edu/sar/technology/digital-tools.html)**: Reading software that the page says is free for Wesleyan users. Activate it through WesPortal by searching for BeeLine. *For: Wesleyan users.* Checked 2026-12-31 ✅ 🤖
-- **[SensusAccess document conversion](https://www.wesleyan.edu/sar/technology/digital-tools.html)**: Document conversion tool that the page says is free for Wesleyan users. *For: Wesleyan users.* Checked 2026-12-31 ✅ 🤖
-- **[Tutoring](https://www.wesleyan.edu/academics/academic-support/peer-tutoring.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[SensusAccess document conversion](https://www.wesleyan.edu/sar/technology/digital-tools.html)**: Document conversion tool that the page says is free for Wesleyan users. Search "Access" in WesPortal for the link to the Library's Accessible Materials page. *For: Wesleyan users.* Checked 2026-12-31 ✅ 🤖
+- **[Tutoring](https://www.wesleyan.edu/academics/academic-support/peer-tutoring.html)**: Tutoring outside class to help with your courses. Small groups of about three; 2 hours per week per course. Submit a request to the Deans' Peer Tutoring program; some subjects have drop-in times. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

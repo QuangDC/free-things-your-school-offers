@@ -7,7 +7,7 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.cudenver.edu/learning-resources-center/services/peer-tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.cudenver.edu/learning-resources-center/services/peer-tutoring)**: Tutoring outside class to help with your courses. Drop in to the Learning Resources Center, or use Brainfuse online. *For: CU Denver students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 4
 

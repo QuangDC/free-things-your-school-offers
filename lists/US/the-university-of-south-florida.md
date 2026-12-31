@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://lib.usf.edu/services/laptop-checkout/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://lib.usf.edu/services/laptop-checkout/)**: Laptops provided by the school. On-campus or in-library use only, 3 to 5 hours depending on campus; first come, first served. Check out at the library desk with your USF ID. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://lib.usf.edu/services/printing/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://lib.usf.edu/services/printing/)**: A number of free printed pages or free printing on campus. Up to $3 a day free (about 22 black-and-white pages); colour may cost extra. Print with your USF ID. *For: Students.* Checked 2026-12-30 ✅ 🤖

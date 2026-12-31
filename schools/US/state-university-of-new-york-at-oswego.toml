@@ -5,8 +5,10 @@ website = "https://ww1.oswego.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free campus shuttle loop; free city buses with a Student Association sticker."
 who = "Students."
+how = "Show your SUNY Oswego ID; buy the SA sticker at the Campus Center Box Office for city buses."
+limits = "City routes need a paid SA sticker. Syracuse trips cost $2 each way."
 source = "https://ww1.oswego.edu/transportation"
 checked = 2026-12-30
 found_by = "script"

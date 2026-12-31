@@ -21,11 +21,11 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.palomar.edu/tlc-fallbrook/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.palomar.edu/tlc-fallbrook/tutoring/)**: Tutoring outside class to help with your courses. Walk-in; tutors may help several students at once. Walk in to the TLC front desk, Building K, Fallbrook Education Center. *For: Registered Palomar students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.palomar.edu/triosss/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.palomar.edu/triosss/)**: A number of free printed pages or free printing on campus. Only for TRIO SSS participants. Join TRIO SSS by submitting the interest form, then use its computer lab. *For: TRIO Student Support Services participants.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

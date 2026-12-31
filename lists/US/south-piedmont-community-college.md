@@ -7,9 +7,9 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://spcc.edu/student-life-resources/libraries/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://spcc.edu/student-life-resources/libraries/)**: Borrow a library laptop for the semester or the day. First come, first served; some are on-campus day loans. Ask at either campus library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 2
 
 - **[Digital literacy classes](https://spcc.edu/programs/digital-literacy/)**: Free college classes that teach basic computer skills and common office apps such as Word, Excel and PowerPoint. Class schedule varies by location; some classes are in person. *For: Adults enrolled in the college's free digital literacy classes.* Checked 2026-12-31 ✅ 🤖
-- **[Tutoring](https://spcc.edu/student-life-resources/off-campus-support-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Literacy tutoring](https://spcc.edu/student-life-resources/off-campus-support-services/)**: Free one-on-one tutoring to improve literacy skills. Literacy skills only. Email rlightsey@spcc.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖

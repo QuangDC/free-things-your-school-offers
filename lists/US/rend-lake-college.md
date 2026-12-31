@@ -13,11 +13,11 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://rlc.edu/experience)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://rlc.edu/experience)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to five devices; ends when you graduate. Sign up with your Warriormail address. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://rlc.edu/tutoring-services)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://rlc.edu/tutoring-services)**: Tutoring outside class to help with your courses. Use Request Tutoring Services on the page. *For: Current students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

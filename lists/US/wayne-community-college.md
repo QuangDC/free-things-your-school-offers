@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Printing · 1
 
-- **[Free printing](https://library.waynecc.edu/dental)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://library.waynecc.edu/dental)**: Free laser and wireless printing at the Erwin Library. No page limit for students. Print at Erwin Library, third floor of the Wayne Learning Center. *For: Wayne Community College students.* Checked 2026-12-30 ✅ 🤖

@@ -14,8 +14,9 @@ found_by = "script"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Loaner laptops and Chromebooks from the library."
 who = "Students."
+how = "Check one out at the library, or use it there."
 source = "https://www.sunyulster.edu/campus-life/campus-resources/computers-internet.php"
 checked = 2026-12-30
 found_by = "script"

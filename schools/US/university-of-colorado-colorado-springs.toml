@@ -5,18 +5,10 @@ website = "https://www.uccs.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Free Metro bus passes for students."
+who = "UCCS students."
+how = "Contact Parking & Transportation Services (719-255-3528) to register."
 source = "https://pts.uccs.edu/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Counselling"
-category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
-source = "https://recwellness.uccs.edu/nutrition-services"
 checked = 2026-12-30
 found_by = "script"
 

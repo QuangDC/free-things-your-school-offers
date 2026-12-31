@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.lbc.edu/academics/counseling-care-center/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.lbc.edu/academics/counseling-care-center/)**: Talk with a counsellor through the school. On-campus undergraduates only; mostly short-term, 8 sessions or less. Email C3@lbc.edu for an intake form or stop by the office in Upper Miller. *For: LBC on-campus undergraduate students.* Checked 2026-12-30 ✅ 🤖

@@ -15,7 +15,8 @@ found_by = "script"
 name = "Food pantry"
 category = "food"
 summary = "Groceries from the school's food pantry."
-who = "Students."
+who = "NMC students."
+how = "Contact the Student Life Office at (231) 995-1118."
 source = "https://www.nmc.edu/student-services/student-life/food-pantry.html"
 checked = 2026-12-30
 found_by = "script"
@@ -36,13 +37,4 @@ summary = "Digital access to the New York Times."
 who = "Students and staff."
 source = "https://www.nmc.edu/library/index.html"
 checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Microsoft 365"
-category = "software"
-summary = "Free version of Microsoft Office 365 for use on PCs, Macs, tablets and other devices."
-who = "NMC students and employees"
-source = "https://teaching.nmc.edu/free-office-365/"
-checked = 2026-12-31
 found_by = "script"

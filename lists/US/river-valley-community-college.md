@@ -17,16 +17,16 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.rivervalley.edu/student-support/library/resources/)**: Laptops provided by the school. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.rivervalley.edu/student-support/library/resources/)**: Laptops provided by the school. One month at a time, renewable to semester end; first come, first served; you pay for loss or damage. Check out at the Puksta Library. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.rivervalley.edu/student-support/esol/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.rivervalley.edu/student-support/esol/)**: Free tutoring for English learners (ESOL) through Brainfuse, plus ESOL TEAS tutoring. ESOL support only on this page. *For: ESOL students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.rivervalley.edu/student-support/on-campus-resources/transportation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.rivervalley.edu/student-support/on-campus-resources/transportation/)**: Free shuttles at the Lebanon and Keene locations. Claremont bus service (SCS) is not stated to be free. In Keene, show your Owl Card. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.rivervalley.edu/student-support/food-services/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.rivervalley.edu/student-support/food-services/)**: Free pop-up pantry food from the New Hampshire Food Bank on all campuses. Claremont: outside the Falcon Room; Lebanon: downstairs bookshelf; Keene: first floor near the front. *For: Students.* Checked 2026-12-30 ✅ 🤖

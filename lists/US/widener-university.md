@@ -30,8 +30,8 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.widener.edu/profile/pride-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.widener.edu/profile/pride-pantry)**: Free nonperishable food and personal care items. Take what you need at Freedom Hall, Kirkbride Hall, Quick Center or Wolfgram Library. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.widener.edu/campus-life/student-well-being/mental-health-counseling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.widener.edu/campus-life/student-well-being/mental-health-counseling)**: Talk with a counsellor through the school. The free 24/7 TELUS Health app is for Chester campus students. Contact CAPS, or use the TELUS Health Student Support app. *For: Students.* Checked 2026-12-30 ✅ 🤖

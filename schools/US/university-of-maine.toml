@@ -5,7 +5,7 @@ website = "https://umaine.edu"
 [[offers]]
 name = "Wednesday movie tickets"
 category = "culture"
-summary = "A free film every Wednesday at Black Bear Cinemas."
+summary = "A free show every Wednesday at Black Bear Cinemas."
 who = "Students with a MaineCard."
 how = "Show your mobile ID at the box office."
 limits = "Wednesdays only."

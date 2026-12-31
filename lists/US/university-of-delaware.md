@@ -34,4 +34,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.udel.edu/students/health-wellbeing/mental-health/timelycare/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.udel.edu/students/health-wellbeing/mental-health/timelycare/)**: Online counselling and health support. Coverage limits apply to scheduled counseling; the provider must be licensed in your state. Go to timelycare.com/udel or the TimelyCare app and log in with your UD email. *For: All enrolled University of Delaware students.* Checked 2026-12-30 ✅ 🤖

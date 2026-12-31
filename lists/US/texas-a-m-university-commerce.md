@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Adobe Creative Cloud](https://www.etamu.edu/adobe/)**: Adobe apps for design, photo and video. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Adobe Creative Cloud](https://www.etamu.edu/adobe/)**: Adobe apps for design, photo and video. Ends when you graduate or leave; one university device plus up to two personal computers. Sign in at adobe.com with your East Texas A&M email and install Creative Cloud. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

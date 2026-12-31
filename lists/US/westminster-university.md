@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://westminsteru.edu/academics/undergraduate-tutoring-and-coaching/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://westminsteru.edu/academics/undergraduate-tutoring-and-coaching/index.html)**: Tutoring outside class to help with your courses. Book a tutor on the page, or drop in at a tutoring centre. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 2
 
@@ -22,4 +22,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://westminsteru.edu/student-life/integrated-wellness/timelycare.html)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://westminsteru.edu/student-life/integrated-wellness/timelycare.html)**: Free 24/7 virtual medical and emotional support through TimelyCare. Download the TimelyCare app or register on the TimelyCare website. *For: Students.* Checked 2026-12-30 ✅ 🤖

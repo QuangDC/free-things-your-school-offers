@@ -25,7 +25,7 @@ Details for each one are under its field below.
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.smu.edu/provost/saes/academic-support/hegi-career-center/career-closet)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.smu.edu/provost/saes/academic-support/hegi-career-center/career-closet)**: Professional clothes for interviews and career events. Pop-up events only; the latest listed was August 26, 2026. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

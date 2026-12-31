@@ -22,12 +22,12 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.uwsp.edu/dean-of-students/student-resources/basic-needs-essential-resources/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.uwsp.edu/dean-of-students/student-resources/basic-needs-essential-resources/)**: Rides on a campus shuttle or local public transport. Stevens Point campus only. Use your student ID on the Stevens Point City Bus. *For: Stevens Point campus students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://spin.uwsp.edu/dawgfit/home/)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://spin.uwsp.edu/dawgfit/home/)**: Use of the campus fitness or recreation center. Sign up for a membership at the DAWG Fitness desk in the Health and Wellness Center. *For: Students actively enrolled that semester.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.uwsp.edu/dean-of-students/sls/)**: Basic legal advice or help. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Legal help](https://www.uwsp.edu/dean-of-students/sls/)**: Basic legal advice or help. For legal problems in Wisconsin; advice comes from an independent provider, not the university. Get started with Law for Learners from the Student Legal Services page. *For: Registered students at all UW-Stevens Point campuses.* Checked 2026-12-30 ✅ 🤖

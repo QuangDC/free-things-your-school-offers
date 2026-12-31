@@ -17,9 +17,9 @@ Details for each one are under its field below.
 
 ## Help with classes · 2
 
-- **[Brainfuse](https://southside.edu/student-support-online-learning)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[Tutoring](https://southside.edu/trio)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Brainfuse](https://southside.edu/student-support-online-learning)**: Live online tutoring. Open Brainfuse from any Canvas course or the MySVCC portal. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://southside.edu/trio)**: Tutoring outside class to help with your courses. Only eligible TRIO participants (low-income, first-generation or disability). Not for dual-enrolled high school students. Apply with the TRIO application on the page. *For: TRIO Student Support Services participants.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://southside.edu/timelycare-students)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://southside.edu/timelycare-students)**: Online counselling and health support. Scheduled counselling: 3 visits per year. TalkNow support is 24/7. Register at timelycare.com/vccs with your name and school email. *For: Enrolled students aged 18 or older.* Checked 2026-12-30 ✅ 🤖

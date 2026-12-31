@@ -3,10 +3,11 @@ country = "US"
 website = "https://www.ku.edu/"
 
 [[offers]]
-name = "Microsoft 365"
+name = "Microsoft Outlook"
 category = "software"
-summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
+summary = "Microsoft Outlook for your own devices through KU's Office 365."
 who = "Students and staff."
+how = "Sign in with your KU Online ID; see the Knowledge Base for setup."
 source = "https://technology.ku.edu/email"
 checked = 2026-12-30
 found_by = "script"

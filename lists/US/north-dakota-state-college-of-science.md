@@ -13,15 +13,15 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[Read&Write](https://ndscs.edu/wildcat-life/campus-buildings-services/it-service-desk-email/software-downloads/)**: Reading and writing help, such as text read aloud. *For: Students and staff.* Also for: Papers, notes and storage. Checked 2026-12-30 ✅ 🤖
+- **[Read&Write](https://ndscs.edu/wildcat-life/campus-buildings-services/it-service-desk-email/software-downloads/)**: Reading and writing help, such as text read aloud. Install it, choose Sign in with Microsoft and use your @ndus.edu login. *For: Students and staff.* Also for: Papers, notes and storage. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://ndscs.edu/wildcat-life/campus-buildings-services/it-service-desk-email/software-downloads/)**: Microsoft Office apps (such as Word, Excel and PowerPoint) can be installed on a student's own computers and phones at no cost. Up to five computers and five mobile devices; must be online once every 30 days to verify eligibility. *For: NDSCS students and employees.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://ndscs.edu/wildcat-life/campus-buildings-services/it-service-desk-email/software-downloads/)**: Microsoft Office apps (such as Word, Excel and PowerPoint) can be installed on a student's own computers and phones at no cost. Up to five computers and five mobile devices; must be online once every 30 days to verify eligibility. Sign in to your NDSCS email, open your account page and choose Install Microsoft 365 apps. *For: NDSCS students and employees.* Checked 2026-12-31 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://ndscs.edu/student-support/wellness-belonging/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Wildcats Care Pantry hygiene products](https://ndscs.edu/student-support/wellness-belonging/)**: Free menstrual products, deodorant, shampoo, soap and dental care items. Stop by Riley Hall 113 (Wahpeton, Mon-Thu 10-2) or Room 147A (Fargo); no names recorded. *For: Students in need.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

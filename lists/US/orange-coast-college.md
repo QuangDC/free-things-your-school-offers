@@ -11,9 +11,9 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://orangecoastcollege.edu/academics/library/student_resources.html)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Calculator, hotspot and headphone loans](https://orangecoastcollege.edu/academics/library/student_resources.html)**: Borrow calculators, Chromebooks, hotspots, headphones and more from the library. Ask at the library Circulation desk. *For: OCC students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,12 +21,12 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://libguides.orangecoastcollege.edu/tech-loans)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://libguides.orangecoastcollege.edu/tech-loans)**: Laptops provided by the school. Chromebooks only; first come, first served; one semester. Borrow at the library Circulation Desk with your OCC student ID. *For: OCC students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://orangecoastcollege.edu/academics/lit-lang/writing-tutoring-center/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://orangecoastcollege.edu/academics/lit-lang/writing-tutoring-center/index.html)**: Tutoring outside class to help with your courses. Register for TUTR 050 in MyCoast, then use the Canvas links or visit LLSS 120. *For: OCC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://orangecoastcollege.edu/services-support/basic-needs/transportation-resources/index.html)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://orangecoastcollege.edu/services-support/basic-needs/transportation-resources/index.html)**: Rides on a campus shuttle or local public transport. OC Bus local fixed routes only. Link OCC in the Wave by OCTA app with your OCC email, or get a free Wave Card at the Bursar's Office. *For: All enrolled OCC students.* Checked 2026-12-30 ✅ 🤖

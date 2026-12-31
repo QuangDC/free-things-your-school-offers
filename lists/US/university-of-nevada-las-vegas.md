@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://www.it.unlv.edu/institutional-memberships/linkedinlearning)**: Online video training library for courses on software, design, business and career skills. *For: UNLV students, faculty and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
+- **[LinkedIn Learning](https://www.it.unlv.edu/institutional-memberships/linkedinlearning)**: Online video training library for courses on software, design, business and career skills. Log in to LinkedIn Learning from the UNLV IT membership page. *For: UNLV students, faculty and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 

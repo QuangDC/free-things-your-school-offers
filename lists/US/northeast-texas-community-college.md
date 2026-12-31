@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.ntcc.edu/academics/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.ntcc.edu/academics/tutoring)**: Tutoring outside class to help with your courses. Math, science and writing; some subjects only at set hours. Walk in at HUM 110 or MS 112, or email tutoring@ntcc.edu for an online session. *For: Students.* Checked 2026-12-30 ✅ 🤖

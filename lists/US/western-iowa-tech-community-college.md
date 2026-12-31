@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.witcc.edu/student-resources/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.witcc.edu/student-resources/tutoring/)**: Tutoring outside class to help with your courses. Brainfuse online tutoring is limited to 900 minutes per academic year. Walk in to the Comet Learning Center in the library, or use Brainfuse from any Canvas course. *For: Students.* Checked 2026-12-30 ✅ 🤖

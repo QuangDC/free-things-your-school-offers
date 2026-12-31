@@ -5,8 +5,9 @@ website = "https://www.smccme.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free rides on South Portland, METRO and Brunswick Explorer buses."
 who = "Students."
+how = "After add/drop, get a semester sticker at Safety & Security, then show your SMCC ID when boarding."
 source = "https://www.smccme.edu/student-life/safety-transportation/"
 checked = 2026-12-30
 found_by = "script"

@@ -7,8 +7,8 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.kean.edu/student-support)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.kean.edu/student-support)**: Laptops provided by the school. Short-term or long-term loan, for hardship cases. Fill in the loaner laptop form or email Community Care Coordinator Carla Vitola at vitolac@kean.edu. *For: Students with a hardship.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.kean.edu/student-support)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.kean.edu/student-support)**: Talk with a counsellor through the school. Counseling Center, Downs Hall 127, (908) 737-4850; or register on Uwill with your Kean email. *For: All registered Kean students.* Checked 2026-12-30 ✅ 🤖

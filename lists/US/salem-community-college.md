@@ -7,4 +7,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.salemcc.edu/library)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.salemcc.edu/library)**: Laptops provided by the school. Limited quantity; in-library use or short rental. Ask at the library front desk with your SCC ID. *For: Students.* Checked 2026-12-30 ✅ 🤖

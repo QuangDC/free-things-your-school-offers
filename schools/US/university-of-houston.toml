@@ -54,6 +54,7 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
 who = "Students and staff."
+how = "Sign in with your CougarNet email and download Microsoft 365."
 source = "https://www.uh.edu/infotech/services/softwaresc/"
 checked = 2026-12-30
 found_by = "script"

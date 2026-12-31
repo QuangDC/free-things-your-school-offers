@@ -11,7 +11,7 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.tacomacc.edu/academics-programs/academic-support/tutoring_centers/index)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.tacomacc.edu/academics-programs/academic-support/tutoring_centers/index)**: Tutoring outside class to help with your courses. Schedule an appointment through the link in your Student Portal, or drop in. *For: Enrolled TCC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 

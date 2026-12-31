@@ -22,4 +22,4 @@ Details for each one are under its field below.
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.rsu.edu/campus-life/student-resources/career-services/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.rsu.edu/campus-life/student-resources/career-services/)**: Professional clothes for interviews and career events. Make an appointment with Student Affairs, Taylor Center Suite 201, or get a faculty referral. *For: Students and alumni.* Checked 2026-12-30 ✅ 🤖

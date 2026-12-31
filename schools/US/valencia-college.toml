@@ -13,10 +13,12 @@ source = "https://valenciacollege.edu/about/resource-development/grants/vcential
 checked = 2026-12-30
 
 [[offers]]
-name = "Laptops for students"
+name = "Laptops to use in campus libraries"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Borrow a laptop at the library desk to use in study rooms."
 who = "Students."
+how = "Ask at the library circulation or information desk with your student ID."
+limits = "For use in the library; student ID required."
 source = "https://www.valenciacollege.edu/students/library/services/study-areas.php"
 checked = 2026-12-30
 found_by = "script"

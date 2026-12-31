@@ -3,15 +3,6 @@ country = "US"
 website = "https://www.wgu.edu/"
 
 [[offers]]
-name = "Camera and equipment loans"
-category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
-who = "Students."
-source = "https://www.wgu.edu/student-experience/military.html"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "LinkedIn Learning access"
 category = "learning"
 summary = "Free online courses on business, software and career skills from LinkedIn Learning, provided by WGU."

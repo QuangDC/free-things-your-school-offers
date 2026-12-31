@@ -7,4 +7,4 @@
 
 ## Food · 1
 
-- **[Food pantry](https://northern.edu/student-life/student-affairs/salvation-army-mobile-market-and-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://northern.edu/student-life/student-affairs/salvation-army-mobile-market-and-pantry)**: Groceries from the school's food pantry. Mobile market runs on set dates. Show your Pack Pass Mobile ID at the Student Center Mall pantry or on Wednesdays at 1003 6th Ave SW. *For: Students.* Checked 2026-12-30 ✅ 🤖

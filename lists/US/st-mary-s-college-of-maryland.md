@@ -11,9 +11,9 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://library.smcm.edu/services/borrow-renew-request/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Calculator, headphone and Chromebook loans](https://library.smcm.edu/services/borrow-renew-request/)**: Borrow calculators, headphones, chargers and Chromebooks from the library. Chromebooks: one semester, $10 a day if overdue. Headphones and chargers: six hours. Ask at the library Circulation Desk. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Writing, languages, journalism and humanities · 1
 

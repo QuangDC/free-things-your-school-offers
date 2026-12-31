@@ -21,16 +21,16 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.roosevelt.edu/student-affairs/resources)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://www.roosevelt.edu/student-affairs/resources)**: Laptops provided by the school. Limited number of laptops. *For: Enrolled students facing difficulty accessing technology.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 2
 
 - **[SensusAccess document conversion](https://www.roosevelt.edu/current-students/support-services/sensusaccess)**: Free online service that converts PDFs, Word files and scans into accessible formats such as audio, e-book or Braille. Scans may convert less accurately; converted files are deleted automatically; no personal or sensitive data should be submitted. *For: Roosevelt students, faculty and staff with a valid Roosevelt email address.* Checked 2026-12-31 ✅ 🤖
-- **[Tutoring](https://mobile.roosevelt.edu/students/student_portal_prod/_/student_dashboard)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://mobile.roosevelt.edu/students/student_portal_prod/_/student_dashboard)**: Tutoring outside class to help with your courses. Select 'Appointments' in Navigate, or use Tutor.com 24/7. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.roosevelt.edu/current-students/support-services/food-hygiene-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.roosevelt.edu/current-students/support-services/food-hygiene-pantry)**: Groceries from the school's food pantry. Visit WB309 with your Student ID, or order online for pick-up. *For: All current students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
@@ -38,4 +38,4 @@ Details for each one are under its field below.
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.roosevelt.edu/current-students/support-services/career-closet)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.roosevelt.edu/current-students/support-services/career-closet)**: Professional clothes for interviews and career events. Up to four items per semester; sizes not guaranteed. Book 'RU Career Closet Visit' on Handshake or email career@roosevelt.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖

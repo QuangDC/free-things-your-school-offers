@@ -17,11 +17,11 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://skylinecollege.edu/library/technology/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Wi-Fi hotspot loans](https://skylinecollege.edu/library/technology/)**: Borrow a Wi-Fi hotspot from the Skyline College Library. Ask at the library Equipment Checkout counter. *For: Currently enrolled students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://skylinecollege.edu/maps/shuttle.php)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free shuttle to Daly City BART](https://skylinecollege.edu/maps/shuttle.php)**: Free college shuttle between Daly City BART and campus. Runs only on days when classes are in session. *For: Students, faculty, staff and visitors using campus services.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

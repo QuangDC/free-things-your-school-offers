@@ -7,7 +7,7 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.na.edu/student-success/tutoring-center/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.na.edu/student-success/tutoring-center/)**: Tutoring outside class to help with your courses. In person, Monday to Friday, 9 am to 7 pm. Walk into the Student Success Center on the 8th floor; no appointment needed. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
@@ -15,4 +15,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.na.edu/campus-life/student-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.na.edu/campus-life/student-services/)**: Talk with a counsellor through the school. Most counseling services are free, not all. Contact the Student Services Office to book an appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖

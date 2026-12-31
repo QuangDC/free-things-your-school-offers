@@ -14,8 +14,9 @@ found_by = "script"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free Metro Bus rides with your student ID."
 who = "Students."
+how = "Show your student ID on the Metro Bus."
 source = "https://sctcc.edu/student-resources"
 checked = 2026-12-30
 found_by = "script"

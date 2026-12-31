@@ -5,8 +5,9 @@ website = "https://www.wwu.edu/"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
+summary = "Borrow a laptop or other equipment from the Student Technology Center."
+who = "Current students, faculty and staff."
+how = "Ask at the Student Technology Center (STC) in Haggard Hall."
 source = "https://library.wwu.edu/computers-wifi-and-printing"
 checked = 2026-12-30
 found_by = "script"

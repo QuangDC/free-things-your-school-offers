@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Green Mountain Transit fare-free pass](https://www.uvm.edu/transportation/green-mountain-transit)**: Unlimited rides on the regional bus network. Follow the steps on the university's page. *For: Current full-time students, faculty and staff.* Checked 2026-12-30 ✅
+- **[Green Mountain Transit fare-free pass](https://www.uvm.edu/transportation/green-mountain-transit)**: Unlimited rides on the regional bus network. Full-time students only. Follow the GMT website directions and download the Ride Ready By GMT app. *For: Current full-time students, faculty and staff.* Checked 2026-12-30 ✅

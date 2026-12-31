@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.plattsburgh.edu/plattslife/student-support/index.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.plattsburgh.edu/plattslife/student-support/index.html)**: Tutoring outside class to help with your courses. Go to the Learning Center, first floor of Feinberg Library, or evening AOP tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 

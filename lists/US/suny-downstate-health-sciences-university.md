@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.downstate.edu/education-training/student-services/student-counseling/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.downstate.edu/education-training/student-services/student-counseling/index.html)**: Talk with a counsellor through the school. *For: Matriculated students.* Checked 2026-12-30 ✅ 🤖

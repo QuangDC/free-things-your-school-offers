@@ -22,12 +22,12 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.johnstown.pitt.edu/academics/academic-success-center-asc/tutoring-services)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.johnstown.pitt.edu/academics/academic-success-center-asc/tutoring-services)**: Tutoring outside class to help with your courses. Individual tutors for up to two courses a semester. Drop in, or request an individual tutor through Pathways. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.johnstown.pitt.edu/student-life/living/student-food-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://www.johnstown.pitt.edu/student-life/living/student-food-pantry)**: Groceries from the school's food pantry. Visit only when food is needed. Visit G-52 Student Union, Monday to Friday, or ask SGA. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.johnstown.pitt.edu/student-life/living/health-and-counseling-services)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.johnstown.pitt.edu/student-life/living/health-and-counseling-services)**: Talk with a counsellor through the school. Visit G-4 Student Union or call 814-269-7119. *For: Students.* Checked 2026-12-30 ✅ 🤖

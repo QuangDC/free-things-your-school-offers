@@ -11,11 +11,11 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.raritanval.edu/student-experience/support/tutoring-center/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.raritanval.edu/student-experience/support/tutoring-center/)**: Tutoring outside class to help with your courses. Schedule or drop in at C-170 College Center, in person or online. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.raritanval.edu/student-experience/getting-to-rvcc/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.raritanval.edu/student-experience/getting-to-rvcc/)**: Hunterdon County LINK buses to campus are currently free. Somerset County buses to campus cost $2 per trip; LINK buses do not run on some holidays. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
@@ -23,4 +23,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.raritanval.edu/student-experience/support/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.raritanval.edu/student-experience/support/counseling/)**: Short-term individual or group counselling, plus 24/7 Uwill teletherapy. Short-term counselling. Contact the Counseling Center, or register on Uwill with your RVCC email. *For: Students.* Checked 2026-12-30 ✅ 🤖

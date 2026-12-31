@@ -17,11 +17,11 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://sdmiramar.edu/library/services/borrowtechnology)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://sdmiramar.edu/library/services/borrowtechnology)**: Laptops provided by the school. Semester loan, one per student district-wide, first come first served. Request online and pick up at the Library Circulation desk. *For: Students enrolled in at least one Miramar class.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://sdmiramar.edu/services/asc)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://sdmiramar.edu/services/asc)**: Tutoring outside class to help with your courses. Students enrolled this term; centers close over term breaks. Visit the ASC (L-101), Math Lab (M-210) or Writing Lab (H-103), or use NetTutor in Canvas. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

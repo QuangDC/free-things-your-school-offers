@@ -13,11 +13,11 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://services.nhcc.edu/TDClient/2201/Portal/KB/Category/18595/Microsoft-Office-365)**: Office apps (Word, Excel, PowerPoint) installed on your personal computer. Up to five copies on personal devices; usable up to one year after you finish college. Log in to NHCC email, then use the Office 365 download page to install the apps. *For: NHCC students (also students at other Minnesota State colleges).* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://services.nhcc.edu/TDClient/2201/Portal/KB/Category/18595/Microsoft-Office-365)**: Office apps (Word, Excel, PowerPoint) installed on your personal computer. Follow the article "Microsoft Office for Personal Use" in the NHCC knowledge base. *For: NHCC students (also students at other Minnesota State colleges).* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.nhcc.edu/student-resources/academic-support/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.nhcc.edu/student-resources/academic-support/tutoring)**: Tutoring outside class to help with your courses. Up to 3 scheduled hours at a time (drop-in not limited); Tutor.com is available 24/7. Call 763-424-0927, email tutoring@nhcc.edu, or stop by the Learning Resource Center, rooms 168-169. *For: Students enrolled in NHCC courses.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

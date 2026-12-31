@@ -3,10 +3,12 @@ country = "US"
 website = "https://utahtech.edu/"
 
 [[offers]]
-name = "Tutoring"
+name = "Tutoring for disability-center registered students"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free math, biology and English writing tutoring from the Accessibility and Disability Center."
+who = "Students registered with the Accessibility and Disability Center."
+how = "Schedule sessions in advance on Navigate."
+limits = "Only for listed math and biology courses and English writing; limitations may apply."
 source = "https://utahtech.edu/adcenter/adc-tutoring/"
 checked = 2026-12-30
 found_by = "script"

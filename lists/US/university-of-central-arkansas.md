@@ -17,11 +17,11 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://libanswers.uca.edu/faq/314145)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://libanswers.uca.edu/faq/314145)**: Borrow a laptop from the UCA library. Check one out at the library front desk and log in with your UCA login. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://uca.edu/counseling/transition-of-care-guide/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://uca.edu/counseling/transition-of-care-guide/)**: Talk with a counsellor through the school. Visit Student Health Center Suite 327 or call (501) 450-3138. *For: Registered students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

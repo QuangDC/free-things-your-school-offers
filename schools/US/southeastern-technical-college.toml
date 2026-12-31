@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Check the current tutoring schedule with the Student Success Center."
 source = "https://www.southeasterntech.edu/student-support/"
 checked = 2026-12-30
 found_by = "script"

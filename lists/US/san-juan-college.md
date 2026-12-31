@@ -25,13 +25,13 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.sanjuancollege.edu/support/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.sanjuancollege.edu/support/tutoring/)**: Tutoring outside class to help with your courses. Book in Accudemia (24+ hours ahead) or call 505-566-3981; a Zoom drop-in lab is also offered. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.sanjuancollege.edu/support/public-transportation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.sanjuancollege.edu/support/public-transportation/)**: One free Red Apple bus pass per term for eligible students with transportation barriers. First come, first served, one per term; others pay $45 a semester. Apply at the Student Resource Center, 505-566-3378. *For: Eligible students with transportation barriers.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 2
 
-- **[Campus gym](https://www.sanjuancollege.edu/student-life/housing/)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.sanjuancollege.edu/student-life/housing/)**: Free gym membership for residents of Nizhóní Sunrise Suites. Stated only for residence hall residents. *For: Residents of Nizhóní Sunrise Suites.* Checked 2026-12-30 ✅ 🤖
 - **[Counselling](https://www.sanjuancollege.edu/support/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖

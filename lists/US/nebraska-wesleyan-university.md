@@ -7,12 +7,12 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.nebrwesleyan.edu/inside-nwu/cooper-center/find-tutor)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.nebrwesleyan.edu/inside-nwu/cooper-center/find-tutor)**: Tutoring outside class to help with your courses. Book at nebrwesleyan.edu/coopercenter or drop in at Cochrane-Woods Library, room 101. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.nebrwesleyan.edu/inside-nwu/prairie-wolf-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.nebrwesleyan.edu/inside-nwu/prairie-wolf-pantry)**: Groceries from the school's food pantry. Visit Smith-Curtis room 124; in summer and off hours, email nwupantry@nebrwesleyan.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.nebrwesleyan.edu/inside-nwu/career-center/students-and-alumni/nwu-career-closet)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.nebrwesleyan.edu/inside-nwu/career-center/students-and-alumni/nwu-career-closet)**: Professional clothes for interviews and career events. Up to 10 items per semester. Schedule a visit with the Career Center. *For: Students.* Checked 2026-12-30 ✅ 🤖

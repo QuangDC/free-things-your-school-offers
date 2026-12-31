@@ -5,17 +5,9 @@ website = "https://schreiner.edu/"
 [[offers]]
 name = "Laptops for students"
 category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
+summary = "Borrow a laptop from the Logan Library."
+who = "Schreiner students."
+how = "Check one out at the Library Services Desk."
 source = "https://library.schreiner.edu/about/libtech"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Camera and equipment loans"
-category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
-who = "Students."
-source = "https://library.schreiner.edu/about"
 checked = 2026-12-30
 found_by = "script"

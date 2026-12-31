@@ -7,7 +7,7 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.nunez.edu/tutoring/online-tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.nunez.edu/tutoring/online-tutoring)**: Tutoring outside class to help with your courses. Log in at nunez.upswing.io with your student email and password, then Meet with a Tutor. *For: Nunez students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

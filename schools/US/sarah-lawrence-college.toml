@@ -5,8 +5,9 @@ website = "https://www.sarahlawrence.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free evening shuttle vans between campus and Bronxville train station."
 who = "Students."
+limits = "Seven days a week, 5:45pm to 2:15am only."
 source = "https://www.sarahlawrence.edu/student-life/nyc-and-local-area.html"
 checked = 2026-12-30
 found_by = "script"

@@ -5,18 +5,11 @@ website = "https://www.richland.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free rides on Decatur's fixed-route city buses."
 who = "Students."
+how = "Set up a Decatur Transit Pay account or fare card with your Richland ID."
+limits = "Fixed routes (and ADA paratransit) only; renew each academic year."
 source = "https://www.richland.edu/student-resources/transportation/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Counselling"
-category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
-source = "https://www.richland.edu/richland-community-college-partners-with-crossing-healthcare-to-provide-mental-health-counseling/"
 checked = 2026-12-30
 found_by = "script"
 
@@ -34,6 +27,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Visit the Academic Success Center (S134) or use Upswing in any Canvas course."
 source = "https://www.richland.edu/student-support/academic-support-tutoring/"
 checked = 2026-12-30
 found_by = "script"
@@ -52,6 +46,8 @@ name = "TimelyCare"
 category = "health"
 summary = "Online counselling and health support."
 who = "Students."
+how = "Visit timelycare.com/richland or the app and register with your school email."
+limits = "Six scheduled counselling visits per year."
 source = "https://www.richland.edu/student-resources/mental-health-services/"
 checked = 2026-12-30
 found_by = "script"

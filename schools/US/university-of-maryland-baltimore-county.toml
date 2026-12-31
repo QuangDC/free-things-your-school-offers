@@ -7,7 +7,7 @@ name = "Retriever Essentials food and care items"
 category = "food"
 summary = "Non-perishable food, fresh produce and personal care items."
 who = "Students in need."
-how = "Contact or visit Retriever Essentials on campus."
+how = "Use the Retriever Essentials program on campus."
 limits = "Intended for students who need the support."
 source = "https://campuslife.umbc.edu/belonging/commuters/"
 checked = 2026-12-30
@@ -23,10 +23,12 @@ source = "https://campuslife.umbc.edu/belonging/commuters/"
 checked = 2026-12-30
 
 [[offers]]
-name = "Laptops for students"
+name = "Laptop and Chromebook loans"
 category = "hardware"
-summary = "Laptops provided by the school."
+summary = "Borrow a laptop or Chromebook from the library."
 who = "Students."
+how = "Place a hold or ask at the Circulation Desk."
+limits = "Loans last seven days."
 source = "https://library.umbc.edu/"
 checked = 2026-12-30
 found_by = "script"

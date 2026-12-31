@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://urbancollege.edu/student-services)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://urbancollege.edu/student-services)**: Tutoring outside class to help with your courses. No session limit; remote tutoring Monday to Saturday, 11 AM to 7 PM. Book online through the Learning Resource Center booking link. *For: Students.* Checked 2026-12-30 ✅ 🤖

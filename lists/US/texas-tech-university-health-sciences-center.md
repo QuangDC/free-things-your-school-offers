@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.ttuhsc.edu/counseling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.ttuhsc.edu/counseling)**: Talk with a counsellor through the school. Visit the TTUHSC Counseling Center, Room 1A300 in Lubbock, or meet virtually. *For: PAS-eligible students.* Checked 2026-12-30 ✅ 🤖

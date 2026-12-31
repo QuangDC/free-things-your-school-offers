@@ -35,8 +35,9 @@ checked = 2026-12-30
 [[offers]]
 name = "Tax return help"
 category = "other"
-summary = "Help with preparing a tax return."
-who = "Students."
+summary = "Free VITA tax return preparation by IRS-certified volunteers."
+who = "People with household income of $69,000 or less, elderly, disabled or limited English speakers."
+limits = "Income and eligibility rules apply; the program runs January to April."
 source = "https://www.qcc.edu/support/specialized-support/income-tax-assistance"
 checked = 2026-12-30
 found_by = "script"

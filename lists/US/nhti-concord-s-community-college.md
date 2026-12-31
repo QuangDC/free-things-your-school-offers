@@ -7,8 +7,8 @@
 
 ## Food · 1
 
-- **[Food pantry](https://lynx.nhti.edu/student-services/wellness-resources/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://lynx.nhti.edu/student-services/wellness-resources/)**: Groceries from the school's food pantry. Walk into the Lynx Pantry, first floor of Little Hall, when the building is open. *For: All members of the NHTI campus community.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://lynx.nhti.edu/student-services/wellness-resources/lynx-pantry-and-lynx-closet/)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://lynx.nhti.edu/student-services/wellness-resources/lynx-pantry-and-lynx-closet/)**: Professional clothes for interviews and career events. Visit the Lynx Closet, first floor of Little Hall, when the building is open. *For: All members of the NHTI campus community.* Checked 2026-12-30 ✅ 🤖

@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.westerntc.edu/programs-possibilities/explore-programs/it-software-development-with-applied-ai)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.westerntc.edu/programs-possibilities/explore-programs/it-software-development-with-applied-ai)**: Microsoft Office apps such as Word, Excel and PowerPoint. Download Office 365 once you have your student email. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.westerntc.edu/current-students/the-space)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.westerntc.edu/current-students/the-space)**: Free printing at The SPACE student centre. Visit The Student Place of Action, Culture, and Empowerment (The SPACE). *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.westerntc.edu/maps-and-parking/parking/alternative-transportation-options)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.westerntc.edu/maps-and-parking/parking/alternative-transportation-options)**: Free MTU city bus rides. Show your student ID on the MTU city bus. *For: Students.* Checked 2026-12-30 ✅ 🤖

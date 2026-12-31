@@ -7,7 +7,7 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://tabor.edu/undergraduate/student-life/student-success/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://tabor.edu/undergraduate/student-life/student-success/)**: Tutoring outside class to help with your courses. Fill out the Request Tutor form, email tutoring@tabor.edu or stop by Student Success in the library. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Books and library · 1
 

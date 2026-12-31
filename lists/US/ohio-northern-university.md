@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.onu.edu/student-life/center-student-success)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.onu.edu/student-life/center-student-success)**: Tutoring outside class to help with your courses. Drop in or book at the Center for Student Success, 2nd floor, Heterick Memorial Library. *For: Undergraduate students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.onu.edu/student-life/polar-career-center)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.onu.edu/student-life/polar-career-center)**: Professional clothes for interviews and career events. Open during library hours. Drop in at the Career Closet, 2nd floor of Heterick Memorial Library. *For: ONU students.* Checked 2026-12-30 ✅ 🤖

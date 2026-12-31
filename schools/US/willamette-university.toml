@@ -5,8 +5,9 @@ website = "https://willamette.edu/"
 [[offers]]
 name = "Counselling"
 category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
+summary = "Free, confidential counseling for law students."
+who = "Willamette law students."
+how = "Ask the law school's Office of Student Services."
 source = "https://willamette.edu/academics/law/student-services"
 checked = 2026-12-30
 found_by = "script"

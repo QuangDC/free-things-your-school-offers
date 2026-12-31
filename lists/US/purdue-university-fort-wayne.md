@@ -34,5 +34,5 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.pfw.edu/student-counseling)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.pfw.edu/news-center/timelycare-added-247-student-support)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.pfw.edu/student-counseling)**: Talk with a counsellor through the school. Call 260-481-6200 to schedule, or stop in during walk-in hours. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.pfw.edu/news-center/timelycare-added-247-student-support)**: Online counselling and health support. 24/7 TalkNow support; nine free scheduled counselling sessions per school year. Download the TimelyCare app or sign in with your school ID and email. *For: Students.* Checked 2026-12-30 ✅ 🤖

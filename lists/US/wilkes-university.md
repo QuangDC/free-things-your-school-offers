@@ -11,5 +11,5 @@
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.wilkes.edu/campus-life/counseling-center/index.aspx)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.wilkes.edu/campus-life/counseling-center/index.aspx)**: Free, confidential counseling. Waits of one to three weeks; long-term therapy is referred out. Call 570-408-4100 to book; graduate students can also register with Uwill. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[Health care](https://www.wilkes.edu/campus-life/wilkes-undergraduate-student-handbook/student-life.aspx)**: Routine health services at Health and Wellness with no charge. $10 fee for antibiotics; outside doctors, hospitals and lab tests may cost extra. Visit Health and Wellness. *For: Wilkes students.* Checked 2026-12-31 ✅ 🤖

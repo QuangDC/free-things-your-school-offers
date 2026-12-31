@@ -13,5 +13,5 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 2
 
-- **[Counselling](https://www.nmmi.edu/cadet-counseling-center/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[TimelyCare](https://www.nmmi.edu/cadet-counseling-center/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.nmmi.edu/cadet-counseling-center/)**: Talk with a counsellor through the school. No long-term or intensive treatment or psychiatric care. Email counseling@nmmi.edu or visit the basement of Marshall Infirmary. *For: NMMI cadets.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.nmmi.edu/cadet-counseling-center/)**: Online counselling and health support. Scheduled counseling is 6 visits per year; TalkNow is 24/7. Set up your account at timelycare.com/nmmi. *For: NMMI cadets aged 14 and up.* Checked 2026-12-30 ✅ 🤖

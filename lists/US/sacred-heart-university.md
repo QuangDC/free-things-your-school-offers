@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.sacredheart.edu/about-shu/transportation-information/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.sacredheart.edu/about-shu/transportation-information/)**: Free shuttle between campus, university housing and selected service sites, seven days a week. Runs on a set schedule. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

@@ -7,4 +7,4 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.sarahlawrence.edu/student-life/nyc-and-local-area.html)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.sarahlawrence.edu/student-life/nyc-and-local-area.html)**: Free evening shuttle vans between campus and Bronxville train station. Seven days a week, 5:45pm to 2:15am only. *For: Students.* Checked 2026-12-30 ✅ 🤖

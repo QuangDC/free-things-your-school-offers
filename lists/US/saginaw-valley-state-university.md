@@ -7,4 +7,4 @@
 
 ## Food · 1
 
-- **[Food pantry](https://www.svsu.edu/foodpantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.svsu.edu/foodpantry/)**: Groceries from the school's food pantry. Visit Student Center 101, Monday to Friday 8:00am to 4:30pm. *For: Students.* Checked 2026-12-30 ✅ 🤖

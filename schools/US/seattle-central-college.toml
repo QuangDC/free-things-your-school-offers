@@ -5,26 +5,20 @@ website = "https://seattlecentral.edu/"
 [[offers]]
 name = "Tutoring"
 category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
+summary = "Free tutoring for Adult Basic Education and ESL students."
+who = "Students in Basic Studies (ABE and ESL) classes."
+limits = "Two hours of tutoring per week."
 source = "https://seattlecentral.edu/programs/basic-and-transitional-studies/tutoring/faqs"
 checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Laptops for students"
+name = "Chromebook, webcam and headset loans"
 category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students and staff."
+summary = "Borrow a Chromebook, webcam or headset during the quarter."
+who = "Current students and employees."
+how = "Request and check out at the library."
+limits = "During quarters only; while supplies last."
 source = "https://seattlecentral.edu/current-students/how-request-laptops-and-hotspots"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Camera and equipment loans"
-category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
-who = "Students."
-source = "https://seattlecentral.edu/campus-life/student-support-and-services/trio"
 checked = 2026-12-30
 found_by = "script"

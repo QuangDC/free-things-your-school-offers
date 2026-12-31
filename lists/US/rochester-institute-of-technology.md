@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Engineering and architecture · 3
 
-- **[Autodesk software](https://www.rit.edu/its/software-personal-computers)**: Design and drafting tools such as AutoCAD. *For: Students.* Checked 2026-12-30 ✅ 🤖
-- **[MATLAB](https://www.rit.edu/its/software-personal-computers)**: MATLAB technical computing software. *For: Students and staff.* Also for: Science, maths and data. Checked 2026-12-30 ❔ 🤖
+- **[Autodesk software](https://www.rit.edu/its/software-personal-computers)**: Design and drafting tools such as AutoCAD. 13-month versions. Sign up at students.autodesk.com. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[MATLAB](https://www.rit.edu/its/software-personal-computers)**: MATLAB technical computing software. Rochester campus students only; global campuses may not use this licence. *For: Students and staff.* Also for: Science, maths and data. Checked 2026-12-30 ❔ 🤖
 - **[SHED Makerspace Creativity Grant](https://www.rit.edu/shed/makerspaces)**: Money for tools and materials so students can build a creative or problem-solving project. Competitive: 7 to 10 awards a semester, up to $500 at first; winners attend training and present their project. Apply online during the fall or spring application window. *For: All RIT students, alone or in teams.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔
 
 ## Science, maths and data · 3
@@ -33,11 +33,11 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.rit.edu/its/software-personal-computers)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.rit.edu/its/software-personal-computers)**: Online Microsoft Office apps through your web browser. Web versions for students. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.rit.edu/library/borrow-laptop)**: Laptops provided by the school. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.rit.edu/library/borrow-laptop)**: Laptops provided by the school. 4-hour loan. Borrow at the Library Services desk with your RIT ID. *For: Students and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 

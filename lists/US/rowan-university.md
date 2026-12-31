@@ -25,7 +25,7 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://sites.rowan.edu/shuttle-services/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://sites.rowan.edu/shuttle-services/)**: Campus shuttles, plus the free SJ Connects shuttle between Vineland and Camden. University shuttles stop during breaks; the RCSJ shuttle is for Rowan Choice students only. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
@@ -33,4 +33,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://sites.rowan.edu/wellness/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://sites.rowan.edu/wellness/counseling/)**: Talk with a counsellor through the school. Free, but a $25 fee applies for missed or late-cancelled appointments. Call the Wellness Center at 856-256-4333, or register on Uwill with your Rowan email. *For: Currently enrolled students.* Checked 2026-12-30 ✅ 🤖

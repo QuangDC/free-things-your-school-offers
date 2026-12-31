@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.stonybrook.edu/commcms/studentaffairs/shs/TimelyCareSBU.php)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[TimelyCare](https://www.stonybrook.edu/commcms/studentaffairs/shs/TimelyCareSBU.php)**: Online counselling and health support. Scheduled counselling: up to 12 visits per year. Included in the health and counselling fee. Register at timelycare.com/stonybrook or in the app with your Stony Brook email. *For: Currently enrolled students.* Checked 2026-12-30 ❔ 🤖

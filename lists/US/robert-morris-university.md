@@ -17,9 +17,9 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.rmu.edu/about/library/services)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.rmu.edu/about/library/services)**: Borrow a Dell laptop for use in the library. 3-hour loans, for use in the library. Ask at the Library Help Desk. *For: Students, faculty and staff.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 2
 
-- **[Brainfuse](https://www.rmu.edu/why-rmu/campus-experience/student-life/csspd/tutoring)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ❔ 🤖
-- **[Tutoring](https://www.rmu.edu/why-rmu/campus-experience/student-life/csspd/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Brainfuse](https://www.rmu.edu/why-rmu/campus-experience/student-life/csspd/tutoring)**: Live online tutoring. Select courses only. Open Brainfuse from the tutoring page or the Virtual Tutoring Blackboard shell. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Tutoring](https://www.rmu.edu/why-rmu/campus-experience/student-life/csspd/tutoring)**: Tutoring outside class to help with your courses. Schedule in Navigate 24 hours ahead, or drop in at Nicholson Center 415. *For: Students.* Checked 2026-12-30 ✅ 🤖

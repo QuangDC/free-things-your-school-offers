@@ -7,6 +7,7 @@ name = "Legal help"
 category = "other"
 summary = "Basic legal advice or help."
 who = "Students."
+how = "Make an appointment with Student Legal Services."
 source = "https://studentlife.tamu.edu/program-areas/"
 checked = 2026-12-30
 found_by = "script"

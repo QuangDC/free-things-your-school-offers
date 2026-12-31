@@ -29,4 +29,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://quincycollege.edu/student-services/student-life/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://quincycollege.edu/student-services/student-life/)**: Talk with a counsellor through the school. Short-term counselling. *For: Students.* Checked 2026-12-30 ✅ 🤖

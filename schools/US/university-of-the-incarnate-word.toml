@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.uiw.edu/"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Free VIA semester bus pass (limited)"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "A limited number of free VIA bus passes for students who struggle with transportation."
+who = "Full-time main campus students with transportation insecurity."
+how = "Email campuslife@uiwtx.edu with your name and student ID for the eligibility form."
+limits = "Limited number; renew each semester; special events excluded."
 source = "https://www.uiw.edu/studentlife/via-u-pass-benefit.html"
 checked = 2026-12-30
 found_by = "script"
@@ -16,6 +18,7 @@ name = "Tutoring included with tuition"
 category = "learning"
 summary = "Writing and Learning Center tutoring, which the FAQ says costs nothing extra beyond tuition."
 who = "Current undergraduate students taking courses at the Broadway campus"
+how = "Book via GoUIW, call 210-829-3870, or email wlc@uiwtx.edu."
 limits = "Covers undergraduate courses at the Broadway campus only; graduate coursework is referred elsewhere."
 source = "https://my.uiw.edu/wlc/frequently-asked-questions.html"
 checked = 2026-12-31

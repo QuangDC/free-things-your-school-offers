@@ -11,4 +11,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.northark.edu/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.northark.edu/tutoring/)**: Tutoring outside class to help with your courses. Stop by the Learning Resource Center front desk. *For: Students.* Checked 2026-12-30 ✅ 🤖

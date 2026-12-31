@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning courses](https://uncw.edu/myuncw/academics/deel/online-teaching-strategies/linkedin-learning)**: Online video courses and certificates on work, software and technical skills from LinkedIn Learning. Activation uses UNCW credentials. *For: UNCW students.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
+- **[LinkedIn Learning courses](https://uncw.edu/myuncw/academics/deel/online-teaching-strategies/linkedin-learning)**: Online video courses and certificates on work, software and technical skills from LinkedIn Learning. Activation uses UNCW credentials. Activate with your UNCW credentials; see "How do I log into LinkedIn Learning?". *For: UNCW students.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

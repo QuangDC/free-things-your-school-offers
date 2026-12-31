@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://lib.siu.edu/help/renew.php)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://lib.siu.edu/help/renew.php)**: Laptops provided by the school. One semester, no renewals, first come first served. Late returns lose laptop privileges. Check one out at Morris Library from the first day of the semester; no reservations. *For: SIU students.* Checked 2026-12-30 ❔ 🤖
 
 ## Food · 1
 

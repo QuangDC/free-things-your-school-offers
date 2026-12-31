@@ -16,6 +16,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Go to the Learning Center, first floor of Feinberg Library, or evening AOP tutoring."
 source = "https://www.plattsburgh.edu/plattslife/student-support/index.html"
 checked = 2026-12-30
 found_by = "script"

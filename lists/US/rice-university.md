@@ -7,4 +7,4 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.rice.edu/services/borrow-dmc-equipment)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.rice.edu/services/borrow-dmc-equipment)**: Laptops provided by the school. Borrow through the Laptop Loaner Program at TS&S. *For: Students.* Checked 2026-12-30 ❔ 🤖

@@ -8,4 +8,4 @@
 ## Help with classes · 2
 
 - **[Student Lingo online workshops](https://www.rcsj.edu/student-services/academic-support/other-academic-support/)**: Self-paced online study workshops, such as time management, online testing strategies and staying motivated in online courses, run with Student Lingo. Log in to the Student Lingo dashboard with your RCSJ student information and create a free account. *For: Currently enrolled RCSJ students.* Checked 2026-12-31 ✅ 🤖
-- **[Tutoring](https://www.rcsj.edu/student-services/academic-support/tutoring-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.rcsj.edu/student-services/academic-support/tutoring-services/)**: Tutoring outside class to help with your courses. Book via the MyRCSJ Portal, call, or stop by the Academic Support Center. *For: Students.* Checked 2026-12-30 ✅ 🤖

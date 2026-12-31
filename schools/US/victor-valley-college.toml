@@ -5,8 +5,10 @@ website = "https://www.vvc.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free rides on VVTA fixed route and county route buses."
 who = "Students."
+how = "Show your VVC Student ID Card when boarding."
+limits = "VVTA Fixed Route and County Route buses only."
 source = "https://www.vvc.edu/transportation-resources"
 checked = 2026-12-30
 found_by = "script"

@@ -3,10 +3,12 @@ country = "US"
 website = "https://www.ut.edu/"
 
 [[offers]]
-name = "Camera and equipment loans"
+name = "Calculator, media and podcast equipment loans"
 category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
+summary = "Borrow calculators, DVD players, game consoles, podcast gear and models from the library."
 who = "Students."
+how = "Borrow at the Macdonald-Kelce Library Circulation Desk."
+limits = "Loans run 24 hours to one week; late, lost or damaged items are charged."
 source = "https://utopia.ut.edu/about/checkout"
 checked = 2026-12-30
 found_by = "script"
@@ -16,6 +18,8 @@ name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
 who = "Students."
+how = "Check out at the library with your Spartan Card or photo ID."
+limits = "One week, first come, first served; $10 a day late fee."
 source = "https://utopia.ut.edu/about/checkout"
 checked = 2026-12-30
 found_by = "script"

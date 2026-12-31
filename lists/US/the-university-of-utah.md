@@ -27,11 +27,11 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://lib.utah.edu/services/knowledge-commons/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://lib.utah.edu/services/knowledge-commons/)**: Laptops provided by the school. First come, first served; laptops cannot be renewed. Visit the Knowledge Commons desk in Marriott Library or request through the catalog. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://www.law.utah.edu/student-affairs/ulaw-food-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.law.utah.edu/student-affairs/ulaw-food-pantry/)**: Groceries from the school's food pantry. Stop by Level 3 near the elevators; open 24/7. *For: College of Law students, staff and faculty.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

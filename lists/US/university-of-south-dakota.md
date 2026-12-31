@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.usd.edu/About/Departments-Offices-and-Resources/Student-Counseling-Center)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.usd.edu/About/Departments-Offices-and-Resources/Student-Counseling-Center)**: Talk with a counsellor through the school. Short-term therapy, usually every other week; no long-term care. Call 605-658-3580 or schedule an initial screening online. *For: Students.* Checked 2026-12-30 ✅ 🤖

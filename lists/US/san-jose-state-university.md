@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.sjsu.edu/peerconnections/programs/tutoring.php)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.sjsu.edu/peerconnections/programs/tutoring.php)**: Tutoring outside class to help with your courses. Book online, call 408-924-2587 or email peerconnections@sjsu.edu. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 

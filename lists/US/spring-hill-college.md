@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.shc.edu/student-life/campus-life/campus-safety/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.shc.edu/student-life/campus-life/campus-safety/)**: Talk with a counsellor through the school. Email wellnesscenter@shc.edu or call 251-380-4195. *For: Students.* Checked 2026-12-30 ✅ 🤖

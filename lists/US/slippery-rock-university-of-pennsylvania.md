@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.sru.edu/life-at-sru/health-and-wellness/counseling-center)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.sru.edu/life-at-sru/health-and-wellness/counseling-center)**: Free, confidential short-term counselling. Brief counselling; closed during breaks and summer. Call 724.738.2034, email or walk in. *For: Students.* Checked 2026-12-30 ✅ 🤖

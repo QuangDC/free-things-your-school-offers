@@ -3,13 +3,13 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-147 offers · 136 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+142 offers · 132 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [YNAB for college students](https://www.ynab.com/college): Plan your budget and follow what you spend.
 
-## United States · 85 schools
+## United States · 81 schools
 
 - **Aquinas College**: [Tax return help](https://www.aquinas.edu/academics/accounting/volunteer-income-tax-assistance-program.html) 🤖
 - **Bakersfield College**: [Immigration legal services](https://www.bakersfieldcollege.edu/campus-life/student-communities/undocumented-students/legal-services.html) 🤖
@@ -64,15 +64,13 @@
 - **Santa Barbara City College**: [Legal help](https://www.sbcc.edu/eopscare/legalinformation.php) 🤖
 - **Santiago Canyon College**: [Immigration legal services](https://www.sccollege.edu/students/studentservices/dreamers/free-legal-services-for-scc-students) 🤖
 - **School of the Art Institute of Chicago**: [Tax return help](https://www.saic.edu/international-affairs/current-students) 🤖
-- **Shasta College**: [Legal help](https://www.shastacollege.edu/student-resources/student-services/undocually-central/legal-resources/) 🤖
-- **Simon's Rock College**: [Legal help](https://simons-rock.edu/campus-life/) 🤖
+- **Shasta College**: [Free immigration legal services](https://www.shastacollege.edu/student-resources/student-services/undocually-central/legal-resources/) 🤖
+- **Simon's Rock College**: [Immigration travel legal consultation](https://simons-rock.edu/campus-life/) 🤖
 - **Southeastern Community College (sccnc.edu)**: [Legal help](https://sccnc.edu/free-counseling/) 🤖
-- **Southwestern Oregon Community College**: [Legal help](https://www.socc.edu/resources/undocumented-student-resources/) 🤖
 - **Syracuse University**: [Student Legal Services](https://experience.syracuse.edu/living/student-legal-services/)
 - **Texas A&M University - College Station**: [Legal help](https://studentlife.tamu.edu/program-areas/) 🤖
 - **Texas State University**: [Attorney for Students](https://attorney.dos.txst.edu/)
 - **Texas Woman's University**: [Legal help](https://twu.edu/legal-services/) 🤖
-- **Transylvania University**: [Tax return help](https://www.transy.edu/campus/student-life/campus-engagement/) 🤖
 - **University at Buffalo**: [Free legal consultations](https://sa.buffalo.edu/services/legal-consultations)
 - **University of Central Florida**: [Student Legal Services](https://sls.sdes.ucf.edu/faq/)
 - **University of Florida**: [Student Legal Services](https://studentlegalservices.ufl.edu/eligibility-rules/), [Free notary service](https://studentlegalservices.ufl.edu/services/)
@@ -84,14 +82,12 @@
 - **University of Nebraska-Lincoln**: [Student Legal Services](https://gsa.unl.edu/services-resources/)
 - **University of North Carolina at Charlotte**: [Student Legal Services](https://studentlegal.charlotte.edu/)
 - **University of Richmond**: [Tax filing help (tax clinic)](https://law.richmond.edu/students/wellbeing.html) 🤖
-- **University of South Carolina**: [Tax return help](https://www.sc.edu/study/colleges_schools/law/centers/taxpayer_assistance/vita/index.php) 🤖
 - **University of Washington**: [Student Legal Services consultations](https://hub.washington.edu/sls/services/consultations/)
-- **University of West Florida**: [Legal help](https://uwf.edu/offices/general-counsel/) 🤖
 - **University of Wisconsin - LaCrosse**: [Legal help](https://www.uwlax.edu/student-life/our-services/legalservices/) 🤖
 - **University of Wisconsin System**: [Legal help](https://www.wisconsin.edu/legal-support/) 🤖
 - **University of Wisconsin-Milwaukee**: [UWM Free Store](https://uwm.edu/deanofstudents/student-resources/resources/), [Law for Learners legal help](https://uwm.edu/deanofstudents/student-resources/resources/)
 - **University of Wisconsin-Stevens Point**: [Legal help](https://www.uwsp.edu/dean-of-students/sls/) 🤖
-- **University of Wisconsin-Whitewater**: [Tax return help](https://www.uww.edu/cobe/knowledge-centers/volunteer-income-tax-assistance) 🤖, [Legal help](https://www.uww.edu/students) 🤖
+- **University of Wisconsin-Whitewater**: [Legal help](https://www.uww.edu/students) 🤖
 - **University of Wisconsin–Parkside**: [Legal help](https://www.uwp.edu/currentstudent/onlinestudentresources/) 🤖
 - **University of Wyoming**: [Student Legal Services](https://www.uwyo.edu/studentatty/index.html)
 - **Washington State University**: [Student Legal Services consultations](https://sls.wsu.edu/services/free-consultations/)

@@ -11,4 +11,4 @@
 
 ## Food · 1
 
-- **[Food pantry](https://www.umaryland.edu/ssle/student-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://www.umaryland.edu/ssle/student-pantry/)**: Groceries from the school's food pantry. Order with the online form, then pick up from lockers in the SMC Campus Center. *For: Students.* Checked 2026-12-30 ❔ 🤖

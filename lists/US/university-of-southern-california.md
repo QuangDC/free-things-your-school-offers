@@ -17,14 +17,14 @@ Details for each one are under its field below.
 
 ## Engineering and architecture · 1
 
-- **[MATLAB](https://software.usc.edu/free-to-campus/)**: Math and engineering software for calculations, coding and graphs. *For: USC faculty, staff and students.* Also for: Science, maths and data. Checked 2026-12-31 ❔ 🤖
+- **[MATLAB](https://software.usc.edu/free-to-campus/)**: Math and engineering software for calculations, coding and graphs. Some downloads need USC Secure Wireless or the USC VPN. *For: USC faculty, staff and students.* Also for: Science, maths and data. Checked 2026-12-31 ❔ 🤖
 
 ## Science, maths and data · 4
 
-- **[JMP Pro](https://software.usc.edu/free-to-campus/)**: Statistical software for data visualization and analysis. *For: USC faculty, staff and students.* Also for: Business, economics and marketing. Checked 2026-12-31 ❔ 🤖
-- **[Mathematica](https://software.usc.edu/free-to-campus/)**: Math software for symbolic and numeric computing. *For: USC faculty, staff and students.* Checked 2026-12-31 ❔ 🤖
+- **[JMP Pro](https://software.usc.edu/free-to-campus/)**: Statistical software for data visualization and analysis. Some downloads need USC Secure Wireless or the USC VPN. *For: USC faculty, staff and students.* Also for: Business, economics and marketing. Checked 2026-12-31 ❔ 🤖
+- **[Mathematica](https://software.usc.edu/free-to-campus/)**: Math software for symbolic and numeric computing. Some downloads need USC Secure Wireless or the USC VPN. *For: USC faculty, staff and students.* Checked 2026-12-31 ❔ 🤖
 - **[Qualtrics](https://software.usc.edu/free-to-campus/)**: Online tool for building surveys and generating reports. *For: USC faculty, staff and students.* Also for: Business, economics and marketing. Checked 2026-12-31 ❔ 🤖
-- **[SAS](https://software.usc.edu/free-to-campus/)**: Advanced analytics and statistics software suite. *For: USC faculty, staff and students.* Checked 2026-12-31 ❔ 🤖
+- **[SAS](https://software.usc.edu/free-to-campus/)**: Advanced analytics and statistics software suite. Some downloads need USC Secure Wireless or the USC VPN. *For: USC faculty, staff and students.* Checked 2026-12-31 ❔ 🤖
 
 ## Business, economics and marketing · 1
 
@@ -32,14 +32,14 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[EndNote](https://software.usc.edu/free-to-campus/)**: Reference manager for saving sources and inserting citations in Word. *For: USC faculty, staff and students.* Checked 2026-12-31 ❔ 🤖
+- **[EndNote](https://software.usc.edu/free-to-campus/)**: Reference manager for saving sources and inserting citations in Word. Some downloads need USC Secure Wireless or the USC VPN. *For: USC faculty, staff and students.* Checked 2026-12-31 ❔ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://transnet.usc.edu/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://transnet.usc.edu/)**: Rides on a campus shuttle or local public transport. Sign up for the free U-Pass through USC Transportation. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 3
 
-- **[Mestrelab Mnova NMR](https://software.usc.edu/free-to-campus/)**: Software for processing and analysing NMR chemistry data. *For: USC faculty, staff and students.* Checked 2026-12-31 ❔ 🤖
+- **[Mestrelab Mnova NMR](https://software.usc.edu/free-to-campus/)**: Software for processing and analysing NMR chemistry data. Some downloads need USC Secure Wireless or the USC VPN. *For: USC faculty, staff and students.* Checked 2026-12-31 ❔ 🤖
 - **[REDCap](https://software.usc.edu/free-to-campus/)**: Web tool for building secure research databases and forms. *For: USC faculty, staff and students.* Checked 2026-12-31 ❔ 🤖
-- **[SentinelOne](https://software.usc.edu/free-to-campus/)**: Antivirus and endpoint security software for your device. *For: USC faculty, staff and students.* Checked 2026-12-31 ❔ 🤖
+- **[SentinelOne](https://software.usc.edu/free-to-campus/)**: Antivirus and endpoint security software for your device. Some downloads need USC Secure Wireless or the USC VPN. *For: USC faculty, staff and students.* Checked 2026-12-31 ❔ 🤖

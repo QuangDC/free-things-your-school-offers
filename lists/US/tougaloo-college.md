@@ -7,7 +7,7 @@
 
 ## Food · 1
 
-- **[Food pantry](https://www.tougaloo.edu/student-support-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.tougaloo.edu/student-support-pantry)**: Groceries from the school's food pantry. Visit the pantry in Warren Hall Student Center during opening hours. *For: Currently enrolled students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

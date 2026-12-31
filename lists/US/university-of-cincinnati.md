@@ -18,7 +18,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.uc.edu/campus-life/learning-commons/programs/peer-tutoring.html)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.uc.edu/campus-life/learning-commons/programs/peer-tutoring.html)**: Tutoring outside class to help with your courses. Book at least 24 hours ahead; no courses above the 4000 level. Schedule through TracCloud, in person or online. *For: UC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
@@ -26,4 +26,4 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.uc.edu/campus-life/student-affairs/get-support/dos/bearcats-pantry.html)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.uc.edu/campus-life/student-affairs/get-support/dos/bearcats-pantry.html)**: Groceries from the school's food pantry. Once a week, up to 20 lbs per visit; closed over winter break. Make a PantrySOFT account and bring your Bearcat Card to the Market. *For: Current University of Cincinnati students.* Checked 2026-12-30 ✅ 🤖

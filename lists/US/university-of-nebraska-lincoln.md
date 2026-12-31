@@ -25,11 +25,11 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://libraries.unl.edu/laptop-checkout/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://libraries.unl.edu/laptop-checkout/)**: Laptops provided by the school. Visit the Adele Hall or Dinsdale Family Learning Commons help center. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://ncta.unl.edu/counseling-and-mental-health/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://ncta.unl.edu/counseling-and-mental-health/)**: Talk with a counsellor through the school. Email to request a visit, with "NCTA Student" in the subject line. *For: Nebraska College of Technical Agriculture (Curtis) students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 

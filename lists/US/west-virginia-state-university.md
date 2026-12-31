@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://wvstateu.edu/students/current-students/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://wvstateu.edu/students/current-students/tutoring/)**: Free one-on-one peer tutoring. Subjects and walk-ins depend on tutor availability. Use the Request a Tutor form or walk in, 2nd floor of the Drain-Jordan Library. *For: All currently enrolled WVSU students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://wvstateu.edu/students/current-students/counseling-and-wellness-services/wvsu-food-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://wvstateu.edu/students/current-students/counseling-and-wellness-services/wvsu-food-pantry/)**: Groceries from the school's food pantry. A request form is required for each visit. Fill in the Food Pantry Request Form, or stop by Counseling and Wellness Services, 1st floor Sullivan Hall East. *For: All registered WVSU students.* Checked 2026-12-30 ✅ 🤖

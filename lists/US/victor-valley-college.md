@@ -7,4 +7,4 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.vvc.edu/transportation-resources)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.vvc.edu/transportation-resources)**: Free rides on VVTA fixed route and county route buses. VVTA Fixed Route and County Route buses only. Show your VVC Student ID Card when boarding. *For: Students.* Checked 2026-12-30 ✅ 🤖

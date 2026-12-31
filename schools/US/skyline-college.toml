@@ -3,10 +3,11 @@ country = "US"
 website = "https://www.skylinecollege.edu/"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Free shuttle to Daly City BART"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Free college shuttle between Daly City BART and campus."
+who = "Students, faculty, staff and visitors using campus services."
+limits = "Runs only on days when classes are in session."
 source = "https://skylinecollege.edu/maps/shuttle.php"
 checked = 2026-12-30
 found_by = "script"
@@ -21,10 +22,11 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Laptops for students"
+name = "Wi-Fi hotspot loans"
 category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
+summary = "Borrow a Wi-Fi hotspot from the Skyline College Library."
+who = "Currently enrolled students."
+how = "Ask at the library Equipment Checkout counter."
 source = "https://skylinecollege.edu/library/technology/"
 checked = 2026-12-30
 found_by = "script"

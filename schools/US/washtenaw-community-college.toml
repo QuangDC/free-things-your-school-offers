@@ -5,18 +5,11 @@ website = "https://www.wccnet.edu/"
 [[offers]]
 name = "Free printing"
 category = "printing"
-summary = "A number of free printed pages or free printing on campus."
-who = "Students."
+summary = "The first 100 printed pages each semester are free."
+who = "WCC students."
+how = "Use your WCC Photo ID at the Academic Success Center."
+limits = "100 free prints a semester."
 source = "https://www.wccnet.edu/succeed/academic-success-center/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "New York Times"
-category = "news"
-summary = "Digital access to the New York Times."
-who = "Students."
-source = "https://www.wccnet.edu/library/library-news/nytimes.php"
 checked = 2026-12-30
 found_by = "script"
 

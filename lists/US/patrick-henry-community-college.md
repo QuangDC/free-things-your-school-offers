@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.patrickhenry.edu/student-resources/academic-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.patrickhenry.edu/student-resources/academic-services/)**: Tutoring outside class to help with your courses. Math Lab is for students enrolled in a P&HCC math class. Use the Writing Center or the Carolyn R. Byrd Math Lab. *For: P&HCC students.* Checked 2026-12-30 ✅ 🤖

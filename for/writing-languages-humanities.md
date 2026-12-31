@@ -3,14 +3,14 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-336 offers · 273 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+331 offers · 269 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Xojo Pro](https://education.github.com/pack): Build desktop, web and mobile apps with one language.
 - [POEditor Plus](https://education.github.com/pack): Translate your app into other languages.
 
-## United States · 147 schools
+## United States · 143 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
@@ -77,14 +77,12 @@
 - **Montana State University Billings**: [Read&Write text-to-speech toolbar](https://www.msubillings.edu/dss/current-students.htm) 🤖
 - **Muskingum University**: [New York Times](https://libguides.muskingum.edu/az.php) 🤖
 - **Nazareth University**: [Read&Write app](https://www2.naz.edu/academic-success-accessibility/resources-students/tech-corner) 🤖
-- **New York Institute of Technology**: [Student tickets to the Met museum](https://www.nyit.edu/student-life/support/financial-success-and-wellness/student-freebies-and-discounts/) 🤖
 - **New York Medical College**: [Wall Street Journal](https://ask.library.nymc.edu/faq/377632) 🤖
 - **New York University**: [Museum Gateway](https://meet.nyu.edu/life/city-life/discover-10-museums-you-can-visit-for-free-as-an-nyu-student/), [New York Times, WSJ and PressReader](https://library.nyu.edu/popular/)
 - **Niagara County Community College**: [TextHelp Read & Write software](https://sunyniagara.edu/access/student-resources/) 🤖
 - **North Country Community College**: [Online New York Times and Chronicle access](https://www.nccc.edu/library/what-we-have) 🤖
 - **North Dakota State College of Science**: [Read&Write](https://ndscs.edu/wildcat-life/campus-buildings-services/it-service-desk-email/software-downloads/) 🤖
 - **Northern Kentucky University**: [Grammarly](https://servicedesk.nku.edu/TDClient/2436/Portal/KB/Category/20649/Software) 🤖
-- **Northwestern College of Iowa**: [NYT and WSJ digital access via library](https://library.nwciowa.edu/news/458/nyt--wsj-subscriptions) 🤖
 - **Northwestern Michigan College**: [Wall Street Journal](https://www.nmc.edu/library/index.html) 🤖, [New York Times](https://www.nmc.edu/library/index.html) 🤖
 - **Norwich University**: [Grammarly](https://guides.norwich.edu/grammarly) 🤖
 - **Oregon State University**: [New York Times digital access](https://guides.library.oregonstate.edu/nyt)
@@ -108,7 +106,6 @@
 - **Southern College**: [Grammarly](https://www.southern.edu/mckee-library/Help-Services/Grammarly.html) 🤖
 - **Southern Connecticut State University**: [New York Times](https://libguides.southernct.edu/az/new-york-times-site) 🤖
 - **Southwest Tennessee Community College**: [Grammarly](https://www.southwest.tn.edu:443/infonet-library/grammarly/) 🤖
-- **Southwestern Illinois College**: [Grammarly](https://www.swic.edu/students/services/student-life/college-activities/swic-student-discounts/) 🤖
 - **St. Bonaventure University**: [New York Times](https://www.sbu.edu/academics/library) 🤖, [The Buffalo News](https://www.sbu.edu/academics/library/library-guides/new-to-sbu) 🤖, [The Chronicle of Higher Education](https://www.sbu.edu/academics/library/library-guides/new-to-sbu) 🤖
 - **St. Lawrence University**: [New York Times](https://library.stlawu.edu/guide/newspapers) 🤖, [Wall Street Journal](https://library.stlawu.edu/guide/newspapers) 🤖, [Washington Post](https://library.stlawu.edu/guide/newspapers) 🤖
 - **St. Mary's College of Maryland**: [EndNote citation software](https://libguides.smcm.edu/newstudent) 🤖
@@ -144,9 +141,8 @@
 - **University of Wisconsin–Parkside**: [New York Times](https://www.uwp.edu/currentstudent/onlinestudentresources/) 🤖
 - **University of Wyoming**: [New York Times All Access](https://www.uwyo.edu/news/2026/10/uw-libraries-upgrades-new-york-times-access-to-include-games-cooking-wirecutter-and-the-athletic.html)
 - **Utah State University**: [New York Times digital access](https://libguides.usu.edu/nytimes)
-- **Utah Valley University**: [Grammarly](https://www.uvu.edu/euts/software/index.html) 🤖, [NVivo](https://www.uvu.edu/euts/software/index.html) 🤖
+- **Utah Valley University**: [NVivo](https://www.uvu.edu/euts/software/index.html) 🤖
 - **Virginia Commonwealth University**: [Personal accounts for four major newspapers](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder)
-- **Washtenaw Community College**: [New York Times](https://www.wccnet.edu/library/library-news/nytimes.php) 🤖
 - **Weber State University**: [New York Times](https://www.weber.edu/walkerinstitute/nyt-access.html) 🤖
 - **Wesleyan University**: [New York Times](https://libguides.wesleyan.edu/students) 🤖
 - **Western Carolina University**: [New York Times digital subscription](https://www.wcu.edu/hunter-library/) 🤖

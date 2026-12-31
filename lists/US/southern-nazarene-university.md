@@ -17,9 +17,9 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.snu.edu/snu-life/commuters)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.snu.edu/snu-life/commuters)**: Borrow a laptop from the library. Ask at the Library service desk. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 2
 
-- **[Tutor.com](https://www.snu.edu/student-services)**: Live online tutoring. *For: Students.* Checked 2026-12-30 ❔ 🤖
-- **[Tutoring](https://www.snu.edu/intercultural-learning-engagement/center-for-student-success)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutor.com](https://www.snu.edu/student-services)**: Live online tutoring. Five pre-paid hours. Email pgsadvisor@snu.edu to have your account set up. *For: Professional and Graduate Studies students.* Checked 2026-12-30 ❔ 🤖
+- **[Tutoring](https://www.snu.edu/intercultural-learning-engagement/center-for-student-success)**: Tutoring outside class to help with your courses. Book through the Student Navigate app or drop in during a tutor's hours. *For: Traditional undergraduate students.* Checked 2026-12-30 ✅ 🤖

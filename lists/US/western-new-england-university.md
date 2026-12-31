@@ -7,8 +7,8 @@
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://library.wne.edu/circulation)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://library.wne.edu/circulation)**: Borrow video cameras, universal chargers and other equipment. Ask at the Circulation Desk, D'Amour Library, with your University ID. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.wne.edu/circulation)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.wne.edu/circulation)**: Laptops provided by the school. Some items have shorter loan periods than the usual 28 days. Ask at the Circulation Desk, D'Amour Library (first floor), with your University ID. *For: Students.* Checked 2026-12-30 ❔ 🤖

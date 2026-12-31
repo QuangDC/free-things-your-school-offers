@@ -15,18 +15,9 @@ found_by = "script"
 name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
-who = "Students."
+who = "Detroit Mercy students."
+how = "Visit the Student Success Center, 3rd floor of the Library."
+limits = "Most first-year and some upper-division courses only."
 source = "https://www.udmercy.edu/current-students/registrar/veterans.php"
 checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Microsoft 365"
-category = "software"
-summary = "Microsoft Office 365 ProPlus apps for PC or Mac, installed on students' own computers."
-who = "Students currently enrolled in Detroit Mercy courses"
-how = "Register with your Detroit Mercy email address and verify the account, then install from Microsoft's login portal."
-limits = "Only for personally owned computers, not university-owned ones. Up to 5 computers per user."
-source = "https://www.udmercy.edu/about/its/computing/personal/"
-checked = 2026-12-31
 found_by = "script"

@@ -11,8 +11,8 @@
 
 ## Food · 1
 
-- **[Food pantry](https://www.shastacollege.edu/about/shasta-college-foundation/support-the-student-food-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Food pantry](https://www.shastacollege.edu/about/shasta-college-foundation/support-the-student-food-pantry/)**: Groceries from the school's food pantry. Up to two visits a month. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://www.shastacollege.edu/student-resources/student-services/undocually-central/legal-resources/)**: Basic legal advice or help. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Free immigration legal services](https://www.shastacollege.edu/student-resources/student-services/undocually-central/legal-resources/)**: Free immigration legal help such as DACA and naturalization advice. Use findyourally.com or contact CHIRLA. *For: California community college students, staff and faculty.* Checked 2026-12-30 ✅ 🤖

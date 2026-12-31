@@ -27,7 +27,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.library.vcu.edu/spaces-tech/computing/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.library.vcu.edu/spaces-tech/computing/)**: Laptops provided by the school. Check one out with your VCUCard at the IT Support Center, lower level of Cabell Library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 2
 
@@ -36,7 +36,7 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://counseling.vcu.edu/students/timelycare/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://counseling.vcu.edu/students/timelycare/)**: Free 24/7 virtual care: on-demand crisis support, scheduled counselling and health coaching. Up to 12 scheduled counselling visits a year. Sign in at timelycare.com/vcu or the TimelyCare app with your student email. *For: Any enrolled VCU student.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 

@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://libguides.sowela.edu/accounting/microsoft)**: Office 365 accounts that SOWELA gives its students, including Word, Excel and other Office apps. *For: SOWELA students.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://libguides.sowela.edu/accounting/microsoft)**: Office 365 accounts that SOWELA gives its students, including Word, Excel and other Office apps. Email help@sowela.edu from your student email to activate, then sign in at office.com. *For: SOWELA students.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

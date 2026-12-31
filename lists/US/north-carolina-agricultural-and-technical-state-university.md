@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://hub.ncat.edu/administration/its/ittd/facilities-lab-reservation.php)**: Online video courses on business, software and creative skills. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ❔ 🤖
+- **[LinkedIn Learning](https://hub.ncat.edu/administration/its/ittd/facilities-lab-reservation.php)**: Online video courses on business, software and creative skills. Log in at linkedinlearning.ncat.edu with your OneID. *For: Students and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -25,7 +25,7 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.ncat.edu/academics/academic-resources/index.php)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.ncat.edu/academics/academic-resources/index.php)**: Tutoring outside class to help with your courses. Use the Student Success page links to find tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Books and library · 1
 

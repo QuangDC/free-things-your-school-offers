@@ -7,4 +7,4 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://usm.maine.edu/parking-transportation/husky-line/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://usm.maine.edu/parking-transportation/husky-line/)**: Rides on a campus shuttle or local public transport. Without the ID card you pay $1.50 or more per ride. Show your USM Campus ID Card when boarding. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -11,4 +11,4 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.smccme.edu/student-life/safety-transportation/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.smccme.edu/student-life/safety-transportation/)**: Free rides on South Portland, METRO and Brunswick Explorer buses. After add/drop, get a semester sticker at Safety & Security, then show your SMCC ID when boarding. *For: Students.* Checked 2026-12-30 ✅ 🤖

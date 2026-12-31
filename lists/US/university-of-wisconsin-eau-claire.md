@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://library.uwec.edu/using-the-library/services/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://library.uwec.edu/using-the-library/services/)**: Borrow equipment such as laptops, cameras and audio recorders. Use McIntyre Library's Student Equipment checkout. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://library.uwec.edu/using-the-library/services/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://library.uwec.edu/using-the-library/services/)**: Laptops provided by the school. Use McIntyre Library's Student Equipment checkout. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
@@ -29,4 +29,4 @@ Details for each one are under its field below.
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.uwec.edu/offices-services/career-closet)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.uwec.edu/offices-services/career-closet)**: Professional clothes for interviews and career events. No limit on items and nothing to return. Visit Vicki Lord Larson Hall Room 2142. *For: Students.* Checked 2026-12-30 ✅ 🤖

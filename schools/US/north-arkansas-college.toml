@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Stop by the Learning Resource Center front desk."
 source = "https://www.northark.edu/tutoring/"
 checked = 2026-12-30
 found_by = "script"

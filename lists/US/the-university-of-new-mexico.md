@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Engineering and architecture · 1
 
-- **[MATLAB](https://it.unm.edu/get-software/download.html)**: MATLAB technical computing software. *For: Students and staff.* Also for: Science, maths and data. Checked 2026-12-30 ❔ 🤖
+- **[MATLAB](https://it.unm.edu/get-software/download.html)**: MATLAB technical computing software. Sign in at MathWorks with your UNM email, then download MATLAB. *For: Students and staff.* Also for: Science, maths and data. Checked 2026-12-30 ❔ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://it.unm.edu/get-software/download.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://it.unm.edu/get-software/download.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. Log in to your LoboMail account to download Microsoft 365. *For: Registered students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://canvasinfo.unm.edu/updates/index.html)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://canvasinfo.unm.edu/updates/index.html)**: Online counselling and health support. Go to timelycare.unm.edu or open it from UNM Canvas. *For: Students.* Checked 2026-12-30 ✅ 🤖

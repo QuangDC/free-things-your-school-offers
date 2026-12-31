@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-255 offers · 177 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+254 offers · 176 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -17,7 +17,7 @@
 - [Shapr3D education licence](https://www.shapr3d.com/education): 3D modelling on iPad, Mac and Windows.
 - [PTC Creo for students](https://www.ptc.com/en/education/free-software): CAD software for designing parts and machines.
 
-## United States · 91 schools
+## United States · 90 schools
 
 - **Arizona State University**: [Library Makerspace](https://heysunny.asu.edu/blog/free-tuition)
 - **Boston College**: [ArcGIS](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖, [MATLAB](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖
@@ -104,7 +104,6 @@
 - **Ursinus College**: [Makerspace and 3D printing](https://www.ursinus.edu/academics/u-imagine/makerspace/) 🤖
 - **Utah State University**: [Adobe, MATLAB and SolidWorks for personal computers](https://engineering.usu.edu/students/engineering-computer-lab/index)
 - **Utah Valley University**: [ArcGIS Pro](https://www.uvu.edu/euts/software/index.html) 🤖, [ANSYS](https://www.uvu.edu/euts/software/index.html) 🤖, [AutoCAD](https://www.uvu.edu/euts/software/index.html) 🤖, [MATLAB](https://www.uvu.edu/euts/software/index.html) 🤖
-- **Valdosta State University**: [Autodesk and Wolfram Mathematica software](https://www.valdosta.edu/about/news/releases/2024/10/technology-assistance-for-students-and-employees-during-virtual-instruction.php) 🤖
 - **Washington and Lee University**: [MATLAB](https://www.wlu.edu/information-technology-services/services/research-computing/matlab-and-simulink) 🤖, [Simulink](https://www.wlu.edu/information-technology-services/services/research-computing/matlab-and-simulink) 🤖
 - **Wentworth Institute of Technology**: [Accelerate makerspace tools and equipment](https://wit.edu/accelerate) 🤖
 - **Wichita State University**: [ArcGIS](https://www.wichita.edu/services/its/userservices/StudentResources.php) 🤖

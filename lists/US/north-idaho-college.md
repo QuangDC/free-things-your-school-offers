@@ -17,16 +17,16 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.nic.edu/it/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.nic.edu/it/)**: Laptops provided by the school. Contact the NIC IT Help Desk. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.nic.edu/science-tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.nic.edu/science-tutoring/)**: Free drop-in tutoring in science courses. This page covers natural science courses; drop-in hours in fall and spring. Drop in at MHS 173 when a tutor for your course is on the schedule. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Printing · 1
 
-- **[Free printing](https://www.nic.edu/trio/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.nic.edu/trio/)**: A number of free printed pages or free printing on campus. Only for TRIO members, who must qualify; places are limited. Apply to TRIO, then use its computer lab. *For: Students accepted into TRIO Student Support Services.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.nic.edu/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.nic.edu/counseling/)**: Talk with a counsellor through the school. Typically short-term; part-time in summer. Schedule online or contact Seiter Hall 100, (208) 769-5947, counseling@nic.edu. *For: NIC students in credit courses (not dual-credit high school students).* Checked 2026-12-30 ✅ 🤖

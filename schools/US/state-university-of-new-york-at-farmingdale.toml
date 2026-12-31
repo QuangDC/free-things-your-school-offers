@@ -3,15 +3,6 @@ country = "US"
 website = "https://www.farmingdale.edu/"
 
 [[offers]]
-name = "Tutoring"
-category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
-source = "https://www.farmingdale.edu/asap/step/tutoring.shtml"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "LinkedIn Learning"
 category = "learning"
 summary = "Online video courses on business, software and creative skills."

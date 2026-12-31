@@ -13,12 +13,12 @@ Details for each one are under its field below.
 
 ## Business, economics and marketing · 1
 
-- **[LinkedIn Learning](https://celcs.untdallas.edu/resources/linkedin-learning/)**: Online video courses on career and professional skills, reached through the school's LinkedIn Learning page. *For: Students and others with a UNT Dallas login.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
+- **[LinkedIn Learning](https://celcs.untdallas.edu/resources/linkedin-learning/)**: Online video courses on career and professional skills, reached through the school's LinkedIn Learning page. Use the View Resource link on the career center page and log in. *For: Students and others with a UNT Dallas login.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.untdallas.edu/oit/digital-spaces/laptop-checkout.php)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.untdallas.edu/oit/digital-spaces/laptop-checkout.php)**: Laptops provided by the school. Enrolled students; loans of 4 hours, 24 hours or 7 days; first come, first served. Bring your UNT Dallas ID to the University Library, 3rd floor. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://www.untdallas.edu/sa/student-life/fitness_center.php)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.untdallas.edu/sa/student-life/fitness_center.php)**: Use of the campus fitness or recreation center. Request access on the page; the center is on the lower level of the Student Center. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Design, art, film and media · 2
 
-- **[Adobe Creative Cloud](https://www.wichita.edu/academics/fairmount_las/elliott/Laptop.php)**: Adobe apps for design, photo and video. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Adobe Creative Cloud](https://www.wichita.edu/academics/fairmount_las/elliott/Laptop.php)**: Adobe Creative Cloud, free for some students depending on financial need. Free or $30 per academic year, depending on financial need. Ask your instructor if your class requires Adobe CC. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[Adobe Express](https://www.wichita.edu/services/its/userservices/StudentResources.php)**: Online design app for flyers, social posts and presentations. Only for currently enrolled degree-seeking undergraduate or graduate students. Click the link on the ITS student resources page to see how to access it. *For: Currently enrolled degree-seeking undergraduate or graduate students.* Checked 2026-12-31 ✅ 🤖
 
 ## Engineering and architecture · 1
@@ -26,8 +26,8 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Period products](https://www.wichita.edu/student_life/sga/Menstrual_Project/about.php)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Period products](https://www.wichita.edu/student_life/sga/Menstrual_Project/about.php)**: Free pads and tampons from dispensers in campus restrooms. Use the dispensers in many restrooms across campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.wichita.edu/student_life/careerdevelopment/career_closet.php)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.wichita.edu/student_life/careerdevelopment/career_closet.php)**: Professional clothes for interviews and career events. Closed the first full week of every month. Register online, then visit Shocker Success Center, lower level Room 001. *For: Students.* Checked 2026-12-30 ✅ 🤖

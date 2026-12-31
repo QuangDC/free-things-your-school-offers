@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://walshcollege.edu/tutoring-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://walshcollege.edu/tutoring-services/)**: Tutoring outside class to help with your courses. One hour a week per course with a private tutor, for certain courses only. Email tutoring@walshcollege.edu to book a tutor. *For: Currently enrolled students.* Checked 2026-12-30 ✅ 🤖

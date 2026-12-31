@@ -7,8 +7,8 @@
 
 ## Design, art, film and media · 1
 
-- **[Camera and equipment loans](https://www.utc.edu/arts-and-sciences/communication/equipment)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
+- **[Camera and equipment loans](https://www.utc.edu/arts-and-sciences/communication/equipment)**: Borrow equipment such as cameras, projectors or calculators. COMM academic use; $25 per day late fee; you pay for loss or damage. Reserve in Cheqroom and pick up in Lupton 218. *For: Communication (COMM) students added to Cheqroom by a professor.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ❔ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.utc.edu/enrollment-management-and-student-affairs/counseling-center/faq)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.utc.edu/enrollment-management-and-student-affairs/counseling-center/faq)**: Talk with a counsellor through the school. Psychiatric medication appointments have a fee. Call 423-425-4438 to set up an initial appointment. *For: Students.* Checked 2026-12-30 ✅ 🤖

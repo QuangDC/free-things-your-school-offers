@@ -12,46 +12,11 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-source = "https://elizabethtown.kctcs.edu/current-students/student-resources/library/index.aspx"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Tutoring"
-category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
-source = "https://madisonville.kctcs.edu/current-students/academic-resources/tutoring.aspx"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Counselling"
-category = "health"
-summary = "Talk with a counsellor through the school."
-who = "Students."
-source = "https://somerset.kctcs.edu/current-students/counseling/bit.aspx"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office apps such as Word, Excel and PowerPoint."
-who = "Students."
+who = "Students currently enrolled in a course."
+how = "Install from My Software and sign in with your KCTCS email."
 source = "https://somerset.kctcs.edu/current-students/student-resources/help.aspx"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Free printing"
-category = "printing"
-summary = "A number of free printed pages or free printing on campus."
-who = "Students."
-source = "https://westkentucky.kctcs.edu/about/student-life/resources/index.aspx"
 checked = 2026-12-30
 found_by = "script"

@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://vermontstate.edu/academics/student-success/academic-support/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://vermontstate.edu/academics/student-success/academic-support/tutoring/)**: Free drop-in and scheduled tutoring, plus Tutor.com around the clock. Regular sessions can be requested after trying Tutor.com or drop-in tutoring twice for a course. Use drop-in tutors, or open Tutor.com from any Canvas course. *For: Students.* Checked 2026-12-30 ✅ 🤖

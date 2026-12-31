@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://www.scsu.edu/counseling_center/index.php)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://www.scsu.edu/counseling_center/index.php)**: Free 24/7 virtual mental health support through TimelyCare. Not for emergencies or crisis situations. Register on the TimelyCare app with your SCSU email. *For: Current SC State students.* Checked 2026-12-30 ✅ 🤖

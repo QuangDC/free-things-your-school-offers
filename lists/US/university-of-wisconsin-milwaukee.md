@@ -13,21 +13,21 @@ Details for each one are under its field below.
 
 ## Engineering and architecture · 2
 
-- **[Autodesk software](https://uwm.edu/information-technology/software/student/)**: Design and drafting tools such as AutoCAD. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Autodesk software](https://uwm.edu/information-technology/software/student/)**: Design and drafting tools such as AutoCAD. Get it from the Autodesk Education webpage with a free Autodesk account. *For: Students.* Checked 2026-12-30 ✅ 🤖
 - **[Student software for personal devices](https://uwm.edu/information-technology/software/student/)**: Software such as think-cell and MATLAB to install on your own computer. Most titles are free but not all, and some need a separate vendor account. Follow each title's instructions on the student software page. *For: University of Wisconsin-Milwaukee students.* Also for: Science, maths and data, Papers, notes and storage. Checked 2026-12-30 ✅
 
 ## Science, maths and data · 2
 
-- **[JMP](https://uwm.edu/information-technology/software/student/)**: Explore data and make statistical charts. *For: Students.* Also for: Business, economics and marketing. Checked 2026-12-30 ✅ 🤖
+- **[JMP](https://uwm.edu/information-technology/software/student/)**: Explore data and make statistical charts. JMP Pro volume licence runs from August 1 to June 30 of the following year. Get free access through the JMP website. *For: Students.* Also for: Business, economics and marketing. Checked 2026-12-30 ✅ 🤖
 - **[SPSS Statistics](https://uwm.edu/information-technology/software/student/)**: Statistics software for data analysis, graphs and reports. License period runs from July 1 to July 31 of the following calendar year. Download from the Student Software Download webpage. *For: UWM students.* Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://uwm.edu/information-technology/software/student/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Microsoft 365](https://uwm.edu/information-technology/software/student/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Follow the download instructions in the UWM KnowledgeBase article. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://uwm.edu/studentsuccess/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptop loans through TRIO Student Support Services](https://uwm.edu/studentsuccess/)**: Laptops provided by the school. Join TRIO Student Support Services. *For: First-generation, low-income or disabled students in TRIO Student Support Services.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 

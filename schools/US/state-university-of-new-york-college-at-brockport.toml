@@ -7,6 +7,7 @@ name = "Career closet"
 category = "career"
 summary = "Professional clothes for interviews and career events."
 who = "Students."
+how = "Visit Dailey Hall, 2nd floor (Mon-Fri 9-5), or email career@brockport.edu."
 source = "https://www.brockport.edu/support/student-affairs/basic-needs/clothing/"
 checked = 2026-12-30
 found_by = "script"

@@ -5,8 +5,10 @@ website = "https://ncwu.edu/"
 [[offers]]
 name = "Bus, shuttle or transit rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
+summary = "Free shuttle to shops and banks around Rocky Mount."
 who = "Students."
+how = "Bring your NC Wesleyan ID to the library parking lot pickup."
+limits = "Mondays 3 pm and Tuesdays 6:30 pm in term; first 14 students in line."
 source = "https://ncwu.edu/campus-life/student-resources/transit/"
 checked = 2026-12-30
 found_by = "script"

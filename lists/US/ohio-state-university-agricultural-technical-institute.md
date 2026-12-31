@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://ati.osu.edu/current-students/ohio-state-ati-students/get-help-and-support/learning-lab)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://ati.osu.edu/current-students/ohio-state-ati-students/get-help-and-support/learning-lab)**: Tutoring outside class to help with your courses. Walk in at Halterman Hall Room 128 or request tutoring through OnCourse. *For: Ohio State ATI students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 
-- **[Food pantry](https://ati.osu.edu/current-students/campus-services/buck-i-eats-pantry)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://ati.osu.edu/current-students/campus-services/buck-i-eats-pantry)**: Groceries from the school's food pantry. Monday to Friday, 9am to 4pm, during SAC hours. Show your BuckID at the Student Activities Center on the Wooster campus. *For: Ohio State ATI undergraduate and graduate students.* Checked 2026-12-30 ✅ 🤖

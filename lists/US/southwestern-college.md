@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.sckans.edu/student-services/student-affairs/jinx-shelf-food-pantry/)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.sckans.edu/student-services/student-affairs/jinx-shelf-food-pantry/)**: Groceries from the school's food pantry. Open during academic terms only; closed over winter and summer breaks. Visit the pantry in the Campus Ministry Office, lower level of Smith Student Center. *For: Students.* Checked 2026-12-30 ✅ 🤖

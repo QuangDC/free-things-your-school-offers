@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Schedule an appointment with the Student Success Center (405-574-1360, ssc@usao.edu)."
 source = "https://www.usao.edu/academics/ssc.html"
 checked = 2026-12-30
 found_by = "script"

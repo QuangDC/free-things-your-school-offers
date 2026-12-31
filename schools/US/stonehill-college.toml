@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Visit Tutoring Services, MacPhaidin Library room 314, or email tutoring-services@stonehill.edu."
 source = "https://www.stonehill.edu/academics/centers-institutes/nav/tutoring/"
 checked = 2026-12-30
 found_by = "script"
