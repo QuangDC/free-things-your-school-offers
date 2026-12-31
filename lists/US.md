@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United States
 
-**5384 offers · 1725 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**5375 offers · 1725 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -1086,18 +1086,18 @@ Press a school to see what it offers, sorted by field of study.
 - **[Pellissippi State Community College](US/pellissippi-state-community-college.md)** · 2 offers
 - **[Pennsylvania College of Technology](US/pennsylvania-college-of-technology.md)** · 3 offers, 1 software and subscriptions
 - **[Pennsylvania Highlands Community College](US/pennsylvania-highlands-community-college.md)** · 2 offers
-- **[Pennsylvania State University](US/pennsylvania-state-university.md)** · 9 offers, 5 software and subscriptions
+- **[Pennsylvania State University](US/pennsylvania-state-university.md)** · 8 offers, 5 software and subscriptions
 - **[Pensacola Christian College](US/pensacola-christian-college.md)** · 1 offer, 1 software and subscriptions
 - **[Pensacola State College](US/pensacola-state-college.md)** · 2 offers, 1 software and subscriptions
 - **[Pepperdine University](US/pepperdine-university.md)** · 1 offer
 - **[Pfeiffer University](US/pfeiffer-university.md)** · 1 offer, 1 software and subscriptions
 - **[Philadelphia College of Osteopathic Medicine](US/philadelphia-college-of-osteopathic-medicine.md)** · 3 offers, 2 software and subscriptions
 - **[Phillips Community College of the University of Arkansas](US/phillips-community-college-of-the-university-of-arkansas.md)** · 1 offer
-- **[Piedmont Community College](US/piedmont-community-college.md)** · 5 offers, 1 software and subscriptions
+- **[Piedmont Community College](US/piedmont-community-college.md)** · 4 offers, 1 software and subscriptions
 - **[Piedmont Technical College](US/piedmont-technical-college.md)** · 4 offers, 1 software and subscriptions
 - **[Piedmont University](US/piedmont-university.md)** · 2 offers
 - **[Pierce College at Puyallup](US/pierce-college-at-puyallup.md)** · 6 offers, 1 software and subscriptions
-- **[Pima Community College](US/pima-community-college.md)** · 4 offers, 4 software and subscriptions
+- **[Pima Community College](US/pima-community-college.md)** · 3 offers, 3 software and subscriptions
 - **[Pitt Community College](US/pitt-community-college.md)** · 3 offers
 - **[Pittsburg State University](US/pittsburg-state-university.md)** · 4 offers, 2 software and subscriptions
 - **[Pitzer College](US/pitzer-college.md)** · 3 offers
@@ -1443,13 +1443,13 @@ Press a school to see what it offers, sorted by field of study.
 - **[Truett-McConnell University](US/truett-mcconnell-university.md)** · 2 offers
 - **[Truman State University](US/truman-state-university.md)** · 1 offer, 1 software and subscriptions
 - **[Tufts University](US/tufts-university.md)** · 3 offers
-- **[Tulane University](US/tulane-university.md)** · 2 offers
-- **[Tulsa Community College](US/tulsa-community-college.md)** · 5 offers, 1 software and subscriptions
+- **[Tulane University](US/tulane-university.md)** · 1 offer
+- **[Tulsa Community College](US/tulsa-community-college.md)** · 4 offers, 1 software and subscriptions
 - **[Turtle Mountain Community College](US/turtle-mountain-community-college.md)** · 1 offer
 - **[Tusculum College](US/tusculum-college.md)** · 1 offer
 - **[Tuskegee University](US/tuskegee-university.md)** · 2 offers, 1 software and subscriptions
 - **[Tyler Junior College](US/tyler-junior-college.md)** · 2 offers
-- **[UC Hastings College of the Law](US/uc-hastings-college-of-the-law.md)** · 2 offers, 1 software and subscriptions
+- **[UC Hastings College of the Law](US/uc-hastings-college-of-the-law.md)** · 1 offer, 1 software and subscriptions
 - **[Ulster County Community College](US/ulster-county-community-college.md)** · 2 offers
 - **[Uniformed Services University of the Health Sciences](US/uniformed-services-university-of-the-health-sciences.md)** · 1 offer
 - **[Union College](US/union-college.md)** · 4 offers, 2 software and subscriptions
@@ -1705,7 +1705,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Williston State College](US/williston-state-college.md)** · 5 offers, 2 software and subscriptions
 - **[Wilmington University](US/wilmington-university.md)** · 3 offers, 2 software and subscriptions
 - **[Windward Community College](US/windward-community-college.md)** · 3 offers, 2 software and subscriptions
-- **[Winona State University](US/winona-state-university.md)** · 6 offers, 2 software and subscriptions
+- **[Winona State University](US/winona-state-university.md)** · 5 offers, 2 software and subscriptions
 - **[Winston-Salem State University](US/winston-salem-state-university.md)** · 4 offers, 2 software and subscriptions
 - **[Winthrop University](US/winthrop-university.md)** · 5 offers, 3 software and subscriptions
 - **[Wisconsin Lutheran College](US/wisconsin-lutheran-college.md)** · 3 offers, 2 software and subscriptions
@@ -1719,7 +1719,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Xavier University](US/xavier-university.md)** · 1 offer
 - **[Xavier University of Louisiana](US/xavier-university-of-louisiana.md)** · 2 offers
 - **[Yale University](US/yale-university.md)** · 4 offers, 3 software and subscriptions
-- **[Yavapai College](US/yavapai-college.md)** · 9 offers, 2 software and subscriptions
+- **[Yavapai College](US/yavapai-college.md)** · 8 offers, 2 software and subscriptions
 - **[Yeshiva University](US/yeshiva-university.md)** · 3 offers, 1 software and subscriptions
 - **[York College of Pennsylvania](US/york-college-of-pennsylvania.md)** · 1 offer
 - **[York County Community College](US/york-county-community-college.md)** · 2 offers, 1 software and subscriptions
@@ -1727,6 +1727,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[York University](US/york-university.md)** · 3 offers
 - **[Young Harris College](US/young-harris-college.md)** · 2 offers
 - **[Youngstown State University](US/youngstown-state-university.md)** · 2 offers
-- **[YTI Career Institute](US/yti-career-institute.md)** · 2 offers
+- **[YTI Career Institute](US/yti-career-institute.md)** · 1 offer
 - **[Yuba College](US/yuba-college.md)** · 4 offers, 1 software and subscriptions
 - **[Zane State College](US/zane-state-college.md)** · 1 offer

@@ -93,7 +93,7 @@
 - **University of Wisconsin–Parkside**: [Legal help](https://www.uwp.edu/currentstudent/onlinestudentresources/) 🤖
 - **University of Wyoming**: [Student Legal Services](https://www.uwyo.edu/studentatty/index.html)
 - **Washington State University**: [Student Legal Services consultations](https://sls.wsu.edu/services/free-consultations/)
-- **Yuba College**: [Legal help](https://yc.yccd.edu/student/undocumented-students/) 🤖
+- **Yuba College**: [Immigration legal services](https://yc.yccd.edu/student/undocumented-students/) 🤖
 
 ## Australia · 13 schools
 

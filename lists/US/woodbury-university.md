@@ -8,8 +8,8 @@
 ## Help with classes · 2
 
 - **[AWS Academy foundational cloud courses](https://woodbury.edu/news/aws-cloud-computing-curriculum-comes-to-woodbury/)**: Free foundational cloud computing courses through the AWS Academy curriculum, offered from Fall 2024. Foundational courses only. *For: Woodbury University students.* Checked 2026-12-31 ✅ 🤖
-- **[Tutoring](https://woodbury.edu/student-life/student-support-services/academic-support/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://woodbury.edu/student-life/student-support-services/academic-support/)**: Tutoring outside class to help with your courses. Book via the tutoring appointment scheduler for Math/Science/Subject tutoring, or meet a Writing Center tutor in person or submit essays online. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://woodbury.edu/student-life/student-support-services/therapy-services/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://woodbury.edu/student-life/student-support-services/therapy-services/)**: Talk with a counsellor through the school. Brief, short-term therapy only; no specialized care or psychiatric medication. Call (909) 748-8108 or visit Whitten Center, Room 116B (in-person or Zoom). *For: Registered undergraduate and graduate students currently residing in California.* Checked 2026-12-30 ✅ 🤖

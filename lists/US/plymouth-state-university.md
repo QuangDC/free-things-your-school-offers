@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.plymouth.edu/current-students)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.plymouth.edu/current-students)**: Talk with a counsellor through the school. Call the Counseling Center at (603) 535-2461. *For: Students.* Checked 2026-12-30 ✅ 🤖

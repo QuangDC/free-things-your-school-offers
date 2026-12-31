@@ -17,12 +17,12 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.portervillecollege.edu/student-services/basic-needs-center/pirate-pantry.html)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.portervillecollege.edu/student-services/basic-needs-center/pirate-pantry.html)**: Groceries from the school's food pantry. Weekly visits; must be currently enrolled in classes. Register via PantrySoft (QR code on page) and visit AC-105 with your Pirate Student ID card. *For: Currently enrolled Porterville College students with a current Pirate Student ID card.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.portervillecollege.edu/student-services/student-health-and-wellness/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.portervillecollege.edu/student-services/student-health-and-wellness/index.html)**: Talk with a counsellor through the school. Up to 6 free confidential counseling sessions; short-term support (not an emergency service). Schedule via Room AC-126, call 559-791-2329 / 559-791-3663, email pccounselingcenter@portervillecollege.edu, or access Uwill. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1
 
-- **[Career closet](https://www.portervillecollege.edu/student-services/basic-needs-center/index.html)**: Professional clothes for interviews and career events. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Career closet](https://www.portervillecollege.edu/student-services/basic-needs-center/index.html)**: Professional clothes for interviews and career events. One top and one bottom per month; other non-clothing items once per semester. Visit the Basic Needs Center in AC-105 or submit the Basic Needs Interest Form. *For: Currently enrolled Porterville College students.* Checked 2026-12-30 ✅ 🤖

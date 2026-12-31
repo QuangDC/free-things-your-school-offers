@@ -3,19 +3,10 @@ country = "US"
 website = "https://yti.edu/"
 
 [[offers]]
-name = "Camera and equipment loans"
-category = "hardware"
-summary = "Borrow equipment such as cameras, projectors or calculators."
-who = "Students."
-source = "https://yti.edu/student-life/transportation/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
-who = "Students."
+who = "Enrolled YTI students."
 source = "https://yti.edu/student-life/"
 checked = 2026-12-30
 found_by = "script"

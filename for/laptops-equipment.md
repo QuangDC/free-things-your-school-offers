@@ -3,9 +3,9 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-663 offers · 548 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+660 offers · 545 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 442 schools
+## United States · 439 schools
 
 - **Adelphi University**: [Laptops for students](https://www.adelphi.edu/library-services/) 🤖
 - **Alamance Community College**: [Laptops for students](https://library.alamancecc.edu/library/laptops) 🤖
@@ -269,10 +269,10 @@
 - **Pasadena City College**: [Laptops for students](https://pasadena.edu/library/using-the-library/computers-and-printing.php) 🤖, [Term-long laptop and calculator loans](https://www.pasadena.edu/current-students/guide-to-winter.php) 🤖
 - **Peace College**: [Laptops for students](https://peace.edu/academics/center-for-student-success/) 🤖, [Camera and equipment loans](https://peace.edu/academics/center-for-student-success/) 🤖
 - **Piedmont Community College**: [Laptops for students](https://piedmontcc.edu/it/freelaptop/) 🤖
-- **Piedmont Technical College**: [Laptops for students](https://www.ptc.edu/college-resources/student-support-services) 🤖, [Camera and equipment loans](https://www.ptc.edu/college-resources/student-support-services) 🤖
-- **Pierce College at Puyallup**: [Makerspace and 3D printing](https://www.pierce.ctc.edu/student-life-support/learning-resources/makerspace/index.html) 🤖, [Camera and equipment loans](https://www.pierce.ctc.edu/library/index.html) 🤖
+- **Piedmont Technical College**: [Laptops for students](https://www.ptc.edu/college-resources/student-support-services) 🤖, [Graphing calculator loans (TRiO SSS)](https://www.ptc.edu/college-resources/student-support-services) 🤖
+- **Pierce College at Puyallup**: [Makerspace and 3D printing](https://www.pierce.ctc.edu/student-life-support/learning-resources/makerspace/index.html) 🤖, [Computer and calculator loans](https://www.pierce.ctc.edu/library/index.html) 🤖
 - **Portland State University**: [Library laptops, cameras and drawing tablets](https://library.pdx.edu/study-spaces-computers/equipment/)
-- **Pratt Community College**: [Laptops for students](https://prattcc.edu/library-resources-and-links/) 🤖, [Camera and equipment loans](https://prattcc.edu/library-resources-and-links/) 🤖
+- **Pratt Community College**: [Laptops for students](https://prattcc.edu/library-resources-and-links/) 🤖, [Media equipment and calculator loans](https://prattcc.edu/library-resources-and-links/) 🤖
 - **Pueblo Community College**: [Calculator and technology loans](https://pueblocc.edu/Library/Information) 🤖
 - **Purdue University Fort Wayne**: [Laptops for students](https://library.pfw.edu/Visiting) 🤖
 - **Purdue University Northwest**: [Laptops for students](https://www.pnw.edu/library/services/) 🤖
@@ -368,7 +368,6 @@
 - **Towson University**: [Camera, microphone and lighting loans](https://www.towson.edu/news/articles/2025/tiger-perks.html)
 - **Trine University**: [Camera and equipment loans](https://www.trine.edu/library/) 🤖, [Laptops for students](https://www.trine.edu/library/services.aspx) 🤖
 - **Tulsa Community College**: [Laptops for students](https://guides.library.tulsacc.edu/hllp) 🤖
-- **UC Hastings College of the Law**: [Laptops for students](https://www.uclawsf.edu/academics/library/unaffiliated-borrowers-program/) 🤖
 - **Ulster County Community College**: [Laptops for students](https://www.sunyulster.edu/campus-life/campus-resources/computers-internet.php) 🤖
 - **Union College**: [Laptops for students](https://www.union.edu/schaffer-library/student-resources) 🤖
 - **University of Alaska Anchorage**: [Semester laptop loan](https://service.alaska.edu/TDClient/36/Portal/Requests/ServiceDet?ID=255)
@@ -441,13 +440,11 @@
 - **Western Washington University**: [Laptops for students](https://library.wwu.edu/computers-wifi-and-printing) 🤖
 - **Whittier College**: [Laptops for students](https://www.whittier.edu/library/laptop-lending) 🤖
 - **Williston State College**: [Laptops for students](https://willistonstate.edu/students/Information-Technology/Laptop-Checkout/) 🤖
-- **Winona State University**: [Laptops for students](https://www.winona.edu/winona-campus/library/) 🤖
 - **Winthrop University**: [Laptops for students](https://libguides.library.winthrop.edu/dacus/services/technology) 🤖
 - **Woodland Community College**: [Laptops for students](https://wcc.yccd.edu/support/library/) 🤖
 - **Worcester Polytechnic Institute**: [Laptops for students](https://www.wpi.edu/library/use-library-spaces) 🤖
 - **Wright State University**: [Camera and equipment loans](https://libraries.wright.edu/) 🤖
 - **Yavapai College**: [Laptops for students](https://www.yc.edu/v6/library/equipment.html) 🤖, [Camera and equipment loans](https://www.yc.edu/v6/library/equipment.html) 🤖
-- **YTI Career Institute**: [Camera and equipment loans](https://yti.edu/student-life/transportation/) 🤖
 - **Yuba College**: [Laptops for students](https://yc.yccd.edu/academics/library/services/) 🤖
 
 ## Australia · 12 schools

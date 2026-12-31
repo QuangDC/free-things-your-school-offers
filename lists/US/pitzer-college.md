@@ -11,8 +11,8 @@
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.pitzer.edu/offices/campus-life/transportation)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.pitzer.edu/offices/campus-life/transportation)**: Rides on a campus shuttle or local public transport. Serves three drop-off points across Pitzer's immediate and auxiliary campus locations. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Period products](https://www.pitzer.edu/offices/campus-life/student-senate)**: Pads and tampons on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Period products](https://www.pitzer.edu/offices/campus-life/student-senate)**: Pads and tampons on campus. Available in academic buildings on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖

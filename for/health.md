@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-2092 offers · 1661 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+2091 offers · 1661 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 944 schools
 
@@ -943,7 +943,7 @@
 - **Worcester Polytechnic Institute**: [Counselling](https://www.wpi.edu/offices/student-development-counseling-center) 🤖
 - **Xavier University**: [Counselling](https://www.xavier.edu/campus-life/health-wellness) 🤖
 - **Xavier University of Louisiana**: [Counselling](https://www.xula.edu/center-of-health-wellness/counseling-service/counseling-services-faqs.html) 🤖
-- **Yavapai College**: [Campus gym](https://www.yc.edu/v6/schools/hewe/hper-pages/fitness-center.html) 🤖, [Counselling](https://www.yc.edu/v6/student-services/wellness/) 🤖
+- **Yavapai College**: [Counselling](https://www.yc.edu/v6/student-services/wellness/) 🤖
 - **York College of Pennsylvania**: [Counselling](https://www.ycp.edu/offices-departments/student-life/counseling-services/information-for-families) 🤖
 - **York County Community College**: [Online therapy (BetterMynd)](https://virtual.yccc.edu/studentsuccesscommons/counseling) 🤖
 - **York Technical College**: [Counselling](https://www.yorktech.edu/campus-life/counseling-support/) 🤖

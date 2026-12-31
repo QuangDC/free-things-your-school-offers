@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://site.tusculum.edu/student-success/academic-affairs/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://site.tusculum.edu/student-success/academic-affairs/tutoring/)**: Tutoring outside class to help with your courses. Schedule via the Tutoring Center Canvas course page, email tutoring@tusculum.edu, or visit Meen Center Room 008. *For: Traditional and online Tusculum University students.* Checked 2026-12-30 ✅ 🤖

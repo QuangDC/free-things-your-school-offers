@@ -11,4 +11,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.sunyulster.edu/student-support/index.php)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.sunyulster.edu/student-support/index.php)**: Tutoring outside class to help with your courses. Drop in at the Literacy Lab (VAN 208/210) or Patrik Math Center, or arrange peer tutoring via CAPS (VAN 247, 845-687-5039, LAC@sunyulster.edu). *For: Students.* Checked 2026-12-30 ✅ 🤖

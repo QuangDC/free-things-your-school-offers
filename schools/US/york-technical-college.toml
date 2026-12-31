@@ -7,6 +7,7 @@ name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
 who = "Students."
+how = "Schedule via Navigate, call (803) 327-8007, email CASS@yorktech.edu, visit J Bldg Rm 300, or use 24/7 SAP (mygroup.com, code ytcsap, 800-633-3353)."
 source = "https://www.yorktech.edu/campus-life/counseling-support/"
 checked = 2026-12-30
 found_by = "script"

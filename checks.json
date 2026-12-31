@@ -26012,10 +26012,6 @@
 "result": "missing",
 "day": "2026-12-31"
 },
-"US/pennsylvania-state-university.toml#Bus, shuttle or transit rides": {
-"result": "free",
-"day": "2026-12-30"
-},
 "US/pennsylvania-state-university.toml#Free clothing and professional attire closets": {
 "result": "free",
 "day": "2026-12-30"
@@ -26092,11 +26088,7 @@
 "result": "free",
 "day": "2026-12-31"
 },
-"US/piedmont-community-college.toml#Tutoring": {
-"result": "free",
-"day": "2026-12-30"
-},
-"US/piedmont-technical-college.toml#Camera and equipment loans": {
+"US/piedmont-technical-college.toml#Graphing calculator loans (TRiO SSS)": {
 "result": "listed",
 "day": "2026-12-30"
 },
@@ -26120,7 +26112,7 @@
 "result": "free",
 "day": "2026-12-31"
 },
-"US/pierce-college-at-puyallup.toml#Camera and equipment loans": {
+"US/pierce-college-at-puyallup.toml#Computer and calculator loans": {
 "result": "listed",
 "day": "2026-12-30"
 },
@@ -26147,10 +26139,6 @@
 "US/pima-community-college.toml#Adobe Express": {
 "result": "listed",
 "day": "2026-12-30"
-},
-"US/pima-community-college.toml#AutoCAD student licences": {
-"result": "free",
-"day": "2026-12-31"
 },
 "US/pima-community-college.toml#Google Workspace": {
 "result": "listed",
@@ -26292,11 +26280,11 @@
 "result": "free",
 "day": "2026-12-31"
 },
-"US/pratt-community-college.toml#Camera and equipment loans": {
+"US/pratt-community-college.toml#Laptops for students": {
 "result": "free",
 "day": "2026-12-30"
 },
-"US/pratt-community-college.toml#Laptops for students": {
+"US/pratt-community-college.toml#Media equipment and calculator loans": {
 "result": "free",
 "day": "2026-12-30"
 },
@@ -26312,7 +26300,7 @@
 "result": "free",
 "day": "2026-12-30"
 },
-"US/pratt-institute.toml#Adobe Creative Cloud through Pratt LaunchPad": {
+"US/pratt-institute.toml#Adobe Creative Cloud": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -30500,10 +30488,6 @@
 "result": "free",
 "day": "2026-12-31"
 },
-"US/tulane-university.toml#Food pantry": {
-"result": "listed",
-"day": "2026-12-30"
-},
 "US/tulsa-community-college.toml#Bus, shuttle or transit rides": {
 "result": "free",
 "day": "2026-12-30"
@@ -30519,10 +30503,6 @@
 "US/tulsa-community-college.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
-},
-"US/tulsa-community-college.toml#Tutoring": {
-"result": "free",
-"day": "2026-12-30"
 },
 "US/turtle-mountain-community-college.toml#Student Support Services": {
 "result": "free",
@@ -30546,10 +30526,6 @@
 },
 "US/tyler-junior-college.toml#Tutoring": {
 "result": "free",
-"day": "2026-12-30"
-},
-"US/uc-hastings-college-of-the-law.toml#Laptops for students": {
-"result": "listed",
 "day": "2026-12-30"
 },
 "US/uc-hastings-college-of-the-law.toml#Microsoft 365": {
@@ -34220,10 +34196,6 @@
 "result": "free",
 "day": "2026-12-30"
 },
-"US/winona-state-university.toml#Laptops for students": {
-"result": "listed",
-"day": "2026-12-30"
-},
 "US/winona-state-university.toml#LinkedIn Learning course library": {
 "result": "listed",
 "day": "2026-12-31"
@@ -34425,10 +34397,6 @@
 "result": "listed",
 "day": "2026-12-30"
 },
-"US/yavapai-college.toml#Campus gym": {
-"result": "free",
-"day": "2026-12-30"
-},
 "US/yavapai-college.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
@@ -34521,20 +34489,16 @@
 "result": "free",
 "day": "2026-12-30"
 },
-"US/yti-career-institute.toml#Camera and equipment loans": {
+"US/yti-career-institute.toml#Counselling": {
 "result": "free",
 "day": "2026-12-30"
 },
-"US/yti-career-institute.toml#Counselling": {
+"US/yuba-college.toml#Immigration legal services": {
 "result": "free",
 "day": "2026-12-30"
 },
 "US/yuba-college.toml#Laptops for students": {
 "result": "listed",
-"day": "2026-12-30"
-},
-"US/yuba-college.toml#Legal help": {
-"result": "free",
 "day": "2026-12-30"
 },
 "US/yuba-college.toml#TimelyCare": {
@@ -34629,10 +34593,6 @@
 "VN/eastern-international-university.toml#FabLab workspace and equipment": {
 "result": "free",
 "day": "2026-12-31"
-},
-"VN/foreign-trade-university-ho-chi-minh-city-campus.toml#Microsoft 365 A1 through school email": {
-"result": "free",
-"day": "2026-12-30"
 },
 "VN/hanoi-university-of-science-and-technology.toml#Full-text digital library": {
 "result": "missing",

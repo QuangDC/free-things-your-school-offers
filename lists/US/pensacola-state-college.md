@@ -13,8 +13,8 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.pensacolastate.edu/office-365/)**: Students can install the Microsoft Office apps on their own computers and get 1 TB of OneDrive storage. Install on up to 5 compatible devices. Available only while the student stays enrolled. *For: Enrolled students at Pensacola State College.* Checked 2026-12-31 ✅ 🤖
+- **[Microsoft 365](https://www.pensacolastate.edu/office-365/)**: Students can install the Microsoft Office apps on their own computers and get 1 TB of OneDrive storage. Install on up to 5 compatible devices. Available only while the student stays enrolled. Visit Office.com/GetOffice365 and follow the on-screen instructions. *For: Enrolled students at Pensacola State College.* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://pensacolastate.edu/current-students/student-services/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://pensacolastate.edu/current-students/student-services/)**: Tutoring outside class to help with your courses. Virtual Tutoring covers math, writing-emphasis, beginning physics, and beginning chemistry courses. Visit the Math or Writing Labs at Pensacola, Milton, Warrington, or South Santa Rosa campuses, or use Virtual Tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖

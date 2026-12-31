@@ -3,15 +3,6 @@ country = "US"
 website = "https://www.uclawsf.edu/"
 
 [[offers]]
-name = "Laptops for students"
-category = "hardware"
-summary = "Laptops provided by the school."
-who = "Students."
-source = "https://www.uclawsf.edu/academics/library/unaffiliated-borrowers-program/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office for Windows and Mac, installed through the school's Office365 account."

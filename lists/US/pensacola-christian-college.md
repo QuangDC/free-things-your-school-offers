@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.pcci.edu/current-students/computer-requirements.aspx)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.pcci.edu/current-students/computer-requirements.aspx)**: Microsoft Office apps such as Word, Excel and PowerPoint. Available during enrollment at PCC. *For: Students.* Checked 2026-12-30 ✅ 🤖

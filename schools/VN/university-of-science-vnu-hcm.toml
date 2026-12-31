@@ -9,7 +9,7 @@ category = "software"
 summary = "Licensed Office apps and 1 TB of OneDrive storage tied to the student email."
 who = "Students currently studying at the university."
 how = "Sign in at portal.office.com with the student email and register recovery details."
-limits = "Account is locked after graduation or withdrawal; the notice was last dated April 2023, so confirm the storage size."
+limits = "Up to 5 devices; non-commercial personal use only; account is locked after graduation or withdrawal."
 source = "https://hcmus.edu.vn/thong-bao-ve-viec-trien-khai-email-sinh-vien/"
 checked = 2026-12-30
 

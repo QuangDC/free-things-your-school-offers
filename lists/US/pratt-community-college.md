@@ -11,9 +11,9 @@
 
 Details for each one are under its field below.
 
-## Design, art, film and media · 1
+## Science, maths and data · 1
 
-- **[Camera and equipment loans](https://prattcc.edu/library-resources-and-links/)**: Borrow equipment such as cameras, projectors or calculators. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅ 🤖
+- **[Media equipment and calculator loans](https://prattcc.edu/library-resources-and-links/)**: Borrow media equipment and graphing calculators from the library. Check out from the Linda Hunt Memorial Library in Benson Education Center. *For: Students.* Also for: Laptops and equipment to borrow. Checked 2026-12-30 ✅ 🤖
 
 ## Papers, notes and storage · 1
 
@@ -21,11 +21,11 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://prattcc.edu/library-resources-and-links/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Laptops for students](https://prattcc.edu/library-resources-and-links/)**: Laptops provided by the school. Check out from the Linda Hunt Memorial Library in Benson Education Center. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://prattcc.edu/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://prattcc.edu/tutoring/)**: Tutoring outside class to help with your courses. On-campus tutors will not do homework or proofread papers. Drop in at the tutoring center inside Linda Hunt Memorial Library, or log in to Canvas for 24/7 Tutor.com. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

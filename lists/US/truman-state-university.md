@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://library.truman.edu/)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[New York Times](https://library.truman.edu/)**: Digital access to the New York Times. Subscribe via the library's New York Times link using your Truman email. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

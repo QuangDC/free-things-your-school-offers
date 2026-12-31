@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-263 offers · 184 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+262 offers · 183 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -17,7 +17,7 @@
 - [Shapr3D education licence](https://www.shapr3d.com/education): 3D modelling on iPad, Mac and Windows.
 - [PTC Creo for students](https://www.ptc.com/en/education/free-software): CAD software for designing parts and machines.
 
-## United States · 94 schools
+## United States · 93 schools
 
 - **Arizona State University**: [Library Makerspace](https://heysunny.asu.edu/blog/free-tuition)
 - **Boston College**: [ArcGIS](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖, [MATLAB](https://www.bc.edu/content/bc-web/offices/its/services/research-services/software.html) 🤖
@@ -63,7 +63,6 @@
 - **Oklahoma State University**: [ArcGIS Pro mapping software and training](https://info.library.okstate.edu/dsc/software)
 - **Pasadena City College**: [AutoCAD](https://pasadena.edu/business-administrative-services/its/appstream.php) 🤖
 - **Pierce College at Puyallup**: [Makerspace and 3D printing](https://www.pierce.ctc.edu/student-life-support/learning-resources/makerspace/index.html) 🤖
-- **Pima Community College**: [AutoCAD student licences](https://pima.edu/student-resources/support-services/computing-resources/software-purchase.html) 🤖
 - **Prescott College**: [Autodesk AutoCAD](https://tech.prescott.edu/) 🤖
 - **Reed College**: [ArcGIS copy for one year](https://www.reed.edu/it/help/software/gis.html) 🤖
 - **Rochester Institute of Technology**: [SHED Makerspace Creativity Grant](https://www.rit.edu/shed/makerspaces), [Autodesk software](https://www.rit.edu/its/software-personal-computers) 🤖, [MATLAB](https://www.rit.edu/its/software-personal-computers) 🤖

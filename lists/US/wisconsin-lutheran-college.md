@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.wlc.edu/about-wlc/offices-resources/information-technology/index.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.wlc.edu/about-wlc/offices-resources/information-technology/index.html)**: Microsoft Office apps such as Word, Excel and PowerPoint. Up to 5 free downloads for personal devices while enrolled at WLC. Access via your WLC Office 365 email account or SSO at https://myapps.microsoft.com/. *For: Enrolled WLC students.* Checked 2026-12-30 ✅ 🤖
 
 ## AI tools · 1
 
@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.wlc.edu/life-at-wlc/health-services/index.html)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.wlc.edu/life-at-wlc/health-services/index.html)**: Talk with a counsellor through the school. Initial short-term set of sessions free (longer-term care is paid); fall and spring semesters when classes are in session. Book a required appointment by emailing counselingservices@wlc.edu or calling 414-443-8630 (529 N. 89th St.). *For: WLC undergraduate students.* Checked 2026-12-30 ✅ 🤖

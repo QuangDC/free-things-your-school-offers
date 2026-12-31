@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Printing · 1
 
-- **[Free printing](https://lib.presby.edu/print-copy-scan)**: A number of free printed pages or free printing on campus. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://lib.presby.edu/print-copy-scan)**: A number of free printed pages or free printing on campus. Black-and-white only; cannot print directly from a personal laptop (must use a Library desktop computer). Log in to a desktop computer in Thomason Library (main level, Room 39, or 24-Hour Study Lounge) with your Brightspace login. *For: Students and faculty (copying and scanning also free for staff).* Checked 2026-12-30 ✅ 🤖

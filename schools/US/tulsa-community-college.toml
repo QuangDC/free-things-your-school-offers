@@ -15,17 +15,9 @@ found_by = "script"
 name = "Bus, shuttle or transit rides"
 category = "transport"
 summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+who = "Eligible TCC students."
+limits = "Valid on MetroLink Tulsa buses."
 source = "https://www.tulsacc.edu/experience/student-life"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
-name = "Tutoring"
-category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
-source = "https://www.tulsacc.edu/support/resources/food-transportation/pantry"
 checked = 2026-12-30
 found_by = "script"
 
@@ -33,7 +25,9 @@ found_by = "script"
 name = "Laptops for students"
 category = "hardware"
 summary = "Laptops provided by the school."
-who = "Students."
+who = "Students enrolled in 3+ credits with 2.0+ GPA, or TRiO SSS participants."
+how = "Visit Metro Campus Library in person with photo ID (call 918-595-7172 to check availability first)."
+limits = "Metro Campus only, first-come first-served, 1-semester loan (renewable if enrolled); up to $635 replacement fee if lost/unreturned."
 source = "https://guides.library.tulsacc.edu/hllp"
 checked = 2026-12-30
 found_by = "script"

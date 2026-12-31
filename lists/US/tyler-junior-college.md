@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://tjc.edu/campus-life/student-support-services/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://tjc.edu/campus-life/student-support-services/tutoring/)**: Tutoring outside class to help with your courses. Brainfuse limited to 3 hours/week (evenings/weekends); 3 unexcused misses require meeting the director before more tutoring. Schedule via Navigate app, call 903-510-2577, visit Vaughn Library 1st floor, or use Brainfuse in Canvas / Apache Access. *For: Currently enrolled TJC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://tjc.edu/current-students/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://tjc.edu/current-students/)**: Talk with a counsellor through the school. Brief, solution-focused counseling for personal difficulties affecting academic success. *For: Students.* Checked 2026-12-30 ✅ 🤖

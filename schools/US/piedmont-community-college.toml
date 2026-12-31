@@ -12,19 +12,11 @@ checked = 2026-12-30
 found_by = "script"
 
 [[offers]]
-name = "Tutoring"
-category = "learning"
-summary = "Tutoring outside class to help with your courses."
-who = "Students."
-source = "https://piedmontcc.edu/student-life/pacer-cafe/"
-checked = 2026-12-30
-found_by = "script"
-
-[[offers]]
 name = "Counselling"
 category = "health"
 summary = "Talk with a counsellor through the school."
-who = "Students."
+who = "Students and their families."
+how = "Visit www.mygroup.com (username: piedmontsap) or call 800-633-3353 (24/7)."
 source = "https://piedmontcc.edu/student-life/academic-resources/"
 checked = 2026-12-30
 found_by = "script"
@@ -45,6 +37,8 @@ name = "Microsoft 365"
 category = "software"
 summary = "Microsoft Office desktop software and Office 365 apps offered through the college's Microsoft partnership."
 who = "Current Piedmont Community College students, faculty and staff"
+how = "Log in at https://login.microsoft.com with your full PCC email address and network password, or follow the Microsoft download link on the page."
+limits = "Up to 5 free copies of Microsoft Office and 1 TB OneDrive storage; subscription ends upon graduation."
 source = "https://piedmontcc.edu/it/it-discounts/free-office-365/"
 checked = 2026-12-31
 found_by = "script"

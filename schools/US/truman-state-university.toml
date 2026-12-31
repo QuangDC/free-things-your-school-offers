@@ -7,6 +7,7 @@ name = "New York Times"
 category = "news"
 summary = "Digital access to the New York Times."
 who = "Students and staff."
+how = "Subscribe via the library's New York Times link using your Truman email."
 source = "https://library.truman.edu/"
 checked = 2026-12-30
 found_by = "script"

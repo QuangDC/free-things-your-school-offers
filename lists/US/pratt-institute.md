@@ -7,13 +7,13 @@
 
 ## Software and subscriptions · 2
 
-[Adobe Creative Cloud through Pratt LaunchPad](https://www.pratt.edu/services/pratt-technology-desk/), [Microsoft 365](https://www.pratt.edu/administrative-departments/technology/technology-resources/laptop-software-guidelines/architecture-b-arch/)
+[Adobe Creative Cloud](https://www.pratt.edu/services/pratt-technology-desk/), [Microsoft 365](https://www.pratt.edu/administrative-departments/technology/technology-resources/laptop-software-guidelines/architecture-b-arch/)
 
 Details for each one are under its field below.
 
 ## Design, art, film and media · 1
 
-- **[Adobe Creative Cloud through Pratt LaunchPad](https://www.pratt.edu/services/pratt-technology-desk/)**: Adobe Creative Cloud apps for design, photo, video and layout work, reached through Pratt's LaunchPad cloud lab. Free only while the student is full-time. Visit the Pratt Technology Desk walk-in facility to learn how to get set up. *For: Full-time Pratt Institute students.* Checked 2026-12-31 ✅ 🤖
+- **[Adobe Creative Cloud](https://www.pratt.edu/services/pratt-technology-desk/)**: Free access to Adobe Creative Cloud while a full-time Pratt Institute student. Free only while the student is full-time. Visit the Pratt Technology Desk walk-in facility to learn how to get set up. *For: Full-time Pratt Institute students.* Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

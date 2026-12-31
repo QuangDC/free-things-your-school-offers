@@ -3,9 +3,9 @@
 
 **Good for:** Groceries and meals when money is short.
 
-454 offers · 434 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+453 offers · 433 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 327 schools
+## United States · 326 schools
 
 - **Abraham Baldwin Agricultural College**: [Food pantry](https://www.abac.edu/campus_life/pantry.html) 🤖
 - **Adelphi University**: [Food pantry](https://www.adelphi.edu/student-life/health-wellness-safety/) 🤖
@@ -291,7 +291,6 @@
 - **Tougaloo College**: [Food pantry](https://www.tougaloo.edu/student-support-pantry) 🤖
 - **Tri-County Technical College**: [Food pantry](http://www.tctc.edu/life-at-tctc/student-services-and-support/student-support/student-support-food-pantry/) 🤖
 - **Trinity Evangelical Divinity School**: [Open Hands pantry](https://www.tiu.edu/divinity/student-life/families/) 🤖
-- **Tulane University**: [Food pantry](https://cmvss.tulane.edu/personal-pantry) 🤖
 - **Tulsa Community College**: [Food pantry](https://www.tulsacc.edu/support/resources/food-transportation) 🤖
 - **Tuskegee University**: [Food pantry](https://www.tuskegee.edu/student-affairs/dean-of-students.html) 🤖
 - **University of California San Diego**: [Food pantry](https://basicneeds.ucsd.edu/food-security/pantry/index.html) 🤖

@@ -21,4 +21,4 @@ Details for each one are under its field below.
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.yorktech.edu/campus-life/counseling-support/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.yorktech.edu/campus-life/counseling-support/)**: Talk with a counsellor through the school. Schedule via Navigate, call (803) 327-8007, email CASS@yorktech.edu, visit J Bldg Rm 300, or use 24/7 SAP (mygroup.com, code ytcsap, 800-633-3353). *For: Students.* Checked 2026-12-30 ✅ 🤖

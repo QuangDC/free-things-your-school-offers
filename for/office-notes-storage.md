@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1346 offers · 1146 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1345 offers · 1145 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1332,10 +1332,9 @@
 
 - **Samarkand State Architecture and Construction University**: [Microsoft 365](https://sdtu.uz/en/university-software) 🤖
 
-## Vietnam · 8 schools
+## Vietnam · 7 schools
 
 - **Can Tho University**: [Microsoft 365 online account](https://tansinhvien.ctu.edu.vn/noi-q/su-dung-dich-vu-ung-dung-tren-mang-truong), [Student mailbox with 30 GB](https://tansinhvien.ctu.edu.vn/noi-q/su-dung-dich-vu-ung-dung-tren-mang-truong)
-- **Foreign Trade University, Ho Chi Minh City Campus**: [Microsoft 365 A1 through school email](https://hcmc.ftu.edu.vn/y-kien-phan-hoi/)
 - **National Economics University**: [Microsoft 365 desktop apps](https://fit.neu.edu.vn/en/post/install-microsoft-365-and-sign-in-to-lms-student-portal-neu)
 - **Phenikaa University**: [Microsoft 365 A3 with OneDrive](https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/6.-trung-tam-cong-nghe-thong-tin/6.1.-thong-tin-chung)
 - **Posts and Telecommunications Institute of Technology**: [Student email with Office 365](https://tsv.ptit.edu.vn/)

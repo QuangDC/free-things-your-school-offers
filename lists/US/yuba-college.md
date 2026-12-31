@@ -13,16 +13,16 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://yc.yccd.edu/academics/library/services/)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://yc.yccd.edu/academics/library/services/)**: Laptops provided by the school. Loaned for one semester (Chromebooks and hotspots). Complete the YC Library Chromebook and Laptop Computer Loan Agreement to check out from the library. *For: Current Yuba College students.* Checked 2026-12-30 ❔ 🤖
 
 ## Help with classes · 1
 
-- **[Tutoring](https://yc.yccd.edu/student/tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://yc.yccd.edu/student/tutoring/)**: Tutoring outside class to help with your courses. Drop in or sign up online at Marysville Rm 1142, Sutter Rm 129, or via Zoom (Mon-Thu 8 a.m.-7 p.m., Fri 8 a.m.-4 p.m.). *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[TimelyCare](https://yc.yccd.edu/student/dustys-food-pantry/timelycare/)**: Online counselling and health support. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[TimelyCare](https://yc.yccd.edu/student/dustys-food-pantry/timelycare/)**: Online counselling and health support. 24/7 TalkNow; Scheduled Counseling limited to 12 visits per year. Register via the TimelyCare App through the Apps Dashboard in the Yuba College Student Portal. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Legal help](https://yc.yccd.edu/student/undocumented-students/)**: Basic legal advice or help. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Immigration legal services](https://yc.yccd.edu/student/undocumented-students/)**: Free immigration legal consultations, DACA renewals, citizenship applications, and related help via Immigrant Legal Defense. Immigration legal services only; priority given to students, faculty, and staff. Connect via FindYourAlly.com or email ycundocu@yccd.edu for assistance. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖

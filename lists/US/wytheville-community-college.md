@@ -17,4 +17,4 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.wcc.vccs.edu/tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.wcc.vccs.edu/tutoring)**: Tutoring outside class to help with your courses. Allow 2 business days for scheduling; Crossroads tutoring is limited; bring own laptop to Math Lab. Schedule via Navigate in MyWCC (or email tutoring@wcc.vccs.edu), drop into Smyth Hall 1-Stop Math Lab, or use Brainfuse in MyWCC. *For: Current WCC students (excludes high school students).* Checked 2026-12-30 ✅ 🤖

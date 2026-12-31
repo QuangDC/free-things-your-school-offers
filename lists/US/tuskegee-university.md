@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Food · 1
 
-- **[Food pantry](https://www.tuskegee.edu/student-affairs/dean-of-students.html)**: Groceries from the school's food pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Food pantry](https://www.tuskegee.edu/student-affairs/dean-of-students.html)**: Groceries from the school's food pantry. Once per week; open Tue–Thu 4–8 p.m. (Fall/Spring), appointment only during holidays/breaks (ODS@tuskegee.edu). Visit Room 3-1 in Tompkins Hall (Ballroom Level) with your Tuskegee University student ID card. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

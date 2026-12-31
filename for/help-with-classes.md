@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1263 offers · 1113 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1261 offers · 1111 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [AlgoExpert questions](https://education.github.com/pack): Practice questions for programming job interviews.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 851 schools
+## United States · 849 schools
 
 - **Academy of Art University**: [Amber Book ARE test prep](https://architecture.academyart.edu/portfolio-item/ipal-shorter-path-to-licensure/) 🤖
 - **Adelphi University**: [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
@@ -557,7 +557,6 @@
 - **Pennsylvania State University**: [LinkedIn Learning access](https://www.it.psu.edu/services/linkedin-learning/) 🤖
 - **Pensacola State College**: [Tutoring](https://pensacolastate.edu/current-students/student-services/) 🤖
 - **Phillips Community College of the University of Arkansas**: [Tutoring](https://www.pccua.edu/study-labs-tutoring/) 🤖
-- **Piedmont Community College**: [Tutoring](https://piedmontcc.edu/student-life/pacer-cafe/) 🤖
 - **Piedmont Technical College**: [Tutoring](https://www.ptc.edu/college-resources/academic-resources/tutoring) 🤖
 - **Pierce College at Puyallup**: [Tutoring](https://www.pierce.ctc.edu/student-life-support/learning-resources/tutoring/online.html) 🤖
 - **Pomona College**: [Quantitative Skills Center study sessions and tutoring](https://www.pomona.edu/administration/quantitative-skills-center) 🤖
@@ -744,7 +743,6 @@
 - **Trinity College**: [Tutoring](https://www.trincoll.edu/dean-of-students/) 🤖
 - **Trinity Evangelical Divinity School**: [Writing coaching](https://www.tiu.edu/divinity/student-services/) 🤖, [Tutoring](https://www.tiu.edu/divinity/student-services/) 🤖
 - **Truett-McConnell University**: [Academic coaching](https://tmu.edu/student-life/student-services/student-success/) 🤖
-- **Tulsa Community College**: [Tutoring](https://www.tulsacc.edu/support/resources/food-transportation/pantry) 🤖
 - **Turtle Mountain Community College**: [Student Support Services](https://www.tm.edu/student-support-services/) 🤖
 - **Tusculum College**: [Tutoring](https://site.tusculum.edu/student-success/academic-affairs/tutoring/) 🤖
 - **Tyler Junior College**: [Tutoring](https://tjc.edu/campus-life/student-support-services/tutoring/) 🤖

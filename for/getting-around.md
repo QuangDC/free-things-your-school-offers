@@ -3,9 +3,9 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-452 offers · 435 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+451 offers · 434 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 301 schools
+## United States · 300 schools
 
 - **Adirondack Community College**: [Bus, shuttle or transit rides](https://www.sunyacc.edu/campus-life/commuting-and-parking) 🤖
 - **Alamo Colleges District**: [VIA U-PASS](https://www.alamo.edu/VIA)
@@ -177,7 +177,6 @@
 - **Owensboro Community and Technical College**: [Bus, shuttle or transit rides](https://owensboro.kctcs.edu/about/student-life/parking-transportation.aspx) 🤖
 - **Pasadena City College**: [Bus, shuttle or transit rides](https://pasadena.edu/noncredit/student-services/shuttle.php) 🤖
 - **Pennsylvania College of Technology**: [Bus, shuttle or transit rides](https://www.pct.edu/student-life/explore) 🤖
-- **Pennsylvania State University**: [Bus, shuttle or transit rides](https://studentaffairs.psu.edu/community-belonging/sexual-gender-diverse/clothing-transit) 🤖
 - **Pittsburg State University**: [Bus, shuttle or transit rides](https://www.pittstate.edu/studentlife/bus.html) 🤖
 - **Pitzer College**: [Bus, shuttle or transit rides](https://www.pitzer.edu/offices/campus-life/transportation) 🤖
 - **Pomona College**: [Bus, shuttle or transit rides](https://www.pomona.edu/administration/sustainability/sustainable-campus/transportation) 🤖

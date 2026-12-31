@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.pomona.edu/administration/sustainability/sustainable-campus/transportation)**: Rides on a campus shuttle or local public transport. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.pomona.edu/administration/sustainability/sustainable-campus/transportation)**: Rides on a campus shuttle or local public transport. Valid on Foothill Transit Local and Silver Streak buses. Get the Class Pass via the Foothill Transit website. *For: Currently enrolled Claremont Colleges students, faculty, and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Everything else · 1
 

@@ -25,7 +25,7 @@ Details for each one are under its field below.
 
 ## Printing · 1
 
-- **[Free printing](https://www.pdx.edu/trio-student-support-services/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Free printing](https://www.pdx.edu/trio-student-support-services/)**: A number of free printed pages or free printing on campus. Must demonstrate academic need and pursue a first bachelor's degree; limited spaces each academic year. Apply to TRIO SSS online; free printing is in the TRIO SSS computer lab (425 Smith Memorial Student Union). *For: Undergraduate students in TRIO SSS (low-income, first-gen, or with documented disability).* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 2
 

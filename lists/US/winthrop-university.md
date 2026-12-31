@@ -21,12 +21,12 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://www.winthrop.edu/technology/student-laptops.aspx)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://www.winthrop.edu/technology/student-laptops.aspx)**: Microsoft Office apps such as Word, Excel and PowerPoint. Use the Microsoft Office download link on the Student Laptops page. *For: Current Winthrop University students.* Checked 2026-12-30 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://libguides.library.winthrop.edu/dacus/services/technology)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 🤖
+- **[Laptops for students](https://libguides.library.winthrop.edu/dacus/services/technology)**: Laptops provided by the school. Very limited emergency supply (semester-long program retired); 1-month checkout, 1 per semester, no renewals; $2,200 fee if unreturned. Email servicedesk@winthrop.edu from your Winthrop email; pick up at Dacus Library User Services Desk when notified. *For: Currently enrolled Winthrop students registered for the current term.* Checked 2026-12-30 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.winthrop.edu/csw/cs-about-counseling-services.aspx)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.winthrop.edu/csw/cs-about-counseling-services.aspx)**: Talk with a counsellor through the school. Short-term counseling limited to 10 sessions per academic year (May–May); no substance abuse treatment or ESA letters. Log in to the Patient Portal or contact the Center for Student Wellness (Joynes Hall 3rd Floor, 803-323-2206). *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -7,4 +7,4 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.pccua.edu/study-labs-tutoring/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.pccua.edu/study-labs-tutoring/)**: Tutoring outside class to help with your courses. SSS peer/professional tutoring is limited to SSS-qualified students; online Net Tutor is available 24/7. Log in to Blackboard, select Learning Center then Net Tutor for 24/7 online tutoring, or visit campus study labs (DeWitt A110, Helena C202, Stuttgart B105). *For: Students.* Checked 2026-12-30 ✅ 🤖

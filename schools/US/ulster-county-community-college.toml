@@ -7,6 +7,7 @@ name = "Tutoring"
 category = "learning"
 summary = "Tutoring outside class to help with your courses."
 who = "Students."
+how = "Drop in at the Literacy Lab (VAN 208/210) or Patrik Math Center, or arrange peer tutoring via CAPS (VAN 247, 845-687-5039, LAC@sunyulster.edu)."
 source = "https://www.sunyulster.edu/student-support/index.php"
 checked = 2026-12-30
 found_by = "script"

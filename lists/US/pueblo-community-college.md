@@ -21,11 +21,11 @@ Details for each one are under its field below.
 
 ## Help with classes · 1
 
-- **[Tutoring](https://pueblocc.edu/Tutoring)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://pueblocc.edu/Tutoring)**: Tutoring outside class to help with your courses. Drop-in Pro labs cover English, math, IT, and science (first-come, first-served); other classes via small-group tutor request form. Drop in at Academic Building Room 042 (Pueblo), use links in MyCourses under 'Free Tutoring', or contact 719-549-3393 / 970-564-6209. *For: Currently enrolled Pueblo Community College students.* Checked 2026-12-30 ✅ 🤖
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://pueblocc.edu/pueblo-campus/pueblo-transit-pcc-partner-offer-students-free-bus-access-october-16-2025)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://pueblocc.edu/pueblo-campus/pueblo-transit-pcc-partner-offer-students-free-bus-access-october-16-2025)**: Rides on a campus shuttle or local public transport. Pueblo Transit city bus system (three-year partnership launched Oct 2025); Fremont and Southwest campuses not yet covered. Show your valid PCC student ID when boarding Pueblo Transit city buses. *For: Currently enrolled PCC students.* Checked 2026-12-30 ✅ 🤖
 
 ## Food · 1
 

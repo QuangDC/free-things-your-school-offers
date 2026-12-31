@@ -17,8 +17,8 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.pct.edu/student-life/explore)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Bus, shuttle or transit rides](https://www.pct.edu/student-life/explore)**: Rides on a campus shuttle or local public transport. River Valley Transit fixed routes only. Board a River Valley Transit bus on campus and show your Penn College ID. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Legal, tax and money help · 1
 
-- **[Tax return help](https://www.pct.edu/academics/bas/volunteer-income-tax-assistance-vita)**: Help with preparing a tax return. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tax return help](https://www.pct.edu/academics/bas/volunteer-income-tax-assistance-vita)**: Help with preparing a tax return. Generally household income $67,000 or less; no Schedule K-1 or rental/royalty activity; seasonal (Feb 9–Apr 6). Book an appointment online to meet at the ATHS building; no walk-ins. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -7,6 +7,7 @@ name = "Adobe Express"
 category = "software"
 summary = "Adobe's online tool for quick designs and video."
 who = "Students."
+how = "Sign in at adobe.com with your PCC email (@pima.edu or @mail.pima.edu), choose Company or School Account, and complete Pima SSO."
 source = "https://pima.edu/student-resources/pima-creates/faq"
 checked = 2026-12-30
 found_by = "script"
@@ -18,15 +19,6 @@ summary = "A complimentary Office 365 Education account for academic work, signe
 who = "Pima Community College students"
 how = "Sign in at Office.com with your Pima login."
 limits = "Academic use only."
-source = "https://pima.edu/student-resources/support-services/computing-resources/software-purchase.html"
-checked = 2026-12-31
-found_by = "script"
-
-[[offers]]
-name = "AutoCAD student licences"
-category = "software"
-summary = "Autodesk offers free AutoCAD-licensed products to students through Pima."
-who = "Pima Community College students"
 source = "https://pima.edu/student-resources/support-services/computing-resources/software-purchase.html"
 checked = 2026-12-31
 found_by = "script"

@@ -7,8 +7,8 @@
 
 ## Help with classes · 1
 
-- **[Tutoring](https://www.yhc.edu/academics/academic-support/)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Tutoring](https://www.yhc.edu/academics/academic-support/)**: Tutoring outside class to help with your courses. Visit the PREP Center (check the Tutor Schedule PDF on the page or call 706-379-5292). *For: Students.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.yhc.edu/student-life/health-and-wellness/student-counseling-center/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.yhc.edu/student-life/health-and-wellness/student-counseling-center/)**: Talk with a counsellor through the school. On-campus counseling up to 12 sessions per school year (Mon-Fri 9 a.m.-5 p.m.); intake and consent forms required. Call (706) 379-5057, visit Rollins Campus Center 2nd floor / PREP Center, or register for 24/7 virtual counseling on Uwill with your YHC email. *For: Students.* Checked 2026-12-30 ✅ 🤖

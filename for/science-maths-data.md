@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-494 offers · 269 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+497 offers · 272 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [PopSQL Premium](https://education.github.com/pack): Write and share database queries.
 - [Appfigures](https://education.github.com/pack): Statistics about apps in the app stores.
 
-## United States · 158 schools
+## United States · 161 schools
 
 - **American River College**: [Calculator and Chromebook loans](https://arc.losrios.edu/student-resources/library/about-the-library/computers-printing-scanning-and-wifi) 🤖
 - **Anne Arundel Community College**: [SASP textbook and calculator loans](https://www.aacc.edu/resources/student-success/) 🤖
@@ -104,6 +104,9 @@
 - **Pacific Lutheran University**: [SPSS Statistics](https://kb.plu.edu/software-licenses) 🤖, [Qualtrics](https://kb.plu.edu/software-licenses) 🤖
 - **Park University**: [SPSS Statistics](https://www.park.edu/current-students/information-technology-services/virtual-desktops-apps/) 🤖
 - **Pasadena City College**: [Term-long laptop and calculator loans](https://www.pasadena.edu/current-students/guide-to-winter.php) 🤖
+- **Piedmont Technical College**: [Graphing calculator loans (TRiO SSS)](https://www.ptc.edu/college-resources/student-support-services) 🤖
+- **Pierce College at Puyallup**: [Computer and calculator loans](https://www.pierce.ctc.edu/library/index.html) 🤖
+- **Pratt Community College**: [Media equipment and calculator loans](https://prattcc.edu/library-resources-and-links/) 🤖
 - **Pueblo Community College**: [Calculator and technology loans](https://pueblocc.edu/Library/Information) 🤖
 - **Queens College, CUNY**: [Calculator and charger loans](https://www.qc.cuny.edu/library/borrowing/) 🤖
 - **Ranger College**: [Calculator and Chromebook loans](https://library.rangercollege.edu/homepage/aboutus) 🤖

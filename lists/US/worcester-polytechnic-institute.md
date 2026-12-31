@@ -7,7 +7,7 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.wpi.edu/library/use-library-spaces)**: Laptops provided by the school. *For: Students.* Checked 2026-12-30 ❔ 🤖
+- **[Laptops for students](https://www.wpi.edu/library/use-library-spaces)**: Laptops provided by the school. Contact the IT Service Desk to check out a loaner laptop. *For: Students.* Checked 2026-12-30 ❔ 🤖
 
 ## Getting around · 1
 
@@ -15,4 +15,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.wpi.edu/offices/student-development-counseling-center)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://www.wpi.edu/offices/student-development-counseling-center)**: Talk with a counsellor through the school. Call 508-831-5540, schedule online, or visit 16 Einhorn Road (24/7 crisis support via the same number). *For: Students.* Checked 2026-12-30 ✅ 🤖

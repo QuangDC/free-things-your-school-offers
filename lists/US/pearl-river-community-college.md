@@ -13,4 +13,4 @@ Details for each one are under its field below.
 
 ## Papers, notes and storage · 1
 
-- **[Microsoft 365](https://prcc.edu/about/office-of-information-technology/)**: Microsoft Office apps such as Word, Excel and PowerPoint. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Microsoft 365](https://prcc.edu/about/office-of-information-technology/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Downloadable on up to 5 devices (PC, Mac, Android, or iOS). Register for and install using your PRCC email account. *For: Active students.* Checked 2026-12-30 ✅ 🤖

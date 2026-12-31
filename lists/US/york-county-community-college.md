@@ -13,7 +13,7 @@ Details for each one are under its field below.
 
 ## Writing, languages, journalism and humanities · 1
 
-- **[New York Times](https://virtual.yccc.edu/library)**: Digital access to the New York Times. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
+- **[New York Times](https://virtual.yccc.edu/library)**: Digital access to the New York Times. Basic access to news content on The New York Times website. Click the New York Times button on the YCCC Library page and follow the PDF guide to create your account. *For: Students and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

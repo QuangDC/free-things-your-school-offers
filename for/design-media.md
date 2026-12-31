@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-326 offers · 272 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+322 offers · 268 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -19,7 +19,7 @@
 - [Lumion Student](https://lumion.com/product/students): Turn 3D building models into images and video. Same tools as Lumion Pro.
 - [Axure RP for students](https://www.axure.com/edu): Make clickable prototypes of apps and websites.
 
-## United States · 197 schools
+## United States · 193 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **Albert Einstein College of Medicine**: [Adobe Creative Cloud](https://it.einsteinmed.edu/about/) 🤖
@@ -129,12 +129,9 @@
 - **Palomar College**: [Adobe web apps for active students](https://www.palomar.edu/is/studenttechnologyhelp/) 🤖
 - **Peace College**: [Camera and equipment loans](https://peace.edu/academics/center-for-student-success/) 🤖
 - **Pennsylvania State University**: [Adobe Creative Cloud](https://www.it.psu.edu/students/) 🤖
-- **Piedmont Technical College**: [Camera and equipment loans](https://www.ptc.edu/college-resources/student-support-services) 🤖
-- **Pierce College at Puyallup**: [Camera and equipment loans](https://www.pierce.ctc.edu/library/index.html) 🤖
 - **Pima Community College**: [Adobe Express](https://pima.edu/student-resources/pima-creates/faq) 🤖
 - **Portland State University**: [Library laptops, cameras and drawing tablets](https://library.pdx.edu/study-spaces-computers/equipment/)
-- **Pratt Community College**: [Camera and equipment loans](https://prattcc.edu/library-resources-and-links/) 🤖
-- **Pratt Institute**: [Adobe Creative Cloud through Pratt LaunchPad](https://www.pratt.edu/services/pratt-technology-desk/) 🤖
+- **Pratt Institute**: [Adobe Creative Cloud](https://www.pratt.edu/services/pratt-technology-desk/) 🤖
 - **Quinnipiac University**: [Adobe Express](https://qilt.qu.edu/knowledge-resources-learnings-posts/adobe-express-how-do-i-access-adobe-express) 🤖
 - **Quinsigamond Community College**: [Worcester Art Museum admission](https://www.qcc.edu/news/2026/02/04/free-admission-worcester-art-museum-dont-miss-out)
 - **Reed College**: [Camera and equipment loans](https://library.reed.edu/hours.html) 🤖
@@ -217,7 +214,6 @@
 - **Winthrop University**: [Adobe Creative Suite](https://www.winthrop.edu/technology/student-laptops.aspx) 🤖
 - **Wright State University**: [Camera and equipment loans](https://libraries.wright.edu/) 🤖
 - **Yavapai College**: [Camera and equipment loans](https://www.yc.edu/v6/library/equipment.html) 🤖
-- **YTI Career Institute**: [Camera and equipment loans](https://yti.edu/student-life/transportation/) 🤖
 
 ## Australia · 15 schools
 

@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://community.pepperdine.edu/counselingcenter/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Counselling](https://community.pepperdine.edu/counselingcenter/)**: Talk with a counsellor through the school. Call 310-506-4210 or email the Counseling Center to schedule an appointment, or use TimelyCare. *For: Enrolled undergraduate and graduate students.* Checked 2026-12-30 ✅ 🤖
