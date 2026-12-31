@@ -23,16 +23,6 @@ checked = 2026-12-31
 found_by = "script"
 
 [[offers]]
-name = "Nutrition counselling"
-category = "health"
-summary = "Individual nutrition counseling sessions offered through the Counseling and Wellness Center."
-who = "Members of the Mount Mary University community"
-how = "Schedule a nutrition counseling appointment through the Counseling and Wellness Center."
-source = "https://mtmary.edu/student-experience/campus-resources/counseling-and-wellness-center"
-checked = 2026-12-31
-found_by = "script"
-
-[[offers]]
 name = "Career closet"
 category = "career"
 summary = "Gently used professional clothing, shoes, and accessories to take for interviews, internships, or new jobs."

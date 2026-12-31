@@ -17,7 +17,7 @@ Details for each one are under its field below.
 
 ## Laptops and equipment to borrow · 1
 
-- **[Outdoor equipment rental](https://swau.edu/campus-life/housing-dining/)**: Borrow canoes, paddleboards, and disc golf equipment at no charge. Available through campus housing/residence life. *For: Southwestern Adventist University students.* Checked 2026-12-31 ✅ 🤖
+- **[Outdoor equipment rental](https://swau.edu/campus-life/housing-dining/)**: Borrow canoes, paddleboards, and disc golf equipment at no charge. Listed only for the two men's residence halls. Available as a residence hall amenity in Miller Hall and Hadley Hall. *For: Residents of Miller Hall and Hadley Hall (men's residence halls).* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

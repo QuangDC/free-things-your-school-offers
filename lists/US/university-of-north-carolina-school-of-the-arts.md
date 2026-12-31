@@ -18,4 +18,4 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 2
 
 - **[Counselling](https://www.uncsa.edu/current-students/health-wellness/counseling-center/)**: Confidential individual and group counselling with licensed counselors at the Counseling Center. Full-time students; no session limit. Contact the UNCSA Counseling Center. *For: Full-time UNCSA students.* Checked 2026-12-31 ✅ 🤖
-- **[Uwill teletherapy](https://www.uncsa.edu/current-students/health-wellness/counseling-center/uwill.aspx)**: 24/7/365 online teletherapy with licensed clinical therapists and mental health crisis line. Access through UNCSA's Uwill partnership page. *For: Any UNCSA student.* Checked 2026-12-31 ✅ 🤖
+- **[Uwill teletherapy](https://www.uncsa.edu/current-students/health-wellness/counseling-center/uwill.aspx)**: 24/7/365 online teletherapy with licensed clinical therapists and mental health crisis line. 12 Uwill sessions per year. Access through UNCSA's Uwill partnership page. *For: Any UNCSA student.* Checked 2026-12-31 ✅ 🤖

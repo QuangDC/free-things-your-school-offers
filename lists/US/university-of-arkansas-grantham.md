@@ -7,7 +7,7 @@
 
 ## Laptops and equipment to borrow · 1
 
-- **[Laptops for students](https://www.uagrantham.edu/student-support/laptop-offer/)**: Eligible new or returning online degree students receive a new Lenovo Windows 11 laptop (15.6-inch, 8GB RAM, 128GB SSD) at no extra cost. U.S. and eligible military addresses only; full-scholarship students may not qualify; must complete first two terms with letter grades or return/pay $450. Ordering instructions are emailed in week two of classes to access the program portal. *For: Enrolled Associate, Bachelor's, or Master's degree students (not certificate or non-degree).* Checked 2026-12-31 ✅ 🤖
+- **[Laptops for students](https://www.uagrantham.edu/student-support/laptop-offer/)**: Eligible new or returning online degree students receive a new Lenovo Windows 11 laptop (15.6-inch, 8GB RAM, 128GB SSD) at no extra cost. Continental U.S. address needed; full-scholarship students may not qualify; finish two terms with letter grades or return it or pay about $450. Ordering instructions are emailed in week two of classes to access the program portal. *For: Enrolled Associate, Bachelor's, or Master's degree students (not certificate or non-degree).* Checked 2026-12-31 ✅ 🤖
 
 ## Help with classes · 1
 

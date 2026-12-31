@@ -22740,10 +22740,6 @@
 "result": "free",
 "day": "2026-12-31"
 },
-"US/mount-mary-university.toml#Nutrition counselling": {
-"result": "free",
-"day": "2026-12-31"
-},
 "US/mount-mary-university.toml#Tutoring": {
 "result": "free",
 "day": "2026-12-31"
@@ -26353,10 +26349,6 @@
 "day": "2026-12-30"
 },
 "US/school-of-the-art-institute-of-chicago.toml#Writing tutorials": {
-"result": "free",
-"day": "2026-12-31"
-},
-"US/school-of-visual-arts.toml#Adobe Creative Cloud": {
 "result": "free",
 "day": "2026-12-31"
 },
@@ -32448,10 +32440,6 @@
 "US/worcester-polytechnic-institute.toml#Laptops for students": {
 "result": "listed",
 "day": "2026-12-30"
-},
-"US/worcester-state-university.toml#Microsoft Office 2016": {
-"result": "free",
-"day": "2026-12-31"
 },
 "US/wright-state-university.toml#Antivirus software": {
 "result": "free",

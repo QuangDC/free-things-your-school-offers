@@ -19,6 +19,7 @@ category = "health"
 summary = "24/7/365 online teletherapy with licensed clinical therapists and mental health crisis line."
 who = "Any UNCSA student"
 how = "Access through UNCSA's Uwill partnership page."
+limits = "12 Uwill sessions per year."
 source = "https://www.uncsa.edu/current-students/health-wellness/counseling-center/uwill.aspx"
 checked = 2026-12-31
 found_by = "script"

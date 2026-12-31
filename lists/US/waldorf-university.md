@@ -7,4 +7,4 @@
 
 ## Books and library · 1
 
-- **[Interlibrary loan](https://waldorf.edu/departments/library/interlibrary-loan/)**: Borrow items from other libraries through Waldorf Library ILL (usually arrives in 5-7 days). If borrowing cost exceeds what the library can absorb, patron may be asked to cover part of the cost. Submit an interlibrary loan request through the library. *For: Waldorf University library users/students.* Checked 2026-12-31 ❔ 🤖
+- **[Interlibrary loan](https://waldorf.edu/departments/library/interlibrary-loan/)**: Borrow items from other libraries through Waldorf Library ILL (usually arrives in 5-7 days). Online students: articles or one book chapter only. You may be asked to pay part of an unusually high borrowing cost. Submit an interlibrary loan request through the library. *For: Waldorf University library users/students.* Checked 2026-12-31 ❔ 🤖

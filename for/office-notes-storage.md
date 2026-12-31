@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1289 offers · 1105 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1288 offers · 1104 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -17,7 +17,7 @@
 - [PomoDone Lite](https://education.github.com/pack): A timer for studying in short blocks.
 - [Lucidchart Education account](https://lucid.co/lucidchart/use-cases/education): Draw flowcharts and diagrams, also together.
 
-## United States · 683 schools
+## United States · 682 schools
 
 - **Abraham Baldwin Agricultural College**: [Microsoft 365](https://www.abac.edu/campus_life/technology.html) 🤖
 - **Adelphi University**: [Microsoft 365](https://www.adelphi.edu/it-services/) 🤖
@@ -698,7 +698,6 @@
 - **Winthrop University**: [Microsoft 365](https://www.winthrop.edu/technology/student-laptops.aspx) 🤖
 - **Wisconsin Lutheran College**: [Microsoft 365](https://www.wlc.edu/about-wlc/offices-resources/information-technology/index.html) 🤖
 - **Wittenberg University**: [Microsoft 365](https://www.wittenberg.edu/administration/informationtechnology/office-365) 🤖, [OneDrive](https://www.wittenberg.edu/administration/informationtechnology/office-365) 🤖
-- **Worcester State University**: [Microsoft Office 2016](https://www.worcester.edu/information-technology/laptop-repair-depot/) 🤖
 - **Wright State University**: [Microsoft 365](https://www.wright.edu/information-technology/microsoft-365) 🤖, [Antivirus software](https://www.wright.edu/information-technology/antivirus-software) 🤖
 - **Wytheville Community College**: [Microsoft 365](https://www.wcc.vccs.edu/microsoft-student-advantage-wcc-students) 🤖
 - **York Technical College**: [Microsoft 365](https://www.yorktech.edu/current-students/) 🤖

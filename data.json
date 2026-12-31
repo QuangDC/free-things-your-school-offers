@@ -115972,23 +115972,6 @@
     ]
    },
    {
-    "name": "Nutrition counselling",
-    "category": "health",
-    "summary": "Individual nutrition counseling sessions offered through the Counseling and Wellness Center.",
-    "who": "Members of the Mount Mary University community",
-    "how": "Schedule a nutrition counseling appointment through the Counseling and Wellness Center.",
-    "source": "https://mtmary.edu/student-experience/campus-resources/counseling-and-wellness-center",
-    "checked": "2026-12-31",
-    "found_by": "script",
-    "link": {
-     "result": "free",
-     "day": "2026-12-31"
-    },
-    "groups": [
-     "health"
-    ]
-   },
-   {
     "name": "Career closet",
     "category": "career",
     "summary": "Gently used professional clothing, shoes, and accessories to take for interviews, internships, or new jobs.",
@@ -119087,7 +119070,7 @@
     "summary": "Free student tickets to NGU Signature Series performances, Choral Arts Society concerts, and School of Theatre productions.",
     "who": "North Greenville University students.",
     "how": "Pick up a free ticket in person at the box office in the School of Theatre Building.",
-    "limits": "Free tickets are released at 9 a.m. on the Monday before each performance.",
+    "limits": "Tickets are picked up in person; theatre tickets are available from 9 a.m. on the Monday before each performance.",
     "source": "https://www.ngu.edu/life-at-ngu/campus-life/arts-culture/fine-arts-tickets/",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -121899,9 +121882,9 @@
     "name": "Teletherapy (BetterMynd)",
     "category": "health",
     "summary": "Confidential virtual counseling with licensed mental health professionals available from anywhere in the U.S.",
-    "who": "Currently enrolled Notre Dame of Maryland University students.",
+    "who": "Online, distance and out-of-state NDMU students",
     "how": "Schedule appointments directly through BetterMynd.",
-    "limits": "Available anywhere in the United States.",
+    "limits": "For students off campus or out of state; you must be in the United States. Others use the NDMU Counseling Center.",
     "source": "https://ndm.edu/student-experience/counseling-center/resources-for-virtual-students/",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -121953,6 +121936,7 @@
     "summary": "Confidential short-term or ongoing individual counseling on campus, plus Chat with a Counselor appointments.",
     "who": "All currently enrolled Notre Dame of Maryland University students.",
     "how": "Complete the online request form on the Counseling Center page.",
+    "limits": "Degree-seeking credit students registered this semester; virtual sessions only while you are in Maryland.",
     "source": "https://ndm.edu/student-experience/counseling-center/resources-for-on-campus-students/",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -133275,32 +133259,6 @@
   ]
  },
  {
-  "file": "schools/US/school-of-visual-arts.toml",
-  "name": "School of Visual Arts",
-  "country": "US",
-  "website": "http://www.sva.edu",
-  "offers": [
-   {
-    "name": "Adobe Creative Cloud",
-    "category": "software",
-    "summary": "Adobe Creative Cloud access included with active registration in eligible SVA continuing education courses.",
-    "who": "Students with active registration in eligible SVA courses (e.g., SMC-2213-OL)",
-    "how": "Included automatically with active course registration.",
-    "limits": "Only stated for specific continuing education courses while actively registered.",
-    "source": "https://sva.edu/academics/continuing-education/animation/3d-animation-and-software-skills-for-animators/maya-basic-computer-animation-27-cs-smc-2213-ol",
-    "checked": "2026-12-31",
-    "found_by": "script",
-    "link": {
-     "result": "free",
-     "day": "2026-12-31"
-    },
-    "groups": [
-     "design-media"
-    ]
-   }
-  ]
- },
- {
   "file": "schools/US/schoolcraft-college.toml",
   "name": "Schoolcraft College",
   "country": "US",
@@ -137496,8 +137454,9 @@
     "name": "Outdoor equipment rental",
     "category": "hardware",
     "summary": "Borrow canoes, paddleboards, and disc golf equipment at no charge.",
-    "who": "Southwestern Adventist University students",
-    "how": "Available through campus housing/residence life.",
+    "who": "Residents of Miller Hall and Hadley Hall (men's residence halls)",
+    "how": "Available as a residence hall amenity in Miller Hall and Hadley Hall.",
+    "limits": "Listed only for the two men's residence halls.",
     "source": "https://swau.edu/campus-life/housing-dining/",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -144863,7 +144822,7 @@
     "name": "Counselling",
     "category": "health",
     "summary": "Individual, couples, pre-marital, and group counselling sessions at the Counseling Center.",
-    "who": "Currently enrolled Trevecca Nazarene University undergraduate students",
+    "who": "Currently enrolled Trevecca Nazarene University undergraduate and graduate students",
     "how": "Contact the Counseling Center.",
     "limits": "First 8 sessions per academic year are free; $5 per session after.",
     "source": "https://www.trevecca.edu/offices-services/counseling-center",
@@ -145211,7 +145170,7 @@
     "category": "health",
     "summary": "Biblically centered mental health counseling services for students, currently provided through partner Northeast Georgia Christian Counseling Center.",
     "who": "Truett-McConnell University students (residential or commuter).",
-    "how": "Request an appointment via the Counseling Center page (select TMU referral option) or call 706-865-2134 ext 2428.",
+    "how": "New clients: use the partner link on the Counseling page and choose the TMU referral. Questions: 706-865-2134 ext. 5221.",
     "limits": "On-campus center temporarily not accepting new clients; sessions determined by clinical need.",
     "source": "https://tmu.edu/student-life/student-services/counseling-services/",
     "checked": "2026-12-31",
@@ -146242,7 +146201,7 @@
     "summary": "Eligible new or returning online degree students receive a new Lenovo Windows 11 laptop (15.6-inch, 8GB RAM, 128GB SSD) at no extra cost.",
     "who": "Enrolled Associate, Bachelor's, or Master's degree students (not certificate or non-degree).",
     "how": "Ordering instructions are emailed in week two of classes to access the program portal.",
-    "limits": "U.S. and eligible military addresses only; full-scholarship students may not qualify; must complete first two terms with letter grades or return/pay $450.",
+    "limits": "Continental U.S. address needed; full-scholarship students may not qualify; finish two terms with letter grades or return it or pay about $450.",
     "source": "https://www.uagrantham.edu/student-support/laptop-offer/",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -151507,6 +151466,7 @@
     "summary": "24/7/365 online teletherapy with licensed clinical therapists and mental health crisis line.",
     "who": "Any UNCSA student",
     "how": "Access through UNCSA's Uwill partnership page.",
+    "limits": "12 Uwill sessions per year.",
     "source": "https://www.uncsa.edu/current-students/health-wellness/counseling-center/uwill.aspx",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -158329,7 +158289,7 @@
     "summary": "Borrow items from other libraries through Waldorf Library ILL (usually arrives in 5-7 days).",
     "who": "Waldorf University library users/students.",
     "how": "Submit an interlibrary loan request through the library.",
-    "limits": "If borrowing cost exceeds what the library can absorb, patron may be asked to cover part of the cost.",
+    "limits": "Online students: articles or one book chapter only. You may be asked to pay part of an unusually high borrowing cost.",
     "source": "https://waldorf.edu/departments/library/interlibrary-loan/",
     "checked": "2026-12-31",
     "found_by": "script",
@@ -162470,32 +162430,6 @@
     },
     "groups": [
      "laptops-equipment"
-    ]
-   }
-  ]
- },
- {
-  "file": "schools/US/worcester-state-university.toml",
-  "name": "Worcester State University",
-  "country": "US",
-  "website": "https://www.worcester.edu/",
-  "offers": [
-   {
-    "name": "Microsoft Office 2016",
-    "category": "software",
-    "summary": "Free copy of Microsoft Office 2016 Professional Plus (PC) and Office 2016 (Mac) with 5 licenses per user.",
-    "who": "Worcester State University students/users.",
-    "how": "Download via the university IT instructions.",
-    "limits": "5 licenses per user; Office for Mac does not include Microsoft Access.",
-    "source": "https://www.worcester.edu/information-technology/laptop-repair-depot/",
-    "checked": "2026-12-31",
-    "found_by": "script",
-    "link": {
-     "result": "free",
-     "day": "2026-12-31"
-    },
-    "groups": [
-     "office-notes-storage"
     ]
    }
   ]

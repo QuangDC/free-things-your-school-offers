@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-1875 offers · 1543 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1874 offers · 1543 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 843 schools
 
@@ -467,7 +467,7 @@
 - **Moraine Valley Community College**: [Counselling](https://www.morainevalley.edu/student-resources/counseling/) 🤖
 - **Morris Brown College**: [Counselling](https://morrisbrown.edu/counseling-wellness/) 🤖
 - **Morton College**: [Counselling](https://www.morton.edu/counseling-services) 🤖, [TimelyCare](https://www.morton.edu/counseling-services) 🤖
-- **Mount Mary University**: [Counselling](https://mtmary.edu/student-experience/campus-resources/counseling-and-wellness-center) 🤖, [Nutrition counselling](https://mtmary.edu/student-experience/campus-resources/counseling-and-wellness-center) 🤖
+- **Mount Mary University**: [Counselling](https://mtmary.edu/student-experience/campus-resources/counseling-and-wellness-center) 🤖
 - **Mount Mercy University**: [OTC meds and menstrual products](https://www.mtmercy.edu/undergraduate/campus-life/health-wellness/health-services) 🤖
 - **Mount St. Mary's University**: [Counselling](https://msmary.edu/academics/international-programs/student-resources.html) 🤖
 - **Mount Vernon Nazarene University**: [Intramural sports](https://mvnu.edu/life-at-mvnu/campus-life/) 🤖, [Counselling](https://mvnu.edu/life-at-mvnu/campus-life/campus-services/counseling-center/) 🤖

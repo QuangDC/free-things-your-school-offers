@@ -7,4 +7,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://www.trevecca.edu/offices-services/counseling-center)**: Individual, couples, pre-marital, and group counselling sessions at the Counseling Center. First 8 sessions per academic year are free; $5 per session after. Contact the Counseling Center. *For: Currently enrolled Trevecca Nazarene University undergraduate students.* Checked 2026-12-31 ✅ 🤖
+- **[Counselling](https://www.trevecca.edu/offices-services/counseling-center)**: Individual, couples, pre-marital, and group counselling sessions at the Counseling Center. First 8 sessions per academic year are free; $5 per session after. Contact the Counseling Center. *For: Currently enrolled Trevecca Nazarene University undergraduate and graduate students.* Checked 2026-12-31 ✅ 🤖

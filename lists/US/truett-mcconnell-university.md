@@ -11,4 +11,4 @@
 
 ## Health, counselling and gym · 1
 
-- **[Counselling](https://tmu.edu/student-life/student-services/counseling-services/)**: Biblically centered mental health counseling services for students, currently provided through partner Northeast Georgia Christian Counseling Center. On-campus center temporarily not accepting new clients; sessions determined by clinical need. Request an appointment via the Counseling Center page (select TMU referral option) or call 706-865-2134 ext 2428. *For: Truett-McConnell University students (residential or commuter).* Checked 2026-12-31 ✅ 🤖
+- **[Counselling](https://tmu.edu/student-life/student-services/counseling-services/)**: Biblically centered mental health counseling services for students, currently provided through partner Northeast Georgia Christian Counseling Center. On-campus center temporarily not accepting new clients; sessions determined by clinical need. New clients: use the partner link on the Counseling page and choose the TMU referral. Questions: 706-865-2134 ext. 5221. *For: Truett-McConnell University students (residential or commuter).* Checked 2026-12-31 ✅ 🤖

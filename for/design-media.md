@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-395 offers · 340 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+394 offers · 339 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -19,7 +19,7 @@
 - [Lumion Student](https://lumion.com/product/students): Turn 3D building models into images and video. Same tools as Lumion Pro.
 - [Axure RP for students](https://www.axure.com/edu): Make clickable prototypes of apps and websites.
 
-## United States · 260 schools
+## United States · 259 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **Albert Einstein College of Medicine**: [Adobe Creative Cloud](https://it.einsteinmed.edu/about/) 🤖
@@ -187,7 +187,6 @@
 - **Samford University**: [Camera and equipment loans](https://www.samford.edu/departments/technology-services/services) 🤖
 - **San Diego City College**: [Camera and equipment loans](https://www.sdcity.edu/about/leadership/student-services/hsi.aspx) 🤖
 - **Santa Rosa Junior College**: [Camera and equipment loans](https://libraries.santarosa.edu/computers) 🤖, [Adobe Creative Cloud](https://it.santarosa.edu/) 🤖
-- **School of Visual Arts**: [Adobe Creative Cloud](https://sva.edu/academics/continuing-education/animation/3d-animation-and-software-skills-for-animators/maya-basic-computer-animation-27-cs-smc-2213-ol) 🤖
 - **Schreiner University**: [Camera and equipment loans](https://library.schreiner.edu/about) 🤖
 - **Seattle Central College**: [Camera and equipment loans](https://seattlecentral.edu/campus-life/student-support-and-services/trio) 🤖
 - **Seton Hall University**: [Adobe Creative Cloud](https://www.shu.edu/graduate-affairs/student-resources.html) 🤖

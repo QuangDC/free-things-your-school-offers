@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United States
 
-**5004 offers · 1616 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**5001 offers · 1614 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -847,7 +847,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Morton College](US/morton-college.md)** · 3 offers, 1 software and subscriptions
 - **[Motlow State Community College](US/motlow-state-community-college.md)** · 2 offers, 1 software and subscriptions
 - **[Mount Holyoke College](US/mount-holyoke-college.md)** · 6 offers, 1 software and subscriptions
-- **[Mount Mary University](US/mount-mary-university.md)** · 5 offers
+- **[Mount Mary University](US/mount-mary-university.md)** · 4 offers
 - **[Mount Mercy University](US/mount-mercy-university.md)** · 2 offers
 - **[Mount Saint Joseph College](US/mount-saint-joseph-college.md)** · 2 offers, 1 software and subscriptions
 - **[Mount Saint Mary College](US/mount-saint-mary-college.md)** · 2 offers
@@ -1133,7 +1133,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[Savannah State University](US/savannah-state-university.md)** · 3 offers
 - **[Schiller International University](US/schiller-international-university.md)** · 2 offers, 1 software and subscriptions
 - **[School of the Art Institute of Chicago](US/school-of-the-art-institute-of-chicago.md)** · 7 offers, 3 software and subscriptions
-- **[School of Visual Arts](US/school-of-visual-arts.md)** · 1 offer, 1 software and subscriptions
 - **[Schoolcraft College](US/schoolcraft-college.md)** · 2 offers, 1 software and subscriptions
 - **[Schreiner University](US/schreiner-university.md)** · 2 offers
 - **[Seattle Central College](US/seattle-central-college.md)** · 3 offers
@@ -1607,7 +1606,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[Woodbury University](US/woodbury-university.md)** · 3 offers
 - **[Woodland Community College](US/woodland-community-college.md)** · 6 offers, 1 software and subscriptions
 - **[Worcester Polytechnic Institute](US/worcester-polytechnic-institute.md)** · 3 offers
-- **[Worcester State University](US/worcester-state-university.md)** · 1 offer, 1 software and subscriptions
 - **[Wright State University](US/wright-state-university.md)** · 6 offers, 3 software and subscriptions
 - **[Wytheville Community College](US/wytheville-community-college.md)** · 2 offers, 1 software and subscriptions
 - **[Yale University](US/yale-university.md)** · 4 offers, 3 software and subscriptions
