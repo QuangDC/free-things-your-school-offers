@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Western Illinois University
 
-**5 offers** · [School website](https://www.wiu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/western-illinois-university.toml)
+**6 offers** · [School website](https://www.wiu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/western-illinois-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -23,6 +23,10 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Tutoring](https://www.wiu.edu/slc/tutoring.php)**: Tutoring outside class to help with your courses. 30-minute increments. Not offered in finals week. Three no-shows or late cancels deactivate you. Set up an account with your WIU email, then walk in or book at Malpass Library (2nd floor) or online. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Printing · 1
+
+- **[Printing stipend (250 B&W pages/year)](https://www.wiu.edu/university_technology/student_resources/printing/)**: Black and white laser printing stipend in computer labs and libraries, also from your own laptop. 250 pages per academic year, then $0.10 a page; no free colour. Send the job, then release it at a station with your ECom login. *For: Western Illinois University students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

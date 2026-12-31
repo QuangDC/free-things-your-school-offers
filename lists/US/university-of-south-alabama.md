@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of South Alabama
 
-**3 offers** · [School website](https://www.southalabama.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-south-alabama.toml)
+**4 offers** · [School website](https://www.southalabama.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-south-alabama.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -14,6 +14,10 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.southalabama.edu/departments/csc/microsoftoffice/)**: Microsoft Office apps such as Word, Excel and PowerPoint. Follow the Office 365 link on the page and select "Get started for institutions". *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Getting around · 1
+
+- **[Shuttle buses (JagTran)](https://www.southalabama.edu/campuslife/)**: JagTran and weekend shopping shuttles around campus and to shops. See the bus routes. *For: South Alabama students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 2
 

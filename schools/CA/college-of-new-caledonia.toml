@@ -43,3 +43,13 @@ how = "Create a UMO account, download the UMO app, then get a redemption code fr
 source = "https://cnc.bc.ca/current-students/campus-life/student-perks/u-pass"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Swimming pool entry"
+category = "health"
+summary = "The U-Pass gives free entry to both aquatic centres in Prince George (Recreation Centre for Quesnel students)."
+who = "CNC students with a U-Pass"
+how = "Pick up the U-Pass sticker at the Students' Union Office with your student ID."
+source = "https://www.cnc.bc.ca/services/prince-george/student-union"
+checked = 2026-12-31
+found_by = "script"

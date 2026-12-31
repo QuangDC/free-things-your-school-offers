@@ -23,3 +23,13 @@ limits = "Full version on up to 5 devices."
 source = "https://www.sscc.edu/academics/student-technology-resources.shtml"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "AllOne Health student assistance"
+category = "health"
+summary = "Direct access to a counselor, plus coaching and legal, financial and medical advocacy."
+who = "Southern State students"
+how = "See Counseling Services."
+source = "https://www.sscc.edu/services/counseling-services.shtml"
+checked = 2026-12-31
+found_by = "script"

@@ -30,3 +30,25 @@ who = "Students and staff."
 source = "https://library.georgetown.edu/linkedin-learning"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Book bank"
+category = "library"
+summary = "CMEA Book Co-Op lends course textbooks for the semester."
+who = "Georgetown Community Scholars"
+how = "Check out books through CMEA's Book Co-Op library."
+limits = "Return books at the end of the semester."
+source = "https://cmea.georgetown.edu/community-scholars/cspprogramcomponents/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "CMEA printing (first-year Community Scholars)"
+category = "printing"
+summary = "Free printing in the CMEA department."
+who = "First-year Community Scholars"
+how = "Print in the CMEA department."
+limits = "First year only."
+source = "https://cmea.georgetown.edu/community-scholars/cspprogramcomponents/"
+checked = 2026-12-31
+found_by = "script"

@@ -33,3 +33,13 @@ limits = "Short-term counseling"
 source = "https://www.augsburg.edu/cwc/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Two fitness centres with cardio, strength and free weights."
+who = "Augsburg students"
+how = "Fob entry, lower level of Si Melby Hall and Kennedy Center."
+source = "https://www.augsburg.edu/studentlife/fitness-centers/"
+checked = 2026-12-31
+found_by = "script"

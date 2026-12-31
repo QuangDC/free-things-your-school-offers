@@ -10,3 +10,13 @@ who = "Students."
 source = "https://www.rmc.edu/campus-life/health-wellness/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Theatre productions"
+category = "culture"
+summary = "Several Yellow Jacket theatre productions a year with free entry."
+who = "Randolph-Macon students, faculty and staff"
+how = "Reserve via the box office, (804) 752-7316."
+source = "https://www.rmc.edu/campus-life/arts-and-events/"
+checked = 2026-12-31
+found_by = "script"

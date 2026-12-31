@@ -3,14 +3,14 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-120 offers · 109 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+121 offers · 110 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [GitHub Copilot Student](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students): AI coding assistant with unlimited code completions plus a set allowance for chat and agent use.
 - [Camber Student plan](https://education.github.com/pack): An AI agent for data and scientific work.
 
-## United States · 61 schools
+## United States · 62 schools
 
 - **Alvernia University**: [Grammarly Premium](https://www.alvernia.edu/current-students/academic-success-center) 🤖
 - **Arizona State University**: [ChatGPT Edu](https://ai.asu.edu/ai-tools/chatgpt-edu)
@@ -31,6 +31,7 @@
 - **Florida Atlantic University**: [Grammarly](https://helpdesk.fau.edu/TDClient/2061/Portal/KB/Article/128343/Campus-Licensed-Software) 🤖
 - **Georgia Southern University**: [Copilot](https://www.georgiasouthern.edu/offices/it-services/campus-wide-services/software-downloads) 🤖
 - **Jackson State University**: [Grammarly Premium](https://www.jsums.edu/informationtechnology/dit-software/) 🤖
+- **James Madison University**: [Microsoft Copilot Chat](https://help.jmu.edu/TDClient/277/Portal/KB/Article/20740/Generative-AI) 🤖
 - **Las Positas College**: [Grammarly](https://libraryguides.laspositascollege.edu/grammarlypremiumaccess) 🤖
 - **Loyola Marymount University**: [Microsoft Copilot](https://its.lmu.edu/whatwedo/computingsoftware/microsoft/microsoftcopilot/) 🤖
 - **Marshall University**: [Microsoft Copilot Chat](https://www.marshall.edu/it/software) 🤖

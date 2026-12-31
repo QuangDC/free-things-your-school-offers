@@ -21,3 +21,14 @@ how = "Credit appears automatically; print from any campus printer with your stu
 limits = "Top-ups are £2.50 (undergraduate) or £7.50 (postgraduate) a term; you cannot add your own money."
 source = "https://www.essex.ac.uk/student/it-services/printing"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 apps, including Word, Excel, PowerPoint, Outlook and OneDrive."
+who = "University of Essex students"
+how = "Sign in at office.com with your Essex account."
+limits = "Up to 5 personal devices; ends when your IT account closes."
+source = "https://www.essex.ac.uk/student/it-services/software"
+checked = 2026-12-31
+found_by = "script"

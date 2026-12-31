@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of York
 
-**4 offers** · [School website](https://www.york.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-york.toml)
+**5 offers** · [School website](https://www.york.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-york.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Google Gemini](https://www.york.ac.uk/about/ai/education/)
+[COMSOL Multiphysics](https://www.york.ac.uk/it-services/tools/comsol-multiphysics/), [Google Gemini](https://www.york.ac.uk/about/ai/education/)
 
 Details for each one are under its field below.
 
@@ -26,3 +26,7 @@ Details for each one are under its field below.
 ## Food · 1
 
 - **[Student Pantry (non-food items)](https://www.york.ac.uk/students/support/money-housing/cost-of-living/)**: Free non-food items such as cleaning products, baby formula and stationery. Visit the York SU Student Pantry. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[COMSOL Multiphysics](https://www.york.ac.uk/it-services/tools/comsol-multiphysics/)**: Multiphysics simulation software accessed on university Linux servers. By appointment; one user at a time. Contact IT Services for access, then book a session. *For: University of York members, for university teaching and research.* Checked 2026-12-31 ✅ 🤖

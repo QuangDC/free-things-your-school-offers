@@ -100,3 +100,14 @@ how = "Download link in the page's software table, for personal devices"
 source = "https://help.jmu.edu/TDClient/277/Portal/Requests/ServiceOffering/20/General-Software-Assistance"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot Chat"
+category = "ai"
+summary = "AI chat and image generation with data protection when signed in with the JMU account."
+who = "JMU students, faculty and staff"
+how = "Sign in at copilot.microsoft.com with your JMU email and Duo."
+limits = "30 responses per session and 300 per day."
+source = "https://help.jmu.edu/TDClient/277/Portal/KB/Article/20740/Generative-AI"
+checked = 2026-12-31
+found_by = "script"

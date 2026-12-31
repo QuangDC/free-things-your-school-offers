@@ -12,3 +12,13 @@ limits = "For use on campus only"
 source = "https://www.yorksj.ac.uk/study/student-support/specialist-support/commuting/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling and wellbeing service"
+category = "health"
+summary = "Mental health support from counsellors and specialists, plus a 24/7 service (Spectrum.Life)."
+who = "Current York St John students"
+how = "Self-refer or go to a daily drop-in on the York Campus."
+source = "https://www.yorksj.ac.uk/study/student-support/wellbeing-and-welfare/"
+checked = 2026-12-31
+found_by = "script"

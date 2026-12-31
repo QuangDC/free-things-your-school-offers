@@ -21,3 +21,14 @@ how = "Contact HawkReach: Tahlequah 918-444-2042 or Broken Arrow 918-449-6135, h
 source = "https://offices.nsuok.edu/studentsupportservices/default.aspx"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "College coaching (GEAR UP)"
+category = "learning"
+summary = "Regular one-on-one coaching on goals, career plans and finishing on time."
+who = "NSU first-year students from the GEAR UP programme"
+how = "Book an appointment with your GEAR UP College Coach."
+limits = "GEAR UP students only; federally grant funded."
+source = "https://offices.nsuok.edu/studentaffairs/StudentServices/gear_up_nsu.aspx"
+checked = 2026-12-31
+found_by = "script"

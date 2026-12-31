@@ -52,3 +52,23 @@ how = "Sign in at wabash.zoom.us to activate; the account is provisioned automat
 source = "https://wabash.edu/technology/software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Health supplies and STI treatment"
+category = "health"
+summary = "Free first aid, health supplies and condoms; free STI testing by the county health department and free treatment."
+who = "Wabash students"
+how = "Student Health Center; county testing visits campus about once a month."
+limits = "Testing at the health centre itself is billed to insurance by the lab."
+source = "https://www.wabash.edu/studentlife/health"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Visiting Artists Series"
+category = "culture"
+summary = "Free performances by visiting artists on campus."
+who = "All Wabash students"
+source = "https://www.wabash.edu/studentlife/"
+checked = 2026-12-31
+found_by = "script"

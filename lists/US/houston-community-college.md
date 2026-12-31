@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Houston Community College
 
-**3 offers** · [School website](https://www.hccs.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/houston-community-college.toml)
+**4 offers** · [School website](https://www.hccs.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/houston-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Tutoring](https://www.hccs.edu/student-life--services/)**: Tutoring outside class to help with your courses. Get one-on-one tutoring on campus or online through Academic Support & Tutoring. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Mental health first aid and suicide prevention training](https://www.hccs.edu/student-life--services/health--safety/mental-health--counseling-services/mental-health-support/)**: Mental Health First Aid and QPR training held every semester by HCC counselors. Email HCC.Cares@hccs.edu to request training. *For: Houston Community College community.* Checked 2026-12-31 ✅ 🤖

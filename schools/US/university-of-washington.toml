@@ -42,3 +42,46 @@ limits = "Custom learning paths require logging in with your UWNetID."
 source = "https://www.washington.edu/accesstech/linkedin-learning/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Food Alert"
+category = "food"
+summary = "Notifications about free food giveaways from extra food left after university events."
+who = "UW community"
+how = "Sign up with your UW email."
+limits = "Depends on leftover event food."
+source = "https://www.washington.edu/studentlife/2026/11/04/pawket-guide-autumn-2026-volume-3/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Naloxone (Narcan)"
+category = "health"
+summary = "Free naloxone, which can reverse an opioid overdose."
+who = "UW students"
+how = "Husky Health Center."
+source = "https://www.washington.edu/studentlife/2026/11/17/pawket-guide-autumn-2026-volume-4/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NightRide Shuttle and Husky SafeTrip"
+category = "transport"
+summary = "Free night rides: shuttle from campus stops, or a ride with a campus security guard."
+who = "All UW students"
+how = "Board NightRide at an on-campus stop; see the UWPD website for SafeTrip."
+limits = "Within set service zones and hours."
+source = "https://www.washington.edu/studentlife/2026/11/17/pawket-guide-autumn-2026-volume-4/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "After-hours consulting nurse"
+category = "health"
+summary = "No-cost phone consulting nurse for illness or injury on evenings and weekends."
+who = "UW students"
+how = "Call 206-744-2500."
+limits = "Evenings and weekends."
+source = "https://www.washington.edu/studentlife/health/"
+checked = 2026-12-31
+found_by = "script"

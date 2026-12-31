@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Virginia Highlands Community College
 
-**3 offers** · [School website](https://www.vhcc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/virginia-highlands-community-college.toml)
+**5 offers** · [School website](https://www.vhcc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/virginia-highlands-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,3 +22,11 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Tutoring](https://www.vhcc.edu/online-tutoring)**: Free online tutoring through Brainfuse, including a virtual writing center. Click the Brainfuse icon in your MyVHCC account. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Getting around · 1
+
+- **[CollegeExpress bus](https://www.vhcc.edu/college-express-free-campus-transportation)**: Direct bus to the college from stops in Bristol, Washington County and Smyth County. Monday to Thursday; space limited to 40 students. Enroll as a rider; email CollegeExpress@vhcc.edu with questions. *For: VHCC students with a student ID.* Checked 2026-12-31 ✅ 🤖
+
+## Museums, films, sport and fun · 1
+
+- **[Movies, plays and concerts (Arts Array)](https://www.vhcc.edu/student-perks-events)**: Free movies, plays and concerts from the Arts Array calendar. Show your student ID. *For: VHCC students.* Checked 2026-12-31 ✅ 🤖

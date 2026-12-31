@@ -20,3 +20,46 @@ how = "Drop in, book a peer tutor on Navigate, or use NetTutor online."
 source = "https://uwsuper.edu/academics/academic-support/educational-success-center/services-and-programs/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Free Store"
+category = "other"
+summary = "Clothing, shoes, household items and other essentials at no cost."
+who = "UW-Superior students"
+how = "Visit Old Main Room 131; phone 715-394-8244."
+limits = "Inventory and hours vary by semester."
+source = "https://uwsuper.edu/student-life/support-and-services/free-store/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Clothing for job interviews, professional meetings and career events, housed in the Free Store."
+who = "UW-Superior students"
+how = "Visit Old Main 131."
+source = "https://uwsuper.edu/student-life/support-and-services/free-store/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Cab rides to medical appointments"
+category = "transport"
+summary = "Campus Police cab service from campus to appointments at the Essentia Health St. Mary’s-Superior Clinic."
+who = "UW-Superior students with a valid student ID"
+how = "Call 715-394-8114."
+limits = "Only to that clinic."
+source = "https://uwsuper.edu/student-life/health-and-wellness/health-and-counseling-services/dph/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "GIS software"
+category = "software"
+summary = "Geographic information system software for mapping, if your class requires it."
+who = "UW-Superior students whose class requires GIS"
+how = "Via Technology Services."
+limits = "Only if required for your class."
+source = "https://uwsuper.edu/student-life/campus-resources/technology-services/tools-and-services/"
+checked = 2026-12-31
+found_by = "script"

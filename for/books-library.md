@@ -3,9 +3,9 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-245 offers · 231 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+253 offers · 239 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 46 schools
+## United States · 53 schools
 
 - **Albert Einstein College of Medicine**: [Interlibrary loan](https://library.einsteinmed.edu/FAQs) 🤖
 - **Albright College**: [Interlibrary Loan](https://library.albright.edu/interlibraryloan) 🤖
@@ -18,14 +18,18 @@
 - **Cairn University**: [Interlibrary Loan](https://libguides.cairn.edu/about/ILL) 🤖
 - **Chowan University**: [Interlibrary loan](https://libguides.chowan.edu/ill) 🤖
 - **City Vision University**: [Gale OneFile databases (LIRN)](https://www.cityvision.edu/library/) 🤖
+- **Columbia College**: [PASCAL Delivers library delivery](https://libguides.columbiasc.edu/LibraryResourceSharing) 🤖
 - **Concordia University Chicago**: [Interlibrary loan](https://catalog.cuchicago.edu/undergraduate/student-services/library-services/) 🤖
 - **Eastern Idaho Technical College**: [Interlibrary loan](https://www.cei.edu/library) 🤖
 - **Faulkner University**: [Interlibrary loan](https://www.faulkner.edu/nichols-library/library-policies/) 🤖
 - **Gannon University**: [Interlibrary loan (ILL)](https://library.gannon.edu/ILL) 🤖
+- **Georgetown University**: [Book bank](https://cmea.georgetown.edu/community-scholars/cspprogramcomponents/) 🤖
 - **Hebrew College**: [Interlibrary loan](https://hebrewcollege.edu/resources/gann-library/interlibrary-loan-request/) 🤖
 - **Kentucky Christian University**: [Library book mailing](https://www.kcu.edu/academics/library/online-learning/) 🤖
 - **Keuka College**: [Interlibrary Loan](https://libguides.keuka.edu/interlibraryloan) 🤖
 - **Keweenaw Bay Ojibwa Community College**: [JSTOR](https://www.kbocc.edu/students/library/) 🤖, [ScienceDirect](https://www.kbocc.edu/students/library/) 🤖
+- **Lake Region State College**: [Libby eBooks and audiobooks](https://www.lrsc.edu/library-learning-commons) 🤖
+- **Lawrence University**: [Interlibrary loan](https://www.lawrence.edu/library/borrow-request/) 🤖
 - **Lee College**: [Math Lab calculator and textbook checkout](https://www.lee.edu/tutoring/math-lab/) 🤖
 - **Madonna University**: [Interlibrary loan](https://library.madonna.edu/interlibraryloan) 🤖
 - **Mendocino College**: [Textbook lending library](https://www.mendocino.edu/support-services/services/basic-needs) 🤖
@@ -33,11 +37,13 @@
 - **Missouri Valley University**: [Interlibrary loan](https://www.moval.edu/library/interlibrary-loans/) 🤖
 - **Morehead State University**: [University Press of Kentucky backlist e-books](https://www.moreheadstate.edu/academics/academic-affairs/instructional-design-online-learning/resources-software-research-tools) 🤖
 - **Morningside University**: [Interlibrary Loan](https://library.morningside.edu) 🤖
+- **New York Medical College**: [Article Galaxy Scholar article delivery](https://guides.library.nymc.edu/blogs/fyi) 🤖
 - **North Carolina Agricultural and Technical State University**: [Interlibrary loan at Bluford Library](https://www.ncat.edu/library/services/index.php)
 - **North Central University**: [Textbook eBooks](https://libguides.northcentral.edu/c.php?g=1300106) 🤖
 - **Patrick Henry College**: [Interlibrary loan](https://www.phc.edu/library-user-guide-draft) 🤖
 - **Piedmont University**: [Interlibrary loan](https://library.piedmont.edu/ILL) 🤖
 - **Pitzer College**: [Student Success lending library](https://www.pitzer.edu/offices/student-success-initiatives-ssi/student-success-lending-library-lib) 🤖
+- **Rensselaer Polytechnic Institute**: [Interlibrary loan and article delivery](https://library.rpi.edu/use-libraries/interlibrary-loan) 🤖
 - **Roanoke-Chowan Community College**: [EBooks and audiobooks through Libby](https://libguides.roanokechowan.edu/home/ebooks) 🤖
 - **Roseman University of Health Sciences**: [Interlibrary loan](https://infoguides.roseman.edu/Access) 🤖
 - **Rush University**: [Interlibrary Loan](https://library.rush.edu/borrowing/ill) 🤖
@@ -51,11 +57,13 @@
 - **University of the West**: [Interlibrary loan](https://lib.uwest.edu/services-requests/document-delivery-interlibrary-loan) 🤖
 - **Virginia Tech**: [Equipment lending at Studios lending desk](https://lib.vt.edu/create-share/studios-tech-lending-desk.html) 🤖
 - **Waldorf University**: [Interlibrary loan](https://waldorf.edu/departments/library/interlibrary-loan/) 🤖
+- **Western New Mexico University**: [Interlibrary loan](https://millerlibrary.wnmu.edu/interlibrary-loan/) 🤖
 - **Wilkes University**: [Textbooks (Colonels are Covered)](https://www.wilkes.edu/academics/technology-teaching-learning/policies-procedures.aspx) 🤖
 - **William Woods University**: [Interlibrary loan](https://library.williamwoods.edu/interlibrary-loan) 🤖
 
-## Australia · 1 school
+## Australia · 2 schools
 
+- **Charles Darwin University**: [Library books by post](https://www.cdu.edu.au/launchpad/student-life/online-student%E2%80%99s-guide-library) 🤖
 - **Mary Andrews College**: [Perlego](https://www.mac.edu.au/library) 🤖
 
 ## United Kingdom · 5 schools

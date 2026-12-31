@@ -3,9 +3,9 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-655 offers · 540 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+659 offers · 544 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 437 schools
+## United States · 440 schools
 
 - **Adelphi University**: [Laptops for students](https://www.adelphi.edu/library-services/) 🤖
 - **Alamance Community College**: [Laptops for students](https://library.alamancecc.edu/library/laptops) 🤖
@@ -24,9 +24,11 @@
 - **Augsburg University**: [Laptops for students](https://library.augsburg.edu/equipment) 🤖
 - **Augusta Technical College**: [Laptops for students](https://www.augustatech.edu/student-resources/stu-docs-forms.cms) 🤖
 - **Avila University**: [Laptops for students](https://www.avila.edu/library/help/) 🤖
+- **Bay de Noc Community College**: [Laptops and hotspots for students](https://library.baycollege.edu/c.php?g=1240965&p=9081546) 🤖
 - **Bellevue University**: [Laptops for students](https://library.bellevue.edu/about/faq/) 🤖
 - **Binghamton University**: [Laptops for students](https://www.binghamton.edu/libraries/services/) 🤖
 - **Bishop State Community College**: [Laptops for students](https://www.bishop.edu/student-services/information-technology-department/) 🤖
+- **Blackhawk Technical College**: [Laptops and Wi-Fi hotspots on loan](https://catalog.blackhawk.edu/student-support-services/library/) 🤖
 - **Blue Ridge Community College (brcc.edu)**: [Laptops for students](https://www.brcc.edu/student/student-support-services/computing/) 🤖
 - **Bluegrass Community and Technical College**: [Laptops for students](https://bluegrass.kctcs.edu/current-students/counseling/index.aspx) 🤖
 - **Boise State University**: [Laptops for students](https://www.boisestate.edu/library/using-the-library/computers/) 🤖, [Camera and equipment loans](https://www.boisestate.edu/library/using-the-library/computers/) 🤖
@@ -106,6 +108,7 @@
 - **Eastern Maine Community College**: [Laptops for students](https://www.emcc.edu/programs-training/academic-support/library/) 🤖
 - **Eastern Shore Community College**: [Laptops for students](https://es.vccs.edu/library/computer-equipment-faq/) 🤖
 - **Eastern Washington University**: [Laptops for students](https://www.ewu.edu/library/equipment-checkout/) 🤖, [Camera and equipment loans](https://www.ewu.edu/library/equipment-checkout/) 🤖
+- **Eckerd College**: [Equipment loans](https://www.eckerd.edu/its/) 🤖
 - **Elizabethtown College**: [Laptops for students](https://www.etown.edu/library/about.aspx) 🤖
 - **Elms College**: [Laptops for students](https://www.elms.edu/about-elms/administrative-offices/information-technology/) 🤖
 - **Emerson College**: [Camera and equipment loans](https://emerson.edu/visit-campus/studios-stages-spaces/equipment-distribution-center/) 🤖
@@ -543,9 +546,10 @@
 - **Cifacom**: [Equipment loans (matériel)](https://www.cifacom.com/etudiants-cifacom-avantages) 🤖
 - **University of Lille**: [Laptops for students](https://www.univ-lille.fr/en/campus-life/benefit-from-assistance-and-resources/grants-financial-and-material-support) 🤖
 
-## Germany · 4 schools
+## Germany · 5 schools
 
 - **Eberhard Karls Universität Tübingen**: [PC pools](https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/) 🤖
+- **HTWK Leipzig**: [Equipment loans (Technik-Ausleihe)](https://www.htwk-leipzig.de/studieren/im-studium) 🤖
 - **Pädagogische Hochschule Weingarten**: [MARS media device loan (Mediengeräte-Ausleihe)](https://www.ph-weingarten.de/de/hochschule/einrichtungen/it-und-medientechnik) 🤖
 - **Universität Bielefeld**: [MEDiS laptop first aid (Erste Hilfe für Laptops)](https://www.uni-bielefeld.de/einrichtungen/bits/index.xml) 🤖
 - **Universität Köln**: [Laptop Loan (Laptopverleih - Computer ReUse)](https://itcc.uni-koeln.de/services/accounts-kommunikation/accounts/studierenden-account/ueberblick-angebote) 🤖

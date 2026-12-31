@@ -12,3 +12,24 @@ limits = "Needs the Transy Google Workspace account, set up through MyTransy wit
 source = "https://www.transy.edu/campus/technology-services/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free on-campus individual and group counselling and referrals."
+who = "Transylvania students"
+how = "Email counseling@transy.edu or call 859-281-3682."
+limits = "Monday to Friday, 9 a.m.-5 p.m."
+source = "https://www.transy.edu/campus/student-wellbeing/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Medical visits at Health Services with no visit fee."
+who = "Transylvania students"
+limits = "Lab tests are billed to the student account at minimal cost."
+source = "https://www.transy.edu/campus/student-wellbeing/"
+checked = 2026-12-31
+found_by = "script"

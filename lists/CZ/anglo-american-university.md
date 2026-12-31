@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Anglo-American University
 
-**4 offers** · [School website](http://www.aauni.edu/) · [All schools in Czechia](../CZ.md) · [Edit this school](../../schools/CZ/anglo-american-university.toml)
+**5 offers** · [School website](http://www.aauni.edu/) · [All schools in Czechia](../CZ.md) · [Edit this school](../../schools/CZ/anglo-american-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -14,6 +14,10 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.aauni.edu/for-current-students/)**: Office apps and email suite linked from the student page. Link on the For current students page. *For: Current students.* Checked 2026-12-31 ❔ 🤖
+
+## Help with classes · 1
+
+- **[Tutoring](https://www.aauni.edu/es/vida-estudiantil/servicios-de-apoyo-al-estudiante/centro-de-tutoria-academica/)**: One-to-one, one-hour sessions at the Academic Tutoring Center. Semesters and weekdays only. Book online at atc.simplybook.me. *For: AAU students.* Checked 2026-12-31 ❔ 🤖
 
 ## Books and library · 2
 

@@ -22,3 +22,14 @@ how = "Open Brainfuse from Canvas or its apps."
 source = "https://www.eastms.edu/programs/distance-learning/canvas"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Free membership of the Fitness Center with cardio and weight machines, basketball court and pingpong."
+who = "EMCC students and employees"
+how = "EMCC Fitness Center."
+limits = "Opening hours apply."
+source = "https://www.eastms.edu/campus-life/health-recreation/recreation"
+checked = 2026-12-31
+found_by = "script"

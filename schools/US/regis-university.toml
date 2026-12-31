@@ -12,3 +12,24 @@ limits = "Appointments required; 10 free Tutor.com hours a year."
 source = "https://www.regis.edu/academics/student-success/learning-commons/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential individual, couples and group counselling, short and long term, plus groups and workshops."
+who = "Eligible Regis University students (undergraduate and DCFT per the site)"
+how = "Schedule an appointment with Counseling Services."
+limits = "For eligible students only."
+source = "https://www.regis.edu/life-at-regis/student-wellbeing/regis-behavioral-health/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Clothing closet"
+category = "other"
+summary = "Regis Community Closet: free clothing, accessories and small housewares."
+who = "Regis community members"
+how = "Dayton Memorial Library, first floor."
+source = "https://libguides.regis.edu/library"
+checked = 2026-12-31
+found_by = "script"

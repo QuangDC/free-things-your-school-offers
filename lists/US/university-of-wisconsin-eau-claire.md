@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Wisconsin - Eau Claire
 
-**5 offers** · [School website](https://www.uwec.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-wisconsin-eau-claire.toml)
+**6 offers** · [School website](https://www.uwec.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-wisconsin-eau-claire.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,6 +22,10 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://library.uwec.edu/using-the-library/services/)**: Laptops provided by the school. Use McIntyre Library's Student Equipment checkout. *For: Students.* Checked 2026-12-30 ❔ 🤖
+
+## Help with classes · 1
+
+- **[Technology training](https://www.uwec.edu/offices-services/learning-and-technology-services/it-services-for-blugolds)**: One-on-one sessions, group workshops and videos on Microsoft 365, multimedia tools, Canva, Canvas and other software. Send a training request to LTS Training. *For: UW-Eau Claire students, staff and faculty.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 1
 

@@ -21,3 +21,23 @@ how = "Book through the Student Academic Support Services Hub"
 source = "https://www.pacific.edu/university-libraries/services/student-academic-support-services-hub"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Borrow dry-cleaned professional clothing from Career Services."
+who = "All Pacific students"
+how = "Visit the Career Services Center."
+source = "https://www.pacific.edu/student-life/career-services"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Professional headshots and interview rooms"
+category = "career"
+summary = "Professional photos and quiet rooms to book for virtual interviews."
+who = "All Pacific students"
+how = "Reserve rooms on Handshake."
+source = "https://www.pacific.edu/student-life/career-services"
+checked = 2026-12-31
+found_by = "script"

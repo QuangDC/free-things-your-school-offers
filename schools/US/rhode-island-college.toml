@@ -50,3 +50,14 @@ limits = "Installs on up to 5 machines."
 source = "https://our.ric.edu/department-directory/help-center/microsoft-campus-agreement"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Bloomberg certification"
+category = "career"
+summary = "Bloomberg certification built into a core finance course, at no extra cost."
+who = "Students in the School of Business & Technology"
+how = "Take the 4-credit core finance course."
+limits = "Only School of Business & Technology students."
+source = "https://www.ric.edu/academics/our-schools/discover-school-business-technology/finance-lab"
+checked = 2026-12-31
+found_by = "script"

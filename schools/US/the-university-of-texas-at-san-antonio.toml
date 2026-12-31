@@ -94,3 +94,34 @@ how = "Activate your Adobe Access (steps on the page)"
 source = "https://www.utsa.edu/techsolutions/students/software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Medical and healthcare services from Wellness 360 at no cost."
+who = "All registered UTSA students"
+how = "Through the MyHealth portal."
+source = "https://www.utsa.edu/students/wellbeing/services/health.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Condoms and sexual health supplies"
+category = "health"
+summary = "Condoms and other sexual health supplies from Wellbeing Services."
+who = "UTSA students"
+how = "H-E-B Student Union 2.206 or email wellbeing.education@utsa.edu."
+source = "https://www.utsa.edu/students/wellbeing/services/sexual-health.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Menstrual products"
+category = "health"
+summary = "Menstrual hygiene products in dispensers around campus."
+who = "All UTSA students"
+how = "Dispensers in campus bathrooms."
+limits = "For emergencies only."
+source = "https://www.utsa.edu/students/wellbeing/quick/Wellbeing-Product-Distribution.html"
+checked = 2026-12-31
+found_by = "script"

@@ -34,3 +34,14 @@ limits = "Most treatments and tests are free, but some may cost money. Open Mond
 source = "https://www.apu.edu/articles/student-health-center-offers-accessible-and-affordable-care/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Daily snack for commuters"
+category = "food"
+summary = "A free daily snack and cup of coffee at the Cougar Dome student union."
+who = "APU commuter students"
+how = "Visit the Cougar Dome."
+limits = "One snack and coffee a day."
+source = "https://www.apu.edu/campus-life/"
+checked = 2026-12-31
+found_by = "script"

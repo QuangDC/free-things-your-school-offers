@@ -82,3 +82,13 @@ how = "Download it at umb.onthehub.com"
 source = "http://www.umb.edu/it/software-systems/student-it-discounts/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Video courses on many topics, signed in with the university account."
+who = "UMass Boston students, faculty and staff"
+how = "Log in with your UMass Boston email and password."
+source = "https://www.umb.edu/it/software-systems/admin-systems/onedrive/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,13 +1,17 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Azusa Pacific University
 
-**3 offers** · [School website](https://www.apu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/azusa-pacific-university.toml)
+**4 offers** · [School website](https://www.apu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/azusa-pacific-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Help with classes · 1
 
 - **[Tutoring](https://www.apu.edu/writing-center/)**: Tutoring outside class to help with your courses. Up to 4 one-on-one appointments per week and 1 hour per day; drop-in tutoring only for some courses. Book a tutoring appointment online, or attend drop-in times for preapproved courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Food · 1
+
+- **[Daily snack for commuters](https://www.apu.edu/campus-life/)**: A free daily snack and cup of coffee at the Cougar Dome student union. One snack and coffee a day. Visit the Cougar Dome. *For: APU commuter students.* Checked 2026-12-31 ✅ 🤖
 
 ## Health, counselling and gym · 2
 

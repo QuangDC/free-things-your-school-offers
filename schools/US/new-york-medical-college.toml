@@ -20,3 +20,13 @@ who = "Students."
 source = "https://www.nymc.edu/life-at-nymc/mental-health--wellness/contact--staff/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Article Galaxy Scholar article delivery"
+category = "library"
+summary = "Request individual journal articles and get them by email almost at once."
+who = "New York Medical College library users"
+how = "Request through Article Galaxy Scholar."
+source = "https://guides.library.nymc.edu/blogs/fyi"
+checked = 2026-12-31
+found_by = "script"

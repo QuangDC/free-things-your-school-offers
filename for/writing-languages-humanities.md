@@ -3,20 +3,22 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-331 offers · 269 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+336 offers · 273 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Xojo Pro](https://education.github.com/pack): Build desktop, web and mobile apps with one language.
 - [POEditor Plus](https://education.github.com/pack): Translate your app into other languages.
 
-## United States · 143 schools
+## United States · 145 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖
+- **Alamance Community College**: [Read&Write](https://www.alamancecc.edu/campus-it/technology-tools.php) 🤖
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **Albany College of Pharmacy and Health Sciences**: [Writing Center](https://www.acphs.edu/student-life/student-support/) 🤖
 - **Albion College**: [New York Times](https://library.albion.edu/new-york-times-albion-college) 🤖
 - **Alvernia University**: [Grammarly Premium](https://www.alvernia.edu/current-students/academic-success-center) 🤖
+- **Arkansas State University-Beebe**: [Read&Write](https://www.asub.edu/assistive-software-technology/) 🤖
 - **Augusta University**: [NVivo](https://www.augusta.edu/it/software.php) 🤖
 - **Austin College**: [New York Times](https://aclibrary.austincollege.edu/nytimespass) 🤖
 - **Ave Maria University**: [New York Times](https://www.avemaria.edu/library/databases) 🤖
@@ -156,7 +158,7 @@
 - **Yeshiva University**: [Wall Street Journal](https://library.yu.edu/wsj) 🤖
 - **York County Community College**: [New York Times](https://virtual.yccc.edu/library) 🤖
 
-## Australia · 15 schools
+## Australia · 16 schools
 
 - **Australian National University**: [Newspapers through ANU Library](https://libguides.anu.edu.au/newspapers)
 - **Avondale University**: [Grammarly](https://www.avondale.edu.au/library/resources/) 🤖, [EndNote](https://www.avondale.edu.au/tech-services/tech-and-perks-for-students/) 🤖
@@ -171,10 +173,11 @@
 - **University of Southern Queensland**: [Research software: NVivo and EndNote](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software)
 - **University of Sydney**: [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html)
 - **University of Technology Sydney**: [Read&Write](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students/readwrite) 🤖, [EndNote](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [NVivo](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖
+- **University of Western Australia**: [NVivo](https://www.uwa.edu.au/library/help-and-support/it-and-printing-support) 🤖, [EndNote](https://www.uwa.edu.au/library/help-and-support/it-and-printing-support) 🤖
 - **UNSW Sydney**: [EndNote reference manager](https://www.unsw.edu.au/myit/services/software-applications/software-study), [Sydney Morning Herald digital access](https://www.inside.unsw.edu.au/campus-culture/free-access-the-sydney-morning-herald-students-and-staff), [News Corp Australia digital papers](https://www.unsw.edu.au/newsroom/news/2026/09/unsw-students-and-staff-have-unlimited-access-to-the-australian)
 - **Victoria University**: [Read&Write and OrbitNote](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software), [Learning Hub and English Conversation Club](https://www.vu.edu.au/student-experience/advice-support/learning-hub)
 
-## United Kingdom · 23 schools
+## United Kingdom · 24 schools
 
 - **Edinburgh Napier University**: [NVivo](https://my.napier.ac.uk/it-support/how-do-i/software) 🤖
 - **Goldsmiths, University of London**: [NVivo](https://www.gold.ac.uk/it/apps/) 🤖
@@ -197,6 +200,7 @@
 - **University of Leeds**: [Financial Times online](https://library.leeds.ac.uk/directory_record/1242/financial-times)
 - **University of Liverpool**: [EndNote](https://www.liverpool.ac.uk/it/software/software-downloads/) 🤖, [NVivo](https://www.liverpool.ac.uk/it/software/software-downloads/) 🤖
 - **University of Portsmouth**: [Language classes (Institution-Wide Language Programme)](https://www.port.ac.uk/study/learn-a-foreign-language-for-free) 🤖
+- **University of Salford**: [Read&Write](https://www.salford.ac.uk/library/support/accessibility-in-the-library/software-accessibility) 🤖
 - **University of Sheffield**: [Languages for All fee waiver](https://sheffield.ac.uk/las/languages/learning/enrolment-and-fees)
 - **University of the Highlands and Islands**: [NVivo](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖
 

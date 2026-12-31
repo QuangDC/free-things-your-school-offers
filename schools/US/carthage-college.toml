@@ -53,3 +53,13 @@ limits = "Needs Carthage login; a Zoom account is created on first use"
 source = "https://www.carthage.edu/academics/library/computer-technology-services/student-software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "Free SPSS statistics software from Library and Information Services."
+who = "Current Carthage students"
+how = "Through Library and Information Services."
+source = "https://www.carthage.edu/academics/library/computer-technology-services/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Irvine Valley College
 
-**4 offers** · [School website](https://www.ivc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/irvine-valley-college.toml)
+**5 offers** · [School website](https://www.ivc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/irvine-valley-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -14,6 +14,10 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.ivc.edu/tech/student/office-365)**: Microsoft Office apps such as Word, Excel and PowerPoint. Desktop apps on up to 5 devices. Log in at Office.com with your IVC credentials. *For: Fully enrolled IVC students.* Checked 2026-12-30 ✅ 🤖
+
+## Help with classes · 1
+
+- **[Tutoring](https://www.ivc.edu/success-center/free)**: Free tutoring at the Student Success Center. Log in to MySite and go to "Students! Start here". *For: Irvine Valley College students.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

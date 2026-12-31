@@ -20,3 +20,14 @@ how = "Create a free Mango account following the steps linked on the library pag
 source = "https://ustpaul.ca/en/jean-leon-allie-library-and-archives/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual, confidential sessions with psychotherapists."
+who = "St. Paul University students"
+how = "Contact the student counselling service."
+limits = "From September to May."
+source = "https://ustpaul.ca/international/"
+checked = 2026-12-31
+found_by = "script"

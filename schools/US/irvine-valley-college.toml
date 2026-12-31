@@ -44,3 +44,13 @@ how = "Visit The Spot (E9.108); 949-451-5665."
 source = "https://www.ivc.edu/the-spot"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free tutoring at the Student Success Center."
+who = "Irvine Valley College students"
+how = "Log in to MySite and go to \"Students! Start here\"."
+source = "https://www.ivc.edu/success-center/free"
+checked = 2026-12-31
+found_by = "script"

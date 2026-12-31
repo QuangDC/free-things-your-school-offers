@@ -41,3 +41,14 @@ who = "Students and staff."
 source = "https://www.york.ac.uk/about/ai/education/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "COMSOL Multiphysics"
+category = "software"
+summary = "Multiphysics simulation software accessed on university Linux servers."
+who = "University of York members, for university teaching and research"
+how = "Contact IT Services for access, then book a session."
+limits = "By appointment; one user at a time."
+source = "https://www.york.ac.uk/it-services/tools/comsol-multiphysics/"
+checked = 2026-12-31
+found_by = "script"

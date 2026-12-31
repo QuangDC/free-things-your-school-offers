@@ -3,13 +3,13 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-266 offers · 241 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+267 offers · 242 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [JMP Student Edition](https://www.jmp.com/en/academic/jmp-student-edition): Menu-driven statistics and data visualization software for Windows and macOS.
 
-## United States · 175 schools
+## United States · 176 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖, [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Angelo State University**: [Coursera](https://www.angelo.edu/academics/coursera.php) 🤖
@@ -155,6 +155,7 @@
 - **University of Kentucky**: [New York Times and Wall Street Journal digital access](https://libraries.uky.edu/find-borrow/find-library-materials/find-materials-type/newspapers-microforms/digital-newspaper)
 - **University of Louisville**: [LinkedIn Learning](https://louisville.edu/digital-transformation/learn/linkedin-learning/students/students) 🤖
 - **University of Massachusetts at Dartmouth**: [LinkedIn Learning](https://www.umassd.edu/cits/training/) 🤖
+- **University of Massachusetts Boston**: [LinkedIn Learning](https://www.umb.edu/it/software-systems/admin-systems/onedrive/) 🤖
 - **University of Massachusetts Lowell**: [Microsoft Office, Zoom Premium and LinkedIn Learning](https://www.uml.edu/admissions/whats-included.aspx)
 - **University of Michigan**: [Wall Street Journal and New York Times](https://www.csg.umich.edu/subscriptions)
 - **University of Nevada, Las Vegas**: [LinkedIn Learning](https://www.it.unlv.edu/institutional-memberships/linkedinlearning) 🤖

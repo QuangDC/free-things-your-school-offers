@@ -53,3 +53,14 @@ limits = "Needs approval, limited licences. Up to two computers, university use 
 source = "https://www.wiu.edu/university_technology/adobe/index.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing stipend (250 B&W pages/year)"
+category = "printing"
+summary = "Black and white laser printing stipend in computer labs and libraries, also from your own laptop."
+who = "Western Illinois University students"
+how = "Send the job, then release it at a station with your ECom login."
+limits = "250 pages per academic year, then $0.10 a page; no free colour."
+source = "https://www.wiu.edu/university_technology/student_resources/printing/"
+checked = 2026-12-31
+found_by = "script"

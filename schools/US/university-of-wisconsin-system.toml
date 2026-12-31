@@ -12,3 +12,13 @@ limits = "Only for legal issues based in Wisconsin."
 source = "https://www.wisconsin.edu/legal-support/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Fostering Success free supplies and food"
+category = "food"
+summary = "College supplies, shelf-stable food, household and hygiene items and monthly meals."
+who = "Students with foster care background at Universities of Wisconsin"
+how = "Contact the Fostering Success offices."
+source = "https://www.wisconsin.edu/foster-student-resources/"
+checked = 2026-12-31
+found_by = "script"

@@ -68,3 +68,14 @@ summary = "An AI-powered assistant from Microsoft that CDU students can use. Lis
 who = "CDU students"
 source = "https://www.cdu.edu.au/artificial-intelligence-cdu/ai-students"
 checked = 2026-12-30
+
+[[offers]]
+name = "Library books by post"
+category = "library"
+summary = "The library posts books and emails scanned chapters or articles, with free return postage."
+who = "CDU students far from campus, overseas, incarcerated or registered with Equity"
+how = "Use the Distance Library Services."
+limits = "Must live over 80 km from an NT campus, overseas, be incarcerated or registered with Equity."
+source = "https://www.cdu.edu.au/launchpad/student-life/online-student%E2%80%99s-guide-library"
+checked = 2026-12-31
+found_by = "script"

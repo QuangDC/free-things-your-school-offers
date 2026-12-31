@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Washington
 
-**4 offers** · [School website](https://www.washington.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-washington.toml)
+**8 offers** · [School website](https://www.washington.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-washington.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -19,9 +19,19 @@ Details for each one are under its field below.
 
 - **[Student Technology Loan Program](https://stlp.uw.edu/)**: Borrow technology equipment from a program that students fund and run. No extensions; paid for by students; closed on weekends and during breaks. Create a profile, reserve equipment online and collect it at the chosen office. *For: All students at the Seattle campus.* Checked 2026-12-30 ✅
 
-## Health, counselling and gym · 1
+## Getting around · 1
 
+- **[NightRide Shuttle and Husky SafeTrip](https://www.washington.edu/studentlife/2026/11/17/pawket-guide-autumn-2026-volume-4/)**: Free night rides: shuttle from campus stops, or a ride with a campus security guard. Within set service zones and hours. Board NightRide at an on-campus stop; see the UWPD website for SafeTrip. *For: All UW students.* Checked 2026-12-31 ✅ 🤖
+
+## Food · 1
+
+- **[Food Alert](https://www.washington.edu/studentlife/2026/11/04/pawket-guide-autumn-2026-volume-3/)**: Notifications about free food giveaways from extra food left after university events. Depends on leftover event food. Sign up with your UW email. *For: UW community.* Checked 2026-12-31 ✅ 🤖
+
+## Health, counselling and gym · 3
+
+- **[After-hours consulting nurse](https://www.washington.edu/studentlife/health/)**: No-cost phone consulting nurse for illness or injury on evenings and weekends. Evenings and weekends. Call 206-744-2500. *For: UW students.* Checked 2026-12-31 ✅ 🤖
 - **[Counselling](https://www.washington.edu/studentlife/digital-wellness-101-sr/)**: Talk with a counsellor through the school. Contact the UW Counseling Center, or try its Let's Talk program at campus locations. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Naloxone (Narcan)](https://www.washington.edu/studentlife/2026/11/17/pawket-guide-autumn-2026-volume-4/)**: Free naloxone, which can reverse an opioid overdose. Husky Health Center. *For: UW students.* Checked 2026-12-31 ✅ 🤖
 
 ## Legal, tax and money help · 1
 

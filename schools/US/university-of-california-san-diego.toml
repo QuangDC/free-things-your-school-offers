@@ -12,3 +12,24 @@ limits = "Once a week; 20 points per visit (25 at One Miramar Street)."
 source = "https://basicneeds.ucsd.edu/food-security/pantry/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling and crisis support"
+category = "health"
+summary = "Free, confidential care by phone from Counseling and Psychological Services, any time."
+who = "UC San Diego students"
+how = "Call CAPS at 858-249-0030."
+source = "https://caps.ucsd.edu/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Confidential counseling on legal topics, workshops and attorney referrals from Student Legal Services."
+who = "Registered undergraduate and graduate students"
+how = "Call (858) 534-4374 for an appointment with your student ID."
+limits = "By appointment; no post-docs."
+source = "https://students.ucsd.edu/sponsor/student-legal/student-services/index.html"
+checked = 2026-12-31
+found_by = "script"

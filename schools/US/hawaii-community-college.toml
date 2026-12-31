@@ -22,3 +22,12 @@ limits = "No on-call crisis service."
 source = "https://www.hawaii.hawaii.edu/mental-wellness/fs-resources/referral.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutor.com online tutoring"
+category = "learning"
+summary = "Live online one-to-one tutoring in over 40 subjects, with career help."
+who = "Registered University of Hawaiʻi Community College students"
+source = "https://www.hawaii.hawaii.edu/palamanui/library-learning-center.php"
+checked = 2026-12-31
+found_by = "script"

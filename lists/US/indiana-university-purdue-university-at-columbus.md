@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Indiana University/Purdue University at Columbus
 
-**3 offers** · [School website](https://columbus.iu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/indiana-university-purdue-university-at-columbus.toml)
+**4 offers** · [School website](https://columbus.iu.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/indiana-university-purdue-university-at-columbus.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -10,6 +10,10 @@
 [TimelyCare](https://columbus.iu.edu/campus-life/mental-health-support/index.html)
 
 Details for each one are under its field below.
+
+## Engineering and architecture · 1
+
+- **[3D printing](https://columbus.iu.edu/campus-life/3dprinting/index.html)**: 3-D Printing Lab with five 3D printers, free to use. Room CC233. *For: IU Columbus students, faculty and staff.* Also for: Printing. Checked 2026-12-31 ✅ 🤖
 
 ## Food · 1
 

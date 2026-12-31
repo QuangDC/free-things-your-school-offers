@@ -22,3 +22,13 @@ how = "Click the Tutor.com link in your Canvas class."
 source = "https://www.cv.edu/student-resources/tutoring-center/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Career closet (Pirate Thredz)"
+category = "career"
+summary = "Borrow or pick professional clothing for interviews and events."
+who = "CVCC students"
+how = "Book a visit with Student Development, Brassell Hall."
+source = "https://www.cv.edu/student-resources/career-services-center/"
+checked = 2026-12-31
+found_by = "script"

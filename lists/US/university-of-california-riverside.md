@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of California, Riverside
 
-**12 offers** · [School website](https://www.ucr.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-california-riverside.toml)
+**13 offers** · [School website](https://www.ucr.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-california-riverside.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -31,6 +31,10 @@ Details for each one are under its field below.
 
 - **[Laptops for students](https://library.ucr.edu/about/faqs)**: Laptops provided by the school. Check one out at an ITS Laptop Kiosk in Rivera or Orbach Library. *For: Students.* Checked 2026-12-30 ❔ 🤖
 - **[Library equipment loans](https://library.ucr.edu/using-the-library/technology-equipment)**: Borrow chargers, calculators, headphones, bike locks and gaming consoles. Ask at the Orbach or Rivera Circulation Desk with a valid R'Card or library card. *For: Students.* Checked 2026-12-30 ❔ 🤖
+
+## Help with classes · 1
+
+- **[Library workshops](https://library.ucr.edu/)**: Free workshops on AI, data, digital scholarship, embroidery and more. Through the UCR Library. *For: UCR students, faculty and staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

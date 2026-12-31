@@ -11,3 +11,13 @@ limits = "Up to five devices."
 source = "https://www.ccd.edu/docs/office-365-frequently-asked-questions"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Menstrual products"
+category = "health"
+summary = "Free menstrual products on campus through the CCD Human Services program."
+who = "CCD students"
+how = "See the Resource Center health and wellbeing page."
+source = "https://www.ccd.edu/student-programming-activities-resource-center-sparc/resource-center/health-and-wellbeing"
+checked = 2026-12-31
+found_by = "script"

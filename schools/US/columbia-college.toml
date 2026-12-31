@@ -31,3 +31,24 @@ who = "Students living on campus (as described on the housing page)"
 source = "https://www.columbiasc.edu/student-life/housing"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "One-on-one and small group tutoring and academic coaching, on campus or online."
+who = "Columbia College students"
+how = "Schedule an appointment with Academic Support."
+limits = "Capacity may vary."
+source = "https://www.columbiasc.edu/academics/learning-commons-edens-library/career-and-student-success-services/tutoring"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "PASCAL Delivers library delivery"
+category = "library"
+summary = "Rapid delivery of books and digitised articles and chapters from partner libraries."
+who = "Columbia College library users"
+how = "Click Request via PASCAL Delivers in the library catalog."
+source = "https://libguides.columbiasc.edu/LibraryResourceSharing"
+checked = 2026-12-31
+found_by = "script"

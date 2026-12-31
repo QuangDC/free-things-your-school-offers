@@ -30,3 +30,33 @@ who = "Students, faculty and staff"
 source = "https://www.alamancecc.edu/curriculum_programs/online-programs/course-requirements/index.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Read&Write"
+category = "software"
+summary = "Text-to-speech, dictation, dictionaries and grammar and spelling help."
+who = "All enrolled Alamance Community College students"
+how = "Set up a student account with your college credentials."
+source = "https://www.alamancecc.edu/campus-it/technology-tools.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "OrbitNote"
+category = "software"
+summary = "Tool that makes documents more accessible and usable."
+who = "All enrolled Alamance Community College students"
+how = "Set up a student account with your college credentials."
+source = "https://www.alamancecc.edu/campus-it/technology-tools.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EquatIO"
+category = "software"
+summary = "Digital math toolbar with handwriting recognition and read-aloud of equations."
+who = "All enrolled Alamance Community College students"
+how = "Set up a student account with your college credentials."
+source = "https://www.alamancecc.edu/campus-it/technology-tools.php"
+checked = 2026-12-31
+found_by = "script"

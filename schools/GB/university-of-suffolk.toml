@@ -11,3 +11,12 @@ limits = "Areas: family law, wills/trusts/estates, start-up advice; will documen
 source = "https://www.uos.ac.uk/about/legal-advice-centre/what-we-do/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Assistive software (ReadWriteGold)"
+category = "software"
+summary = "Free assistive software such as ReadWriteGold: speech-to-text, text-to-speech, spelling and grammar aids."
+who = "University of Suffolk students"
+source = "https://www.uos.ac.uk/life-at-suffolk/student-life/disability--wellbeing/support-and-advice-for-current-students/"
+checked = 2026-12-31
+found_by = "script"

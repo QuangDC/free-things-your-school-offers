@@ -33,3 +33,13 @@ how = "Log in at the Zoom X portal of the EvH with your EvH user ID"
 source = "https://www.evh-bochum.de/hochschulrechenzentrum.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Barmer Campus-Coach and 7Mind app"
+category = "health"
+summary = "Health programme on stress, addiction, nutrition and fitness, with free access to the 7Mind Study app."
+who = "All EvH students, with any health insurer"
+how = "Register giving Evangelische Hochschule Bochum as your university."
+source = "https://www.evh-bochum.de/beratungsstelle_biss.html"
+checked = 2026-12-31
+found_by = "script"

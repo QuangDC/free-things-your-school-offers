@@ -61,3 +61,85 @@ how = "Apply through UWA's SOS Emergency Grant process after seeking other assis
 limits = "Cannot be used to pay tuition fees."
 source = "https://www.uwa.edu.au/students/support/financial-assistance"
 checked = 2026-12-30
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB installed on your own device for studies, free or funded by UWA."
+who = "UWA students"
+how = "See the Library IT and printing support page."
+source = "https://www.uwa.edu.au/library/help-and-support/it-and-printing-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Mathematica installed on your own device for studies, free or funded by UWA."
+who = "UWA students"
+how = "See the Library IT and printing support page."
+source = "https://www.uwa.edu.au/library/help-and-support/it-and-printing-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "SPSS installed on your own device for studies, free or funded by UWA."
+who = "UWA students"
+how = "See the Library IT and printing support page."
+source = "https://www.uwa.edu.au/library/help-and-support/it-and-printing-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "NVivo installed on your own device for studies, free or funded by UWA."
+who = "UWA students"
+how = "See the Library IT and printing support page."
+source = "https://www.uwa.edu.au/library/help-and-support/it-and-printing-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "SAS installed on your own device for studies, free or funded by UWA."
+who = "UWA students"
+how = "See the Library IT and printing support page."
+source = "https://www.uwa.edu.au/library/help-and-support/it-and-printing-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "EndNote installed on your own device for studies, free or funded by UWA."
+who = "UWA students"
+how = "See the Library IT and printing support page."
+source = "https://www.uwa.edu.au/library/help-and-support/it-and-printing-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Full Adobe Creative Cloud suite, including Photoshop, InDesign, Illustrator and Premiere Pro."
+who = "Higher Degree Research students and specialised courses such as Design or Communications"
+how = "Download the desktop app and sign in with your UniID."
+limits = "Only specialised courses and research students."
+source = "https://www.uwa.edu.au/students/your-studies/adobe-creative-campus"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing, copying and scanning (HDR)"
+category = "printing"
+summary = "Printing, copying and scanning on UWA printers."
+who = "Higher Degree Research students"
+how = "Log a ticket with the IT Service Desk to activate it."
+limits = "Research students only."
+source = "https://www.uwa.edu.au/library/help-and-support/it-and-printing-support/printing-copying-and-scanning-in-the-library"
+checked = 2026-12-31
+found_by = "script"

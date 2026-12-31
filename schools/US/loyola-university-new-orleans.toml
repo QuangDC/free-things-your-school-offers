@@ -31,3 +31,24 @@ limits = "Account is removed after leaving the university; OneDrive data is dele
 source = "https://it.loyno.edu/downloads/microsoft-office-365"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Food pantry"
+category = "food"
+summary = "Iggy's Cupboard: free food, hygiene products and essentials."
+who = "Loyola New Orleans students, faculty and staff"
+how = "Danna Student Center lower level, no appointment needed."
+limits = "Monday to Friday, 10 a.m.-3 p.m."
+source = "https://www.loyno.edu/campus-life/student-services/graduate-student-resources"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Free membership to the Loyola University Sports Complex."
+who = "All students, faculty and staff"
+limits = "Family members pay a discounted rate."
+source = "https://www.loyno.edu/campus-life/student-services/graduate-student-resources"
+checked = 2026-12-31
+found_by = "script"

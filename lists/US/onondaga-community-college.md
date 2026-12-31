@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Onondaga Community College
 
-**4 offers** · [School website](https://www.sunyocc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/onondaga-community-college.toml)
+**5 offers** · [School website](https://www.sunyocc.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/onondaga-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -26,3 +26,7 @@ Details for each one are under its field below.
 ## Printing · 1
 
 - **[Free printing](https://www.sunyocc.edu/helpdesk/printing)**: A number of free printed pages or free printing on campus. 250 black and white pages a semester (75 in winter); no carry-over. Print on campus; the balance shows in a pop-up each time. *For: OCC students.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Counselling](https://www.sunyocc.edu/counseling-community-care-hub/counseling)**: Free, confidential short-term counselling with licensed counselors, plus telepsychiatry. Short-term. Contact the OCC Counseling Center; after hours call (315) 498-2675. *For: All OCC students.* Checked 2026-12-31 ✅ 🤖

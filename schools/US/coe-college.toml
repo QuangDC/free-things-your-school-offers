@@ -20,3 +20,14 @@ how = "Log in to Office 365 with your Coe email account"
 source = "https://www.coe.edu/student-life/student-life-resources/information-technology/faq"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Printing allowance (750 B&W pages/term)"
+category = "printing"
+summary = "Black-and-white printing each term, with printers in labs, library and some halls."
+who = "Coe College students"
+how = "Use any campus printer."
+limits = "Up to 750 single-sided black-and-white pages a term; color pages count extra."
+source = "https://www.coe.edu/what-is-coe-like/student-resources/information-technology/computer-recommendations.html"
+checked = 2026-12-31
+found_by = "script"

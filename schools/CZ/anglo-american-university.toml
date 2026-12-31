@@ -44,3 +44,14 @@ how = "Link on the For current students page"
 source = "https://www.aauni.edu/for-current-students/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "One-to-one, one-hour sessions at the Academic Tutoring Center."
+who = "AAU students"
+how = "Book online at atc.simplybook.me."
+limits = "Semesters and weekdays only."
+source = "https://www.aauni.edu/es/vida-estudiantil/servicios-de-apoyo-al-estudiante/centro-de-tutoria-academica/"
+checked = 2026-12-31
+found_by = "script"

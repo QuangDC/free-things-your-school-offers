@@ -51,3 +51,12 @@ limits = "Can be installed on up to 5 devices, including PC, Mac and mobile."
 source = "https://askus.booleweb.ucc.ie/itsupport/faq/171923"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Mardyke Arena sports and leisure facility."
+who = "All full-time UCC students"
+source = "https://www.ucc.ie/en/esol/newstudents/studentservices/"
+checked = 2026-12-31
+found_by = "script"

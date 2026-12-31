@@ -48,3 +48,14 @@ who = "CUNY students at Brooklyn College"
 source = "https://students.brooklyn.edu/knowledge-base/what-are-some-free-services-available-to-cuny-students/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential personal counselling: individual, group, couples and family sessions, workshops and referrals."
+who = "Brooklyn College students"
+how = "Make an appointment with the Personal Counseling Services office."
+limits = "Individual and group counselling is brief."
+source = "https://www.brooklyn.edu/dosa/health-and-wellness/personal-counseling/services/"
+checked = 2026-12-31
+found_by = "script"

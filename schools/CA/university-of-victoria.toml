@@ -30,3 +30,13 @@ who = "UVic students and employees"
 source = "https://www.uvic.ca/systems/services/pages/microsoft-365.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Software and making workshops"
+category = "learning"
+summary = "Free hands-on workshops on software and hardware, including 3D printing, laser cutting and media production."
+who = "UVic students (most also open to faculty and the public)"
+how = "UVic Libraries workshops; Digital Scholarship Commons."
+source = "https://www.uvic.ca/library/rooms-technology/media-and-making/index.php"
+checked = 2026-12-31
+found_by = "script"

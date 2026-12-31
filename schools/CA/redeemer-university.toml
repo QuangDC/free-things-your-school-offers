@@ -11,3 +11,14 @@ how = "Book on the Tutoring page of the Redeemer App."
 source = "https://www.redeemer.ca/academics/learning-services/tutoring/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Sessions with professional Christian counsellors through the Christian Counselling Centre."
+who = "Redeemer students"
+how = "Information is on the Redeemer App."
+limits = "Four sessions at no cost per academic year."
+source = "https://www.redeemer.ca/campus-life/campus-wellness/"
+checked = 2026-12-31
+found_by = "script"

@@ -21,3 +21,13 @@ who = "Students."
 source = "https://www.dawson.edu/current-students/academic-resources/online-resources.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Student loan repayment help"
+category = "other"
+summary = "Free help from Inceptia counsellors with repaying student loans and avoiding delinquency."
+who = "Dawson Community College student borrowers"
+how = "Call an Inceptia counselor at 855-471-1614."
+source = "https://www.dawson.edu/cost-affordability/financial-aid.html/title/loan-counseling"
+checked = 2026-12-31
+found_by = "script"

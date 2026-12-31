@@ -11,3 +11,33 @@ how = "Visit The Learning Center, call 217-786-2354 or use Brainfuse in Canvas."
 source = "https://www.llcc.edu/learning-center"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TalkSpace online therapy"
+category = "health"
+summary = "Live video sessions plus unlimited text, voice and video messaging with a therapist."
+who = "LLCC students"
+how = "Sign up through TalkSpace."
+limits = "Two free 30-minute live video sessions a month."
+source = "https://www.llcc.edu/new-returning-transfer/student-services/office-student-success/student-engagement-wellbeing/student-wellbeing"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Calm premium app"
+category = "health"
+summary = "Premium access to the Calm app for stress, sleep and mindfulness."
+who = "LLCC students"
+how = "Email StudentCare@llcc.edu to sign up."
+source = "https://www.llcc.edu/new-returning-transfer/student-services/office-student-success/student-engagement-wellbeing/student-wellbeing"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus events"
+category = "culture"
+summary = "At least one event a week from the Logger Activities Board, such as crafts, speakers and culture."
+who = "LLCC students"
+source = "https://www.llcc.edu/new-returning-transfer/student-services/office-student-success/student-engagement-wellbeing/logger-activities-board"
+checked = 2026-12-31
+found_by = "script"

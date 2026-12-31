@@ -22,3 +22,13 @@ how = "Contact the Center for Academic Success and Excellence (CASE) or the Writ
 source = "https://millsaps.edu/academics/student-success-services/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "Free membership and programs at the Hall Activities Center: fitness and weight equipment, aerobics room and sports courts."
+who = "Millsaps students, faculty and staff"
+how = "Hall Activities Center."
+source = "https://millsaps.edu/campus-life/fitness-health/"
+checked = 2026-12-31
+found_by = "script"

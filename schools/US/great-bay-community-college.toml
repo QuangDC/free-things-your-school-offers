@@ -11,3 +11,14 @@ how = "Heron's Nest in the Student Success Center, whenever the building is open
 source = "https://www.greatbay.edu/student-life/wellness/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "BetterMynd teletherapy"
+category = "health"
+summary = "Free online therapy sessions through BetterMynd."
+who = "Current Great Bay Community College students"
+how = "Register at BetterMynd."
+limits = "Three 50-minute sessions."
+source = "https://www.greatbay.edu/student-life/mental-wellbeing/"
+checked = 2026-12-31
+found_by = "script"

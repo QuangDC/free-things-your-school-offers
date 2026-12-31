@@ -3,13 +3,13 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-142 offers · 132 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+146 offers · 136 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [YNAB for college students](https://www.ynab.com/college): Plan your budget and follow what you spend.
 
-## United States · 81 schools
+## United States · 83 schools
 
 - **Aquinas College**: [Tax return help](https://www.aquinas.edu/academics/accounting/volunteer-income-tax-assistance-program.html) 🤖
 - **Bakersfield College**: [Immigration legal services](https://www.bakersfieldcollege.edu/campus-life/student-communities/undocumented-students/legal-services.html) 🤖
@@ -72,6 +72,7 @@
 - **Texas State University**: [Attorney for Students](https://attorney.dos.txst.edu/)
 - **Texas Woman's University**: [Legal help](https://twu.edu/legal-services/) 🤖
 - **University at Buffalo**: [Free legal consultations](https://sa.buffalo.edu/services/legal-consultations)
+- **University of California San Diego**: [Legal help](https://students.ucsd.edu/sponsor/student-legal/student-services/index.html) 🤖
 - **University of Central Florida**: [Student Legal Services](https://sls.sdes.ucf.edu/faq/)
 - **University of Florida**: [Student Legal Services](https://studentlegalservices.ufl.edu/eligibility-rules/), [Free notary service](https://studentlegalservices.ufl.edu/services/)
 - **University of Kentucky**: [Student Government legal services](https://uknow.uky.edu/student-news/resources-every-uk-student-should-know-about)
@@ -87,6 +88,7 @@
 - **University of Wisconsin System**: [Legal help](https://www.wisconsin.edu/legal-support/) 🤖
 - **University of Wisconsin-Milwaukee**: [UWM Free Store](https://uwm.edu/deanofstudents/student-resources/resources/), [Law for Learners legal help](https://uwm.edu/deanofstudents/student-resources/resources/)
 - **University of Wisconsin-Stevens Point**: [Legal help](https://www.uwsp.edu/dean-of-students/sls/) 🤖
+- **University of Wisconsin-Superior**: [Free Store](https://uwsuper.edu/student-life/support-and-services/free-store/) 🤖
 - **University of Wisconsin-Whitewater**: [Legal help](https://www.uww.edu/students) 🤖
 - **University of Wisconsin–Parkside**: [Legal help](https://www.uwp.edu/currentstudent/onlinestudentresources/) 🤖
 - **University of Wyoming**: [Student Legal Services](https://www.uwyo.edu/studentatty/index.html)
@@ -119,9 +121,10 @@
 - **University of Westminster**: [Legal help](https://www.westminster.ac.uk/about-us/visit-us/legal-advice-clinic) 🤖
 - **University of Winchester**: [Student advice centre](https://www.winchester.ac.uk/Winchester-Student-Union/) 🤖
 
-## Canada · 4 schools
+## Canada · 5 schools
 
 - **Laurentian University of Sudbury**: [Free Store (clothes and household items)](https://laurentian.ca/services/support/free-store) 🤖
+- **Mount Royal University**: [Tax return help](https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/InternationalEducation/InternationalStudentSupports/index.htm) 🤖
 - **Toronto Metropolitan University**: [Legal help](https://www.torontomu.ca/current-students/personal-information/transitioning/) 🤖
 - **University of Toronto**: [U of T Free Store](https://www.fs.utoronto.ca/sustainability/free-store/), [UTSU tax clinics](https://www.utsu.ca/)
 - **University of Waterloo**: [Student Legal Protection Program](https://wusa.ca/wusa-101-free-legal-services-for-students/)
@@ -133,6 +136,10 @@
 ## El Salvador · 1 school
 
 - **Universidad Pedagógica de El Salvador**: [Legal help (Asesoría Jurídica)](https://www.pedagogica.edu.sv/beneficios/asesoria-juridica/) 🤖
+
+## France · 1 school
+
+- **Nantes Université**: [Legal help](https://www.univ-nantes.fr/vie-de-campus/aides-sociales-financieres/consultations-gratuites-avec-des-avocates-et-avocats-specialises) 🤖
 
 ## Germany · 5 schools
 

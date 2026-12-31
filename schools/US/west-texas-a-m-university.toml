@@ -23,3 +23,13 @@ limits = "Up to 5 computers and 5 mobile devices; ends when you leave the univer
 source = "https://www.wtamu.edu/it/office365.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "TELUS student mental health support"
+category = "health"
+summary = "24/7 mental health support by chat, phone, video or in person, with peer support and a resource library."
+who = "West Texas A&M students"
+how = "Download the TELUS app and choose West Texas A&M as your school."
+source = "https://www.wtamu.edu/student-support/counseling-services/index.html"
+checked = 2026-12-31
+found_by = "script"

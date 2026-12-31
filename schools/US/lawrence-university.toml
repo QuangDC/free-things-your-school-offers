@@ -12,3 +12,14 @@ limits = "Reactivate every year."
 source = "https://www.lawrence.edu/library/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Books and articles from other libraries for academic research."
+who = "Current Lawrence students, faculty and staff"
+how = "Submit an interlibrary loan request."
+limits = "Only one chapter of a book can be copied."
+source = "https://www.lawrence.edu/library/borrow-request/"
+checked = 2026-12-31
+found_by = "script"

@@ -12,3 +12,13 @@ limits = "Covers 10 facilities in Fukuyama city"
 source = "https://www.heisei-u.ac.jp/campuslife/campusmembers/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "School bus (スクールバス)"
+category = "transport"
+summary = "Free school bus from the west exit of JR Kannabe station, about 10 minutes."
+who = "Fukuyama Heisei University students"
+how = "Board at JR Kannabe station west exit."
+source = "https://www.heisei-u.ac.jp/campuslife/tsuugaku/"
+checked = 2026-12-31
+found_by = "script"

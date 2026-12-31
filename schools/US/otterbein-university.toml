@@ -53,3 +53,46 @@ how = "Get it from the university's OnTheHub portal."
 source = "https://www.otterbein.edu/information-technology/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Cardinal 24/7 Connect"
+category = "health"
+summary = "Phone line to a licensed mental health professional at any time, from anywhere in the US."
+who = "Enrolled Otterbein students"
+how = "Call (833) 434-1217."
+source = "https://www.otterbein.edu/counseling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term individual counselling at the Otterbein Counseling Center."
+who = "Otterbein students"
+how = "Contact the Counseling Center."
+limits = "Short-term model; typically 3 to 6 sessions."
+source = "https://www.otterbein.edu/counseling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "COTA Plus rides to health providers"
+category = "transport"
+summary = "On-demand rides throughout Westerville, including to Mount Carmel health providers."
+who = "Otterbein students"
+how = "Use promo code COTAOTT in COTA Plus."
+limits = "Westerville only."
+source = "https://www.otterbein.edu/campus-life/health-and-wellness/student-health-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Sexual health consultation"
+category = "health"
+summary = "Confidential virtual consultation with a nurse practitioner on contraception and sexual health."
+who = "Otterbein students"
+how = "Book at proactivefunctionalcare.com, Otterbein Student Health Schedule."
+limits = "Consultation only is stated as free."
+source = "https://www.otterbein.edu/campus-life/health-and-wellness/student-health-services/"
+checked = 2026-12-31
+found_by = "script"

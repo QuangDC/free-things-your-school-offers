@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Lancaster University
 
-**2 offers** · [School website](https://www.lancaster.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/lancaster-university.toml)
+**3 offers** · [School website](https://www.lancaster.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/lancaster-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,3 +18,7 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://www.lancaster.ac.uk/library/visit/)**: The Lancaster library lets students borrow laptops for short stays in the library. Up to 3 hours at a time. *For: Students.* Checked 2026-12-30 ❔ 🤖
+
+## Help with classes · 1
+
+- **[Digital skills training](https://www.lancaster.ac.uk/embed-digital/digital-essentials/accessing-software-and-it-equipment/index.php)**: Software training sessions and online courses, with a Digital Skills Certificate. Book sessions or take the online courses. *For: Lancaster students and staff.* Checked 2026-12-31 ✅ 🤖

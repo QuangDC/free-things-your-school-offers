@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Mount Holyoke College
 
-**6 offers** · [School website](https://www.mtholyoke.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/mount-holyoke-college.toml)
+**7 offers** · [School website](https://www.mtholyoke.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/mount-holyoke-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -31,3 +31,7 @@ Details for each one are under its field below.
 ## Getting around · 1
 
 - **[Five College free bus](https://www.mtholyoke.edu/student-experience)**: Free bus service linking the five colleges in the consortium. *For: Mount Holyoke students.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Counselling](https://www.mtholyoke.edu/student-experience/living-campus/health-counseling-and-wellness/be-well-mount-holyoke)**: Free, confidential support from the Counseling Service, including drop-in sessions around campus. Visit Drop-in Talkin' at spaces around campus. *For: Mount Holyoke students.* Checked 2026-12-31 ✅ 🤖

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Montclair State University
 
-**7 offers** · [School website](https://www.montclair.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/montclair-state-university.toml)
+**8 offers** · [School website](https://www.montclair.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/montclair-state-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -31,8 +31,9 @@ Details for each one are under its field below.
 
 - **[Bus, shuttle or transit rides](https://inside.montclair.edu/administration/university-facilities/parking-services/resident-commuter-parking)**: Free campus shuttle from outer parking lots to the core of campus. Board the shuttle at Lot 45, 60, 61 or 62. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Food · 1
+## Food · 2
 
+- **[Food Champion Program](https://inside.montclair.edu/health-safety-wellness/hunger-free-campus)**: Notifications to pick up free leftover food from catered campus events. Only when food is available. Enroll in the Food Champion Canvas course. *For: Montclair State students who opt in.* Checked 2026-12-31 ✅ 🤖
 - **[Food pantry](https://inside.montclair.edu/health-safety-wellness/hunger-free-campus/our-food-pantries)**: Groceries from the school's food pantry. Items depend on current inventory. Register on PantrySoft, then visit Blanton Hall 1200 or Talbott Hall T0003 (Bloomfield). *For: Students, faculty and staff.* Checked 2026-12-30 ✅ 🤖
 
 ## Finding a job · 1

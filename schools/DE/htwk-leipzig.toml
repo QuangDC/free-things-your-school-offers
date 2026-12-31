@@ -23,3 +23,24 @@ limits = "Private devices only"
 source = "https://itsz.htwk-leipzig.de/dienste/software/antiviren-software"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB, Simulink and many toolboxes, also on your own computer at home."
+who = "HTWK students and staff"
+how = "Register an Individual licence on the MathWorks MATLAB portal."
+limits = "Licence must be re-authorised once a year."
+source = "https://itsz.htwk-leipzig.de/dienste/software/matlab"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Equipment loans (Technik-Ausleihe)"
+category = "hardware"
+summary = "Borrow tech equipment at the university library."
+who = "HTWK students"
+how = "Borrow at the university library."
+source = "https://www.htwk-leipzig.de/studieren/im-studium"
+checked = 2026-12-31
+found_by = "script"

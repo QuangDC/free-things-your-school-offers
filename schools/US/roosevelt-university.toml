@@ -81,3 +81,35 @@ limits = "Scans may convert less accurately; converted files are deleted automat
 source = "https://www.roosevelt.edu/current-students/support-services/sensusaccess"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Counseling Center: individual therapy, group counselling, crisis care, workshops and consultation."
+who = "Currently enrolled Roosevelt University students"
+how = "Start with an initial consultation appointment."
+limits = "Referral to outside providers if the need is beyond the centre."
+source = "https://www.roosevelt.edu/index%2ephp/current-students/student-services/counseling-center"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Virtual health platform with teletherapy, 24/7 support, and licensed doctors and therapists."
+who = "All Roosevelt students"
+how = "Use a computer, phone or other mobile device from anywhere in the US."
+source = "https://www.roosevelt.edu/current-students/support-services/safety-health-wellness"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Printing allowance"
+category = "printing"
+summary = "A limited free printing allowance at the start of each semester (GreenPrint)."
+who = "Current Roosevelt students"
+how = "Print in open labs, the library or from your own computer."
+limits = "Unused allowance expires each semester."
+source = "https://mobile.roosevelt.edu/new_student_orientation/new_student_tech_guide/index"
+checked = 2026-12-31
+found_by = "script"

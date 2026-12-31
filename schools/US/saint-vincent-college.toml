@@ -10,3 +10,14 @@ who = "Students."
 source = "https://www.stvincent.edu/student-life/commuter-students.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Computer repair and tech support"
+category = "other"
+summary = "Free help with your own computer, such as virus removal, optimisation and hardware diagnostics or repair."
+who = "Students, faculty and staff"
+how = "Bring the computer to the IT Service Desk and sign a liability waiver."
+limits = "Best-effort basis; usually 2-4 business days."
+source = "https://www.stvincent.edu/student-life/student-services/campus-technology.html"
+checked = 2026-12-31
+found_by = "script"

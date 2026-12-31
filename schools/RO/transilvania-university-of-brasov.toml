@@ -45,3 +45,25 @@ limits = "Campus-wide licence; individual licence name is MATLAB (Individual)."
 source = "https://unitbv.ro/servicii-it.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Health care (Asistență medicală)"
+category = "health"
+summary = "Free medical care at the student dispensary on campus."
+who = "Transilvania University of Brașov students"
+how = "Memo complex, str. Memorandului 43; bring ID card and student card."
+limits = "Monday to Friday, 8:00-16:00."
+source = "https://unitbv.ro/studenti/administrative/asistenta-medicala.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Dental care (Cabinet stomatologic)"
+category = "health"
+summary = "Free preventive and curative dental care: check-ups, caries prevention and treatment of simple caries."
+who = "Transilvania University of Brașov students"
+how = "Dental office, Memo complex, str. Memorandului 43."
+limits = "Monday to Friday, 8:00-16:00."
+source = "https://unitbv.ro/studenti/administrative/asistenta-medicala.html"
+checked = 2026-12-31
+found_by = "script"

@@ -32,3 +32,24 @@ limits = "Limited number, lent for a semester, first come, first served."
 source = "https://www.vhcc.edu/student-resources"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "CollegeExpress bus"
+category = "transport"
+summary = "Direct bus to the college from stops in Bristol, Washington County and Smyth County."
+who = "VHCC students with a student ID"
+how = "Enroll as a rider; email CollegeExpress@vhcc.edu with questions."
+limits = "Monday to Thursday; space limited to 40 students."
+source = "https://www.vhcc.edu/college-express-free-campus-transportation"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Movies, plays and concerts (Arts Array)"
+category = "culture"
+summary = "Free movies, plays and concerts from the Arts Array calendar."
+who = "VHCC students"
+how = "Show your student ID."
+source = "https://www.vhcc.edu/student-perks-events"
+checked = 2026-12-31
+found_by = "script"

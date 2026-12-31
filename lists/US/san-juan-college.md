@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # San Juan College
 
-**7 offers** · [School website](https://www.sanjuancollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/san-juan-college.toml)
+**8 offers** · [School website](https://www.sanjuancollege.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/san-juan-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -35,3 +35,7 @@ Details for each one are under its field below.
 
 - **[Campus gym](https://www.sanjuancollege.edu/student-life/housing/)**: Free gym membership for residents of Nizhóní Sunrise Suites. Stated only for residence hall residents. *For: Residents of Nizhóní Sunrise Suites.* Checked 2026-12-30 ✅ 🤖
 - **[Counselling](https://www.sanjuancollege.edu/support/counseling/)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Everything else · 1
+
+- **[Technology coaching](https://mysjc.sanjuancollege.edu/techguide/)**: One-on-one tech support for Canvas, software setup and laptop loans. Visit Room 1611M or email techcoach@sanjuancollege.edu. *For: San Juan College students.* Checked 2026-12-31 ✅ 🤖

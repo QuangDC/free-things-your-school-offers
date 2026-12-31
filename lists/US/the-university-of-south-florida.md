@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # the University of South Florida
 
-**3 offers** · [School website](https://www.usf.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/the-university-of-south-florida.toml)
+**5 offers** · [School website](https://www.usf.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/the-university-of-south-florida.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[LinkedIn Learning](https://www.usf.edu/student-affairs/student-government/tampa-sg/tampa-services-involvement/academic-toolbox.aspx)
+[LinkedIn Learning](https://www.usf.edu/student-affairs/student-government/tampa-sg/tampa-services-involvement/academic-toolbox.aspx), [TimelyCare](https://www.usf.edu/student-affairs/counseling-center/)
 
 Details for each one are under its field below.
 
@@ -22,3 +22,11 @@ Details for each one are under its field below.
 ## Printing · 1
 
 - **[Free printing](https://lib.usf.edu/services/printing/)**: A number of free printed pages or free printing on campus. Up to $3 a day free (about 22 black-and-white pages); colour may cost extra. Print with your USF ID. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Getting around · 1
+
+- **[Campus shuttle bus](https://www.usf.edu/campus-life/campus-resources.aspx)**: Free rides on the USF Bull Runner with the USFCard. Show your USFCard. *For: USFCard holders.* Checked 2026-12-31 🤖
+
+## Health, counselling and gym · 1
+
+- **[TimelyCare](https://www.usf.edu/student-affairs/counseling-center/)**: Free telehealth mental health services, including TalkNow, around the clock. Sign in with your USF email, or call 813-974-2831 and choose option 3. *For: USF students.* Checked 2026-12-31 ✅ 🤖

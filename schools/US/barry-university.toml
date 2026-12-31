@@ -10,3 +10,14 @@ who = "Students and staff."
 source = "https://www.barry.edu/en/campus-recreation/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential short-term counselling, in person or virtual, with walk-in crisis appointments."
+who = "Currently enrolled Barry University students"
+how = "Call 305-899-3950 or visit Landon 304."
+limits = "Fees for psychological assessment and psychiatric care unless on the university health insurance."
+source = "https://www.barry.edu/en/counseling-and-psychological-services/"
+checked = 2026-12-31
+found_by = "script"

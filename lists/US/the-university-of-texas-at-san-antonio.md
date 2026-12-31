@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # The University of Texas at San Antonio
 
-**9 offers** · [School website](https://www.utsa.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/the-university-of-texas-at-san-antonio.toml)
+**12 offers** · [School website](https://www.utsa.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/the-university-of-texas-at-san-antonio.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -36,7 +36,10 @@ Details for each one are under its field below.
 
 - **[Bus, shuttle or transit rides](https://hcap.utsa.edu/student-success/)**: Rides on a campus shuttle or local public transport. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Health, counselling and gym · 2
+## Health, counselling and gym · 5
 
+- **[Condoms and sexual health supplies](https://www.utsa.edu/students/wellbeing/services/sexual-health.html)**: Condoms and other sexual health supplies from Wellbeing Services. H-E-B Student Union 2.206 or email wellbeing.education@utsa.edu. *For: UTSA students.* Checked 2026-12-31 ✅ 🤖
 - **[Counseling and mental health (Wellness 360)](https://www.utsa.edu/students/wellbeing/services/counseling.html)**: Counseling and mental health services from Wellness 360 at UTSA. Individual short-term counseling is up to 6 sessions per semester. Contact Wellness 360 Counseling and Psychiatry Services. *For: Registered UTSA students.* Checked 2026-12-31 ✅ 🤖
+- **[Health care](https://www.utsa.edu/students/wellbeing/services/health.html)**: Medical and healthcare services from Wellness 360 at no cost. Through the MyHealth portal. *For: All registered UTSA students.* Checked 2026-12-31 ✅ 🤖
+- **[Menstrual products](https://www.utsa.edu/students/wellbeing/quick/Wellbeing-Product-Distribution.html)**: Menstrual hygiene products in dispensers around campus. For emergencies only. Dispensers in campus bathrooms. *For: All UTSA students.* Checked 2026-12-31 ✅ 🤖
 - **[TimelyCare](https://www.utsa.edu/students/wellbeing/services/timelycare.html)**: Online counselling and health support. 24/7 on-demand support; 9 scheduled counselling visits per year. Download the TimelyCare app and select your school. *For: Students.* Checked 2026-12-30 ✅ 🤖

@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of South Carolina Aiken
 
-**4 offers** · [School website](https://www.usca.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-south-carolina-aiken.toml)
+**5 offers** · [School website](https://www.usca.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-south-carolina-aiken.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.usca.edu/departments/technology-services/help-desk/new-students/what-to-bring-to-campus/)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.usca.edu/departments/technology-services/help-desk/new-students/what-to-bring-to-campus/)**: Free download of the full Office 365 version. Up to 5 devices. Download Office 365 and log in with your USCA credentials. *For: USCA students.* Checked 2026-12-31 ✅ 🤖
 
 ## Laptops and equipment to borrow · 1
 

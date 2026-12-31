@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Massachusetts Boston
 
-**8 offers** · [School website](https://www.umb.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-massachusetts-boston.toml)
+**9 offers** · [School website](https://www.umb.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/university-of-massachusetts-boston.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 5
+## Software and subscriptions · 6
 
-[Mathematica through Wolfram agreement](http://www.umb.edu/it/software-systems/student-it-discounts/), [MATLAB with 16 modules](http://www.umb.edu/it/software-systems/student-it-discounts/), [Microsoft 365](https://www.umb.edu/it/software-systems/email/office-365/), [NVivo](http://www.umb.edu/it/software-systems/student-it-discounts/), [Windows 11 Education Edition](http://www.umb.edu/it/software-systems/student-it-discounts/)
+[LinkedIn Learning](https://www.umb.edu/it/software-systems/admin-systems/onedrive/), [Mathematica through Wolfram agreement](http://www.umb.edu/it/software-systems/student-it-discounts/), [MATLAB with 16 modules](http://www.umb.edu/it/software-systems/student-it-discounts/), [Microsoft 365](https://www.umb.edu/it/software-systems/email/office-365/), [NVivo](http://www.umb.edu/it/software-systems/student-it-discounts/), [Windows 11 Education Edition](http://www.umb.edu/it/software-systems/student-it-discounts/)
 
 Details for each one are under its field below.
 
@@ -19,6 +19,10 @@ Details for each one are under its field below.
 
 - **[Mathematica through Wolfram agreement](http://www.umb.edu/it/software-systems/student-it-discounts/)**: Wolfram Mathematica, free to users under the university's licence agreement with Wolfram. Depends on the university's agreement with Wolfram. *For: UMass Boston students.* Checked 2026-12-31 ✅ 🤖
 - **[NVivo](http://www.umb.edu/it/software-systems/student-it-discounts/)**: Software for analysing qualitative and mixed-methods research data. Download it at umb.onthehub.com. *For: UMass Boston students.* Also for: Writing, languages, journalism and humanities. Checked 2026-12-31 ✅ 🤖
+
+## Business, economics and marketing · 1
+
+- **[LinkedIn Learning](https://www.umb.edu/it/software-systems/admin-systems/onedrive/)**: Video courses on many topics, signed in with the university account. Log in with your UMass Boston email and password. *For: UMass Boston students, faculty and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-31 ✅ 🤖
 
 ## Papers, notes and storage · 1
 

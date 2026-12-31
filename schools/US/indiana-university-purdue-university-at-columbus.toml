@@ -30,3 +30,13 @@ how = "Start at timelycare.com/IU."
 source = "https://columbus.iu.edu/campus-life/mental-health-support/index.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "3D printing"
+category = "other"
+summary = "3-D Printing Lab with five 3D printers, free to use."
+who = "IU Columbus students, faculty and staff"
+how = "Room CC233."
+source = "https://columbus.iu.edu/campus-life/3dprinting/index.html"
+checked = 2026-12-31
+found_by = "script"

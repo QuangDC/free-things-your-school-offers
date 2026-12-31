@@ -99,3 +99,24 @@ how = "Catch the shuttle from Footscray Train Station to Footscray Park, or from
 limits = "Only two routes are listed."
 source = "https://www.vu.edu.au/current-students/advice-support/cost-of-living-financial-support"
 checked = 2026-12-30
+
+[[offers]]
+name = "Dashlane Premium"
+category = "software"
+summary = "Premium password manager for all your devices, for study, work and personal life."
+who = "All VU students and staff"
+how = "Sign up for a free student account via VU's online safety page."
+source = "https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/online-safety-security"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Swimming lessons"
+category = "health"
+summary = "Weekly 45-minute swimming class for any level at Footscray Park Aquatic Centre."
+who = "VU students"
+how = "Email to register a spot."
+limits = "Classes run Monday to Friday and Sunday."
+source = "https://www.vu.edu.au/student-experience/activities-opportunities/sport-wellbeing/free-swimming-lessons-for-students"
+checked = 2026-12-31
+found_by = "script"

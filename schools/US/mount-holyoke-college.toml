@@ -64,3 +64,13 @@ limits = "Benefit applies only at participating museums; some benefits are disco
 source = "https://artmuseum.mtholyoke.edu/students/free-student-membership/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential support from the Counseling Service, including drop-in sessions around campus."
+who = "Mount Holyoke students"
+how = "Visit Drop-in Talkin' at spaces around campus."
+source = "https://www.mtholyoke.edu/student-experience/living-campus/health-counseling-and-wellness/be-well-mount-holyoke"
+checked = 2026-12-31
+found_by = "script"

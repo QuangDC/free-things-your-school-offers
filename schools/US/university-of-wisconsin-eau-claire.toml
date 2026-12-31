@@ -50,3 +50,13 @@ who = "Students."
 source = "https://www.uwec.edu/offices-services/counseling-services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Technology training"
+category = "learning"
+summary = "One-on-one sessions, group workshops and videos on Microsoft 365, multimedia tools, Canva, Canvas and other software."
+who = "UW-Eau Claire students, staff and faculty"
+how = "Send a training request to LTS Training."
+source = "https://www.uwec.edu/offices-services/learning-and-technology-services/it-services-for-blugolds"
+checked = 2026-12-31
+found_by = "script"

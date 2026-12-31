@@ -64,3 +64,22 @@ how = "Download from Microsoft Office 365; the download instructions are linked 
 source = "https://www.lccc.wy.edu/services/technology/index.aspx"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Student Health Clinic with assessment of minor illnesses and referrals."
+who = "LCCC students in at least one credit course"
+how = "College Community Center, Room 129."
+source = "https://www.lccc.wy.edu/services/student-health-services/index.aspx"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Intramural sports"
+category = "other"
+summary = "Recreational sports teams."
+who = "LCCC students and employees"
+source = "https://www.lccc.wy.edu/currentStudents_landing.aspx"
+checked = 2026-12-31
+found_by = "script"

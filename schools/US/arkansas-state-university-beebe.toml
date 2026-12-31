@@ -21,3 +21,24 @@ limits = "Each person is allotted five free downloads to any PC or mobile device
 source = "https://www.asub.edu/technical-support/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Read&Write"
+category = "software"
+summary = "Toolbar that reads text aloud and helps with reading, writing and study."
+who = "All ASU-Beebe students, staff and faculty"
+how = "Download it; see the Office of Disability Services page."
+source = "https://www.asub.edu/assistive-software-technology/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential counselling services: crisis help, mental health programs and referrals."
+who = "ASU-Beebe students"
+how = "Use the appointment or self-referral form."
+limits = "Short-term, intermittent therapy; referrals for longer-term needs."
+source = "https://www.asub.edu/counseling/"
+checked = 2026-12-31
+found_by = "script"

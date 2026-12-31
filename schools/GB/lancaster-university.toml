@@ -21,3 +21,13 @@ how = "Open the AppsAnywhere portal and launch the title you need."
 limits = "Off campus some software needs the VPN or MyLab; MyDesktop gives a virtual PC for some titles."
 source = "https://www.lancaster.ac.uk/embed-digital/digital-essentials/accessing-software-and-it-equipment/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Digital skills training"
+category = "learning"
+summary = "Software training sessions and online courses, with a Digital Skills Certificate."
+who = "Lancaster students and staff"
+how = "Book sessions or take the online courses."
+source = "https://www.lancaster.ac.uk/embed-digital/digital-essentials/accessing-software-and-it-equipment/index.php"
+checked = 2026-12-31
+found_by = "script"

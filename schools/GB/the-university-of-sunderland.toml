@@ -20,3 +20,13 @@ how = "Borrow with your campus card."
 source = "https://www.sunderland.ac.uk/student-life/welcome-hub/campus-card"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Wellbeing support"
+category = "health"
+summary = "Free, confidential emotional and mental health support; refer yourself to the Wellbeing service."
+who = "All University of Sunderland students"
+how = "Refer yourself to the Wellbeing service."
+source = "https://www.sunderland.ac.uk/student-life/support-and-wellbeing/wellbeing-support"
+checked = 2026-12-31
+found_by = "script"

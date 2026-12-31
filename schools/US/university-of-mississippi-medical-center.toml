@@ -19,3 +19,14 @@ who = "UMMC students"
 source = "https://umc.edu/sod/Students/Current%20Students/SOD-Student-Affairs/Accepted-Applicants/Computers.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Student Counseling and Wellness Center appointments."
+who = "All UMMC students"
+how = "See the Student Counseling Services page."
+limits = "Visiting students on rotation are not covered."
+source = "https://umc.edu/Office%20of%20Academic%20Affairs/For-Students/Student%20Affairs/Student-Counseling-and-Wellness-Center/Student-Counseling-and-Wellness-Center.html"
+checked = 2026-12-31
+found_by = "script"

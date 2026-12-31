@@ -34,3 +34,45 @@ limits = "Ends when you graduate or your attendance status changes."
 source = "https://its.eckerd.edu/for-students"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Computer support for students"
+category = "other"
+summary = "Free diagnostic help with problems on your own device."
+who = "Eckerd students"
+how = "Bring the device and charger to ITS in person."
+limits = "Devices under warranty get a diagnosis only."
+source = "https://www.eckerd.edu/its/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Equipment loans"
+category = "hardware"
+summary = "Borrow laptops, cameras, projectors, screens and other equipment from ITS at no charge."
+who = "Eckerd students"
+how = "Bring your Eckerd ID and sign the rental agreement at ITS."
+limits = "Short durations only."
+source = "https://www.eckerd.edu/its/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Peer mentors and course tutors help with assignments in most subjects, all free."
+who = "Eckerd students"
+source = "https://www.eckerd.edu/academics/tutors/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Seed Library"
+category = "other"
+summary = "Free vegetable, herb, flower and wildflower seeds for gardening."
+who = "Eckerd community members"
+how = "First floor of the Eckerd Library, under the main stairwell."
+limits = "Up to 3 seed packets at a time."
+source = "https://seeds.eckerd.edu/"
+checked = 2026-12-31
+found_by = "script"

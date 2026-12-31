@@ -11,3 +11,23 @@ limits = "1 hour per subject or skill area per week, depending on tutor availabi
 source = "https://library.nic.bc.ca/PeerTutoring"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office apps for Windows, Mac and mobile."
+who = "North Island College students"
+how = "Sign in at office.com with your student email and install."
+limits = "Up to 5 devices; ends at graduation."
+source = "https://library.nic.bc.ca/studenttech/office"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential support from college counsellors, including personal counselling."
+who = "Registered NIC students"
+source = "https://www.nic.bc.ca/supports-and-services/wellness-and-safety/counselling.html"
+checked = 2026-12-31
+found_by = "script"

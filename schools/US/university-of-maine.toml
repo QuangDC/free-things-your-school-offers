@@ -31,3 +31,25 @@ how = "Contact the Student Government legal service."
 limits = "Requires the student activity fee; court representation is not free."
 source = "https://umaine.edu/studentsuccesshub/health-wellness/student-support-services-and-accessibility/"
 checked = 2026-12-30
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Counselling Center sessions in Cutler Health Center."
+who = "Students enrolled at UMaine and in the state of Maine"
+how = "Call 207-581-1392 or walk in."
+limits = "No session limit."
+source = "https://umaine.edu/counseling/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Uwill teletherapy"
+category = "health"
+summary = "Online therapy sessions, tele-crisis management and wellness resources."
+who = "UMaine students"
+how = "Log in with your @maine.edu email."
+limits = "4 free therapy sessions."
+source = "https://umaine.edu/counseling/campus-partners/"
+checked = 2026-12-31
+found_by = "script"

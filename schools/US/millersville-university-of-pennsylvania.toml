@@ -22,3 +22,25 @@ how = "Go to The HUB on campus during weekday opening hours."
 source = "https://www.millersville.edu/sa/student-resources/dining-resources.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 for enrolled students, with installs on personal computers and tablets and OneDrive storage."
+who = "Enrolled Millersville students"
+how = "Sign in through the MU Logins page."
+limits = "Up to 5 computers or tablets; access ends when you leave (graduates get 3 months)."
+source = "https://wiki.millersville.edu/spaces/ittac/pages/42372418/Microsoft+365"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Free access to Adobe Creative Cloud apps."
+who = "Millersville students"
+how = "Register at Millersville.edu/getstudentadobe with your university email."
+limits = "Resets each year before fall; register again."
+source = "https://wiki.millersville.edu/spaces/ittac/pages/17957467/Adobe+Creative+Cloud+Suite"
+checked = 2026-12-31
+found_by = "script"

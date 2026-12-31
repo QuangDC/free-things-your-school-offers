@@ -61,3 +61,34 @@ limits = "Personal devices only, not library or lab computers. Service Desk supp
 source = "https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/microsoft-azure"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Office Specialist certification"
+category = "learning"
+summary = "Training and exams for Microsoft Office Specialist certificates through the Digital Academy."
+who = "Westminster students"
+how = "Go to the Microsoft Office Specialist course page."
+limits = "Places are limited each year; exams are monthly."
+source = "https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/microsoft-office-specialist-course"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Adobe Certified Associate certification"
+category = "learning"
+summary = "Adobe certification course offered to students."
+who = "Westminster students"
+how = "See the Adobe Certified Associate course page."
+source = "https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/microsoft-office-specialist-course"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Potential.ly online courses"
+category = "career"
+summary = "Online tool with courses to explore your strengths, preferences and competencies."
+who = "Westminster students"
+how = "Go to the Get Digital page."
+source = "https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/microsoft-office-specialist-course"
+checked = 2026-12-31
+found_by = "script"

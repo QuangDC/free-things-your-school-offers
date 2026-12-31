@@ -11,3 +11,13 @@ how = "Sign in with your student account, the same way as for other Microsoft se
 source = "https://www.uu.se/student/it-for-studenter/generativ-ai-och-studier"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Stata"
+category = "software"
+summary = "Statistics and data analysis software through the university licence, for coursework and theses."
+who = "Uppsala University students"
+how = "Log in on the university software page to download."
+source = "https://www.uu.se/en/students/it-for-students/software"
+checked = 2026-12-31
+found_by = "script"

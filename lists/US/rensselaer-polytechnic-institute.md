@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Rensselaer Polytechnic Institute
 
-**5 offers** · [School website](https://www.rpi.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/rensselaer-polytechnic-institute.toml)
+**6 offers** · [School website](https://www.rpi.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/rensselaer-polytechnic-institute.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,6 +22,10 @@ Details for each one are under its field below.
 ## AI tools · 1
 
 - **[ChatGPT](https://lally.rpi.edu/student-life)**: AI chatbot for coursework, research and professional tasks. Use under RPI's approved use agreement and course academic integrity rules. Create a ChatGPT account with your RPI email, then sign in with RPI credentials to authenticate. *For: Lally School students.* Checked 2026-12-31 ❔ 🤖
+
+## Books and library · 1
+
+- **[Interlibrary loan and article delivery](https://library.rpi.edu/use-libraries/interlibrary-loan)**: Articles scanned and emailed, and books from other libraries, mostly at no charge. Costs above the $20 library subsidy may be charged; late and lost-item fees apply. Request through ILLiad with your RCS ID. *For: RPI students, faculty and staff.* Checked 2026-12-31 ✅ 🤖
 
 ## Getting around · 1
 

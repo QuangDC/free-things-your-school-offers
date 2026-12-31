@@ -11,3 +11,25 @@ how = "Access it through WNMU's Miller Library."
 source = "https://millerlibrary.wnmu.edu/research-guides/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Miller Library borrows material from other libraries for you."
+who = "Library patrons in good standing"
+how = "Use the Interlibrary Loan Request Form."
+limits = "Usually free; some lending libraries charge."
+source = "https://millerlibrary.wnmu.edu/interlibrary-loan/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling for counseling program students"
+category = "health"
+summary = "Counselling through Hidalgo Medical Services, paid by the university."
+who = "Counseling Program students in New Mexico"
+how = "Contact Hidalgo Medical Services."
+limits = "15 visits a year; more are billed to insurance."
+source = "https://coe.wnmu.edu/Counseling/?utm_source=degrees-dropdown&utm_medium=call-to-action&utm_campaign=wnmu-supermenu-future-students"
+checked = 2026-12-31
+found_by = "script"

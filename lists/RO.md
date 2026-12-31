@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Romania
 
-**40 offers · 24 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**42 offers · 24 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -18,7 +18,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Technical University of Cluj-Napoca](RO/technical-university-of-cluj-napoca.md)** · 1 offer
 - **[Technical University of Iasi](RO/technical-university-of-iasi.md)** · 2 offers, 2 software and subscriptions
 - **[Tibiscus University of Timișoara](RO/tibiscus-university-of-timisoara.md)** · 1 offer
-- **[Transilvania University of Brasov](RO/transilvania-university-of-brasov.md)** · 4 offers, 3 software and subscriptions
+- **[Transilvania University of Brasov](RO/transilvania-university-of-brasov.md)** · 6 offers, 3 software and subscriptions
 - **[Universitatea de Vest "Vasile Goldiş"](RO/universitatea-de-vest-vasile-goldis.md)** · 2 offers
 - **[University of Agronomic Sciences and Veterinary Medicine of Bucharest](RO/university-of-agronomic-sciences-and-veterinary-medicine-of-bucharest.md)** · 1 offer
 - **[University of Bucharest](RO/university-of-bucharest.md)** · 2 offers

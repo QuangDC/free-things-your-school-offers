@@ -31,3 +31,14 @@ who = "Students."
 source = "https://www.endicott.edu/about/key-offices-departments/campus-technology/laptop-requirement-support"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Licensure test (MTEL) preparation"
+category = "learning"
+summary = "Preparation for the Massachusetts teacher licensure tests, part of the programme."
+who = "Endicott mathematics teacher licensure students"
+how = "Part of the programme."
+limits = "Only this concentration."
+source = "https://www.endicott.edu/academics/schools/science-technology/undergraduate-programs/applied-mathematics-program/secondary-education-mathematics-teacher-licensure-concentration"
+checked = 2026-12-31
+found_by = "script"

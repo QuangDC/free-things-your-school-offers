@@ -33,3 +33,25 @@ limits = "Class schedule varies by location; some classes are in person."
 source = "https://spcc.edu/programs/digital-literacy/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Personal and academic counselling, free and confidential."
+who = "South Piedmont Community College students"
+how = "Email counselors@spcc.edu or walk in during opening hours."
+limits = "Appointments encouraged."
+source = "https://spcc.edu/student-life-resources/wellness-personal-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Wingate athletics and library access (Road2Wingate)"
+category = "other"
+summary = "Attend Wingate University athletic events and use its library and advising before transferring."
+who = "Students in the Road2Wingate programme"
+how = "advising@spcc.edu"
+limits = "Road2Wingate participants only."
+source = "https://spcc.edu/student-life-resources/transfer-services/wingate-options/"
+checked = 2026-12-31
+found_by = "script"

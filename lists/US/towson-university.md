@@ -1,13 +1,13 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Towson University
 
-**8 offers** · [School website](https://www.towson.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/towson-university.toml)
+**10 offers** · [School website](https://www.towson.edu) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/towson-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 3
 
-[LinkedIn Learning](https://www.towson.edu/technology/training/resources/linkedin-learning.html)
+[LinkedIn Learning](https://www.towson.edu/technology/training/resources/linkedin-learning.html), [Microsoft 365](https://www.towson.edu/technology/software/), [Microsoft Project](https://www.towson.edu/cbe/resources/labs/software.html)
 
 Details for each one are under its field below.
 
@@ -22,6 +22,11 @@ Details for each one are under its field below.
 ## Business, economics and marketing · 1
 
 - **[LinkedIn Learning](https://www.towson.edu/technology/training/resources/linkedin-learning.html)**: Online tutorials and courses from LinkedIn Learning. Needs an active TU account. Sign in with your TU NetID and password. *For: TU students, faculty and staff.* Also for: Help with classes, Finding a job. Checked 2026-12-30 ✅
+
+## Papers, notes and storage · 2
+
+- **[Microsoft 365](https://www.towson.edu/technology/software/)**: Word, Excel, Outlook, OneDrive and other Microsoft apps, online or installed. Up to five personal devices. See the Microsoft 365 page. *For: Towson students, faculty and staff.* Checked 2026-12-31 ❔ 🤖
+- **[Microsoft Project](https://www.towson.edu/cbe/resources/labs/software.html)**: Microsoft Project for use on your own computer. CBE majors only. Email the CBE Technology Coordinator for an account. *For: Students majoring in a CBE programme.* Checked 2026-12-31 ❔ 🤖
 
 ## Getting around · 1
 

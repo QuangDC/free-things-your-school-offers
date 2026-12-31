@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Australia
 
-**294 offers · 41 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**305 offers · 41 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -12,7 +12,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Avondale University](AU/avondale-university.md)** · 6 offers, 6 software and subscriptions
 - **[Bendigo TAFE](AU/bendigo-tafe.md)** · 4 offers, 1 software and subscriptions
 - **[Bond University](AU/bond-university.md)** · 3 offers, 2 software and subscriptions
-- **[Charles Darwin University](AU/charles-darwin-university.md)** · 7 offers, 2 software and subscriptions
+- **[Charles Darwin University](AU/charles-darwin-university.md)** · 8 offers, 2 software and subscriptions
 - **[Christian Heritage College, Brisbane, Australia](AU/christian-heritage-college-brisbane-australia.md)** · 3 offers
 - **[Crossway College](AU/crossway-college.md)** · 1 offer
 - **[Curtin University](AU/curtin-university.md)** · 9 offers, 7 software and subscriptions
@@ -40,9 +40,9 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Tasmania](AU/university-of-tasmania.md)** · 3 offers
 - **[University of Technology Sydney](AU/university-of-technology-sydney.md)** · 41 offers, 37 software and subscriptions
 - **[University of the Sunshine Coast](AU/university-of-the-sunshine-coast.md)** · 2 offers, 1 software and subscriptions
-- **[University of Western Australia](AU/university-of-western-australia.md)** · 6 offers, 1 software and subscriptions
+- **[University of Western Australia](AU/university-of-western-australia.md)** · 14 offers, 8 software and subscriptions
 - **[University of Wollongong](AU/university-of-wollongong.md)** · 6 offers, 1 software and subscriptions
 - **[UNSW Sydney](AU/unsw-sydney.md)** · 15 offers, 10 software and subscriptions
-- **[Victoria University](AU/victoria-university.md)** · 10 offers, 4 software and subscriptions
+- **[Victoria University](AU/victoria-university.md)** · 12 offers, 5 software and subscriptions
 - **[Western Sydney University](AU/western-sydney-university.md)** · 9 offers, 2 software and subscriptions
 - **[William Angliss Institute](AU/william-angliss-institute.md)** · 1 offer

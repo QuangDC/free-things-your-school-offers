@@ -11,3 +11,14 @@ how = "Use the IT loaner laptop request form, not the library."
 source = "https://www.sju.edu/library/about"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Light therapy boxes"
+category = "health"
+summary = "Light therapy boxes on short-term loan from Counseling and Psychological Services."
+who = "SJU students (Philadelphia area)"
+how = "Check out from CAPS."
+limits = "Short-term rental, subject to availability."
+source = "https://www.sju.edu/offices/student-life/caps"
+checked = 2026-12-31
+found_by = "script"

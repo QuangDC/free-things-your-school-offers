@@ -83,3 +83,25 @@ limits = "$25 fee if you miss an appointment."
 source = "https://www.towson.edu/counseling/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, Outlook, OneDrive and other Microsoft apps, online or installed."
+who = "Towson students, faculty and staff"
+how = "See the Microsoft 365 page."
+limits = "Up to five personal devices."
+source = "https://www.towson.edu/technology/software/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Project"
+category = "software"
+summary = "Microsoft Project for use on your own computer."
+who = "Students majoring in a CBE programme"
+how = "Email the CBE Technology Coordinator for an account."
+limits = "CBE majors only."
+source = "https://www.towson.edu/cbe/resources/labs/software.html"
+checked = 2026-12-31
+found_by = "script"

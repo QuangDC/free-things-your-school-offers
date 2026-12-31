@@ -20,3 +20,13 @@ who = "All Wayland Baptist University students"
 source = "https://www.wbu.edu/wbu-online/current-students/technical-requirements.htm"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual counselling for personal, social, academic and career concerns."
+who = "Enrolled Wayland Baptist University students"
+how = "Contact Counseling Services; see the page for appointment methods."
+source = "https://www.wbu.edu/student-life/student-services/counseling.htm"
+checked = 2026-12-31
+found_by = "script"

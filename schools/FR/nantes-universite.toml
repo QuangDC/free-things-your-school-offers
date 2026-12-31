@@ -11,3 +11,24 @@ limits = "Depends on the dispensers installed on campus"
 source = "https://fondation.univ-nantes.fr/les-projets-et-thematiques-de-la-fondation/vie-etudiante"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Free consultations with specialist lawyers about sexual and gender violence, racism, antisemitism and discrimination."
+who = "Students and staff of Nantes Université and partner schools"
+how = "Book by phone on 0800 711 260."
+limits = "Only for violence and discrimination matters."
+source = "https://www.univ-nantes.fr/vie-de-campus/aides-sociales-financieres/consultations-gratuites-avec-des-avocates-et-avocats-specialises"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Student Health Center with check-ups and free, confidential medical and social services."
+who = "Students (GP appointments for undergraduates)"
+how = "Visit or contact the Student Health Center."
+source = "https://www.univ-nantes.fr/vie-de-campus/sante/service-de-sante-des-etudiants"
+checked = 2026-12-31
+found_by = "script"

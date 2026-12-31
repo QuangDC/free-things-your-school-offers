@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Cerro Coso Community College
 
-**4 offers** · [School website](https://www.cerrocoso.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/cerro-coso-community-college.toml)
+**5 offers** · [School website](https://www.cerrocoso.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/cerro-coso-community-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Laptops and equipment to borrow · 1
 
 - **[Laptops for students](https://www.cerrocoso.edu/services-and-resources/basic-needs/laptops-hotspots.html)**: Laptops provided by the school. Fill in the Laptop Lending Program form; after your registration is verified you get pickup instructions. *For: Enrolled Cerro Coso students.* Checked 2026-12-30 ❔ 🤖
+
+## Printing · 1
+
+- **[High Tech Center printing (50 pages/day)](https://www.cerrocoso.edu/services-and-resources/access-programs/high-tech-center.html)**: Printing in the High Tech Center for students with disabilities. Up to 50 pages a day. Print in the High Tech Center. *For: Students accepted into the DSPS program.* Checked 2026-12-31 ✅ 🤖
 
 ## Food · 1
 

@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-468 offers · 257 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+476 offers · 261 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [PopSQL Premium](https://education.github.com/pack): Write and share database queries.
 - [Appfigures](https://education.github.com/pack): Statistics about apps in the app stores.
 
-## United States · 153 schools
+## United States · 154 schools
 
 - **American River College**: [Calculator and Chromebook loans](https://arc.losrios.edu/student-resources/library/about-the-library/computers-printing-scanning-and-wifi) 🤖
 - **Anne Arundel Community College**: [SASP textbook and calculator loans](https://www.aacc.edu/resources/student-success/) 🤖
@@ -36,6 +36,7 @@
 - **Canada College**: [Hotspot and calculator loans](https://www.canadacollege.edu/library/) 🤖
 - **Carnegie Mellon University**: [Technology lending (iPads, calculators and more)](https://www.library.cmu.edu/) 🤖
 - **Carteret Community College**: [Webcam and calculator loans](https://carteret.edu/student-support/) 🤖
+- **Carthage College**: [SPSS](https://www.carthage.edu/academics/library/computer-technology-services/) 🤖
 - **Central Washington University**: [SPSS Statistics](https://www.cwu.edu/about/offices/information-services/computer-support-services/computer-software/licensed-software-for-faculty-students.php) 🤖, [Mathematica](https://www.cwu.edu/about/offices/information-services/computer-support-services/computer-software/licensed-software-for-faculty-students.php) 🤖
 - **Central Wyoming College**: [Laptop, calculator and equipment loans](https://libguides.cwc.edu/library/collection_info) 🤖
 - **Century College**: [Maple](https://www.century.edu/support-services/campus-technology-resources/) 🤖
@@ -176,7 +177,7 @@
 - **Winthrop University**: [Mathematica](https://www.winthrop.edu/technology/student-laptops.aspx) 🤖
 - **Wright State University**: [MATLAB](https://www.wright.edu/information-technology/matlab-software) 🤖
 
-## Australia · 11 schools
+## Australia · 12 schools
 
 - **Curtin University**: [Library equipment loans](https://students.connect.curtin.edu.au/app/faq/a_id/3896), [NVivo home use download](https://www.curtin.edu.au/students/essentials/it/software/), [MATLAB](https://www.curtin.edu.au/news/oasis-news/five-free-softwares-you-can-access-as-a-curtin-student/)
 - **Monash University**: [ArcGIS Online](https://www.monash.edu/esolutions/software/catalogue), [ArcGIS Pro](https://www.monash.edu/esolutions/software/catalogue), [ArcGIS CityEngine](https://www.monash.edu/esolutions/software/catalogue), [ChemDraw](https://www.monash.edu/esolutions/software/catalogue), [EViews](https://www.monash.edu/esolutions/software/catalogue), [JMP Student Edition](https://www.monash.edu/esolutions/software/catalogue), [LabVIEW](https://www.monash.edu/esolutions/software/catalogue), [Mathematica](https://www.monash.edu/esolutions/software/catalogue), [MATLAB and Simulink](https://www.monash.edu/esolutions/software/catalogue), [MATLAB Online](https://www.monash.edu/esolutions/software/catalogue), [NVivo](https://www.monash.edu/esolutions/software/catalogue), [PASCO Capstone](https://www.monash.edu/esolutions/software/catalogue), [PyMOL](https://www.monash.edu/esolutions/software/catalogue), [Qualtrics](https://www.monash.edu/esolutions/software/catalogue), [RevMan Web](https://www.monash.edu/esolutions/software/catalogue), [SAS](https://www.monash.edu/esolutions/software/catalogue), [SigmaPlot](https://www.monash.edu/esolutions/software/catalogue), [SingleCrystal](https://www.monash.edu/esolutions/software/catalogue), [SPSS Statistics](https://www.monash.edu/esolutions/software/catalogue), [SPSS AMOS](https://www.monash.edu/esolutions/software/catalogue), [Stata](https://www.monash.edu/esolutions/software/catalogue), [Survey software for students](https://www.monash.edu/esolutions/software/catalogue), [SYSTAT](https://www.monash.edu/esolutions/software/catalogue)
@@ -187,6 +188,7 @@
 - **University of Southern Queensland**: [Research software: NVivo and EndNote](https://www.unisq.edu.au/current-students/services-and-support/ict-support/access-free-software)
 - **University of Sydney**: [Downloadable study apps (MATLAB, Mathematica, EndNote and more)](https://www.sydney.edu.au/students/student-it/apps.html)
 - **University of Technology Sydney**: [MATLAB, Simulink and all toolboxes](https://www.uts.edu.au/for-students/current-students/managing-your-course/current-students-information-engineering-and-information-technology/software-download), [ArcGIS Desktop](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [EViews](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [LabVIEW](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [Mathematica](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [Minitab](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [NVivo](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [SAS](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [SPSS Amos](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [SPSS Statistics](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖, [Stata](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖
+- **University of Western Australia**: [MATLAB](https://www.uwa.edu.au/library/help-and-support/it-and-printing-support) 🤖, [Mathematica](https://www.uwa.edu.au/library/help-and-support/it-and-printing-support) 🤖, [SPSS](https://www.uwa.edu.au/library/help-and-support/it-and-printing-support) 🤖, [NVivo](https://www.uwa.edu.au/library/help-and-support/it-and-printing-support) 🤖, [SAS](https://www.uwa.edu.au/library/help-and-support/it-and-printing-support) 🤖
 - **UNSW Sydney**: [ChemDraw](https://www.unsw.edu.au/myit/services/software-applications/software-study), [LabVIEW](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖, [ArcGIS Pro](https://www.unsw.edu.au/myit/services/software-applications/software-study) 🤖
 - **Victoria University**: [MATLAB and Simulink](https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software)
 
@@ -257,7 +259,7 @@
 - **Aalto University**: [MATLAB](https://www.aalto.fi/en/services/free-software-for-home-computers) 🤖
 - **South Eastern Finland University of Applied Sciences**: [IBM SPSS](https://www.xamk.fi/koulutus/opiskelijalle/uusi-opiskelija/oman-tietokoneen-laitesuositus/) 🤖
 
-## Germany · 19 schools
+## Germany · 20 schools
 
 - **Catholic University of Eichstätt-Ingolstadt**: [IBM SPSS Statistics](https://www.ku.de/rechenzentrum/it-services/hard-und-software/software) 🤖
 - **Duale Hochschule Baden-Württemberg Heidenheim**: [MATLAB](https://www.heidenheim.dhbw.de/service-einrichtungen/it-service-center) 🤖
@@ -270,6 +272,7 @@
 - **Hochschule Osnabrück**: [MATLAB](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖, [SPSS Statistics](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖
 - **Hochschule Wismar**: [MATLAB](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
 - **Hochschule Zittau/Görlitz (FH)**: [MATLAB](https://hrz.hszg.de/hard-software/software-fuer-studierende) 🤖
+- **HTWK Leipzig**: [MATLAB](https://itsz.htwk-leipzig.de/dienste/software/matlab) 🤖
 - **RPTU Kaiserslautern-Landau**: [MATLAB](https://rz.rptu.de/dienstleistungen/software-lizenzen/matlab) 🤖, [SPSS](https://rz.rptu.de/en/dienstleistungen/software-lizenzen/spss) 🤖
 - **Technische Hochschule Mittelhessen**: [SPSS](https://www.thm.de/its/it-lizenzmanagement/softwareangebot/ibm-spss.html) 🤖
 - **Technische Hochschule Ulm**: [LabVIEW](https://www.thu.de/en/studies/at-university/it-services) 🤖, [MATLAB](https://www.thu.de/en/studies/at-university/it-services) 🤖
@@ -351,10 +354,11 @@
 
 - **Universidad de Navarra**: [MATLAB](https://www.unav.edu/web/it/alumnos) 🤖, [Maple](https://www.unav.edu/web/it/alumnos) 🤖
 
-## Sweden · 2 schools
+## Sweden · 3 schools
 
 - **Blekinge Institute of Technology**: [STATA](https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software) 🤖, [MATLAB](https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software) 🤖
 - **University of Gävle**: [MATLAB](https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students) 🤖
+- **Uppsala University**: [Stata](https://www.uu.se/en/students/it-for-students/software) 🤖
 
 ## Switzerland · 2 schools
 

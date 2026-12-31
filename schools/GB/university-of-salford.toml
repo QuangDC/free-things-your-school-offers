@@ -62,3 +62,43 @@ limits = "Score at least 70% in a GMetrix practice exam before booking. GMetrix 
 source = "https://www.salford.ac.uk/library/skills-for-learning/it-skills/microsoft-office-specialist"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "ClaroRead"
+category = "software"
+summary = "Reading and writing support software with text-to-speech, dictionary and screen ruler."
+who = "University of Salford students and staff"
+how = "Launch through AppsAnywhere on a university or personal device."
+source = "https://www.salford.ac.uk/library/support/accessibility-in-the-library/software-accessibility"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Read&Write"
+category = "software"
+summary = "Toolbar with text-to-speech, word prediction, screenshot reader and spell checker."
+who = "University of Salford students and staff"
+how = "Launch from AppsAnywhere on a university device."
+source = "https://www.salford.ac.uk/library/support/accessibility-in-the-library/software-accessibility"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "AutoCorrect"
+category = "software"
+summary = "Software that corrects spelling mistakes as you type."
+who = "University of Salford students and staff"
+how = "Launch through AppsAnywhere on a university or personal device."
+source = "https://www.salford.ac.uk/library/support/accessibility-in-the-library/software-accessibility"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook, OneNote and 1 TB of OneDrive storage."
+who = "University of Salford members"
+how = "Sign in with university credentials."
+source = "https://www.salford.ac.uk/skills/it-and-digital/technology-for-learning"
+checked = 2026-12-31
+found_by = "script"

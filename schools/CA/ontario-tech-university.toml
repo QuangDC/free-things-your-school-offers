@@ -11,3 +11,25 @@ how = "Borrow from the North Oshawa or Social Science, Humanities and Education 
 source = "https://ontariotechu.ca/sites/library/services/equipment-loans.php"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Licensed copy of Office 365 ProPlus, also for personal use, at no additional cost."
+who = "All Ontario Tech University students"
+how = "Sign in to the Office 365 ProPlus page with your network login."
+limits = "Up to 5 PCs/Macs, 5 tablets and 5 smartphones; expires upon leaving."
+source = "https://itsc.ontariotechu.ca/services/software/office-365-for-faculty-and-staff.php"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Software installation support"
+category = "other"
+summary = "Help installing and reinstalling Software Portal applications on your own computer."
+who = "Ontario Tech students in the Bring Your Own Device programme"
+how = "Via Ontario Tech software support; a release form is required."
+limits = "Data recovery not included."
+source = "https://softwaresupport.ontariotechu.ca/support/"
+checked = 2026-12-31
+found_by = "script"

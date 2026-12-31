@@ -19,3 +19,14 @@ who = "Students and employees of Bay College"
 source = "https://baycollege.edu/student-life/bay-perks.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Laptops and hotspots for students"
+category = "hardware"
+summary = "Technology devices such as laptops and hotspots on loan from the college library."
+who = "Eligible Bay College students"
+how = "Ask at the Bay College Library."
+limits = "First come, first served; return by the end of term; late fees apply."
+source = "https://library.baycollege.edu/c.php?g=1240965&p=9081546"
+checked = 2026-12-31
+found_by = "script"

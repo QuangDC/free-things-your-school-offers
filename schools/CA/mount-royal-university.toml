@@ -32,3 +32,35 @@ limits = "Access is valid only while the student is enrolled at the University."
 source = "https://www.mtroyal.ca/CampusServices/CampusResources/InformationTechnology/student-apps.htm"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Monthly free lunch (International Eat & Greet)"
+category = "food"
+summary = "A monthly free lunch to meet people from around the world."
+who = "Mount Royal students (run for international student supports)"
+how = "At SAMRU."
+limits = "Once a month."
+source = "https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/InternationalEducation/InternationalStudentSupports/index.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Tax return help"
+category = "other"
+summary = "Free tax clinic run by CRA-trained volunteers."
+who = "Mount Royal students"
+how = "Run by SAMRU."
+limits = "In the month of March."
+source = "https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/InternationalEducation/InternationalStudentSupports/index.htm"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career and employment workshops"
+category = "career"
+summary = "Free workshops on resumes, cover letters, career planning, job search, networking and interviews."
+who = "Mount Royal students"
+how = "Through Career Services."
+source = "https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/InternationalEducation/InternationalStudentSupports/index.htm"
+checked = 2026-12-31
+found_by = "script"

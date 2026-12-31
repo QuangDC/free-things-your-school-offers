@@ -112,3 +112,33 @@ how = "Listed on the OIT student software page"
 source = "https://oit.utdallas.edu/technologyinitiative/software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Comet Closet"
+category = "career"
+summary = "Professional clothing for interviews and events."
+who = "Currently enrolled UT Dallas students"
+how = "Make an appointment on the Comet Closet website."
+source = "https://utdallas.edu/campus-life/student-services-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Temoc's Closet"
+category = "other"
+summary = "Free clothing, shoes, accessories and hygiene products."
+who = "UT Dallas students"
+how = "Through the Basic Needs Resource Center."
+source = "https://utdallas.edu/campus-life/student-services-support/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Money management education"
+category = "other"
+summary = "Education on budgeting, credit, student loans and identity theft at Comet Cents."
+who = "UT Dallas students"
+how = "Contact the Comet Cents Money Management Center."
+source = "https://utdallas.edu/campus-life/student-services-support/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Sweden
 
-**28 offers · 11 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**29 offers · 11 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -15,4 +15,4 @@ Press a school to see what it offers, sorted by field of study.
 - **[Södertörn University](SE/sodertorn-university.md)** · 2 offers, 2 software and subscriptions
 - **[Umeå University](SE/umea-university.md)** · 1 offer, 1 software and subscriptions
 - **[University of Gävle](SE/university-of-gavle.md)** · 7 offers, 7 software and subscriptions
-- **[Uppsala University](SE/uppsala-university.md)** · 1 offer, 1 software and subscriptions
+- **[Uppsala University](SE/uppsala-university.md)** · 2 offers, 2 software and subscriptions

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # France
 
-**135 offers · 74 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**137 offers · 74 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -36,7 +36,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Institut Supérieure d'Electronique de Paris](FR/institut-superieure-d-electronique-de-paris.md)** · 1 offer
 - **[Institut Textile et Chimique de Lyon](FR/institut-textile-et-chimique-de-lyon.md)** · 1 offer
 - **[Librarians-Documentalists School](FR/librarians-documentalists-school.md)** · 1 offer
-- **[Nantes Université](FR/nantes-universite.md)** · 1 offer
+- **[Nantes Université](FR/nantes-universite.md)** · 3 offers
 - **[Nîmes School of Fine Arts](FR/nimes-school-of-fine-arts.md)** · 1 offer
 - **[Panthéon-Assas University Paris](FR/pantheon-assas-university-paris.md)** · 1 offer
 - **[Paris Cité University](FR/paris-cite-university.md)** · 1 offer

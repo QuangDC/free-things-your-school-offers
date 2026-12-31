@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Carthage College
 
-**5 offers** · [School website](https://www.carthage.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/carthage-college.toml)
+**6 offers** · [School website](https://www.carthage.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/carthage-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 4
+## Software and subscriptions · 5
 
-[Grammarly](https://www.carthage.edu/academics/library/computer-technology-services/student-software/), [LinkedIn Learning](https://www.carthage.edu/academics/library/computer-technology-services/student-software/), [Microsoft 365](https://www.carthage.edu/academics/library/computer-technology-services/student-software/), [Zoom](https://www.carthage.edu/academics/library/computer-technology-services/student-software/)
+[Grammarly](https://www.carthage.edu/academics/library/computer-technology-services/student-software/), [LinkedIn Learning](https://www.carthage.edu/academics/library/computer-technology-services/student-software/), [Microsoft 365](https://www.carthage.edu/academics/library/computer-technology-services/student-software/), [SPSS](https://www.carthage.edu/academics/library/computer-technology-services/), [Zoom](https://www.carthage.edu/academics/library/computer-technology-services/student-software/)
 
 Details for each one are under its field below.
+
+## Science, maths and data · 1
+
+- **[SPSS](https://www.carthage.edu/academics/library/computer-technology-services/)**: Free SPSS statistics software from Library and Information Services. Through Library and Information Services. *For: Current Carthage students.* Checked 2026-12-31 ✅ 🤖
 
 ## Business, economics and marketing · 1
 

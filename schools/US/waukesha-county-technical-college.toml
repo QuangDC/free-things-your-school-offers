@@ -20,3 +20,14 @@ how = "Book in-person, online or phone sessions, or use BetterMynd."
 source = "https://www.wctc.edu/WCTC/Campus-Life/Wellness-and-Support/Mental-Health-Counseling-Services"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Online Word, Excel, PowerPoint and OneDrive with student email."
+who = "Active program or course-enrolled WCTC students"
+how = "Open myWCTCmail in the myWCTC portal."
+limits = "Online access; multi-factor sign-in required."
+source = "https://www.wctc.edu/WCTC/Student-Resources/Technology"
+checked = 2026-12-31
+found_by = "script"

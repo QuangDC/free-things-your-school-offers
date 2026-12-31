@@ -55,3 +55,14 @@ limits = "College Credit Plus students are not currently eligible."
 source = "https://www.rhodesstate.edu/student-affairs/timelycare/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Dental hygiene clinic"
+category = "health"
+summary = "Exams, x-rays, cleaning, fluoride, sealants and oral health advice at the college clinic."
+who = "Rhodes State students and employees"
+how = "Visit the Clemens Clinic in Cook Hall."
+limits = "Most, not all, services are free."
+source = "https://catalog.rhodesstate.edu/student-handbook/academic-computer-resources/"
+checked = 2026-12-31
+found_by = "script"

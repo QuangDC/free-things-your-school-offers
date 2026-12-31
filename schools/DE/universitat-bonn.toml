@@ -11,3 +11,14 @@ limits = "Card valid one year; interlibrary loan and late or lost items cost ext
 source = "https://www.ulb.uni-bonn.de/de/nutzung-und-ausleihe/ausweis-konto"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Self-esteem workshop (Ich bin es mir wert)"
+category = "health"
+summary = "Two-session workshop on improving self-esteem from the student advisory service."
+who = "University of Bonn students"
+how = "Register with the online form; pb-zsb@uni-bonn.de."
+limits = "Limited to 12 participants; both sessions required."
+source = "https://www.uni-bonn.de/en/studying/consultation-and-service/central-study-advisory-and-counseling-service/i-am-worth-it-improving-your-self-esteem"
+checked = 2026-12-31
+found_by = "script"

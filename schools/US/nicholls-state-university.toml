@@ -12,3 +12,13 @@ limits = "10 free Tutor.com hours; in-person is $25 a semester except Math 100, 
 source = "https://www.nicholls.edu/academic-services-center/tutorial-and-academic-enhancement-center/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual and group counselling for personal and career issues."
+who = "Enrolled students, also faculty and staff"
+how = "Call or visit the University Counseling Center, 224 Elkins Hall."
+source = "https://www.nicholls.edu/student-life/student-services/counseling/services4/"
+checked = 2026-12-31
+found_by = "script"

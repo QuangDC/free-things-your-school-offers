@@ -22,3 +22,14 @@ how = "Ask at the Student Consultation Room."
 source = "https://www.nitech.ac.jp/campus/counsel/all_rental.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Harassment consultation with a lawyer (ハラスメント外部相談員)"
+category = "other"
+summary = "Free consultation with an outside lawyer about harassment, commissioned by the university."
+who = "People harassed (or their representative) and witnesses at NITech"
+how = "Call 090-4444-3815 with caller ID shown (dial 186 first)."
+limits = "Harassment cases only; 2nd and 4th Tuesdays 13:00-15:00 (next Tuesday if holiday)."
+source = "https://www.nitech.ac.jp/campus/counsel/harassment/link.html"
+checked = 2026-12-31
+found_by = "script"

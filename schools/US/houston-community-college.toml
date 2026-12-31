@@ -31,3 +31,13 @@ who = "All HCC students"
 source = "https://www.hccs.edu/paying-for-college/financial-aid--scholarships/grants/emergency-help/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Mental health first aid and suicide prevention training"
+category = "health"
+summary = "Mental Health First Aid and QPR training held every semester by HCC counselors."
+who = "Houston Community College community"
+how = "Email HCC.Cares@hccs.edu to request training."
+source = "https://www.hccs.edu/student-life--services/health--safety/mental-health--counseling-services/mental-health-support/"
+checked = 2026-12-31
+found_by = "script"

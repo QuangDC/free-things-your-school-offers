@@ -23,3 +23,13 @@ limits = "All unused allotment expires after the spring semester."
 source = "https://www.harford.edu/academics/library/spaces-and-technology/printing-copying-scanning/index.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Digital media training"
+category = "learning"
+summary = "One-on-one and small group help with Adobe audio and video apps at the library."
+who = "Harford Community College students, faculty and staff"
+how = "Go to the Library, Monday to Friday, 10am to 4pm."
+source = "https://www.harford.edu/academics/library/spaces-and-technology/digital-media-lab/index.php"
+checked = 2026-12-31
+found_by = "script"

@@ -42,3 +42,14 @@ who = "Students."
 source = "https://www.usca.edu/departments/library/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of the full Office 365 version."
+who = "USCA students"
+how = "Download Office 365 and log in with your USCA credentials."
+limits = "Up to 5 devices."
+source = "https://www.usca.edu/departments/technology-services/help-desk/new-students/what-to-bring-to-campus/"
+checked = 2026-12-31
+found_by = "script"

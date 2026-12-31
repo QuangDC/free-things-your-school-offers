@@ -11,3 +11,12 @@ how = "Contact the SAP service through sap.uca.es"
 source = "https://sap.uca.es/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Electric vehicle charging (Recarga de Vehículos)"
+category = "transport"
+summary = "20 free chargers for hybrid and electric vehicles."
+who = "UCA university community"
+source = "https://oficinadelestudiante.uca.es"
+checked = 2026-12-31
+found_by = "script"

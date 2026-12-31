@@ -22,3 +22,13 @@ limits = "50 GB; the storage is not connected to the TiHo storage systems"
 source = "https://www.tiho-hannover.de/universitaet/verwaltung/it-service/academic-cloud"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Theatre Flat Rate"
+category = "culture"
+summary = "Attend theatre or opera performances in Hanover free of charge."
+who = "TiHo Hannover students"
+how = "Details under AStA offers."
+source = "https://www.tiho-hannover.de/en/studies-education/student-life/allgemeiner-studierenden-ausschuss-asta/asta-departments/freshmen-and-culture"
+checked = 2026-12-31
+found_by = "script"

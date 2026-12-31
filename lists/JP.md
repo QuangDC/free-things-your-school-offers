@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Japan
 
-**292 offers · 200 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**294 offers · 200 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -31,7 +31,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Fukuoka University](JP/fukuoka-university.md)** · 1 offer
 - **[Fukuoka Women's University](JP/fukuoka-women-s-university.md)** · 1 offer
 - **[Fukushima Junior College](JP/fukushima-junior-college.md)** · 1 offer
-- **[Fukuyama Heisei University](JP/fukuyama-heisei-university.md)** · 1 offer
+- **[Fukuyama Heisei University](JP/fukuyama-heisei-university.md)** · 2 offers
 - **[Fukuyama University](JP/fukuyama-university.md)** · 2 offers, 1 software and subscriptions
 - **[Gakushuin University](JP/gakushuin-university.md)** · 1 offer
 - **[Gifu College of Nursing](JP/gifu-college-of-nursing.md)** · 1 offer
@@ -104,7 +104,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Morinomiya University of Medical Sciences](JP/morinomiya-university-of-medical-sciences.md)** · 1 offer, 1 software and subscriptions
 - **[Nagano University](JP/nagano-university.md)** · 1 offer
 - **[Nagoya City University](JP/nagoya-city-university.md)** · 3 offers, 1 software and subscriptions
-- **[Nagoya Institute of Technology](JP/nagoya-institute-of-technology.md)** · 2 offers
+- **[Nagoya Institute of Technology](JP/nagoya-institute-of-technology.md)** · 3 offers
 - **[Nagoya University](JP/nagoya-university.md)** · 1 offer
 - **[Nagoya University of Arts and Sciences](JP/nagoya-university-of-arts-and-sciences.md)** · 1 offer
 - **[Nagoya University of Commerce and Business](JP/nagoya-university-of-commerce-and-business.md)** · 2 offers, 1 software and subscriptions

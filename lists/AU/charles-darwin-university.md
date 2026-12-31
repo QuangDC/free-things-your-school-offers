@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Charles Darwin University
 
-**7 offers** · [School website](https://www.cdu.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/charles-darwin-university.toml)
+**8 offers** · [School website](https://www.cdu.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/charles-darwin-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -19,6 +19,10 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Tutoring](https://www.cdu.edu.au/current-students/life-health-wellbeing)**: Tutoring outside class to help with your courses. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Books and library · 1
+
+- **[Library books by post](https://www.cdu.edu.au/launchpad/student-life/online-student%E2%80%99s-guide-library)**: The library posts books and emails scanned chapters or articles, with free return postage. Must live over 80 km from an NT campus, overseas, be incarcerated or registered with Equity. Use the Distance Library Services. *For: CDU students far from campus, overseas, incarcerated or registered with Equity.* Checked 2026-12-31 ✅ 🤖
 
 ## Food · 3
 

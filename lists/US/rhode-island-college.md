@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Rhode Island College
 
-**5 offers** · [School website](https://www.ric.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/rhode-island-college.toml)
+**6 offers** · [School website](https://www.ric.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/rhode-island-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -30,3 +30,7 @@ Details for each one are under its field below.
 ## Health, counselling and gym · 1
 
 - **[Counselling](https://www.ric.edu/student-life/health-wellness)**: Talk with a counsellor through the school. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Finding a job · 1
+
+- **[Bloomberg certification](https://www.ric.edu/academics/our-schools/discover-school-business-technology/finance-lab)**: Bloomberg certification built into a core finance course, at no extra cost. Only School of Business & Technology students. Take the 4-credit core finance course. *For: Students in the School of Business & Technology.* Checked 2026-12-31 ✅ 🤖

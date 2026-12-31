@@ -30,3 +30,13 @@ who = "Students at Hope Park and Creative Campus"
 source = "https://www.hope.ac.uk/gateway/students/libraryservices/academicskillsmentorsandstudyskills/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Togetherall"
+category = "health"
+summary = "Anonymous online mental health community with peer and professional support, 24/7."
+who = "All Liverpool Hope students"
+how = "Sign up at Togetherall.com with your university email."
+source = "https://www.hope.ac.uk/gateway/students/studentlife/needhelpnow/"
+checked = 2026-12-31
+found_by = "script"

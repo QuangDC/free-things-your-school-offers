@@ -20,3 +20,14 @@ how = "See an on-campus counselor at Wagner's Center for Health and Wellness."
 source = "https://wagner.edu/campus-life/resources/sexual-misconduct/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Theatre tickets"
+category = "culture"
+summary = "Two complimentary tickets to each Wagner College Theatre production."
+who = "Wagner students, faculty and staff"
+how = "Contact the Box Office or reserve online with your wagner.edu email."
+limits = "Two tickets per production."
+source = "https://wagner.edu/newsroom/wagner-college-theatre-presents-first-opera-trouble-tahiti/"
+checked = 2026-12-31
+found_by = "script"

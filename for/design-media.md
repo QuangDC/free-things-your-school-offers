@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-314 offers · 265 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+317 offers · 266 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -19,7 +19,7 @@
 - [Lumion Student](https://lumion.com/product/students): Turn 3D building models into images and video. Same tools as Lumion Pro.
 - [Axure RP for students](https://www.axure.com/edu): Make clickable prototypes of apps and websites.
 
-## United States · 192 schools
+## United States · 193 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **Albert Einstein College of Medicine**: [Adobe Creative Cloud](https://it.einsteinmed.edu/about/) 🤖
@@ -104,6 +104,7 @@
 - **Massachusetts Institute of Technology**: [Student Lending Art Program](https://listart.mit.edu/exhibitions/2026-student-lending-art-program-exhibition-lottery), [Free entry to three Boston art museums](https://arts.mit.edu/opportunities/arts-access/), [Adobe Creative Cloud, MATLAB, SolidWorks and other software](https://ist.mit.edu/start-students)
 - **Michigan Technological University**: [Camera and equipment loans](https://www.mtu.edu/library/about/) 🤖
 - **Middle Tennessee State University**: [Camera and equipment loans](https://library.mtsu.edu/home/) 🤖
+- **Millersville University of Pennsylvania**: [Adobe Creative Cloud](https://wiki.millersville.edu/spaces/ittac/pages/17957467/Adobe+Creative+Cloud+Suite) 🤖
 - **Minneapolis College of Art and Design**: [Adobe Creative Cloud for degree students](https://intranet.mcad.edu/tags/adobe) 🤖
 - **Mississippi State University**: [Autodesk, Camtasia and Microsoft Office](https://catalog.msstate.edu/graduate/student-life/information-technology/)
 - **Monmouth College**: [Adobe Creative Cloud](https://www.monmouthcollege.edu/offices/information-services/services/software/) 🤖
@@ -228,7 +229,7 @@
 - **University of Queensland**: [Adobe software on UQ computers](https://my.uq.edu.au/information-and-services/information-technology/software-and-web-apps/uq-software-catalogue/adobe-software)
 - **University of Sydney**: [Canva Campus premium](https://www.sydney.edu.au/students/student-it/apps.html)
 - **University of Technology Sydney**: [Adobe Creative Cloud apps](https://www.uts.edu.au/for-students/current-students/managing-your-course/using-uts-systems/software-available-students) 🤖
-- **University of Western Australia**: [Adobe Express Premium, Microsoft Office and LinkedIn Learning](https://www.uwa.edu.au/students/your-studies)
+- **University of Western Australia**: [Adobe Express Premium, Microsoft Office and LinkedIn Learning](https://www.uwa.edu.au/students/your-studies), [Adobe Creative Cloud](https://www.uwa.edu.au/students/your-studies/adobe-creative-campus) 🤖
 - **UNSW Sydney**: [Adobe Creative Cloud](https://www.unsw.edu.au/myit/services/software-applications/adobe) 🤖
 - **Western Sydney University**: [Adobe apps and Microsoft Office](https://www.westernsydney.edu.au/orientation/new-student-hub/systems)
 
@@ -255,7 +256,7 @@
 - **University of Leeds**: [BFI Player and Kanopy film streaming](https://library.leeds.ac.uk/news/article/1000/library/328/fresh-start-2026-at-your-libraries), [Library Makerspace and Library of Things](https://library.leeds.ac.uk/news/article/1000/library/328/fresh-start-2026-at-your-libraries)
 - **University of St. Andrews**: [Adobe Creative Cloud](https://www.st-andrews.ac.uk/it-support/services/software/) 🤖
 - **University of the West of England, Bristol**: [Adobe Express](https://www.uwe.ac.uk/study/it-services/software)
-- **University of Westminster**: [Adobe Creative Cloud](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/adobe-certified-associate-course) 🤖
+- **University of Westminster**: [Adobe Creative Cloud](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/adobe-certified-associate-course) 🤖, [Adobe Certified Associate certification](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/microsoft-office-specialist-course) 🤖
 
 ## Canada · 4 schools
 

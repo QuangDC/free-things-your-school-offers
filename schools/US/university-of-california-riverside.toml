@@ -121,3 +121,13 @@ how = "Find it in the ITS Software Catalog in the IT service portal."
 source = "https://its.ucr.edu/blog/2024/09/20/student-technology-fee-offers-tech-tools-and-services-all-highlanders"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Library workshops"
+category = "learning"
+summary = "Free workshops on AI, data, digital scholarship, embroidery and more."
+who = "UCR students, faculty and staff"
+how = "Through the UCR Library."
+source = "https://library.ucr.edu/"
+checked = 2026-12-31
+found_by = "script"

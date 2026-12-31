@@ -44,3 +44,14 @@ how = "Schedule a tutoring session through The Learning Center."
 source = "https://www.sunyocc.edu/studentservices"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential short-term counselling with licensed counselors, plus telepsychiatry."
+who = "All OCC students"
+how = "Contact the OCC Counseling Center; after hours call (315) 498-2675."
+limits = "Short-term."
+source = "https://www.sunyocc.edu/counseling-community-care-hub/counseling"
+checked = 2026-12-31
+found_by = "script"

@@ -50,3 +50,14 @@ limits = "Use under RPI's approved use agreement and course academic integrity r
 source = "https://lally.rpi.edu/student-life"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan and article delivery"
+category = "library"
+summary = "Articles scanned and emailed, and books from other libraries, mostly at no charge."
+who = "RPI students, faculty and staff"
+how = "Request through ILLiad with your RCS ID."
+limits = "Costs above the $20 library subsidy may be charged; late and lost-item fees apply."
+source = "https://library.rpi.edu/use-libraries/interlibrary-loan"
+checked = 2026-12-31
+found_by = "script"

@@ -12,3 +12,13 @@ limits = "Three hours, inside the library only; printing is charged."
 source = "https://www.ctcd.edu/academics/library/multimedia-lab/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Education with web and desktop Word, Excel, PowerPoint, Outlook and more."
+who = "Students enrolled at Central Texas College"
+how = "Log in at office.com with your college email."
+source = "https://www.ctcd.edu/students/student-it-services/microsoft-office-365-education/"
+checked = 2026-12-31
+found_by = "script"

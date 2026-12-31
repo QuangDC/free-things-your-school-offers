@@ -12,3 +12,23 @@ limits = "Without the ID card you pay $1.50 or more per ride."
 source = "https://usm.maine.edu/parking-transportation/husky-line/"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "ScreenU substance-use screening"
+category = "health"
+summary = "Anonymous online check of risk for misuse of alcohol, marijuana or prescription drugs."
+who = "All USM students"
+how = "Use a web browser or the ScreenU app."
+source = "https://usm.maine.edu/counseling-services/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "IGrad financial literacy"
+category = "other"
+summary = "Free account with scholarship search, finance quizzes, budgeting tools and articles."
+who = "USM students"
+how = "Sign up for an iGrad account."
+source = "https://usm.maine.edu/student-financial-services/"
+checked = 2026-12-31
+found_by = "script"

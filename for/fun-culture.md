@@ -3,9 +3,9 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-137 offers · 116 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+144 offers · 123 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 46 schools
+## United States · 52 schools
 
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
 - **Allegheny College**: [Game room and board game loans](https://allegheny.edu/student-life/campus-center-and-store/) 🤖
@@ -25,7 +25,9 @@
 - **Harvard University**: [Harvard Museums of Science & Culture](https://hmsc.harvard.edu/visit/), [Harvard Film Archive screenings](https://guides.library.harvard.edu/perks) 🤖
 - **Hill College**: [Performing Arts Series concerts](https://www.hillcollege.edu/CampusLife/PerformingArts/PASeries.html) 🤖
 - **Huntingdon College**: [Athletic and college events](https://www.huntingdon.edu/campus-life/student-services/security/student-identification/) 🤖
+- **Lake Region State College**: [Kanopy](https://www.lrsc.edu/library-learning-commons) 🤖
 - **Life Pacific University**: [Monthly arts field trips](https://lifepacific.edu/student-life/residence-life/arts/) 🤖
+- **Lincoln Land Community College**: [Campus events](https://www.llcc.edu/new-returning-transfer/student-services/office-student-success/student-engagement-wellbeing/logger-activities-board) 🤖
 - **Massachusetts Institute of Technology**: [Student Lending Art Program](https://listart.mit.edu/exhibitions/2026-student-lending-art-program-exhibition-lottery), [Free entry to three Boston art museums](https://arts.mit.edu/opportunities/arts-access/)
 - **Minnesota State University, Mankato**: [Esports and gaming space](https://services.mnsu.edu/TDClient/30/Portal/KB/Article/1128/Getting-Started-with-Technology-for-Students-Tech-Guide)
 - **Mississippi Gulf Coast Community College**: [Game, billiard and movie rooms (Denson Hall)](https://mgccc.edu/about/student-life/denson-hall-student-center/) 🤖
@@ -36,6 +38,7 @@
 - **North Greenville University**: [Fine arts and theatre tickets](https://www.ngu.edu/life-at-ngu/campus-life/arts-culture/fine-arts-tickets/) 🤖
 - **Northeast Community College**: [Kanopy](https://northeast.edu/support-services/library/databases) 🤖
 - **Quinsigamond Community College**: [Worcester Art Museum admission](https://www.qcc.edu/news/2026/02/04/free-admission-worcester-art-museum-dont-miss-out)
+- **Randolph-Macon College**: [Theatre productions](https://www.rmc.edu/campus-life/arts-and-events/) 🤖
 - **Red Rocks Community College**: [Calculator and board game loans](https://www.rrcc.edu/student-life) 🤖
 - **Rochester Community and Technical College**: [Athletics game tickets](https://www.rctc.edu/studentlife/student-life-events/) 🤖
 - **Rose State College**: [Theatre tickets](https://rose.edu/student-life/the-arts/) 🤖
@@ -51,6 +54,9 @@
 - **University of Nebraska at Omaha**: [Home sports tickets](https://www.unomaha.edu/milo-bail-student-center/mavcard/index.php)
 - **University of Nevada, Las Vegas**: [Student sports tickets](https://www.unlv.edu/gpsa/recreational-resources)
 - **University of New Orleans**: [Athletic event tickets](https://www.lsuneworleans.edu/it/id-cards) 🤖
+- **Virginia Highlands Community College**: [Movies, plays and concerts (Arts Array)](https://www.vhcc.edu/student-perks-events) 🤖
+- **Wabash College**: [Visiting Artists Series](https://www.wabash.edu/studentlife/) 🤖
+- **Wagner College**: [Theatre tickets](https://wagner.edu/newsroom/wagner-college-theatre-presents-first-opera-trouble-tahiti/) 🤖
 - **Williston State College**: [Teton athletics games](https://willistonstate.edu/students/Campus-Life/Get-Involved/) 🤖
 - **York University**: [York Public Schools athletic events](https://www.york.edu/student-life/) 🤖
 
@@ -117,7 +123,7 @@
 - **Université Marie et Louis Pasteur**: [Cultural workshops (ateliers artistiques et culturels)](https://www.umlp.fr/vie-etudiante/la-culture/rencontres-visites-et-ateliers-artistiques-et-culturels) 🤖
 - **École nationale supérieure d'architecture de La Réunion**: [Médiathèque Numérique](https://www.lareunion-archi.fr/lecole/ressources-documentaires/) 🤖, [MusicMe](https://www.lareunion-archi.fr/lecole/ressources-documentaires/) 🤖
 
-## Germany · 7 schools
+## Germany · 8 schools
 
 - **Fachhochschule des Mittelstands (FHM)**: [Deutschlandsemesterticket (Germany semester ticket)](https://www.fh-mittelstand.de/dein-studium/faq/) 🤖
 - **Hochschule für Künste im Sozialen, Ottersberg**: [Culture semester ticket (Kultursemesterticket)](https://www.hks-ottersberg.de/studium/Arts-and-community/) 🤖
@@ -125,6 +131,7 @@
 - **Hochschule für Musik, Theater und Medien Hannover**: [Digital Concert Hall](https://www.hmtm-hannover.de/de/studium/hochschulbibliothek/datenbanken-und-andere-informationsquellen/) 🤖
 - **htw saar**: [Tickets: Saarland State Theatre and concerts](https://www.htwsaar.de/studium-und-lehre/im-studium/organisation/htw-card) 🤖
 - **Konrad Wolf Film University of Babelsberg**: [Arte Campus](https://www.filmuniversitaet.de/en/about-us/translate-to-englisch-universitaetsbibliothek-1-1/library-research) 🤖
+- **Tierärztliche Hochschule Hannover**: [Theatre Flat Rate](https://www.tiho-hannover.de/en/studies-education/student-life/allgemeiner-studierenden-ausschuss-asta/asta-departments/freshmen-and-culture) 🤖
 - **University of Lübeck**: [Theatre tickets (Theatercard)](https://www2.uni-luebeck.de/studium/campusleben/) 🤖
 
 ## Greece · 1 school

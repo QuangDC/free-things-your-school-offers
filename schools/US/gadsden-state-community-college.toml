@@ -11,3 +11,13 @@ how = "Walk in to the Cardinal Tutoring Center; no appointment needed"
 source = "https://www.gadsdenstate.edu/student-life/cardinal-tutoring-center"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Uwill teletherapy"
+category = "health"
+summary = "Online therapy, 24/7 crisis line and wellness programmes such as yoga and meditation."
+who = "Gadsden State students"
+how = "Create a profile with Uwill; crisis line 833-646-1526."
+source = "https://www.gadsdenstate.edu/student-life/arc"
+checked = 2026-12-31
+found_by = "script"

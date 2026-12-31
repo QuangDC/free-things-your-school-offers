@@ -34,3 +34,13 @@ limits = "No time limit or other conditions are stated in the article."
 source = "https://scsu.edu/news/2026_03_25_kaplan_test_prep.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Campus Counseling Center services at no cost."
+who = "Currently enrolled SC State University students"
+how = "Show your student ID."
+source = "https://www.scsu.edu/counseling_center/counseling_faq.php"
+checked = 2026-12-31
+found_by = "script"

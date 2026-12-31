@@ -3,9 +3,9 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-441 offers · 424 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+449 offers · 432 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 293 schools
+## United States · 299 schools
 
 - **Adirondack Community College**: [Bus, shuttle or transit rides](https://www.sunyacc.edu/campus-life/commuting-and-parking) 🤖
 - **Alamo Colleges District**: [VIA U-PASS](https://www.alamo.edu/VIA)
@@ -171,6 +171,7 @@
 - **Occidental College**: [Bus, shuttle or transit rides](https://www.oxy.edu/about-oxy/sustainability/sustainable-operations/transportation) 🤖
 - **Oglethorpe University**: [Bus, shuttle or transit rides](https://oglethorpe.edu/life/things-to-do/things-to-do-around-atlanta/transportation/) 🤖
 - **Orange Coast College**: [Bus, shuttle or transit rides](https://orangecoastcollege.edu/services-support/basic-needs/transportation-resources/index.html) 🤖
+- **Otterbein University**: [COTA Plus rides to health providers](https://www.otterbein.edu/campus-life/health-and-wellness/student-health-services/) 🤖
 - **Owens Community College**: [Campus shuttle bus (Owens Shuttle)](https://www.owens.edu/student-support-campus-life/student-services/) 🤖
 - **Owensboro Community and Technical College**: [Bus, shuttle or transit rides](https://owensboro.kctcs.edu/about/student-life/parking-transportation.aspx) 🤖
 - **Pasadena City College**: [Bus, shuttle or transit rides](https://pasadena.edu/noncredit/student-services/shuttle.php) 🤖
@@ -233,6 +234,7 @@
 - **The University of Iowa**: [Bus, shuttle or transit rides](https://uiowa.edu/student-life/living-campus) 🤖
 - **The University of Maryland, Baltimore**: [Bus, shuttle or transit rides](https://www.umaryland.edu/shuttlebus/) 🤖
 - **The University of North Carolina at Greensboro**: [Bus, shuttle or transit rides](https://www.uncg.edu/campus-life-resources/student-community-resources/parking-transportation/) 🤖
+- **the University of South Florida**: [Campus shuttle bus](https://www.usf.edu/campus-life/campus-resources.aspx) 🤖
 - **The University of Texas at Arlington**: [Bus, shuttle or transit rides](https://www.uta.edu/pats/transportation/mav-mover-shuttles.php) 🤖
 - **The University of Texas at San Antonio**: [Bus, shuttle or transit rides](https://hcap.utsa.edu/student-success/) 🤖
 - **The University of Tulsa**: [Bus, shuttle or transit rides](https://utulsa.edu/student-life/) 🤖
@@ -269,22 +271,26 @@
 - **University of Rhode Island**: [RIPTA bus rides (U-Pass)](https://web.uri.edu/commuter-housing/) 🤖
 - **University of Rochester**: [Safe Ride late-night transportation](https://adminfinance.rochester.edu/parking-transportation/) 🤖
 - **University of Scranton**: [Bus, shuttle or transit rides](https://www.scranton.edu/about/community-relations/transportation.shtml) 🤖
+- **University of South Alabama**: [Shuttle buses (JagTran)](https://www.southalabama.edu/campuslife/) 🤖
 - **University of Southern California**: [Bus, shuttle or transit rides](https://transnet.usc.edu/) 🤖
 - **University of Southern Maine**: [Bus, shuttle or transit rides](https://usm.maine.edu/parking-transportation/husky-line/) 🤖
 - **University of the Incarnate Word**: [Free VIA semester bus pass (limited)](https://www.uiw.edu/studentlife/via-u-pass-benefit.html) 🤖
 - **University of the Ozarks**: [Bus, shuttle or transit rides](https://ozarks.edu/life-at-ozarks/shuttle-services/) 🤖
 - **University of Vermont**: [Green Mountain Transit fare-free pass](https://www.uvm.edu/transportation/green-mountain-transit)
+- **University of Washington**: [NightRide Shuttle and Husky SafeTrip](https://www.washington.edu/studentlife/2026/11/17/pawket-guide-autumn-2026-volume-4/) 🤖
 - **University of Wisconsin - Green Bay**: [Bus, shuttle or transit rides](https://www.uwgb.edu/sustainability/initiatives/transportation/) 🤖
 - **University of Wisconsin - LaCrosse**: [Bus, shuttle or transit rides](https://www.uwlax.edu/info/campus-life/) 🤖
 - **University of Wisconsin - Stout**: [Bus, shuttle or transit rides](https://www.uwstout.edu/life-stout/sustainability-stout/transportation/bus) 🤖
 - **University of Wisconsin-Madison**: [ASM student bus pass](https://transportation.wisc.edu/commuter-solutions/bus/student-bus-pass-program/)
 - **University of Wisconsin-Platteville**: [Bus, shuttle or transit rides](https://www.uwplatt.edu/department/transportation) 🤖
 - **University of Wisconsin-Stevens Point**: [Bus, shuttle or transit rides](https://www.uwsp.edu/dean-of-students/student-resources/basic-needs-essential-resources/) 🤖
+- **University of Wisconsin-Superior**: [Cab rides to medical appointments](https://uwsuper.edu/student-life/health-and-wellness/health-and-counseling-services/dph/) 🤖
 - **Upper Iowa University**: [Airport and bus station shuttle](https://uiu.edu/experience/transportation-options/) 🤖
 - **Valencia College**: [LYNX bus rides for enrolled students](https://valenciacollege.edu/lynx) 🤖
 - **Vanderbilt University**: [Bus, shuttle or transit rides](https://www.vanderbilt.edu/student-life/health-safety/) 🤖
 - **Victor Valley College**: [Bus, shuttle or transit rides](https://www.vvc.edu/transportation-resources) 🤖
 - **Virginia Commonwealth University**: [RamBikes free bike rental](https://news.vcu.edu/article/2025/10/the-perks-of-being-a-vcucard-holder), [Free rides on GRTC city buses](https://www.vcu.edu/campus-life/around-campus/)
+- **Virginia Highlands Community College**: [CollegeExpress bus](https://www.vhcc.edu/college-express-free-campus-transportation) 🤖
 - **Virginia State University**: [Bus, shuttle or transit rides](https://www.vsu.edu/student-life/student-activities/) 🤖
 - **Wake Technical Community College**: [Bus pass help from Care Center](https://www.waketech.edu/catalog/learning-resources-support-and-services) 🤖
 - **Washington State University**: [Pullman Transit rides](https://pullman.wsu.edu/community-life/transportation/)
@@ -424,13 +430,14 @@
 
 - **Humanitas University**: [E-bike charging (Bike Station)](https://www.hunimed.eu/it/servizi/bike-station/) 🤖
 
-## Japan · 27 schools
+## Japan · 28 schools
 
 - **Aichi Bunkyo University**: [School bus from stations (無料スクールバス)](https://www.abu.ac.jp/about/access/) 🤖
 - **Akamon College of Sendai**: [Campus shuttle bus (無料スクールバス)](https://sendai-akamon.ac.jp/school/campus/) 🤖
 - **Baika Women's University**: [Elegance Express school bus (エレガンスエクスプレス)](http://www.baika.ac.jp/campuslife/support/life.html) 🤖
 - **Chuo Gakuin University**: [School bus (スクールバス)](https://www.cgu.ac.jp/library/information/) 🤖
 - **Fuji University**: [Shuttle bus (無料スクールバス)](http://www.fuji-u.ac.jp/about-ifu/access.html) 🤖
+- **Fukuyama Heisei University**: [School bus (スクールバス)](https://www.heisei-u.ac.jp/campuslife/tsuugaku/) 🤖
 - **Fukuyama University**: [School bus (無料スクールバス)](https://www.fukuyama-u.ac.jp/campuslife/student-affairs/attending-school/) 🤖
 - **Hakuoh University**: [Campus shuttle bus](https://hakuoh.jp/access/access_03.html) 🤖
 - **Health Science University**: [Shuttle bus (無料のスクールバス)](https://www.kenkoudai.ac.jp/campus_life/21218/) 🤖
@@ -507,9 +514,10 @@
 - **Dongyang University**: [Yeongju shuttle bus (영주셔틀버스)](https://www.dyu.ac.kr/college-life/bus-2/) 🤖
 - **Seojeong University**: [Campus shuttle bus (학교버스)](https://www.seojeong.ac.kr/main/campus-life/school-bus.do) 🤖
 
-## Spain · 1 school
+## Spain · 2 schools
 
 - **Florida Universitaria**: [Shuttle bus to Catarroja campus](https://www.floridauniversitaria.es/conocenos/campus-y-vida-universitaria/localizacion-y-transporte/) 🤖
+- **Universidad de Cádiz**: [Electric vehicle charging (Recarga de Vehículos)](https://oficinadelestudiante.uca.es) 🤖
 
 ## Sweden · 1 school
 

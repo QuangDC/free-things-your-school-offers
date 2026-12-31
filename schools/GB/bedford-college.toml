@@ -11,3 +11,14 @@ how = "Book directly with a counsellor, by email or text, or via Student Service
 source = "https://bedfordcollegegroup.ac.uk/student-life/faqs/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "College meals (Meals Bursary)"
+category = "food"
+summary = "A free healthy meal up to £5.50 on timetabled college days, loaded onto the student ID card."
+who = "Eligible students aged 16-18 meeting means-tested or vulnerable learner rules"
+how = "Apply through the bursary with evidence, every academic year."
+limits = "Ages 16-18 only; UK/EEA 3-year residency; means-tested; up to £5.50/day; unused funds lost."
+source = "https://bedfordcollegegroup.ac.uk/student-life/financial-support/"
+checked = 2026-12-31
+found_by = "script"

@@ -72,3 +72,14 @@ limits = "Only while you remain a student and the program continues to be offere
 source = "https://inside.montclair.edu/news/free-microsoft-office"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Food Champion Program"
+category = "food"
+summary = "Notifications to pick up free leftover food from catered campus events."
+who = "Montclair State students who opt in"
+how = "Enroll in the Food Champion Canvas course."
+limits = "Only when food is available."
+source = "https://inside.montclair.edu/health-safety-wellness/hunger-free-campus"
+checked = 2026-12-31
+found_by = "script"

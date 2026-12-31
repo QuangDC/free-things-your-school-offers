@@ -33,3 +33,23 @@ how = "Submit a request through the USF Information Technology portal at softwar
 source = "https://www.usf.edu/student-affairs/student-government/tampa-sg/tampa-services-involvement/academic-toolbox.aspx"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "TimelyCare"
+category = "health"
+summary = "Free telehealth mental health services, including TalkNow, around the clock."
+who = "USF students"
+how = "Sign in with your USF email, or call 813-974-2831 and choose option 3."
+source = "https://www.usf.edu/student-affairs/counseling-center/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "Free rides on the USF Bull Runner with the USFCard."
+who = "USFCard holders"
+how = "Show your USFCard."
+source = "https://www.usf.edu/campus-life/campus-resources.aspx"
+checked = 2026-12-31
+found_by = "script"

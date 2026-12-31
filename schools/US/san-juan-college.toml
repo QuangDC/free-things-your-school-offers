@@ -70,3 +70,13 @@ limits = "Loan lasts up to 30 days; first-come, first-serve"
 source = "https://www.sanjuancollege.edu/support/student-resource-center/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Technology coaching"
+category = "other"
+summary = "One-on-one tech support for Canvas, software setup and laptop loans."
+who = "San Juan College students"
+how = "Visit Room 1611M or email techcoach@sanjuancollege.edu."
+source = "https://mysjc.sanjuancollege.edu/techguide/"
+checked = 2026-12-31
+found_by = "script"

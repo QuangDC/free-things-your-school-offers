@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # CUNY Brooklyn College
 
-**5 offers** · [School website](https://www.brooklyn.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/cuny-brooklyn-college.toml)
+**6 offers** · [School website](https://www.brooklyn.edu/) · [All schools in United States](../US.md) · [Edit this school](../../schools/US/cuny-brooklyn-college.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -26,6 +26,10 @@ Details for each one are under its field below.
 ## Printing · 1
 
 - **[Free printing](https://students.brooklyn.edu/article-categories/campus-life/)**: A number of free printed pages or free printing on campus. *For: Students.* Checked 2026-12-30 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Counselling](https://www.brooklyn.edu/dosa/health-and-wellness/personal-counseling/services/)**: Free, confidential personal counselling: individual, group, couples and family sessions, workshops and referrals. Individual and group counselling is brief. Make an appointment with the Personal Counseling Services office. *For: Brooklyn College students.* Checked 2026-12-31 ✅ 🤖
 
 ## Legal, tax and money help · 1
 

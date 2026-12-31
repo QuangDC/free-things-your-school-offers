@@ -41,3 +41,14 @@ limits = "Fall and Spring $15; Summer $5"
 source = "https://catalog.blackhawk.edu/student-support-services/computers/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Laptops and Wi-Fi hotspots on loan"
+category = "hardware"
+summary = "Loaner laptops, Wi-Fi hotspots and other devices borrowed free."
+who = "Currently enrolled Blackhawk students"
+how = "See blackhawk.libguides.com/laptops for terms."
+limits = "No library fines or fees and no blocks on your record."
+source = "https://catalog.blackhawk.edu/student-support-services/library/"
+checked = 2026-12-31
+found_by = "script"

@@ -32,3 +32,13 @@ how = "Register on the Togetherall page with your USA student email."
 source = "https://www.southalabama.edu/departments/counseling/togetherall.html"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Shuttle buses (JagTran)"
+category = "transport"
+summary = "JagTran and weekend shopping shuttles around campus and to shops."
+who = "South Alabama students"
+how = "See the bus routes."
+source = "https://www.southalabama.edu/campuslife/"
+checked = 2026-12-31
+found_by = "script"

@@ -21,3 +21,23 @@ how = "Log in to your Blackboard course and use the NetTutor link."
 source = "https://www.lrsc.edu/nettutor-online-tutoring-students"
 checked = 2026-12-30
 found_by = "script"
+
+[[offers]]
+name = "Kanopy"
+category = "culture"
+summary = "Streaming films through the library."
+who = "LRSC students"
+how = "Via the Library & Learning Commons page."
+source = "https://www.lrsc.edu/library-learning-commons"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Libby eBooks and audiobooks"
+category = "library"
+summary = "eBooks and audiobooks in the Libby app."
+who = "LRSC students"
+how = "Via the Library & Learning Commons page."
+source = "https://www.lrsc.edu/library-learning-commons"
+checked = 2026-12-31
+found_by = "script"

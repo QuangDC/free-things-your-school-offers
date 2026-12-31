@@ -21,3 +21,13 @@ limits = "Only for current cadets. Needs a cadet VMI email account."
 source = "https://www.vmi.edu/?p=11843"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Preston Library printing, copying and faxing"
+category = "printing"
+summary = "Black-and-white and colour printing, plus faxing and copying, at Preston Library."
+who = "VMI cadets, faculty and staff"
+how = "Use a valid VMI ID; wireless printing needs eduroam."
+source = "https://libguides.vmi.edu/technology/print-copy-scan"
+checked = 2026-12-31
+found_by = "script"

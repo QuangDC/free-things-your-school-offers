@@ -41,3 +41,14 @@ how = "Visit the Student Center marketplace at Ridgecrest/IWV, or the Bishop, Ma
 source = "https://www.cerrocoso.edu/services-and-resources/basic-needs/cc-marketplace.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "High Tech Center printing (50 pages/day)"
+category = "printing"
+summary = "Printing in the High Tech Center for students with disabilities."
+who = "Students accepted into the DSPS program"
+how = "Print in the High Tech Center."
+limits = "Up to 50 pages a day."
+source = "https://www.cerrocoso.edu/services-and-resources/access-programs/high-tech-center.html"
+checked = 2026-12-31
+found_by = "script"
