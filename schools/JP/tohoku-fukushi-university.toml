@@ -1,0 +1,13 @@
+name = "Tohoku Fukushi University"
+country = "JP"
+website = "http://www.tfu.ac.jp/"
+
+[[offers]]
+name = "Employment exam prep courses (就職試験対策講座)"
+category = "career"
+summary = "On-demand video and in-person prep courses covering civil service exams and private-sector SPI tests."
+who = "Tohoku Fukushi University students"
+how = "Access through the TFU Career Center."
+source = "http://www.tfu.ac.jp/career/advice.html"
+checked = 2026-12-31
+found_by = "script"

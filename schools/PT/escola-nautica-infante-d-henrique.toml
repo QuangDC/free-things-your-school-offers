@@ -1,0 +1,14 @@
+name = "Escola Nautica Infante D. Henrique"
+country = "PT"
+website = "http://www.enautica.pt/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full Office 365 suite (Word, Excel, PowerPoint, Outlook, Teams, OneNote) plus 1 TB OneDrive on up to 5 devices."
+who = "ENIDH students, faculty, and staff"
+how = "Log in with your school email (studentnumber@enautica.pt) and NETP@ password"
+limits = "Up to 5 devices; valid while affiliated with the school"
+source = "https://www.enautica.pt/pt/estudantes-142/informatica-212/informatica-1083"
+checked = 2026-12-31
+found_by = "script"

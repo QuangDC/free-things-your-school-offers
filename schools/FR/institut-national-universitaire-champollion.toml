@@ -1,0 +1,24 @@
+name = "Institut national universitaire Champollion"
+country = "FR"
+website = "http://www.univ-jfc.fr/"
+
+[[offers]]
+name = "Psychological counselling (SIMPPS)"
+category = "health"
+summary = "Confidential consultations with psychologists for stress, family issues, loneliness, or loss of motivation."
+who = "INU Champollion students (Albi, Rodez and Castres campuses)"
+how = "Book by email with one of the SIMPPS psychologists listed on the page."
+limits = "By appointment; days differ between the psychologists."
+source = "https://www.univ-jfc.fr/vie-campus/aides-sociales-sante/beneficier-dune-aide-psychologique"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "University sports (SUAPS)"
+category = "other"
+summary = "Free sports and physical activities for students of all levels, including adaptive sports."
+who = "All INU Champollion students"
+how = "Register through SUAPS on the university sports page."
+source = "https://www.univ-jfc.fr/vie-campus/sport"
+checked = 2026-12-31
+found_by = "script"

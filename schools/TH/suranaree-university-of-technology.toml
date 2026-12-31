@@ -1,0 +1,13 @@
+name = "Suranaree University of Technology"
+country = "TH"
+website = "http://www.sut.ac.th/"
+
+[[offers]]
+name = "Campus shuttle bus (SUT SMART TRANSIT)"
+category = "transport"
+summary = "Free campus shuttle bus service covering 6 color-coded routes to major areas across campus."
+who = "All SUT students and staff members"
+how = "Download the SUT SMART TRANSIT application to use the service."
+source = "https://www.sut.ac.th/international/life-at-sut/"
+checked = 2026-12-31
+found_by = "script"

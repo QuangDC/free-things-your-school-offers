@@ -1,0 +1,14 @@
+name = "Universidade Catolica Portuguesa"
+country = "PT"
+website = "http://www.ucp.pt/"
+
+[[offers]]
+name = "Mental health workshops (UCP2 Mental Health)"
+category = "health"
+summary = "In-person workshops on mental health literacy and psychological first aid with a certificate of participation."
+who = "All Universidade Católica Portuguesa students (Braga, Lisbon, Porto, Viseu)"
+how = "Register in advance for a workshop session at one of the four campuses."
+limits = "Subject to available spaces."
+source = "https://www.ucp.pt/pt-pt/ensinoservicos-de-apoioucp2-mental-healthaprenda-desenvolva-competencias/workshops-ucp2-mental"
+checked = 2026-12-31
+found_by = "script"

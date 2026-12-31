@@ -1,0 +1,14 @@
+name = "Emanuel University"
+country = "RO"
+website = "http://www.emanuel.ro/"
+
+[[offers]]
+name = "Dental clinic (Cabinet stomatologic)"
+category = "health"
+summary = "Free dental services provided to students at the university's dental office."
+who = "Emanuel University students"
+how = "Visit the dental office on campus (Mon–Fri, 08:00–12:00)."
+limits = "Open Monday to Friday, 08:00–12:00."
+source = "https://emanuel.ro/cabinet-stomatologic/"
+checked = 2026-12-31
+found_by = "script"

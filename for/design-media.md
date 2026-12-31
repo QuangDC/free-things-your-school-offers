@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-373 offers · 318 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+374 offers · 319 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -369,6 +369,10 @@
 ## Peru · 1 school
 
 - **Universidad de Lima**: [Art workshops (Talleres Artísticos)](https://www.ulima.edu.pe/internacional/para-alumnos-extranjeros) 🤖
+
+## Philippines · 1 school
+
+- **University of San Agustin**: [Canva for Education](https://usa.edu.ph/faqs/) 🤖
 
 ## Thailand · 1 school
 

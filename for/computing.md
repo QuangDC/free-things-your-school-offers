@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-127 offers · 55 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+129 offers · 57 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -187,9 +187,11 @@
 
 - **National Yunlin University of Science and Technology**: [Microsoft Azure Dev Tools for Teaching](https://tcx.yuntech.edu.tw/index.php/school-software/item/153-microsoft-azure-dev-tools-for-teaching) 🤖
 
-## Thailand · 2 schools
+## Thailand · 4 schools
 
 - **King Mongkut's University of Technology North Bangkok**: [Microsoft Azure Dev Tools for Teaching](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/) 🤖
+- **Maejo University**: [Microsoft Azure Dev Tools for Teaching](https://maejonet.mju.ac.th/wtms_newsDetail.aspx?nID=20852&lang=th-TH) 🤖
+- **Rangsit University**: [Microsoft Azure Dev Tools for Teaching](https://itsc.rsu.ac.th/) 🤖
 - **Suan Dusit Rajabhat University**: [Microsoft Azure Dev Tools for Teaching](https://arit.dusit.ac.th/azuredev.html) 🤖
 
 ## Türkiye · 2 schools

@@ -1,0 +1,25 @@
+name = "Andrássy University Budapest"
+country = "HU"
+website = "https://www.aub.eu/"
+
+[[offers]]
+name = "Domestic Interlibrary Loan (Fernleihe)"
+category = "library"
+summary = "Free interlibrary loan for documents ordered from libraries within Hungary."
+who = "Andrássy University Budapest students and library users"
+how = "Submit request via website form, email, or in person at the library"
+limits = "Hungary only; international orders cost 4,500 HUF per volume"
+source = "https://aub.eu/bibliotheken/universitaetsbibliothek/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Dance Course (Tanzkurs)"
+category = "culture"
+summary = "Weekly two-hour university sport dance course led by an instructor."
+who = "Andrássy University Budapest students"
+how = "Register via the semester dance course signup form"
+limits = "1x2 hours per week during the semester"
+source = "https://aub.eu/angebote-fuer-studierende/universitaetssport/"
+checked = 2026-12-31
+found_by = "script"

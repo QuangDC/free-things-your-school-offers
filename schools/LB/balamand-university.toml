@@ -1,0 +1,14 @@
+name = "Balamand University"
+country = "LB"
+website = "http://www.balamand.edu.lb/"
+
+[[offers]]
+name = "University Health Center"
+category = "health"
+summary = "Primary health care, first aid, clinical diagnoses, medications from NPOs, and sexual and reproductive health care."
+who = "All University of Balamand members on campus"
+how = "Visit the University Health Center on campus."
+limits = "Medications are those sourced from non-profit organizations."
+source = "http://www.balamand.edu.lb/CurrentStudents/StudentServices/Pages/UniversityHealthCentre.aspx"
+checked = 2026-12-31
+found_by = "script"

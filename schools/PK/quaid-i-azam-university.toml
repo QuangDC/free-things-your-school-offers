@@ -1,0 +1,14 @@
+name = "Quaid-i-Azam University"
+country = "PK"
+website = "http://www.qau.edu.pk/"
+
+[[offers]]
+name = "On-site medical laboratory"
+category = "health"
+summary = "Routine medical laboratory tests performed at the university's on-site clinic laboratory."
+who = "Quaid-i-Azam University students"
+how = "Visit the university medical centre laboratory."
+limits = "Ordinary medical tests only."
+source = "https://qau.edu.pk/medical-services/"
+checked = 2026-12-31
+found_by = "script"

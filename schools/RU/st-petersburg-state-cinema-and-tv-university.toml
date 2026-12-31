@@ -1,0 +1,14 @@
+name = "St. Petersburg State Cinema and TV University"
+country = "RU"
+website = "https://www.gikit.ru/"
+
+[[offers]]
+name = "Psychological support service (Психологическая служба)"
+category = "health"
+summary = "Individual consultations, group sessions, and workshops for psychological problems and difficult life situations."
+who = "SPbGIKiT students and staff"
+how = "Book an individual consultation in advance with the psychological service."
+limits = "By appointment for individual sessions."
+source = "https://www.gikit.ru/departments/psy/about/"
+checked = 2026-12-31
+found_by = "script"

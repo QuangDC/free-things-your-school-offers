@@ -1,0 +1,13 @@
+name = "Tohoku University"
+country = "JP"
+website = "http://www.tohoku.ac.jp/"
+
+[[offers]]
+name = "Campus Bus & Aobayama Shuttle Bus"
+category = "transport"
+summary = "Free shuttle buses serving Tohoku University campuses and Aobayama Station."
+who = "Tohoku University students and staff (plus visitors on Aobayama Shuttle)"
+how = "Board the Campus Bus or Aobayama Shuttle Bus at designated campus stops."
+source = "https://www.tohoku.ac.jp/en/about/map_directions.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Universidad Nacional de Misiones"
+country = "AR"
+website = "http://www.unam.edu.ar/"
+
+[[offers]]
+name = "University gym (gimnasio)"
+category = "other"
+summary = "Free access to the equipped university gym in Posadas (Sarmiento 2436)."
+who = "UNaM students, teachers, and staff"
+how = "Present a medical fitness certificate and a regular student certificate."
+limits = "Open Mon–Fri mornings (7:30–12:00) and afternoons (15:00–21:00/22:00 depending on day)."
+source = "https://www.unam.edu.ar/index.php/estudiantiles/deportes"
+checked = 2026-12-31
+found_by = "script"

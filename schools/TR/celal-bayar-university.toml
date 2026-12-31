@@ -1,0 +1,14 @@
+name = "Celal Bayar University"
+country = "TR"
+website = "http://www.mcbu.edu.tr/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB, Simulink, and toolboxes on personal computers and via MATLAB Online under the campus-wide license."
+who = "All Manisa Celal Bayar University staff and students"
+how = "Open the MCBU MATLAB Portal, sign in with your university email, verify, and download or use online."
+limits = "License valid until 30 June 2028."
+source = "https://www.mcbu.edu.tr:443/Sayfa/matlab"
+checked = 2026-12-31
+found_by = "script"

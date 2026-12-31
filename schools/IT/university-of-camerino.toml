@@ -1,0 +1,14 @@
+name = "University of Camerino"
+country = "IT"
+website = "https://www.unicam.it/"
+
+[[offers]]
+name = "Psychological counselling (consulenza psicologica)"
+category = "health"
+summary = "Up to 5 biweekly individual sessions with qualified psychologists for exam anxiety, study issues, loneliness, or distress."
+who = "All regularly enrolled UNICAM students (all campuses)"
+how = "Contact the Psychological Counselling and Wellbeing Service on campus."
+limits = "Up to 5 individual sessions; active from late September to July (paused in August and academic breaks)."
+source = "https://www.unicam.it/studente/servizi-studenti/servizio-di-consulenza-psicologica"
+checked = 2026-12-31
+found_by = "script"

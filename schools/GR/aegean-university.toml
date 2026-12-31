@@ -1,0 +1,25 @@
+name = "Aegean University"
+country = "GR"
+website = "https://www.aegean.gr/"
+
+[[offers]]
+name = "Student dining hall meals (Δωρεάν σίτιση)"
+category = "food"
+summary = "Free breakfast, lunch, and dinner at university dining halls across all six islands for eligible students."
+who = "Eligible active undergraduate, master's, and PhD students meeting income criteria"
+how = "Apply online at merimna.aegean.gr/sitisistegasi with required income and family documents."
+limits = "Available Sep 1–Jun 30 excluding Christmas and Easter breaks. Non-eligible students pay €2.70/day."
+source = "https://www.aegean.gr/%CF%80%CE%B1%CF%81%CE%BF%CF%87%CE%AD%CF%82-%CE%BC%CE%AD%CF%81%CE%B9%CE%BC%CE%BD%CE%B1%CF%82"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student housing (Δωρεάν στέγαση)"
+category = "other"
+summary = "Free university housing (672 beds across islands) awarded annually to eligible students."
+who = "Active undergraduate, master's, and PhD students meeting residence and income criteria"
+how = "Apply online at merimna.aegean.gr/sitisistegasi during the annual application period."
+limits = "Subject to available beds and annual renewal; students/families cannot own a home within 40 km."
+source = "https://www.aegean.gr/%CF%80%CE%B1%CF%81%CE%BF%CF%87%CE%AD%CF%82-%CE%BC%CE%AD%CF%81%CE%B9%CE%BC%CE%BD%CE%B1%CF%82"
+checked = 2026-12-31
+found_by = "script"

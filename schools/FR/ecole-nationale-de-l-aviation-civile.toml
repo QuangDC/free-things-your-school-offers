@@ -1,0 +1,13 @@
+name = "Ecole Nationale de l'Aviation Civile"
+country = "FR"
+website = "http://www.enac.fr/"
+
+[[offers]]
+name = "Cultural Events (Association Léonard de Vinci)"
+category = "culture"
+summary = "Free admission to contemporary art exhibitions, shows, and concerts organized on campus."
+who = "All ENAC students, staff, and external public"
+how = "Attend events hosted by Association Léonard de Vinci"
+source = "https://www.enac.fr/fr/la-vie-associative"
+checked = 2026-12-31
+found_by = "script"

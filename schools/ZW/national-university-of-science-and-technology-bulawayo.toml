@@ -1,0 +1,13 @@
+name = "National University of Science and Technology Bulawayo"
+country = "ZW"
+website = "https://www.nust.ac.zw/"
+
+[[offers]]
+name = "Student Counselling Services"
+category = "health"
+summary = "Confidential counselling for personal health, psychological concerns, interpersonal issues, academic pressure, and financial challenges."
+who = "All NUST students"
+how = "Contact the Student Counselling and Advisory Services centre."
+source = "https://www.nust.ac.zw/index.php/student-counselling.html"
+checked = 2026-12-31
+found_by = "script"

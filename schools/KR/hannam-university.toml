@@ -1,0 +1,14 @@
+name = "Hannam University"
+country = "KR"
+website = "http://www.hannam.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office apps (Word, Excel, PowerPoint, Outlook, OneNote) installable on up to 5 devices, plus university email."
+who = "Hannam University students"
+how = "Log in to the portal (my.hnu.kr), open All Apps -> MS365, and create your account."
+limits = "Up to 5 devices (PC, Mac, tablet, phone). OneDrive storage is limited to 1 GB per user."
+source = "https://www.hannam.ac.kr/kor/life/life_09_1.html"
+checked = 2026-12-31
+found_by = "script"

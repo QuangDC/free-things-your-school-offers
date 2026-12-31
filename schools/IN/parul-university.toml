@@ -1,0 +1,35 @@
+name = "Parul University"
+country = "IN"
+website = "http://www.paruluniversity.ac.in/"
+
+[[offers]]
+name = "INSIGHT Counselling Centre"
+category = "health"
+summary = "Free, confidential one-on-one counselling, workshops, and mental wellness consultations on campus."
+who = "All enrolled Parul University students"
+how = "Walk in at RC Shah Memorial Medical Library (Mon–Sat, 9:00 AM–5:00 PM)"
+source = "https://www.paruluniversity.ac.in/life-at-pu/student-welfare/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Online Library Services"
+category = "library"
+summary = "Free access to all online library services and digital resources."
+who = "Registered students, faculty, and staff"
+how = "Register via Knimbus Remote Access using your PU email address"
+limits = "Excludes Library Books @YourDoorStep delivery service"
+source = "https://www.paruluniversity.ac.in/academics/pu-libraries/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Apple Authorised Training Workshops"
+category = "learning"
+summary = "Free one-week hands-on Swift programming and app development workshops led by an Apple Certified Trainer."
+who = "Students from all disciplines at Parul University"
+how = "Enroll through the provided registration link for the next weekly batch"
+limits = "Subject to seat availability; no Mac required"
+source = "https://www.paruluniversity.ac.in/academics/apple-innovation-lab/"
+checked = 2026-12-31
+found_by = "script"

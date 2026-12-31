@@ -1,0 +1,23 @@
+name = "University of Alexandra Dubček in Trenčín"
+country = "SK"
+website = "https://www.tnuni.sk/"
+
+[[offers]]
+name = "Psychological support (Psychologická podpora)"
+category = "health"
+summary = "Confidential psychological support and counselling services."
+who = "TnUAD students"
+how = "Contact the Student Support Centre at cp.tnuni.sk."
+source = "https://cp.tnuni.sk/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career Counselling (Študijné a kariérne poradenstvo)"
+category = "career"
+summary = "Study and career counselling covering enrolment, timetables, and direction, plus international student support."
+who = "TnUAD students"
+how = "Contact the Student Support Centre at cp.tnuni.sk."
+source = "https://cp.tnuni.sk/"
+checked = 2026-12-31
+found_by = "script"

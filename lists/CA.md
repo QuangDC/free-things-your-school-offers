@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Canada
 
-**185 offers · 62 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**187 offers · 63 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -51,6 +51,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Toronto Metropolitan University](CA/toronto-metropolitan-university.md)** · 2 offers
 - **[Trent University](CA/trent-university.md)** · 2 offers, 1 software and subscriptions
 - **[Trinity Western University](CA/trinity-western-university.md)** · 2 offers, 1 software and subscriptions
+- **[Télé-université, Université du Québec](CA/tele-universite-universite-du-quebec.md)** · 2 offers, 2 software and subscriptions
 - **[University of Alberta](CA/university-of-alberta.md)** · 2 offers, 1 software and subscriptions
 - **[University of British Columbia](CA/university-of-british-columbia.md)** · 5 offers, 1 software and subscriptions
 - **[University of Manitoba](CA/university-of-manitoba.md)** · 4 offers

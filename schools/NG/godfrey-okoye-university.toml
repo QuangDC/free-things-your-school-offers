@@ -1,0 +1,14 @@
+name = "Godfrey Okoye University"
+country = "NG"
+website = "http://www.gouni.edu.ng/"
+
+[[offers]]
+name = "Digital literacy workshops"
+category = "learning"
+summary = "Free digital literacy training workshops offered by the Directorate of ICT."
+who = "Godfrey Okoye University students"
+how = "Contact the Directorate of ICT."
+limits = "Certification programs are optional."
+source = "https://gouni.edu.ng/directorate-of-ict/"
+checked = 2026-12-31
+found_by = "script"

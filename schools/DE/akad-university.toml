@@ -1,0 +1,23 @@
+name = "AKAD University"
+country = "DE"
+website = "http://www.akad.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, and related apps with free online storage and technical support."
+who = "AKAD University distance-learning students"
+how = "Provided via the AKAD eCampus."
+source = "https://www.akad.de/der-ausgezeichnete-ecampus/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "SpringerLink and EBSCO virtual library"
+category = "library"
+summary = "Full-text access to international scientific publications, e-books, and databases including SpringerLink and EBSCO."
+who = "AKAD University students"
+how = "Access through the AKAD virtual library in the eCampus."
+source = "https://www.akad.de/der-ausgezeichnete-ecampus/"
+checked = 2026-12-31
+found_by = "script"

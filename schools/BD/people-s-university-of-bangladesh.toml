@@ -1,0 +1,13 @@
+name = "People's University of Bangladesh"
+country = "BD"
+website = "http://www.pub.ac.bd/"
+
+[[offers]]
+name = "Foundation classes"
+category = "learning"
+summary = "Free foundation classes arranged for new students."
+who = "New People's University of Bangladesh students"
+limits = "For new students."
+source = "https://www.pub.ac.bd/facilities/"
+checked = 2026-12-31
+found_by = "script"

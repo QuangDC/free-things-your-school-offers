@@ -1,0 +1,14 @@
+name = "Universidad Evangélica de El Salvador"
+country = "SV"
+website = "http://www.uees.edu.sv/"
+
+[[offers]]
+name = "Psychological counselling (Orientación Estudiantil)"
+category = "health"
+summary = "Psychological evaluations and personal/academic counselling offered virtually or in person."
+who = "Active UEES students"
+how = "Contact the Unidad de Orientación Estudiantil."
+limits = "Mode (virtual or in-person) depends on the service."
+source = "https://www.uees.edu.sv/la-unidad-de-orientacion-estudiantil/"
+checked = 2026-12-31
+found_by = "script"

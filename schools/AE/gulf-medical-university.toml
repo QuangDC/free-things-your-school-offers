@@ -1,0 +1,13 @@
+name = "Gulf Medical University"
+country = "AE"
+website = "http://www.gmu.ac.ae/"
+
+[[offers]]
+name = "Counseling and psychological support"
+category = "health"
+summary = "Counselling, mindfulness, resilience, emotional regulation, and organizational study skills coaching."
+who = "All Gulf Medical University students"
+how = "Contact the GMU Students Wellbeing Center."
+source = "https://gmu.ac.ae/students-wellbeing-center/swc-services/"
+checked = 2026-12-31
+found_by = "script"

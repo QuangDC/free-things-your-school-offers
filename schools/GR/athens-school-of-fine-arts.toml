@@ -1,0 +1,14 @@
+name = "Athens School of Fine Arts"
+country = "GR"
+website = "https://www.asfa.gr/"
+
+[[offers]]
+name = "Student dining hall meals (Δωρεάν σίτιση)"
+category = "food"
+summary = "Free daily meals at the ASFA student restaurant (Pireos 256) for eligible students."
+who = "Active undergraduate, master's, and PhD students without an equivalent prior degree"
+how = "Apply to the Department of Studies and Student Welfare during announced application windows to get a dining card."
+limits = "Available Sep 1–Jun 30 excluding Christmas, Easter, and public holidays. Non-eligible students pay €2.30."
+source = "https://www.asfa.gr/foititika-themata/foititikes-paroches/sitisi/"
+checked = 2026-12-31
+found_by = "script"

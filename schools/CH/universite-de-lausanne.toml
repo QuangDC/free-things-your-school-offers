@@ -1,0 +1,13 @@
+name = "Université de Lausanne"
+country = "CH"
+website = "https://www.unil.ch/"
+
+[[offers]]
+name = "Confidential support person (Personne de confiance)"
+category = "health"
+summary = "Confidential phone support for students facing harassment or personal integrity issues, with advice on next steps."
+who = "University of Lausanne students"
+how = "Call 0800 800 303 to speak with a confidential support person."
+source = "https://www.unil.ch/unil/fr/home/menuinst/campus/aides-et-soutiens/aide-unil.html"
+checked = 2026-12-31
+found_by = "script"

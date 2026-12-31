@@ -1,0 +1,34 @@
+name = "Ecole Nationale Supérieure des Mines de St-Etienne"
+country = "FR"
+website = "https://www.mines-stetienne.fr/"
+
+[[offers]]
+name = "Medical teleconsultation (Qare)"
+category = "health"
+summary = "Video consultations with general practitioners or specialists 7 days a week with no upfront fee via Qare."
+who = "All Mines Saint-Étienne students"
+how = "Access the Qare teleconsultation platform through the school partnership."
+source = "https://www.mines-stetienne.fr/programmes/ingenieur-systemes-microelectronique-et-informatique-ismin/ismin-vie-etudiante/ismin-accompagnement-et-bien-etre"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Period products (protections menstruelles)"
+category = "health"
+summary = "Free reusable (cups, washable underwear) and disposable (tampons, pads) menstrual hygiene products."
+who = "Mines Saint-Étienne students"
+how = "Pick up disposable items in campus restrooms or through the school's initiative."
+source = "https://www.mines-stetienne.fr/programmes/ingenieur-systemes-microelectronique-et-informatique-ismin/ismin-vie-etudiante/ismin-accompagnement-et-bien-etre"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychological support (cellule d'écoute)"
+category = "health"
+summary = "Confidential support from psychologists and social workers for stress and personal difficulties, twice a week."
+who = "All ISMIN / Mines Saint-Étienne students"
+how = "Visit the psychologist and social worker drop-in sessions on campus."
+limits = "Twice-weekly sessions listed."
+source = "https://www.mines-stetienne.fr/programmes/ingenieur-systemes-microelectronique-et-informatique-ismin/ismin-vie-etudiante/ismin-accompagnement-et-bien-etre"
+checked = 2026-12-31
+found_by = "script"

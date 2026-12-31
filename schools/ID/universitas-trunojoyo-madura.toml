@@ -1,0 +1,14 @@
+name = "Universitas Trunojoyo Madura"
+country = "ID"
+website = "http://www.trunojoyo.ac.id/"
+
+[[offers]]
+name = "Taylor & Francis e-journals"
+category = "library"
+summary = "Access to the Taylor & Francis international academic journal database for 2026–2027."
+who = "Active UTM undergraduate, graduate students, lecturers, and staff"
+how = "Access through the Universitas Trunojoyo Madura Library."
+limits = "Subscription period listed as 2026–2027."
+source = "https://library.trunojoyo.ac.id/digilib/kabar-gembira-akses-gratis-e-journal-taylor-francis-periode-2026-2027-bagi-civitas-akademika-universitas-trunodjoyo-madura/"
+checked = 2026-12-31
+found_by = "script"

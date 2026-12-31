@@ -1,0 +1,24 @@
+name = "Universität des Saarlandes"
+country = "DE"
+website = "http://www.uni-saarland.de/"
+
+[[offers]]
+name = "IBM SPSS Statistics"
+category = "software"
+summary = "Statistical analysis software available as a network license through the university IT software portal."
+who = "Saarland University students and staff"
+how = "Order the student network license at zero cost through the HIZ software portal and follow the licensing guide."
+source = "https://www.uni-saarland.de/lehrstuhl/popp/service-software/software-zur-datenauswertung.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "University sports courses (UNISPORT)"
+category = "other"
+summary = "Weekly sports courses, tournaments, and workshops in Homburg and Saarbrücken."
+who = "Saarland University students"
+how = "Check and register through the UNISPORT centre."
+limits = "Many (not all) courses are free for students."
+source = "https://www.uni-saarland.de/einrichtung/unisport.html"
+checked = 2026-12-31
+found_by = "script"

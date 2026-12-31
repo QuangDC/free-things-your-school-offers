@@ -1,16 +1,18 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Brazil
 
-**17 offers · 13 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**19 offers · 15 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[Centro Universitário De Goiás - UNIGOIÁS](BR/centro-universitario-de-goias-unigoias.md)** · 1 offer
+- **[Pontifícia Universidade Católica do Rio de Janeiro](BR/pontificia-universidade-catolica-do-rio-de-janeiro.md)** · 1 offer
 - **[UNINOVE](BR/uninove.md)** · 3 offers
 - **[Universidade de Brasília](BR/universidade-de-brasilia.md)** · 1 offer, 1 software and subscriptions
 - **[Universidade de Fortaleza](BR/universidade-de-fortaleza.md)** · 1 offer
 - **[Universidade de Mogi das Cruzes](BR/universidade-de-mogi-das-cruzes.md)** · 1 offer
 - **[Universidade do Estado de Santa Catarina](BR/universidade-do-estado-de-santa-catarina.md)** · 2 offers, 2 software and subscriptions
+- **[Universidade do Estado do Rio de Janeiro](BR/universidade-do-estado-do-rio-de-janeiro.md)** · 1 offer
 - **[Universidade Estadual do Ceará](BR/universidade-estadual-do-ceara.md)** · 1 offer
 - **[Universidade Estadual do Oeste do Paraná](BR/universidade-estadual-do-oeste-do-parana.md)** · 1 offer, 1 software and subscriptions
 - **[Universidade Federal de Ouro Preto](BR/universidade-federal-de-ouro-preto.md)** · 1 offer

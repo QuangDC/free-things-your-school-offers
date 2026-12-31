@@ -1,0 +1,14 @@
+name = "Silliman University"
+country = "PH"
+website = "https://su.edu.ph/"
+
+[[offers]]
+name = "Hospital Plan health care"
+category = "health"
+summary = "Campus hospital benefits including an annual physical exam, up to 30 days ward stay, minor dispensary treatments, and outpatient doctor consultations."
+who = "Bona fide Silliman University students"
+how = "Automatic membership upon enrolment; valid only at Silliman University Medical Center (SUMC)."
+limits = "Salaried doctors only; supplies excluded. X-ray, lab, dental, and inpatient doctor fees are 50% off, not free."
+source = "https://su.edu.ph/student-manual/student-services/"
+checked = 2026-12-31
+found_by = "script"

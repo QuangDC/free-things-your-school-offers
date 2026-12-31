@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-404 offers · 389 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+414 offers · 399 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 296 schools
 
@@ -382,9 +382,14 @@
 
 - **North China University of Science and Technology**: [Campus shuttle (student residences)](http://www.hebeiuniteduniversity.com/student-life/student-council/resident-life) 🤖
 
-## Cyprus · 1 school
+## Cyprus · 2 schools
 
+- **Girne American University**: [Campus shuttle bus (ücretsiz okul servisleri)](https://yurtlar.gau.edu.tr/) 🤖
 - **Middle East Technical University Northern Cyprus Campus**: [Campus shuttle bus (free trips)](https://ncc.metu.edu.tr/campus-life/transportation) 🤖
+
+## France · 1 school
+
+- **ESSEC Business School**: [Rabat campus shuttle (navettes)](https://www.essec.edu:443/fr/campus/rabat/) 🤖
 
 ## Germany · 1 school
 
@@ -407,15 +412,18 @@
 - **Technological University of the Shannon**: [Bus, shuttle or transit rides](https://tus.ie/smarter-travel/moylish-coonagh-shuttle-bus/) 🤖
 - **University College Cork**: [Bus, shuttle or transit rides](https://www.ucc.ie/en/build/commuting/) 🤖
 
-## Japan · 8 schools
+## Japan · 11 schools
 
 - **Aichi Bunkyo University**: [School bus from stations (無料スクールバス)](https://www.abu.ac.jp/about/access/) 🤖
 - **Baika Women's University**: [Elegance Express school bus (エレガンスエクスプレス)](http://www.baika.ac.jp/campuslife/support/life.html) 🤖
 - **Chuo Gakuin University**: [School bus (スクールバス)](https://www.cgu.ac.jp/library/information/) 🤖
 - **Fukuyama University**: [School bus (無料スクールバス)](https://www.fukuyama-u.ac.jp/campuslife/student-affairs/attending-school/) 🤖
 - **Hiroshima International University**: [Kurose town shuttle bus (黒瀬町内シャトルバス)](https://www.hirokoku-u.ac.jp:443/student/support/freebus/) 🤖
+- **Hiroshima University of Economics**: [School shuttle bus (無料スクールバス)](https://www.hue.ac.jp/school_bus/index.html) 🤖
 - **Kurashiki University of Science and the Arts**: [University bus (Kurashiki)](https://www.kusa.ac.jp/about-university/access/) 🤖
 - **Nippon Bunri University**: [University school bus (大学スクールバス)](https://www.nbu.ac.jp/access/) 🤖
+- **Shukutoku University**: [Campus shuttle bus (無料スクールバス)](https://www.shukutoku.ac.jp/campuslife/chiba2/campus.html) 🤖
+- **Tohoku University**: [Campus Bus & Aobayama Shuttle Bus](https://www.tohoku.ac.jp/en/about/map_directions.html) 🤖
 - **Toyama University of International Studies**: [School shuttle bus (スクールバス)](https://www.tuins.ac.jp/campuslife/higashikuromaki/bus/) 🤖
 
 ## Kosovo · 1 school
@@ -461,6 +469,10 @@
 
 - **National University of Singapore**: [NUS internal shuttle bus](https://sws.comp.nus.edu.sg/Facilities.html)
 
+## South Korea · 1 school
+
+- **Dongyang University**: [Yeongju shuttle bus (영주셔틀버스)](https://www.dyu.ac.kr/college-life/bus-2/) 🤖
+
 ## Spain · 1 school
 
 - **Florida Universitaria**: [Shuttle bus to Catarroja campus](https://www.floridauniversitaria.es/conocenos/campus-y-vida-universitaria/localizacion-y-transporte/) 🤖
@@ -473,13 +485,17 @@
 
 - **Chung Hua University**: [Shuttle to Hsinchu Station (免費專車)](https://www.chu.edu.tw/p/412-1000-522.php?Lang=zh-tw) 🤖
 
-## Thailand · 1 school
+## Thailand · 2 schools
 
+- **Suranaree University of Technology**: [Campus shuttle bus (SUT SMART TRANSIT)](https://www.sut.ac.th/international/life-at-sut/) 🤖
 - **Thammasat University**: [NGV shuttle bus from TU-Dome](https://tu.ac.th/en/academic/campuslife/) 🤖
 
-## Türkiye · 1 school
+## Türkiye · 4 schools
 
+- **Bilecik University**: [Campus Bikes (Bisiklet Kullanımı)](https://www.bilecik.edu.tr/main/Icerik/kampusumuz_23) 🤖
 - **Düzce University**: [Campus ring shuttle (Ücretsiz Ring seferleri)](https://www.duzce.edu.tr:443/sayfa/a32b/ogrencilerimize-ucretsiz-ring-seferleri) 🤖
+- **Istanbul Technical University**: [Campus ring shuttle (Ring Servisleri)](https://www.itu.edu.tr/kampuste-yasam) 🤖
+- **Izmir Institute of Technology**: [On-campus shuttle (ücretsiz dolmuş ve ringler)](https://iyte.edu.tr/ogrenci/kampus-hayati/) 🤖
 
 ## Vietnam · 3 schools
 

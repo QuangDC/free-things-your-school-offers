@@ -1,0 +1,13 @@
+name = "Applied Science University"
+country = "BH"
+website = "http://www.asu.edu.bh/"
+
+[[offers]]
+name = "Student Counselling Office"
+category = "health"
+summary = "Confidential wellbeing and counselling support, including full support for students of determination."
+who = "Every Applied Science University (Bahrain) student"
+how = "Contact the Student Counselling Office through Student Affairs."
+source = "https://www.asu.edu.bh/student-affairs/"
+checked = 2026-12-31
+found_by = "script"

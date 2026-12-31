@@ -1,0 +1,14 @@
+name = "Niigata University of Management"
+country = "JP"
+website = "http://www.niigataum.ac.jp/"
+
+[[offers]]
+name = "TAC Qualification Exam Prep (資格試験対策)"
+category = "learning"
+summary = "Zero-tuition on-campus exam prep courses with TAC for civil service, bookkeeping, and IT Passport exams."
+who = "Niigata University of Management students"
+how = "Enroll through the Bookkeeping or Civil Service Learning Center on campus"
+limits = "Textbook fee only"
+source = "https://www.niigataum.ac.jp/qualification/"
+checked = 2026-12-31
+found_by = "script"

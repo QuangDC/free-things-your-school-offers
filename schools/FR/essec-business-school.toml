@@ -1,0 +1,24 @@
+name = "ESSEC Business School"
+country = "FR"
+website = "https://www.essec.edu/"
+
+[[offers]]
+name = "Rabat campus shuttle (navettes)"
+category = "transport"
+summary = "Free shuttle buses connecting the ESSEC Afrique Rabat campus and downtown Rabat several times daily."
+who = "ESSEC Rabat students, participants, and visitors"
+how = "Board the dedicated campus shuttle between ESSEC Rabat and Rabat city centre."
+limits = "30-minute ride; operates 7 days a week."
+source = "https://www.essec.edu:443/fr/campus/rabat/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Science tutoring (ESSEC Club of Sciences)"
+category = "learning"
+summary = "Free tutoring sessions and advanced science modules offered by the ESSEC Club of Sciences."
+who = "ESSEC students"
+how = "Join or contact the ESSEC Club of Sciences student association."
+source = "https://www.essec.edu:443/fr/pages/associations-etudiantes/"
+checked = 2026-12-31
+found_by = "script"

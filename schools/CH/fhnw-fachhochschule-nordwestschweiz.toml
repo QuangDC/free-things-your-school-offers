@@ -1,0 +1,25 @@
+name = "FHNW - Fachhochschule Nordwestschweiz"
+country = "CH"
+website = "https://www.fhnw.ch/"
+
+[[offers]]
+name = "Psychological Counselling (Psychologische Beratung)"
+category = "health"
+summary = "Confidential first-point psychological counselling for study stress, conflicts, or acute crises."
+who = "FHNW students"
+how = "Contact the FHNW Psychological Counselling Service (Psychologische Beratungsstelle)"
+limits = "Independent and confidential sessions"
+source = "https://www.fhnw.ch/de/studium/unterstuetzung-rechtliches/beratung"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus Counselling Brugg-Windisch (Campusberatung)"
+category = "health"
+summary = "Free, independent campus counselling provided by the Aargau regional churches at the Brugg-Windisch campus."
+who = "FHNW students at Brugg-Windisch campus"
+how = "Contact the Campusberatung at FHNW Campus Brugg-Windisch"
+limits = "Brugg-Windisch campus only"
+source = "https://www.fhnw.ch/de/studium/unterstuetzung-rechtliches/beratung"
+checked = 2026-12-31
+found_by = "script"

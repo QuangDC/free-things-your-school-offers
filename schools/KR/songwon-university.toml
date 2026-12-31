@@ -1,0 +1,13 @@
+name = "Songwon University"
+country = "KR"
+website = "http://www.songwon.ac.kr/"
+
+[[offers]]
+name = "Student Counselling (학생상담센터)"
+category = "health"
+summary = "Free, confidential professional counselling for career, relationships, study, personality, and mental health."
+who = "Songwon University students"
+how = "Visit or contact the Songwon University Student Counselling Center"
+source = "https://sangdam.songwon.ac.kr/sb/SE_Board.asp?action=view&SEQ=1&movePage=1&pgKey=21&boardID=H0501"
+checked = 2026-12-31
+found_by = "script"

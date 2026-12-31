@@ -1,0 +1,33 @@
+name = "Universität für Musik und darstellende Kunst Graz"
+country = "AT"
+website = "https://www.kug.ac.at/"
+
+[[offers]]
+name = "Artists' Health counselling (Musikphysiologische Beratung)"
+category = "health"
+summary = "Music-physiological counselling and training with flexible scheduling and no course registration required."
+who = "KUG students and members"
+how = "Book directly with the Artists' Health service listed on the KUG health page."
+source = "https://www.kug.ac.at/studium/waehrend-des-studiums/studieren-gesundheit"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Psychologische Studierendenberatung)"
+category = "health"
+summary = "Support for study orientation, learning techniques, time management, exam anxiety, and personal or psychological issues."
+who = "KUG students"
+how = "Contact Psychologische Studierendenberatung Graz (Dreihackengasse 1, 8020 Graz)."
+source = "https://www.kug.ac.at/studium/waehrend-des-studiums/studieren-gesundheit"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career Service Center courses"
+category = "career"
+summary = "Free courses and classes on musicians' health, personal development, and career skills."
+who = "KUG students and recent graduates"
+how = "Register through the KUG Career Service Center (CSC)."
+source = "https://www.kug.ac.at/studium/waehrend-des-studiums/studieren-gesundheit"
+checked = 2026-12-31
+found_by = "script"

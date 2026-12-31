@@ -1,0 +1,45 @@
+name = "Universität Köln"
+country = "DE"
+website = "http://www.uni-koeln.de/"
+
+[[offers]]
+name = "SoFS Cloud Storage"
+category = "storage"
+summary = "Up to 10 GB of secure online file storage for saving, sharing, and cross-device access."
+who = "University of Cologne students"
+how = "Access via student account services"
+limits = "Up to 10 GB"
+source = "https://itcc.uni-koeln.de/services/accounts-kommunikation/accounts/studierenden-account/ueberblick-angebote"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "ChemOffice"
+category = "software"
+summary = "Software suite for drawing, editing, and visualizing chemical structures."
+who = "University of Cologne students"
+how = "Access via ITCC student software portal"
+source = "https://itcc.uni-koeln.de/services/accounts-kommunikation/accounts/studierenden-account/ueberblick-angebote"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Think-cell"
+category = "software"
+summary = "PowerPoint add-in for creating professional waterfall, Mekko, and Gantt charts."
+who = "University of Cologne students"
+how = "Access via ITCC student software portal"
+source = "https://itcc.uni-koeln.de/services/accounts-kommunikation/accounts/studierenden-account/ueberblick-angebote"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Laptop Loan (Laptopverleih - Computer ReUse)"
+category = "hardware"
+summary = "Free long-term laptop loan for students who cannot afford a laptop, covering their entire degree."
+who = "University of Cologne students who cannot afford a laptop"
+how = "Apply through Computer ReUse external student offer"
+limits = "For students who cannot afford a laptop; duration of studies"
+source = "https://itcc.uni-koeln.de/services/accounts-kommunikation/accounts/studierenden-account/ueberblick-angebote"
+checked = 2026-12-31
+found_by = "script"

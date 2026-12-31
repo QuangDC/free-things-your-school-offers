@@ -1,0 +1,24 @@
+name = "Adamawa State University"
+country = "NG"
+website = "https://www.adsu.edu.ng/"
+
+[[offers]]
+name = "Clinic prescribed medications"
+category = "health"
+summary = "Medications prescribed by the university clinic's doctors are dispensed at no cost."
+who = "Students, staff, and the university community"
+how = "Consult a doctor at the University Clinic pharmacy."
+limits = "Only medications prescribed by the clinic's doctors."
+source = "https://adsu.edu.ng/university-clinic/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Routine immunizations and vaccinations"
+category = "health"
+summary = "Routine vaccines including BCG, DPT, Hepatitis B, Measles, Oral Polio, and Cholera."
+who = "Students, staff, and the university community"
+how = "Visit the public health officer attached to the University Clinic."
+source = "https://adsu.edu.ng/university-clinic/"
+checked = 2026-12-31
+found_by = "script"

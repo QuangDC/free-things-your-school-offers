@@ -1,0 +1,13 @@
+name = "Kyambogo University"
+country = "UG"
+website = "http://www.kyu.ac.ug/"
+
+[[offers]]
+name = "Guidance and counselling"
+category = "health"
+summary = "Confidential guidance and counselling sessions with trained counselling psychologists."
+who = "Kyambogo University students"
+how = "Contact the Guidance and Counselling Unit in the Department of Students' Welfare."
+source = "https://welfare.kyu.ac.ug/"
+checked = 2026-12-31
+found_by = "script"

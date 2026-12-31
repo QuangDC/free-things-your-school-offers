@@ -1,0 +1,14 @@
+name = "Universitas Muhammadiyah Palu"
+country = "ID"
+website = "https://unismuhpalu.ac.id/"
+
+[[offers]]
+name = "Campus clinic (Klinik Utama PKU)"
+category = "health"
+summary = "Free healthcare at the university clinic for minor illnesses, plus ambulance facility."
+who = "Universitas Muhammadiyah Palu students"
+how = "Visit Klinik Utama PKU Muhammadiyah Palu."
+limits = "Minor illnesses only."
+source = "https://unismuhpalu.ac.id/fasilitas/"
+checked = 2026-12-31
+found_by = "script"

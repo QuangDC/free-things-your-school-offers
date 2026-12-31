@@ -1,0 +1,23 @@
+name = "Vilnius University"
+country = "LT"
+website = "https://www.vu.lt/"
+
+[[offers]]
+name = "Career Consultations (Karjeros konsultacijos)"
+category = "career"
+summary = "Free career counselling and training to help set professional goals and prepare for internships or jobs."
+who = "Vilnius University students"
+how = "Book an in-person or remote consultation at the Career Centre"
+source = "https://www.vu.lt/studentams/paslaugos-studentams/karjeros-paslaugos"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Wozber"
+category = "career"
+summary = "Free access to paid plans on the Wozber CV builder platform."
+who = "Vilnius University students"
+how = "Sign in to Wozber with your university email address"
+source = "https://www.vu.lt/studentams/paslaugos-studentams/karjeros-paslaugos"
+checked = 2026-12-31
+found_by = "script"

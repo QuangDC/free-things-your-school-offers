@@ -1,0 +1,14 @@
+name = "Universidad de Oviedo"
+country = "ES"
+website = "http://www.uniovi.es/"
+
+[[offers]]
+name = "Career guidance seminars (orientación laboral)"
+category = "career"
+summary = "Seminars and training programmes supporting students in job searching and employability."
+who = "University of Oviedo students"
+how = "Email talento@uniovi.es to access the services."
+limits = "Held throughout the academic year."
+source = "https://www.uniovi.es/vive/empleo"
+checked = 2026-12-31
+found_by = "script"

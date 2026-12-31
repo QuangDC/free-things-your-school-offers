@@ -1,0 +1,13 @@
+name = "Universidade do Minho"
+country = "PT"
+website = "https://www.uminho.pt/"
+
+[[offers]]
+name = "Skill UP programme"
+category = "career"
+summary = "Mentoring, study visits, training, workshops, lectures, and team-building activities for personal and professional development."
+who = "University of Minho students from any field"
+how = "Fill in the interest form on the Skill UP page."
+source = "https://www.uminho.pt/PT/ensino/apoioaosestudantes/Skill_UP/"
+checked = 2026-12-31
+found_by = "script"

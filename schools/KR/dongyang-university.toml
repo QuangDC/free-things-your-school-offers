@@ -1,0 +1,13 @@
+name = "Dongyang University"
+country = "KR"
+website = "http://www.dyu.ac.kr/"
+
+[[offers]]
+name = "Yeongju shuttle bus (영주셔틀버스)"
+category = "transport"
+summary = "Free shuttle bus operating between Yeongju and campus (Mon–Fri timetables listed)."
+who = "Dongyang University students"
+how = "Check the timetable and boarding locations on the university shuttle page."
+source = "https://www.dyu.ac.kr/college-life/bus-2/"
+checked = 2026-12-31
+found_by = "script"

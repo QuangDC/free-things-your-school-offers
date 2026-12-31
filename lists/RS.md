@@ -1,8 +1,9 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Serbia
 
-**1 offers · 1 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**3 offers · 2 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[Singidunum University](RS/singidunum-university.md)** · 1 offer, 1 software and subscriptions
+- **[University of Novi Sad](RS/university-of-novi-sad.md)** · 2 offers

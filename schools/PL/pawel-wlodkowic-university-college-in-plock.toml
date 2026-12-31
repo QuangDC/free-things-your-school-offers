@@ -1,0 +1,25 @@
+name = "Pawel Wlodkowic University College in Plock"
+country = "PL"
+website = "http://www.wlodkowic.pl/"
+
+[[offers]]
+name = "IBUK Libra"
+category = "library"
+summary = "Online access to nearly 3,500 Polish e-books and academic titles inside the library or remotely via PIN."
+who = "SWPW students (Płock, Iława, Wyszków)"
+how = "Request a remote PIN from biblioteka@wlodkowic.pl and activate it in a myIBUK account at libra.ibuk.pl."
+limits = "New agreement signed Nov 2025; old PINs expired."
+source = "https://www.wlodkowic.pl/jednostki/biblioteka/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LEX legal database (Wolters Kluwer)"
+category = "library"
+summary = "Access to the LEX Wolters Kluwer legal information database in the library reading room."
+who = "SWPW students and staff"
+how = "Use the database in the SWPW Library reading room."
+limits = "On-site in the library reading room."
+source = "https://www.wlodkowic.pl/jednostki/biblioteka/lex-wolters-kluwer/"
+checked = 2026-12-31
+found_by = "script"

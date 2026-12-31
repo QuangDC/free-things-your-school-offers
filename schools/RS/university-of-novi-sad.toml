@@ -1,0 +1,24 @@
+name = "University of Novi Sad"
+country = "RS"
+website = "http://www.uns.ac.rs/"
+
+[[offers]]
+name = "Student Health and Dental Care (Здравствена заштита)"
+category = "health"
+summary = "Free medical, specialist, mental health, and dental care at student health clinics."
+who = "University of Novi Sad students up to age 26"
+how = "Present a verified health booklet and student index booklet at the student clinic"
+limits = "Up to age 26"
+source = "https://www.uns.ac.rs/index.php/studije/stud-servisi/zastita-zdravlja"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Central Library Membership (Централна библиотека)"
+category = "library"
+summary = "Free membership and all services at the University of Novi Sad Central Library."
+who = "University of Novi Sad students and library users"
+how = "Register at the Central Library"
+source = "https://www.uns.ac.rs/index.php/clanice/centri/centralna-biblioteka/centralna-biblioteka-o-biblioteci"
+checked = 2026-12-31
+found_by = "script"

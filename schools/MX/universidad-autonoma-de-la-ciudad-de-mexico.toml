@@ -1,0 +1,14 @@
+name = "Universidad Autónoma de la Ciudad de México"
+country = "MX"
+website = "http://www.uacm.edu.mx/"
+
+[[offers]]
+name = "Student Library books (Biblioteca del Estudiante)"
+category = "library"
+summary = "Academic and literary publications distributed free of charge to UACM students."
+who = "UACM students"
+how = "Obtain through the Biblioteca del Estudiante."
+limits = "Not for resale."
+source = "https://uacm.edu.mx/Organizacion/CoordinacionAcademica/Biblioteca_Estudiante"
+checked = 2026-12-31
+found_by = "script"

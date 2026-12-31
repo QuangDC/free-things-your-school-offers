@@ -1,0 +1,24 @@
+name = "HFH Hamburger Fern-Hochschule"
+country = "DE"
+website = "https://www.hfh-fernstudium.de/"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Reference management software available under the HFH campus license."
+who = "HFH students and staff"
+how = "Access using the HFH campus license via the online library."
+source = "https://www.hfh-fernstudium.de/fernstudium-studieren-bibliothek-literaturrecherche"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Academic writing coaching (Akademische Schreibberatung)"
+category = "learning"
+summary = "Individual coaching to improve academic writing skills, argumentation, style, and citation for term papers and theses."
+who = "HFH students"
+how = "Find the academic writing coaching contact in the HFH WebCampus."
+limits = "Methodological guidance only; does not provide subject-content advice."
+source = "https://www.hfh-fernstudium.de/fernstudium-studienberatung"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Otaru University of Commerce"
+country = "JP"
+website = "http://www.otaru-uc.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps, Outlook, Teams, and OneDrive (30 GB limit) under the university's comprehensive license."
+who = "Enrolled Otaru University of Commerce students and staff"
+how = "Download from Microsoft 365 via the university single sign-on system and sign in with your university email."
+limits = "Up to 5 devices; OneDrive capped at 30 GB. Must uninstall after leaving."
+source = "https://www.otaru-uc.ac.jp/center/manual/mm.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "University of Nicosia"
+country = "CY"
+website = "http://www.unic.ac.cy/"
+
+[[offers]]
+name = "Psychological counselling"
+category = "health"
+summary = "Free and confidential support from the university's professional counsellors."
+who = "University of Nicosia students"
+how = "Contact the university counselling service."
+source = "https://www.unic.ac.cy/nicosia/life-at-unic/"
+checked = 2026-12-31
+found_by = "script"

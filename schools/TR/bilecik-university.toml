@@ -1,0 +1,25 @@
+name = "Bilecik University"
+country = "TR"
+website = "http://www.bilecik.edu.tr/"
+
+[[offers]]
+name = "Campus Bikes (Bisiklet Kullanımı)"
+category = "transport"
+summary = "100 bicycles provided free of charge for students to ride on the 1,522-meter campus cycle path."
+who = "Bilecik University students"
+how = "Use the bicycles available on the Central Campus cycle path"
+limits = "100 bicycles available"
+source = "https://www.bilecik.edu.tr/main/Icerik/kampusumuz_23"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Meal Support (Yemek Bursu)"
+category = "food"
+summary = "Free meals at university cafeterias provided to students in financial need."
+who = "Bilecik University students in need"
+how = "Apply through the university's meal support program"
+limits = "Needs-based"
+source = "https://www.bilecik.edu.tr/main/Icerik/kampusumuz_23"
+checked = 2026-12-31
+found_by = "script"

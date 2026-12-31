@@ -1,0 +1,14 @@
+name = "Fukuoka Women's University"
+country = "JP"
+website = "http://www.fwu.ac.jp/"
+
+[[offers]]
+name = "Interlibrary article copies (文献複写)"
+category = "library"
+summary = "Free copies of journal articles ordered from other libraries (up to 5 per month)."
+who = "Fukuoka Women's University students"
+how = "Request article copies through the university library."
+limits = "Up to 5 items per month per student; February–March is paid."
+source = "http://www.fwu.ac.jp/lib/information/detail/i/271/"
+checked = 2026-12-31
+found_by = "script"

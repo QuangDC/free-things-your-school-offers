@@ -1,0 +1,13 @@
+name = "Dr. C.V. Raman University"
+country = "IN"
+website = "http://www.cvru.ac.in/"
+
+[[offers]]
+name = "Student Health Care Centre"
+category = "health"
+summary = "Free on-campus medical consultations and dispensary medicines from a full-time medical superintendent and specialists."
+who = "All Dr. C.V. Raman University students"
+how = "Visit the Students Health Care Centre on campus"
+source = "https://cvru.ac.in/campuslife/medical-support"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Izmir Institute of Technology"
+country = "TR"
+website = "https://www.iyte.edu.tr/"
+
+[[offers]]
+name = "On-campus shuttle (ücretsiz dolmuş ve ringler)"
+category = "transport"
+summary = "Free shuttle vans and ring buses for getting around inside the IZTECH campus."
+who = "IZTECH students and campus users"
+how = "Board the campus shuttle/ring buses inside the campus."
+limits = "On-campus only; morning commuter buses from the city are paid."
+source = "https://iyte.edu.tr/ogrenci/kampus-hayati/"
+checked = 2026-12-31
+found_by = "script"

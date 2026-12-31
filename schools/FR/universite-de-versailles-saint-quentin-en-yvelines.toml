@@ -1,0 +1,14 @@
+name = "Université de Versailles Saint-Quentin-en-Yvelines"
+country = "FR"
+website = "http://www.uvsq.fr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Online and desktop Office 365 A3 apps (Outlook, Word, PowerPoint, Excel, OneNote, Teams) plus 1 TB cloud storage."
+who = "UVSQ students"
+how = "Sign in at office.com with your UVSQ email and password after resetting your password per the tutorial."
+limits = "Installable on up to 5 PCs, 5 tablets, and 5 mobile devices."
+source = "https://www.uvsq.fr/office-365"
+checked = 2026-12-31
+found_by = "script"

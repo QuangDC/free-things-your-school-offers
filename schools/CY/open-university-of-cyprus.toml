@@ -1,0 +1,25 @@
+name = "Open University of Cyprus"
+country = "CY"
+website = "http://www.ouc.ac.cy/"
+
+[[offers]]
+name = "Individual psychological counselling (Ατομική Συμβουλευτική)"
+category = "health"
+summary = "Online one-on-one sessions (1 hour each) with a mental health counsellor or psychologist."
+who = "Open University of Cyprus students"
+how = "Contact the Counselling Office (+357 22411724)."
+limits = "Up to 5 sessions per student; additional sessions require approval and financial criteria."
+source = "https://www.ouc.ac.cy/index.php/el/students/councelling-office"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career Month workshops (Μήνας Σταδιοδρομίας)"
+category = "career"
+summary = "Free online workshops, career info days, networking, and professional development events held each semester."
+who = "Open University of Cyprus students and alumni"
+how = "Apply via the email notice sent at the start of each academic semester."
+limits = "Held once per semester."
+source = "https://www.ouc.ac.cy/index.php/el/the-university-4/liaison-office/liaison-students"
+checked = 2026-12-31
+found_by = "script"

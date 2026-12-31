@@ -1,0 +1,13 @@
+name = "Universidad Católica de La Plata"
+country = "AR"
+website = "http://www.ucalp.edu.ar/"
+
+[[offers]]
+name = "Sports facilities (Campo de Deportes)"
+category = "other"
+summary = "Free use of university sports facilities for volleyball, hockey, football, rugby, and basketball, plus sports advice."
+who = "All UCALP community members"
+how = "Contact or visit the UCALP Sports Department."
+source = "https://www.ucalp.edu.ar/la-universidad/depto-de-deportes/"
+checked = 2026-12-31
+found_by = "script"

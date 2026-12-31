@@ -1,0 +1,13 @@
+name = "University of Zilinska"
+country = "SK"
+website = "http://www.uniza.sk/"
+
+[[offers]]
+name = "Counselling & Career (Poradenské a kariérne centrum)"
+category = "career"
+summary = "Individual, anonymous, and confidential support, development, and career or personal counselling services."
+who = "All University of Zilina students and staff"
+how = "Book online via the reservation system, by phone, by email, or in person."
+source = "https://www.uniza.sk/index.php/studenti/prakticke-informacie/poradenske-a-karierne-centrum-uniza"
+checked = 2026-12-31
+found_by = "script"

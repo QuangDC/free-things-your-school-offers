@@ -1,0 +1,14 @@
+name = "Korea University"
+country = "KR"
+website = "http://www.korea.ac.kr/"
+
+[[offers]]
+name = "Domestic fax service (FAX 무료 송/수신 서비스)"
+category = "other"
+summary = "Domestic fax sending and receiving at the One-Stop Service Centers."
+who = "Korea University students"
+how = "Use the One-Stop Service Center (Humanities/Social Sciences or Natural Sciences campus)."
+limits = "Domestic faxes only."
+source = "https://www.korea.ac.kr/ko/514/subview.do"
+checked = 2026-12-31
+found_by = "script"

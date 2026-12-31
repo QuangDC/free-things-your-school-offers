@@ -1,0 +1,47 @@
+name = "Marmara University"
+country = "TR"
+website = "http://www.marmara.edu.tr/"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Computational mathematics software provided under the university's Wolfram site license for web and desktop use."
+who = "Marmara University faculty, staff, and students"
+how = "Create a Wolfram account using your institutional email and verify it with the 6-digit code sent to your inbox."
+limits = "Desktop installation takes about 18.21 GB of disk space; license is for the current academic term."
+source = "https://bidb.marmara.edu.tr/en/services/softwares-academic-staff"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Wolfram Alpha Notebook Edition"
+category = "software"
+summary = "Interactive notebook computing environment included under the university's Wolfram site license."
+who = "Marmara University faculty, staff, and students"
+how = "Create a Wolfram account using your institutional email and verify it with the 6-digit code sent to your inbox."
+limits = "License is for the current academic term."
+source = "https://bidb.marmara.edu.tr/en/services/softwares-academic-staff"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Wolfram Alpha Pro"
+category = "software"
+summary = "Step-by-step computational knowledge engine access included under the university's Wolfram site license."
+who = "Marmara University faculty, staff, and students"
+how = "Create a Wolfram account using your institutional email and verify it with the 6-digit code sent to your inbox."
+limits = "License is for the current academic term."
+source = "https://bidb.marmara.edu.tr/en/services/softwares-academic-staff"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "System Modeler"
+category = "software"
+summary = "Modeling and simulation software included under the university's Wolfram site license."
+who = "Marmara University faculty, staff, and students"
+how = "Create a Wolfram account using your institutional email and verify it with the 6-digit code sent to your inbox."
+limits = "License is for the current academic term."
+source = "https://bidb.marmara.edu.tr/en/services/softwares-academic-staff"
+checked = 2026-12-31
+found_by = "script"

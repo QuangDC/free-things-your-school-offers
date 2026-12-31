@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-230 offers · 160 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+235 offers · 164 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -161,7 +161,7 @@
 
 - **Aalto University**: [MATLAB](https://www.aalto.fi/en/services/free-software-for-home-computers) 🤖
 
-## Germany · 13 schools
+## Germany · 14 schools
 
 - **Duale Hochschule Baden-Württemberg Heidenheim**: [MATLAB](https://www.heidenheim.dhbw.de/service-einrichtungen/it-service-center) 🤖
 - **Duale Hochschule Baden-Württemberg Villingen-Schwenningen**: [MATLAB](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖
@@ -171,6 +171,7 @@
 - **Hochschule Bremen**: [MATLAB](https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/) 🤖
 - **Hochschule Osnabrück**: [MATLAB](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖
 - **Hochschule Wismar**: [MATLAB](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
+- **Hochschule Zittau/Görlitz (FH)**: [MATLAB](https://hrz.hszg.de/hard-software/software-fuer-studierende) 🤖
 - **RPTU Kaiserslautern-Landau**: [MATLAB](https://rz.rptu.de/dienstleistungen/software-lizenzen/matlab) 🤖
 - **Technical University of Munich**: [Campus-licensed software (Microsoft, MATLAB, anti-virus)](https://www.tum.de/en/news-and-events/all-news/press-releases/details/34279) 🤖
 - **Technische Hochschule Ulm**: [LabVIEW](https://www.thu.de/en/studies/at-university/it-services) 🤖, [MATLAB](https://www.thu.de/en/studies/at-university/it-services) 🤖, [Simulink](https://www.thu.de/en/studies/at-university/it-services) 🤖
@@ -235,7 +236,16 @@
 
 - **Dankook University**: [MATLAB & Simulink](https://dankook.ac.kr/web/it4u/-20) 🤖
 
+## Spain · 1 school
+
+- **Universidad de Navarra**: [MATLAB](https://www.unav.edu/web/it/alumnos) 🤖, [Creo Parametric](https://www.unav.edu/web/it/alumnos) 🤖
+
 ## Sweden · 2 schools
 
 - **Blekinge Institute of Technology**: [MATLAB](https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software) 🤖
 - **University of Gävle**: [MATLAB](https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students) 🤖, [Simulink](https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students) 🤖
+
+## Türkiye · 2 schools
+
+- **Celal Bayar University**: [MATLAB](https://www.mcbu.edu.tr:443/Sayfa/matlab) 🤖
+- **Hitit University**: [MATLAB](https://hitit.edu.tr/tr/bidb/matlab-akademik-kampus-lisansi) 🤖

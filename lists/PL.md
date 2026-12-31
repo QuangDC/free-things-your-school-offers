@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Poland
 
-**19 offers · 13 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**25 offers · 17 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[Adam Mickiewicz University of Poznan](PL/adam-mickiewicz-university-of-poznan.md)** · 1 offer, 1 software and subscriptions
 - **[AGH University of Science and Technology](PL/agh-university-of-science-and-technology.md)** · 1 offer
+- **[Bydgoszcz University of Science and Technology](PL/bydgoszcz-university-of-science-and-technology.md)** · 2 offers
 - **[Chopin University of Music](PL/chopin-university-of-music.md)** · 1 offer
+- **[Fine Arts Academy in Gdansk](PL/fine-arts-academy-in-gdansk.md)** · 1 offer
 - **[Helena Chodkowska University of Technology and Economics](PL/helena-chodkowska-university-of-technology-and-economics.md)** · 2 offers
 - **[Józef Tyszkiewicz College of Business and Computer Science in Bielsko-Biala](PL/jozef-tyszkiewicz-college-of-business-and-computer-science-in-bielsko.md)** · 1 offer
+- **[Kielce University of Technology](PL/kielce-university-of-technology.md)** · 1 offer
+- **[Pawel Wlodkowic University College in Plock](PL/pawel-wlodkowic-university-college-in-plock.md)** · 2 offers
 - **[Physical Education Academy in Katowice](PL/physical-education-academy-in-katowice.md)** · 4 offers, 3 software and subscriptions
 - **[Polish-Japanese Academy of Information Technology](PL/polish-japanese-academy-of-information-technology.md)** · 1 offer
 - **[Technical University of Koszalin](PL/technical-university-of-koszalin.md)** · 1 offer

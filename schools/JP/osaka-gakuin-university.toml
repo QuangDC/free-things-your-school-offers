@@ -1,0 +1,13 @@
+name = "Osaka Gakuin University"
+country = "JP"
+website = "https://www.ogu.ac.jp/"
+
+[[offers]]
+name = "Student Counselling Center (学生相談センター)"
+category = "health"
+summary = "Confidential counselling with specialist counsellors for student life concerns and disability support."
+who = "Osaka Gakuin University students (and families for disability support)"
+how = "Visit the Student Counselling Center on the 4th floor of the Main Building."
+source = "https://www.ogu.ac.jp/support/students/facility/mental.html"
+checked = 2026-12-31
+found_by = "script"

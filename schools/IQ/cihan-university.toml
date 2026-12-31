@@ -1,0 +1,13 @@
+name = "Cihan University"
+country = "IQ"
+website = "http://www.cihanuniversity.edu.iq/"
+
+[[offers]]
+name = "Career Center online courses"
+category = "career"
+summary = "Free online training courses granting diplomas in different specialties, plus CV and interview training."
+who = "Cihan University students and community"
+how = "Access through the Cihan University Career Center."
+source = "https://cihanuniversity.edu.iq/centers/career-center/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Chalmers University of Technology"
+country = "SE"
+website = "https://www.chalmers.se/"
+
+[[offers]]
+name = "Student health centre (Feelgood)"
+category = "health"
+summary = "Preventive health and mental health support for stress, anxiety, loneliness, and study-related health issues."
+who = "Chalmers University of Technology students"
+how = "Contact the Feelgood student health centre directly as listed on the university wellbeing page."
+limits = "May refer students to another care provider for further treatment."
+source = "https://www.chalmers.se/en/education/student-support/wellbeing-during-your-studies/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Hochschule für Musik, Theater und Medien Hannover"
+country = "DE"
+website = "https://www.hmtm-hannover.de/"
+
+[[offers]]
+name = "Digital Concert Hall"
+category = "culture"
+summary = "Streaming access to Berliner Philharmoniker concerts via campus network or free personal registration for remote use."
+who = "HMTMH students and members"
+how = "Visit digitalconcerthall.com inside the HMTMH network and register with your university email address for remote access."
+source = "https://www.hmtm-hannover.de/de/studium/hochschulbibliothek/datenbanken-und-andere-informationsquellen/"
+checked = 2026-12-31
+found_by = "script"

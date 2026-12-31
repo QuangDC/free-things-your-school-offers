@@ -1,0 +1,13 @@
+name = "Universidad del Valle de Guatemala"
+country = "GT"
+website = "https://www.uvg.edu.gt/"
+
+[[offers]]
+name = "Wellbeing and counselling (Unidad de Bienestar)"
+category = "health"
+summary = "Confidential individual and group counselling for academic, personal, career, thesis, and crisis support."
+who = "UVG students"
+how = "Book an appointment with the Unidad de Bienestar."
+source = "https://www.uvg.edu.gt/vida-estudiantil/unidad-bienestar/"
+checked = 2026-12-31
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-178 offers · 176 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+180 offers · 178 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 134 schools
 
@@ -170,6 +170,10 @@
 
 - **Technical University of Denmark**: [Black-and-white printing (DTU Databar)](https://www.bibliotek.dtu.dk/en/Use-the-library/Library/Study-environment-and-it) 🤖
 
+## Estonia · 1 school
+
+- **Estonian Business School**: [Black-and-white printing](https://students.ebs.ee/it/printing/) 🤖
+
 ## France · 5 schools
 
 - **Ecole Nationale Supérieure de Techniques Avancées**: [Scanning, printing and copying](https://www.ensta.fr/en/campus/brest-campus/media-library-brest-campus) 🤖
@@ -218,6 +222,10 @@
 ## Norway · 1 school
 
 - **Oslo National Academy of the Arts**: [Printing quota (gratiskvota)](https://khio.no/intranett/for-studenter/it-for-studentar) 🤖
+
+## Poland · 1 school
+
+- **Bydgoszcz University of Science and Technology**: [Photocopying and printing](https://pbs.edu.pl/en/student/students-with-special-needs/free-photocopying) 🤖
 
 ## Qatar · 1 school
 

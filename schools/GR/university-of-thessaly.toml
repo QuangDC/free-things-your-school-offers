@@ -1,0 +1,34 @@
+name = "University of Thessaly"
+country = "GR"
+website = "https://www.uth.gr/"
+
+[[offers]]
+name = "Dining (Δωρεάν σίτιση)"
+category = "food"
+summary = "Free student restaurant meals awarded to eligible students based on income criteria."
+who = "University of Thessaly students meeting income limits"
+how = "Apply online through the UTH dining portal using institutional credentials and VPN"
+limits = "Limited number based on ministry funding and income thresholds"
+source = "https://www.uth.gr/zoi/foititiki-merimna/sitisi"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Career Counselling (Πυξίδα Καριέρας)"
+category = "career"
+summary = "Free individual career counselling service for students and graduates."
+who = "University of Thessaly students and alumni"
+how = "Contact the Career Office at career@uth.gr"
+source = "https://www.uth.gr/zoi/diasyndesi/grafeio-diasyndesis"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychological Counselling Service"
+category = "health"
+summary = "Free, confidential one-to-one or group counselling sessions and experiential seminars."
+who = "University of Thessaly students of all departments"
+how = "Email psychologylab@uth.gr with your full name, department, and phone number"
+source = "https://www.uth.gr/en/life/support/counselling"
+checked = 2026-12-31
+found_by = "script"

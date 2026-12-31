@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Russia
 
-**34 offers · 25 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**35 offers · 26 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -23,6 +23,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Pirogov Russian National Research Medical University](RU/pirogov-russian-national-research-medical-university.md)** · 1 offer
 - **[Russian State University for the Humanities](RU/russian-state-university-for-the-humanities.md)** · 2 offers
 - **[Siberian State Transport University](RU/siberian-state-transport-university.md)** · 1 offer
+- **[St. Petersburg State Cinema and TV University](RU/st-petersburg-state-cinema-and-tv-university.md)** · 1 offer
 - **[Togliatti State University](RU/togliatti-state-university.md)** · 1 offer
 - **[Tomsk State University](RU/tomsk-state-university.md)** · 2 offers
 - **[Tver State Technical University](RU/tver-state-technical-university.md)** · 1 offer

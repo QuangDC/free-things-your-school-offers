@@ -1,0 +1,14 @@
+name = "Gakushuin University"
+country = "JP"
+website = "http://www.gakushuin.ac.jp/"
+
+[[offers]]
+name = "Student Counselling (学生相談室)"
+category = "health"
+summary = "Free in-person counselling sessions at the campus student counselling office."
+who = "Enrolled Gakushuin University students"
+how = "Book in advance by visiting or calling your campus counselling office"
+limits = "In-person only"
+source = "https://www.univ.gakushuin.ac.jp/life/counseling/"
+checked = 2026-12-31
+found_by = "script"

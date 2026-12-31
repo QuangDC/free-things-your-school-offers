@@ -1,0 +1,13 @@
+name = "Corporación Universitaria de la Costa (UNICOSTA)"
+country = "CO"
+website = "http://www.cuc.edu.co/"
+
+[[offers]]
+name = "Individual and group tutoring (tutorías)"
+category = "learning"
+summary = "Free individual and group academic tutoring sessions to support students with coursework."
+who = "Universidad de la Costa (CUC) students"
+how = "Scan the Microsoft Bookings QR code on the CUC tutoring page to schedule a session."
+source = "https://www.cuc.edu.co/noticias-principales/date-un-plus-con-nuestras-tutorias-individuales-o-grupales-que-la-cuc-te-ofrece-gratis"
+checked = 2026-12-31
+found_by = "script"

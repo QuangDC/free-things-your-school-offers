@@ -1,0 +1,36 @@
+name = "Hochschule Zittau/Görlitz (FH)"
+country = "DE"
+website = "https://www.hszg.de/"
+
+[[offers]]
+name = "Mathcad"
+category = "software"
+summary = "Engineering calculation and computer algebra software (Mathcad 15 and Mathcad Prime 11.0) via the campus license server."
+who = "HS Zittau/Görlitz students and staff"
+how = "Connect to the university license server inside the campus network."
+limits = "Home-use license is for staff only; students use the campus network license server."
+source = "https://hrz.hszg.de/hard-software/software-fuer-studierende"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB, Simulink, toolboxes, and online training courses for Windows, macOS, and Linux under the Saxony state license."
+who = "HS Zittau/Görlitz students, teachers, and staff"
+how = "Register for free on the university's MATLAB Portal with your institutional email address."
+limits = "Non-commercial academic research and teaching only; contract runs until 30 November 2028."
+source = "https://hrz.hszg.de/hard-software/software-fuer-studierende"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Education and Office 365 apps under the Saxony state license."
+who = "HS Zittau/Görlitz students"
+how = "Register and set up an account through TU Dresden's Campus Sachsen portal."
+limits = "Install on up to 5 Windows or macOS devices, plus mobile apps on up to 5 phones and 5 tablets."
+source = "https://hrz.hszg.de/hard-software/software-fuer-studierende"
+checked = 2026-12-31
+found_by = "script"

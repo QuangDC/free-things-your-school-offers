@@ -1,0 +1,34 @@
+name = "HES-SO : UAS Western Switzerland"
+country = "CH"
+website = "https://www.hes-so.ch/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Apps for Enterprise suite installable on student computers."
+who = "HES-SO students with an active account"
+how = "Log in to Microsoft 365 portal, open Apps and devices, and click Install Office"
+limits = "Requires active HES-SO account"
+source = "https://www.hes-so.ch/la-hes-so/etudier-a-la-hes-so/services-aux-etudiant-es/offres-et-bons-plans"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Hémisphères Magazine"
+category = "news"
+summary = "Free subscription to the Hémisphères research magazine."
+who = "HES-SO students"
+how = "Email hemispheres(at)hes-so.ch from your school email address"
+source = "https://www.hes-so.ch/la-hes-so/etudier-a-la-hes-so/services-aux-etudiant-es/offres-et-bons-plans"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Bilan Campus"
+category = "news"
+summary = "Free subscription to Bilan Campus articles on bilan.ch with no commitment."
+who = "HES-SO students"
+how = "Subscribe via bilan.ch/campus or read on bilancampus.bilan.ch"
+source = "https://www.hes-so.ch/la-hes-so/etudier-a-la-hes-so/services-aux-etudiant-es/offres-et-bons-plans"
+checked = 2026-12-31
+found_by = "script"

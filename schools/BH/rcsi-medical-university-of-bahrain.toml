@@ -1,0 +1,24 @@
+name = "RCSI Medical University of Bahrain"
+country = "BH"
+website = "https://www.rcsi.com/bahrain"
+
+[[offers]]
+name = "Personal laptop loan"
+category = "hardware"
+summary = "Brand new personal laptop provided to undergraduate medicine and nursing students for academic use."
+who = "Undergraduate medicine and nursing students at RCSI Bahrain"
+how = "Provided and managed by the ICT team."
+limits = "Remains university property during study; must be returned or reimbursed upon withdrawal."
+source = "https://www.rcsi.com/bahrain/student-life/life-on-campus/technology"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 account with Office apps, 50 GB email, and 1 TB cloud storage."
+who = "Undergraduate medicine and nursing students at RCSI Bahrain"
+how = "Provided alongside the student laptop by the ICT team."
+source = "https://www.rcsi.com/bahrain/student-life/life-on-campus/technology"
+checked = 2026-12-31
+found_by = "script"

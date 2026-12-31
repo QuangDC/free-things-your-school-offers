@@ -1,0 +1,35 @@
+name = "Universidad Tecnológica del Peru"
+country = "PE"
+website = "http://www.utp.edu.pe/"
+
+[[offers]]
+name = "Impulsa employability programme"
+category = "career"
+summary = "Free hybrid programme with workshops, bootcamps, mentoring, innovation challenges, and certified Fundación Telefónica courses."
+who = "High-performing 9th and 10th semester UTP students (min GPA 17)"
+how = "Apply through the UTP Employability portal."
+limits = "Requires cumulative GPA of at least 17; 9th and 10th cycle students only."
+source = "http://empleabilidad.utp.edu.pe/alumnos/impulsa"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Generación TOP programme"
+category = "career"
+summary = "Free employability programme with competency feedback, CV and LinkedIn advice, workshops, and interview practice."
+who = "Selected outstanding UTP students"
+how = "Apply during open calls via the UTP Employability page."
+limits = "By selection: 7th semester or later, average of 17 or more, Medalla de Oro member, intermediate English and Excel, some Power BI."
+source = "http://empleabilidad.utp.edu.pe/alumnos/generacion-top"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Academic workshops and tutoring (Talleres y tutorías)"
+category = "learning"
+summary = "Practice workshops and small-group academic tutoring across more than 20 courses."
+who = "UTP students"
+how = "Check the available courses and sessions on the UTP workshops and tutoring page."
+source = "https://www.utp.edu.pe/web/talleresytutorias"
+checked = 2026-12-31
+found_by = "script"

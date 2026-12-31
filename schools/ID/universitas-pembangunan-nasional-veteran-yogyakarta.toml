@@ -1,0 +1,13 @@
+name = "Universitas Pembangunan Nasional \"Veteran\" Yogyakarta"
+country = "ID"
+website = "http://www.upnyk.ac.id/"
+
+[[offers]]
+name = "Library e-books and e-journals (Kubuku)"
+category = "library"
+summary = "Electronic books and journals accessible online via the Digilib UPNVY app on Kubuku."
+who = "UPN \"Veteran\" Yogyakarta academic community"
+how = "Download the app from kubuku.id/download/upn-veteran-yogyakarta/ or Play Store."
+source = "http://perpus.upnyk.ac.id/menu/44/informasi-layanan"
+checked = 2026-12-31
+found_by = "script"

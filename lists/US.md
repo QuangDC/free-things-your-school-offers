@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United States
 
-**4539 offers · 1375 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**4541 offers · 1376 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -132,6 +132,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Butler University](US/butler-university.md)** · 2 offers, 1 software and subscriptions
 - **[Butte College](US/butte-college.md)** · 8 offers, 3 software and subscriptions
 - **[Cabrillo College](US/cabrillo-college.md)** · 6 offers, 2 software and subscriptions
+- **[Cal Poly Maritime Academy](US/cal-poly-maritime-academy.md)** · 2 offers
 - **[Caldwell Community College & TI](US/caldwell-community-college-ti.md)** · 2 offers
 - **[Calhoun Community College](US/calhoun-community-college.md)** · 3 offers
 - **[California Baptist University](US/california-baptist-university.md)** · 3 offers, 1 software and subscriptions

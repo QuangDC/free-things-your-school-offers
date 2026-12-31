@@ -1,0 +1,13 @@
+name = "Universidad Católica del Uruguay"
+country = "UY"
+website = "http://www.ucu.edu.uy/"
+
+[[offers]]
+name = "Technical training (capacitaciones técnicas)"
+category = "learning"
+summary = "Technical training sessions offered by Centro Ignis."
+who = "UCU students and community"
+how = "Email centroignis@ucu.edu.uy for details."
+source = "https://www.ucu.edu.uy/categoria/Beneficios-542"
+checked = 2026-12-31
+found_by = "script"

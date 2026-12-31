@@ -1,0 +1,14 @@
+name = "Istanbul Technical University"
+country = "TR"
+website = "http://www.itu.edu.tr/"
+
+[[offers]]
+name = "Campus ring shuttle (Ring Servisleri)"
+category = "transport"
+summary = "All-day free shuttle network operating inside Ayazağa Campus."
+who = "ITU students and campus users"
+how = "Check the shuttle network and schedule on the ITU campus life page."
+limits = "Operates on Ayazağa Campus."
+source = "https://www.itu.edu.tr/kampuste-yasam"
+checked = 2026-12-31
+found_by = "script"

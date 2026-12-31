@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-283 offers · 228 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+288 offers · 232 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -200,12 +200,13 @@
 
 - **Université Libre de Bruxelles**: [French language courses (cours de français gratuits)](https://www.ulb.be/fr/international/etudiants-internationaux) 🤖
 
-## Canada · 7 schools
+## Canada · 8 schools
 
 - **Conestoga College**: [Grammarly](https://lib.conestogac.on.ca/grammarly) 🤖
 - **MacEwan University**: [Grammarly](https://library.macewan.ca/research-and-writing/grammarly) 🤖
 - **Simon Fraser University**: [Financial Times subscription](https://www.sfu.ca/gradstudies/life-community/guide.html)
 - **St. Paul University**: [Mango Languages online courses via library](https://ustpaul.ca/en/jean-leon-allie-library-and-archives/) 🤖
+- **Télé-université, Université du Québec**: [NVivo](https://bibliotheque.teluq.ca/Ressources_Logiciels) 🤖
 - **University of British Columbia**: [Museum of Anthropology admission](https://moa.ubc.ca/faq/)
 - **University of Prince Edward Island**: [Grammarly](https://www.upei.ca/accessibility/adaptive-technology) 🤖
 - **University of Toronto**: [New York Times digital access](https://guides.library.utoronto.ca/az/nyt), [NVivo qualitative analysis software](https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/) 🤖
@@ -234,9 +235,10 @@
 - **Hochschule Esslingen**: [Language courses (Sprachkurse)](https://www.hs-esslingen.de/internationales/wege-ins-ausland/freemover-und-kurzaufenthalte) 🤖
 - **Technical University of Munich**: [Online German courses from the Virtual University of Bavaria](https://www.sprachenzentrum.tum.de/en/sz/languages/german/)
 
-## Hungary · 1 school
+## Hungary · 2 schools
 
 - **Budapest University of Technology and Economics**: [Language courses (Nyelvtanulás)](https://www.bme.hu/BME-s-lettem) 🤖, [Műhely free university newspaper](https://www.bme.hu/BME-s-lettem) 🤖
+- **University of Debrecen**: [EndNote Web](https://lib.unideb.hu/en/reference-manager-softwares) 🤖
 
 ## Ireland · 2 schools
 
@@ -249,7 +251,7 @@
 - **University of Campania Luigi Vanvitelli**: [Rosetta Stone language courses](https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform) 🤖
 - **University of Catania**: [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
 
-## Japan · 9 schools
+## Japan · 10 schools
 
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖, [Nagoya City Museum (名古屋市博物館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
 - **Hiroshima International University**: [Yamato Museum (大和ミュージアム)](https://www.hirokoku-u.ac.jp:443/student/support/museum.html) 🤖
@@ -260,6 +262,7 @@
 - **Sanyo Gakuen University**: [Okayama Prefectural Museum of Art (岡山県立美術館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖, [Okayama Prefectural Museum (岡山県立博物館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖
 - **Tenri University**: [EndNote Fusion](https://www.tenri-u.ac.jp/library/) 🤖
 - **The University of Tokyo**: [National museums' permanent collections](https://www.u-tokyo.ac.jp/ja/students/facility/h17.html)
+- **Toyohashi University of Technology**: [Japanese language courses](https://www.tut.ac.jp/english/student/studentlife/language.html) 🤖
 
 ## Netherlands · 1 school
 
@@ -295,9 +298,10 @@
 - **Dar Al-Hekma University**: [Speech, language and hearing clinic](https://www.dah.edu.sa/en/student-life/Pages/Academic-Support-and-Wellness.aspx) 🤖
 - **Taibah University**: [EndNote](https://www.taibahu.edu.sa/campus-life/libraries) 🤖
 
-## Switzerland · 1 school
+## Switzerland · 2 schools
 
 - **EHL Hospitality Business School**: [Writing Center](https://www.ehl.edu/en/life-at-ehl/wellbeing-and-support) 🤖
+- **HES-SO : UAS Western Switzerland**: [Hémisphères Magazine](https://www.hes-so.ch/la-hes-so/etudier-a-la-hes-so/services-aux-etudiant-es/offres-et-bons-plans) 🤖, [Bilan Campus](https://www.hes-so.ch/la-hes-so/etudier-a-la-hes-so/services-aux-etudiant-es/offres-et-bons-plans) 🤖
 
 ## Taiwan · 1 school
 

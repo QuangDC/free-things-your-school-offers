@@ -1,0 +1,24 @@
+name = "Télé-université, Université du Québec"
+country = "CA"
+website = "https://www.teluq.ca/"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Qualitative data analysis software for organizing and analyzing interviews, surveys, articles, and web pages."
+who = "Université TÉLUQ graduate students and professors"
+how = "Contact librarian Pierre Poissant-Marquis as listed on the library software page."
+limits = "Graduate students and professors only."
+source = "https://bibliotheque.teluq.ca/Ressources_Logiciels"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "LimeSurvey"
+category = "software"
+summary = "Web-based online survey creation tool hosted by the university IT department (no installation required)."
+who = "All Université TÉLUQ community members"
+how = "Request a secure account from the IT service (STI) specifying the account users."
+source = "https://bibliotheque.teluq.ca/Ressources_Logiciels"
+checked = 2026-12-31
+found_by = "script"

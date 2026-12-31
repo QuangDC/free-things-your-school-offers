@@ -1,0 +1,13 @@
+name = "Toyohashi University of Technology"
+country = "JP"
+website = "http://www.tut.ac.jp/"
+
+[[offers]]
+name = "Japanese language courses"
+category = "learning"
+summary = "Complimentary Japanese language classes including basic courses for international students."
+who = "International students at TUT (spouses and researchers also welcome in basic classes)"
+how = "Check the Core of International Relations language course offerings."
+source = "https://www.tut.ac.jp/english/student/studentlife/language.html"
+checked = 2026-12-31
+found_by = "script"

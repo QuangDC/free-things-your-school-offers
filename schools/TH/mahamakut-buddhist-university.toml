@@ -1,0 +1,13 @@
+name = "Mahamakut Buddhist University"
+country = "TH"
+website = "http://www.mbu.ac.th/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 license granted by Mahamakut Buddhist University."
+who = "Faculty, staff, and students of MBU"
+how = "Access through the MBU IT portal (it.mbu.ac.th)."
+source = "https://it.mbu.ac.th/"
+checked = 2026-12-31
+found_by = "script"

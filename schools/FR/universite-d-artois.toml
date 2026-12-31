@@ -1,0 +1,24 @@
+name = "Université d'Artois"
+country = "FR"
+website = "http://www.univ-artois.fr/"
+
+[[offers]]
+name = "Student Health Service (Service de Santé Étudiante)"
+category = "health"
+summary = "Confidential health services across all five campuses (Arras, Béthune, Douai, Lens, Liévin)."
+who = "All Université d'Artois students"
+how = "Contact the Service de Santé Étudiante (SSE) on campus."
+source = "https://www.univ-artois.fr/vie-etudiante/sante"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "University sports activities"
+category = "other"
+summary = "Free registration for campus physical and sports activities each semester."
+who = "Université d'Artois students"
+how = "Register online via ENT, at kiosks in the Arras/Béthune sports halls, or with the instructor at the first session."
+limits = "Registration is required each semester."
+source = "https://www.univ-artois.fr/vie-etudiante/sport"
+checked = 2026-12-31
+found_by = "script"

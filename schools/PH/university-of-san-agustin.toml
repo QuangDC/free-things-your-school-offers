@@ -1,0 +1,23 @@
+name = "University of San Agustin"
+country = "PH"
+website = "https://www.usa.edu.ph/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 Education account provided by the University of San Agustin."
+who = "Enrolled University of San Agustin students, personnel, and faculty"
+how = "Sign up on the Microsoft 365 Education page using your @usa.edu.ph email address and verify your account."
+source = "https://usa.edu.ph/faqs/how-can-i-get-a-microsoft-365-account-for-education/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Canva for Education"
+category = "software"
+summary = "Free Canva for Education account provided by the University of San Agustin."
+who = "Enrolled University of San Agustin students, personnel, and faculty"
+how = "Visit Canva for Education for Students, click Sign Up for Free, and use your school email address."
+source = "https://usa.edu.ph/faqs/"
+checked = 2026-12-31
+found_by = "script"

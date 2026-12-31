@@ -1,0 +1,43 @@
+name = "Tobb Economics and Technology University"
+country = "TR"
+website = "http://www.etu.edu.tr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 desktop and mobile apps (Word, Excel, PowerPoint, OneNote)."
+who = "TOBB ETÜ students, academic, and administrative staff"
+how = "Register at aka.ms/egitimdeoffice with your @etu.edu.tr email and download from portal.office.com"
+source = "https://www.etu.edu.tr/tr/btm/yazilimlar/windows"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Windows 10"
+category = "software"
+summary = "Free Windows 10 and other Microsoft software downloads with license keys."
+who = "TOBB ETÜ students, academic, and administrative staff"
+how = "Activate Microsoft account via aka.ms/egitimdeoffice, then sign in at aka.ms/student/"
+source = "https://www.etu.edu.tr/tr/btm/yazilimlar/windows"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Campus Sports Facility (Spor Tesisi)"
+category = "culture"
+summary = "Free access to campus sports facility with indoor Olympic pool, fitness center, basketball court, and group classes."
+who = "TOBB ETÜ students"
+how = "Use the sports facility on campus"
+source = "https://www.etu.edu.tr/tr/yerleskede-yasam/spor-olanaklari"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Indoor Sports Hall & TB1L Basketball Games"
+category = "culture"
+summary = "Free access to the indoor sports hall (basketball, volleyball, table tennis) and free entry to TB1L basketball matches."
+who = "TOBB ETÜ students"
+how = "Attend or use the campus indoor sports hall"
+source = "https://www.etu.edu.tr/tr/yerleskede-yasam/spor-olanaklari"
+checked = 2026-12-31
+found_by = "script"

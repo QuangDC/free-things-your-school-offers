@@ -1,0 +1,13 @@
+name = "Karatay University"
+country = "TR"
+website = "http://www.karatay.edu.tr/"
+
+[[offers]]
+name = "Guidance & Counselling (Rehberlik ve Psikolojik Danışmanlık)"
+category = "health"
+summary = "Professional academic, social, and psychological counselling and preventive mental health support."
+who = "All KTO Karatay University students, academic, and administrative staff"
+how = "Contact the Guidance and Psychological Counseling Center."
+source = "https://www.karatay.edu.tr/tr/birim/karatay-rehberlik-merkezi"
+checked = 2026-12-31
+found_by = "script"

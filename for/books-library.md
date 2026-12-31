@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-123 offers · 116 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+141 offers · 133 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 12 schools
 
@@ -32,6 +32,10 @@
 - **Instituto Universitario de la Policía Federal**: [Astrea Virtual](https://www.universidad-policial.edu.ar/biblioteca.html) 🤖, [Hammurabi Digital](https://www.universidad-policial.edu.ar/biblioteca.html) 🤖
 - **Universidad Nacional de Río Cuarto**: [Library database searches (consulta a bases de datos)](https://www.juanfilloy.bib.unrc.edu.ar/servicios) 🤖
 - **Universidad Nacional de Río Negro**: [Library membership and services (Bibliotecas)](https://www.unrn.edu.ar/section/59/bibliotecas.html) 🤖
+
+## Bangladesh · 1 school
+
+- **Manarat International University**: [IEEE Xplore and ScienceDirect](https://manarat.ac.bd/online-library) 🤖
 
 ## Belarus · 1 school
 
@@ -90,8 +94,9 @@
 - **Université Paris 8 Vincennes-Saint-Denis**: [University library (Bibliothèque universitaire)](https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-) 🤖
 - **Université Sorbonne Paris Nord**: [Online library resources (ressources électroniques)](https://www.univ-spn.fr/bibliotheques-universitaires/) 🤖
 
-## Germany · 10 schools
+## Germany · 11 schools
 
+- **AKAD University**: [SpringerLink and EBSCO virtual library](https://www.akad.de/der-ausgezeichnete-ecampus/) 🤖
 - **Evangelische Hochschule Freiburg**: [Badische Landesbibliothek e-media (e-Medien der BLB)](https://www.eh-freiburg.de/bibliothek/onlinekataloge/) 🤖
 - **HHL Leipzig Graduate School of Management**: [Interlibrary loans for master thesis students](https://www.hhl.de/experience/life-at-hhl/library/) 🤖
 - **Hochschule Biberach**: [Book delivery (Buchlieferdienst)](https://www.hochschule-biberach.de/hochschule/einrichtungen/bibliothek) 🤖
@@ -107,25 +112,34 @@
 
 - **The Hang Seng University of Hong Kong**: [Document delivery and interlibrary loan](https://library.hsu.edu.hk/document-delivery-service/) 🤖
 
+## Hungary · 1 school
+
+- **Andrássy University Budapest**: [Domestic Interlibrary Loan (Fernleihe)](https://aub.eu/bibliotheken/universitaetsbibliothek/) 🤖
+
 ## Iceland · 2 schools
 
 - **Iceland Academy of the Arts**: [Library book loans](https://www.lhi.is/en/library/) 🤖
 - **Reykjavík University**: [Interlibrary loan (Millisafnalán)](https://bokasafn.ru.is/c.php?g=1048383) 🤖
 
-## India · 3 schools
+## India · 4 schools
 
 - **Dr. Sudhir Chandra Sur Institute of Technology and Sports Complex**: [College digital library with free internet access](https://www.surtech.edu.in/about-the-library.php) 🤖
+- **Parul University**: [Online Library Services](https://www.paruluniversity.ac.in/academics/pu-libraries/) 🤖
 - **Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir**: [Library membership](https://skuastkashmir.ac.in/library/pages/information-base-annual-progress-reports.html) 🤖
 - **Singhania University**: [Public Library](https://singhaniauniversity.ac.in/student-life/) 🤖
 
-## Indonesia · 2 schools
+## Indonesia · 5 schools
 
+- **Universitas Islam Sultan Agung**: [IEEE, ACM & Springer digital journals](https://elektro.unissula.ac.id/perpustakaan/?lang=en) 🤖
 - **Universitas Muhammadiyah Makassar**: [Digital library access (perpustakaan digital)](https://kemahasiswaan.unismuh.ac.id) 🤖
 - **Universitas Muslim Indonesia**: [Subscribed journal access (Portal Akses Jurnal Langganan)](https://umi.ac.id/lembaga/perpustakaan-utsman-bin-affan) 🤖
+- **Universitas Pembangunan Nasional "Veteran" Yogyakarta**: [Library e-books and e-journals (Kubuku)](http://perpus.upnyk.ac.id/menu/44/informasi-layanan) 🤖
+- **Universitas Trunojoyo Madura**: [Taylor & Francis e-journals](https://library.trunojoyo.ac.id/digilib/kabar-gembira-akses-gratis-e-journal-taylor-francis-periode-2026-2027-bagi-civitas-akademika-universitas-trunodjoyo-madura/) 🤖
 
-## Iran · 1 school
+## Iran · 2 schools
 
 - **Fasa University of Medical Sciences**: [Scientific databases via Digital Library Portal](https://en.fums.ac.ir) 🤖
+- **Mazandaran University of Science & Technology**: [Civilica research articles](https://www.ustmb.ac.ir/View/EducationResearch_Library) 🤖
 
 ## Iraq · 1 school
 
@@ -139,16 +153,19 @@
 
 - **University of Italian Studies for Foreigners of Siena**: [Interlibrary loan (Prestito interbibliotecario)](https://www.unistrasi.it/1/109/299/Biblioteca_di_Ateneo.htm) 🤖
 
-## Japan · 8 schools
+## Japan · 11 schools
 
 - **Bunkyo University**: [Interlibrary loan for students (学生ILL)](https://www.bunkyo.ac.jp/library/about/lib/) 🤖
 - **Chiba Institute of Technology**: [External article photocopies (学外文献複写)](https://chibatech.ac.jp/about/library/library-topics/20240508.html) 🤖
+- **Fukuoka Women's University**: [Interlibrary article copies (文献複写)](http://www.fwu.ac.jp/lib/information/detail/i/271/) 🤖
 - **International University of Health and Welfare**: [Inter-campus book delivery (図書取寄せ)](https://lib.g.iuhw.ac.jp/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B) 🤖
 - **International University of Japan**: [Inter-Library Loan](https://www.iuj.ac.jp/library/services/loaner/) 🤖, [MLIC e-journals and e-books](https://www.iuj.ac.jp/library/information/information.html) 🤖
 - **Kwansei Gakuin University**: [Exam practice book loan (問題集の貸出)](https://ciec.kwansei.ac.jp/abroad/preparation/english-support/free-courses) 🤖
 - **Kyoto Prefectural University of Medicine**: [Book loans from Kyoto public libraries](https://www.kpu-m.ac.jp/k/library/webservice/k-libnet.html) 🤖
+- **Kyoto University of Foreign Studies**: [K-Libnet interlibrary loan (K-Libnet)](https://www.kufs.ac.jp/toshokan/klibnet.html) 🤖
 - **Meiji University**: [Kanagawa university shared library pass (共通閲覧証)](https://www.meiji.ac.jp/library/use/otherlibraries.html) 🤖
 - **Naragakuen University**: [Loans from Nara Prefectural Library](https://www.naragakuen-u.jp/campus/library/guide.html) 🤖
+- **Shibaura Institute of Technology**: [Interlibrary loan and article copies (文献複写・相互貸借)](https://www.shibaura-it.ac.jp/campus_life/facility/library.html) 🤖
 
 ## Kosovo · 1 school
 
@@ -165,9 +182,14 @@
 - **Universiti Teknologi Malaysia**: [Friends of UTM Library (FOLY) membership](https://library.utm.my/friends-of-the-utm-library/) 🤖
 - **Wawasan Open University**: [Document delivery service](https://lib.wou.edu.my/cgi-bin/koha/opac-page.pl?page_id=16) 🤖
 
-## Netherlands · 2 schools
+## Mexico · 1 school
+
+- **Universidad Autónoma de la Ciudad de México**: [Student Library books (Biblioteca del Estudiante)](https://uacm.edu.mx/Organizacion/CoordinacionAcademica/Biblioteca_Estudiante) 🤖
+
+## Netherlands · 3 schools
 
 - **Amsterdam University of Applied Sciences**: [Library courses and workshops (Trainingen en workshops)](https://www.hva.nl/bibliotheek) 🤖
+- **Hogeschool voor de Kunsten Utrecht (HKU)**: [Utrecht University Library Access (UBU)](https://www.hku.nl/studeren-aan-hku/werkplaatsen-en-faciliteiten/mediatheken-en-bibliotheken/) 🤖
 - **Universiteit Leiden**: [Van Dale Online dictionary](https://www.student.universiteitleiden.nl/en/all-facilities/it-facilities/other-software) 🤖
 
 ## New Zealand · 1 school
@@ -187,16 +209,18 @@
 - **Centro Escolar University**: [Cybrary free internet hours](https://www.ceu.edu.ph/static/campus-life/10.html) 🤖
 - **Samar State University**: [E-books and e-journals (SSU Library)](https://www.ssu.edu.ph/2021/09/10/ssu-library-students-get-access-to-more-free-e-books-e-journals/) 🤖
 
-## Poland · 3 schools
+## Poland · 4 schools
 
 - **AGH University of Science and Technology**: [Sylabus e-textbooks](https://bw.imir.agh.edu.pl/) 🤖
 - **Józef Tyszkiewicz College of Business and Computer Science in Bielsko-Biala**: [IBUK LIBRA e-book reading room](https://tyszkiewicz.edu.pl/biblioteki-cyfrowe/) 🤖
+- **Pawel Wlodkowic University College in Plock**: [IBUK Libra](https://www.wlodkowic.pl/jednostki/biblioteka/) 🤖, [LEX legal database (Wolters Kluwer)](https://www.wlodkowic.pl/jednostki/biblioteka/lex-wolters-kluwer/) 🤖
 - **Vistula University**: [AleBank.pl journals](https://vistula.edu.pl/student/biblioteka) 🤖
 
-## Romania · 4 schools
+## Romania · 5 schools
 
 - **Romanian-American University**: [RAU Library online databases](https://www.rau.ro/library/?lang=en) 🤖
 - **Transilvania University of Brasov**: [Library card](https://unitbv.ro/en/library) 🤖
+- **Universitatea de Vest "Vasile Goldiş"**: [International academic databases](https://www.uvvg.ro/hub-student/) 🤖
 - **University of Oradea**: [Library card](https://www.uoradea.ro/en/library/services-and-fees/) 🤖
 - **University of Petrosani**: [Scientific databases (bazele de date științifice)](https://ghidul-studentului.upet.ro/) 🤖, [Library card (permis de bibliotecă gratuit)](https://ghidul-studentului.upet.ro/) 🤖
 
@@ -209,6 +233,10 @@
 - **Novosibirsk State Technical University**: [Basic library services (библиотечно-информационные услуги)](https://library.nstu.ru/for-readers/rules-of-use-of-scientific-library/) 🤖
 - **Tomsk State University**: [Basic library services (Основные библиотечные услуги)](https://www.lib.tsu.ru/ru/servis) 🤖
 
+## Serbia · 1 school
+
+- **University of Novi Sad**: [Central Library Membership (Централна библиотека)](https://www.uns.ac.rs/index.php/clanice/centri/centralna-biblioteka/centralna-biblioteka-o-biblioteci) 🤖
+
 ## Taiwan · 1 school
 
 - **National Chiayi University**: [EBSCOhost OmniFile Full Text Select](https://website.ncyu.edu.tw/lib/) 🤖, [Nature Archive 1987-1996](https://website.ncyu.edu.tw/lib/) 🤖, [ProQuest Dissertations & Theses A&I](https://website.ncyu.edu.tw/lib/) 🤖
@@ -219,8 +247,9 @@
 - **Aydın Adnan Menderes University**: [Library services (Kütüphane hizmetleri)](https://kutuphane.adu.edu.tr/tr/adnan-menderes-universitesi-kutuphaneler-yonetmeligi-156) 🤖
 - **Mimar Sinan Fine Arts University**: [Electronic library resources (Elektronik Kaynaklar)](https://ekutuphane.msgsu.edu.tr/) 🤖
 
-## Ukraine · 2 schools
+## Ukraine · 3 schools
 
+- **Kharkiv National University of Economics**: [Electronic document delivery (ЕДД)](http://library.hneu.edu.ua/page/elektronna-dostavka-dokumentiv) 🤖
 - **Kyiv National University of Construction and Architecture**: [Interlibrary loan via Clarivate RapidILL](https://library.knuba.edu.ua/acm-digital-library/) 🤖
 - **Odesa Polytechnic National University**: [E-library access (безкоштовного доступу)](https://op.edu.ua/library/about/digitallibraryroom) 🤖
 

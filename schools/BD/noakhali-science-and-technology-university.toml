@@ -1,0 +1,14 @@
+name = "Noakhali Science and Technology University"
+country = "BD"
+website = "https://nstu.edu.bd/"
+
+[[offers]]
+name = "Shaheed Mugdho Medical Center"
+category = "health"
+summary = "24/7 GP and emergency medical care, ambulance service, mental health counselling, and selected essential medicines."
+who = "NSTU students, faculty, staff, and their families"
+how = "Visit the Medical Center on campus (counselling 9 AM–4 PM; phone 01792-991827)."
+limits = "Essential medicines are subject to availability; lab diagnostics are at affordable cost, not free."
+source = "https://nstu.edu.bd/services/viewMedicalCenter"
+checked = 2026-12-31
+found_by = "script"

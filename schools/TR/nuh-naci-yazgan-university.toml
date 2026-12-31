@@ -1,0 +1,25 @@
+name = "Nuh Naci Yazgan University"
+country = "TR"
+website = "http://www.nny.edu.tr/"
+
+[[offers]]
+name = "Campus medical care (sağlık ofisi)"
+category = "health"
+summary = "Examinations, dressings, care, and treatments by the university doctor at the Student Center."
+who = "Nuh Naci Yazgan University students and staff"
+how = "Visit the health office in the Mustafa Nevzat Özhamurkar Student Center."
+limits = "Non-hospital care only; hospital cases are referred out."
+source = "https://adayogrenciler.nny.edu.tr/saglik"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychological counselling (Psikolojik Danışmanlık)"
+category = "health"
+summary = "Confidential counselling with a specialist psychologist for adjustment, stress, relationships, and family issues."
+who = "Nuh Naci Yazgan University students and staff"
+how = "Book an appointment at the Psychological Counseling Office in the Student Center."
+limits = "By appointment."
+source = "https://adayogrenciler.nny.edu.tr/saglik"
+checked = 2026-12-31
+found_by = "script"

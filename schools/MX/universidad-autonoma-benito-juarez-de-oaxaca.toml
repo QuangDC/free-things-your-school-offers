@@ -1,0 +1,13 @@
+name = "Universidad Autónoma \"Benito Juárez\" de Oaxaca"
+country = "MX"
+website = "http://www.uabjo.mx/"
+
+[[offers]]
+name = "University health services (DASU)"
+category = "health"
+summary = "Medical, psychological, nutritional, and sexual/reproductive health care, including rapid tests for HIV, syphilis, hepatitis C, and HPV."
+who = "UABJO students, faculty, and staff"
+how = "Visit the DASU medical office next to the Rectorate in Ciudad Universitaria or campus health fairs."
+source = "https://www.uabjo.mx/la-uabjo-ofrece-servicios-de-salud-gratuitos-para-las-universitarias"
+checked = 2026-12-31
+found_by = "script"

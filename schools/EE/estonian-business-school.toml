@@ -1,0 +1,14 @@
+name = "Estonian Business School"
+country = "EE"
+website = "https://www.ebs.ee/"
+
+[[offers]]
+name = "Black-and-white printing"
+category = "printing"
+summary = "50 free A4 black-and-white print pages using an EBS student account."
+who = "Estonian Business School students"
+how = "Log in to campus printers with your EBS account."
+limits = "50 B&W pages free; after that A4 B&W is €0.04 and color is €0.25. Print jobs expire after 24 hours."
+source = "https://students.ebs.ee/it/printing/"
+checked = 2026-12-31
+found_by = "script"

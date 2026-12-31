@@ -1,0 +1,14 @@
+name = "Estonian University of Life Sciences"
+country = "EE"
+website = "http://www.emu.ee/"
+
+[[offers]]
+name = "Psychological counselling (Psühholoogiline nõustamine)"
+category = "health"
+summary = "In-person or online psychological counselling for study or personal difficulties."
+who = "Estonian University of Life Sciences students"
+how = "Book an appointment in advance via the email on the support page (Kreutzwaldi 1A, room 117)."
+limits = "Advance booking required."
+source = "https://www.emu.ee/vajad-tuge"
+checked = 2026-12-31
+found_by = "script"

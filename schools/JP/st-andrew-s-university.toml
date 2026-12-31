@@ -1,0 +1,14 @@
+name = "St. Andrew's University"
+country = "JP"
+website = "http://www.andrew.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps (Word, Excel, PowerPoint, Teams, OneDrive) installable on personal computers, tablets, and phones."
+who = "Enrolled St. Andrew's University (Momoyama Gakuin) students"
+how = "Sign in at login.microsoftonline.com with your Momoyama Gmail-linked Microsoft account."
+limits = "Up to 5 devices per type; available only while enrolled."
+source = "https://www.andrew.ac.jp/c-center/office365.html"
+checked = 2026-12-31
+found_by = "script"

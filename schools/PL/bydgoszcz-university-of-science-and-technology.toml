@@ -1,0 +1,25 @@
+name = "Bydgoszcz University of Science and Technology"
+country = "PL"
+website = "https://www.pbs.edu.pl/"
+
+[[offers]]
+name = "Photocopying and printing"
+category = "printing"
+summary = "Free photocopying, printing, and scanning of class materials for students with disabilities."
+who = "PBŚ students whose disability makes note-taking difficult"
+how = "Apply at the Center for Education and Student Affairs (Building J, room J108A)."
+limits = "Requires approval from the Vice-Rector for Education and Student Affairs."
+source = "https://pbs.edu.pl/en/student/students-with-special-needs/free-photocopying"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychological counselling (pomoc psychologiczna)"
+category = "health"
+summary = "Free consultations with a psychologist to manage stress, emotions, and daily study challenges."
+who = "PBŚ students"
+how = "Email psycholog@pbs.edu.pl to schedule a session."
+limits = "Monday to Thursday at set hours, which may change."
+source = "https://pbs.edu.pl/pl/student/sprawy-studenckie/pomoc-psychologiczna"
+checked = 2026-12-31
+found_by = "script"

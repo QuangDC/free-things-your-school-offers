@@ -1,0 +1,24 @@
+name = "Université Jean Moulin (Lyon III)"
+country = "FR"
+website = "http://www.univ-lyon3.fr/"
+
+[[offers]]
+name = "Hygiene products dispenser (Take Care)"
+category = "other"
+summary = "Two free hygiene products per month (shower gel, shampoo, toothpaste, deodorant, razor, etc.) from campus dispensers."
+who = "All Université Jean Moulin Lyon 3 students"
+how = "Tap your student card at the Take Care dispensers on campus (Campus des Quais, Bâtiment Athéna)."
+limits = "2 products per student per month."
+source = "https://www.univ-lyon3.fr/take-care-le-distributeur-de-produits-dhygiene-gratuits-pour-les-etudiants"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Period products dispensers (protections périodiques)"
+category = "health"
+summary = "Free menstrual hygiene products available from 37 dispensers across university campuses."
+who = "Université Jean Moulin Lyon 3 students"
+how = "Use the free dispensers installed across campus buildings."
+source = "https://www.univ-lyon3.fr/take-care-des-produits-dhygiene-gratuits-pour-les-etudiants"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Tarbiat Modares University"
+country = "IR"
+website = "http://www.modares.ac.ir/"
+
+[[offers]]
+name = "SCiNiTo"
+category = "ai"
+summary = "AI research software access restored for faculty members and PhD students via Irandoc."
+who = "Faculty members and PhD students at Tarbiat Modares University"
+how = "Access through the university library / Irandoc resource announcement."
+limits = "PhD students and faculty only."
+source = "https://res.modares.ac.ir/res/managements/library"
+checked = 2026-12-31
+found_by = "script"

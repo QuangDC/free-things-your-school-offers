@@ -1,0 +1,12 @@
+name = "Technical University of Sofia"
+country = "BG"
+website = "http://www.tu-sofia.bg/"
+
+[[offers]]
+name = "Psychological counselling (Психологическо консултиране)"
+category = "health"
+summary = "Consultations with a psychologist through the university's careers and support services."
+who = "Technical University of Sofia students"
+source = "https://tu-sofia.bg/bg/careers-and-alumni"
+checked = 2026-12-31
+found_by = "script"

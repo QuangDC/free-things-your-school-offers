@@ -1,0 +1,14 @@
+name = "National University of Modern Languages"
+country = "PK"
+website = "https://www.numl.edu.pk/"
+
+[[offers]]
+name = "Psychological Counseling Center"
+category = "health"
+summary = "Counselling for psychological, emotional, social, developmental, and behavioural issues."
+who = "NUML students, faculty, and staff (Islamabad Campus)"
+how = "Book via QR code, online scheduling link, or email counsellor@numl.edu.pk."
+limits = "Islamabad Campus."
+source = "https://www.numl.edu.pk/pcc"
+checked = 2026-12-31
+found_by = "script"

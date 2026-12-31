@@ -1,0 +1,14 @@
+name = "Université de Rennes 2"
+country = "FR"
+website = "https://www.univ-rennes2.fr/"
+
+[[offers]]
+name = "Grocery pantry (L'épicerie gratuite)"
+category = "food"
+summary = "Free food distributions held three times a week on campus by a student association."
+who = "Université Rennes 2 students"
+how = "Attend the distributions on Mon/Tue 18:00–20:00 or Fri 15:30–17:30."
+limits = "Three scheduled time slots per week."
+source = "https://www.univ-rennes2.fr/formation/validation-engagements-etudiantes-vee"
+checked = 2026-12-31
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-84 offers · 72 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+91 offers · 78 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 26 schools
 
@@ -76,34 +76,41 @@
 
 - **Universidad Salvadorena "Alberto Masferrer"**: [Arts workshops (espacios formativos gratuitos)](https://www.usam.edu.sv/experiencia) 🤖
 
-## France · 9 schools
+## France · 11 schools
 
 - **Conservatoire National des Arts et Métiers**: [Arts et Métiers museum (Musée des Arts et Métiers)](https://culture.cnam.fr/) 🤖
 - **Ecole des Ingénieurs de la Ville de Paris**: [Theatre and museum outings (sorties gratuites)](http://www.eivp-paris.fr/campus-eivp/vie-etudiante-et-associative) 🤖
+- **Ecole Nationale de l'Aviation Civile**: [Cultural Events (Association Léonard de Vinci)](https://www.enac.fr/fr/la-vie-associative) 🤖
 - **Institut Supérieure d'Electronique de Paris**: [DJ training with Wayout (formations gratuites)](https://www.isep.fr/vie-associative-etudiante/vie-associative/) 🤖
 - **Université Claude Bernard Lyon 1**: [Cultural season at Astrée theatre (saison culturelle)](https://www.univ-lyon1.fr/campus/vie-etudiante) 🤖
 - **Université d'Orléans**: [Shows at the Bouillon](https://www.univ-orleans.fr/en/univ/campus-life/student-life-and-campus-contribution-cvec) 🤖
+- **Université de La Rochelle**: [Artistic and Cultural Workshops (Ateliers artistiques)](https://www.univ-larochelle.fr/vie-etudiante/culture/) 🤖
 - **Université de Toulon**: [Student activities (Vie étudiante)](https://www.univ-tln.fr/profil-etudiant/) 🤖
 - **Université de Toulouse**: [Winter events (Les Parenthèses d'Hiver)](https://www.utoulouse.fr/vie-etudiante-et-associative/les-parentheses-dhiver-animations-gratuites) 🤖
 - **Université du Littoral Côte d'Opale**: [BULCO cultural events (Animation culturelle)](https://www.univ-littoral.fr/campus/vie-etudiante/bulco-bibliotheques-universitaires/) 🤖
 - **Université Marie et Louis Pasteur**: [Cultural workshops (ateliers artistiques et culturels)](https://www.umlp.fr/vie-etudiante/la-culture/rencontres-visites-et-ateliers-artistiques-et-culturels) 🤖
 
-## Germany · 4 schools
+## Germany · 5 schools
 
 - **Fachhochschule des Mittelstands (FHM)**: [Deutschlandsemesterticket (Germany semester ticket)](https://www.fh-mittelstand.de/dein-studium/faq/) 🤖
 - **Hochschule für Künste im Sozialen, Ottersberg**: [Culture semester ticket (Kultursemesterticket)](https://www.hks-ottersberg.de/studium/Arts-and-community/) 🤖
 - **Hochschule für Musik und Tanz Köln**: [Music health consultation (Musikermedizin)](https://www.hfmt-koeln.de/informationen-fuer/studierende/service-beratung/psychische-und-physische-gesundheit/) 🤖
+- **Hochschule für Musik, Theater und Medien Hannover**: [Digital Concert Hall](https://www.hmtm-hannover.de/de/studium/hochschulbibliothek/datenbanken-und-andere-informationsquellen/) 🤖
 - **htw saar**: [Tickets: Saarland State Theatre and concerts](https://www.htwsaar.de/studium-und-lehre/im-studium/organisation/htw-card) 🤖
 
 ## Greece · 1 school
 
 - **University of Crete**: [Music in education (Η Τέχνη του ρυθμού στην εκπαίδευση)](https://www.uoc.gr/campus-life/) 🤖
 
+## Hungary · 1 school
+
+- **Andrássy University Budapest**: [Dance Course (Tanzkurs)](https://aub.eu/angebote-fuer-studierende/universitaetssport/) 🤖
+
 ## India · 1 school
 
 - **Lovely Professional University**: [Arts and culture society training](https://www.lpu.in/campus-life/art-and-culture.php) 🤖
 
-## Japan · 8 schools
+## Japan · 9 schools
 
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖, [Nagoya City Museum (名古屋市博物館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
 - **Fukuyama Heisei University**: [Fukuyama City Campus Members (福山市キャンパスメンバーズ制度)](https://www.heisei-u.ac.jp/campuslife/campusmembers/) 🤖
@@ -111,6 +118,7 @@
 - **Miyagi Gakuin Women's University**: [Miyagi Museum of Art (campus members)](https://www.mgu.ac.jp/campus/campuslife/campus_members/) 🤖
 - **Nagoya City University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖, [Nagoya City Art Museum free entry (名古屋市美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖
 - **Nagoya University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-u.ac.jp/academics/campuslife/membership/index.html) 🤖
+- **Nara Institute of Science and Technology**: [Tennis and Basketball Courts](https://www.naist.jp/en/campuslife/recreational_facilities.html) 🤖
 - **Sanyo Gakuen University**: [Okayama Korakuen (岡山後楽園)](https://www.sguc.ac.jp/student/lifesupport/) 🤖, [Okayama Prefectural Museum of Art (岡山県立美術館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖, [Okayama Prefectural Museum (岡山県立博物館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖
 - **The University of Tokyo**: [National museums' permanent collections](https://www.u-tokyo.ac.jp/ja/students/facility/h17.html)
 
@@ -126,6 +134,10 @@
 ## Switzerland · 1 school
 
 - **Universität Bern**: [Unisport (Uni-Sport programme)](https://www.unibe.ch/studium/auf_einen_blick/index_ger.html) 🤖
+
+## Türkiye · 1 school
+
+- **Tobb Economics and Technology University**: [Campus Sports Facility (Spor Tesisi)](https://www.etu.edu.tr/tr/yerleskede-yasam/spor-olanaklari) 🤖, [Indoor Sports Hall & TB1L Basketball Games](https://www.etu.edu.tr/tr/yerleskede-yasam/spor-olanaklari) 🤖
 
 ## Vietnam · 1 school
 

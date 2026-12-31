@@ -1,0 +1,14 @@
+name = "University of Northern Philippines"
+country = "PH"
+website = "http://www.unp.edu.ph/"
+
+[[offers]]
+name = "Medical and dental services"
+category = "health"
+summary = "Medical check-ups, lab tests, first aid, dental care (prophylaxis, extractions, restorations), and available medicines."
+who = "University of Northern Philippines students"
+how = "Visit the Medical Services Office (MSO) for medical or dental consultations."
+limits = "Limited to available medicines."
+source = "https://unp.edu.ph/medical-services/"
+checked = 2026-12-31
+found_by = "script"

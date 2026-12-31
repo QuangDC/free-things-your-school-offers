@@ -1,0 +1,47 @@
+name = "Universidad de Navarra"
+country = "ES"
+website = "https://www.unav.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office software available to install on students' personal computers during their studies."
+who = "University of Navarra students"
+how = "Sign in to the IT student portal with your @alumni.unav.es browser profile and follow the link."
+limits = "Valid during your studies."
+source = "https://www.unav.edu/web/it/alumnos"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB software available to install on students' personal computers during their studies."
+who = "University of Navarra students"
+how = "Sign in to the IT student portal with your @alumni.unav.es browser profile and follow the link."
+limits = "Valid during your studies."
+source = "https://www.unav.edu/web/it/alumnos"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Creo Parametric"
+category = "software"
+summary = "Creo Parametric CAD software available to install on students' personal computers during their studies."
+who = "University of Navarra students"
+how = "Sign in to the IT student portal with your @alumni.unav.es browser profile and follow the link."
+limits = "Valid during your studies."
+source = "https://www.unav.edu/web/it/alumnos"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Maple"
+category = "software"
+summary = "Maple mathematics software available to install on students' personal computers during their studies."
+who = "University of Navarra students"
+how = "Sign in to the IT student portal with your @alumni.unav.es browser profile and follow the link."
+limits = "Valid during your studies."
+source = "https://www.unav.edu/web/it/alumnos"
+checked = 2026-12-31
+found_by = "script"

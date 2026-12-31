@@ -1,0 +1,24 @@
+name = "University of Debrecen"
+country = "HU"
+website = "http://www.unideb.hu/"
+
+[[offers]]
+name = "RefWorks"
+category = "software"
+summary = "Online reference management platform provided by ProQuest through the university library."
+who = "University of Debrecen students, faculty, and staff"
+how = "Register with your University of Debrecen email address."
+source = "https://lib.unideb.hu/en/reference-manager-softwares"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "EndNote Web"
+category = "software"
+summary = "Online reference manager by Clarivate Analytics included under the university's Web of Science subscription."
+who = "University of Debrecen students, faculty, and staff"
+how = "Register from a university IP address, or log in with an existing Web of Science account."
+limits = "Online version only; EndNote desktop requires a separate license purchase."
+source = "https://lib.unideb.hu/en/reference-manager-softwares"
+checked = 2026-12-31
+found_by = "script"

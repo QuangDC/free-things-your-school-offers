@@ -1,0 +1,14 @@
+name = "Universidade do Estado do Rio de Janeiro"
+country = "BR"
+website = "http://www.uerj.br/"
+
+[[offers]]
+name = "University Restaurant breakfast (café da manhã)"
+category = "food"
+summary = "Free breakfast served Monday to Friday (06:30–09:00) at the Maracanã campus canteen."
+who = "UERJ undergraduate students at Maracanã campus"
+how = "Visit the canteen on the 1st floor of Block F, Maracanã campus."
+limits = "Weekdays during term time, 06:30–09:00; Maracanã campus only."
+source = "https://www.uerj.br/noticia/restaurante-universitario-da-uerj-oferece-cafe-da-manha-gratuito-para-alunos-de-graduacao-no-campus-maracana/"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Shukutoku University"
+country = "JP"
+website = "http://www.shukutoku.ac.jp/"
+
+[[offers]]
+name = "Campus shuttle bus (無料スクールバス)"
+category = "transport"
+summary = "Shuttle bus connecting JR Soga Station, Chiba Campus, and Chiba Second Campus."
+who = "Shukutoku University students"
+how = "Board the school shuttle bus at JR Soga Station or between the Chiba campuses."
+limits = "About 15 minutes from JR Soga Station to Chiba Second Campus."
+source = "https://www.shukutoku.ac.jp/campuslife/chiba2/campus.html"
+checked = 2026-12-31
+found_by = "script"

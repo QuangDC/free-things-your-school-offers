@@ -1,0 +1,13 @@
+name = "Carl von Ossietzky Universität Oldenburg"
+country = "DE"
+website = "https://uol.de/"
+
+[[offers]]
+name = "Psychological counselling (PBS)"
+category = "health"
+summary = "Confidential counselling for study difficulties, exam anxiety, procrastination, personal crises, and workshops."
+who = "University of Oldenburg students"
+how = "Contact the Psychologischer Beratungsservice (PBS)."
+source = "https://uol.de/studium/beratung-studierende"
+checked = 2026-12-31
+found_by = "script"

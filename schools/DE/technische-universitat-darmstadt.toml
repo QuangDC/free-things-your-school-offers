@@ -1,0 +1,14 @@
+name = "Technische Universität Darmstadt"
+country = "DE"
+website = "https://www.tu-darmstadt.de/"
+
+[[offers]]
+name = "Sophos Antivirus"
+category = "software"
+summary = "Antivirus software free for private use on student devices."
+who = "TU Darmstadt students"
+how = "Access via HRZ campus software portal"
+limits = "Private use only"
+source = "https://www.hrz.tu-darmstadt.de/services/it_services/campus_software/index.de.jsp"
+checked = 2026-12-31
+found_by = "script"

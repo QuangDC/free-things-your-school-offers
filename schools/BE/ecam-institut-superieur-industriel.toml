@@ -1,0 +1,13 @@
+name = "ECAM - Institut Supérieur Industriel"
+country = "BE"
+website = "http://www.ecam.be/"
+
+[[offers]]
+name = "Boost'UP academic support (Service d'Aide à la Réussite)"
+category = "learning"
+summary = "Individual meetings, study method workshops, summer school, and self-assessment tools to support academic success."
+who = "ECAM students"
+how = "Check Claco for details on available support and workshops."
+source = "https://www.ecam.be/sar/"
+checked = 2026-12-31
+found_by = "script"

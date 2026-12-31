@@ -1,0 +1,24 @@
+name = "Kyoto University of Foreign Studies"
+country = "JP"
+website = "http://www.kufs.ac.jp/"
+
+[[offers]]
+name = "Kanzaki Training Facility lodging (神崎研修会館)"
+category = "other"
+summary = "Free overnight stays at the university's coastal training facility in Maizuru, Kyoto."
+who = "Kyoto University of Foreign Studies students"
+limits = "6 rooms, up to 24 people capacity."
+source = "https://www.kufs.ac.jp/universitylife/facilities.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "K-Libnet interlibrary loan (K-Libnet)"
+category = "library"
+summary = "Interlibrary book delivery service through K-Libnet."
+who = "Kyoto University of Foreign Studies students and staff"
+how = "Download the K-Libnet Word application form, fill it out, and submit it."
+limits = "Up to 5 books; read and copy them in the library, not to take home."
+source = "https://www.kufs.ac.jp/toshokan/klibnet.html"
+checked = 2026-12-31
+found_by = "script"

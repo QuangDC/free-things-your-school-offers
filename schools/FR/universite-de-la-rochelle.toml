@@ -1,0 +1,13 @@
+name = "Université de La Rochelle"
+country = "FR"
+website = "https://www.univ-larochelle.fr/"
+
+[[offers]]
+name = "Artistic and Cultural Workshops (Ateliers artistiques)"
+category = "culture"
+summary = "Free artistic and cultural workshops organized throughout the year by Espace Culture."
+who = "All University of La Rochelle students"
+how = "Participate through Espace Culture at Maison de l'étudiant"
+source = "https://www.univ-larochelle.fr/vie-etudiante/culture/"
+checked = 2026-12-31
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-664 offers · 543 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+666 offers · 545 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 450 schools
 
@@ -522,6 +522,10 @@
 - **University of York**: [Laptops for students](https://www.york.ac.uk/students/support/money-housing/cost-of-living/) 🤖
 - **York St John University**: [Laptops for students](https://www.yorksj.ac.uk/study/student-support/specialist-support/commuting/) 🤖
 
+## Bahrain · 1 school
+
+- **RCSI Medical University of Bahrain**: [Personal laptop loan](https://www.rcsi.com/bahrain/student-life/life-on-campus/technology) 🤖
+
 ## Belgium · 1 school
 
 - **Katholieke Universiteit Leuven, Campus Kortrijk**: [Sports equipment loan (uitleendienst sportmateriaal)](https://kulak.kuleuven.be/nl/studeren/studentenvoorzieningen/Studentenleven/sportcultuur) 🤖
@@ -549,11 +553,12 @@
 - **University of Victoria**: [Laptops for students](https://www.uvic.ca/library/find-borrow/borrowing/index.php) 🤖, [Camera and equipment loans](https://www.uvic.ca/library/find-borrow/borrowing/index.php) 🤖
 - **École des Hautes Études Commerciales**: [Laptops for students](https://www.hec.ca/en/library/services/borrowing-ill) 🤖
 
-## Germany · 3 schools
+## Germany · 4 schools
 
 - **Eberhard Karls Universität Tübingen**: [PC pools](https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/) 🤖
 - **Pädagogische Hochschule Weingarten**: [MARS media device loan (Mediengeräte-Ausleihe)](https://www.ph-weingarten.de/de/hochschule/einrichtungen/it-und-medientechnik) 🤖
 - **Universität Bielefeld**: [MEDiS laptop first aid (Erste Hilfe für Laptops)](https://www.uni-bielefeld.de/einrichtungen/bits/index.xml) 🤖
+- **Universität Köln**: [Laptop Loan (Laptopverleih - Computer ReUse)](https://itcc.uni-koeln.de/services/accounts-kommunikation/accounts/studierenden-account/ueberblick-angebote) 🤖
 
 ## Hungary · 1 school
 

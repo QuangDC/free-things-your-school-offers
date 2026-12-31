@@ -1,0 +1,25 @@
+name = "Fachhochschule Potsdam"
+country = "DE"
+website = "http://www.fh-potsdam.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 cloud services and desktop applications for university and private non-commercial use."
+who = "FH Potsdam students, staff, and lecturers"
+how = "Sign in to the Microsoft 365 portal directly with your Campus.Account."
+limits = "Non-commercial use only; account is deleted when your Campus.Account is deactivated."
+source = "https://www.fh-potsdam.de/en/campus-services/it-service/software-licences"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Zoom"
+category = "software"
+summary = "Zoom X campus license allowing audio and video meetings with up to 300 active participants."
+who = "All FH Potsdam students and employees"
+how = "Log in with SSO at fh-potsdam.zoom.us (domain: fh-potsdam) using your Campus.Account."
+limits = "For university purposes; up to 300 active participants."
+source = "https://www.fh-potsdam.de/en/campus-services/it-service/software-licences"
+checked = 2026-12-31
+found_by = "script"

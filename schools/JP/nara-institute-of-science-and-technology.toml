@@ -1,0 +1,12 @@
+name = "Nara Institute of Science and Technology"
+country = "JP"
+website = "https://www.naist.jp/"
+
+[[offers]]
+name = "Tennis and Basketball Courts"
+category = "culture"
+summary = "Two tennis courts and a basketball/volleyball court on campus with loanable equipment."
+who = "NAIST students, faculty, and staff"
+source = "https://www.naist.jp/en/campuslife/recreational_facilities.html"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "St. Elizabeth’s College of Health and Social Sciences in Bratislava"
+country = "SK"
+website = "http://www.vssvalzbety.sk/"
+
+[[offers]]
+name = "Career counselling (Kariérové poradenstvo)"
+category = "career"
+summary = "Individual consultations for choosing a career, interview prep, or planning further studies."
+who = "St. Elizabeth's College students"
+how = "Email gerec@vssvalzbety.sk with your study programme, year, and topic."
+source = "https://www.vssvalzbety.sk/ispaompb/bc-studium/"
+checked = 2026-12-31
+found_by = "script"

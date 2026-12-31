@@ -1,0 +1,13 @@
+name = "University of Copenhagen"
+country = "DK"
+website = "http://www.ku.dk/"
+
+[[offers]]
+name = "University Chaplains counselling"
+category = "health"
+summary = "Confidential counselling on personal, study-related, social, and existential concerns."
+who = "All University of Copenhagen students"
+how = "Contact the University Chaplains via the student counselling page."
+source = "https://www.ku.dk/studies/student-life/student-counselling"
+checked = 2026-12-31
+found_by = "script"

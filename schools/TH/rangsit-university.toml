@@ -1,0 +1,14 @@
+name = "Rangsit University"
+country = "TH"
+website = "https://www2.rsu.ac.th/"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Microsoft developer tools and software for building apps, websites, and games under academic licensing."
+who = "Eligible Rangsit University students and teachers"
+how = "Sign in to the Rangsit University Azure Dev Tools for Teaching portal."
+limits = "For educational use."
+source = "https://itsc.rsu.ac.th/"
+checked = 2026-12-31
+found_by = "script"

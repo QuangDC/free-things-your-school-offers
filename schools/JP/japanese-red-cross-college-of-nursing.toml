@@ -1,0 +1,14 @@
+name = "Japanese Red Cross College of Nursing"
+country = "JP"
+website = "http://www.redcross.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Apps for enterprise (Word, Excel, PowerPoint, etc.) under the college's Microsoft agreement."
+who = "Enrolled Japanese Red Cross College of Nursing students"
+how = "Follow the college installation guide after enrolling."
+limits = "Valid only while enrolled."
+source = "https://www.redcross.ac.jp/campus-life/pc/"
+checked = 2026-12-31
+found_by = "script"

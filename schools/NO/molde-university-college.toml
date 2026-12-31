@@ -1,0 +1,13 @@
+name = "Molde University College"
+country = "NO"
+website = "http://www.himolde.no/"
+
+[[offers]]
+name = "Student Q&A helpline (Studenter spør)"
+category = "health"
+summary = "Anonymous, free online Q&A service where students can ask specialists questions."
+who = "Molde University College students (via SiMolde)"
+how = "Use the Studenter spør service linked from the student life page."
+source = "https://www.himolde.no/livet-rundt-studiene/"
+checked = 2026-12-31
+found_by = "script"

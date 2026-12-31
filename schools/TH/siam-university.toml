@@ -1,0 +1,14 @@
+name = "Siam University"
+country = "TH"
+website = "https://www.siam.edu/"
+
+[[offers]]
+name = "Foxit PDF Editor"
+category = "software"
+summary = "PDF editing, conversion, OCR, and e-signing software licensed via the Thai University Consortium."
+who = "Siam University students and staff"
+how = "Request access through the Siam University Academic Information Center page."
+limits = "For Windows, macOS, iOS and Android."
+source = "https://it.siam.edu/foxit-pdf-editor-education-bundle/"
+checked = 2026-12-31
+found_by = "script"

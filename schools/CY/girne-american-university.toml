@@ -1,0 +1,13 @@
+name = "Girne American University"
+country = "CY"
+website = "https://www.gau.edu.tr/"
+
+[[offers]]
+name = "Campus shuttle bus (ücretsiz okul servisleri)"
+category = "transport"
+summary = "Free shuttle bus running between the off-campus Campus Living men's dormitory and the GAU campus (about 4 minutes)."
+who = "Girne American University students living in Campus Living dormitory"
+how = "Board the school shuttle from the dormitory to campus."
+source = "https://yurtlar.gau.edu.tr/"
+checked = 2026-12-31
+found_by = "script"

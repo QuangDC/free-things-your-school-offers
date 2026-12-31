@@ -1,0 +1,13 @@
+name = "Universidad Argentina de la Empresa"
+country = "AR"
+website = "http://www.uade.edu.ar/"
+
+[[offers]]
+name = "Google Cloud Career Launchpad"
+category = "learning"
+summary = "Free courses on Cloud Computing, Cybersecurity, Data Analytics, and Generative AI through a Google partnership."
+who = "UADE students and faculty"
+how = "Access through the university's Google Cloud Career Launchpad agreement."
+source = "https://www.uade.edu.ar/facultad-de-ingenieria-y-ciencias-exactas/tecnicatura-universitaria-en-desarrollo-de-software-costa-argentina/"
+checked = 2026-12-31
+found_by = "script"

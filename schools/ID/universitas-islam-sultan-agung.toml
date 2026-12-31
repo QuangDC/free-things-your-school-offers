@@ -1,0 +1,13 @@
+name = "Universitas Islam Sultan Agung"
+country = "ID"
+website = "http://www.unissula.ac.id/"
+
+[[offers]]
+name = "IEEE, ACM & Springer digital journals"
+category = "library"
+summary = "24-hour free access to international academic journals including IEEE, ACM, and Springer."
+who = "UNISSULA Electrical Engineering students and library users"
+how = "Access via the UNISSULA library portal."
+source = "https://elektro.unissula.ac.id/perpustakaan/?lang=en"
+checked = 2026-12-31
+found_by = "script"

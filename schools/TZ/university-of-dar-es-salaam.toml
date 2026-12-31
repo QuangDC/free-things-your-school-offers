@@ -1,0 +1,23 @@
+name = "University of Dar Es Salaam"
+country = "TZ"
+website = "http://www.udsm.ac.tz/"
+
+[[offers]]
+name = "Information Literacy training"
+category = "learning"
+summary = "In-person and online library training covering OPAC search, database strategies, evaluation, and literature reviews."
+who = "All UDSM students and staff"
+how = "Join face-to-face or online sessions offered by the UDSM Library."
+source = "http://www.udsm.ac.tz/udsm-library"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counselling Unit"
+category = "health"
+summary = "Confidential counselling and education on stress management, mental health, psychological wellbeing, and addiction."
+who = "UDSM students and university community"
+how = "Book via email (counselling@udsm.ac.tz), phone (+255736393936), or online."
+source = "http://www.udsm.ac.tz/counselling-unit"
+checked = 2026-12-31
+found_by = "script"

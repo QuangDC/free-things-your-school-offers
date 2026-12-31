@@ -1,0 +1,14 @@
+name = "Universidad San Jorge"
+country = "ES"
+website = "https://www.usj.es/"
+
+[[offers]]
+name = "Psychoeducational counselling (SOAP)"
+category = "health"
+summary = "Confidential individual sessions and group workshops for emotional, learning, adaptation, and exam anxiety issues."
+who = "All Universidad San Jorge members"
+how = "Contact the Servicio de Orientación y Atención Psicoeducativa (SOAP)."
+limits = "Intended for specific issues; does not replace long-term therapy."
+source = "https://www.usj.es/vive-campus/atencion-personalizada/servicio-de-orientacion-y-atencion-psicoeducativa"
+checked = 2026-12-31
+found_by = "script"

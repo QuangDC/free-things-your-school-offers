@@ -1,0 +1,13 @@
+name = "Pontifícia Universidade Católica do Rio de Janeiro"
+country = "BR"
+website = "http://www.puc-rio.br/"
+
+[[offers]]
+name = "Psychological guidance (PSICOM)"
+category = "health"
+summary = "Free psychological guidance and consultations for actively enrolled students and employees."
+who = "Actively enrolled PUC-Rio students and staff"
+how = "Email psicom@puc-rio.br or WhatsApp +55 (21) 99328-2539 (Mon–Fri, 08:00–17:00)."
+source = "http://www.puc-rio.br/atendimento/"
+checked = 2026-12-31
+found_by = "script"

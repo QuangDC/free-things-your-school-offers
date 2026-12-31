@@ -1,0 +1,14 @@
+name = "Benguet State University"
+country = "PH"
+website = "http://www.bsu.edu.ph/"
+
+[[offers]]
+name = "Clinic starter medicines"
+category = "health"
+summary = "Free medicines provided by the University Health Services for the first two days of treatment."
+who = "Benguet State University students"
+how = "Visit the University Health Services clinic for consultation and treatment."
+limits = "Covers the first two days of treatment only."
+source = "https://bsu.edu.ph/university-health-services/"
+checked = 2026-12-31
+found_by = "script"

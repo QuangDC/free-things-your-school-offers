@@ -1,0 +1,13 @@
+name = "Kharkiv National University"
+country = "UA"
+website = "https://karazin.ua/"
+
+[[offers]]
+name = "Psychological support"
+category = "health"
+summary = "Confidential one-on-one consultations with university psychologists for stress, crises, and emotional well-being."
+who = "All Karazin University students"
+how = "Book a consultation with the university psychological support service."
+source = "https://karazin.ua/en/universitet/structure/strukturni-pidrozdily/upravlinnia-sotsialnykh-osvitnikh-initsiatyv-ta-rozvytku-spi/psykholohichna-pidtrymka-studentiv-karazinskoho/"
+checked = 2026-12-31
+found_by = "script"

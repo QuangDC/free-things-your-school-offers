@@ -1,0 +1,14 @@
+name = "National Institute of Technology Surathkal"
+country = "IN"
+website = "http://www.nitk.ac.in/"
+
+[[offers]]
+name = "Campus Health Care Centre"
+category = "health"
+summary = "Medical care on campus including consultations, medicines, weekly specialist visits, and ambulance support."
+who = "NIT Surathkal students"
+how = "Visit the Health Care Centre on campus throughout the week."
+limits = "Specialist visits are held weekly."
+source = "https://www.nitk.ac.in/studentlife"
+checked = 2026-12-31
+found_by = "script"

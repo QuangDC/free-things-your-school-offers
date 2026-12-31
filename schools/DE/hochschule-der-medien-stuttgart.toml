@@ -1,0 +1,13 @@
+name = "Hochschule der Medien Stuttgart"
+country = "DE"
+website = "http://www.hdm-stuttgart.de/"
+
+[[offers]]
+name = "Study & Career coaching"
+category = "career"
+summary = "Confidential coaching on AI in studies, academic writing, job applications, and career skills."
+who = "HdM Stuttgart students"
+how = "Contact the Study & Career Team at the Center for Learning & Development."
+source = "https://hdm-stuttgart.de/im-studium/zusatzangebote-im-studium/study-career/"
+checked = 2026-12-31
+found_by = "script"

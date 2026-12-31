@@ -1,0 +1,33 @@
+name = "Hogeschool Inholland"
+country = "NL"
+website = "http://www.inholland.nl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Outlook, Word, Excel, PowerPoint, and OneDrive online plus free Office download."
+who = "Inholland University of Applied Sciences students and staff"
+how = "Open the Microsoft 365 portal from the student intranet page."
+source = "https://www.inholland.nl/voor-studenten-en-medewerkers/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "New Heroes online training"
+category = "learning"
+summary = "Online training courses for personal development, study skills, and extra skills."
+who = "Inholland University of Applied Sciences students"
+how = "Access via the Inholland student onboarding portal."
+source = "https://www.inholland.nl/voor-studenten-en-medewerkers/je-begint-hier/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "MoodLift mental wellbeing services"
+category = "health"
+summary = "Free online services focused on student mental wellbeing."
+who = "Inholland University of Applied Sciences students"
+how = "Access via the Inholland student onboarding portal."
+source = "https://www.inholland.nl/voor-studenten-en-medewerkers/je-begint-hier/"
+checked = 2026-12-31
+found_by = "script"

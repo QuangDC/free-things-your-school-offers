@@ -1,0 +1,13 @@
+name = "Applied Science University"
+country = "JO"
+website = "http://www.asu.edu.jo/"
+
+[[offers]]
+name = "Psychological and social counseling"
+category = "health"
+summary = "Confidential mental health and social counseling for anxiety, depression, stress, academic difficulties, and self-confidence."
+who = "Applied Science University students (and some staff)"
+how = "Visit the Department of Psychological and Social Counseling office."
+source = "https://www.asu.edu.jo/en/psychological-and-social-counseling-department/"
+checked = 2026-12-31
+found_by = "script"

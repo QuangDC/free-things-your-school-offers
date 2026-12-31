@@ -1,0 +1,33 @@
+name = "Hochschule Harz, Hochschule für angewandte Wissenschaften (FH)"
+country = "DE"
+website = "http://www.hs-harz.de/"
+
+[[offers]]
+name = "Sophos Antivirus"
+category = "software"
+summary = "Malware and virus protection software with automatic updates for personal and campus devices."
+who = "Harz University students, lecturers, and staff"
+how = "Download using your active Harz user ID (u-number or m-number) following the IT Service Centre PDF guide."
+source = "https://www.hs-harz.de/en/university/about-us/facilities/it-service-centre/list-of-all-services/virus-protection"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 account provided to students by the university IT centre."
+who = "Harz University of Applied Sciences students"
+how = "Activate through the university IT Service Centre software page."
+source = "https://www.hs-harz.de/hochschule/einrichtungen/rechenzentrum/liste-aller-dienste/softwareangebote"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "CH!P student IT courses and help"
+category = "learning"
+summary = "User courses on LSF, Stud.IP, and Excel plus troubleshooting help for PCs, laptops, and smartphones."
+who = "Harz University of Applied Sciences students"
+how = "Visit the student-run CH!P sub-unit of the IT Service Centre (computer labs 4.206 and 4.210)."
+source = "https://www.hs-harz.de/en/university/about-us/facilities/it-service-centre/it-services-for-the-start-of-your-studies"
+checked = 2026-12-31
+found_by = "script"

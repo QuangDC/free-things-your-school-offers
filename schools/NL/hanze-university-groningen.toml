@@ -1,0 +1,36 @@
+name = "Hanze University Groningen"
+country = "NL"
+website = "http://www.hanze.nl/"
+
+[[offers]]
+name = "Student support courses and peer groups"
+category = "learning"
+summary = "Group courses and peer guidance on study skills, mindfulness, social skills, and life skills."
+who = "Enrolled Hanze University of Applied Sciences students"
+how = "Check the Knowledge base for course details and registration."
+limits = "Course offerings may change annually; temporarily deregistered students must email to join."
+source = "https://www.hanze.nl/en/studychoice/student-support/hanze-student-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Online self-help modules (e-health)"
+category = "health"
+summary = "Anonymous online self-help modules for mild psychological issues, lifestyle challenges, and personal circumstances."
+who = "Enrolled Hanze University of Applied Sciences students"
+how = "Access the modules immediately via the university Knowledge base."
+limits = "Each module typically takes 1 to 2 hours."
+source = "https://www.hanze.nl/en/studychoice/student-support/hanze-student-support"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Student psychologist (studentenpsycholoog)"
+category = "health"
+summary = "Short-term, solution-focused consultations for stress, anxiety, low mood, and study-related personal issues."
+who = "Hanze University of Applied Sciences students"
+how = "Book an initial appointment with a student counsellor (studentendecaan) first."
+limits = "Not for severe psychiatric disorders. A 25 euro fee applies if you cancel less than 24 hours ahead."
+source = "https://www.hanze.nl/nl/studiekeuze/studentondersteuning/hanze-student-support/studentenpsycholoog"
+checked = 2026-12-31
+found_by = "script"

@@ -1,0 +1,24 @@
+name = "Universitat Oberta de Catalunya"
+country = "ES"
+website = "http://www.uoc.edu/"
+
+[[offers]]
+name = "Gemini"
+category = "ai"
+summary = "Gemini generative AI license included with the Bachelor's degree in Software Development and Testing."
+who = "Students enrolled in the Bachelor's degree in Software Development and Testing"
+how = "Included with the programme enrolment."
+source = "https://www.uoc.edu/en/studies/bachelors-degrees/bachelors-degree-software-development-testing"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Keys to Generative AI in ICT course"
+category = "learning"
+summary = "Voluntary generative AI course with certificate, Google Workspace with Gemini productivity course, and seven Google badges."
+who = "New first-semester bachelor's, master's, and vocational training students"
+how = "Access voluntarily during the first semester through the UOC programme."
+limits = "First semester only."
+source = "https://www.uoc.edu/en/studies/bachelors-degrees/bachelors-degree-software-development-testing"
+checked = 2026-12-31
+found_by = "script"

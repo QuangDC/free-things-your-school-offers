@@ -1,0 +1,14 @@
+name = "Kharkiv National University of Economics"
+country = "UA"
+website = "http://www.hneu.edu.ua/"
+
+[[offers]]
+name = "Electronic document delivery (ЕДД)"
+category = "library"
+summary = "Digital scans of individual articles or excerpts (up to 25 pages) from library print holdings sent by email."
+who = "KhNUE Library users"
+how = "Order digital copies through the library's electronic document delivery service."
+limits = "Up to 25 pages per excerpt (20 pages for full small publications); for study/research only."
+source = "http://library.hneu.edu.ua/page/elektronna-dostavka-dokumentiv"
+checked = 2026-12-31
+found_by = "script"

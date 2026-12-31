@@ -1,0 +1,24 @@
+name = "Cal Poly Maritime Academy"
+country = "US"
+website = "https://maritime.calpoly.edu/"
+
+[[offers]]
+name = "Student Health Center"
+category = "health"
+summary = "On-campus health services including basic lab testing, prescription medications, and a 24-hour nurse advice line."
+who = "California Maritime Academy students"
+how = "Visit behind the bookstore adjacent to Mayo Hall, or call (707) 654-1170."
+limits = "Specialized or hospital care off campus requires personal health insurance."
+source = "https://maritime.calpoly.edu/campus/health-center"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Counseling and Psychological Services (CAPS)"
+category = "health"
+summary = "Confidential in-person and virtual counselling for personal, academic, relationship, family, and psychological concerns."
+who = "California Maritime Academy students"
+how = "Schedule online through the Student Health Portal or call (707) 654-1170."
+source = "https://maritime.calpoly.edu/campus/health-center"
+checked = 2026-12-31
+found_by = "script"

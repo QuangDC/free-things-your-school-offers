@@ -1,0 +1,25 @@
+name = "Maejo University"
+country = "TH"
+website = "https://www.mju.ac.th/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Licensed Microsoft Office 365 (MS Office 2024) installable on up to 5 PCs or Macs while enrolled."
+who = "Maejo University students and staff"
+how = "Sign in at office.com with your @mju.ac.th email and click Install apps."
+limits = "Up to 5 PC/Mac devices; valid while enrolled as a student."
+source = "https://maejonet.mju.ac.th/wtms_newsDetail.aspx?nID=20583&lang=th-TH"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "62 licensed Microsoft products (Windows Education, Visual Studio Enterprise, SQL Server Developer, Project, Visio, etc.) for personal PCs."
+who = "Maejo University students and staff"
+how = "Sign in at azureforeducation.microsoft.com/devtools with your university account and redeem access."
+limits = "Requires phone verification during first-time registration."
+source = "https://maejonet.mju.ac.th/wtms_newsDetail.aspx?nID=20852&lang=th-TH"
+checked = 2026-12-31
+found_by = "script"

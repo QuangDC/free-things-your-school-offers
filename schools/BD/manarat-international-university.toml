@@ -1,0 +1,13 @@
+name = "Manarat International University"
+country = "BD"
+website = "http://www.manarat.ac.bd/"
+
+[[offers]]
+name = "IEEE Xplore and ScienceDirect"
+category = "library"
+summary = "Full-text access to subscribed academic databases including IEEE Xplore and ScienceDirect on campus or remotely."
+who = "All registered Manarat International University members"
+how = "Access through the Manarat online library portal."
+source = "https://manarat.ac.bd/online-library"
+checked = 2026-12-31
+found_by = "script"

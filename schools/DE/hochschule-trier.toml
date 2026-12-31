@@ -1,0 +1,14 @@
+name = "Hochschule Trier"
+country = "DE"
+website = "https://www.hochschule-trier.de/"
+
+[[offers]]
+name = "3DEXPERIENCE"
+category = "software"
+summary = "Cloud-based 3D PLM engineering platform (Dassault Systèmes R2023X) on campus pools and optionally on personal PCs."
+who = "Enrolled Faculty of Technology (Fachbereich Technik) students from the first basic course"
+how = "Activated through the Digital Product Development and Manufacturing Lab (LDPF) during the introductory module."
+limits = "Study and basic research use only; valid until exmatriculation."
+source = "https://www.hochschule-trier.de/hauptcampus/technik/labor-fuer-digitale-produktentwicklung-und-fertigung-ldpf/laborausstattung/software"
+checked = 2026-12-31
+found_by = "script"

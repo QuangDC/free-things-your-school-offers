@@ -1,0 +1,13 @@
+name = "University of Iasi"
+country = "RO"
+website = "http://www.uaic.ro/"
+
+[[offers]]
+name = "Career development workshops (ateliere gratuite)"
+category = "career"
+summary = "Personal and professional development workshops, job preparation, and access to job fairs and networking events."
+who = "UAIC students"
+how = "Contact the Student and Alumni Support Service at servicii.studenti@uaic.ro."
+source = "https://www.uaic.ro/studenti/cariera/"
+checked = 2026-12-31
+found_by = "script"

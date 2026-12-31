@@ -1,0 +1,23 @@
+name = "Universitatea de Vest \"Vasile Goldiş\""
+country = "RO"
+website = "http://www.uvvg.ro/"
+
+[[offers]]
+name = "Campus medical office (Cabinet Medical UVVG)"
+category = "health"
+summary = "Medical consultations for acute conditions, specialist referrals, and academic medical documents."
+who = "All enrolled UVVG students"
+how = "Visit Building B, 1st floor, B-dul Revoluției nr. 94, Arad."
+source = "https://www.uvvg.ro/cabinet-medical/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "International academic databases"
+category = "library"
+summary = "Subscriptions to international journals and scientific databases."
+who = "All UVVG students"
+how = "Access through the UVVG student hub library services."
+source = "https://www.uvvg.ro/hub-student/"
+checked = 2026-12-31
+found_by = "script"

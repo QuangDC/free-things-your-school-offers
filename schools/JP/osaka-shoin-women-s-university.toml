@@ -1,0 +1,13 @@
+name = "Osaka Shoin Women's University"
+country = "JP"
+website = "http://www.osaka-shoin.ac.jp/"
+
+[[offers]]
+name = "Student Counselling Room (学生相談室)"
+category = "health"
+summary = "Confidential in-person, phone, or online counselling plus a quiet rest/study space."
+who = "Osaka Shoin Women's College students (including those on leave of absence)"
+how = "Visit the reception desk or call 06-7507-1467 during opening hours (reservations prioritized)."
+source = "https://univ.osaka-shoin.ac.jp/campuslife/counseling/"
+checked = 2026-12-31
+found_by = "script"

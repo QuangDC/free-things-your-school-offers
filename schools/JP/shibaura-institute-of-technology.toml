@@ -1,0 +1,24 @@
+name = "Shibaura Institute of Technology"
+country = "JP"
+website = "http://www.shibaura-it.ac.jp/"
+
+[[offers]]
+name = "Cotree online counselling"
+category = "health"
+summary = "24/7 online counselling platform available outside campus counselling office hours, including weekends and holidays."
+who = "Regular undergraduate and graduate SIT students aged 18+"
+how = "Sign up via the Student Counseling Room's Cotree page."
+limits = "Up to 2 free sessions per month per student; ends upon leaving university."
+source = "https://www.shibaura-it.ac.jp/campus_life/campus_life/counseling.html"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan and article copies (文献複写・相互貸借)"
+category = "library"
+summary = "Interlibrary borrowing and article copying from other university libraries, covered by SIT Library."
+who = "Full-time SIT faculty and students"
+how = "Request unavailable materials through the SIT Library."
+source = "https://www.shibaura-it.ac.jp/campus_life/facility/library.html"
+checked = 2026-12-31
+found_by = "script"

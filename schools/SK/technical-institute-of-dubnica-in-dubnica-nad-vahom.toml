@@ -1,0 +1,12 @@
+name = "Technical Institute of Dubnica in Dubnica nad Váhom"
+country = "SK"
+website = "http://www.dti.sk/"
+
+[[offers]]
+name = "Municipal sports facilities (mestské športoviská)"
+category = "other"
+summary = "Access to municipal sports facilities located near the school."
+who = "VŠ DTI students"
+source = "https://www.dti.sk/p/126-spolocenske-sportove-a-kulturne-vyzitie-pre-studentov"
+checked = 2026-12-31
+found_by = "script"

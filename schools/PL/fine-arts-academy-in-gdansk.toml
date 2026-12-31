@@ -1,0 +1,14 @@
+name = "Fine Arts Academy in Gdansk"
+country = "PL"
+website = "http://www.asp.gda.pl/"
+
+[[offers]]
+name = "Psychological Consultations (Dyżur Psychologiczny)"
+category = "health"
+summary = "Free, strictly confidential psychological consultations with a university psychologist."
+who = "Students, doctoral students, and staff of ASP Gdansk"
+how = "Sign up in advance for a scheduled slot"
+limits = "Advance registration required"
+source = "https://asp.gda.pl/studenci/dyzur-psychologiczny-dla-studentow-doktorantow-oraz-pracownikow-asp,547"
+checked = 2026-12-31
+found_by = "script"

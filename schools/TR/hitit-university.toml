@@ -1,0 +1,14 @@
+name = "Hitit University"
+country = "TR"
+website = "https://www.hitit.edu.tr/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB Academic Campus License covering MATLAB products for education, teaching, and research on and off campus."
+who = "All Hitit University students, academics, and researchers"
+how = "Register with your institutional student or staff email address."
+limits = "For education, teaching, and research use."
+source = "https://hitit.edu.tr/tr/bidb/matlab-akademik-kampus-lisansi"
+checked = 2026-12-31
+found_by = "script"

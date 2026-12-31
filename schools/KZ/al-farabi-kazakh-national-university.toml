@@ -1,0 +1,23 @@
+name = "Al-Farabi Kazakh National University"
+country = "KZ"
+website = "https://www.farabi.university/"
+
+[[offers]]
+name = "Coursera for Campus"
+category = "learning"
+summary = "Free access to over 15,000 online courses with certificates through Coursera for Campus and Coursera QAZAQSTAN."
+who = "Al-Farabi KazNU students"
+how = "Sign up at coursera.org and complete the university programme registration form."
+source = "https://farabi.university/students/32"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Psychological support (Кабинет психологической поддержки)"
+category = "health"
+summary = "Individual consultations for personal difficulties, anxiety, low self-confidence, decision-making, and career planning."
+who = "All Al-Farabi KazNU students and staff"
+how = "Visit the Psychological Support Office on campus."
+source = "https://farabi.university/students/kampus/46?lang=ru"
+checked = 2026-12-31
+found_by = "script"

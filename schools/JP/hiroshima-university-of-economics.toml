@@ -1,0 +1,13 @@
+name = "Hiroshima University of Economics"
+country = "JP"
+website = "http://www.hue.ac.jp/"
+
+[[offers]]
+name = "School shuttle bus (無料スクールバス)"
+category = "transport"
+summary = "Free school shuttle bus operating from JR Shimo-Gion Station and Astram Line Omachi Station."
+who = "Hiroshima University of Economics students"
+how = "Board at JR Shimo-Gion Station or Astram Line Omachi Station."
+source = "https://www.hue.ac.jp/school_bus/index.html"
+checked = 2026-12-31
+found_by = "script"

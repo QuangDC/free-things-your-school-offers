@@ -1,0 +1,14 @@
+name = "Kanagawa Institute of Technology"
+country = "JP"
+website = "https://www.kait.jp/"
+
+[[offers]]
+name = "Drop-In Tutor Support (専属チューター)"
+category = "learning"
+summary = "Free drop-in tutoring with 6–10 dedicated tutors available daily without appointment."
+who = "Kanagawa Institute of Technology students"
+how = "Drop in Mon–Fri, 11:00–18:00 (no reservation required)"
+limits = "Mon–Fri 11:00–18:00"
+source = "https://www.kait.jp/campuslife/support/"
+checked = 2026-12-31
+found_by = "script"

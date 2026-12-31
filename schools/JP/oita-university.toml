@@ -1,0 +1,14 @@
+name = "Oita University"
+country = "JP"
+website = "http://www.oita-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps (Office 365 A3 license for students, including Word, Excel, PowerPoint, OneDrive, and Teams)."
+who = "Enrolled Oita University students (excluding affiliated schools)"
+how = "Sign in to the Microsoft 365 portal with your university account and download the apps."
+limits = "Available while enrolled; OneDrive storage is capped at 100 GB per account."
+source = "https://www.cc.oita-u.ac.jp/byod/microsoft365/"
+checked = 2026-12-31
+found_by = "script"

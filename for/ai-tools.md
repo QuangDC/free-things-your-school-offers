@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-109 offers · 100 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+111 offers · 102 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -112,6 +112,10 @@
 - **Hochschule Wismar**: [KI-Chat (open source)](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
 - **Tierärztliche Hochschule Hannover**: [Chat AI](https://www.tiho-hannover.de/universitaet/verwaltung/it-service/academic-cloud) 🤖
 
+## Iran · 1 school
+
+- **Tarbiat Modares University**: [SCiNiTo](https://res.modares.ac.ir/res/managements/library) 🤖
+
 ## Ireland · 2 schools
 
 - **University College Dublin**: [Gemini, NotebookLM and Copilot Chat](https://www.ucd.ie/itservices/ourservices/communicationcollaboration/officeproductivity/aiservices/)
@@ -141,6 +145,10 @@
 ## Portugal · 1 school
 
 - **Universidade do Porto**: [Google Gemini for Education](https://www.up.pt/portal/pt/updigital/software/sistemas-inteligencia-artificial-generativa/) 🤖, [Microsoft Copilot](https://www.up.pt/portal/en/updigital/software/generative-artificial-intelligence-systems/) 🤖, [IAedu](https://www.up.pt/portal/en/updigital/software/generative-artificial-intelligence-systems/) 🤖
+
+## Spain · 1 school
+
+- **Universitat Oberta de Catalunya**: [Gemini](https://www.uoc.edu/en/studies/bachelors-degrees/bachelors-degree-software-development-testing) 🤖
 
 ## Sweden · 3 schools
 

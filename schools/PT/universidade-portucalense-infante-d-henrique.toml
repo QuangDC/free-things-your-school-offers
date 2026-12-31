@@ -1,0 +1,33 @@
+name = "Universidade Portucalense Infante D. Henrique"
+country = "PT"
+website = "https://www.upt.pt/"
+
+[[offers]]
+name = "Psychological support (Apoio Psicológico)"
+category = "health"
+summary = "Confidential weekly ~1-hour consultations with university psychologists."
+who = "UPT students"
+how = "Submit the contact form on the GAE page or email gae@upt.pt."
+source = "https://www.upt.pt/gabinete-de-apoio-ao-estudante/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Academic and career workshops (Workshops)"
+category = "learning"
+summary = "Workshops helping students handle academic and job-market transition challenges, with a certificate of participation."
+who = "All UPT students"
+how = "Check and register through the Student Support Office (GAE)."
+source = "https://www.upt.pt/gabinete-de-apoio-ao-estudante/"
+checked = 2026-12-31
+found_by = "script"
+
+[[offers]]
+name = "Employability and career support"
+category = "career"
+summary = "Career transition services for final-year students including the MasterWork job-shadowing programme."
+who = "UPT students"
+how = "Contact the Student Support Office (GAE)."
+source = "https://www.upt.pt/gabinete-de-apoio-ao-estudante/"
+checked = 2026-12-31
+found_by = "script"

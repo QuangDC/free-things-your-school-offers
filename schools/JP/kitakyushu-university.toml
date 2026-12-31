@@ -1,0 +1,14 @@
+name = "Kitakyushu University"
+country = "JP"
+website = "http://www.kitakyu-u.ac.jp/"
+
+[[offers]]
+name = "Psychiatrist consultation (学校医相談)"
+category = "health"
+summary = "Monthly consultation with an external psychiatrist for students unsure whether to seek hospital care."
+who = "Kitakyushu University students"
+how = "Book in advance through the Student Counseling Room."
+limits = "Once per month; reservation required and limited slots."
+source = "https://www.kitakyu-u.ac.jp/campus/consultation/kitagata/ask.html"
+checked = 2026-12-31
+found_by = "script"

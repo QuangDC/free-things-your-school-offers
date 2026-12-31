@@ -1,0 +1,13 @@
+name = "University of Southern Mindanao"
+country = "PH"
+website = "http://www.usm.edu.ph/"
+
+[[offers]]
+name = "Academic tutoring"
+category = "learning"
+summary = "Free group sessions on time management, study habits, and tutoring in English, Math, Chemistry, and Physics."
+who = "University of Southern Mindanao students"
+how = "Contact the Office of Student Affairs tutoring programme."
+source = "https://www.usm.edu.ph/student/office-of-student-affairs/"
+checked = 2026-12-31
+found_by = "script"

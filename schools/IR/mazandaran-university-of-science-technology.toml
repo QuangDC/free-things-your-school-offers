@@ -1,0 +1,14 @@
+name = "Mazandaran University of Science & Technology"
+country = "IR"
+website = "http://www.ustmb.ac.ir/"
+
+[[offers]]
+name = "Civilica research articles"
+category = "library"
+summary = "Download one research article per 24 hours from the Civilica database while on campus."
+who = "Mazandaran University of Science & Technology students"
+how = "Access civilica.com from inside the university network with any email address."
+limits = "On campus only; 1 article per 24 hours per email."
+source = "https://www.ustmb.ac.ir/View/EducationResearch_Library"
+checked = 2026-12-31
+found_by = "script"

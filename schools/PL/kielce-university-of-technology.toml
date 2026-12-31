@@ -1,0 +1,13 @@
+name = "Kielce University of Technology"
+country = "PL"
+website = "http://www.tu.kielce.pl/"
+
+[[offers]]
+name = "Psychological clinic (Poradnia psychologiczna)"
+category = "health"
+summary = "Free psychotherapist sessions available at the on-campus student clinic."
+who = "Technical University of Kielce students"
+how = "Visit the student clinic (Akademickie Centrum Medyczne) on campus."
+source = "https://tu.kielce.pl/studenci/przychodnia-studencka/"
+checked = 2026-12-31
+found_by = "script"
