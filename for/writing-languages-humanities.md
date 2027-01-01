@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-413 offers · 335 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+416 offers · 337 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -316,6 +316,11 @@
 
 - **Budapest University of Technology and Economics**: [Language courses (Nyelvtanulás)](https://www.bme.hu/BME-s-lettem) 🤖, [Műhely free university newspaper](https://www.bme.hu/BME-s-lettem) 🤖
 - **University of Debrecen**: [EndNote Web](https://lib.unideb.hu/en/reference-manager-softwares) 🤖
+
+## India · 2 schools
+
+- **Indian Institute of Science Education and Research, Pune**: [Edzter magazines and newspapers](https://www.iiserpune.ac.in/library/online-resources/edzter) 🤖
+- **Indian Institute of Technology, Delhi**: [Grammarly for Education](https://library.iitd.ac.in/page/allresources/) 🤖, [EndNote 21](https://library.iitd.ac.in/page/allresources/) 🤖
 
 ## Indonesia · 2 schools
 

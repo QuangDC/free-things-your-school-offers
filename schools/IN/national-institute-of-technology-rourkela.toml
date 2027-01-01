@@ -1,0 +1,15 @@
+name = "National Institute of Technology Rourkela"
+local_name = "राष्ट्रीय प्रौद्योगिकी संस्थान राउरकेला"
+country = "IN"
+website = "https://www.nitrkl.ac.in/"
+
+[[offers]]
+name = "Counselling, YourDOST and remedial classes"
+category = "health"
+summary = "Institute Counselling Services offering offline counselling, YourDOST online counselling, academic counselling, and remedial classes."
+who = "All NIT Rourkela students"
+how = "Book via ics.nitrkl.ac.in, email ics@nitrkl.ac.in, or call +91 661-246-2955."
+limits = "Remedial classes are for first-year subjects; doctors visit Thursday and Friday evenings"
+source = "https://ics.nitrkl.ac.in/"
+checked = 2027-01-01
+found_by = "script"

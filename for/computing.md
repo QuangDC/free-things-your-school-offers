@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-161 offers · 87 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+162 offers · 88 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -180,6 +180,10 @@
 ## Hungary · 1 school
 
 - **Corvinus University of Budapest**: [Microsoft Azure Dev Tools](https://www.uni-corvinus.hu/fooldal/elet-a-corvinuson/informatikai-szolgaltatasok/tovabbi-szolgaltatasok/microsoft-azure-dev-tools/) 🤖
+
+## India · 1 school
+
+- **Indian Institute of Technology, Kanpur**: [Microsoft Office 365 and Azure Dev Tools](https://iitk.ac.in/nt/Office365/Office_365_subscription_at_IITK.htm) 🤖
 
 ## Ireland · 1 school
 

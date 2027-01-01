@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-554 offers · 312 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+557 offers · 315 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -340,6 +340,12 @@
 ## Hong Kong · 1 school
 
 - **Hong Kong Baptist University**: [MATLAB](https://ito.hkbu.edu.hk/services/software-licensing/matlab.html) 🤖
+
+## India · 3 schools
+
+- **Indian Institute of Technology, Delhi**: [ChemDraw Pro](https://library.iitd.ac.in/page/allresources/) 🤖
+- **Indian Institute of Technology, Kanpur**: [MATLAB and Simulink](https://www.iitk.ac.in/cc/information/matlab-campus-wide-license-at-iit-kanpur) 🤖
+- **Indian Institute of Technology, Roorkee**: [MATLAB](https://icc.iitr.ac.in/Software.html) 🤖
 
 ## Indonesia · 1 school
 

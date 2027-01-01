@@ -1,0 +1,14 @@
+name = "Indian Institute of Science"
+local_name = "भारतीय विज्ञान संस्थान"
+country = "IN"
+website = "https://www.iisc.ac.in/"
+
+[[offers]]
+name = "Wellness Centre counselling"
+category = "health"
+summary = "On-campus face-to-face and online counselling, LGBTQIA+ affirmative support, emergency hotline, and YourDOST access."
+who = "All IISc students and community members"
+how = "Call 080 22933627 (working hours), email support.wellness@iisc.ac.in, or visit 1st Floor, Faculty Club."
+source = "https://wellness.iisc.ac.in/"
+checked = 2027-01-01
+found_by = "script"

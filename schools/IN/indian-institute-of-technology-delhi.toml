@@ -1,0 +1,44 @@
+name = "Indian Institute of Technology, Delhi"
+local_name = "भारतीय प्रौद्योगिकी संस्थान दिल्ली"
+country = "IN"
+website = "https://home.iitd.ac.in/"
+
+[[offers]]
+name = "Grammarly for Education"
+category = "ai"
+summary = "English writing assistant for spelling, grammar, tone, and plagiarism checks via Central Library."
+who = "IIT Delhi students and researchers"
+how = "Register using the Central Library Grammarly registration guide at grammarly.com/edu."
+source = "https://library.iitd.ac.in/page/allresources/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "QuillBot Premium"
+category = "ai"
+summary = "AI writing platform for paraphrasing, summarization, grammar checking, citations, and translation."
+who = "IIT Delhi students and researchers"
+how = "Access via quillbot.com following the Central Library user manual."
+source = "https://library.iitd.ac.in/page/allresources/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "ChemDraw Pro"
+category = "software"
+summary = "Chemical structure drawing software with structure cleanup and NMR/mass spectrum simulation."
+who = "IIT Delhi students and researchers"
+how = "Access via connect.revvitysignals.com/sitesubscription using the Central Library installation guide."
+source = "https://library.iitd.ac.in/page/allresources/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "EndNote 21"
+category = "software"
+summary = "Reference management software for bibliographies and citations in essays, reports, and papers."
+who = "IIT Delhi students and researchers"
+how = "Access via the Central Library All Resources portal at endnote.com."
+source = "https://library.iitd.ac.in/page/allresources/"
+checked = 2027-01-01
+found_by = "script"

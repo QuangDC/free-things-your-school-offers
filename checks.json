@@ -10023,6 +10023,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IN/indian-institute-of-science-education-and-research-pune.toml#Edzter magazines and newspapers": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"IN/indian-institute-of-science-education-and-research-pune.toml#Turnitin plagiarism check": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "IN/indian-institute-of-science-education-and-research-thiruvananthapuram.toml#High-performance computing": {
 "result": "free",
 "day": "2026-12-31"
@@ -10031,7 +10039,39 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IN/indian-institute-of-science.toml#Wellness Centre counselling": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"IN/indian-institute-of-technology-bombay.toml#24/7 online counselling (TalktoAngel)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"IN/indian-institute-of-technology-bombay.toml#In-person counselling (Student Wellness Centre)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"IN/indian-institute-of-technology-delhi.toml#ChemDraw Pro": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"IN/indian-institute-of-technology-delhi.toml#EndNote 21": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"IN/indian-institute-of-technology-delhi.toml#Grammarly for Education": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"IN/indian-institute-of-technology-delhi.toml#QuillBot Premium": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "IN/indian-institute-of-technology-gandhinagar.toml#Meals (Free Basic Messing Assistance)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"IN/indian-institute-of-technology-guwahati.toml#IITG Hospital treatment": {
 "result": "free",
 "day": "2027-01-01"
 },
@@ -10043,9 +10083,37 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"IN/indian-institute-of-technology-kanpur.toml#MATLAB and Simulink": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"IN/indian-institute-of-technology-kanpur.toml#Microsoft Office 365 and Azure Dev Tools": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "IN/indian-institute-of-technology-kanpur.toml#YourDOST online counselling": {
 "result": "free",
 "day": "2026-12-31"
+},
+"IN/indian-institute-of-technology-madras.toml#Licensed scientific software suite": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"IN/indian-institute-of-technology-roorkee.toml#Engineering and GIS software": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"IN/indian-institute-of-technology-roorkee.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"IN/indian-institute-of-technology-roorkee.toml#Microsoft 365 and Windows Education": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"IN/indian-institute-of-technology-roorkee.toml#Wellness Centre counselling": {
+"result": "free",
+"day": "2027-01-01"
 },
 "IN/institute-for-education-and-technical-science-abupur.toml#English speaking classes": {
 "result": "free",
@@ -10066,6 +10134,10 @@
 "IN/jawaharlal-nehru-architecture-and-fine-arts-university.toml#Book bank": {
 "result": "free",
 "day": "2026-12-31"
+},
+"IN/jawaharlal-nehru-university.toml#Helen Keller Unit (assistive technology)": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "IN/jawaharlal-nehru-university.toml#Inter-library loans": {
 "result": "missing",
@@ -10183,9 +10255,17 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IN/national-institute-of-technology-rourkela.toml#Counselling, YourDOST and remedial classes": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "IN/national-institute-of-technology-surathkal.toml#Campus Health Care Centre": {
 "result": "free",
 "day": "2026-12-31"
+},
+"IN/national-institute-of-technology-surathkal.toml#Knimbus mLibrary remote access": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "IN/national-law-university-delhi.toml#Counselling": {
 "result": "free",
@@ -10230,6 +10310,10 @@
 "IN/nowrosjee-wadia-college.toml#Hostel outpatient care": {
 "result": "listed",
 "day": "2026-12-31"
+},
+"IN/o-p-jindal-global-university.toml#Global Library remote access": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "IN/padmashree-college-of-hopspital-management.toml#Campus shuttle bus": {
 "result": "missing",
@@ -10366,6 +10450,10 @@
 "IN/universal-ai-university.toml#Counselling": {
 "result": "free",
 "day": "2026-12-31"
+},
+"IN/university-of-calcutta.toml#E-journals and e-books": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "IN/university-of-hyderabad.toml#Counselling": {
 "result": "free",

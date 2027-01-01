@@ -12,3 +12,14 @@ limits = "Subject to availability at partner libraries (DELNET)."
 source = "http://lib.jnu.ac.in/Interlibrary_Loans"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Helen Keller Unit (assistive technology)"
+category = "hardware"
+summary = "Assistive tech lab with 20 seats, Bookshare access, Daisy players, laptops for MPhil/PhD, and wheelchairs."
+who = "Visually and physically challenged JNU students and researchers"
+how = "Contact the Assistant Librarian in the Central Library Helen Keller Unit (011-2670-4545)."
+limits = "Laptops and extended lockers listed for M.Phil and Ph.D scholars."
+source = "https://lib.jnu.ac.in/Assistive_Technolog_%20Area"
+checked = 2027-01-01
+found_by = "script"

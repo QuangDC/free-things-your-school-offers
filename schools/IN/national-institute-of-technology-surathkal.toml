@@ -12,3 +12,13 @@ limits = "Specialist visits are held weekly."
 source = "https://www.nitk.ac.in/studentlife"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Knimbus mLibrary remote access"
+category = "library"
+summary = "Single-point search and remote access to e-journals, e-books, online databases, and eSS Consortium databases."
+who = "All NITK Surathkal students and researchers"
+how = "Access via the Remote Access Facility link on library.nitk.ac.in."
+source = "https://library.nitk.ac.in/"
+checked = 2027-01-01
+found_by = "script"

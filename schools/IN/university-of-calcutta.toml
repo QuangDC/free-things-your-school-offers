@@ -1,0 +1,14 @@
+name = "University of Calcutta"
+local_name = "কলকাতা বিশ্ববিদ্যালয়"
+country = "IN"
+website = "http://www.caluniv.ac.in/"
+
+[[offers]]
+name = "E-journals and e-books"
+category = "library"
+summary = "Access to over 7,000 electronic journals and 50,000 downloadable e-books across all university campuses."
+who = "All University of Calcutta library users across campuses"
+how = "Access through the Calcutta University Library portal at culibrary.ac.in."
+source = "https://www.culibrary.ac.in/"
+checked = 2027-01-01
+found_by = "script"

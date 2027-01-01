@@ -1,0 +1,14 @@
+name = "O.P. Jindal Global University"
+local_name = "ओ.पी. जिंदल ग्लोबल यूनिवर्सिटी"
+country = "IN"
+website = "https://www.jgu.edu.in"
+
+[[offers]]
+name = "Global Library remote access"
+category = "library"
+summary = "On-campus and off-campus access to the Global Library's subscribed online databases, e-books, and journals."
+who = "All JGU students and community members"
+how = "Visit the library A-to-Z database list via library.jgu.edu.in/remote-access/."
+source = "https://library.jgu.edu.in/remote-access/"
+checked = 2027-01-01
+found_by = "script"

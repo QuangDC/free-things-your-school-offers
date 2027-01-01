@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # India
 
-**133 offers · 106 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**155 offers · 116 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -36,16 +36,23 @@ Press a school to see what it offers, sorted by field of study.
 - **[Government Post-graduate College for Girls, Chandigarh](IN/government-post-graduate-college-for-girls-chandigarh.md)** · 1 offer
 - **[Hislop College](IN/hislop-college.md)** · 1 offer
 - **[Indian Institute of Management Ahmedabad](IN/indian-institute-of-management-ahmedabad.md)** · 1 offer
+- **[Indian Institute of Science](IN/indian-institute-of-science.md)** (भारतीय विज्ञान संस्थान) · 1 offer
 - **[Indian Institute of Science Education and Research, Mohali](IN/indian-institute-of-science-education-and-research-mohali.md)** · 1 offer
+- **[Indian Institute of Science Education and Research, Pune](IN/indian-institute-of-science-education-and-research-pune.md)** (भारतीय विज्ञान शिक्षण आणि संशोधन संस्था, पुणे) · 2 offers, 2 software and subscriptions
 - **[Indian Institute of Science Education and Research, Thiruvananthapuram](IN/indian-institute-of-science-education-and-research-thiruvananthapuram.md)** · 2 offers, 1 software and subscriptions
 - **[Indian Institute of Technology Gandhinagar](IN/indian-institute-of-technology-gandhinagar.md)** · 1 offer
+- **[Indian Institute of Technology, Bombay](IN/indian-institute-of-technology-bombay.md)** (भारतीय प्रौद्योगिकी संस्थान मुंबई) · 2 offers
+- **[Indian Institute of Technology, Delhi](IN/indian-institute-of-technology-delhi.md)** (भारतीय प्रौद्योगिकी संस्थान दिल्ली) · 4 offers, 4 software and subscriptions
+- **[Indian Institute of Technology, Guwahati](IN/indian-institute-of-technology-guwahati.md)** (भारतीय प्रौद्योगिकी संस्थान गुवाहाटी) · 1 offer
 - **[Indian Institute of Technology, Jodhpur](IN/indian-institute-of-technology-jodhpur.md)** · 1 offer
-- **[Indian Institute of Technology, Kanpur](IN/indian-institute-of-technology-kanpur.md)** · 2 offers
+- **[Indian Institute of Technology, Kanpur](IN/indian-institute-of-technology-kanpur.md)** · 4 offers, 2 software and subscriptions
+- **[Indian Institute of Technology, Madras](IN/indian-institute-of-technology-madras.md)** (भारतीय प्रौद्योगिकी संस्थान मद्रास) · 1 offer, 1 software and subscriptions
+- **[Indian Institute of Technology, Roorkee](IN/indian-institute-of-technology-roorkee.md)** (भारतीय प्रौद्योगिकी संस्थान रुड़की) · 4 offers, 3 software and subscriptions
 - **[Institute For Education and Technical Science, Abupur](IN/institute-for-education-and-technical-science-abupur.md)** · 2 offers
 - **[International Centre for Theoretical Sciences](IN/international-centre-for-theoretical-sciences.md)** · 1 offer
 - **[International Institute For Special Education, Lucknow](IN/international-institute-for-special-education-lucknow.md)** · 1 offer
 - **[Jawaharlal Nehru Architecture and Fine Arts University](IN/jawaharlal-nehru-architecture-and-fine-arts-university.md)** · 1 offer
-- **[Jawaharlal Nehru University](IN/jawaharlal-nehru-university.md)** · 1 offer
+- **[Jawaharlal Nehru University](IN/jawaharlal-nehru-university.md)** · 2 offers
 - **[Jaypee University of Information Technology](IN/jaypee-university-of-information-technology.md)** · 1 offer
 - **[JSS Academy of Higher Education & Research](IN/jss-academy-of-higher-education-research.md)** · 1 offer
 - **[Kalinga Institute of Social Sciences](IN/kalinga-institute-of-social-sciences.md)** · 3 offers
@@ -69,7 +76,8 @@ Press a school to see what it offers, sorted by field of study.
 - **[Mount Carmel University](IN/mount-carmel-university.md)** · 1 offer
 - **[Nalsar University of Law](IN/nalsar-university-of-law.md)** · 1 offer
 - **[National Institute of Fashion Technology](IN/national-institute-of-fashion-technology.md)** · 1 offer
-- **[National Institute of Technology Surathkal](IN/national-institute-of-technology-surathkal.md)** · 1 offer
+- **[National Institute of Technology Rourkela](IN/national-institute-of-technology-rourkela.md)** (राष्ट्रीय प्रौद्योगिकी संस्थान राउरकेला) · 1 offer
+- **[National Institute of Technology Surathkal](IN/national-institute-of-technology-surathkal.md)** · 2 offers
 - **[National Law University Tripura](IN/national-law-university-tripura.md)** · 1 offer, 1 software and subscriptions
 - **[National Law University, Delhi](IN/national-law-university-delhi.md)** · 1 offer
 - **[National P. G. College, Barhalganj](IN/national-p-g-college-barhalganj.md)** · 1 offer
@@ -77,6 +85,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Nitte University](IN/nitte-university.md)** · 4 offers
 - **[North Bengal St. Xavier’s College](IN/north-bengal-st-xaviers-college.md)** · 1 offer
 - **[Nowrosjee Wadia College](IN/nowrosjee-wadia-college.md)** · 2 offers
+- **[O.P. Jindal Global University](IN/o-p-jindal-global-university.md)** (ओ.पी. जिंदल ग्लोबल यूनिवर्सिटी) · 1 offer
 - **[Padmashree College of Hospital Management](IN/padmashree-college-of-hopspital-management.md)** · 1 offer
 - **[Parul University](IN/parul-university.md)** · 3 offers
 - **[Punjab Engineering College](IN/punjab-engineering-college.md)** · 1 offer
@@ -106,6 +115,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Tata Institute of Social Sciences](IN/tata-institute-of-social-sciences.md)** · 1 offer
 - **[TIFR Centre for Applicable Mathematics](IN/tifr-centre-for-applicable-mathematics.md)** · 2 offers
 - **[Universal AI University](IN/universal-ai-university.md)** · 1 offer
+- **[University of Calcutta](IN/university-of-calcutta.md)** (কলকাতা বিশ্ববিদ্যালয়) · 1 offer
 - **[University of Hyderabad](IN/university-of-hyderabad.md)** · 1 offer
 - **[Uttar Pradesh Pandit Deen Dayal Upadhyaya Pashu Chikitsa Vigyan Vishwavidyalaya Evam Go-Anusandhan Sansthan, Mathura](IN/uttar-pradesh-pandit-deen-dayal-upadhyaya-pashu-chikitsa-vigyan-vishwa.md)** · 1 offer
 - **[Williams International College](IN/williams-international-college.md)** · 1 offer

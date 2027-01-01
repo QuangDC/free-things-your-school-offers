@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-692 offers · 572 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+693 offers · 573 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 454 schools
 
@@ -577,6 +577,10 @@
 ## Hungary · 1 school
 
 - **Corvinus University of Budapest**: [Student computer labs (free use)](https://www.uni-corvinus.hu/main-page/life-at-corvinus/it-services/student-services/?lang=en) 🤖
+
+## India · 1 school
+
+- **Jawaharlal Nehru University**: [Helen Keller Unit (assistive technology)](https://lib.jnu.ac.in/Assistive_Technolog_%20Area) 🤖
 
 ## Iran · 1 school
 

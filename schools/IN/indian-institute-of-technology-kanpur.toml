@@ -22,3 +22,24 @@ limits = "Single Session Therapy can be re-booked after two weeks; not recommend
 source = "https://iitk.ac.in/cmhw/pages/individual-therapy"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "Unlimited campus and personal computer access to MATLAB, Simulink, and MATLAB Online."
+who = "IIT Kanpur students, researchers, faculty, and staff"
+how = "Associate with IIT Kanpur's TAH license on the MathWorks portal using institute credentials."
+source = "https://www.iitk.ac.in/cc/information/matlab-campus-wide-license-at-iit-kanpur"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Office 365 and Azure Dev Tools"
+category = "cloud"
+summary = "Office 365 Education, Pro Plus (5 devices), OneDrive, Teams, 50GB Exchange, and Azure Dev Tools for Teaching."
+who = "IIT Kanpur students, faculty, and staff"
+how = "Fill out the registration form via IITK intranet or SSL VPN."
+limits = "Up to 5 installations per person"
+source = "https://iitk.ac.in/nt/Office365/Office_365_subscription_at_IITK.htm"
+checked = 2027-01-01
+found_by = "script"

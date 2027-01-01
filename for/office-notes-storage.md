@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1561 offers · 1318 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1563 offers · 1320 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1168,6 +1168,11 @@
 ## Iceland · 1 school
 
 - **Iceland Academy of the Arts**: [Microsoft 365](https://www.lhi.is/en/about-iua/it-and-web-services/) 🤖, [OneDrive](https://www.lhi.is/en/about-iua/it-and-web-services/) 🤖
+
+## India · 2 schools
+
+- **Indian Institute of Technology, Kanpur**: [Microsoft Office 365 and Azure Dev Tools](https://iitk.ac.in/nt/Office365/Office_365_subscription_at_IITK.htm) 🤖
+- **Indian Institute of Technology, Roorkee**: [Microsoft 365 and Windows Education](https://icc.iitr.ac.in/Software.html) 🤖
 
 ## Indonesia · 12 schools
 

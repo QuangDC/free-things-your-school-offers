@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-303 offers · 216 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+306 offers · 218 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -239,6 +239,11 @@
 ## Hong Kong · 1 school
 
 - **Hong Kong Baptist University**: [MATLAB](https://ito.hkbu.edu.hk/services/software-licensing/matlab.html) 🤖
+
+## India · 2 schools
+
+- **Indian Institute of Technology, Kanpur**: [MATLAB and Simulink](https://www.iitk.ac.in/cc/information/matlab-campus-wide-license-at-iit-kanpur) 🤖
+- **Indian Institute of Technology, Roorkee**: [MATLAB](https://icc.iitr.ac.in/Software.html) 🤖, [Engineering and GIS software](https://icc.iitr.ac.in/Software.html) 🤖
 
 ## Indonesia · 1 school
 

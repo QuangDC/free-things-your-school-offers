@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-658 offers · 496 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+660 offers · 498 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -453,12 +453,14 @@
 
 - **University of Debrecen**: [RefWorks](https://lib.unideb.hu/en/reference-manager-softwares) 🤖
 
-## India · 10 schools
+## India · 12 schools
 
 - **Ahmedabad Institute of Medical Sciences**: [Uniforms and aprons (Uniform)](https://aimsahmedabad.org/students-welfare-scheme/) 🤖
 - **CT University**: [Campus sports facilities](https://www.ctuniversity.in/campus-life) 🤖
 - **Government Post-graduate College for Girls, Chandigarh**: [Braille sheets](https://gcg11.ac.in/library/) 🤖
+- **Indian Institute of Science Education and Research, Pune**: [Turnitin plagiarism check](https://www.iiserpune.ac.in/library/research-support-services/plagiarism-checking-service) 🤖
 - **Indian Institute of Science Education and Research, Thiruvananthapuram**: [High-performance computing](https://hpc.iisertvm.ac.in) 🤖
+- **Indian Institute of Technology, Madras**: [Licensed scientific software suite](https://cc.iitm.ac.in/hpce/licensedsoftware.html) 🤖
 - **Kalinga Institute of Social Sciences**: [Hostel accommodation](https://university.kiss.ac.in/campus-life/) 🤖
 - **MATS University**: [Group study rooms](https://matsuniversity.ac.in/library) 🤖
 - **National Law University Tripura**: [DrillBit](https://nlutripura.ac.in/library/) 🤖

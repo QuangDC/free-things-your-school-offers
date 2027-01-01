@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-2600 offers · 1977 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+2606 offers · 1982 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1627,7 +1627,7 @@
 - **Reykjavík University**: [Counselling](https://www.ru.is/en/namid/nemandinn/student-counselling-centre) 🤖
 - **University of Akureyri**: [Study and career counselling](https://www.unak.is/english/student/services-support/student-counselling-services) 🤖, [Psychological services](https://www.unak.is/english/student/services-support/student-counselling-services) 🤖
 
-## India · 57 schools
+## India · 62 schools
 
 - **Ahmedabad Institute of Medical Sciences**: [Accident insurance (Student Accident Policy)](https://aimsahmedabad.org/students-welfare-scheme/) 🤖
 - **AISSMS College of Pharmacy**: [Counselling and mentoring](https://aissmscop.com/for-student/counselling-mentoring/) 🤖
@@ -1642,10 +1642,14 @@
 - **GITAM**: [Complimentary evening doctor consultations](https://www.gitam.edu/hyderabad/campus-life/residential-life) 🤖
 - **Hislop College**: [Counselling](https://hislopcollege.ac.in/counseling-cell/) 🤖
 - **Indian Institute of Management Ahmedabad**: [Counselling](https://www.iima.ac.in/student-life/life-at-iima/Counselling-Page) 🤖
+- **Indian Institute of Science**: [Wellness Centre counselling](https://wellness.iisc.ac.in/) 🤖
 - **Indian Institute of Science Education and Research, Mohali**: [Counselling](https://www.iisermohali.ac.in/counselling-service) 🤖
 - **Indian Institute of Science Education and Research, Thiruvananthapuram**: [YourDOST](https://www.iisertvm.ac.in/pages/counselling-center-iiser-thiruvananthapuram) 🤖
+- **Indian Institute of Technology, Bombay**: [24/7 online counselling (TalktoAngel)](https://swc.iitb.ac.in/online) 🤖, [In-person counselling (Student Wellness Centre)](https://swc.iitb.ac.in/in-person) 🤖
+- **Indian Institute of Technology, Guwahati**: [IITG Hospital treatment](https://www.iitg.ac.in/medical/) 🤖
 - **Indian Institute of Technology, Jodhpur**: [Psychiatrist consultation at campus health centre](https://www.iitj.ac.in/bachelor-of-technology/en/hostels-facilities) 🤖
 - **Indian Institute of Technology, Kanpur**: [YourDOST online counselling](https://iitk.ac.in/cmhw/pages/external-counselling) 🤖, [Counselling](https://iitk.ac.in/cmhw/pages/individual-therapy) 🤖
+- **Indian Institute of Technology, Roorkee**: [Wellness Centre counselling](https://wellness.iitr.ac.in/) 🤖
 - **International Centre for Theoretical Sciences**: [Counselling](https://www.icts.res.in/counselling-services) 🤖
 - **Jaypee University of Information Technology**: [Counselling](https://www.juit.ac.in/student-counsellor) 🤖
 - **JSS Academy of Higher Education & Research**: [Counselling](https://jssuni.edu.in/jssaher/jssaher-academics/student-support-center.html) 🤖
@@ -1663,6 +1667,7 @@
 - **Mount Carmel University**: [Counselling](https://mountcarmeluniversity.edu.in/students/counselling/) 🤖
 - **Nalsar University of Law**: [Counselling](https://nalsar.ac.in/campus/student-wellbeing-and-equity/mental-health/) 🤖
 - **National Institute of Fashion Technology**: [Counselling](https://nift.ac.in/student-support) 🤖
+- **National Institute of Technology Rourkela**: [Counselling, YourDOST and remedial classes](https://ics.nitrkl.ac.in/) 🤖
 - **National Institute of Technology Surathkal**: [Campus Health Care Centre](https://www.nitk.ac.in/studentlife) 🤖
 - **National Law University, Delhi**: [Counselling](https://nludelhi.ac.in/mental-health-and-wellbeing/) 🤖
 - **Nirmala Institute of Education, Altinho**: [Counselling](http://www.nirmalainstitute.org/Facilities/counselling-cell) 🤖

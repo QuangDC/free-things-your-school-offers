@@ -1,0 +1,25 @@
+name = "Indian Institute of Technology, Bombay"
+local_name = "भारतीय प्रौद्योगिकी संस्थान मुंबई"
+country = "IN"
+website = "http://www.iitb.ac.in/"
+
+[[offers]]
+name = "24/7 online counselling (TalktoAngel)"
+category = "health"
+summary = "Confidential online counselling by audio or video, day and night, in several Indian languages."
+who = "All IIT Bombay students"
+how = "Sign up with registered IITB email ID and verify via OTP to whitelist account for free services."
+limits = "45-minute sessions"
+source = "https://swc.iitb.ac.in/online"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "In-person counselling (Student Wellness Centre)"
+category = "health"
+summary = "Confidential one-on-one sessions with trained Student Wellness Centre mental health professionals."
+who = "All IIT Bombay registered students"
+how = "Book an appointment via the SWC portal on the IITB network or email wellness@iitb.ac.in with roll number."
+source = "https://swc.iitb.ac.in/in-person"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,46 @@
+name = "Indian Institute of Technology, Roorkee"
+local_name = "भारतीय प्रौद्योगिकी संस्थान रुड़की"
+country = "IN"
+website = "https://www.iitr.ac.in/"
+
+[[offers]]
+name = "Wellness Centre counselling"
+category = "health"
+summary = "Free and confidential counselling in person, by phone, by video or in your bhawan."
+who = "Every IIT Roorkee student"
+how = "Book via wellnessappointment@iitr.ac.in, phone 01332-284028, or walk in Monday to Saturday 10 am to 7 pm."
+limits = "45–60 minute sessions"
+source = "https://wellness.iitr.ac.in/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Full MATLAB for Windows, Linux and Mac under the campus licence."
+who = "IIT Roorkee students and researchers"
+how = "Access through the Institute Computer Centre Software Requisition Portal (srp.iitr.ac.in)."
+source = "https://icc.iitr.ac.in/Software.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365 and Windows Education"
+category = "cloud"
+summary = "M365 Apps, Microsoft Teams, Office LTSC 2024, Project, Visio, Visual Studio Pro 2022, and Windows 10/11 Education."
+who = "IIT Roorkee students and academic departments"
+how = "Follow M365 Apps access instructions on the Institute Computer Centre software page."
+source = "https://icc.iitr.ac.in/Software.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Engineering and GIS software"
+category = "software"
+summary = "Campus LAN licenses for ANSYS 2026R1, Abaqus 2026, COMSOL 6.4, AutoCAD, SolidWorks, ArcGIS Pro 3.7, and SPSS."
+who = "IIT Roorkee students and researchers"
+how = "Available over campus LAN via ICC software licensing and srp.iitr.ac.in."
+limits = "On the campus network, for teaching and research"
+source = "https://icc.iitr.ac.in/Software.html"
+checked = 2027-01-01
+found_by = "script"

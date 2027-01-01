@@ -52015,6 +52015,50 @@
   ]
  },
  {
+  "file": "schools/IN/indian-institute-of-science-education-and-research-pune.toml",
+  "name": "Indian Institute of Science Education and Research, Pune",
+  "local_name": "भारतीय विज्ञान शिक्षण आणि संशोधन संस्था, पुणे",
+  "country": "IN",
+  "website": "http://www.iiserpune.ac.in",
+  "offers": [
+   {
+    "name": "Turnitin plagiarism check",
+    "category": "software",
+    "summary": "Library-run Turnitin originality checking and similarity reports for students, faculty, and staff.",
+    "who": "Bona fide IISER Pune students, faculty, and staff",
+    "how": "Email the document to libraryservices@iiserpune.ac.in to request a similarity report.",
+    "limits": "The library runs the check; students have no login of their own",
+    "source": "https://www.iiserpune.ac.in/library/research-support-services/plagiarism-checking-service",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Edzter magazines and newspapers",
+    "category": "news",
+    "summary": "Online database of 9,000+ magazines and newspapers worldwide, including English, Hindi, and regional Indian titles.",
+    "who": "IISER Pune students and library users",
+    "how": "Connect to institute network, open edzter.com or the mobile app, and sign in with institute email.",
+    "source": "https://www.iiserpune.ac.in/library/online-resources/edzter",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IN/indian-institute-of-science-education-and-research-thiruvananthapuram.toml",
   "name": "Indian Institute of Science Education and Research, Thiruvananthapuram",
   "country": "IN",
@@ -52057,6 +52101,154 @@
   ]
  },
  {
+  "file": "schools/IN/indian-institute-of-science.toml",
+  "name": "Indian Institute of Science",
+  "local_name": "भारतीय विज्ञान संस्थान",
+  "country": "IN",
+  "website": "https://www.iisc.ac.in/",
+  "offers": [
+   {
+    "name": "Wellness Centre counselling",
+    "category": "health",
+    "summary": "On-campus face-to-face and online counselling, LGBTQIA+ affirmative support, emergency hotline, and YourDOST access.",
+    "who": "All IISc students and community members",
+    "how": "Call 080 22933627 (working hours), email support.wellness@iisc.ac.in, or visit 1st Floor, Faculty Club.",
+    "source": "https://wellness.iisc.ac.in/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/indian-institute-of-technology-bombay.toml",
+  "name": "Indian Institute of Technology, Bombay",
+  "local_name": "भारतीय प्रौद्योगिकी संस्थान मुंबई",
+  "country": "IN",
+  "website": "http://www.iitb.ac.in/",
+  "offers": [
+   {
+    "name": "24/7 online counselling (TalktoAngel)",
+    "category": "health",
+    "summary": "Confidential online counselling by audio or video, day and night, in several Indian languages.",
+    "who": "All IIT Bombay students",
+    "how": "Sign up with registered IITB email ID and verify via OTP to whitelist account for free services.",
+    "limits": "45-minute sessions",
+    "source": "https://swc.iitb.ac.in/online",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "In-person counselling (Student Wellness Centre)",
+    "category": "health",
+    "summary": "Confidential one-on-one sessions with trained Student Wellness Centre mental health professionals.",
+    "who": "All IIT Bombay registered students",
+    "how": "Book an appointment via the SWC portal on the IITB network or email wellness@iitb.ac.in with roll number.",
+    "source": "https://swc.iitb.ac.in/in-person",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/indian-institute-of-technology-delhi.toml",
+  "name": "Indian Institute of Technology, Delhi",
+  "local_name": "भारतीय प्रौद्योगिकी संस्थान दिल्ली",
+  "country": "IN",
+  "website": "https://home.iitd.ac.in/",
+  "offers": [
+   {
+    "name": "Grammarly for Education",
+    "category": "ai",
+    "summary": "English writing assistant for spelling, grammar, tone, and plagiarism checks via Central Library.",
+    "who": "IIT Delhi students and researchers",
+    "how": "Register using the Central Library Grammarly registration guide at grammarly.com/edu.",
+    "source": "https://library.iitd.ac.in/page/allresources/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "QuillBot Premium",
+    "category": "ai",
+    "summary": "AI writing platform for paraphrasing, summarization, grammar checking, citations, and translation.",
+    "who": "IIT Delhi students and researchers",
+    "how": "Access via quillbot.com following the Central Library user manual.",
+    "source": "https://library.iitd.ac.in/page/allresources/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "ChemDraw Pro",
+    "category": "software",
+    "summary": "Chemical structure drawing software with structure cleanup and NMR/mass spectrum simulation.",
+    "who": "IIT Delhi students and researchers",
+    "how": "Access via connect.revvitysignals.com/sitesubscription using the Central Library installation guide.",
+    "source": "https://library.iitd.ac.in/page/allresources/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "EndNote 21",
+    "category": "software",
+    "summary": "Reference management software for bibliographies and citations in essays, reports, and papers.",
+    "who": "IIT Delhi students and researchers",
+    "how": "Access via the Central Library All Resources portal at endnote.com.",
+    "source": "https://library.iitd.ac.in/page/allresources/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IN/indian-institute-of-technology-gandhinagar.toml",
   "name": "Indian Institute of Technology Gandhinagar",
   "country": "IN",
@@ -52077,6 +52269,33 @@
     },
     "groups": [
      "food"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/indian-institute-of-technology-guwahati.toml",
+  "name": "Indian Institute of Technology, Guwahati",
+  "local_name": "भारतीय प्रौद्योगिकी संस्थान गुवाहाटी",
+  "country": "IN",
+  "website": "https://www.iitg.ac.in/",
+  "offers": [
+   {
+    "name": "IITG Hospital treatment",
+    "category": "health",
+    "summary": "Free treatment at the campus hospital for full-time students, with a telemedicine portal.",
+    "who": "Full-time bona fide IIT Guwahati students",
+    "how": "Bring your Medical Health Book when visiting IITG Hospital.",
+    "limits": "As far as the hospital offers the treatment; a lost record book costs Rs 500",
+    "source": "https://www.iitg.ac.in/medical/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -52145,6 +52364,150 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "MATLAB and Simulink",
+    "category": "software",
+    "summary": "Unlimited campus and personal computer access to MATLAB, Simulink, and MATLAB Online.",
+    "who": "IIT Kanpur students, researchers, faculty, and staff",
+    "how": "Associate with IIT Kanpur's TAH license on the MathWorks portal using institute credentials.",
+    "source": "https://www.iitk.ac.in/cc/information/matlab-campus-wide-license-at-iit-kanpur",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft Office 365 and Azure Dev Tools",
+    "category": "cloud",
+    "summary": "Office 365 Education, Pro Plus (5 devices), OneDrive, Teams, 50GB Exchange, and Azure Dev Tools for Teaching.",
+    "who": "IIT Kanpur students, faculty, and staff",
+    "how": "Fill out the registration form via IITK intranet or SSL VPN.",
+    "limits": "Up to 5 installations per person",
+    "source": "https://iitk.ac.in/nt/Office365/Office_365_subscription_at_IITK.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "computing",
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/indian-institute-of-technology-madras.toml",
+  "name": "Indian Institute of Technology, Madras",
+  "local_name": "भारतीय प्रौद्योगिकी संस्थान मद्रास",
+  "country": "IN",
+  "website": "http://www.iitm.ac.in/",
+  "offers": [
+   {
+    "name": "Licensed scientific software suite",
+    "category": "software",
+    "summary": "Access to MATLAB, ANSYS/FLUENT, ABAQUS, COMSOL, Mathematica, LabVIEW, and SolidWorks.",
+    "who": "IIT Madras students and researchers",
+    "how": "Submit the license request form on web.iitm.ac.in/licenserequest/ and download via IITM intranet or VPN.",
+    "limits": "Study and non-commercial research only; students must name a faculty guide; IITM network or VPN needed",
+    "source": "https://cc.iitm.ac.in/hpce/licensedsoftware.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/indian-institute-of-technology-roorkee.toml",
+  "name": "Indian Institute of Technology, Roorkee",
+  "local_name": "भारतीय प्रौद्योगिकी संस्थान रुड़की",
+  "country": "IN",
+  "website": "https://www.iitr.ac.in/",
+  "offers": [
+   {
+    "name": "Wellness Centre counselling",
+    "category": "health",
+    "summary": "Free and confidential counselling in person, by phone, by video or in your bhawan.",
+    "who": "Every IIT Roorkee student",
+    "how": "Book via wellnessappointment@iitr.ac.in, phone 01332-284028, or walk in Monday to Saturday 10 am to 7 pm.",
+    "limits": "45–60 minute sessions",
+    "source": "https://wellness.iitr.ac.in/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Full MATLAB for Windows, Linux and Mac under the campus licence.",
+    "who": "IIT Roorkee students and researchers",
+    "how": "Access through the Institute Computer Centre Software Requisition Portal (srp.iitr.ac.in).",
+    "source": "https://icc.iitr.ac.in/Software.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft 365 and Windows Education",
+    "category": "cloud",
+    "summary": "M365 Apps, Microsoft Teams, Office LTSC 2024, Project, Visio, Visual Studio Pro 2022, and Windows 10/11 Education.",
+    "who": "IIT Roorkee students and academic departments",
+    "how": "Follow M365 Apps access instructions on the Institute Computer Centre software page.",
+    "source": "https://icc.iitr.ac.in/Software.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Engineering and GIS software",
+    "category": "software",
+    "summary": "Campus LAN licenses for ANSYS 2026R1, Abaqus 2026, COMSOL 6.4, AutoCAD, SolidWorks, ArcGIS Pro 3.7, and SPSS.",
+    "who": "IIT Roorkee students and researchers",
+    "how": "Available over campus LAN via ICC software licensing and srp.iitr.ac.in.",
+    "limits": "On the campus network, for teaching and research",
+    "source": "https://icc.iitr.ac.in/Software.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "engineering-architecture"
     ]
    }
   ]
@@ -52289,6 +52652,24 @@
     },
     "groups": [
      "books-library"
+    ]
+   },
+   {
+    "name": "Helen Keller Unit (assistive technology)",
+    "category": "hardware",
+    "summary": "Assistive tech lab with 20 seats, Bookshare access, Daisy players, laptops for MPhil/PhD, and wheelchairs.",
+    "who": "Visually and physically challenged JNU students and researchers",
+    "how": "Contact the Assistant Librarian in the Central Library Helen Keller Unit (011-2670-4545).",
+    "limits": "Laptops and extended lockers listed for M.Phil and Ph.D scholars.",
+    "source": "https://lib.jnu.ac.in/Assistive_Technolog_%20Area",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "laptops-equipment"
     ]
    }
   ]
@@ -52955,6 +53336,33 @@
   ]
  },
  {
+  "file": "schools/IN/national-institute-of-technology-rourkela.toml",
+  "name": "National Institute of Technology Rourkela",
+  "local_name": "राष्ट्रीय प्रौद्योगिकी संस्थान राउरकेला",
+  "country": "IN",
+  "website": "https://www.nitrkl.ac.in/",
+  "offers": [
+   {
+    "name": "Counselling, YourDOST and remedial classes",
+    "category": "health",
+    "summary": "Institute Counselling Services offering offline counselling, YourDOST online counselling, academic counselling, and remedial classes.",
+    "who": "All NIT Rourkela students",
+    "how": "Book via ics.nitrkl.ac.in, email ics@nitrkl.ac.in, or call +91 661-246-2955.",
+    "limits": "Remedial classes are for first-year subjects; doctors visit Thursday and Friday evenings",
+    "source": "https://ics.nitrkl.ac.in/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IN/national-institute-of-technology-surathkal.toml",
   "name": "National Institute of Technology Surathkal",
   "country": "IN",
@@ -52976,6 +53384,23 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Knimbus mLibrary remote access",
+    "category": "library",
+    "summary": "Single-point search and remote access to e-journals, e-books, online databases, and eSS Consortium databases.",
+    "who": "All NITK Surathkal students and researchers",
+    "how": "Access via the Remote Access Facility link on library.nitk.ac.in.",
+    "source": "https://library.nitk.ac.in/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -53219,6 +53644,32 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/o-p-jindal-global-university.toml",
+  "name": "O.P. Jindal Global University",
+  "local_name": "ओ.पी. जिंदल ग्लोबल यूनिवर्सिटी",
+  "country": "IN",
+  "website": "https://www.jgu.edu.in",
+  "offers": [
+   {
+    "name": "Global Library remote access",
+    "category": "library",
+    "summary": "On-campus and off-campus access to the Global Library's subscribed online databases, e-books, and journals.",
+    "who": "All JGU students and community members",
+    "how": "Visit the library A-to-Z database list via library.jgu.edu.in/remote-access/.",
+    "source": "https://library.jgu.edu.in/remote-access/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -54032,6 +54483,32 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IN/university-of-calcutta.toml",
+  "name": "University of Calcutta",
+  "local_name": "কলকাতা বিশ্ববিদ্যালয়",
+  "country": "IN",
+  "website": "http://www.caluniv.ac.in/",
+  "offers": [
+   {
+    "name": "E-journals and e-books",
+    "category": "library",
+    "summary": "Access to over 7,000 electronic journals and 50,000 downloadable e-books across all university campuses.",
+    "who": "All University of Calcutta library users across campuses",
+    "how": "Access through the Calcutta University Library portal at culibrary.ac.in.",
+    "source": "https://www.culibrary.ac.in/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]

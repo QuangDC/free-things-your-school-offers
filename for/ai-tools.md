@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-141 offers · 127 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+143 offers · 128 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -137,6 +137,10 @@
 ## Hong Kong · 1 school
 
 - **Hong Kong Shue Yan University**: [Microsoft Copilot Chat](https://csc.hksyu.edu/general-it-services/copilot-chat/) 🤖
+
+## India · 1 school
+
+- **Indian Institute of Technology, Delhi**: [Grammarly for Education](https://library.iitd.ac.in/page/allresources/) 🤖, [QuillBot Premium](https://library.iitd.ac.in/page/allresources/) 🤖
 
 ## Indonesia · 3 schools
 

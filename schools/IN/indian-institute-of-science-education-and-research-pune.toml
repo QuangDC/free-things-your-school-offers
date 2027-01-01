@@ -1,0 +1,25 @@
+name = "Indian Institute of Science Education and Research, Pune"
+local_name = "भारतीय विज्ञान शिक्षण आणि संशोधन संस्था, पुणे"
+country = "IN"
+website = "http://www.iiserpune.ac.in"
+
+[[offers]]
+name = "Turnitin plagiarism check"
+category = "software"
+summary = "Library-run Turnitin originality checking and similarity reports for students, faculty, and staff."
+who = "Bona fide IISER Pune students, faculty, and staff"
+how = "Email the document to libraryservices@iiserpune.ac.in to request a similarity report."
+limits = "The library runs the check; students have no login of their own"
+source = "https://www.iiserpune.ac.in/library/research-support-services/plagiarism-checking-service"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Edzter magazines and newspapers"
+category = "news"
+summary = "Online database of 9,000+ magazines and newspapers worldwide, including English, Hindi, and regional Indian titles."
+who = "IISER Pune students and library users"
+how = "Connect to institute network, open edzter.com or the mobile app, and sign in with institute email."
+source = "https://www.iiserpune.ac.in/library/online-resources/edzter"
+checked = 2027-01-01
+found_by = "script"
