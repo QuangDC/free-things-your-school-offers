@@ -2,6 +2,10 @@
 
 Your school probably pays for things you never heard about: software, news subscriptions, museum entry, laptops to borrow, bus rides. This is an open list of them, **school by school**, each with a link to the official page.
 
+## [Find your school on the website](https://quangdc.github.io/free-things-your-school-offers/)
+
+Type your school, pick what you study, and see what is free for you. It works on a phone. The full list is also below.
+
 **Your school is missing? [Add it](CONTRIBUTING.md).** It takes about five minutes in the browser, and you do not need to know how to code.
 
 {{LIST}}
