@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1557 offers · 1314 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1561 offers · 1318 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1509,19 +1509,23 @@
 
 - **Samarkand State Architecture and Construction University**: [Microsoft 365](https://sdtu.uz/en/university-software) 🤖
 
-## Vietnam · 14 schools
+## Vietnam · 18 schools
 
 - **Can Tho University**: [Microsoft 365 online account](https://tansinhvien.ctu.edu.vn/noi-q/su-dung-dich-vu-ung-dung-tren-mang-truong), [Student mailbox with 30 GB](https://tansinhvien.ctu.edu.vn/noi-q/su-dung-dich-vu-ung-dung-tren-mang-truong)
 - **Foreign Trade University**: [Microsoft Office 365 Account](https://hcmc.ftu.edu.vn/nguoi-hoc/thong-bao-nguoi-hoc/huong-dan-cho-tan-sinh-vien-ve-email-va-tai-khoan-ms365/) 🤖
 - **Hanoi University of Industry**: [Microsoft Office 365](https://itc.haui.edu.vn/vn/ung-dung/huong-dan-kich-hoat-tai-khoan-email-dai-hoc-cong-nghiep-ha-noi-va-microsoft-office-365-danh-cho-sinh-vien/63723) 🤖
+- **Hanoi University of Mining and Geology**: [Microsoft 365 A3](https://lic.humg.edu.vn/ContentBrowser.aspx?catid=4000&contentid=165) 🤖
 - **Hanoi University of Science and Technology**: [Microsoft Office 365](https://ctsv.hust.edu.vn/nhap-hoc/thong-tin/59/huong-dan-su-dung-phan-mem-office-365-va-hoc-truc-tuyen) 🤖
 - **Industrial University of Ho Chi Minh City**: [Microsoft online tools](https://csm.iuh.edu.vn/upload/files/huongdan/huongdansudungemail20122024.pdf) 🤖
 - **National Economics University**: [Microsoft 365 desktop apps](https://fit.neu.edu.vn/en/post/install-microsoft-365-and-sign-in-to-lms-student-portal-neu)
+- **Pham Ngoc Thach University of Medicine**: [Microsoft 365 desktop apps](https://pcntt.pnt.edu.vn/vi/windows-he-thong/huong-dan-cai-dat-office-365-ban-quyen) 🤖
 - **Phenikaa University**: [Microsoft 365 A3 with OneDrive](https://sotaysv.phenikaa-uni.edu.vn/home/ii.-cuoc-song-sinh-vien/6.-trung-tam-cong-nghe-thong-tin/6.1.-thong-tin-chung)
 - **Posts and Telecommunications Institute of Technology**: [Student email with Office 365](https://tsv.ptit.edu.vn/)
 - **RMIT University Vietnam**: [Microsoft Office 365 apps](https://www.rmit.edu.vn/students/support/it-support)
 - **Thuyloi University**: [Microsoft Office 365 Online (Education License)](https://env.tlu.edu.vn/tai-lieu-tham-khao/trien-khai-email-cho-sinh-vien-va-cuu-sinh-vien-384) 🤖
+- **University of Finance - Marketing**: [Microsoft 365 apps and Teams](https://hoatdong.ufm.edu.vn/HuongDanOffice365.html) 🤖
 - **University of Information Technology, VNU-HCM**: [Microsoft Office 365 License](https://ctsv.uit.edu.vn/node/573) 🤖
 - **University of Science and Technology - The University of Danang**: [Microsoft 365 A3 for students](http://dut.udn.vn/Tintuc/Thongbao/id/12157)
 - **University of Science, VNU-HCM**: [Microsoft Office and 1 TB OneDrive](https://hcmus.edu.vn/thong-bao-ve-viec-trien-khai-email-sinh-vien/)
+- **Vietnam National University of Agriculture**: [Office 365 A1](https://vnua.edu.vn/thong-bao/thong-bao-ve-viec-cung-cap-tai-khoan-email-office-365-a1-cho-sinh-vien-dai-hoc-khoa-69-56444) 🤖
 - **Vietnam Women's Academy**: [Microsoft Office 365](https://kttc.hvpnvn.edu.vn/UserFiles/Files/2_DangNhapOffice365.pdf) 🤖

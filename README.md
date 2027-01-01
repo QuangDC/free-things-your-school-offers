@@ -9,11 +9,11 @@ Type your school, pick what you study, and see what is free for you. It works on
 
 **Your school is missing? [Add it](CONTRIBUTING.md).** It takes about five minutes in the browser, and you do not need to know how to code.
 
-**10319 offers · 3732 schools · 137 countries**
+**10328 offers · 3740 schools · 137 countries**
 
-825 offers were read and confirmed on the official page. 9494 are marked 🤖: a script found them and they still need a reader.
+825 offers were read and confirmed on the official page. 9503 are marked 🤖: a script found them and they still need a reader.
 
-Every link was last opened by a script on **2026-12-30**: 8354 pages say in so many words that the offer is free.
+Every link was last opened by a script on **2026-12-30**: 8356 pages say in so many words that the offer is free.
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -157,7 +157,7 @@ Pick a country, then your school. Inside, everything is sorted by field of study
 | **[Uruguay](lists/UY.md)** | 2 | 3 |
 | **[Uzbekistan](lists/UZ.md)** | 6 | 9 |
 | **[Venezuela](lists/VE.md)** | 3 | 3 |
-| **[Vietnam](lists/VN.md)** | 34 | 67 |
+| **[Vietnam](lists/VN.md)** | 42 | 76 |
 | **[Zambia](lists/ZM.md)** | 1 | 1 |
 | **[Zimbabwe](lists/ZW.md)** | 2 | 2 |
 
@@ -367,11 +367,11 @@ Details for each one are under its field below.
 
 | Need | Good for | Offers | Schools |
 |---|---|---|---|
-| **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 1557 | 1314 |
+| **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 1561 | 1318 |
 | **[AI tools](for/ai-tools.md)** | Explaining, summarising, coding help. Check your course rules first. | 141 | 127 |
 | **[Laptops and equipment to borrow](for/laptops-equipment.md)** | When yours breaks, or you never had one. | 692 | 572 |
 | **[Help with classes](for/help-with-classes.md)** | Someone to explain a hard subject, free courses, exam practice. | 1398 | 1206 |
-| **[Books and library](for/books-library.md)** | Textbooks, articles and databases you would otherwise pay for. | 332 | 308 |
+| **[Books and library](for/books-library.md)** | Textbooks, articles and databases you would otherwise pay for. | 335 | 311 |
 | **[Printing](for/printing.md)** | Paper pages, posters and 3D prints. | 310 | 307 |
 | **[Getting around](for/getting-around.md)** | Buses, trains, shuttles, bikes and safe rides home. | 510 | 484 |
 | **[Food](for/food.md)** | Groceries and meals when money is short. | 493 | 469 |
@@ -380,7 +380,7 @@ Details for each one are under its field below.
 | **[Finding a job](for/job-hunting.md)** | Clothes for the interview, photos, skills for your CV. | 517 | 447 |
 | **[Legal, tax and money help](for/legal-tax-money.md)** | Trouble with a landlord, a contract, a tax form or a bill. | 166 | 155 |
 | **[Museums, films, sport and fun](for/fun-culture.md)** | Cheap ways to have a good weekend. | 238 | 196 |
-| **[Everything else](for/other.md)** | Wi-Fi, laundry, child care and other things that fit nowhere else. | 656 | 494 |
+| **[Everything else](for/other.md)** | Wi-Fi, laundry, child care and other things that fit nowhere else. | 658 | 496 |
 
 One offer can be in several groups.
 

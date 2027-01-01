@@ -1,0 +1,15 @@
+name = "Ho Chi Minh University of Banking"
+local_name = "Trường Đại học Ngân hàng TP.HCM"
+country = "VN"
+website = "https://hub.edu.vn/"
+
+[[offers]]
+name = "Turnitin plagiarism check"
+category = "software"
+summary = "Book a time and check your text with Turnitin on a library computer."
+who = "HUB students"
+how = "Register with the library form, then use the computer you are given in the multimedia room."
+limits = "Only on the library computers, in the time you booked"
+source = "https://library.hub.edu.vn/vi/nhung-dieu-can-biet/huong-dan-phuc-vu-khai-thac-he-thong-turnitin"
+checked = 2027-01-01
+found_by = "script"

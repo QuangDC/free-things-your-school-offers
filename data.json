@@ -206223,6 +206223,33 @@
   ]
  },
  {
+  "file": "schools/VN/dong-nai-technology-university.toml",
+  "name": "Dong Nai Technology University",
+  "local_name": "Trường Đại học Công nghệ Đồng Nai",
+  "country": "VN",
+  "website": "https://dntu.edu.vn/",
+  "offers": [
+   {
+    "name": "Turnitin similarity check",
+    "category": "software",
+    "summary": "DNTU Library runs Turnitin similarity checks on student documents and emails results within 3-5 working days.",
+    "who": "DNTU students",
+    "how": "Submit the online form with your student ID and attach a .pdf or .docx file at lib.dntu.edu.vn/DangKiKiemTraTrungLap.aspx.",
+    "limits": "The library runs the check; .pdf or .docx up to 20 MB",
+    "source": "https://lib.dntu.edu.vn/DangKiKiemTraTrungLap.aspx",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/VN/duy-tan-university.toml",
   "name": "Duy Tan University",
   "local_name": "Đại học Duy Tân",
@@ -206291,6 +206318,33 @@
   ]
  },
  {
+  "file": "schools/VN/electric-power-university.toml",
+  "name": "Electric Power University",
+  "local_name": "Trường Đại học Điện lực",
+  "country": "VN",
+  "website": "https://epu.edu.vn/",
+  "offers": [
+   {
+    "name": "Linked digital library (Thư viện số liên kết)",
+    "category": "library",
+    "summary": "Digital library linked with 85 universities and colleges at epu.tailieu.vn, with shared class accounts and library PCs.",
+    "who": "EPU students",
+    "how": "Class monitors register a shared account at the library, or access via computers in the e-library (2nd floor, Building D).",
+    "limits": "One shared account per student class.",
+    "source": "https://arc.epu.edu.vn/trang/thu-vien-2435-29.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/VN/foreign-trade-university.toml",
   "name": "Foreign Trade University",
   "local_name": "Trường Đại học Ngoại thương",
@@ -206352,6 +206406,33 @@
     "found_by": "script",
     "link": {
      "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/VN/hanoi-university-of-mining-and-geology.toml",
+  "name": "Hanoi University of Mining and Geology",
+  "local_name": "Trường Đại học Mỏ - Địa chất",
+  "country": "VN",
+  "website": "https://humg.edu.vn/",
+  "offers": [
+   {
+    "name": "Microsoft 365 A3",
+    "category": "software",
+    "summary": "Licensed Microsoft 365 A3 for all students including desktop Word, Excel, PowerPoint, OneDrive, OneNote, and Microsoft Teams.",
+    "who": "All HUMG students",
+    "how": "Activate and sign in using the HUMG student email account provided by the university.",
+    "limits": "Valid during the period access is granted by the university.",
+    "source": "https://lic.humg.edu.vn/ContentBrowser.aspx?catid=4000&contentid=165",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
      "day": "2027-01-01"
     },
     "groups": [
@@ -206586,6 +206667,33 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/VN/ho-chi-minh-university-of-banking.toml",
+  "name": "Ho Chi Minh University of Banking",
+  "local_name": "Trường Đại học Ngân hàng TP.HCM",
+  "country": "VN",
+  "website": "https://hub.edu.vn/",
+  "offers": [
+   {
+    "name": "Turnitin plagiarism check",
+    "category": "software",
+    "summary": "Book a time and check your text with Turnitin on a library computer.",
+    "who": "HUB students",
+    "how": "Register with the library form, then use the computer you are given in the multimedia room.",
+    "limits": "Only on the library computers, in the time you booked",
+    "source": "https://library.hub.edu.vn/vi/nhung-dieu-can-biet/huong-dan-phuc-vu-khai-thac-he-thong-turnitin",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -206838,6 +206946,49 @@
   ]
  },
  {
+  "file": "schools/VN/pham-ngoc-thach-university-of-medicine.toml",
+  "name": "Pham Ngoc Thach University of Medicine",
+  "local_name": "Trường Đại học Y khoa Phạm Ngọc Thạch",
+  "country": "VN",
+  "website": "https://pnt.edu.vn/",
+  "offers": [
+   {
+    "name": "Microsoft 365 desktop apps",
+    "category": "software",
+    "summary": "Licensed Microsoft 365 desktop apps, activated with your @pnt.edu.vn account.",
+    "who": "PNT students and staff",
+    "how": "Uninstall older Office versions, sign in with your PNT account, and select Install Microsoft 365 apps.",
+    "source": "https://pcntt.pnt.edu.vn/vi/windows-he-thong/huong-dan-cai-dat-office-365-ban-quyen",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Medical databases (Springer, McGraw Hill, UpToDate)",
+    "category": "library",
+    "summary": "Over 181,000 digital items through licensed databases including Springer Link, McGraw Hill Medical/Pharmacy, and UpToDate.",
+    "who": "PNT undergraduate students, graduate students, and faculty",
+    "how": "Contact the PNT Library via thuvien.pnt.edu.vn to request database access credentials and usage guidance.",
+    "source": "https://khoaduoc.pnt.edu.vn/vi/hoat-dong-cua-khoa/thong-tin-ve-cac-nguon-hoc-lieu-dang-co-tai-thu-vien-phuc-vu-dao-tao-va-nghien-cuu-khoa-hoc",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/VN/phan-chau-trinh-university.toml",
   "name": "Phan Chau Trinh University",
   "country": "VN",
@@ -207077,6 +207228,32 @@
   ]
  },
  {
+  "file": "schools/VN/saigon-technology-university.toml",
+  "name": "Saigon Technology University",
+  "local_name": "Trường Đại học Công nghệ Sài Gòn",
+  "country": "VN",
+  "website": "https://stu.edu.vn/",
+  "offers": [
+   {
+    "name": "IEEE and Springer databases",
+    "category": "library",
+    "summary": "Access to the IEEE and Springer databases and the digital library of the school.",
+    "who": "STU students",
+    "how": "Contact the STU Library for access credentials, then sign in via the links on the library database guide page.",
+    "source": "https://thuvien.stu.edu.vn/TrangTinNoiQuyChiTiet.aspx?Id=8",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/VN/thai-binh-duong-university.toml",
   "name": "Thai Binh Duong University",
   "local_name": "Trường Đại học Thái Bình Dương",
@@ -207249,6 +207426,33 @@
     },
     "groups": [
      "printing"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/VN/university-of-finance-marketing.toml",
+  "name": "University of Finance - Marketing",
+  "local_name": "Trường Đại học Tài chính - Marketing",
+  "country": "VN",
+  "website": "https://ufm.edu.vn/",
+  "offers": [
+   {
+    "name": "Microsoft 365 apps and Teams",
+    "category": "software",
+    "summary": "Licensed Microsoft 365 suite (Word, Excel, PowerPoint, Outlook, OneDrive) and Microsoft Teams for students.",
+    "who": "All UFM students",
+    "how": "Retrieve password at ufm.link/TaiKhoan365, sign in at portal.office.com with 2FA, and install Microsoft 365 apps and Teams.",
+    "limits": "The guide is for intake 26D and later; needs two-step sign-in by phone",
+    "source": "https://hoatdong.ufm.edu.vn/HuongDanOffice365.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -207548,6 +207752,33 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/VN/vietnam-national-university-of-agriculture.toml",
+  "name": "Vietnam National University of Agriculture",
+  "local_name": "Học viện Nông nghiệp Việt Nam",
+  "country": "VN",
+  "website": "https://vnua.edu.vn/",
+  "offers": [
+   {
+    "name": "Office 365 A1",
+    "category": "software",
+    "summary": "University-issued Office 365 A1 account with online Word, Excel, PowerPoint, and Microsoft Teams for studying.",
+    "who": "VNUA students",
+    "how": "Look up your account at https://tracuu.vnua.edu.vn/office365.php and sign in with your university-issued Office 365 account.",
+    "limits": "Online apps only",
+    "source": "https://vnua.edu.vn/thong-bao/thong-bao-ve-viec-cung-cap-tai-khoan-email-office-365-a1-cho-sinh-vien-dai-hoc-khoa-69-56444",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]

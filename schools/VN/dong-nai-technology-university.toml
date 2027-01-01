@@ -1,0 +1,15 @@
+name = "Dong Nai Technology University"
+local_name = "Trường Đại học Công nghệ Đồng Nai"
+country = "VN"
+website = "https://dntu.edu.vn/"
+
+[[offers]]
+name = "Turnitin similarity check"
+category = "software"
+summary = "DNTU Library runs Turnitin similarity checks on student documents and emails results within 3-5 working days."
+who = "DNTU students"
+how = "Submit the online form with your student ID and attach a .pdf or .docx file at lib.dntu.edu.vn/DangKiKiemTraTrungLap.aspx."
+limits = "The library runs the check; .pdf or .docx up to 20 MB"
+source = "https://lib.dntu.edu.vn/DangKiKiemTraTrungLap.aspx"
+checked = 2027-01-01
+found_by = "script"

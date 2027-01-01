@@ -40378,6 +40378,10 @@
 "day": "2026-12-30",
 "times": 1
 },
+"VN/dong-nai-technology-university.toml#Turnitin similarity check": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "VN/duy-tan-university.toml#Psychological Counselling Center (Trung tâm Tham vấn Tâm lý)": {
 "result": "listed",
 "day": "2027-01-01"
@@ -40390,6 +40394,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"VN/electric-power-university.toml#Linked digital library (Thư viện số liên kết)": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "VN/foreign-trade-university.toml#1-on-1 Psychological Counselling (Tham vấn tâm lý)": {
 "result": "free",
 "day": "2027-01-01"
@@ -40400,6 +40408,10 @@
 },
 "VN/hanoi-university-of-industry.toml#Microsoft Office 365": {
 "result": "listed",
+"day": "2027-01-01"
+},
+"VN/hanoi-university-of-mining-and-geology.toml#Microsoft 365 A3": {
+"result": "free",
 "day": "2027-01-01"
 },
 "VN/hanoi-university-of-science-and-technology.toml#Full-text digital library": {
@@ -40445,6 +40457,10 @@
 "result": "missing",
 "day": "2026-12-30",
 "times": 1
+},
+"VN/ho-chi-minh-university-of-banking.toml#Turnitin plagiarism check": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "VN/hoa-sen-university.toml#Campus Health Rooms (Y tế học đường)": {
 "result": "listed",
@@ -40492,6 +40508,14 @@
 "result": "missing",
 "day": "2026-12-30",
 "times": 1
+},
+"VN/pham-ngoc-thach-university-of-medicine.toml#Medical databases (Springer, McGraw Hill, UpToDate)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"VN/pham-ngoc-thach-university-of-medicine.toml#Microsoft 365 desktop apps": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "VN/phan-chau-trinh-university.toml#Psychological counselling room": {
 "result": "free",
@@ -40541,6 +40565,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"VN/saigon-technology-university.toml#IEEE and Springer databases": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "VN/thai-binh-duong-university.toml#Second foreign language courses (Học ngoại ngữ 2)": {
 "result": "free",
 "day": "2026-12-31"
@@ -40573,6 +40601,10 @@
 "VN/university-of-economics-ho-chi-minh-city.toml#UEH Shuttle Bus tickets for students with disabilities": {
 "result": "free",
 "day": "2026-12-30"
+},
+"VN/university-of-finance-marketing.toml#Microsoft 365 apps and Teams": {
+"result": "free",
+"day": "2027-01-01"
 },
 "VN/university-of-information-technology-vnu-hcm.toml#Microsoft Office 365 License": {
 "result": "listed",
@@ -40633,6 +40665,10 @@
 "result": "missing",
 "day": "2026-12-30",
 "times": 1
+},
+"VN/vietnam-national-university-of-agriculture.toml#Office 365 A1": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "VN/vietnam-women-s-academy.toml#Microsoft Office 365": {
 "result": "listed",

@@ -1,0 +1,15 @@
+name = "Hanoi University of Mining and Geology"
+local_name = "Trường Đại học Mỏ - Địa chất"
+country = "VN"
+website = "https://humg.edu.vn/"
+
+[[offers]]
+name = "Microsoft 365 A3"
+category = "software"
+summary = "Licensed Microsoft 365 A3 for all students including desktop Word, Excel, PowerPoint, OneDrive, OneNote, and Microsoft Teams."
+who = "All HUMG students"
+how = "Activate and sign in using the HUMG student email account provided by the university."
+limits = "Valid during the period access is granted by the university."
+source = "https://lic.humg.edu.vn/ContentBrowser.aspx?catid=4000&contentid=165"
+checked = 2027-01-01
+found_by = "script"

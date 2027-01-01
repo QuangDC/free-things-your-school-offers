@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-332 offers · 308 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+335 offers · 311 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -480,14 +480,17 @@
 
 - **United Arab Emirates University**: [Literature review help (مراجعة الأدبيات)](https://www.uaeu.ac.ae/ar/library/faqs.shtml) 🤖
 
-## Vietnam · 12 schools
+## Vietnam · 15 schools
 
 - **Can Tho University**: [Library research databases](https://lrc.ctu.edu.vn/index.php/resources/online-database/online-db-registered)
+- **Electric Power University**: [Linked digital library (Thư viện số liên kết)](https://arc.epu.edu.vn/trang/thu-vien-2435-29.html) 🤖
 - **Hanoi University of Science and Technology**: [Full-text digital library](https://library.hust.edu.vn/vi/node/529)
 - **Ho Chi Minh City University of Education**: [IG Publishing e-books](https://lib.hcmue.edu.vn/node/237)
 - **Ho Chi Minh City University of Technology and Education**: [Thu Vien Phap Luat legal database](https://lib.hcmute.edu.vn/bai-viet/thong-bao-csdl-thu-vien-phap-luat)
 - **Hoa Sen University**: [Library borrowing](https://www.hoasen.edu.vn/mo-khoa-hanh-trinh-dai-hoc-cung-cam-nang-tan-sinh-vien-hoa-sen/)
 - **Nha Trang University**: [Basic library services](https://thuvien.ntu.edu.vn/contentbrowser.aspx?contentid=375)
+- **Pham Ngoc Thach University of Medicine**: [Medical databases (Springer, McGraw Hill, UpToDate)](https://khoaduoc.pnt.edu.vn/vi/hoat-dong-cua-khoa/thong-tin-ve-cac-nguon-hoc-lieu-dang-co-tai-thu-vien-phuc-vu-dao-tao-va-nghien-cuu-khoa-hoc) 🤖
+- **Saigon Technology University**: [IEEE and Springer databases](https://thuvien.stu.edu.vn/TrangTinNoiQuyChiTiet.aspx?Id=8) 🤖
 - **Ton Duc Thang University**: [Domestic Interlibrary Loan (Mượn liên thư viện)](https://lib.tdtu.edu.vn/vi/dich-vu/muon-lien-thu-vien/trong-nuoc) 🤖
 - **University of Economics Ho Chi Minh City**: [Smart Library data sets and e-journals](https://nhaphoc.ueh.edu.vn/dinh-huong-sau-nhap-hoc/hoc-tap-tai-ueh/khai-thac-nguon-hoc-lieu/khai-thac-nguon-hoc-lieu-tai-ueh/)
 - **University of Information Technology, VNU-HCM**: [Shared VNU-HCM library databases](https://thuvien.uit.edu.vn/page/tai-khoan-thu-vien)

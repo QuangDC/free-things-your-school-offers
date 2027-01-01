@@ -1,0 +1,14 @@
+name = "Saigon Technology University"
+local_name = "Trường Đại học Công nghệ Sài Gòn"
+country = "VN"
+website = "https://stu.edu.vn/"
+
+[[offers]]
+name = "IEEE and Springer databases"
+category = "library"
+summary = "Access to the IEEE and Springer databases and the digital library of the school."
+who = "STU students"
+how = "Contact the STU Library for access credentials, then sign in via the links on the library database guide page."
+source = "https://thuvien.stu.edu.vn/TrangTinNoiQuyChiTiet.aspx?Id=8"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,15 @@
+name = "Vietnam National University of Agriculture"
+local_name = "Học viện Nông nghiệp Việt Nam"
+country = "VN"
+website = "https://vnua.edu.vn/"
+
+[[offers]]
+name = "Office 365 A1"
+category = "software"
+summary = "University-issued Office 365 A1 account with online Word, Excel, PowerPoint, and Microsoft Teams for studying."
+who = "VNUA students"
+how = "Look up your account at https://tracuu.vnua.edu.vn/office365.php and sign in with your university-issued Office 365 account."
+limits = "Online apps only"
+source = "https://vnua.edu.vn/thong-bao/thong-bao-ve-viec-cung-cap-tai-khoan-email-office-365-a1-cho-sinh-vien-dai-hoc-khoa-69-56444"
+checked = 2027-01-01
+found_by = "script"

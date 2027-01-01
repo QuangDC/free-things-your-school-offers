@@ -1,0 +1,24 @@
+name = "Pham Ngoc Thach University of Medicine"
+local_name = "Trường Đại học Y khoa Phạm Ngọc Thạch"
+country = "VN"
+website = "https://pnt.edu.vn/"
+
+[[offers]]
+name = "Microsoft 365 desktop apps"
+category = "software"
+summary = "Licensed Microsoft 365 desktop apps, activated with your @pnt.edu.vn account."
+who = "PNT students and staff"
+how = "Uninstall older Office versions, sign in with your PNT account, and select Install Microsoft 365 apps."
+source = "https://pcntt.pnt.edu.vn/vi/windows-he-thong/huong-dan-cai-dat-office-365-ban-quyen"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Medical databases (Springer, McGraw Hill, UpToDate)"
+category = "library"
+summary = "Over 181,000 digital items through licensed databases including Springer Link, McGraw Hill Medical/Pharmacy, and UpToDate."
+who = "PNT undergraduate students, graduate students, and faculty"
+how = "Contact the PNT Library via thuvien.pnt.edu.vn to request database access credentials and usage guidance."
+source = "https://khoaduoc.pnt.edu.vn/vi/hoat-dong-cua-khoa/thong-tin-ve-cac-nguon-hoc-lieu-dang-co-tai-thu-vien-phuc-vu-dao-tao-va-nghien-cuu-khoa-hoc"
+checked = 2027-01-01
+found_by = "script"
