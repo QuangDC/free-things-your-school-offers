@@ -40386,6 +40386,18 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"any-school.toml#AICPA accounting student membership": {
+"result": "free",
+"day": "2027-01-01"
+},
+"any-school.toml#AIMS medical science student membership": {
+"result": "free",
+"day": "2027-01-01"
+},
+"any-school.toml#AMSA Singapore student membership": {
+"result": "free",
+"day": "2027-01-01"
+},
 "any-school.toml#AWS Educate": {
 "result": "free",
 "day": "2026-12-30"
@@ -40397,6 +40409,18 @@
 "any-school.toml#AlgoExpert questions": {
 "result": "free",
 "day": "2026-12-30"
+},
+"any-school.toml#Alteryx student licence": {
+"result": "free",
+"day": "2027-01-01"
+},
+"any-school.toml#American College of Physicians student membership": {
+"result": "free",
+"day": "2027-01-01"
+},
+"any-school.toml#American Nurses Association student membership": {
+"result": "free",
+"day": "2027-01-01"
 },
 "any-school.toml#Ansys Student": {
 "result": "free",
@@ -40418,6 +40442,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"any-school.toml#Association for Dental Safety student membership": {
+"result": "free",
+"day": "2027-01-01"
+},
 "any-school.toml#Astra Security": {
 "result": "free",
 "day": "2026-12-30"
@@ -40437,6 +40465,10 @@
 "any-school.toml#Azure for students aged 13 to 17": {
 "result": "free",
 "day": "2026-12-30"
+},
+"any-school.toml#Benchling for academics": {
+"result": "free",
+"day": "2027-01-01"
 },
 "any-school.toml#Blackfire": {
 "result": "free",
@@ -40458,9 +40490,33 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"any-school.toml#CBA Alberta student membership": {
+"result": "free",
+"day": "2027-01-01"
+},
+"any-school.toml#CBA British Columbia student membership": {
+"result": "free",
+"day": "2027-01-01"
+},
+"any-school.toml#CBA Nova Scotia student membership": {
+"result": "free",
+"day": "2027-01-01"
+},
+"any-school.toml#CIBSE student membership": {
+"result": "free",
+"day": "2027-01-01"
+},
 "any-school.toml#Camber Student plan": {
 "result": "free",
 "day": "2026-12-30"
+},
+"any-school.toml#Chartered Institute of Building student membership": {
+"result": "free",
+"day": "2027-01-01"
+},
+"any-school.toml#Chartered Institute of Linguists student membership": {
+"result": "free",
+"day": "2027-01-01"
 },
 "any-school.toml#Clerk Pro": {
 "result": "free",
@@ -40477,6 +40533,10 @@
 "any-school.toml#Codédex Club": {
 "result": "free",
 "day": "2026-12-30"
+},
+"any-school.toml#Craft Education plan": {
+"result": "free",
+"day": "2027-01-01"
 },
 "any-school.toml#Dashlane Premium": {
 "result": "free",
@@ -40506,9 +40566,21 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"any-school.toml#EADI development studies student membership": {
+"result": "free",
+"day": "2027-01-01"
+},
 "any-school.toml#Educative": {
 "result": "free",
 "day": "2026-12-30"
+},
+"any-school.toml#Eudoxus textbooks (Εύδοξος)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"any-school.toml#Federal Bar Association student membership": {
+"result": "free",
+"day": "2027-01-01"
 },
 "any-school.toml#Figma for Education": {
 "result": "free",
@@ -40542,6 +40614,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"any-school.toml#Good2Talk support line (Ontario, Nova Scotia)": {
+"result": "free",
+"day": "2027-01-01"
+},
 "any-school.toml#Google Skills credits for students": {
 "result": "free",
 "day": "2026-12-30"
@@ -40562,6 +40638,22 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"any-school.toml#IChemE student membership": {
+"result": "free",
+"day": "2027-01-01"
+},
+"any-school.toml#IEU NSW/ACT student teacher membership": {
+"result": "free",
+"day": "2027-01-01"
+},
+"any-school.toml#IEU South Australia student teacher membership": {
+"result": "free",
+"day": "2027-01-01"
+},
+"any-school.toml#INAH museums and archaeological sites entry": {
+"result": "free",
+"day": "2027-01-01"
+},
 "any-school.toml#IconScout icons": {
 "result": "free",
 "day": "2026-12-30"
@@ -40570,9 +40662,17 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"any-school.toml#Illinois State Bar Association student membership": {
+"result": "free",
+"day": "2027-01-01"
+},
 "any-school.toml#Imgbot": {
 "result": "free",
 "day": "2026-12-30"
+},
+"any-school.toml#Institute of Internal Auditors student membership": {
+"result": "free",
+"day": "2027-01-01"
 },
 "any-school.toml#Interview Cake": {
 "result": "free",
@@ -40589,6 +40689,10 @@
 "any-school.toml#LambdaTest Live": {
 "result": "free",
 "day": "2026-12-30"
+},
+"any-school.toml#Law Society of NSW student membership": {
+"result": "free",
+"day": "2027-01-01"
 },
 "any-school.toml#LocalStack Student Plan": {
 "result": "free",
@@ -40618,6 +40722,14 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"any-school.toml#Museo Reina Sofía entry (Madrid)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"any-school.toml#NASUWT student teacher membership": {
+"result": "free",
+"day": "2027-01-01"
+},
 "any-school.toml#Name.com domain": {
 "result": "free",
 "day": "2026-12-30"
@@ -40634,6 +40746,14 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"any-school.toml#New York State Bar Association student membership": {
+"result": "free",
+"day": "2027-01-01"
+},
+"any-school.toml#Nightline France listening line": {
+"result": "free",
+"day": "2027-01-01"
+},
 "any-school.toml#Notion Education Plan": {
 "result": "free",
 "day": "2026-12-30"
@@ -40641,6 +40761,18 @@
 "any-school.toml#Office 365 A1": {
 "result": "free",
 "day": "2026-12-30"
+},
+"any-school.toml#One Nation One Subscription journals": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"any-school.toml#Ontario Bar Association student membership": {
+"result": "free",
+"day": "2027-01-01"
+},
+"any-school.toml#OriginPro Learning Edition": {
+"result": "free",
+"day": "2027-01-01"
 },
 "any-school.toml#POEditor Plus": {
 "result": "free",
@@ -40653,6 +40785,10 @@
 "any-school.toml#Pageclip": {
 "result": "free",
 "day": "2026-12-30"
+},
+"any-school.toml#Passe Fácil Estudantil buses (Rio Grande do Sul)": {
+"result": "free",
+"day": "2027-01-01"
 },
 "any-school.toml#Polypane": {
 "result": "free",
@@ -40674,13 +40810,37 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"any-school.toml#Royal College of Paediatrics student membership": {
+"result": "free",
+"day": "2027-01-01"
+},
+"any-school.toml#Royal College of Pharmacy student membership": {
+"result": "free",
+"day": "2027-01-01"
+},
+"any-school.toml#Royal College of Physicians student membership": {
+"result": "free",
+"day": "2027-01-01"
+},
+"any-school.toml#Royal Statistical Society e-Student membership": {
+"result": "free",
+"day": "2027-01-01"
+},
 "any-school.toml#SAS Viya for Learners": {
 "result": "free",
 "day": "2026-12-30"
 },
+"any-school.toml#SCIA Engineer student licence": {
+"result": "free",
+"day": "2027-01-01"
+},
 "any-school.toml#SQLGate": {
 "result": "listed",
 "day": "2026-12-30"
+},
+"any-school.toml#Santé Psy Étudiant psychologist sessions": {
+"result": "free",
+"day": "2027-01-01"
 },
 "any-school.toml#Scrimba Pro": {
 "result": "free",
@@ -40694,6 +40854,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"any-school.toml#SimScale Academic Plan": {
+"result": "free",
+"day": "2027-01-01"
+},
 "any-school.toml#Simple Analytics": {
 "result": "free",
 "day": "2026-12-30"
@@ -40701,6 +40865,14 @@
 "any-school.toml#Sketch for Education": {
 "result": "free",
 "day": "2026-12-30"
+},
+"any-school.toml#Solid Edge Student Edition": {
+"result": "free",
+"day": "2027-01-01"
+},
+"any-school.toml#State museums entry (Musei statali)": {
+"result": "free",
+"day": "2027-01-01"
 },
 "any-school.toml#Stripe credits": {
 "result": "free",
@@ -40729,6 +40901,10 @@
 "any-school.toml#Travis CI": {
 "result": "free",
 "day": "2026-12-30"
+},
+"any-school.toml#Uffizi Galleries entry (Florence)": {
+"result": "free",
+"day": "2027-01-01"
 },
 "any-school.toml#Unity Student Plan": {
 "result": "free",

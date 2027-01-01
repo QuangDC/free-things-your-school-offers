@@ -3,7 +3,16 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-643 offers · 489 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+649 offers · 489 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+
+## Open to students of any eligible school
+
+- [Solid Edge Student Edition](https://solidedge.siemens.com/en/solutions/users/students/): Free professional 3D CAD and CAM Pro Student Edition software plus on-demand tutorials, courses, and certifications.
+- [SimScale Academic Plan](https://www.simscale.com/academic-program/): Free cloud-native CFD, FEA, and thermal simulation software with 1,000 core hours and private projects.
+- [Benchling for academics](https://www.benchling.com/academic): Free cloud platform for molecular biology (CRISPR, cloning, alignments, primers) and electronic lab notebooks for academic collaboration.
+- [OriginPro Learning Edition](https://www.originlab.com/originprolearning.aspx): Some countries only. Free promotional OriginPro Learning Edition for graphing and data analysis with a valid university email.
+- [Alteryx student licence](https://www.alteryx.com/sparked/learning-programs/students): Renewable free 1-year Alteryx Designer license with Intelligence Suite, self-guided learning materials, and certifications.
+- [Craft Education plan](https://www.craft.do/education): Free Craft Education plan for taking lecture notes, writing papers, organizing materials, and collaborating.
 
 ## United States · 175 schools
 

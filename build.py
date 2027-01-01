@@ -13,11 +13,13 @@ import sys
 import tomllib
 
 from groups import ALL, NEEDS, STUDY, groups_of
+from majors import MAJORS
 
 ROOT = pathlib.Path(__file__).parent
 CATEGORIES = ["software", "cloud", "storage", "ai", "learning", "library", "news", "hardware", "transport", "health", "food", "culture", "printing", "career", "other"]
 COUNTRIES = json.loads((ROOT / "countries.json").read_text("utf-8"))
 OFFER = {"name", "category", "summary", "who", "how", "limits", "source", "checked", "found_by"}
+SHARED = {"countries", "majors"}  # only in any-school.toml: where the offer holds (nothing = everywhere) and who it is for (nothing = worked out from the words)
 NOTE = "<!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->"
 FIRST = ["US", "AU", "GB"]  # shown before the other countries, which follow by name
 CHECKS = json.loads((ROOT / "checks.json").read_text("utf-8")) if (ROOT / "checks.json").exists() else {"opened": "", "offers": {}}  # made by recheck.py
@@ -58,8 +60,12 @@ def read(path, today):
         for k in sorted(NEEDED):
             if not str(o.get(k, "")).strip():
                 bad.append(f"{at}: `{k}` is missing")
-        if set(o) - OFFER:
-            bad.append(f"{at}: unknown field: {', '.join(sorted(set(o) - OFFER))}")
+        known = OFFER | SHARED if anyone else OFFER
+        if set(o) - known:
+            bad.append(f"{at}: unknown field: {', '.join(sorted(set(o) - known))}")
+        for k, allowed in (("countries", set(COUNTRIES)), ("majors", {m[0] for m in MAJORS})) if anyone else ():
+            if not isinstance(o.get(k, []), list) or not all(isinstance(x, str) and x in allowed for x in o.get(k, [])):
+                bad.append(f"{at}: `{k}` must be a list of: {', '.join(sorted(allowed)) if k == 'majors' else 'two-letter codes from countries.json'}")
         if o.get("category") and o["category"] not in CATEGORIES:
             bad.append(f"{at}: category must be one of: {', '.join(CATEGORIES)}")
         if o.get("source") and not re.fullmatch(LINK, str(o["source"])):
@@ -105,12 +111,18 @@ def mark(o):
     return {"free": " ✅", "listed": " ❔"}.get(c.get("result"), "")
 
 
+def only(o):
+    """Where an offer for any school holds, when that is not everywhere."""
+    c = o.get("countries") or []
+    return "" if not c else "Some countries only. " if len(c) > 3 else f"{' and '.join(COUNTRIES[x] for x in c)} only. "
+
+
 def items(offers, today):
     """A plain list: no tables and no folded sections, so it also shows in the GitHub phone app. Rows are (offer, other groups)."""
     out = []
     for o, also in sorted(offers, key=lambda x: x[0]["name"].lower()):
         end = lambda s: s.strip() if s.strip().endswith((".", "!", "?")) else s.strip() + "."
-        text = " ".join(end(cell(o.get(k, ""))) for k in ("summary", "limits", "how") if o.get(k, "").strip())
+        text = only(o) + " ".join(end(cell(o.get(k, ""))) for k in ("summary", "limits", "how") if o.get(k, "").strip())
         old = " ⚠️ old" if (today - o["checked"]).days > 365 else ""
         old += " 🤖" if o.get("found_by") else ""
         more = f" Also for: {', '.join(also)}." if also else ""
@@ -152,7 +164,7 @@ def by_group(data, codes):
         n = sum(len(c) for k, c in places.items() if k)
         page = [NOTE, f"# {title}\n\n**Good for:** {use}\n\n{count} offers · {n} schools · [All groups](../README.md) · 🤖 = found by a script, not read yet\n"]
         if "" in places:
-            page.append("## Open to students of any eligible school\n\n" + "\n".join(f"- [{cell(o['name'])}]({o['source']}): {cell(o['summary'])}" for _, L in places[""].values() for o in L) + "\n")
+            page.append("## Open to students of any eligible school\n\n" + "\n".join(f"- [{cell(o['name'])}]({o['source']}): {only(o)}{cell(o['summary'])}" for _, L in places[""].values() for o in L) + "\n")
         for c in codes:
             if c in places:
                 page.append(f"## {COUNTRIES[c]} · {len(places[c])} school{'s' if len(places[c]) > 1 else ''}\n")

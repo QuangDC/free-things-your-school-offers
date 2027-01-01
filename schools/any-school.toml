@@ -950,3 +950,510 @@ who = "Anyone aged 13 or over, students or not."
 how = "Sign up with an email address."
 source = "https://aws.amazon.com/education/awseducate/"
 checked = 2026-12-30
+
+[[offers]]
+name = "New York State Bar Association student membership"
+category = "career"
+summary = "Free New York State Bar Association membership with free live virtual CLE programs and access to all 27 specialized sections."
+who = "Students attending an ABA-accepted law school within the USA"
+how = "Apply online through the NYSBA law students membership page."
+limits = "Free while still in law school; live virtual CLE programs included."
+source = "https://nysba.org/law-students/"
+checked = 2027-01-01
+countries = ["US"]
+majors = ["law"]
+
+[[offers]]
+name = "Federal Bar Association student membership"
+category = "career"
+summary = "Free FBA associate membership during law school plus a free first year of professional membership after graduation."
+who = "Law students (up to 3 years in law school, US)"
+how = "Apply online on the FBA law students page."
+limits = "Up to 3 years as student associate; post-graduation free year requires bar admission info."
+source = "https://www.fedbar.org/law-students/"
+checked = 2027-01-01
+countries = ["US"]
+majors = ["law"]
+
+[[offers]]
+name = "Illinois State Bar Association student membership"
+category = "career"
+summary = "Free electronic membership with vLex Fastcase legal research, Illinois Bar Journal online, up to 5 sections, and 15 hours of free on-demand CLE."
+who = "Law students (up to four years of law school)"
+how = "Join online through the Illinois State Bar Association law students page."
+limits = "Free for up to four years of law school; membership year runs July to June."
+source = "https://www.isba.org/lawstudents"
+checked = 2027-01-01
+countries = ["US"]
+majors = ["law"]
+
+[[offers]]
+name = "Law Society of NSW student membership"
+category = "career"
+summary = "Complimentary student membership with professional development, legal community resources, and career transition support."
+who = "Law students at any recognised Australian university/college intending to practise"
+how = "Create and verify a LawID account, then submit the online student application with proof of enrolment."
+source = "https://www.lawsociety.com.au/legal-communities/law-students/student-membership"
+checked = 2027-01-01
+countries = ["AU"]
+majors = ["law"]
+
+[[offers]]
+name = "CBA British Columbia student membership"
+category = "career"
+summary = "Free CBABC membership with unlimited enrollment in 50+ legal sections and free online sessions."
+who = "Full-time undergraduate law students at TRU, UVic, and Allard Law (Canada)"
+how = "Apply through the CBABC student membership portal."
+limits = "Must be enrolled full-time at TRU, UVic, or Allard Law; valid during law school."
+source = "https://cbabc.org/membership/student-membership/"
+checked = 2027-01-01
+countries = ["CA"]
+majors = ["law"]
+
+[[offers]]
+name = "CBA Alberta student membership"
+category = "career"
+summary = "Complimentary membership with free access to 400+ professional development and networking events across its sections."
+who = "Undergrad law and foreign-trained lawyer program students at UCalgary and UAlberta"
+how = "Apply online through the CBA Alberta law students page."
+limits = "Complimentary for eligible UCalgary and UAlberta law students."
+source = "https://cba-alberta.org/membership/joining-the-cba/cba-for-law-students/"
+checked = 2027-01-01
+countries = ["CA"]
+majors = ["law"]
+
+[[offers]]
+name = "Ontario Bar Association student membership"
+category = "career"
+summary = "Complimentary membership with free enrollment in Student Section, Young Lawyers Division, and selected CPD events."
+who = "Canadian law school students, Canadians at foreign law faculties, or NCA candidates (not yet called)"
+how = "Register via the OBA student membership page."
+limits = "Excludes full-time graduate legal students and articling students ($198.90 + tax); free select CPD requires writing a newsletter article."
+source = "https://oba.org/membership/fee-and-benefits/"
+checked = 2027-01-01
+countries = ["CA"]
+majors = ["law"]
+
+[[offers]]
+name = "CBA Nova Scotia student membership"
+category = "career"
+summary = "Free CBA-NS membership with complimentary and on-demand PD programs, mentorship program, and automatic Law Students Section enrollment."
+who = "Canadian law students, Canadians at foreign law faculties, or NCA candidates (not yet called)"
+how = "Join via the CBA Nova Scotia membership page."
+limits = "Full-time graduate legal students and articling students are not free ($220.90 + tax each)."
+source = "https://www.cbans.ca/membership/member-fees-benefits/"
+checked = 2027-01-01
+countries = ["CA"]
+majors = ["law"]
+
+[[offers]]
+name = "American College of Physicians student membership"
+category = "career"
+summary = "Free internal medicine student membership with online Annals of Internal Medicine, I.M. Matters, and clerkship/residency tools."
+who = "Medical students worldwide"
+how = "Join online through the ACP medical students membership page."
+source = "https://www.acponline.org/membership/medical-students"
+checked = 2027-01-01
+majors = ["health"]
+
+[[offers]]
+name = "Royal College of Physicians student membership"
+category = "career"
+summary = "Free Royal College of Physicians membership with streamed CPD via RCP Player, free e-learning modules, journal updates, and SFDN network."
+who = "Undergraduate and postgraduate medical students in the UK and abroad"
+how = "Apply online via the RCP medical student and foundation doctor membership page."
+limits = "Associate membership renews annually on 1 August; fees apply once progressing to medical trainee (£81/year)."
+source = "https://www.rcp.ac.uk/membership/medical-student-and-foundation-doctor-membership/"
+checked = 2027-01-01
+majors = ["health"]
+
+[[offers]]
+name = "Royal College of Paediatrics student membership"
+category = "career"
+summary = "Free student membership for medical students interested in paediatrics with specialist information and event discounts."
+who = "Medical students in the UK"
+how = "Apply via the RCPCH medical student member page."
+source = "https://www.rcpch.ac.uk/membership/become-member/medical-student-member"
+checked = 2027-01-01
+countries = ["GB"]
+majors = ["health"]
+
+[[offers]]
+name = "American Nurses Association student membership"
+category = "career"
+summary = "Free American Nurses Association Student Subscriber tier (normally $10 value) for nursing students."
+who = "Pre-licensure undergraduate nursing students in the US (NSNA members or non-members)"
+how = "Sign up online on the ANA student nurses page."
+limits = "Non-NSNA students must agree to receive membership emails to sign up free."
+source = "https://www.nursingworld.org/membership/student-nurses/"
+checked = 2027-01-01
+countries = ["US"]
+majors = ["health"]
+
+[[offers]]
+name = "Royal College of Pharmacy student membership"
+category = "career"
+summary = "Free Royal College of Pharmacy and BPSA membership with digital MEP, Pharmaceutical Journal online, e-Library, and mentoring."
+who = "All MPharm students in Great Britain"
+how = "Apply via the Royal College of Pharmacy membership page."
+limits = "Free only for MPharm students in Great Britain; overseas MPharm students at recognised institutions pay £72 for their course."
+source = "https://www.rcpharm.org/rcpharm-membership/"
+checked = 2027-01-01
+countries = ["GB"]
+majors = ["health"]
+
+[[offers]]
+name = "Association for Dental Safety student membership"
+category = "career"
+summary = "Free Association for Dental Safety membership through graduation, plus one extra year of free Premium membership."
+who = "Dental students"
+how = "Join online on the ADS student membership page."
+limits = "Post-graduation Premium year runs August 1 to July 31."
+source = "https://www.myads.org/student-membership"
+checked = 2027-01-01
+majors = ["health"]
+
+[[offers]]
+name = "AIMS medical science student membership"
+category = "career"
+summary = "Complimentary student membership with the Australian Institute of Medical and Clinical Scientists."
+who = "Students in AIMS-accredited undergrad or postgrad programs (Australia)"
+how = "Create an account and submit the online student application on aims.org.au."
+limits = "Valid while enrolled until graduation."
+source = "https://aims.org.au/Web/Web/Join/Individual/StudentJoinSteps/ST-Membership.aspx"
+checked = 2027-01-01
+countries = ["AU"]
+majors = ["health", "science"]
+
+[[offers]]
+name = "AMSA Singapore student membership"
+category = "career"
+summary = "Free Asian Medical Students' Association Singapore membership valid until graduation from medical school."
+who = "Medical students in Singapore"
+how = "Apply via the AMSA Singapore join page."
+limits = "Valid until medical school graduation."
+source = "http://www.amsasingapore.org/join-us"
+checked = 2027-01-01
+countries = ["SG"]
+majors = ["health"]
+
+[[offers]]
+name = "EADI development studies student membership"
+category = "career"
+summary = "Free student membership in the European Association of Development Research and Training Institutes with free EJDR journal access."
+who = "Students of development studies or international cooperation"
+how = "Download and submit the PDF student membership application linked on the EADI student membership page."
+source = "https://www.eadi.org/network/membership/student-membership"
+checked = 2027-01-01
+majors = ["psychology", "business"]
+
+[[offers]]
+name = "NASUWT student teacher membership"
+category = "career"
+summary = "Free union membership for student and trainee teachers throughout initial teacher training with advice and resources."
+who = "Student and trainee teachers (UK)"
+how = "Sign up online on the NASUWT student hub page."
+limits = "Free throughout initial teacher training."
+source = "https://www.nasuwt.org.uk/advice/student-hub/why-student-teachers-should-join.html"
+checked = 2027-01-01
+countries = ["GB"]
+majors = ["education"]
+
+[[offers]]
+name = "IEU NSW/ACT student teacher membership"
+category = "career"
+summary = "Free Independent Education Union membership for tertiary education students plus discounted first year of teaching."
+who = "Tertiary student teachers (NSW and ACT, Australia)"
+how = "Apply through the IEU NSW/ACT student teachers page."
+limits = "Discounted rate applies after graduation in first year of teaching."
+source = "https://www.ieu.asn.au/why-join-us/student-teachers/"
+checked = 2027-01-01
+countries = ["AU"]
+majors = ["education"]
+
+[[offers]]
+name = "IEU South Australia student teacher membership"
+category = "career"
+summary = "Free union membership for pre-service teachers in South Australia with discounted first year of full membership after graduating."
+who = "Pre-service teachers in South Australia"
+how = "Join online through the IEU SA website."
+limits = "Not eligible if employed as a teacher; does not cover industrial matters; valid for course duration (50% off first year of teaching)."
+source = "https://ieusa.org.au/student-associate-membership/"
+checked = 2027-01-01
+countries = ["AU"]
+majors = ["education"]
+
+[[offers]]
+name = "Solid Edge Student Edition"
+category = "software"
+summary = "Free professional 3D CAD and CAM Pro Student Edition software plus on-demand tutorials, courses, and certifications."
+who = "Active learners from elementary school to university and self-learners"
+how = "Register and download from the Siemens Solid Edge students page."
+limits = "Academic coursework only; files cannot be opened in commercial Solid Edge and 2D drawings are watermarked."
+source = "https://solidedge.siemens.com/en/solutions/users/students/"
+checked = 2027-01-01
+majors = ["engineering", "design"]
+
+[[offers]]
+name = "SimScale Academic Plan"
+category = "software"
+summary = "Free cloud-native CFD, FEA, and thermal simulation software with 1,000 core hours and private projects."
+who = "Students writing a thesis or dissertation (plus educators/researchers evaluating SimScale)"
+how = "Sign up via the SimScale Academic Program page."
+limits = "12-month access (3 months for educators/researchers), 1,000 core hours, non-commercial use; excludes advanced solvers (LBM, PWC, EMag, SPH, Marc)."
+source = "https://www.simscale.com/academic-program/"
+checked = 2027-01-01
+majors = ["engineering"]
+
+[[offers]]
+name = "SCIA Engineer student licence"
+category = "software"
+summary = "Free structural engineering software student licence plus free student training resources."
+who = "Engineering students"
+how = "Request via the form linked on SCIA's education page using an approved academic email (or submit a scanned student card)."
+limits = "1-year renewable licence for non-commercial use only; .ESAD files cannot convert to commercial .ESA and print-outs are watermarked."
+source = "https://www.scia.net/en/education"
+checked = 2027-01-01
+majors = ["engineering", "architecture"]
+
+[[offers]]
+name = "IChemE student membership"
+category = "career"
+summary = "Free IChemE membership with digital The Chemical Engineer, AccessEngineering, Knovel, journals, Mentor Match, and IChemE Connect."
+who = "Undergrad and postgrad students in chemical, biochemical, process engineering, or related subjects"
+how = "Join online through the IChemE subscription rates page."
+limits = "Undergrads must not have held non-student IChemE membership before; postgrads apply for free Associate or Affiliate membership."
+source = "https://www.icheme.org/membership/membership-grades/student-member/"
+checked = 2027-01-01
+majors = ["engineering", "science"]
+
+[[offers]]
+name = "CIBSE student membership"
+category = "career"
+summary = "Free membership for full-time STEM students with unlimited Knowledge Portal downloads and monthly CIBSE Journal."
+who = "Full-time students studying a STEM course"
+how = "Apply online through the CIBSE student membership page."
+limits = "Full-time students only (part-time £46); requires proof of enrolment with course dates; auto-upgrades to Graduate membership when course ends."
+source = "https://www.cibse.org/membership-registration/join-cibse/student-1/"
+checked = 2027-01-01
+majors = ["engineering", "architecture"]
+
+[[offers]]
+name = "Chartered Institute of Building student membership"
+category = "career"
+summary = "Free Chartered Institute of Building student membership with industry resources, insights, and career connections."
+who = "Full-time or part-time construction/built environment students aged 18+ worldwide"
+how = "Complete the online Student Membership application on ciob.org."
+limits = "Must be aged 18+ with at least 8 weeks remaining on your course; not a Chartered grade and carries no post-nominals."
+source = "https://www.ciob.org/membership/student"
+checked = 2027-01-01
+majors = ["architecture"]
+
+[[offers]]
+name = "Benchling for academics"
+category = "software"
+summary = "Free cloud platform for molecular biology (CRISPR, cloning, alignments, primers) and electronic lab notebooks for academic collaboration."
+who = "Academic researchers, educators, and university students"
+how = "Sign up on the Benchling Academic page."
+limits = "Free academic plan includes Notebook and Molecular Biology (excludes Inventory and Registry); Benchling AI is 'free to try' for verified accounts."
+source = "https://www.benchling.com/academic"
+checked = 2027-01-01
+majors = ["science", "health"]
+
+[[offers]]
+name = "OriginPro Learning Edition"
+category = "software"
+summary = "Free promotional OriginPro Learning Edition for graphing and data analysis with a valid university email."
+who = "Full-time high school, undergraduate and graduate students in selected countries"
+how = "Submit university details on the OriginLab Learning Edition page."
+limits = "Limited-time promo in selected countries; 6-month license node-locked to 1 computer; 12-window limit per project; no faculty/staff/post-docs."
+source = "https://www.originlab.com/originprolearning.aspx"
+checked = 2027-01-01
+countries = ["CN", "IN", "ID", "PK", "RU", "SA", "ZA", "UA", "VN"]
+majors = ["science", "engineering", "data"]
+
+[[offers]]
+name = "Royal Statistical Society e-Student membership"
+category = "career"
+summary = "Free Royal Statistical Society e-Student membership with online access to current and back issues of Significance magazine."
+who = "Full-time students and full/part-time PhD students worldwide"
+how = "Register online on the RSS e-Student membership page."
+source = "https://rss.org.uk/membership/join-us/e-student/"
+checked = 2027-01-01
+majors = ["data", "psychology"]
+
+[[offers]]
+name = "Alteryx student licence"
+category = "software"
+summary = "Renewable free 1-year Alteryx Designer license with Intelligence Suite, self-guided learning materials, and certifications."
+who = "Current university and college students"
+how = "Verify student status via SheerID from the Alteryx SparkED students page."
+limits = "1-year license, renewable while a student."
+source = "https://www.alteryx.com/sparked/learning-programs/students"
+checked = 2027-01-01
+majors = ["data", "business"]
+
+[[offers]]
+name = "AICPA accounting student membership"
+category = "career"
+summary = "Free AICPA Student Affiliate membership with CPA exam prep tools, career resources, and networking via ThisWayToCPA."
+who = "Full- or part-time high school, college, or university students worldwide"
+how = "Sign up online at thiswaytocpa.com/join-aicpa/."
+limits = "Not eligible if you no longer attend college/university or already qualify for a CPA license."
+source = "https://www.thiswaytocpa.com/join-aicpa/"
+checked = 2027-01-01
+majors = ["business"]
+
+[[offers]]
+name = "Institute of Internal Auditors student membership"
+category = "career"
+summary = "Free Institute of Internal Auditors student membership with professional networking and internal audit resources."
+who = "Undergrad or grad students in the US, Canada, or Caribbean enrolled in 6+ credits"
+how = "Create an IIA account and submit the Student Application with an unofficial transcript or class schedule."
+limits = "Free up to 6 years; must reapply annually; students outside US/Canada/Caribbean must check their local IIA National Institute."
+source = "https://www.theiia.org/en/membership/student/"
+checked = 2027-01-01
+countries = ["US", "CA", "AG", "AW", "BB", "BS", "BZ", "CW", "DM", "GD", "GY", "HT", "JM", "KN", "KY", "LC", "SR", "TT", "VC"]
+majors = ["business"]
+
+[[offers]]
+name = "Chartered Institute of Linguists student membership"
+category = "career"
+summary = "Free Chartered Institute of Linguists membership with digital access to The Linguist journal and full archive."
+who = "Language undergraduate and postgraduate students (UK and overseas)"
+how = "Create an account on ciol.org.uk and upload official letterhead enrolment confirmation showing course title and dates."
+limits = "Active until your anticipated course completion date; requires personal email address and official enrolment proof."
+source = "https://www.ciol.org.uk/student-affiliate"
+checked = 2027-01-01
+majors = ["humanities"]
+
+[[offers]]
+name = "Museo Reina Sofía entry (Madrid)"
+category = "culture"
+summary = "Free admission to Madrid's national museum of 20th-century art upon presenting valid student accreditation."
+who = "Students 25 and under (ISIC recommended); 25+ in Fine Arts, Conservation, History, or Art History"
+how = "Collect free ticket at ticket office with valid dated student ID plus passport/ID."
+limits = "Ticket office only on day of visit; ID must show expiry date; non-Latin-script IDs need ISIC or certified translation."
+source = "https://www.museoreinasofia.es/en/visit/opening-times/discounts/"
+checked = 2027-01-01
+countries = ["ES"]
+majors = []
+
+[[offers]]
+name = "Uffizi Galleries entry (Florence)"
+category = "culture"
+summary = "Free admission to Uffizi Galleries in Florence for eligible EU university students in art, architecture, and archaeology."
+who = "EU undergrad, MA, PhD, post-doc students in eligible art/architecture/heritage fields"
+how = "Show a valid current-year certificate of enrollment in Italian or English when picking up tickets."
+limits = "EU institutions in specified art, architecture, heritage, or archaeology programs only; NO ISIC cards accepted."
+source = "https://www.uffizi.it/en/pages/free-admission-teachers-students"
+checked = 2027-01-01
+countries = ["IT"]
+majors = ["design", "architecture", "humanities"]
+
+[[offers]]
+name = "Craft Education plan"
+category = "software"
+summary = "Free Craft Education plan for taking lecture notes, writing papers, organizing materials, and collaborating."
+who = "Students and educators with a valid school email"
+how = "Claim your free Education plan on craft.do/education with a school email."
+limits = "Valid for 12 months with annual re-verification (unlimited renewals while enrolled); up to 250 GB storage; Team plans are paid."
+source = "https://www.craft.do/education"
+checked = 2027-01-01
+majors = []
+
+[[offers]]
+name = "INAH museums and archaeological sites entry"
+category = "culture"
+summary = "Free entry to the 165 museums of the national institute INAH, and to its monuments and archaeological sites."
+who = "Students currently enrolled."
+how = "Take your student ID. The page does not say which papers they ask for."
+limits = "Only places run by INAH."
+source = "https://www.inah.gob.mx/red-de-museos"
+checked = 2027-01-01
+countries = ["MX"]
+majors = []
+
+[[offers]]
+name = "Good2Talk support line (Ontario, Nova Scotia)"
+category = "health"
+summary = "Free, confidential phone and text support for students, at any hour."
+who = "Post-secondary students in Ontario and Nova Scotia."
+how = "Call or text the Good2Talk line of your province, listed on the page."
+limits = "Ontario and Nova Scotia only."
+source = "https://good2talk.ca/"
+checked = 2027-01-01
+countries = ["CA"]
+majors = []
+
+[[offers]]
+name = "Nightline France listening line"
+category = "health"
+summary = "Free, anonymous listening service by phone or chat, run by trained students."
+who = "Students in France."
+how = "Call or open the chat on the site in the evening."
+limits = "Evenings only, 21:00 to 02:30."
+source = "https://www.nightline.fr/"
+checked = 2027-01-01
+countries = ["FR"]
+majors = []
+
+[[offers]]
+name = "Eudoxus textbooks (Εύδοξος)"
+category = "learning"
+summary = "The national service that gives undergraduates the textbooks for their courses."
+who = "Undergraduates at Greek public universities, church academies and military academies."
+how = "Log in to Eudoxus as a student, choose the books for your courses and collect them."
+limits = "Undergraduates only. The front page does not state a price."
+source = "https://eudoxus.gr/"
+checked = 2027-01-01
+countries = ["GR"]
+majors = []
+
+[[offers]]
+name = "One Nation One Subscription journals"
+category = "library"
+summary = "Access to journals of large international publishers, paid for by the Government of India."
+who = "Students, faculty and researchers at public higher education institutions."
+how = "Use the ONOS portal through your institution, which has to be registered there."
+limits = "Only institutions run by the central or a state government. The page does not state a price."
+source = "https://onos.gov.in/about"
+checked = 2027-01-01
+countries = ["IN"]
+majors = []
+
+[[offers]]
+name = "Passe Fácil Estudantil buses (Rio Grande do Sul)"
+category = "transport"
+summary = "Free buses, Trensurb trains and ferries between towns in the metropolitan areas; elsewhere, money towards the fare."
+who = "Students who live in one town of Rio Grande do Sul and study in another, with low income."
+how = "Get the AERGS student card, sign the income statement with gov.br, then send your papers online."
+limits = "Family income up to 1.5 minimum wages per person. Outside the metropolitan areas it only pays part of the fare."
+source = "https://passefacilestudantil.com.br/"
+checked = 2027-01-01
+countries = ["BR"]
+majors = []
+
+[[offers]]
+name = "Santé Psy Étudiant psychologist sessions"
+category = "health"
+summary = "Up to 12 free sessions a year with a psychologist of your choice, paid for by the state."
+who = "Every student in higher education in France."
+how = "Check that you qualify on santepsy.etudiant.gouv.fr with your student card, pick a partner psychologist and book. No doctor needed."
+limits = "12 sessions per academic year, 1 September to 31 August; partner psychologists only."
+source = "https://u-paris.fr/service-sante/sante-psy-etudiant-au-sse/"
+checked = 2027-01-01
+countries = ["FR"]
+majors = []
+
+[[offers]]
+name = "State museums entry (Musei statali)"
+category = "culture"
+summary = "Free entry to Italy's state museums, monuments and archaeological areas."
+who = "EU students of architecture, heritage, education, fine arts, or literature with archaeology or art history."
+how = "Show your enrolment certificate for the current academic year at the ticket office."
+limits = "State-run places only. Your school must be in the EU."
+source = "https://www.turismoroma.it/it/luoghi/musei-monumenti-e-aree-archeologiche-statali-ingresso-gratuito-e-agevolazioni"
+checked = 2027-01-01
+countries = ["IT"]
+majors = ["architecture", "design", "education", "humanities"]

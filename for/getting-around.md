@@ -3,7 +3,11 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-500 offers · 476 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+501 offers · 476 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+
+## Open to students of any eligible school
+
+- [Passe Fácil Estudantil buses (Rio Grande do Sul)](https://passefacilestudantil.com.br/): Brazil only. Free buses, Trensurb trains and ferries between towns in the metropolitan areas; elsewhere, money towards the fare.
 
 ## United States · 315 schools
 

@@ -3,7 +3,13 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-2571 offers · 1956 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+2574 offers · 1956 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+
+## Open to students of any eligible school
+
+- [Good2Talk support line (Ontario, Nova Scotia)](https://good2talk.ca/): Canada only. Free, confidential phone and text support for students, at any hour.
+- [Nightline France listening line](https://www.nightline.fr/): France only. Free, anonymous listening service by phone or chat, run by trained students.
+- [Santé Psy Étudiant psychologist sessions](https://u-paris.fr/service-sante/sante-psy-etudiant-au-sse/): France only. Up to 12 free sessions a year with a psychologist of your choice, paid for by the state.
 
 ## United States · 1086 schools
 

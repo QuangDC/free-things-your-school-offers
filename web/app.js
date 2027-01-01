@@ -40,7 +40,7 @@ if (kind === 'school' || kind === 'any') {
     if (!m) return;
     try { anyone ??= await (await fetch(up + 'any.json')).json(); } catch { return; }
     if (now !== turn) return;
-    const own = anyone.filter(o => !o.pack && o.m.includes(m)), pack = anyone.filter(o => o.pack && o.m.includes(m)).length;
+    const here = document.body.dataset.country, own = anyone.filter(o => !o.pack && o.m.includes(m) && (!o.c.length || o.c.includes(here))), pack = anyone.filter(o => o.pack && o.m.includes(m)).length;
     if (own.length) { const ul = el('ul', { className: 'list more' }); ul.innerHTML = own.map(o => o.html).join(''); box.append(ul); }
     if (pack) box.append(el('p', { className: 'more' }, `${pack} more tools for this subject come with one GitHub sign-up. `, el('a', { href: up + 'any.html#pack' }, 'See the pack')));
   };

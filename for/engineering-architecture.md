@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-298 offers · 213 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+300 offers · 213 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -16,6 +16,8 @@
 - [Lumion Student](https://lumion.com/product/students): Turn 3D building models into images and video. Same tools as Lumion Pro.
 - [Shapr3D education licence](https://www.shapr3d.com/education): 3D modelling on iPad, Mac and Windows.
 - [PTC Creo for students](https://www.ptc.com/en/education/free-software): CAD software for designing parts and machines.
+- [SCIA Engineer student licence](https://www.scia.net/en/education): Free structural engineering software student licence plus free student training resources.
+- [IChemE student membership](https://www.icheme.org/membership/membership-grades/student-member/): Free IChemE membership with digital The Chemical Engineer, AccessEngineering, Knovel, journals, Mentor Match, and IChemE Connect.
 
 ## United States · 99 schools
 

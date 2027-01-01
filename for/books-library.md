@@ -3,7 +3,12 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-315 offers · 294 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+317 offers · 294 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+
+## Open to students of any eligible school
+
+- [Eudoxus textbooks (Εύδοξος)](https://eudoxus.gr/): Greece only. The national service that gives undergraduates the textbooks for their courses.
+- [One Nation One Subscription journals](https://onos.gov.in/about): India only. Access to journals of large international publishers, paid for by the Government of India.
 
 ## United States · 88 schools
 

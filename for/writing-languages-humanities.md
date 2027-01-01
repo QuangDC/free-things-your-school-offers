@@ -3,12 +3,15 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-409 offers · 334 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+412 offers · 334 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Xojo Pro](https://education.github.com/pack): Build desktop, web and mobile apps with one language.
 - [POEditor Plus](https://education.github.com/pack): Translate your app into other languages.
+- [Museo Reina Sofía entry (Madrid)](https://www.museoreinasofia.es/en/visit/opening-times/discounts/): Spain only. Free admission to Madrid's national museum of 20th-century art upon presenting valid student accreditation.
+- [INAH museums and archaeological sites entry](https://www.inah.gob.mx/red-de-museos): Mexico only. Free entry to the 165 museums of the national institute INAH, and to its monuments and archaeological sites.
+- [State museums entry (Musei statali)](https://www.turismoroma.it/it/luoghi/musei-monumenti-e-aree-archeologiche-statali-ingresso-gratuito-e-agevolazioni): Italy only. Free entry to Italy's state museums, monuments and archaeological areas.
 
 ## United States · 175 schools
 

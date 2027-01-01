@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1397 offers · 1206 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1398 offers · 1206 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -19,6 +19,7 @@
 - [Interview Cake](https://education.github.com/pack): Practice for programming job interviews.
 - [AlgoExpert questions](https://education.github.com/pack): Practice questions for programming job interviews.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
+- [Eudoxus textbooks (Εύδοξος)](https://eudoxus.gr/): Greece only. The national service that gives undergraduates the textbooks for their courses.
 
 ## United States · 889 schools
 

@@ -38,6 +38,8 @@ An automatic check reads your file and says in plain words if something is missi
 
 **Categories:** software, cloud, storage, ai, learning, library, news, hardware, transport, health, food, culture, printing, career, other.
 
+**Free for students of many schools?** Those offers live in `schools/any-school.toml`. They can have two more lines: `countries = ["MX"]` when an offer only holds in some countries, and `majors = ["law"]` when it is only for some subjects (`majors = []` means every subject). The short names of the subjects are in [majors.py](majors.py).
+
 The groups by field of study and by need are made from the words in your entry. If something lands in the wrong group, the rules are in [groups.py](groups.py).
 
 ## Fix or refresh an entry

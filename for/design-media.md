@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-337 offers · 280 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+339 offers · 280 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -18,6 +18,8 @@
 - [Neve WordPress theme](https://education.github.com/pack): A ready-made design for a WordPress website.
 - [Lumion Student](https://lumion.com/product/students): Turn 3D building models into images and video. Same tools as Lumion Pro.
 - [Axure RP for students](https://www.axure.com/edu): Make clickable prototypes of apps and websites.
+- [Museo Reina Sofía entry (Madrid)](https://www.museoreinasofia.es/en/visit/opening-times/discounts/): Spain only. Free admission to Madrid's national museum of 20th-century art upon presenting valid student accreditation.
+- [Uffizi Galleries entry (Florence)](https://www.uffizi.it/en/pages/free-admission-teachers-students): Italy only. Free admission to Uffizi Galleries in Florence for eligible EU university students in art, architecture, and archaeology.
 
 ## United States · 199 schools
 

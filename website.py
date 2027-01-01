@@ -13,13 +13,13 @@ import tomllib
 import unicodedata
 from html import escape as esc
 
-from build import CHECKS, COUNTRIES, ROOT, mark
+from build import CHECKS, COUNTRIES, ROOT, mark, only
 from groups import NEEDS, STUDY, groups_of
 from majors import MAJORS, majors_of
 
 OUT = ROOT / "_site"
 REPO = "https://github.com/QuangDC/free-things-your-school-offers"
-ORDER = ["office-notes-storage", "ai-tools", "laptops-equipment", "books-library", "printing", "getting-around", "food", "health", "help-with-classes", "job-hunting", "legal-tax-money", "fun-culture", "majors", "other"]
+ORDER = ["office-notes-storage", "ai-tools", "laptops-equipment", "books-library", "printing", "getting-around", "food", "health", "help-with-classes", "memberships", "job-hunting", "legal-tax-money", "fun-culture", "majors", "other"]
 TITLES = {g[0]: g[1] for g in NEEDS} | {"majors": "Tools for certain majors", "other": "Everything else"}
 STUDY_SLUGS = {g[0] for g in STUDY}
 SMALL = {"of", "the", "and", "at", "in", "for", "de", "des", "du", "la", "le", "di", "da", "do", "und", "fur", "et", "y", "e"}
@@ -92,12 +92,13 @@ def facts(o):
     return [(k, v) for k, v in rows if v]
 
 
-def item(o, open_):
+def item(o, open_, where=True):
+    """where: say in which countries an offer for any school holds."""
     s, label, why = state(o)
     day = o["checked"]
     body = "".join(f"<dt>{k}</dt><dd>{esc(v)}</dd>" for k, v in facts(o)) + (f"<dt>Cost</dt><dd>{why}</dd>" if why else "")
     return (f'<li data-m="{" ".join(o["majors"])}"><details{" open" if open_ else ""}><summary><b>{esc(o["name"])}</b> <i class="{s}">{label}</i>'
-            f'<span>{esc(sentence(o["summary"]))}</span></summary><dl>{body}</dl>'
+            f'<span>{esc((only(o) if where else "") + sentence(o["summary"]))}</span></summary><dl>{body}</dl>'
             f'<p><a class="go" href="{esc(o["source"])}" rel="noopener">Open the official page</a> <small>Checked {day.day} {day:%b %Y}</small></p></details></li>')
 
 
@@ -105,7 +106,7 @@ def sections(offers):
     parts = {}
     for o in offers:
         needs = [g for g in o["groups"] if g not in STUDY_SLUGS and g != "other"]
-        parts.setdefault(needs[0] if needs else "majors" if set(o["groups"]) & STUDY_SLUGS else "other", []).append(o)
+        parts.setdefault(needs[0] if needs else "majors" if set(o["groups"]) & STUDY_SLUGS or o["majors"] else "other", []).append(o)
     few, out = len(offers) <= 5, []
     for g in ORDER:
         if g in parts:
@@ -119,7 +120,7 @@ def page(path, title, about, body, kind=""):
     html = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<title>{esc(title)}</title><meta name="description" content="{esc(about)}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(about)}">'
             f'<meta name="color-scheme" content="light dark"><link rel="icon" href="{up}icon.svg"><link rel="stylesheet" href="{up}style.css"><script defer src="{up}app.js"></script></head>'
-            f'<body data-up="{up}" data-kind="{kind}"><header><a href="{up or "./"}">Free things your school offers</a></header><main>{body}</main>'
+            f'<body data-up="{up}" data-kind="{kind}"{f' data-country="{path[:2]}"' if kind == "school" else ""}><header><a href="{up or "./"}">Free things your school offers</a></header><main>{body}</main>'
             f'<footer><p>Most entries on this site were found and checked by software, not by a person. Open the official page before you count on one.</p>'
             f'<p><a href="{REPO}/issues/new/choose">Something is wrong or missing</a> <a href="{REPO}">How this list is made</a></p>'
             f'<p>Not run by, or connected to, any school or company named here.</p></footer></body></html>')
@@ -139,7 +140,7 @@ def main():
         for o in d["offers"]:
             o["link"] = CHECKS["offers"].get(f.relative_to(ROOT / "schools").as_posix() + "#" + o["name"], {})
             o["groups"] = groups_of(o)
-            o["majors"] = majors_of(o, o["groups"], d.get("name", ""))
+            o["majors"] = o["majors"] if "majors" in o else majors_of(o, o["groups"], d.get("name", ""))
         if f.name == "any-school.toml":
             anyone = d
         else:
@@ -152,6 +153,12 @@ def main():
         shutil.copy(f, OUT / f.name)
     (OUT / ".nojekyll").write_text("")
 
+    def land(c, subjects=False):
+        """What every student in this country gets, whatever the school; with subjects=True what only some majors get."""
+        L = sorted((o for o in anyone["offers"] if c in o.get("countries", []) and bool(o["majors"]) == subjects), key=lambda o: o["name"].lower())
+        title = f"For some subjects, at any school in {COUNTRIES[c]}" if subjects else f"For every student in {COUNTRIES[c]}"
+        return f'<section class="land"><h2>{esc(title)}</h2><ul class="list">{"".join(item(o, False, False) for o in L)}</ul></section>' if L else ""
+
     for d in schools:
         n, free = len(d["offers"]), sum(state(o)[0] == "free" for o in d["offers"])
         local = d.get("local_name", "") if d.get("local_name") != d["name"] else ""
@@ -162,15 +169,15 @@ def main():
              f'<h1>{esc(d["name"])}</h1>' + (f'<p class="local">{esc(local)}</p>' if local else "")
              + f'<p class="sub">{" and ".join(x for x in (count, ask) if x)} for students.</p><p class="links"><a href="{d["country"]}.html">{esc(COUNTRIES[d["country"]])}</a> <a href="{esc(d["website"])}" rel="noopener">School website</a></p>'
              .replace(f'href="{d["country"]}.html"', f'href="../{d["country"]}.html"')
-             + PICK + '<div id="mine"></div><div id="all">' + sections(d["offers"]) + '</div>'
-             + '<section id="any"><h2>Also free at any school</h2><p>Software and subscriptions you can ask for yourself. Some depend on your country or age. <a href="../any.html">See them all</a></p></section>', "school")
+             + PICK + '<div id="mine"></div><div id="all">' + sections(d["offers"]) + '</div>' + land(d["country"])
+             + '<section id="any"><h2>Also free at any school</h2><p>Software, subscriptions and memberships you can ask for yourself. Pick your subject above to see the ones for you. <a href="../any.html">See them all</a></p></section>', "school")
 
     pack = [o for o in anyone["offers"] if PACK in o["who"]]
     rest = [o for o in anyone["offers"] if PACK not in o["who"]]
     page("any.html", "Free for students at any school", "Software, subscriptions and tools every student can ask for, with official links.",
          '<h1>Free at any school</h1><p class="sub">Ask for these yourself. Most want proof that you are a student, and some depend on your country or age.</p>' + PICK + '<div id="mine"></div><div id="all">' + sections(rest)
          + f'</div><section id="pack"><h2>{PACK}</h2><p>One sign-up on GitHub opens all {len(pack)} of these. Mostly for people who write code.</p><p id="fits"></p><ul class="list">{"".join(item(o, False) for o in sorted(pack, key=lambda o: o["name"].lower()))}</ul></section>', "any")
-    (OUT / "any.json").write_text(json.dumps([{"m": o["majors"], "pack": PACK in o["who"], "html": item(o, False)} for o in sorted(anyone["offers"], key=lambda o: o["name"].lower())], ensure_ascii=False, separators=(",", ":")), "utf-8")
+    (OUT / "any.json").write_text(json.dumps([{"m": o["majors"], "c": o.get("countries", []), "pack": PACK in o["who"], "html": item(o, False)} for o in sorted(anyone["offers"], key=lambda o: o["name"].lower())], ensure_ascii=False, separators=(",", ":")), "utf-8")
 
     by = {}
     for d in schools:
@@ -178,7 +185,7 @@ def main():
     for c, L in by.items():
         rows = "".join(f'<li><a href="{d["path"]}">{esc(d["name"])}</a> <small>{len(d["offers"])}{" · " + esc(d["local_name"]) if d.get("local_name") and d["local_name"] != d["name"] else ""}</small></li>' for d in sorted(L, key=lambda d: plain(d["name"])))
         page(f"{c}.html", f"Free things for students in {COUNTRIES[c]}", f"What {len(L)} schools in {COUNTRIES[c]} give their students for free.",
-             f'<h1>{esc(COUNTRIES[c])}</h1><p class="sub">{len(L)} school{"s" * (len(L) != 1)}. The number is how many things we found.</p><ul class="names">{rows}</ul>')
+             f'<h1>{esc(COUNTRIES[c])}</h1><p class="sub">{len(L)} school{"s" * (len(L) != 1)}. The number is how many things we found.</p>{land(c)}{land(c, True)}<h2>Schools</h2><ul class="names">{rows}</ul>')
     (OUT / "schools.json").write_text(json.dumps({"countries": {c: COUNTRIES[c] for c in by}, "schools": [[d["path"][3:-5], d["country"], d["name"], d.get("local_name", ""), nicknames(d), len(d["offers"]), more_words(d)] for d in schools]}, ensure_ascii=False, separators=(",", ":")), "utf-8")
 
     total = sum(len(d["offers"]) for d in schools)

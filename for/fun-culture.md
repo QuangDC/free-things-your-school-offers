@@ -3,7 +3,14 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-234 offers · 196 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+238 offers · 196 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+
+## Open to students of any eligible school
+
+- [Museo Reina Sofía entry (Madrid)](https://www.museoreinasofia.es/en/visit/opening-times/discounts/): Spain only. Free admission to Madrid's national museum of 20th-century art upon presenting valid student accreditation.
+- [Uffizi Galleries entry (Florence)](https://www.uffizi.it/en/pages/free-admission-teachers-students): Italy only. Free admission to Uffizi Galleries in Florence for eligible EU university students in art, architecture, and archaeology.
+- [INAH museums and archaeological sites entry](https://www.inah.gob.mx/red-de-museos): Mexico only. Free entry to the 165 museums of the national institute INAH, and to its monuments and archaeological sites.
+- [State museums entry (Musei statali)](https://www.turismoroma.it/it/luoghi/musei-monumenti-e-aree-archeologiche-statali-ingresso-gratuito-e-agevolazioni): Italy only. Free entry to Italy's state museums, monuments and archaeological areas.
 
 ## United States · 94 schools
 

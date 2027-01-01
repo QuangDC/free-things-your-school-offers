@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-550 offers · 310 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+551 offers · 310 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -19,6 +19,7 @@
 - [SQLGate](https://education.github.com/pack): Work with databases on Windows.
 - [PopSQL Premium](https://education.github.com/pack): Write and share database queries.
 - [Appfigures](https://education.github.com/pack): Statistics about apps in the app stores.
+- [Royal Statistical Society e-Student membership](https://rss.org.uk/membership/join-us/e-student/): Free Royal Statistical Society e-Student membership with online access to current and back issues of Significance magazine.
 
 ## United States · 169 schools
 

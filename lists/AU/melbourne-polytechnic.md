@@ -9,6 +9,6 @@
 
 - **[Counselling](https://www.melbournepolytechnic.edu.au/students/services-and-support/counselling/)**: Confidential short-term wellbeing support and one-to-one counselling in person, online, or by phone. Short-term support. Contact the Student Wellbeing & Counselling Service. *For: All enrolled Melbourne Polytechnic students.* Checked 2026-12-31 ✅ 🤖
 
-## Finding a job · 1
+## Student memberships · 1
 
-- **[ACS student membership](https://www.melbournepolytechnic.edu.au/study/bachelor/information-technology/)**: Complimentary Student Supported Membership (SSM) with the Australian Computer Society during your studies. Bachelor of IT students only; valid for the duration of studies. *For: Melbourne Polytechnic Bachelor of Information Technology students.* Checked 2026-12-31 ✅ 🤖
+- **[ACS student membership](https://www.melbournepolytechnic.edu.au/study/bachelor/information-technology/)**: Complimentary Student Supported Membership (SSM) with the Australian Computer Society during your studies. Bachelor of IT students only; valid for the duration of studies. *For: Melbourne Polytechnic Bachelor of Information Technology students.* Also for: Finding a job. Checked 2026-12-31 ✅ 🤖
