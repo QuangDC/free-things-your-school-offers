@@ -1,0 +1,23 @@
+name = "Chiba Institute of Science"
+country = "JP"
+website = "https://www.cis.ac.jp/"
+
+[[offers]]
+name = "Doctor & psychiatrist consultation (医師による無料相談)"
+category = "health"
+summary = "Free consultations with the school physician and psychiatrist."
+who = "Chiba Institute of Science students"
+how = "Check the health consultation schedule PDF on the health announcement page."
+source = "https://www.cis.ac.jp/news-health/news-health-4468/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Learning support (学修支援)"
+category = "learning"
+summary = "Learning support services open to all students across every year and department without needing an appointment."
+who = "All Chiba Institute of Science students (all years and departments)"
+how = "Drop in with no appointment needed; check campus notice boards or the portal for announcements."
+source = "https://www.cis.ac.jp/student/learning-support/"
+checked = 2027-01-01
+found_by = "script"

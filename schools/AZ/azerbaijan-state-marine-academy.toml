@@ -1,0 +1,13 @@
+name = "Azerbaijan State Marine Academy"
+country = "AZ"
+website = "http://www.adda.edu.az/"
+
+[[offers]]
+name = "Weekend cultural tours (pulsuz gəzinti turları)"
+category = "culture"
+summary = "Weekend excursions to theatres, museums, exhibitions, and historic sites organized free of charge by the Academy for students' leisure time."
+who = "Azerbaijan State Marine Academy students"
+limits = "Held on weekends."
+source = "https://www.adda.edu.az/az/content/9/"
+checked = 2027-01-01
+found_by = "script"

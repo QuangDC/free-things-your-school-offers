@@ -12,3 +12,14 @@ limits = "Cork campuses only"
 source = "https://www.mtu.ie/student-services/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Tutoring (Academic Learning Centre)"
+category = "learning"
+summary = "Subject-specific academic support, mentoring and coaching, study and writing skills help, and tailored in-class workshops."
+who = "Students on all MTU Cork campuses"
+how = "Book via the ALC website or email academiclearningcentre@mtu.ie."
+limits = "Available on Cork campuses."
+source = "https://www.mtu.ie/student-services/"
+checked = 2027-01-01
+found_by = "script"

@@ -23,3 +23,14 @@ limits = "Each participation gives Sab's (rewards); some activities need registr
 source = "https://www.utoulouse.fr/vie-etudiante-et-associative/les-parentheses-dhiver-animations-gratuites"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Osteopathy (Consultations gratuites d'ostéopathie)"
+category = "health"
+summary = "Free weekly 1-hour individual osteopathy consultations supervised by osteopaths."
+who = "Université de Toulouse students"
+how = "Register on Affluences with your university email; sessions are held Tuesdays and Fridays (10:00–16:00) in building U5 (MEP)."
+limits = "Running Sep 7, 2026 to Apr 30, 2027; weekly 1-hour individual sessions."
+source = "https://www.utoulouse.fr/campus/consultations-gratuites-dosteopathie"
+checked = 2027-01-01
+found_by = "script"

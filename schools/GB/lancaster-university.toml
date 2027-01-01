@@ -31,3 +31,14 @@ how = "Book sessions or take the online courses."
 source = "https://www.lancaster.ac.uk/embed-digital/digital-essentials/accessing-software-and-it-equipment/index.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "AppsAnywhere software portal"
+category = "software"
+summary = "Free access to hundreds of site-licensed software titles (such as SPSS and Adobe products) via AppsAnywhere."
+who = "Lancaster University members (students and staff)"
+how = "Launch via AppsAnywhere on Windows PCs, or via MyLab in a web browser on Mac/Chromebook."
+limits = "Off-campus use of some titles may require VPN or MyLab."
+source = "https://www.lancaster.ac.uk/embed-digital/digital-essentials/accessing-software-and-it-equipment/index.php"
+checked = 2027-01-01
+found_by = "script"

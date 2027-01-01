@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # China mainland
 
-**49 offers · 28 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**50 offers · 29 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -13,6 +13,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Guangdong University of Finance and Economics](CN/guangdong-university-of-finance-and-economics.md)** · 1 offer, 1 software and subscriptions
 - **[Guilin College](CN/guilin-college.md)** · 2 offers, 2 software and subscriptions
 - **[Hebei North University](CN/hebei-north-university.md)** · 2 offers, 2 software and subscriptions
+- **[Henan Institute of Science and Technology](CN/henan-institute-of-science-and-technology.md)** · 1 offer, 1 software and subscriptions
 - **[Huaqiao University](CN/huaqiao-university.md)** · 1 offer
 - **[Huazhong University of Science and Technology](CN/huazhong-university-of-science-and-technology.md)** · 4 offers, 4 software and subscriptions
 - **[Jiujiang University](CN/jiujiang-university.md)** · 2 offers, 2 software and subscriptions

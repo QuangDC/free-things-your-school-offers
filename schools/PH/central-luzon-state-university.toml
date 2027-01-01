@@ -1,0 +1,13 @@
+name = "Central Luzon State University"
+country = "PH"
+website = "https://clsu.edu.ph/"
+
+[[offers]]
+name = "Tennis court"
+category = "culture"
+summary = "On-campus tennis court located in front of the University Post Office, available for free use."
+who = "Central Luzon State University students, faculty, and other users"
+how = "Go to the Tennis Court in front of the University Post Office."
+source = "https://clsu.edu.ph/about-us/campus-life"
+checked = 2027-01-01
+found_by = "script"

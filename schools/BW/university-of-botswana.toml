@@ -1,0 +1,14 @@
+name = "University of Botswana"
+country = "BW"
+website = "http://www.ub.bw/"
+
+[[offers]]
+name = "Inter-library loans"
+category = "library"
+summary = "Free sourcing of research materials not held locally from partner libraries worldwide."
+who = "University of Botswana library users (researchers and students)"
+how = "Request via the UB Library Inter-library loans service."
+limits = "Only for materials not available within the UB library."
+source = "https://linyanti.ub.bw/library-services"
+checked = 2027-01-01
+found_by = "script"

@@ -40,3 +40,13 @@ how = "Drop in at the Iikaisskini Gathering Place, W650"
 source = "https://www.ulethbridge.ca/campus-life/dont-go-it-alone"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Period and pregnancy products (Campus Collective)"
+category = "health"
+summary = "Student-led safe space offering free pregnancy and menstrual products, sex-positive resources, peer mentorship, and support groups."
+who = "University of Lethbridge students"
+how = "Visit the Campus Collective (formerly Campus Women's Centre) on campus."
+source = "https://www.ulethbridge.ca/campus-life/dont-go-it-alone"
+checked = 2027-01-01
+found_by = "script"

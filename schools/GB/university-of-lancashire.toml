@@ -41,3 +41,13 @@ how = "Self-refer, or use the weekday drop-in without an appointment"
 source = "https://www.lancashire.ac.uk/support/wellbeing"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Counselling service, Mental Health Advisors, weekday drop-in support (no appointment needed), wellbeing workshops, and referrals."
+who = "University of Lancashire students"
+how = "Attend the weekday drop-in with no appointment or self-refer for counselling, mental health, or wellbeing support."
+source = "https://www.lancashire.ac.uk/support/wellbeing"
+checked = 2027-01-01
+found_by = "script"

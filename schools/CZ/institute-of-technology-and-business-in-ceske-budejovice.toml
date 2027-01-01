@@ -1,0 +1,14 @@
+name = "Institute of Technology and Business in České Budějovice"
+country = "CZ"
+website = "https://www.vstecb.cz/"
+
+[[offers]]
+name = "Tutoring (Doučování)"
+category = "learning"
+summary = "Free tutoring in math, physics, statistics, and other Informatics & Natural Sciences courses."
+who = "VŠTE České Budějovice students"
+how = "Drop in at room D210P during scheduled consultation hours."
+limits = "Available during scheduled consultation hours at room D210P."
+source = "https://www.vstecb.cz/support-centre/"
+checked = 2027-01-01
+found_by = "script"

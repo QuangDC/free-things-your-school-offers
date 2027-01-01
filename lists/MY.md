@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Malaysia
 
-**28 offers · 15 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**30 offers · 17 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -13,7 +13,9 @@ Press a school to see what it offers, sorted by field of study.
 - **[Management and Science University](MY/management-and-science-university.md)** · 1 offer
 - **[New Era University College](MY/new-era-university-college.md)** · 1 offer
 - **[Quest International University](MY/quest-international-university.md)** · 1 offer
+- **[Southern University College](MY/southern-university-college.md)** · 1 offer
 - **[Taylor's University](MY/taylor-s-university.md)** · 1 offer
+- **[Universiti Kuala Lumpur](MY/universiti-kuala-lumpur.md)** · 1 offer
 - **[Universiti Teknologi Malaysia](MY/universiti-teknologi-malaysia.md)** · 1 offer
 - **[University of Cyberjaya](MY/university-of-cyberjaya.md)** · 4 offers, 1 software and subscriptions
 - **[University of Nottingham Malaysia](MY/university-of-nottingham-malaysia.md)** · 3 offers

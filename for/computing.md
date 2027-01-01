@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-149 offers · 76 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+154 offers · 80 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -122,6 +122,10 @@
 - **University of Edinburgh**: [Azure Dev Tools for Teaching](https://information-services.ed.ac.uk/computing/desktop-personal/software/main-software-deals/microsoft/azure) 🤖
 - **University of Westminster**: [Microsoft Azure DevTools software](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/microsoft-azure) 🤖
 
+## Belgium · 1 school
+
+- **Hasselt University**: [Microsoft Azure Dev Tools for Teaching](https://www.uhasselt.be/en/info-for/current-students/facilities-and-services/software-student) 🤖
+
 ## Brazil · 1 school
 
 - **Centro Universitário de Lins**: [Azure Dev Tools for Teaching](https://unilins.edu.br/microsoft/) 🤖
@@ -148,12 +152,14 @@
 
 - **Université d'Angers**: [Azure Dev Tools for Teaching](https://www.univ-angers.fr/fr/vie-des-campus/numerique/materiels-et-logiciels.html) 🤖
 
-## Germany · 4 schools
+## Germany · 6 schools
 
 - **Fachhochschule Erfurt**: [Azure Dev Tools for Teaching](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software) 🤖
 - **Hochschule Osnabrück**: [Microsoft Azure Dev Tools for Teaching](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖, [Virtual desktops](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖
 - **Hochschule Wismar**: [Microsoft Azure Dev Tools for Teaching](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/software-und-lizenzen/microsoft-azure-dev-tools-for-teaching/) 🤖, [VMware Horizon](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
-- **Westfälische Hochschule**: [Azure Dev Tools for Teaching](https://www.w-hs.de/win/service/softwarelizenzen/) 🤖
+- **Hochschule Worms**: [Microsoft Azure Dev Tools for Teaching](https://www.hs-worms.de/en/rechenzentrum/rz-faq/microsoft-azure-dev-tools-for-teaching/) 🤖
+- **University of Duisburg-Essen**: [Microsoft Azure Dev Tools for Teaching](https://www.uni-due.de/zim/services/software/microsoft-produkte.php) 🤖
+- **Westfälische Hochschule**: [Azure Dev Tools for Teaching](https://www.w-hs.de/win/service/softwarelizenzen/) 🤖, [Microsoft Azure software (Azure-Programm)](https://www.w-hs.de/win/service/softwarelizenzen/) 🤖
 
 ## Greece · 3 schools
 
@@ -168,6 +174,10 @@
 ## Ireland · 1 school
 
 - **University of Galway**: [Azure Dev Tools for Teaching](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖
+
+## Italy · 1 school
+
+- **University of Ferrara**: [Azure Dev Tools for Teaching](https://www.unife.it/it/studiare/servizi-online/microsoft-azure-dev-tools-for-teaching-e-azure-for-students) 🤖
 
 ## Kosovo · 1 school
 

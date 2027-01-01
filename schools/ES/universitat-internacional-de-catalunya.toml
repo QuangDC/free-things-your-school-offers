@@ -1,0 +1,13 @@
+name = "Universitat Internacional de Catalunya"
+country = "ES"
+website = "http://www.uic.es/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of Microsoft Office 365 (Word, Excel, PowerPoint, Outlook, OneDrive for Business)."
+who = "UIC Barcelona students (with @uic.es credentials)"
+how = "Log in at office.com with your username@uic.es and click Install apps > Microsoft 365 apps. Help: suport@uic.es or tel. 5112."
+source = "https://www.uic.es/en/university/services/advantages-and-discounts/microsoft-office-365"
+checked = 2027-01-01
+found_by = "script"

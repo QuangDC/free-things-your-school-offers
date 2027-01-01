@@ -1,0 +1,14 @@
+name = "East Central University"
+country = "US"
+website = "http://www.ecok.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual and group counseling at the Student Counseling Center (does not appear on transcripts or university records)."
+who = "All currently enrolled East Central University students"
+how = "Contact the ECU Student Counseling Center (Room 137, Memorial Student Union Building)."
+limits = "8 to 12 sessions per Fall and Spring semester; 4 to 6 sessions during Summer Term."
+source = "https://www.ecok.edu/current-students/student-services/student-counseling-center/frequently-asked-questions-about-counseling.php"
+checked = 2027-01-01
+found_by = "script"

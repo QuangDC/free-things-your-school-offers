@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Argentina
 
-**37 offers · 21 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**38 offers · 22 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -9,6 +9,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Universidad Argentina de la Empresa](AR/universidad-argentina-de-la-empresa.md)** · 1 offer
 - **[Universidad Católica de La Plata](AR/universidad-catolica-de-la-plata.md)** · 1 offer
 - **[Universidad Católica de Santa Fe](AR/universidad-catolica-de-santa-fe.md)** · 1 offer
+- **[Universidad de Belgrano](AR/universidad-de-belgrano.md)** · 1 offer
 - **[Universidad de Flores - Buenos Aires](AR/universidad-de-flores-buenos-aires.md)** · 3 offers
 - **[Universidad Juan Agustín Maza](AR/universidad-juan-agustin-maza.md)** · 1 offer
 - **[Universidad Nacional de Avellaneda](AR/universidad-nacional-de-avellaneda.md)** · 3 offers

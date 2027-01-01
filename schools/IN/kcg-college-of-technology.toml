@@ -1,0 +1,25 @@
+name = "KCG College of Technology"
+country = "IN"
+website = "https://kcgcollege.ac.in/"
+
+[[offers]]
+name = "Book bank (Hindustan Book Bank)"
+category = "library"
+summary = "Engineering textbooks lent free of cost or at a nominal charge for an entire semester."
+who = "Economically challenged students"
+how = "Borrow from Hindustan Book Bank branches in Chennai."
+limits = "Free or nominal charge; for one semester; economically challenged students."
+source = "https://kcgcollege.ac.in/campus-student-life/campus-facilities/hindustan-book-bank/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "Free medical services for minor illnesses from visiting doctors and a staff nurse."
+who = "Students"
+how = "Visit the campus clinic."
+limits = "Open Monday through Saturday; minor illnesses only (referred out for other care)."
+source = "https://kcgcollege.ac.in/campus-student-life/campus-facilities/campus-clinic/"
+checked = 2027-01-01
+found_by = "script"

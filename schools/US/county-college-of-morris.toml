@@ -1,0 +1,14 @@
+name = "County College of Morris"
+country = "US"
+website = "https://www.ccm.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free short-term personal counselling sessions for current students."
+who = "All current CCM students"
+how = "Contact the Center for Student Wellbeing."
+limits = "Short-term personal counseling; referred to community services if additional support is needed."
+source = "https://www.ccm.edu/student-support/center-for-student-wellbeing/frequently-asked-questions/"
+checked = 2027-01-01
+found_by = "script"

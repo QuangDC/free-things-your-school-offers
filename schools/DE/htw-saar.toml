@@ -65,3 +65,14 @@ limits = "Up to 5 PCs/Macs, 5 smartphones, and 5 tablets simultaneously."
 source = "https://www.htwsaar.de/studium-und-lehre/service-und-beratung/rund-ums-studium/software-und-literatur-angebote/microsoft"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "HERDT e-books (HERDT-Verlag)"
+category = "library"
+summary = "All e-books offered by HERDT Publishing House free of charge, downloadable as PDF."
+who = "All htw saar students and employees"
+how = "Register once at http://herdt-campus.de from an htw saar computer or while connected to the university network."
+limits = "IP-controlled: login only works from campus or the university network."
+source = "https://www.htwsaar.de/english/welcome/software-and-literature-resources-for-university-employees"
+checked = 2027-01-01
+found_by = "script"

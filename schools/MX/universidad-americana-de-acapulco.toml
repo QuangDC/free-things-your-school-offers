@@ -1,0 +1,14 @@
+name = "Universidad Americana de Acapulco"
+country = "MX"
+website = "http://www.uaa.edu.mx/"
+
+[[offers]]
+name = "English course & TOEFL (Certificación en Inglés)"
+category = "learning"
+summary = "Online 6-level English program with TOEFL certification included at no additional cost."
+who = "IT Administration students at the university"
+how = "Complete the 6-level online English system."
+limits = "6 online levels; listed for the IT Administration (Escolarizada / Live Digital Education) program."
+source = "https://uaa.edu.mx/oferta-educativa/administracion-de-tecnologias-de-la-informacion-escolarizada/"
+checked = 2027-01-01
+found_by = "script"

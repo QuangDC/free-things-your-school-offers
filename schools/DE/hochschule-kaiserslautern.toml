@@ -1,0 +1,14 @@
+name = "Hochschule Kaiserslautern"
+country = "DE"
+website = "https://www.hs-kl.de/"
+
+[[offers]]
+name = "Period products (Kostenlose Hygieneartikel)"
+category = "health"
+summary = "Free menstrual hygiene products available at all Hochschule Kaiserslautern campuses."
+who = "All members of Hochschule Kaiserslautern"
+how = "Available in campus restrooms (e.g. ground floor E-building in Kaiserslautern)."
+limits = "Available at Kaiserslautern, Zweibrücken, and Pirmasens campuses."
+source = "https://www.hs-kl.de/hochschule/referate-stabsstellen/gleichstellung/kostenlose-hygieneartikel-an-allen-standorten"
+checked = 2027-01-01
+found_by = "script"

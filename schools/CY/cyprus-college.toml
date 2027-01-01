@@ -1,0 +1,13 @@
+name = "Cyprus College"
+country = "CY"
+website = "http://www.cycollege.ac.cy/"
+
+[[offers]]
+name = "Counselling (Κ.Ε.ΨΥ.Π.Α.)"
+category = "health"
+summary = "Free, confidential individual and group counselling, psychotherapy, and self-development seminars."
+who = "Cyprus College students and staff"
+how = "Call 22559509 or email kepsypa@euc.ac.cy."
+source = "https://cycollege.ac.cy/el/health-wellness/kepsypa/"
+checked = 2027-01-01
+found_by = "script"

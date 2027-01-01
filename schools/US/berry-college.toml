@@ -1,0 +1,23 @@
+name = "Berry College"
+country = "US"
+website = "https://berry.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Browser-based Microsoft Office apps (Word, Excel, PowerPoint, OneNote, Outlook) plus downloadable Office 365 desktop option."
+who = "Berry College students"
+how = "Log into mail.office365.com and access Office 365 apps from the gear menu."
+source = "https://www.berry.edu/oit/hardware-and-software-policy"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual and group counseling, crisis resources, educational/outreach programs, and referral consultations."
+who = "Berry College students"
+how = "Visit the Counseling Center in the Ladd Center (Mon-Fri, 8 a.m. to 5 p.m.), walk in, or call (706) 236-2259."
+source = "https://www.berry.edu/student-life/resources/student-handbook/student-wellbeing"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Universiti Kuala Lumpur"
+country = "MY"
+website = "http://miit.unikl.edu.my/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential counselling for personal and academic concerns."
+who = "All UniKL students"
+how = "Contact UniKL's Counseling Service."
+source = "https://www.unikl.edu.my/campus-lifestyle/student-welfare/"
+checked = 2027-01-01
+found_by = "script"

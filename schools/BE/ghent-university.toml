@@ -1,0 +1,14 @@
+name = "Ghent University"
+country = "BE"
+website = "https://www.ugent.be/"
+
+[[offers]]
+name = "Academic Software portal"
+category = "software"
+summary = "Free download and installation of university-funded software titles on personal computers via Academic Software."
+who = "All Ghent University students"
+how = "Log in to the Academic Software website with your Ghent University email address and open 'My software'."
+limits = "Only titles under 'My software' are centrally funded and free; 'Add software' requires a faculty code or purchase."
+source = "https://www.ugent.be/student/en/ict/software-platforms/academic-software"
+checked = 2027-01-01
+found_by = "script"

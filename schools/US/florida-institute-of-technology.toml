@@ -1,0 +1,14 @@
+name = "Florida Institute of Technology"
+country = "US"
+website = "http://www.fit.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual counseling by appointment (typically biweekly) and group counseling for personal, stress, anxiety, or transition concerns."
+who = "Registered Florida Tech main-campus students (Melbourne campus)"
+how = "Request services at the Student Counseling Center or call (321) 674-8050."
+limits = "On-site at Melbourne campus only; individual sessions typically every other week unless determined otherwise by clinician."
+source = "https://www.fit.edu/student-counseling-center/services/"
+checked = 2027-01-01
+found_by = "script"

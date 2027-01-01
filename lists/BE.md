@@ -1,13 +1,15 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Belgium
 
-**27 offers · 15 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**31 offers · 17 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[Arts²](BE/arts2.md)** · 1 offer
 - **[Brussels Management School (ICHEC)](BE/brussels-management-school-ichec.md)** · 1 offer, 1 software and subscriptions
 - **[ECAM - Institut Supérieur Industriel](BE/ecam-institut-superieur-industriel.md)** · 1 offer
+- **[Ghent University](BE/ghent-university.md)** · 1 offer, 1 software and subscriptions
+- **[Hasselt University](BE/hasselt-university.md)** · 3 offers, 3 software and subscriptions
 - **[Haute École de la Province de Liège](BE/haute-ecole-de-la-province-de-liege.md)** · 1 offer
 - **[Hogeschool Gent](BE/hogeschool-gent.md)** · 4 offers, 2 software and subscriptions
 - **[Howest University of Applied Sciences](BE/howest-university-of-applied-sciences.md)** · 1 offer

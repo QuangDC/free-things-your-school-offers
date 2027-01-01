@@ -62,3 +62,24 @@ limits = "During Natatorium lap swim times only."
 source = "https://indianapolis.iu.edu/campus-life/athletics-recreation/"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "NCAA Division 1 athletic games"
+category = "culture"
+summary = "Free admission to cheer on IU Indianapolis men's and women's NCAA Division 1 athletic teams."
+who = "Students and campus community"
+how = "Attend home games listed under Athletics on the Campus Life page."
+source = "https://indianapolis.iu.edu/campus-life/athletics-recreation/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Lap swimming (Natatorium)"
+category = "health"
+summary = "Free lane reservation for lap swimming at the IU Indianapolis Natatorium."
+who = "Students and campus community"
+how = "Reserve a lane via the Natatorium link on the Campus Life page."
+limits = "During IU Indianapolis Natatorium lap swim times."
+source = "https://indianapolis.iu.edu/campus-life/athletics-recreation/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Lancaster University Ghana"
+country = "GH"
+website = "https://lancaster.edu.gh/"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Free access to 18,000+ expert-led online courses on LinkedIn Learning."
+who = "Students"
+how = "Sign in via the link on the Lancaster University Ghana library page."
+source = "https://lancaster.edu.gh/about-us/library/"
+checked = 2027-01-01
+found_by = "script"

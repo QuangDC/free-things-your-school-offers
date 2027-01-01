@@ -1,0 +1,14 @@
+name = "Eastern University"
+country = "BD"
+website = "http://www.easternuni.edu.bd/"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "On-campus medical consultations, routine check-ups, first aid, health advice, and essential medicines staffed by two MBBS doctors and a nurse."
+who = "All Eastern University students, faculty, and staff"
+how = "Visit the on-campus medical center (available six days a week)."
+limits = "Available six days a week."
+source = "https://www.easternuni.edu.bd/campus/medical"
+checked = 2027-01-01
+found_by = "script"

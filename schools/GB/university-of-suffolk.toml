@@ -20,3 +20,24 @@ who = "University of Suffolk students"
 source = "https://www.uos.ac.uk/life-at-suffolk/student-life/disability--wellbeing/support-and-advice-for-current-students/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "ReadWriteGold"
+category = "software"
+summary = "Free assistive software with speech-to-text, text-to-speech, and writing/spelling/grammar aids."
+who = "University of Suffolk students"
+how = "Access via Disability & Wellbeing support resources."
+source = "https://www.uos.ac.uk/life-at-suffolk/student-life/disability--wellbeing/support-and-advice-for-current-students/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Exploratory learning assessment"
+category = "learning"
+summary = "Free in-depth exploratory assessment with a Specialist Teacher Assessor for apprenticeship students."
+who = "Apprenticeship students encouraged to attend after screening"
+how = "Contact the Disability and Wellbeing Team via Minerva."
+limits = "Apprenticeship students only; exploratory only (does not give an SpLD diagnosis)."
+source = "https://www.uos.ac.uk/life-at-suffolk/student-life/disability--wellbeing/specific-learning-difficulties-faq/"
+checked = 2027-01-01
+found_by = "script"

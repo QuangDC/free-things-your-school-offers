@@ -1,0 +1,25 @@
+name = "American University in Cairo"
+country = "EG"
+website = "http://www.aucegypt.edu/"
+
+[[offers]]
+name = "Microsoft Copilot Chat"
+category = "ai"
+summary = "AI chat assistant for drafting, summarizing, and routine tasks with enterprise data protection via AUC's account."
+who = "American University in Cairo students, faculty, and staff"
+how = "Go to copilot.microsoft.com and sign in with your @aucegypt.edu account."
+limits = "Coursework use only as allowed by instructor; do not enter Restricted/sensitive data without DGSC approval."
+source = "https://www.aucegypt.edu/digital-transformation/software-catalog/AI-tools"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "NotebookLM"
+category = "ai"
+summary = "Google's AI notebook tool listed under AUC's Free AI Tools for students with an institutional Google account."
+who = "American University in Cairo students, faculty, and staff"
+how = "Go to notebook.google.com and sign in with your @aucegypt.edu Google account."
+limits = "Coursework use only as allowed by instructor; do not enter Restricted/sensitive data without DGSC approval."
+source = "https://www.aucegypt.edu/digital-transformation/software-catalog/AI-tools"
+checked = 2027-01-01
+found_by = "script"

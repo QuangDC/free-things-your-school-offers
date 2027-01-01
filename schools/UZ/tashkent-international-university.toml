@@ -1,0 +1,14 @@
+name = "Tashkent International University"
+country = "UZ"
+website = "http://www.tiu.uz/"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "First 10 A4 pages per day (B&W or colour) free for printing, copying, and scanning combined, at the library or Building A Room 105."
+who = "All Tashkent International University students"
+how = "Print from a library computer or your own USB drive at the library or Building A, 1st floor, Room 105 (Mon-Fri, 09:00-18:00)."
+limits = "10 pages per day combined across printing, copying, and scanning; extra pages on the same day are paid."
+source = "https://tiu.uz/en/current-students/it-services/printing/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Rajalakshmi Engineering College"
+country = "IN"
+website = "https://www.rajalakshmi.org/"
+
+[[offers]]
+name = "Zumba fitness training"
+category = "health"
+summary = "Free daily Zumba fitness classes led by certified instructors for hostel residents."
+who = "Hostel students only"
+how = "Attend morning sessions at the Recreation Center."
+limits = "Hostel students only; daily from 6:30 AM to 7:30 AM."
+source = "https://www.rajalakshmi.org/student-life"
+checked = 2027-01-01
+found_by = "script"

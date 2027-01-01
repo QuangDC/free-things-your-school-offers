@@ -1,0 +1,14 @@
+name = "Technische Hochschule Köln"
+country = "DE"
+website = "https://www.th-koeln.de/"
+
+[[offers]]
+name = "Sophos Home Premium"
+category = "software"
+summary = "Free antivirus software (Sophos Home Premium) for private devices through TH Köln's license agreement."
+who = "TH Köln students and staff"
+how = "Register on the Sophos landing page for NRW universities."
+limits = "Private devices only (not work devices); support is provided by Sophos only."
+source = "https://www.th-koeln.de/hochschule/sophos_28111.php"
+checked = 2027-01-01
+found_by = "script"

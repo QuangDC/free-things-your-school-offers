@@ -33,3 +33,14 @@ limits = "Research and teaching purposes only; listed on FB Wirtschaft und Infor
 source = "https://www.w-hs.de/win/service/softwarelizenzen/"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure software (Azure-Programm)"
+category = "software"
+summary = "Free licenses for many Microsoft software packages for research and teaching through the Microsoft Azure program."
+who = "Students and staff of Westfälische Hochschule (FB Wirtschaft und Informationstechnik)"
+how = "See the WHS Wiki for software and licenses; contact Frau Piekarek or the IT Support Helpdesk with questions."
+limits = "For research and teaching purposes only."
+source = "https://www.w-hs.de/win/service/softwarelizenzen/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Italy
 
-**74 offers · 39 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**75 offers · 40 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -37,6 +37,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Campania Luigi Vanvitelli](IT/university-of-campania-luigi-vanvitelli.md)** · 1 offer, 1 software and subscriptions
 - **[University of Cassino](IT/university-of-cassino.md)** · 1 offer
 - **[University of Catania](IT/university-of-catania.md)** · 3 offers
+- **[University of Ferrara](IT/university-of-ferrara.md)** · 1 offer, 1 software and subscriptions
 - **[University of Italian Studies for Foreigners of Siena](IT/university-of-italian-studies-for-foreigners-of-siena.md)** · 3 offers
 - **[University of Palermo](IT/university-of-palermo.md)** · 2 offers
 - **[University of Perugia](IT/university-of-perugia.md)** · 2 offers

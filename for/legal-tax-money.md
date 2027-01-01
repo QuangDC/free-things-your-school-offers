@@ -3,7 +3,7 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-158 offers · 147 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+159 offers · 148 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -147,9 +147,10 @@
 
 - **Universidad Pedagógica de El Salvador**: [Legal help (Asesoría Jurídica)](https://www.pedagogica.edu.sv/beneficios/asesoria-juridica/) 🤖
 
-## France · 1 school
+## France · 2 schools
 
 - **Nantes Université**: [Legal help](https://www.univ-nantes.fr/vie-de-campus/aides-sociales-financieres/consultations-gratuites-avec-des-avocates-et-avocats-specialises) 🤖
+- **Université Paris-Est Créteil**: [Legal advice (Permanence juridique)](https://www.u-pec.fr/fr/vie-de-campus/social/permanence-juridique-de-lupec-consultation-gratuite-et-anonyme) 🤖
 
 ## Germany · 6 schools
 

@@ -113,3 +113,79 @@ limits = "Thursdays 12:30pm and 1:30pm during semester, City East Union House"
 source = "https://adelaide.edu.au/students/student-services/wellbeing-safety/promotion/wellbeing-hub/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Yoga class"
+category = "health"
+summary = "Free weekly yoga classes during semester for students at City East campus."
+who = "Students"
+how = "Book online via the Adelaide Uni Sport link on the Wellbeing Hub page."
+limits = "Thursdays at 12:30pm and 1:30pm during semester; Level 4, Union House, City East."
+source = "https://adelaide.edu.au/students/student-services/wellbeing-safety/promotion/wellbeing-hub/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "HIV self-testing kits"
+category = "health"
+summary = "Free HIV self-testing kits with private results in 15 minutes."
+who = "Students"
+how = "Collect from CONNECT pickup points at City East, City West, and Mawson Lakes."
+limits = "Four CONNECT pickup points at City East, City West, and Mawson Lakes."
+source = "https://adelaide.edu.au/students/student-services/wellbeing-safety/promotion/wellbeing-hub/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential 50-minute counselling appointments on campus, online, or by phone."
+who = "Students"
+how = "Book online via the counselling link or email counselling@adelaide.edu.au."
+limits = "50-minute sessions."
+source = "https://adelaide.edu.au/students/student-services/wellbeing-safety/promotion/wellbeing-hub/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Kurraka Counselling"
+category = "health"
+summary = "Free, confidential counselling specifically for Aboriginal and Torres Strait Islander students."
+who = "Aboriginal and Torres Strait Islander students"
+how = "Email kurraka@adelaide.edu.au to arrange support."
+limits = "For Aboriginal and Torres Strait Islander students only."
+source = "https://adelaide.edu.au/students/student-services/wellbeing-safety/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Out-of-hours crisis support"
+category = "health"
+summary = "Free, confidential crisis support by phone or text outside business hours."
+who = "Currently enrolled students"
+how = "Call 1300 107 441 or text 0488 884 163."
+limits = "Weekdays 5:00pm–9:00am, and 24 hours on weekends and public holidays."
+source = "https://adelaide.edu.au/students/student-services/wellbeing-safety/promotion/sextember/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Employee Assistance Program"
+category = "health"
+summary = "Free, confidential phone counselling through Human Psychology for graduate researchers and family."
+who = "Graduate researchers and their immediate family"
+how = "Call 1300 277 924."
+limits = "For graduate researchers and their immediate family; by phone."
+source = "https://adelaide.edu.au/students/student-services/wellbeing-safety/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Academic support"
+category = "learning"
+summary = "Free support for academic writing, study skills, maths, statistics, and academic English."
+who = "Students"
+how = "Access via the university Academic support link."
+source = "https://adelaide.edu.au/students/student-services/respect-at-au/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Universidad Mayor de San Simón"
+country = "BO"
+website = "http://www.umss.edu.bo/"
+
+[[offers]]
+name = "Meals (Beca Comedor)"
+category = "food"
+summary = "Comprehensive free nutrition/meal service for regular students facing economic hardship."
+who = "Regular undergraduate UMSS students with economic hardship (incl. disabled students and mothers)"
+how = "Apply through the public call ('convocatoria específica del Comedor Universitario')."
+limits = "Undergraduates only; requires economic need and good academic performance."
+source = "https://www.umss.edu.bo/becas/"
+checked = 2027-01-01
+found_by = "script"

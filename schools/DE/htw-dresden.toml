@@ -1,0 +1,14 @@
+name = "HTW Dresden"
+country = "DE"
+website = "http://www.htw-dresden.de/"
+
+[[offers]]
+name = "Sophos Antivirus"
+category = "software"
+summary = "Free Sophos antivirus software (with Endpoint Exploit Prevention) for Windows and macOS, including private PCs."
+who = "All HTW Dresden members and students"
+how = "Enter your HTW email at home.sophos.com/en-us/employee, get coupon code, redeem at home.sophos.com/en-us/redeem."
+limits = "Windows and macOS; license and update service end upon departure or graduation."
+source = "https://www.htw-dresden.de/en/university/organisation/zid/service-overview-and-instructions/anti-virus-software"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,25 @@
+name = "J. F. Oberlin University"
+country = "JP"
+website = "http://www.obirin.ac.jp/"
+
+[[offers]]
+name = "Tokyo National Museum (東京国立博物館)"
+category = "culture"
+summary = "Free admission to the permanent exhibition (総合文化展) and discounts on special exhibitions."
+who = "J. F. Oberlin University students (undergrad, grad, exchange, research, etc.)"
+how = "Present your student ID card at the museum."
+limits = "Permanent exhibition free; special exhibitions discounted (exceptions apply)."
+source = "https://www.obirin.ac.jp/campus_life/free_entrance_in_museum.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "National Museum of Nature and Science (国立科学博物館)"
+category = "culture"
+summary = "Free admission to the permanent exhibition and ¥630 discount on special exhibitions."
+who = "J. F. Oberlin University students"
+how = "Present your student ID card at the museum."
+limits = "Permanent exhibition free; special exhibitions ¥630 off."
+source = "https://www.obirin.ac.jp/campus_life/free_entrance_in_museum.html"
+checked = 2027-01-01
+found_by = "script"

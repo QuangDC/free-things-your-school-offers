@@ -3,7 +3,7 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-287 offers · 261 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+288 offers · 262 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -277,6 +277,10 @@
 ## France · 1 school
 
 - **American University of Paris**: [LinkedIn Learning](https://www.aup.edu/it-services/get-started/student) 🤖
+
+## Ghana · 1 school
+
+- **Lancaster University Ghana**: [LinkedIn Learning](https://lancaster.edu.gh/about-us/library/) 🤖
 
 ## Greece · 1 school
 

@@ -1,0 +1,13 @@
+name = "L.N. Gumilyov Eurasian National University"
+country = "KZ"
+website = "https://www.enu.kz/"
+
+[[offers]]
+name = "Counselling (Психологиялық қолдау орталығы)"
+category = "health"
+summary = "Free, confidential individual and group psychological counselling, diagnostics, trainings, and 24/7 helpline."
+who = "All ENU students, staff, and participants in education"
+how = "Attend in person, online (audio/video), or via the 24/7 helpline."
+source = "https://www.enu.kz/kz/page/student-life/psychological-support-center"
+checked = 2027-01-01
+found_by = "script"

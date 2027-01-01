@@ -49,3 +49,14 @@ limits = "Applies to a selected collection of short courses."
 source = "https://www.kcl.ac.uk/it"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Laptops for students"
+category = "hardware"
+summary = "Free laptop loans from cabinets in King's College London libraries."
+who = "King's College London students only"
+how = "Borrow from laptop loan cabinets in the libraries."
+limits = "Up to 72 hours; students only; short course students may not be eligible."
+source = "https://www.kcl.ac.uk/it/services-and-software"
+checked = 2027-01-01
+found_by = "script"

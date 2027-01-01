@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-131 offers · 119 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+133 offers · 120 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -119,6 +119,10 @@
 
 - **Guilin College**: [Teacher education AI (师范教育AI知识库)](https://www.glc.edu.cn/tsg/info/1086/14041.htm) 🤖, [Engineering AI (工程数字技术AI知识库)](https://www.glc.edu.cn/tsg/info/1086/14041.htm) 🤖
 - **Shanghai Jiao Tong University**: [Qwen Office AI credits (千问办公)](https://net.sjtu.edu.cn/) 🤖
+
+## Egypt · 1 school
+
+- **American University in Cairo**: [Microsoft Copilot Chat](https://www.aucegypt.edu/digital-transformation/software-catalog/AI-tools) 🤖, [NotebookLM](https://www.aucegypt.edu/digital-transformation/software-catalog/AI-tools) 🤖
 
 ## Germany · 5 schools
 

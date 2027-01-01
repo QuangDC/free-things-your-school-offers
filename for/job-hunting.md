@@ -3,7 +3,7 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-471 offers · 428 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+476 offers · 433 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -386,6 +386,10 @@
 
 - **Minzu University of China**: [Career headshot photos (免费工作照)](https://www.muc.edu.cn/zsjy/jy/jyfw.htm) 🤖
 
+## Croatia · 1 school
+
+- **Algebra University**: [Industry certification exams](https://www.algebra.hr/sveuciliste/en/graduate-study-programmes/software-engineering-2/useful-information/industry-certifications/) 🤖
+
 ## Cyprus · 1 school
 
 - **Open University of Cyprus**: [Career Month workshops (Μήνας Σταδιοδρομίας)](https://www.ouc.ac.cy/index.php/el/the-university-4/liaison-office/liaison-students) 🤖
@@ -411,12 +415,20 @@
 
 - **EUCLID University**: [Career advisor sessions](https://careers.euclid.int/services/) 🤖
 
+## Georgia · 1 school
+
+- **Akaki Tsereteli State University**: [CV builder (CV სტუდიო)](https://job.atsu.edu.ge) 🤖
+
 ## Germany · 4 schools
 
 - **Fachhochschule Erfurt**: [JobTeaser (Career Center)](https://www.fh-erfurt.de/karriere/career-center) 🤖
 - **Hochschule Bremen**: [Career Gate](https://www.hs-bremen.de/studieren/beratung-und-unterstuetzung/studienfinanzierung/) 🤖
 - **Hochschule der Medien Stuttgart**: [Study & Career coaching](https://hdm-stuttgart.de/im-studium/zusatzangebote-im-studium/study-career/) 🤖
 - **Leibniz Universität Hannover**: [Start-up support (Gründungsservice)](https://www.uni-hannover.de/studium/nach-dem-studium) 🤖
+
+## Ghana · 1 school
+
+- **Lancaster University Ghana**: [LinkedIn Learning](https://lancaster.edu.gh/about-us/library/) 🤖
 
 ## Greece · 2 schools
 
@@ -486,9 +498,14 @@
 
 - **University of Reading Malaysia**: [Career Support](https://www.reading.edu.my/student-life/support-wellbeing/career-support) 🤖
 
-## Netherlands · 1 school
+## Mongolia · 1 school
+
+- **Otgontenger University**: [Job placement (үнэ төлбөргүй зуучлуулах)](https://www.otgontenger.edu.mn/mn/student/studentemployment) 🤖
+
+## Netherlands · 2 schools
 
 - **Radboud University**: [Career officer advice](https://www.ru.nl/en/students/wellbeing/student-support/counsellors) 🤖
+- **Windesheim University of Applied Sciences**: [Career coaching for disabled students (Sterk aan het Werk)](https://www.windesheim.nl/samenwerken/samenwerken-met-studenten/sterk-aan-het-werk) 🤖
 
 ## Pakistan · 1 school
 

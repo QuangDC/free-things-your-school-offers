@@ -1,0 +1,25 @@
+name = "Stockholm University"
+country = "SE"
+website = "http://www.su.se/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps (Word, Excel, PowerPoint, Outlook) online and downloadable in Swedish or English."
+who = "All active Stockholm University students"
+how = "Activate your student account and register for Office 365 following the instructions on the page; support at su.se/serviceportalen."
+limits = "Install on up to 5 devices; takes up to 8 hours after account activation; depends on the university's Microsoft agreement."
+source = "https://www.su.se/utbildning/it-for-studenter/licenser-och-program/office-365-for-studenter"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "OneDrive"
+category = "storage"
+summary = "1 TB of cloud file storage accessible via web browser or directly from Microsoft Office apps."
+who = "All active Stockholm University students"
+how = "Included with the Stockholm University Office 365 student account."
+limits = "1 TB storage; depends on the university's ongoing Microsoft agreement."
+source = "https://www.su.se/utbildning/it-for-studenter/licenser-och-program/office-365-for-studenter"
+checked = 2027-01-01
+found_by = "script"

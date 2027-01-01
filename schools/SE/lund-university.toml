@@ -1,0 +1,24 @@
+name = "Lund University"
+country = "SE"
+website = "http://www.lu.se/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download and use of Microsoft Office apps (Word, Excel, PowerPoint, OneNote, Outlook) plus Teams and 30 GB OneDrive."
+who = "Lund University students"
+how = "Log in to Microsoft with your student username followed by @lu.se."
+limits = "Valid only while your student account is active."
+source = "https://www.lunduniversity.lu.se/current-students/student-services-and-support/it-resources-and-assistance/software"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Overleaf Professional"
+category = "software"
+summary = "Free access to Overleaf Professional web-based LaTeX editor for report writing."
+who = "Lund University students"
+how = "Access via Lund University's Overleaf portal."
+source = "https://www.lunduniversity.lu.se/current-students/student-services-and-support/it-resources-and-assistance/software"
+checked = 2027-01-01
+found_by = "script"

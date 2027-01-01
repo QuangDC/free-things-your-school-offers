@@ -3,9 +3,9 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-210 offers · 176 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+218 offers · 181 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 91 schools
+## United States · 92 schools
 
 - **Abraham Baldwin Agricultural College**: [Home athletic events](https://catalog.abac.edu/student-services/athletic-programs) 🤖
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
@@ -42,6 +42,7 @@
 - **Hill College**: [Performing Arts Series concerts](https://www.hillcollege.edu/CampusLife/PerformingArts/PASeries.html) 🤖
 - **Hobart and William Smith Colleges**: [SpectrumU TV streaming](https://hws.teamdynamix.com/TDClient/1889/Portal/Requests/ServiceCatalog/Category/10785/Software) 🤖
 - **Huntingdon College**: [Athletic and college events](https://www.huntingdon.edu/campus-life/student-services/security/student-identification/) 🤖
+- **Indiana University Indianapolis**: [NCAA Division 1 athletic games](https://indianapolis.iu.edu/campus-life/athletics-recreation/) 🤖
 - **Kaskaskia College**: [Home sports games admission](https://www.kaskaskia.edu/campus-life/) 🤖
 - **Kodiak College**: [Athletics game tickets](https://www.uaa.alaska.edu/about/administrative-services/departments/information-technology-services/our-services/hardware-software/software/) 🤖
 - **Lake Region State College**: [Kanopy](https://www.lrsc.edu/library-learning-commons) 🤖
@@ -65,7 +66,7 @@
 - **Rochester Community and Technical College**: [Athletics game tickets](https://www.rctc.edu/studentlife/student-life-events/) 🤖
 - **Rose State College**: [Theatre tickets](https://rose.edu/student-life/the-arts/) 🤖
 - **Salem Community College**: [Museum passes](https://www.salemcc.edu/library/museum-pass-program) 🤖
-- **Spring Arbor University**: [Athletic event tickets](https://springarbor.edu/student-life/index.php) 🤖
+- **Spring Arbor University**: [Athletic event tickets](https://springarbor.edu/student-life/index.php) 🤖, [Intercollegiate athletic games](https://springarbor.edu/student-life/index.php) 🤖
 - **St. Clair County Community College**: [Kanopy](https://answers.sc4.edu/faq/355009) 🤖
 - **St. Cloud Technical & Community College**: [Athletic event admission](https://sctcc.edu/student-stuff/campus-life) 🤖
 - **St. Mary's College of Maryland**: [Cole Cinema free movies](https://www.smcm.edu/campus-life/) 🤖
@@ -126,6 +127,10 @@
 
 - **Universität für Weiterbildung Krems**: [Campus Culture Program](https://www.donau-uni.ac.at/en/studies/study-organization/studentservicecard.html) 🤖
 
+## Azerbaijan · 1 school
+
+- **Azerbaijan State Marine Academy**: [Weekend cultural tours (pulsuz gəzinti turları)](https://www.adda.edu.az/az/content/9/) 🤖
+
 ## Belgium · 1 school
 
 - **University of Mons**: [MUMONS museum and activities](https://web.umons.ac.be/fr/nos-missions/vie-du-campus/) 🤖
@@ -140,13 +145,17 @@
 
 - **Universidad Tecnológica Metropolitana**: [Cultural workshops (Talleres culturales)](https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/) 🤖
 
+## Colombia · 1 school
+
+- **Universidad del Quindío**: [Sports & cultural venues (escenario deportivo o cultural)](https://www.uniquindio.edu.co/bienestar/) 🤖
+
 ## Cyprus · 1 school
 
 - **Cyprus International University**: [Film screenings (Cep Sineması)](https://ciu.edu.tr/tr/ogrenci-yasami/ogrenci-etkilesimi/yeni-ogrenci-karsilama-ve-oryantasyon) 🤖
 
 ## Denmark · 1 school
 
-- **University of Southern Denmark**: [SDU Culture Club](https://www.sdu.dk/en/students) 🤖
+- **University of Southern Denmark**: [SDU Culture Club](https://www.sdu.dk/en/students) 🤖, [Cultural event tickets (Culture Club)](https://www.sdu.dk/da/uddannelse/moedsdu/aabent-hus-sdu/odense) 🤖
 
 ## El Salvador · 1 school
 
@@ -204,13 +213,14 @@
 - **Istituto Superiore di Scienze Religiose Metropolitano "Don Tonino Bello"**: [LeccEcclesiae](https://www.issrm-dontoninobello.org/agevolazioni-e-convenzioni/) 🤖, [Museum admission (Museo Diocesano Otranto)](https://www.issrm-dontoninobello.org/agevolazioni-e-convenzioni/) 🤖
 - **University of Italian Studies for Foreigners of Siena**: [Siena FC match tickets (Ingressi gratuiti)](https://www.unistrasi.it/1/9/Avvisi.htm) 🤖
 
-## Japan · 19 schools
+## Japan · 20 schools
 
 - **Bunka Gakuen University**: [Bunka Gakuen Costume Museum (文化学園服飾博物館)](https://bwu.bunka.ac.jp/campus-life/facility.php) 🤖
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖, [Nagoya City Museum (名古屋市博物館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
 - **Fuji University**: [Hanamaki cultural facilities pass (花巻フリーパス)](http://www.fuji-u.ac.jp/life/support.html) 🤖
 - **Fukuyama Heisei University**: [Fukuyama City Campus Members (福山市キャンパスメンバーズ制度)](https://www.heisei-u.ac.jp/campuslife/campusmembers/) 🤖
 - **Hiroshima International University**: [Yamato Museum (大和ミュージアム)](https://www.hirokoku-u.ac.jp:443/student/support/museum.html) 🤖
+- **J. F. Oberlin University**: [Tokyo National Museum (東京国立博物館)](https://www.obirin.ac.jp/campus_life/free_entrance_in_museum.html) 🤖, [National Museum of Nature and Science (国立科学博物館)](https://www.obirin.ac.jp/campus_life/free_entrance_in_museum.html) 🤖
 - **Kobe Design University**: [National art museums entry (国立近代美術館・国立国際美術館)](https://www.kobe-du.ac.jp/support/campuslife/discount/) 🤖, [Hyogo Prefectural Museum entry (兵庫県立美術館)](https://www.kobe-du.ac.jp/support/campuslife/discount/) 🤖
 - **Kwansei Gakuin University**: [Kyoto National Museum (京都国立博物館)](https://www.kwansei.ac.jp/campuslife/student_merit.html) 🤖, [National Museum of Ethnology (国立民族学博物館)](https://www.kwansei.ac.jp/campuslife/student_merit.html) 🤖
 - **Meikai University**: [National Museum of Nature and Science (国立科学博物館大学パートナーシップ)](https://www.meikai.ac.jp/campuslife/partnership/) 🤖
@@ -230,6 +240,10 @@
 
 - **ESAN University**: [Sports and art workshops (Talleres de arte y deporte)](https://www.ue.edu.pe/pregrado/vida-en-esan/oficina-de-actividades-de-deporte-y-arte) 🤖
 - **Universidad de Lima**: [Art workshops (Talleres Artísticos)](https://www.ulima.edu.pe/internacional/para-alumnos-extranjeros) 🤖
+
+## Philippines · 1 school
+
+- **Central Luzon State University**: [Tennis court](https://clsu.edu.ph/about-us/campus-life) 🤖
 
 ## Russia · 3 schools
 

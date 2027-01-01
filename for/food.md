@@ -3,7 +3,7 @@
 
 **Good for:** Groceries and meals when money is short.
 
-480 offers · 458 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+483 offers · 461 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 345 schools
 
@@ -415,6 +415,10 @@
 
 - **Katholieke Universiteit Leuven, Campus Kortrijk**: [Hot drinks (warme chocomelk, koffie of thee)](https://kulak.kuleuven.be/nl/studeren/studentenvoorzieningen/ontspannen-blok) 🤖, [Fruit (gratis stuk fruit)](https://kulak.kuleuven.be/nl/studeren/studentenvoorzieningen/ontspannen-blok) 🤖
 
+## Bolivia · 1 school
+
+- **Universidad Mayor de San Simón**: [Meals (Beca Comedor)](https://www.umss.edu.bo/becas/) 🤖
+
 ## Brazil · 5 schools
 
 - **Universidade do Estado do Rio de Janeiro**: [University Restaurant breakfast (café da manhã)](https://www.uerj.br/noticia/restaurante-universitario-da-uerj-oferece-cafe-da-manha-gratuito-para-alunos-de-graduacao-no-campus-maracana/) 🤖
@@ -466,15 +470,17 @@
 - **University of Thessaly**: [Dining (Δωρεάν σίτιση)](https://www.uth.gr/zoi/foititiki-merimna/sitisi) 🤖
 - **University of West Attica**: [Meals (Food ID)](https://www.uniwa.gr/en/life-at-uniwa/student-services/restaurants/) 🤖
 
-## India · 3 schools
+## India · 4 schools
 
 - **Ahmedabad Institute of Medical Sciences**: [Midday meal (Complimentary Nutritious Mid Day Meal)](https://aimsahmedabad.org/students-welfare-scheme/) 🤖
+- **Indian Institute of Technology Gandhinagar**: [Meals (Free Basic Messing Assistance)](https://iitgn.ac.in/students/scholarships/Free-Basic-Messing) 🤖
 - **Kalinga Institute of Social Sciences**: [Hostel meals](https://university.kiss.ac.in/campus-life/) 🤖
 - **Sri Sharada College, Basrur**: [Midday meal](https://sharadacollegebasrur.com/student-welfare/) 🤖
 
-## Indonesia · 1 school
+## Indonesia · 2 schools
 
 - **Universitas Kristen Cipta Wacana**: [Friday snacks (Camilan Jumat Gratis)](https://cwcu.ac.id/post/cj-gb-camilan-jumat-gratis-berkah-bergizi-wujud-kepedulian-kampus-terhadap-mahasiswa-cm8dr) 🤖
+- **Universitas Negeri Surabaya**: [Exam-week breakfast (Sarapan Bergizi Gratis)](https://unesa.ac.id/unesa-kembali-siapkan-puluhan-ribu-paket-sarapan-bergizi-gratis-untuk-mahasiswa-selama-uas/) 🤖
 
 ## Ireland · 3 schools
 

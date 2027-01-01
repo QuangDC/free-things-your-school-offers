@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # King's College London
 
-**5 offers** · [School website](https://www.kcl.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/king-s-college-london.toml)
+**6 offers** · [School website](https://www.kcl.ac.uk/) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/king-s-college-london.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,6 +18,10 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.kcl.ac.uk/it/services-and-software)**: Core Office apps such as Word, Excel, PowerPoint and Outlook, provided free by King's to students. Sign in with your King's details and download the apps from the Office 365 portal. *For: King's students and staff; short course students may not be eligible for all benefits.* Checked 2026-12-31 ✅ 🤖
+
+## Laptops and equipment to borrow · 1
+
+- **[Laptops for students](https://www.kcl.ac.uk/it/services-and-software)**: Free laptop loans from cabinets in King's College London libraries. Up to 72 hours; students only; short course students may not be eligible. Borrow from laptop loan cabinets in the libraries. *For: King's College London students only.* Checked 2027-01-01 ✅ 🤖
 
 ## Help with classes · 1
 

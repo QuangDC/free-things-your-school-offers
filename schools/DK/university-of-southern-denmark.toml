@@ -21,3 +21,14 @@ how = "Follow the Startup Station link on the SDU students page"
 source = "https://www.sdu.dk/en/students"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Cultural event tickets (Culture Club)"
+category = "culture"
+summary = "Free admission to several cultural events per year through SDU's Culture Club."
+who = "SDU students"
+how = "Join/use SDU's Culture Club."
+limits = "Several cultural events per year."
+source = "https://www.sdu.dk/da/uddannelse/moedsdu/aabent-hus-sdu/odense"
+checked = 2027-01-01
+found_by = "script"

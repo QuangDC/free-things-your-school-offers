@@ -1,0 +1,13 @@
+name = "Universidad Católica Boliviana"
+country = "BO"
+website = "http://www.ucb.edu.bo/"
+
+[[offers]]
+name = "Spanish courses (cursos de español)"
+category = "learning"
+summary = "Free Spanish language courses offered to incoming student mobility/exchange participants to improve their Spanish skills."
+who = "Incoming mobility and exchange students at Universidad Católica Boliviana San Pablo"
+limits = "For incoming student mobility participants."
+source = "https://internacional.ucb.edu.bo/programa-de-movilidad-estudiantil/movilidad-estudiantil-entrante/"
+checked = 2027-01-01
+found_by = "script"

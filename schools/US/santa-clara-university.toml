@@ -1,0 +1,24 @@
+name = "Santa Clara University"
+country = "US"
+website = "http://www.scu.edu/"
+
+[[offers]]
+name = "Writing help (HUB Writing Center)"
+category = "learning"
+summary = "Free writing and public speaking tutoring and support for students, faculty, and staff."
+who = "Undergraduates, graduate students, faculty, and staff at SCU"
+how = "Visit or contact the HUB Writing Center via SCU student services."
+source = "https://www.scu.edu/campus-life/student-services/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Technology training classes"
+category = "learning"
+summary = "Free software training classes, open lab hours, and consultations for teaching, learning, and research tools."
+who = "All SCU students, faculty, and staff"
+how = "Register for a course via the Technology Training schedule."
+limits = "Space is limited; advance registration required."
+source = "https://www.scu.edu/training/"
+checked = 2027-01-01
+found_by = "script"

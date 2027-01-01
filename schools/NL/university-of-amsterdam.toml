@@ -1,0 +1,12 @@
+name = "University of Amsterdam"
+country = "NL"
+website = "http://www.uva.nl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Office software package available to download for personal use."
+who = "University of Amsterdam students"
+source = "https://student.uva.nl/en/information/laptop-requirements"
+checked = 2027-01-01
+found_by = "script"

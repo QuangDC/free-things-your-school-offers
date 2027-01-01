@@ -1,0 +1,13 @@
+name = "Universidad Nuestra Senora de La Paz"
+country = "BO"
+website = "http://www.unslp.edu.bo/"
+
+[[offers]]
+name = "Counselling (Atención Psicológica Estudiantil)"
+category = "health"
+summary = "Specialized psychological care and support provided by the Department of Psychology throughout a student's studies."
+who = "Universidad Nuestra Señora de La Paz students"
+how = "Contact the psychology service at mx.clavijo.dominguez@unslp.edu.bo."
+source = "https://unslp.edu.bo/atencion-psicologica-estudiantil/"
+checked = 2027-01-01
+found_by = "script"

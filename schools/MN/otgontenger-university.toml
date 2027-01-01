@@ -1,0 +1,12 @@
+name = "Otgontenger University"
+country = "MN"
+website = "http://www.otgontenger.edu.mn/"
+
+[[offers]]
+name = "Job placement (үнэ төлбөргүй зуучлуулах)"
+category = "career"
+summary = "Free job matching and placement service connecting students with suitable jobs."
+who = "Students"
+source = "https://www.otgontenger.edu.mn/mn/student/studentemployment"
+checked = 2027-01-01
+found_by = "script"

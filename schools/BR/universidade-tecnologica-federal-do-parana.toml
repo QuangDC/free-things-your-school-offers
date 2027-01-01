@@ -1,0 +1,13 @@
+name = "Universidade Tecnológica Federal do Paraná"
+country = "BR"
+website = "https://www.utfpr.edu.br/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Interactive numerical computing software available to install on computers or use online, with updated toolboxes and free training."
+who = "UTFPR students and staff"
+how = "Go to Ajuda UTFPR, select MatLab, click Sign in to get started, and log in with your institutional email."
+source = "https://www.utfpr.edu.br/noticias/geral/alunos-e-servidores-podem-acessar-a-um-dos-mais-modernos-softwares-de-forma-gratuita"
+checked = 2027-01-01
+found_by = "script"

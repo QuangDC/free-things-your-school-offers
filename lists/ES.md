@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Spain
 
-**24 offers · 14 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**25 offers · 15 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -18,4 +18,5 @@ Press a school to see what it offers, sorted by field of study.
 - **[Universidad Europea de Madrid](ES/universidad-europea-de-madrid.md)** · 2 offers, 1 software and subscriptions
 - **[Universidad Internacional de Valencia](ES/universidad-internacional-de-valencia.md)** · 1 offer
 - **[Universidad San Jorge](ES/universidad-san-jorge.md)** · 1 offer
+- **[Universitat Internacional de Catalunya](ES/universitat-internacional-de-catalunya.md)** · 1 offer, 1 software and subscriptions
 - **[Universitat Oberta de Catalunya](ES/universitat-oberta-de-catalunya.md)** · 2 offers, 1 software and subscriptions

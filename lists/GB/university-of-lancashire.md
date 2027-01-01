@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Lancashire
 
-**4 offers** · [School website](https://www.lancashire.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-lancashire.toml)
+**5 offers** · [School website](https://www.lancashire.ac.uk) · [All schools in United Kingdom](../GB.md) · [Edit this school](../../schools/GB/university-of-lancashire.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -23,6 +23,7 @@ Details for each one are under its field below.
 
 - **[Free night bus (Preston)](https://www.lancashire.ac.uk/support)**: Free night bus from Preston library to the PR1 and PR2 areas. Preston campus only. *For: Students.* Checked 2026-12-30 ✅ 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
+- **[Counselling](https://www.lancashire.ac.uk/support/wellbeing)**: Counselling service, Mental Health Advisors, weekday drop-in support (no appointment needed), wellbeing workshops, and referrals. Attend the weekday drop-in with no appointment or self-refer for counselling, mental health, or wellbeing support. *For: University of Lancashire students.* Checked 2027-01-01 ✅ 🤖
 - **[Counselling and mental health advisers](https://www.lancashire.ac.uk/support/wellbeing)**: Free counselling and Mental Health Advisors, with a weekday drop-in. Self-refer, or use the weekday drop-in without an appointment. *For: Students.* Checked 2026-12-31 ✅ 🤖

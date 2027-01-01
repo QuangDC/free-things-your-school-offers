@@ -1,0 +1,13 @@
+name = "Sukkur IBA University"
+country = "PK"
+website = "http://www.iba-suk.edu.pk/"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Separate medical clinics for female and male students with two general physicians offering first aid, medical care, and medical advice."
+who = "Sukkur IBA students, faculty, and staff"
+how = "Visit the on-campus clinic (separate clinics for girls and boys)."
+source = "https://www.iba-suk.edu.pk/campus-life/health-wellness"
+checked = 2027-01-01
+found_by = "script"

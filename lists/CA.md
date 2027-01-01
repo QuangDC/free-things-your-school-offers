@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Canada
 
-**313 offers · 116 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**315 offers · 117 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -39,6 +39,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Cégep Garneau](CA/cegep-garneau.md)** · 5 offers
 - **[Cégep Édouard-Montpetit](CA/cegep-edouard-montpetit.md)** · 1 offer
 - **[Dalhousie University](CA/dalhousie-university.md)** · 2 offers, 1 software and subscriptions
+- **[Durham College](CA/durham-college.md)** · 1 offer
 - **[Emmanuel Bible College](CA/emmanuel-bible-college.md)** · 1 offer
 - **[Fanshawe College](CA/fanshawe-college.md)** · 3 offers, 2 software and subscriptions
 - **[First Nations University of Canada](CA/first-nations-university-of-canada.md)** · 1 offer
@@ -87,7 +88,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[St. Paul University](CA/st-paul-university.md)** · 3 offers, 1 software and subscriptions
 - **[St. Thomas University](CA/st-thomas-university.md)** · 2 offers
 - **[Steinbach Bible College](CA/steinbach-bible-college.md)** · 2 offers, 2 software and subscriptions
-- **[the University of Lethbridge](CA/the-university-of-lethbridge.md)** · 4 offers, 1 software and subscriptions
+- **[the University of Lethbridge](CA/the-university-of-lethbridge.md)** · 5 offers, 1 software and subscriptions
 - **[Toronto Metropolitan University](CA/toronto-metropolitan-university.md)** · 3 offers
 - **[Trent University](CA/trent-university.md)** · 1 offer
 - **[Trinity Western University](CA/trinity-western-university.md)** · 1 offer, 1 software and subscriptions

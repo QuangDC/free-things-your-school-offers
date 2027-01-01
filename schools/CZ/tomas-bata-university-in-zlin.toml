@@ -1,0 +1,14 @@
+name = "Tomas Bata University in Zlín"
+country = "CZ"
+website = "http://www.utb.cz/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 Education with 100 GB email, 100 GB OneDrive storage, and online Word, Excel, and PowerPoint."
+who = "TBU Zlín students and staff"
+how = "Sign in at office365.utb.cz with your university email and network password."
+limits = "Online Office apps; 100 GB mailbox and 100 GB OneDrive storage."
+source = "https://www.utb.cz/cvt/office365/"
+checked = 2027-01-01
+found_by = "script"

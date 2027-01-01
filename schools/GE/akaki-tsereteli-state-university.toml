@@ -1,0 +1,14 @@
+name = "Akaki Tsereteli State University"
+country = "GE"
+website = "http://www.atsu.edu.ge/"
+
+[[offers]]
+name = "CV builder (CV სტუდიო)"
+category = "career"
+summary = "Free online A4 resume builder with templates, Georgian/English fonts, PDF export, and QR/link sharing."
+who = "ATSU students"
+how = "Use CV Studio directly on job.atsu.edu.ge."
+limits = "2 design templates."
+source = "https://job.atsu.edu.ge"
+checked = 2027-01-01
+found_by = "script"

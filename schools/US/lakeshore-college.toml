@@ -32,3 +32,14 @@ limits = "Short-term personal counseling for eligible students."
 source = "https://lakeshore.edu/current-students/student-support-services/counseling/personal-counseling"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term online video therapy sessions with licensed mental health counselors through BetterMynd, with day, evening, and weekend slots."
+who = "Eligible Lakeshore College students"
+how = "Sign up via the BetterMynd link on the page; questions to students@bettermynd.com or Academic Counselor at 920.693.1366."
+limits = "Personal, short-term counseling for eligible students."
+source = "https://lakeshore.edu/current-students/student-support-services/counseling/personal-counseling"
+checked = 2027-01-01
+found_by = "script"

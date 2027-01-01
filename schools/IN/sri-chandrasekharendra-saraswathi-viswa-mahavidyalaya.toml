@@ -1,0 +1,14 @@
+name = "Sri Chandrasekharendra Saraswathi Viswa Mahavidyalaya"
+country = "IN"
+website = "https://www.kanchiuniv.ac.in/"
+
+[[offers]]
+name = "Web hosting"
+category = "cloud"
+summary = "Free institutional subdomains (name.kanchiuniv.ac.in) and free web hosting for student project or entrepreneurial websites (student provides own domain)."
+who = "SCSVMV students (and departments)"
+how = "Email webadmin@kanchiuniv.ac.in to request hosting from the Central Computing Centre."
+limits = "For custom domains, students must register their own domain name."
+source = "https://kanchiuniv.ac.in/campus-life/facilities/campus-it-infrastructure-and-solutions/"
+checked = 2027-01-01
+found_by = "script"

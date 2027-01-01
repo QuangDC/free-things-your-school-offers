@@ -1,0 +1,13 @@
+name = "Kenyatta University"
+country = "KE"
+website = "http://www.ku.ac.ke/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential counselling for academic challenges, mental health, career guidance, and personal issues."
+who = "All Kenyatta University students"
+how = "Walk in or book an appointment with the KU Counselling Centre."
+source = "https://www.ku.ac.ke/students"
+checked = 2027-01-01
+found_by = "script"

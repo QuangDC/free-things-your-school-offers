@@ -1,0 +1,14 @@
+name = "Holy Angel University"
+country = "PH"
+website = "https://www.hau.edu.ph/"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free printing on dot matrix printers in the university library computer area (bring your own paper)."
+who = "Holy Angel University library users and researchers"
+how = "Use the dot matrix printers in the library computer area."
+limits = "Dot matrix printers only; users must provide their own paper."
+source = "https://www.hau.edu.ph/universitylibrary/facilities"
+checked = 2027-01-01
+found_by = "script"

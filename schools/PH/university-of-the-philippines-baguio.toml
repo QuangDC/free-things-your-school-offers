@@ -1,0 +1,14 @@
+name = "University of the Philippines Baguio"
+country = "PH"
+website = "http://www.upb.edu.ph/"
+
+[[offers]]
+name = "Counselling and psychological testing"
+category = "health"
+summary = "Free counselling and psychological testing services from the Office of Counseling and Guidance."
+who = "Students"
+how = "Visit the Office of Counseling and Guidance (walk-ins prioritized for emergencies)."
+limits = "Does not diagnose mental health conditions or dispense medications (refers externally)."
+source = "https://www.upb.edu.ph/office-of-student-affairs/office-of-counseling-and-guidance/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Mokpo National University"
+country = "KR"
+website = "http://www.mokpo.ac.kr/"
+
+[[offers]]
+name = "Counselling (학생상담센터)"
+category = "health"
+summary = "Free, confidential 1:1 counselling for stress, relationships, academics, career, family, and emotional difficulties."
+who = "All Mokpo National University members (students and staff)"
+how = "Contact the Student Counselling Center (학생상담센터)."
+source = "https://www.mokpo.ac.kr/www/2061/subview.do"
+checked = 2027-01-01
+found_by = "script"

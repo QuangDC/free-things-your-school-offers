@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Brazil
 
-**42 offers · 31 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**45 offers · 34 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -31,8 +31,11 @@ Press a school to see what it offers, sorted by field of study.
 - **[Universidade Federal do Acre](BR/universidade-federal-do-acre.md)** · 1 offer
 - **[Universidade Federal do Estado do Rio de Janeiro (UNIRIO)](BR/universidade-federal-do-estado-do-rio-de-janeiro-unirio.md)** · 1 offer, 1 software and subscriptions
 - **[Universidade Federal do Rio de Janeiro](BR/universidade-federal-do-rio-de-janeiro.md)** · 1 offer
+- **[Universidade Federal Fluminense](BR/universidade-federal-fluminense.md)** · 1 offer
 - **[Universidade Federal Rural do Semi-Árido](BR/universidade-federal-rural-do-semi-arido.md)** · 1 offer
 - **[Universidade Municipal de São Caetano do Sul](BR/universidade-municipal-de-sao-caetano-do-sul.md)** · 2 offers, 1 software and subscriptions
+- **[Universidade Tecnológica Federal do Paraná](BR/universidade-tecnologica-federal-do-parana.md)** · 1 offer, 1 software and subscriptions
+- **[Universidade Vale do Rio dos Sinos](BR/universidade-vale-do-rio-dos-sinos.md)** · 1 offer
 - **[University of Caxias do Sul](BR/university-of-caxias-do-sul.md)** · 1 offer
 - **[University of São Paulo](BR/university-of-sao-paulo.md)** (Universidade de São Paulo) · 2 offers
 - **[University of Taquari Valley](BR/university-of-taquari-valley.md)** · 2 offers, 2 software and subscriptions

@@ -1,0 +1,25 @@
+name = "Hochschule Worms"
+country = "DE"
+website = "https://www.hs-worms.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 (Word, Excel, PowerPoint, Access on Windows, Teams, Outlook) for enrolled students."
+who = "Enrolled Hochschule Worms students and employees (not guest auditors or freelancers)"
+how = "Account created automatically (RZ-Account@stud.mswocloud.hs-worms.de); log in at login.microsoftonline.com."
+limits = "Access is Windows only; license ends immediately upon exmatriculation (no 6-month grace period)."
+source = "https://www.hs-worms.de/rechenzentrum/rz-faq/office-365/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free Microsoft software products for learning and research for Computer Science faculty members and students."
+who = "Faculty of Computer Science members"
+how = "Access via Hochschule Worms' Azure Dev Tools for Teaching program."
+limits = "Faculty of Computer Science only; learning and research purposes."
+source = "https://www.hs-worms.de/en/rechenzentrum/rz-faq/microsoft-azure-dev-tools-for-teaching/"
+checked = 2027-01-01
+found_by = "script"

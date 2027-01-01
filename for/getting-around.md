@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-475 offers · 452 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+478 offers · 455 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 314 schools
 
@@ -378,9 +378,10 @@
 
 - **International University of Business Agriculture and Technology**: [Campus shuttle bus](https://iubat.edu/student/) 🤖
 
-## Brazil · 3 schools
+## Brazil · 4 schools
 
 - **Universidade do Extremo Sul Catarinense**: [Campus bikes (Bicicletas)](https://www.unesc.net/en/sou-estudante-graduacao) 🤖
+- **Universidade Federal Fluminense**: [Campus shuttle bus (BusUFF)](https://www.uff.br/quero-ser/estudante-de-graduacao/) 🤖
 - **University of Caxias do Sul**: [Campus shuttle (Transporte Gratuito)](https://www.ucs.br/site/vida-academica/transporte-gratuito/) 🤖
 - **University of São Paulo**: [BUSP bus pass to the metro](https://www.fea.usp.br/fea/bilhete-unico-e-busp)
 
@@ -500,9 +501,10 @@
 
 - **Maldives National University**: [Public transport](https://mnu.edu.mv/current-students/) 🤖
 
-## Mexico · 1 school
+## Mexico · 2 schools
 
 - **National Autonomous University of Mexico**: [Pumabús campus transport](https://gaceta.facmed.unam.mx/index.php/2025/08/12/movilidad-prevencion-y-seguridad-universitaria/)
+- **Universidad Autónoma de Ciudad Juárez**: [Campus shuttle bus (Indiobús)](https://www.uacj.mx/bienestar/index.html) 🤖
 
 ## New Zealand · 2 schools
 
@@ -561,6 +563,10 @@
 - **Düzce University**: [Campus ring shuttle (Ücretsiz Ring seferleri)](https://www.duzce.edu.tr:443/sayfa/a32b/ogrencilerimize-ucretsiz-ring-seferleri) 🤖
 - **Istanbul Technical University**: [Campus ring shuttle (Ring Servisleri)](https://www.itu.edu.tr/kampuste-yasam) 🤖
 - **Izmir Institute of Technology**: [On-campus shuttle (ücretsiz dolmuş ve ringler)](https://iyte.edu.tr/ogrenci/kampus-hayati/) 🤖
+
+## United Arab Emirates · 1 school
+
+- **University of Wollongong in Dubai**: [Campus shuttle bus](https://www.uowdubai.ac.ae/students/transportation) 🤖
 
 ## Vietnam · 3 schools
 

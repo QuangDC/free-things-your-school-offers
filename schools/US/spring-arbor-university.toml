@@ -43,3 +43,14 @@ limits = "Brief personal therapy."
 source = "https://springarbor.edu/about/offices-and-schools/bridge-building/student-support.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Intercollegiate athletic games"
+category = "culture"
+summary = "Free admission for students to all regular season intercollegiate games."
+who = "Students"
+how = "Show student ID at regular season games."
+limits = "Regular season intercollegiate games only."
+source = "https://springarbor.edu/student-life/index.php"
+checked = 2027-01-01
+found_by = "script"

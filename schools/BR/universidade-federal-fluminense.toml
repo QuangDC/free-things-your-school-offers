@@ -1,0 +1,12 @@
+name = "Universidade Federal Fluminense"
+country = "BR"
+website = "http://www.uff.br/"
+
+[[offers]]
+name = "Campus shuttle bus (BusUFF)"
+category = "transport"
+summary = "Inter-campus shuttle bus transportation for students at Universidade Federal Fluminense."
+who = "Universidade Federal Fluminense students"
+source = "https://www.uff.br/quero-ser/estudante-de-graduacao/"
+checked = 2027-01-01
+found_by = "script"

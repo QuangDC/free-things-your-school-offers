@@ -1,0 +1,47 @@
+name = "University of Duisburg-Essen"
+country = "DE"
+website = "https://www.uni-due.de/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Free campus-wide MathWorks license for MATLAB, Simulink, and 100+ add-on products on campus and personal devices."
+who = "UDE students, staff, and visiting scientists"
+how = "Link your account in the UDE MATLAB Portal via Shibboleth login and download the installer (Windows, Linux, macOS)."
+limits = "Annual license model; no VPN required; includes online training and MATLAB Online/Mobile."
+source = "https://www.uni-due.de/zim/services/software/matlab"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Free network license for IBM SPSS Statistics (v32) usable on campus or remotely via VPN."
+who = "UDE students"
+how = "Choose concurrent user license during installation and enter spss.licensing.zim.uni-due.de; use VPN off campus."
+limits = "Network license (requires internet/VPN); time-limited rental license."
+source = "https://www.uni-due.de/zim/services/software/spss.php"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free Microsoft developer, server, and OS tools (Visual Studio, SQL Server, Visio, Access, Project, .NET) for study and research."
+who = "Students and staff in participating faculties"
+how = "Create a Microsoft account with @stud.uni-due.de, sign in at portal.azure.com, and search for 'Education'."
+limits = "Non-commercial research and teaching only; participating faculties; Word/Excel/PowerPoint excluded."
+source = "https://www.uni-due.de/zim/services/software/microsoft-produkte.php"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 ProPlus package installable on up to 10 personal devices (PC, Mac, tablet, smartphone)."
+who = "UDE students and staff"
+how = "Register at microsoft.com/de-de/education/products/office with your @stud.uni-due.de email address."
+limits = "Up to 10 personal devices; ends when leaving UDE; inactive accounts (6 months) deleted; cloud apps availability not guaranteed."
+source = "https://www.uni-due.de/zim/services/software/microsoft_office-365"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Charles University"
+country = "CZ"
+website = "http://www.cuni.cz/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 cloud apps (A1 or A3 depending on faculty), including OneDrive, Teams, and Office apps."
+who = "All Charles University students and staff"
+how = "Access via your faculty IT or university IT portal using your CAS account."
+limits = "License tier (A1 online or A3 with desktop apps up to 5 computers) and OneDrive size vary by faculty."
+source = "https://it.cuni.cz/MYLIFE-213.html"
+checked = 2027-01-01
+found_by = "script"

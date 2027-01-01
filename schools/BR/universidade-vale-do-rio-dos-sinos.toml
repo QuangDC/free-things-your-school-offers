@@ -1,0 +1,14 @@
+name = "Universidade Vale do Rio dos Sinos"
+country = "BR"
+website = "http://www.unisinos.br/"
+
+[[offers]]
+name = "Thesis support group (Grupo TCCendo sem Estresse)"
+category = "learning"
+summary = "Free support and training group for undergraduate students preparing their final thesis (TCC)."
+who = "Undergraduate students working on their thesis (TCC)"
+how = "Email tccendo@unisinos.br to check the next cohort date and register for free."
+limits = "Runs once per semester; undergraduate students working on their TCC."
+source = "https://www.unisinos.br/servicos/nae-nucleo-de-atencao-ao-estudante"
+checked = 2027-01-01
+found_by = "script"

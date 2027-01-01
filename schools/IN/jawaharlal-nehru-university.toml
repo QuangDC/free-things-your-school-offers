@@ -1,0 +1,14 @@
+name = "Jawaharlal Nehru University"
+country = "IN"
+website = "http://www.jnu.ac.in/"
+
+[[offers]]
+name = "Inter-library loans"
+category = "library"
+summary = "Free inter-library loan service to request titles not held in the JNU Library."
+who = "JNU library users"
+how = "Contact the Circulation Desk / Inter library Loan department."
+limits = "Subject to availability at partner libraries (DELNET)."
+source = "http://lib.jnu.ac.in/Interlibrary_Loans"
+checked = 2027-01-01
+found_by = "script"

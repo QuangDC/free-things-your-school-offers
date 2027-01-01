@@ -1,10 +1,11 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Cyprus
 
-**12 offers · 8 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**13 offers · 9 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
+- **[Cyprus College](CY/cyprus-college.md)** · 1 offer
 - **[Cyprus International University](CY/cyprus-international-university.md)** · 3 offers
 - **[Cyprus University of Technology](CY/cyprus-university-of-technology.md)** · 2 offers
 - **[Eastern Mediterranean University](CY/eastern-mediterranean-university.md)** · 1 offer

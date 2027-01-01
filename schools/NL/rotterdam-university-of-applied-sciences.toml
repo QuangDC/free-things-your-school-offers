@@ -1,0 +1,14 @@
+name = "Rotterdam University of Applied Sciences"
+country = "NL"
+website = "https://www.hogeschoolrotterdam.nl/"
+
+[[offers]]
+name = "PressReader"
+category = "news"
+summary = "Access to thousands of newspapers and magazines worldwide (350+ featured from 60+ countries in 40 languages) via web or app, with ~3-month archive."
+who = "Rotterdam University of Applied Sciences students"
+how = "Access via the library's PressReader link; create a personal account and connect via Eduroam/HotSpot to activate the mobile app."
+limits = "App access requires connecting to a HotSpot (incl. Eduroam) for 7 days of continued download access."
+source = "https://www.hogeschoolrotterdam.nl/voorlichting/begeleiding-en-voorzieningen/bibliotheek/info-per-opleiding/rotterdam-academy/software-development/databases/mtdb/pressreader/47984/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,22 @@
+name = "Örebro University"
+country = "SE"
+website = "http://www.oru.se/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Download the latest versions of Microsoft Office 365 ProPlus desktop applications."
+who = "All students enrolled on a course at Örebro University"
+source = "https://www.oru.se/english/study/student-services/it-services/software/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "Run SPSS (and other software) virtually through Örebro University's Application portal, with access to your home directory."
+who = "Örebro University students"
+how = "Open Örebro University's Application portal (also available in computer rooms)."
+source = "https://www.oru.se/english/study/student-services/it-services/software/"
+checked = 2027-01-01
+found_by = "script"

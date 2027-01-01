@@ -1,0 +1,14 @@
+name = "Open University of Israel"
+country = "IL"
+website = "http://www.openu.ac.il/"
+
+[[offers]]
+name = "Home book delivery (إرسال الكتب إلى منزل الطالب)"
+category = "library"
+summary = "Request library and interlibrary loan books to be mailed directly to the student's home via Israel Post or picked up in Ra'anana."
+who = "Enrolled students of the Open University of Israel"
+how = "Request books through the library catalog for home delivery via Israel Post or pickup at the Ra'anana campus library."
+limits = "Up to 5 books for 3 weeks (self-renewable up to 4 times); late fine of 5 NIS/book/business day."
+source = "https://www.openu.ac.il/library/arabic/pages/Circulation_Arabic.aspx"
+checked = 2027-01-01
+found_by = "script"

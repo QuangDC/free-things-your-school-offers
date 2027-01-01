@@ -3,14 +3,14 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-388 offers · 314 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+394 offers · 319 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Xojo Pro](https://education.github.com/pack): Build desktop, web and mobile apps with one language.
 - [POEditor Plus](https://education.github.com/pack): Translate your app into other languages.
 
-## United States · 173 schools
+## United States · 174 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖
 - **Alamance Community College**: [Read&Write](https://www.alamancecc.edu/campus-it/technology-tools.php) 🤖
@@ -122,6 +122,7 @@
 - **Saint Louis University**: [Wall Street Journal](https://www.slu.edu/business/current-students/wall-street-journal.php) 🤖, [New York Times](https://libguides.slu.edu/newspapers/nyt) 🤖
 - **Salem Community College**: [Museum passes](https://www.salemcc.edu/library/museum-pass-program) 🤖
 - **San Diego City College**: [New York Times](https://library.sdcity.edu/nytimes) 🤖
+- **Santa Clara University**: [Writing help (HUB Writing Center)](https://www.scu.edu/campus-life/student-services/) 🤖
 - **Shippensburg University of Pennsylvania**: [NVivo](https://www.ship.edu/about/offices/technology/software2/students/) 🤖
 - **Skyline College**: [Wall Street Journal](https://guides.skylinecollege.edu/WSJ) 🤖
 - **South Central College**: [Grammarly](https://www.southcentral.edu/my-scc/current-students.html) 🤖
@@ -238,9 +239,10 @@
 
 - **Medizinische Universität Innsbruck**: [EndNote Web](https://www.i-med.ac.at/de/it/it-services/studierende/endnote_web/) 🤖
 
-## Belgium · 4 schools
+## Belgium · 5 schools
 
 - **Arts²**: [French language courses](https://www.artsaucarre.be/renseignements-pratiques/services-aux-etudiants/cours-de-francais-langue-etrangere-fle/) 🤖
+- **Hasselt University**: [EndNote](https://www.uhasselt.be/en/university-library/finding-and-using-scholarly-information/alerts-and-bibliographical-software) 🤖
 - **University of Liège**: [Europresse](https://www.student.uliege.be/cms/c_20325397/fr/accedez-gratuitement-a-la-presse-belge-et-internationale-avec-europress) 🤖
 - **University of Mons**: [MUMONS museum and activities](https://web.umons.ac.be/fr/nos-missions/vie-du-campus/) 🤖
 - **Université Libre de Bruxelles**: [French language courses (cours de français gratuits)](https://www.ulb.be/fr/international/etudiants-internationaux) 🤖
@@ -269,6 +271,10 @@
 ## China mainland · 1 school
 
 - **Xi'an Jiaotong University**: [EndNote](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖
+
+## Denmark · 1 school
+
+- **Aarhus University**: [NVivo](https://studerende.au.dk/en/it-support/software) 🤖
 
 ## Finland · 1 school
 
@@ -325,11 +331,12 @@
 - **University of Campania Luigi Vanvitelli**: [Rosetta Stone language courses](https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform) 🤖
 - **University of Catania**: [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
 
-## Japan · 20 schools
+## Japan · 21 schools
 
 - **Bunka Gakuen University**: [Bunka Gakuen Costume Museum (文化学園服飾博物館)](https://bwu.bunka.ac.jp/campus-life/facility.php) 🤖
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖, [Nagoya City Museum (名古屋市博物館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
 - **Hiroshima International University**: [Yamato Museum (大和ミュージアム)](https://www.hirokoku-u.ac.jp:443/student/support/museum.html) 🤖
+- **J. F. Oberlin University**: [Tokyo National Museum (東京国立博物館)](https://www.obirin.ac.jp/campus_life/free_entrance_in_museum.html) 🤖, [National Museum of Nature and Science (国立科学博物館)](https://www.obirin.ac.jp/campus_life/free_entrance_in_museum.html) 🤖
 - **Japan Institute of the Moving Image**: [Language tutoring](https://www.eiga.ac.jp/en) 🤖
 - **Kobe Design University**: [National art museums entry (国立近代美術館・国立国際美術館)](https://www.kobe-du.ac.jp/support/campuslife/discount/) 🤖, [Hyogo Prefectural Museum entry (兵庫県立美術館)](https://www.kobe-du.ac.jp/support/campuslife/discount/) 🤖
 - **Kwansei Gakuin University**: [Kyoto National Museum (京都国立博物館)](https://www.kwansei.ac.jp/campuslife/student_merit.html) 🤖, [National Museum of Ethnology (国立民族学博物館)](https://www.kwansei.ac.jp/campuslife/student_merit.html) 🤖
@@ -352,9 +359,10 @@
 
 - **Universidad Iberoamericana León**: [Language advising (Asesorías personalizadas)](https://www.iberoleon.mx/idiomas) 🤖
 
-## Netherlands · 1 school
+## Netherlands · 2 schools
 
 - **Delft University of Technology**: [EndNote](https://www.tudelft.nl/en/student/my-study-me/study-tools/software) 🤖
+- **Rotterdam University of Applied Sciences**: [PressReader](https://www.hogeschoolrotterdam.nl/voorlichting/begeleiding-en-voorzieningen/bibliotheek/info-per-opleiding/rotterdam-academy/software-development/databases/mtdb/pressreader/47984/) 🤖
 
 ## New Zealand · 4 schools
 

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # htw saar
 
-**6 offers** · [School website](https://www.htwsaar.de/) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/htw-saar.toml)
+**7 offers** · [School website](https://www.htwsaar.de/) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/htw-saar.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -15,8 +15,9 @@ Details for each one are under its field below.
 
 - **[Microsoft 365](https://www.htwsaar.de/studium-und-lehre/service-und-beratung/rund-ums-studium/software-und-literatur-angebote/microsoft)**: Microsoft Office apps (Word, Excel, PowerPoint, OneNote, Outlook), OneDrive cloud storage, and Teams. Up to 5 PCs/Macs, 5 smartphones, and 5 tablets simultaneously. Download through the htw saar Microsoft EES campus agreement. *For: htw saar students.* Checked 2026-12-31 ❔ 🤖
 
-## Books and library · 1
+## Books and library · 2
 
+- **[HERDT e-books (HERDT-Verlag)](https://www.htwsaar.de/english/welcome/software-and-literature-resources-for-university-employees)**: All e-books offered by HERDT Publishing House free of charge, downloadable as PDF. IP-controlled: login only works from campus or the university network. Register once at http://herdt-campus.de from an htw saar computer or while connected to the university network. *For: All htw saar students and employees.* Checked 2027-01-01 ✅ 🤖
 - **[HERDT Publishing House e-books](https://www.htwsaar.de/english/welcome/software-and-literature-resources-for-university-employees)**: All-you-can-read access to e-books from HERDT Publishing House, downloadable as PDFs. IP-restricted login (campus computer or university network required to log in). Register once at herdt-campus.de from a campus computer or university network. *For: All htw saar students (also employees).* Checked 2026-12-31 ✅ 🤖
 
 ## Food · 1

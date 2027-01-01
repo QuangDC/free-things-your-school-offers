@@ -1,0 +1,13 @@
+name = "Universidad de Belgrano"
+country = "AR"
+website = "http://www.ub.edu.ar/"
+
+[[offers]]
+name = "University sports (Deportes UB)"
+category = "health"
+summary = "Free participation in women's and men's university football teams at Universidad de Belgrano."
+who = "UB students and graduates"
+how = "Contact deportes@ub.edu.ar or call 4788-5400 ext. 2826."
+source = "https://ub.edu.ar/deportes-ub/deportes-ub"
+checked = 2027-01-01
+found_by = "script"

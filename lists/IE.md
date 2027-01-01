@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Ireland
 
-**49 offers · 16 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**50 offers · 16 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -13,7 +13,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Hibernia College](IE/hibernia-college.md)** · 1 offer
 - **[Mallow College of Further Education](IE/mallow-college-of-further-education.md)** · 2 offers, 1 software and subscriptions
 - **[Maynooth University](IE/maynooth-university.md)** · 1 offer, 1 software and subscriptions
-- **[Munster Technological University](IE/munster-technological-university.md)** · 1 offer
+- **[Munster Technological University](IE/munster-technological-university.md)** · 2 offers
 - **[National College of Ireland](IE/national-college-of-ireland.md)** · 3 offers, 1 software and subscriptions
 - **[Technological University Dublin](IE/technological-university-dublin.md)** · 1 offer
 - **[Technological University of the Shannon](IE/technological-university-of-the-shannon.md)** · 2 offers

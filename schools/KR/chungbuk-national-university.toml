@@ -1,0 +1,14 @@
+name = "Chungbuk National University"
+country = "KR"
+website = "https://www.cbnu.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free genuine Microsoft 365 (Word, Excel, PowerPoint, Outlook, OneDrive, Teams) for up to 5 PCs and 5 mobile devices."
+who = "Enrolled CBNU students and active staff (not graduates or retirees)"
+how = "Log in to Gaesin-nuri (eis.cbnu.ac.kr) > campus links > Microsoft 365 > register with @cbnu.ac.kr."
+limits = "Up to 5 PCs/laptops and 5 mobile devices; personal data deleted when account ends upon graduation."
+source = "https://www.cbnu.ac.kr/www/contents.do?key=1181"
+checked = 2027-01-01
+found_by = "script"

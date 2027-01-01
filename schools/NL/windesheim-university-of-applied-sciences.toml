@@ -1,0 +1,13 @@
+name = "Windesheim University of Applied Sciences"
+country = "NL"
+website = "http://www.windesheim.nl/"
+
+[[offers]]
+name = "Career coaching for disabled students (Sterk aan het Werk)"
+category = "career"
+summary = "Individual and group coaching helping (nearly) graduating students with disabilities or support needs transition into suitable employment."
+who = "Graduating Windesheim students with disabilities, anxiety, autism, ADHD, or chronic illness"
+limits = "For (nearly) graduating students with a disability or support need."
+source = "https://www.windesheim.nl/samenwerken/samenwerken-met-studenten/sterk-aan-het-werk"
+checked = 2027-01-01
+found_by = "script"

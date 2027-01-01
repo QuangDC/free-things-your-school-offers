@@ -1,0 +1,14 @@
+name = "Henan Institute of Science and Technology"
+country = "CN"
+website = "http://www.hist.edu.cn"
+
+[[offers]]
+name = "Foxit PDF Editor Pro (福昕高级PDF编辑器教育专享版)"
+category = "software"
+summary = "Licensed PDF editor supporting editing, OCR, conversion, OFD, translation, annotations, and 3D PDF on Windows, Mac, iOS, Android, Linux, and HarmonyOS."
+who = "Current students and faculty of the university"
+how = "Download from cn.fuxinsoft.cn/edu/?from=gaoxiao, then choose Activate, Login, CARSI login, select the school, and authenticate."
+limits = "HarmonyOS may require temporarily disabling Pure Mode to install."
+source = "https://www.hist.edu.cn/info/1831/430771.htm"
+checked = 2027-01-01
+found_by = "script"

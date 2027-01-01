@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-298 offers · 279 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+303 offers · 283 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 86 schools
 
@@ -131,6 +131,10 @@
 
 - **Hogeschool Gent**: [Library book loans (Lenen van werken)](https://www.hogent.be/student/bibliotheken/bibliotheekreglement/) 🤖, [Interlibrary loan (Interbibliothecair leenverkeer)](https://www.hogent.be/student/bibliotheken/bibliotheekreglement/) 🤖
 
+## Botswana · 1 school
+
+- **University of Botswana**: [Inter-library loans](https://linyanti.ub.bw/library-services) 🤖
+
 ## Brazil · 2 schools
 
 - **Universidade de Mogi das Cruzes**: [Periódicos CAPES](https://www.umc.br/bibliotecas-virtuais/) 🤖
@@ -205,7 +209,7 @@
 - **Hochschule für Musik und Tanz Köln**: [Henle Library](https://www.hfmt-koeln.de/bibliothek/digitale-angebote/) 🤖
 - **Hochschule Hannover**: [IT-Handbücher (IT handbooks)](https://www.hs-hannover.de/ueber-uns/organisation/bibliothek/services/it-handbuecher) 🤖
 - **Hochschule Pforzheim**: [Library databases (Datenbanken)](https://www.hs-pforzheim.de/hochschule/organisation/bibliothek/a_z) 🤖
-- **htw saar**: [HERDT Publishing House e-books](https://www.htwsaar.de/english/welcome/software-and-literature-resources-for-university-employees) 🤖
+- **htw saar**: [HERDT Publishing House e-books](https://www.htwsaar.de/english/welcome/software-and-literature-resources-for-university-employees) 🤖, [HERDT e-books (HERDT-Verlag)](https://www.htwsaar.de/english/welcome/software-and-literature-resources-for-university-employees) 🤖
 - **Kunsthochschule Kassel**: [Prometheus image archive](https://kunsthochschulekassel.de/studium/kunstwissenschaft/studienangebot/digithek.html) 🤖
 - **Ludwig-Maximilians-Universität München**: [University library e-media (UB E-Medien)](https://www.lmu.de/de/workspace-fuer-studierende/) 🤖
 - **Lutheran University of Applied Sciences Nuremberg**: [Document delivery (Kopienbestellung)](https://www.evhn.de/de/bibliothek/service-und-info) 🤖
@@ -225,7 +229,7 @@
 - **Iceland Academy of the Arts**: [Library book loans](https://www.lhi.is/en/library/) 🤖
 - **Reykjavík University**: [Interlibrary loan (Millisafnalán)](https://bokasafn.ru.is/c.php?g=1048383) 🤖
 
-## India · 21 schools
+## India · 23 schools
 
 - **Ahmedabad Institute of Medical Sciences**: [Book bank (Complimentary Books)](https://aimsahmedabad.org/students-welfare-scheme/) 🤖
 - **Andhra Loyola College**: [Bookshare](https://www.andhraloyolacollege.ac.in/student-support.php?title=hepsn) 🤖
@@ -237,6 +241,8 @@
 - **Global Nature Care Group Sangathan Institution, Jabalpur**: [Book bank](https://www.globalengineeringcollege.com/campus/library) 🤖
 - **International Institute For Special Education, Lucknow**: [Book bank](https://iiseindia.com/library.html) 🤖
 - **Jawaharlal Nehru Architecture and Fine Arts University**: [Book bank](https://jnafau.ac.in/spa-library/) 🤖
+- **Jawaharlal Nehru University**: [Inter-library loans](http://lib.jnu.ac.in/Interlibrary_Loans) 🤖
+- **KCG College of Technology**: [Book bank (Hindustan Book Bank)](https://kcgcollege.ac.in/campus-student-life/campus-facilities/hindustan-book-bank/) 🤖
 - **Kidderpore College**: [Book bank](https://kidderporecollege.com/library-2/) 🤖
 - **Mahadevappa Rampure Medical College**: [Book bank](https://mrmc.edu.in/central-library.php) 🤖
 - **National P. G. College, Barhalganj**: [Book bank](http://www.npgcollegebarahalganj.in/libnp.php) 🤖
@@ -271,6 +277,10 @@
 
 - **Atlantic Technological University**: [Postal library loans](https://www.atu.ie/student-life/library/help/supporting-you/online-learners) 🤖
 - **Carlow College, St. Patrick's**: [EBSCO eBooks](https://carlowcollege.ie/pj-brophy-library/collections/) 🤖
+
+## Israel · 1 school
+
+- **Open University of Israel**: [Home book delivery (إرسال الكتب إلى منزل الطالب)](https://www.openu.ac.il/library/arabic/pages/Circulation_Arabic.aspx) 🤖
 
 ## Italy · 2 schools
 

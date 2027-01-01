@@ -1,0 +1,14 @@
+name = "University of Wollongong in Dubai"
+country = "AE"
+website = "http://www.uowdubai.ac.ae/"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "Complimentary shuttle bus between the UOWD Dubai Knowledge Park campus and Dubai Internet City (DIC) Metro Station."
+who = "University of Wollongong in Dubai students"
+how = "Use the shuttle service running between UOWD campus and DIC Metro Station; schedule downloadable on the page."
+limits = "Runs from 7:30am to 9:00pm."
+source = "https://www.uowdubai.ac.ae/students/transportation"
+checked = 2027-01-01
+found_by = "script"

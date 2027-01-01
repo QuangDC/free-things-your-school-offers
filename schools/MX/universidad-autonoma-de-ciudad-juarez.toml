@@ -1,0 +1,23 @@
+name = "Universidad Autónoma de Ciudad Juárez"
+country = "MX"
+website = "http://www.uacj.mx/"
+
+[[offers]]
+name = "Campus shuttle bus (Indiobús)"
+category = "transport"
+summary = "Free university transport system created by UACJ for students, faculty, and staff."
+who = "Students, teachers, and administrative staff"
+source = "https://www.uacj.mx/bienestar/index.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Childcare (Estancias Infantiles)"
+category = "other"
+summary = "Free on-campus childcare service for UACJ students at ICB, ICSA, and IIT-IADA centers."
+who = "UACJ students"
+how = "Contact ICB ext. 1359, ICSA ext. 3939, or IIT-IADA ext. 4994."
+limits = "Monday to Friday, 7:00am to 9:00pm."
+source = "https://www.uacj.mx/VidaUniversitaria/Servicios_estudiantes/index.html"
+checked = 2027-01-01
+found_by = "script"

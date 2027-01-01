@@ -1,0 +1,13 @@
+name = "Maharaja Sayajirao University of Baroda"
+country = "IN"
+website = "http://www.msubaroda.ac.in/"
+
+[[offers]]
+name = "Counselling (MARG Counselling Centre)"
+category = "health"
+summary = "Testing, guidance, and counseling by psychology and psychiatry counsellors for personal, academic, stress, mental health, and addiction concerns."
+who = "MSU Baroda students, staff, their families, school children, and Vadodara public"
+how = "Visit the MARG Counselling Centre at the Health Centre."
+source = "https://msubaroda.ac.in/Central_Facilities/126"
+checked = 2027-01-01
+found_by = "script"

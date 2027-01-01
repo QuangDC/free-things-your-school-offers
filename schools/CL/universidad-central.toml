@@ -1,0 +1,25 @@
+name = "Universidad Central"
+country = "CL"
+website = "http://www.ucentral.cl/"
+
+[[offers]]
+name = "Traumatic accident care (Servicio de Urgencia)"
+category = "health"
+summary = "Emergency care and hospitalization for traumatic injuries including labs, surgery, blood bank, and inpatient medications, 24/7 year-round."
+who = "100% in-person regular undergraduate students at Sede Santiago (excludes online/postgrad/exchange)"
+how = "Go with your ID card within 48 hours of the accident to Clínica Dávila school emergency service, Recoleta 464 (Metro Patronato)."
+limits = "Valid Apr 1, 2026–Mar 31, 2027; CLP $14,000,000 cap; must arrive within 48h; FONASA/private patients have cost caps outside RM."
+source = "https://www.ucentral.cl/estudiantes/dave/convenio-de-accidentes-traumaticos-de-la-ucentral/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Specialty medical visits (consultas médicas de especialidad)"
+category = "health"
+summary = "Up to four non-traumatic specialty medical consultations and specified follow-up exams (e.g. chest X-ray) through the Clínica Dávila agreement."
+who = "100% in-person regular undergraduate students at Sede Santiago (excludes online/postgrad/exchange)"
+how = "Book at 222702700 or online; FONASA A or uninsured students must email at least 48 hours in advance with full name and RUT."
+limits = "Valid Apr 1, 2026–Mar 31, 2027; max 4 visits at Centro Médico Recoleta 464; excludes Preop Evaluation and Occupational Therapy."
+source = "https://www.ucentral.cl/estudiantes/dave/convenio-de-accidentes-traumaticos-de-la-ucentral/"
+checked = 2027-01-01
+found_by = "script"

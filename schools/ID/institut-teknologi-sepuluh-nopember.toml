@@ -1,0 +1,14 @@
+name = "Institut Teknologi Sepuluh Nopember"
+country = "ID"
+website = "http://www.its.ac.id/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 for Education (online and offline) including OneDrive, Power BI, and OneNote for up to 5 devices."
+who = "ITS students"
+how = "Activate via integra.its.ac.id/app.php (full activation tutorial available via DPTSI)."
+limits = "Up to 5 different devices."
+source = "https://www.its.ac.id/en/current-student/office-365/"
+checked = 2027-01-01
+found_by = "script"

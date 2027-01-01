@@ -3,9 +3,9 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-299 offers · 296 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+303 offers · 300 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 234 schools
+## United States · 235 schools
 
 - **A.T. Still University**: [Free printing](https://guides.atsu.edu/print) 🤖
 - **Albert Einstein College of Medicine**: [Comb binding service](https://library.einsteinmed.edu/c.php?g=320741&p=7782043) 🤖
@@ -95,6 +95,7 @@
 - **Horry-Georgetown Technical College**: [Free printing](https://www.hgtc.edu/about_hgtc/library/) 🤖
 - **Howard Community College**: [Free printing](https://www.howardcc.edu/services--support/technology-resources/student-printing/) 🤖
 - **Huntingdon College**: [Printing](https://www.huntingdon.edu/campus-life/student-services/technology-support-services/) 🤖
+- **Huston-Tillotson University**: [Printing](https://htu.edu/academics/library/media-and-technical-services/technology-in-the-library/) 🤖
 - **Hutchinson Community College**: [Grayscale printing at Rimmer LRC](https://www.hutchcc.edu/rlrc-resources) 🤖
 - **Illinois Valley Community College**: [Printing](https://libsites.ivcc.edu/campustech) 🤖
 - **Indiana University/Purdue University at Columbus**: [3D printing](https://columbus.iu.edu/campus-life/3dprinting/index.html) 🤖
@@ -262,6 +263,10 @@
 - **University of the West of England, Bristol**: [Free printing](https://www.uwe.ac.uk/study/it-services/printing) 🤖
 - **University of Worcester**: [Yearly print credit](https://it.wp.worc.ac.uk/students/study-anywhere/print-copy/)
 
+## Armenia · 1 school
+
+- **American University of Armenia**: [Printing](https://icts.aua.am/student-printing/) 🤖
+
 ## Canada · 4 schools
 
 - **Alberta Bible College**: [Printing](https://www.abccampus.ca/current-students/library/) 🤖
@@ -353,9 +358,10 @@
 
 - **Sohar University**: [Printing](https://www.su.edu.om/information-technology-services/) 🤖
 
-## Philippines · 1 school
+## Philippines · 2 schools
 
 - **Central Philippines State University**: [Printing](https://cpsu.edu.ph/facilities) 🤖
+- **Holy Angel University**: [Printing](https://www.hau.edu.ph/universitylibrary/facilities) 🤖
 
 ## Poland · 2 schools
 
@@ -385,6 +391,10 @@
 ## Uruguay · 1 school
 
 - **Universidad ORT Uruguay**: [Printing](https://bibliotecas.ort.edu.uy/las-bibliotecas/preguntas-frecuentes) 🤖
+
+## Uzbekistan · 1 school
+
+- **Tashkent International University**: [Printing](https://tiu.uz/en/current-students/it-services/printing/) 🤖
 
 ## Vietnam · 2 schools
 

@@ -1,0 +1,24 @@
+name = "Mott Community College"
+country = "US"
+website = "http://www.mcc.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term counseling services, resources, and referrals to outside agencies with licensed professional counselors."
+who = "Mott Community College students"
+how = "Visit the MCC Counseling Center in the Family Life Center (Lower Level)."
+limits = "Short-term counseling services."
+source = "https://www.mcc.edu/policies/drug-free-environment-prevention.shtml"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Mental health screening"
+category = "health"
+summary = "Confidential online mental health screening survey for students."
+who = "Mott Community College students"
+how = "Complete the Mental Health Screening survey linked on the college's prevention page."
+source = "https://www.mcc.edu/policies/drug-free-environment-prevention.shtml"
+checked = 2027-01-01
+found_by = "script"

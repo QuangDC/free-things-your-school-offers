@@ -1,0 +1,25 @@
+name = "Université Paris-Est Créteil"
+country = "FR"
+website = "http://www.u-pec.fr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 ProPlus subscription with online and desktop apps (Word, Excel, PowerPoint, OneNote, Teams, OneDrive)."
+who = "UPEC students"
+how = "Log in to Office 365 with your UPEC credentials, click the gear icon > Installer Office."
+limits = "Maximum 5 installations per app; accessible only during enrollment at UPEC."
+source = "https://www.u-pec.fr/fr/etudiant-e/services-numeriques/l-environnement-office-365"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Legal advice (Permanence juridique)"
+category = "other"
+summary = "Free, confidential legal advice in family, labor, and immigration law in partnership with CIDFF du Val-de-Marne."
+who = "UPEC students"
+how = "Contact permanencejuridique@u-pec.fr; consultations held in person or by phone."
+limits = "Held every other Monday."
+source = "https://www.u-pec.fr/fr/vie-de-campus/social/permanence-juridique-de-lupec-consultation-gratuite-et-anonyme"
+checked = 2027-01-01
+found_by = "script"

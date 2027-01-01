@@ -1,0 +1,13 @@
+name = "Southern University College"
+country = "MY"
+website = "http://www.southern.edu.my/sra/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential counselling service provided by the Counselling Unit."
+who = "All students"
+how = "Book a counselling appointment through the Counselling Unit."
+source = "https://www.southern.edu.my/counselling/"
+checked = 2027-01-01
+found_by = "script"

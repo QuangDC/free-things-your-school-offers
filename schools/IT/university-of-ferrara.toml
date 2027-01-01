@@ -1,0 +1,14 @@
+name = "University of Ferrara"
+country = "IT"
+website = "http://www.unife.it/"
+
+[[offers]]
+name = "Azure Dev Tools for Teaching"
+category = "software"
+summary = "Download Microsoft developer software such as Windows 11 Education, Windows Server, Visual Studio Enterprise, SQL Server Developer, Visio Pro, and Project Pro."
+who = "University of Ferrara students and university members"
+how = "Access the software through the Microsoft Azure Education Hub using your institutional UniFE account."
+limits = "Non-commercial learning, teaching, and research only; after leaving UniFE, installed software stays usable but new downloads stop."
+source = "https://www.unife.it/it/studiare/servizi-online/microsoft-azure-dev-tools-for-teaching-e-azure-for-students"
+checked = 2027-01-01
+found_by = "script"

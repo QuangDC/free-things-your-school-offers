@@ -1,0 +1,13 @@
+name = "Universidad de Costa Rica"
+country = "CR"
+website = "http://www.ucr.ac.cr/"
+
+[[offers]]
+name = "Statistical consulting (USES)"
+category = "learning"
+summary = "Statistical consulting offered by the School of Statistics' Specialized Statistical Services Unit (USES)."
+who = "Students and staff of Costa Rica's public universities (including UCR)"
+limits = "Free for public university students and staff; private paid consulting for the general public."
+source = "https://www.ucr.ac.cr/estudiantes/servicios-recursos-estudiantes.html"
+checked = 2027-01-01
+found_by = "script"

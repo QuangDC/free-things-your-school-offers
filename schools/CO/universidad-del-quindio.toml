@@ -1,0 +1,13 @@
+name = "Universidad del Quindío"
+country = "CO"
+website = "http://www.uniquindio.edu.co/"
+
+[[offers]]
+name = "Sports & cultural venues (escenario deportivo o cultural)"
+category = "culture"
+summary = "Free booking/loan of university sports and cultural venues through the Centro de Servicios Universitarios (CSU) portal."
+who = "Universidad del Quindío students, staff, and faculty"
+how = "Go to www.uniquindio.edu.co > servicios en línea > Centro de Servicios Universitarios (CSU) and submit a request."
+source = "https://www.uniquindio.edu.co/bienestar/"
+checked = 2027-01-01
+found_by = "script"

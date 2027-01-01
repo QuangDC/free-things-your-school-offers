@@ -1,0 +1,13 @@
+name = "Indian Institute of Technology Gandhinagar"
+country = "IN"
+website = "https://iitgn.ac.in/"
+
+[[offers]]
+name = "Meals (Free Basic Messing Assistance)"
+category = "food"
+summary = "Free basic messing (dining) plus a pocket allowance of Rs. 250 per month for 10 months."
+who = "SC/ST B.Tech., M.Sc., and M.A. students at IIT Gandhinagar"
+limits = "Annual parental income must be ₹4,50,000 or less; renewed yearly."
+source = "https://iitgn.ac.in/students/scholarships/Free-Basic-Messing"
+checked = 2027-01-01
+found_by = "script"

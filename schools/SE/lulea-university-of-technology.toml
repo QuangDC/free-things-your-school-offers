@@ -1,0 +1,36 @@
+name = "Luleå University of Technology"
+country = "SE"
+website = "https://www.ltu.se/"
+
+[[offers]]
+name = "Affinity Photo"
+category = "software"
+summary = "Professional photo editing software with retouching and image processing tools, installable on students' own computers (Windows or macOS)."
+who = "Students with a valid LTU student user account"
+how = "Get the Affinity product key from LTU's software page and download Affinity Photo 2 for Windows or macOS."
+limits = "Requires a valid LTU student account."
+source = "https://www.ltu.se/en/student-web/it-support-for-students/software-for-students"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Affinity Designer"
+category = "software"
+summary = "Vector graphics software installable on students' own computers under LTU's Serif site license agreement."
+who = "Students with a valid LTU student user account"
+how = "Get the Affinity product key from LTU's software page and download Affinity Designer 2 for Windows or macOS."
+limits = "Requires a valid LTU student account."
+source = "https://www.ltu.se/en/student-web/it-support-for-students/software-for-students"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Affinity Publisher"
+category = "software"
+summary = "Layout design software for posters, magazines, reports, and CVs, installable on students' own computers under LTU's site license."
+who = "Students with a valid LTU student user account"
+how = "Get the Affinity product key from LTU's software page and download Affinity Publisher 2 for Windows or macOS."
+limits = "Requires a valid LTU student account."
+source = "https://www.ltu.se/en/student-web/it-support-for-students/software-for-students"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,24 @@
+name = "American University of Armenia"
+country = "AM"
+website = "http://www.aua.am/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free individual and group counselling, workshops, crisis intervention, and referral services."
+who = "All AUA students"
+how = "Contact AUA Counseling Services."
+source = "https://aua.am/bac/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Free printing credit (AMD 3,750 quota) for students on the campus PaperCut printing system."
+who = "AUA students"
+how = "Print using your PaperCut account; top up at Accounting Office or Library Circulation Desk after quota runs out."
+limits = "AMD 3,750/semester (full-time) or AMD 1,500/semester (part-time/non-degree); max 20 pages and 1 copy per job; resets yearly."
+source = "https://icts.aua.am/student-printing/"
+checked = 2027-01-01
+found_by = "script"

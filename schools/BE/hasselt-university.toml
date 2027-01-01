@@ -1,0 +1,36 @@
+name = "Hasselt University"
+country = "BE"
+website = "http://www.uhasselt.be/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office Professional / Microsoft 365 Apps license for up to 5 PCs or laptops."
+who = "Hasselt University students"
+how = "Log in on the download site with your @student.uhasselt.be account, go to More Apps, then Install Apps > Microsoft 365 Apps."
+limits = "Up to 5 PCs/laptops; valid only while registered as a student at UHasselt."
+source = "https://www.uhasselt.be/en/info-for/current-students/facilities-and-services/software-student"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free Microsoft development tools software packages for eligible computing curricula."
+who = "Informatics, Business Engineering, and Business & Information Systems Engineering students"
+how = "Access via the link on the UHasselt software page."
+limits = "Only for courses/students whose curriculum includes computer science or information science (Informatics)."
+source = "https://www.uhasselt.be/en/info-for/current-students/facilities-and-services/software-student"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Free desktop reference management software (EndNote) under UHasselt's institutional license."
+who = "UHasselt students and staff"
+how = "Download via the UHasselt software page."
+limits = "Must be used only for studies and for the duration of study at UHasselt."
+source = "https://www.uhasselt.be/en/university-library/finding-and-using-scholarly-information/alerts-and-bibliographical-software"
+checked = 2027-01-01
+found_by = "script"

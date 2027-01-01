@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-592 offers · 445 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+604 offers · 453 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 172 schools
 
@@ -224,7 +224,7 @@
 - **University of Salford**: [ClaroRead](https://www.salford.ac.uk/library/support/accessibility-in-the-library/software-accessibility) 🤖, [AutoCorrect](https://www.salford.ac.uk/library/support/accessibility-in-the-library/software-accessibility) 🤖
 - **University of Sheffield**: [Professional and academic software access](https://sheffield.ac.uk/it-services/prospective-students) 🤖
 - **University of Stirling**: [MindGenius](https://www.stir.ac.uk/student-life/support-wellbeing/student-support-services/accessibility-and-inclusion/assistive-technology/) 🤖
-- **University of Suffolk**: [Assistive software (ReadWriteGold)](https://www.uos.ac.uk/life-at-suffolk/student-life/disability--wellbeing/support-and-advice-for-current-students/) 🤖
+- **University of Suffolk**: [Assistive software (ReadWriteGold)](https://www.uos.ac.uk/life-at-suffolk/student-life/disability--wellbeing/support-and-advice-for-current-students/) 🤖, [ReadWriteGold](https://www.uos.ac.uk/life-at-suffolk/student-life/disability--wellbeing/support-and-advice-for-current-students/) 🤖
 - **University of Sussex**: [Windows 10 Education](https://www.sussex.ac.uk/its/services/software) 🤖
 - **University of the Highlands and Islands**: [National Instruments software](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖, [Online Surveys](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖
 - **University of the West of Scotland**: [TextAid](https://www.uws.ac.uk/current-students/supporting-your-health-wellbeing/disability/) 🤖, [Inspiration](https://www.uws.ac.uk/current-students/supporting-your-health-wellbeing/disability/) 🤖
@@ -254,8 +254,9 @@
 
 - **Polotsk State University**: [Google cloud account (облачный сервис Google)](https://www.psu.by/ru/studentam/uchebnye-akkaunty-studentov) 🤖
 
-## Belgium · 5 schools
+## Belgium · 6 schools
 
+- **Ghent University**: [Academic Software portal](https://www.ugent.be/student/en/ict/software-platforms/academic-software) 🤖
 - **Haute École de la Province de Liège**: [Sports activities (HEPL Sports)](https://www.hepl.be/fr/avantages-octroyes-aux-etudiants-hepl) 🤖
 - **Hogeschool Gent**: [Windows 11 Education](https://www.hogent.be/helpdesk/) 🤖
 - **Howest University of Applied Sciences**: [Workspace in incubator (Gratis werkruimte)](https://www.howest.be/nl/student-life/ondernemen) 🤖
@@ -299,12 +300,13 @@
 - **Universidad de Chile**: [Zoom](https://vti.uchile.cl/software-y-aplicaciones/) 🤖, [Google Workspace for Education](https://vti.uchile.cl/software-y-aplicaciones/) 🤖
 - **Universidad de Tarapacá**: [Sports tournaments and workshops (DAE Deportes)](https://webdae.uta.cl) 🤖
 
-## China mainland · 15 schools
+## China mainland · 16 schools
 
 - **Anhui University of Finance and Economics**: [Windows](https://txzx.aufe.edu.cn/wrzbh/list.htm) 🤖
 - **Fujian University of Technology**: [OriginPro Learning Edition](https://software.fjut.edu.cn/OriginLabxz/list.htm) 🤖
 - **Guangdong University of Finance and Economics**: [WPS Office](https://resource.gdufe.edu.cn/2023/0625/c10027a177101/page.htm) 🤖
 - **Hebei North University**: [Windows Pro](https://www.hebeinu.edu.cn/xinxizhongxin/index.php?s=/Show/index/cid/10/id/560.html) 🤖
+- **Henan Institute of Science and Technology**: [Foxit PDF Editor Pro (福昕高级PDF编辑器教育专享版)](https://www.hist.edu.cn/info/1831/430771.htm) 🤖
 - **Huazhong University of Science and Technology**: [WPS](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm) 🤖
 - **Jiujiang University**: [Windows](https://jjuitc.jju.edu.cn/info/1089/2028.htm) 🤖
 - **Nanjing Audit University**: [Windows](https://www.nau.edu.cn:443/5821/list.htm) 🤖
@@ -328,8 +330,9 @@
 - **University of Ostrava**: [Coaching](https://www.osu.eu/counseling-and-career-centre/coaching/) 🤖
 - **Škoda Auto University**: [Special-needs support advising](https://www.savs.cz/student/podpora/studenti-se-specifickymi-potrebami) 🤖
 
-## Denmark · 1 school
+## Denmark · 2 schools
 
+- **Aarhus University**: [Power-user](https://studerende.au.dk/en/it-support/software) 🤖, [SurveyXact](https://studerende.au.dk/it-support/software) 🤖
 - **Erhvervsakademi MidtVest**: [College T-shirt (t-shirt)](https://www.eamv.dk/for-studerende-1) 🤖, [College sweatshirt (sweatshirt)](https://www.eamv.dk/for-studerende-1) 🤖
 
 ## Ecuador · 1 school
@@ -362,7 +365,7 @@
 - **Université Paris 8 Vincennes-Saint-Denis**: [Sports hall (Salle des sports)](https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-) 🤖, [Student house (Maison de l’étudiant)](https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-) 🤖
 - **Université Savoie Mont Blanc**: [Educational software (logiciels gratuits)](https://www.univ-smb.fr/vie-etudiante-campus/) 🤖
 
-## Germany · 35 schools
+## Germany · 36 schools
 
 - **Catholic University of Eichstätt-Ingolstadt**: [Citavi](https://www.ku.de/rechenzentrum/it-services/hard-und-software/software) 🤖, [MAXQDA Standard](https://www.ku.de/rechenzentrum/it-services/hard-und-software/software) 🤖
 - **Duale Hochschule Baden-Württemberg Villingen-Schwenningen**: [f4tranSkript](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖, [f4analyse](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖, [DATEV Students Online](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖
@@ -390,6 +393,7 @@
 - **Munich School of Philosophy**: [Citavi](https://hfph.de/studierende/infohub/it-fuer-studierende/) 🤖
 - **Nordakademie**: [Citavi](https://www.nordakademie.de/deine-nordakademie/bibliothek/) 🤖
 - **RWTH Aachen University**: [Invention and patent consultation](https://www.rwth-aachen.de/cms/root/transfer/Intellectual-Property/~bpgsvq/Erfindung-oder-Software-melden/lidx/1/) 🤖
+- **Technische Hochschule Köln**: [Sophos Home Premium](https://www.th-koeln.de/hochschule/sophos_28111.php) 🤖
 - **Technische Hochschule Mittelhessen**: [Citavi](https://www.thm.de/bibliothek/lernortplus/software/literaturverwaltung) 🤖, [Overleaf](https://www.thm.de/bibliothek/lernortplus/software/latex) 🤖, [Anaconda Academic](https://www.thm.de/its/it-lizenzmanagement/softwareangebot/anaconda.html) 🤖
 - **Technische Universität Berlin**: [Polyspace](https://www.tu.berlin/en/campusmanagement/about/legal-provisions/framework-contracts-software-licensing-conditions/mathworks-campus-license) 🤖, [RoadRunner](https://www.tu.berlin/en/campusmanagement/about/legal-provisions/framework-contracts-software-licensing-conditions/mathworks-campus-license) 🤖
 - **Technische Universität Dortmund**: [Think-cell](https://service.tu-dortmund.de/software) 🤖
@@ -416,7 +420,7 @@
 
 - **University of Debrecen**: [RefWorks](https://lib.unideb.hu/en/reference-manager-softwares) 🤖
 
-## India · 9 schools
+## India · 10 schools
 
 - **Ahmedabad Institute of Medical Sciences**: [Uniforms and aprons (Uniform)](https://aimsahmedabad.org/students-welfare-scheme/) 🤖
 - **CT University**: [Campus sports facilities](https://www.ctuniversity.in/campus-life) 🤖
@@ -426,6 +430,7 @@
 - **MATS University**: [Group study rooms](https://matsuniversity.ac.in/library) 🤖
 - **National Law University Tripura**: [DrillBit](https://nlutripura.ac.in/library/) 🤖
 - **Sage University**: [Cloud labs](https://sageuniversity.in/google_microsoft) 🤖
+- **Sri Chandrasekharendra Saraswathi Viswa Mahavidyalaya**: [Web hosting](https://kanchiuniv.ac.in/campus-life/facilities/campus-it-infrastructure-and-solutions/) 🤖
 - **XLRI- Xavier School of Management**: [Think-cell](https://xlri.ac.in/library/think-cell) 🤖, [QuestionPro](https://xlri.ac.in/library/question-pro) 🤖
 
 ## Iran · 1 school
@@ -478,8 +483,9 @@
 
 - **Private University in the Principality of Liechtenstein**: [Citavi](https://www.ufl.li/studium/allgemein/campusleben) 🤖
 
-## Mexico · 2 schools
+## Mexico · 3 schools
 
+- **Universidad Autónoma de Ciudad Juárez**: [Childcare (Estancias Infantiles)](https://www.uacj.mx/VidaUniversitaria/Servicios_estudiantes/index.html) 🤖
 - **Universidad Iberoamericana León**: [Visual Studio](https://www.iberoleon.mx/asistencia/descarga-software) 🤖, [SQL Server](https://www.iberoleon.mx/asistencia/descarga-software) 🤖, [Windows Server](https://www.iberoleon.mx/asistencia/descarga-software) 🤖
 - **Universidad Intercontinental**: [MemoQ](https://uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/) 🤖, [Wordfast Pro](https://uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/) 🤖, [XTRF](https://uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/) 🤖
 
@@ -568,9 +574,11 @@
 - **Universidad Católica San Antonio**: [UCAM Apps (Google Workspace)](https://international.ucam.edu/services/it/apps-gooogle) 🤖
 - **Universidad Europea de Madrid**: [O'Reilly for Higher Education](https://universidadeuropea.com/tecnico-superior-sistemas-informaticos-online/) 🤖
 
-## Sweden · 3 schools
+## Sweden · 5 schools
 
 - **Blekinge Institute of Technology**: [Affinity (Photo, Designer, Publisher)](https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software) 🤖, [Claro Read Plus](https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software) 🤖, [Claro Spell](https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software) 🤖, [BTHSurvey](https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software) 🤖, [Overleaf](https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software) 🤖
+- **Luleå University of Technology**: [Affinity Photo](https://www.ltu.se/en/student-web/it-support-for-students/software-for-students) 🤖, [Affinity Designer](https://www.ltu.se/en/student-web/it-support-for-students/software-for-students) 🤖, [Affinity Publisher](https://www.ltu.se/en/student-web/it-support-for-students/software-for-students) 🤖
+- **Lund University**: [Overleaf Professional](https://www.lunduniversity.lu.se/current-students/student-services-and-support/it-resources-and-assistance/software) 🤖
 - **Swedish University of Agricultural Sciences**: [Affinity](https://www.slu.se/studentwebb/stod-och-service/it-support/programvara/) 🤖
 - **University of Gävle**: [Affinity](https://www.hig.se/student/under-studierna/tjanster-och-system/snabbguider/it-guider/programvaror-for-studenter) 🤖, [Sunet Survey](https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students) 🤖
 

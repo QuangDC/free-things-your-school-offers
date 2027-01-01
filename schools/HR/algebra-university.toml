@@ -1,0 +1,14 @@
+name = "Algebra University"
+country = "HR"
+website = "http://www.algebra.hr/"
+
+[[offers]]
+name = "Industry certification exams"
+category = "career"
+summary = "One free attempt at each eligible industry certification exam listed for the current academic year after passing the required module exams."
+who = "Algebra University Software Engineering graduate students who meet prerequisites"
+how = "Pass all module exams related to the certification and meet the requirements in the List of Available Industry Certifications."
+limits = "One free attempt per available certification; some certifications require choosing specific elective modules."
+source = "https://www.algebra.hr/sveuciliste/en/graduate-study-programmes/software-engineering-2/useful-information/industry-certifications/"
+checked = 2027-01-01
+found_by = "script"

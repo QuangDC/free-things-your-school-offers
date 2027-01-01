@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # India
 
-**125 offers · 99 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**132 offers · 105 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -38,16 +38,19 @@ Press a school to see what it offers, sorted by field of study.
 - **[Indian Institute of Management Ahmedabad](IN/indian-institute-of-management-ahmedabad.md)** · 1 offer
 - **[Indian Institute of Science Education and Research, Mohali](IN/indian-institute-of-science-education-and-research-mohali.md)** · 1 offer
 - **[Indian Institute of Science Education and Research, Thiruvananthapuram](IN/indian-institute-of-science-education-and-research-thiruvananthapuram.md)** · 2 offers, 1 software and subscriptions
+- **[Indian Institute of Technology Gandhinagar](IN/indian-institute-of-technology-gandhinagar.md)** · 1 offer
 - **[Indian Institute of Technology, Jodhpur](IN/indian-institute-of-technology-jodhpur.md)** · 1 offer
 - **[Indian Institute of Technology, Kanpur](IN/indian-institute-of-technology-kanpur.md)** · 2 offers
 - **[Institute For Education and Technical Science, Abupur](IN/institute-for-education-and-technical-science-abupur.md)** · 2 offers
 - **[International Centre for Theoretical Sciences](IN/international-centre-for-theoretical-sciences.md)** · 1 offer
 - **[International Institute For Special Education, Lucknow](IN/international-institute-for-special-education-lucknow.md)** · 1 offer
 - **[Jawaharlal Nehru Architecture and Fine Arts University](IN/jawaharlal-nehru-architecture-and-fine-arts-university.md)** · 1 offer
+- **[Jawaharlal Nehru University](IN/jawaharlal-nehru-university.md)** · 1 offer
 - **[Jaypee University of Information Technology](IN/jaypee-university-of-information-technology.md)** · 1 offer
 - **[JSS Academy of Higher Education & Research](IN/jss-academy-of-higher-education-research.md)** · 1 offer
 - **[Kalinga Institute of Social Sciences](IN/kalinga-institute-of-social-sciences.md)** · 3 offers
 - **[Kalinga University](IN/kalinga-university.md)** · 2 offers
+- **[KCG College of Technology](IN/kcg-college-of-technology.md)** · 2 offers
 - **[Kidderpore College](IN/kidderpore-college.md)** · 1 offer
 - **[KIET Group of Institutions](IN/kiet-group-of-institutions.md)** · 1 offer
 - **[Kishan Pyari Shukla College, Mathura](IN/kishan-pyari-shukla-college-mathura.md)** · 1 offer
@@ -58,6 +61,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Madras Institute of Technology](IN/madras-institute-of-technology.md)** · 1 offer
 - **[Mahadevappa Rampure Medical College](IN/mahadevappa-rampure-medical-college.md)** · 1 offer
 - **[Maharaja Agrasen Institute of Management Studies](IN/maharaja-agrasen-institute-of-management-studies.md)** · 1 offer
+- **[Maharaja Sayajirao University of Baroda](IN/maharaja-sayajirao-university-of-baroda.md)** · 1 offer
 - **[MATS University](IN/mats-university.md)** · 1 offer
 - **[Mehr Chand Mahajan DAV College for Women](IN/mehr-chand-mahajan-dav-college-for-women.md)** · 1 offer
 - **[Miranda House](IN/miranda-house.md)** · 1 offer
@@ -79,6 +83,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[R.D. Engineering College Ghaziabad](IN/r-d-engineering-college-ghaziabad.md)** · 1 offer
 - **[Rabindranath Tagore University, Bhopal](IN/rabindranath-tagore-university-bhopal.md)** · 1 offer
 - **[Rajadevi Degree College, Banda](IN/rajadevi-degree-college-banda.md)** · 1 offer
+- **[Rajalakshmi Engineering College](IN/rajalakshmi-engineering-college.md)** · 1 offer
 - **[Royal Global University](IN/royal-global-university.md)** · 1 offer
 - **[Sage University](IN/sage-university.md)** · 1 offer, 1 software and subscriptions
 - **[Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir](IN/sher-e-kashmir-university-of-agricultural-sciences-and-technology-of-k.md)** · 1 offer
@@ -87,6 +92,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Smt. K. D. G. D. Mittal Kanya Mahavidyalaya, Churu](IN/smt-k-d-g-d-mittal-kanya-mahavidyalaya-churu.md)** · 1 offer
 - **[Sree Chaitanya College](IN/sree-chaitanya-college.md)** · 1 offer
 - **[Sree Kerala Varma College](IN/sree-kerala-varma-college.md)** · 1 offer
+- **[Sri Chandrasekharendra Saraswathi Viswa Mahavidyalaya](IN/sri-chandrasekharendra-saraswathi-viswa-mahavidyalaya.md)** · 1 offer, 1 software and subscriptions
 - **[Sri Dharmasthala Manjunatheshwara College](IN/sri-dharmasthala-manjunatheshwara-college.md)** · 3 offers
 - **[Sri Guru Gobind Singh College, Chandigarh](IN/sri-guru-gobind-singh-college-chandigarh.md)** · 1 offer
 - **[Sri Krishna Rukmini First Grade College](IN/sri-krishna-rukmini-first-grade-college.md)** · 1 offer

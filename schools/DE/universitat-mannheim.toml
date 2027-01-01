@@ -1,0 +1,14 @@
+name = "Universität Mannheim"
+country = "DE"
+website = "http://www.uni-mannheim.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 license including desktop apps, OneDrive, OneNote, Teams, Planner, and Copilot Basic."
+who = "University of Mannheim students"
+how = "Activate online via MyUni-ID, then log in at login.microsoft.com with Uni-ID@students365.uni-mannheim.de."
+limits = "Activation may take up to 48 hours; requires accepting terms and privacy policy."
+source = "https://www.uni-mannheim.de/it/services-anleitungen/studierende/m365/"
+checked = 2027-01-01
+found_by = "script"

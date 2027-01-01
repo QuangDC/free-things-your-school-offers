@@ -1,0 +1,14 @@
+name = "College of the Mainland"
+country = "US"
+website = "http://www.com.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to Microsoft 365 online and downloadable Office 365 apps for home devices."
+who = "Current students (desktop download for actively enrolled students)"
+how = "Access through COM IT/Microsoft 365 using your student account."
+limits = "Download to home devices requires active enrollment."
+source = "https://www.com.edu/student-support/technology-support/laptop-software-purchase.html"
+checked = 2027-01-01
+found_by = "script"

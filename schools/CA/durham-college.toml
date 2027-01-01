@@ -1,0 +1,13 @@
+name = "Durham College"
+country = "CA"
+website = "https://durhamcollege.ca/"
+
+[[offers]]
+name = "Counselling (I.M. Well)"
+category = "health"
+summary = "24/7 mental health and wellness program via mobile app or phone with resources, live chat, video chat, and telephone support."
+who = "Durham College students, their dependants, and alumni"
+how = "Use the I.M. Well mobile app (live chat, video chat, or phone) or call 1-833-398-9040."
+source = "https://durhamcollege.ca/student-life/campus-services/campus-safety/campus-status"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,25 @@
+name = "Edogawa University"
+country = "JP"
+website = "http://www.edogawa-u.ac.jp/"
+
+[[offers]]
+name = "Laptops for students (ノートパソコンの無償貸与)"
+category = "hardware"
+summary = "Free laptop loan for all enrolled students until graduation, including free non-negligent repairs for 4 years."
+who = "All Edogawa University students"
+how = "Issued individually to new students upon enrollment with orientation guidance."
+limits = "Loaned until graduation; free repairs (including parts) for 4 years for non-negligent damage only."
+source = "https://www.edogawa-u.ac.jp/zaigakusei/network/pc/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office license while enrolled, installable on up to 5 home PCs and 5 mobile devices."
+who = "Edogawa University students, faculty, and staff"
+how = "Sign in at http://office.com (using the Office account from the university manual, not your university email) and click Install Office."
+limits = "License ends upon graduation; up to 5 personal PCs and 5 smartphones/tablets."
+source = "https://www.edogawa-u.ac.jp/zaigakusei/network/microsoft_office.html"
+checked = 2027-01-01
+found_by = "script"

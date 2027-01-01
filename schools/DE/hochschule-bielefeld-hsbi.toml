@@ -1,0 +1,14 @@
+name = "Hochschule Bielefeld (HSBI)"
+country = "DE"
+website = "https://www.hsbi.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Apps for Enterprise (Word, Excel, Outlook, PowerPoint, Access), OneDrive for Business, SharePoint, and Windows upgrade license."
+who = "Hochschule Bielefeld (HSBI) students and staff"
+how = "Download from www.office.com/ and sign in with your HSBI credentials and two-factor authentication (2FA)."
+limits = "Up to 5 PCs/Macs and 5 mobile devices; license valid May 1, 2025–Apr 30, 2030; Windows upgrade requires a qualifying base OS license."
+source = "https://www.hsbi.de/dvz/it-services/softwarebereitstellung/microsoft365"
+checked = 2027-01-01
+found_by = "script"

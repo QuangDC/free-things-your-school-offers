@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Adelaide University
 
-**11 offers** · [School website](https://adelaide.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/adelaide-university.toml)
+**18 offers** · [School website](https://adelaide.edu.au) · [All schools in Australia](../AU.md) · [Edit this school](../../schools/AU/adelaide-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -11,16 +11,23 @@
 - **[iPad loans for up to 12 weeks](https://adelaide.edu.au/library/study/)**: Borrow an iPad with a case and charger for most of a term. Wiped after each loan, so back up your files. The page mentions no loan fee. Collect it from Level 3 of the Barr Smith Library. *For: Library users at Adelaide University.* Checked 2026-12-30 ❔
 - **[Self-service laptop loans](https://adelaide.edu.au/library/study/)**: Borrow a laptop from a locker at most campus libraries. One laptop at a time, returned to the same campus; replacement fees may apply for late or damaged items. Use your student ID at a LapSafe unit and choose one or seven days. *For: Adelaide University students.* Checked 2026-12-30 ❔
 
-## Help with classes · 2
+## Help with classes · 3
 
+- **[Academic support](https://adelaide.edu.au/students/student-services/respect-at-au/)**: Free support for academic writing, study skills, maths, statistics, and academic English. Access via the university Academic support link. *For: Students.* Checked 2027-01-01 ✅ 🤖
 - **[Assignment feedback and study help](https://adelaide.edu.au/students/student-services/academic-support/)**: Quick written feedback on drafts via Studiosity at any hour, plus maths and academic writing help. The 24/7 Study Assist chat is AI-powered; the page states no submission cap. Start from the Academic support page and choose Studiosity or a learning hub. *For: Adelaide University students.* Checked 2026-12-30 ✅
 - **[Peer Assisted Study Sessions](https://adelaide.edu.au/students/student-services/academic-support/)**: Weekly revision sessions led by students who have already done well in the subject. Depends on whether your subject has a session. Find Peer Assisted Study Sessions on the Academic support page. *For: Students in subjects that have sessions.* Checked 2026-12-30 ✅
 
-## Health, counselling and gym · 6
+## Health, counselling and gym · 12
 
+- **[Counselling](https://adelaide.edu.au/students/student-services/wellbeing-safety/promotion/wellbeing-hub/)**: Free, confidential 50-minute counselling appointments on campus, online, or by phone. 50-minute sessions. Book online via the counselling link or email counselling@adelaide.edu.au. *For: Students.* Checked 2027-01-01 ✅ 🤖
 - **[Counselling on campus, online or by phone](https://adelaideuni.edu.au/students/student-services/health-and-wellbeing/)**: Confidential short-term counselling and wellbeing support, including at regional campuses. Short-term and solution focused; staff help plan longer-term options. Book through the Student wellbeing and safety page. *For: Adelaide University students.* Checked 2026-12-30 ✅
+- **[Employee Assistance Program](https://adelaide.edu.au/students/student-services/wellbeing-safety/)**: Free, confidential phone counselling through Human Psychology for graduate researchers and family. For graduate researchers and their immediate family; by phone. Call 1300 277 924. *For: Graduate researchers and their immediate family.* Checked 2027-01-01 ✅ 🤖
 - **[HIV self-test kits](https://adelaide.edu.au/students/student-services/wellbeing-safety/promotion/sextember/)**: Free HIV self-testing kits from CONNECT vending machines, or posted to you. CONNECT points at City East, City West and Mawson Lakes, or order by post. *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[HIV self-testing kits](https://adelaide.edu.au/students/student-services/wellbeing-safety/promotion/wellbeing-hub/)**: Free HIV self-testing kits with private results in 15 minutes. Four CONNECT pickup points at City East, City West, and Mawson Lakes. Collect from CONNECT pickup points at City East, City West, and Mawson Lakes. *For: Students.* Checked 2027-01-01 ✅ 🤖
+- **[Kurraka Counselling](https://adelaide.edu.au/students/student-services/wellbeing-safety/)**: Free, confidential counselling specifically for Aboriginal and Torres Strait Islander students. For Aboriginal and Torres Strait Islander students only. Email kurraka@adelaide.edu.au to arrange support. *For: Aboriginal and Torres Strait Islander students.* Checked 2027-01-01 ✅ 🤖
+- **[Out-of-hours crisis support](https://adelaide.edu.au/students/student-services/wellbeing-safety/promotion/sextember/)**: Free, confidential crisis support by phone or text outside business hours. Weekdays 5:00pm–9:00am, and 24 hours on weekends and public holidays. Call 1300 107 441 or text 0488 884 163. *For: Currently enrolled students.* Checked 2027-01-01 ✅ 🤖
 - **[Period products](https://adelaide.edu.au/students/student-services/wellbeing-safety/promotion/wellbeing-hub/)**: Free organic pads and tampons from dispensers on all campuses. Use the dispensers on campus. *For: Students.* Checked 2026-12-31 ✅ 🤖
 - **[Physiotherapy session](https://adelaide.edu.au/students/student-services/wellbeing-safety/promotion/wellbeing-hub/)**: One free student-led physiotherapy session at the university health clinics. One free session only. Book online or call (08) 8302 0986. *For: Students.* Checked 2026-12-31 ✅ 🤖
 - **[Safer sex packs](https://adelaide.edu.au/students/student-services/wellbeing-safety/promotion/wellbeing-hub/)**: Free condoms and lube packs. Pick up at AUSA pantries, student hubs or Adelaide University Health Clinics. *For: Students.* Checked 2026-12-31 ✅ 🤖
+- **[Yoga class](https://adelaide.edu.au/students/student-services/wellbeing-safety/promotion/wellbeing-hub/)**: Free weekly yoga classes during semester for students at City East campus. Thursdays at 12:30pm and 1:30pm during semester; Level 4, Union House, City East. Book online via the Adelaide Uni Sport link on the Wellbeing Hub page. *For: Students.* Checked 2027-01-01 ✅ 🤖
 - **[Yoga classes](https://adelaide.edu.au/students/student-services/wellbeing-safety/promotion/wellbeing-hub/)**: Free weekly yoga class, no experience needed. Thursdays 12:30pm and 1:30pm during semester, City East Union House. Book through Adelaide University Sport. *For: Students.* Checked 2026-12-31 ✅ 🤖

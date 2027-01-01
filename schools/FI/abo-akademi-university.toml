@@ -1,0 +1,14 @@
+name = "Åbo Akademi University"
+country = "FI"
+website = "http://www.abo.fi/"
+
+[[offers]]
+name = "Counselling (kostnadsfri korttidsterapi)"
+category = "health"
+summary = "Short-term psychological therapy delivered by final-year psychology students under supervision of licensed, experienced psychotherapists."
+who = "Primarily Åbo Akademi University students needing short-term therapy"
+how = "Email korttidsterapi-aa@abo.fi; a supervisor calls in August-September to discuss suitability."
+limits = "Max 12 visits; limited places filled in order of registration; starts around week 40-41."
+source = "https://www.abo.fi/studera-hos-oss/kostnadsfri-psykologisk-behandling/"
+checked = 2027-01-01
+found_by = "script"

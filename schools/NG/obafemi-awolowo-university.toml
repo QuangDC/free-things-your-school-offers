@@ -1,0 +1,14 @@
+name = "Obafemi Awolowo University"
+country = "NG"
+website = "http://www.oauife.edu.ng/"
+
+[[offers]]
+name = "Health care (Health Centre)"
+category = "health"
+summary = "Free medical treatment at the university Health Centre when ill for registered students."
+who = "Bonafide OAU students registered at the Health Centre"
+how = "Register at the Health Centre after completing the initial medical examination."
+limits = "Initial registration medical exam/tests have a fee; must register at Health Centre to qualify."
+source = "https://oauife.edu.ng/student-affairs/"
+checked = 2027-01-01
+found_by = "script"

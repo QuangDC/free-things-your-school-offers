@@ -1,0 +1,25 @@
+name = "Bossier Parish Community College"
+country = "US"
+website = "http://www.bpcc.edu/"
+
+[[offers]]
+name = "Counselling (Campus Counseling Services)"
+category = "health"
+summary = "Emergency help and brief counseling sessions in person or by telehealth for personal, educational, emotional, or social challenges."
+who = "All actively enrolled Bossier Parish Community College students"
+how = "Visit Building A, Room 133 on the Bossier Campus or schedule in-person/telehealth intake."
+limits = "Brief counseling sessions."
+source = "https://www.bpcc.edu/current-students/student-services/campus-counseling-services"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Online therapy (BetterMynd)"
+category = "health"
+summary = "50-minute confidential live video teletherapy sessions with licensed therapists nationwide, available days, nights, and weekends."
+who = "Currently enrolled Bossier Parish Community College students"
+how = "Register via BPCC's BetterMynd portal using your BPCC student email; questions to students@bettermynd.com."
+limits = "First 8 sessions per academic year are free; $85 per session after that."
+source = "https://www.bpcc.edu/current-students/student-services/campus-counseling-services"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Universität Siegen"
+country = "DE"
+website = "http://www.uni-siegen.de/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Free individual MATLAB student licenses for laboratory courses offered by School IV."
+who = "Students taking laboratory courses offered by School IV"
+how = "Request access authorization from the course instructor."
+limits = "School IV lab courses only; valid for one semester at a time; research licenses are subject to a fee."
+source = "https://www.uni-siegen.de/en/nt/licenses"
+checked = 2027-01-01
+found_by = "script"

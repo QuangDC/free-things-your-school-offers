@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Japan
 
-**316 offers · 200 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**322 offers · 203 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -15,6 +15,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Bunka Gakuen University](JP/bunka-gakuen-university.md)** · 1 offer
 - **[Bunkyo Gakuin University](JP/bunkyo-gakuin-university.md)** · 1 offer
 - **[Bunkyo University](JP/bunkyo-university.md)** · 1 offer
+- **[Chiba Institute of Science](JP/chiba-institute-of-science.md)** · 2 offers
 - **[Chiba Institute of Technology](JP/chiba-institute-of-technology.md)** · 1 offer
 - **[Chikushi Jogakuen University](JP/chikushi-jogakuen-university.md)** · 1 offer, 1 software and subscriptions
 - **[Chukyo University](JP/chukyo-university.md)** · 4 offers
@@ -23,6 +24,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Daido University](JP/daido-university.md)** · 2 offers, 2 software and subscriptions
 - **[Daiichi Institute of Technology](JP/daiichi-institute-of-technology.md)** · 1 offer
 - **[Digital Hollywood University](JP/digital-hollywood-university.md)** · 3 offers, 3 software and subscriptions
+- **[Edogawa University](JP/edogawa-university.md)** · 2 offers, 1 software and subscriptions
 - **[Ehime Prefectural University of Health Science](JP/ehime-prefectural-university-of-health-science.md)** · 1 offer
 - **[Fuji University](JP/fuji-university.md)** · 3 offers
 - **[Fukui University of Technology](JP/fukui-university-of-technology.md)** · 1 offer
@@ -54,6 +56,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[International University of Health and Welfare](JP/international-university-of-health-and-welfare.md)** · 1 offer
 - **[International University of Japan](JP/international-university-of-japan.md)** · 2 offers
 - **[Iwate Prefectural University](JP/iwate-prefectural-university.md)** · 2 offers, 2 software and subscriptions
+- **[J. F. Oberlin University](JP/j-f-oberlin-university.md)** · 2 offers
 - **[Japan Institute of the Moving Image](JP/japan-institute-of-the-moving-image.md)** · 1 offer
 - **[Japan Lutheran College](JP/japan-lutheran-college.md)** · 1 offer
 - **[Japanese Red Cross College of Nursing](JP/japanese-red-cross-college-of-nursing.md)** · 1 offer, 1 software and subscriptions

@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-684 offers · 564 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+686 offers · 566 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 454 schools
 
@@ -477,7 +477,7 @@
 - **University of Wollongong**: [24-hour laptop loans](https://www.uow.edu.au/its/support/)
 - **UNSW Sydney**: [Second Life Hub household and tech loans](https://arc.unsw.edu.au/ssaf), [Library laptop lockers](https://www.library.unsw.edu.au/using-the-library/computers)
 
-## United Kingdom · 47 schools
+## United Kingdom · 48 schools
 
 - **Abertay University Dundee**: [Laptops for students](https://www.abertay.ac.uk/life/student-support-and-services/cost-of-living/) 🤖
 - **Bath Spa University**: [Equipment loan service](https://www.bathspa.ac.uk/student-life/undergraduate-study/computing/) 🤖
@@ -487,6 +487,7 @@
 - **Goldsmiths, University of London**: [Camera and equipment loans](https://www.gold.ac.uk/it/equipment-loans/) 🤖, [Laptops for students](https://www.gold.ac.uk/library/using/) 🤖
 - **Heriot-Watt University**: [Laptop and mobile Wi-Fi unit loans](https://www.hw.ac.uk/about/professional-services/information-services/it-essentials/laptop-loan-scheme)
 - **Keele University**: [Laptops for students](https://www.keele.ac.uk/healthlibrary/usingthehealthlibrary/laptoploans/) 🤖
+- **King's College London**: [Laptops for students](https://www.kcl.ac.uk/it/services-and-software) 🤖
 - **Lancaster University**: [Laptops for students](https://www.lancaster.ac.uk/library/visit/) 🤖
 - **Liverpool John Moores University**: [Laptops for students](https://www.ljmu.ac.uk/discover/student-support/cost-of-living-support) 🤖
 - **Manchester Metropolitan University**: [Self-service laptop loans (Windows and Mac)](https://www.mmu.ac.uk/about-us/professional-services/itd/devices/laptop-loans)
@@ -590,8 +591,9 @@
 
 - **Academy of Fine Arts, Florence**: [C-Pen Exam Reader](https://www.accademia.firenze.it/it/studenti-2/studenti-dsa) 🤖
 
-## Japan · 10 schools
+## Japan · 11 schools
 
+- **Edogawa University**: [Laptops for students (ノートパソコンの無償貸与)](https://www.edogawa-u.ac.jp/zaigakusei/network/pc/) 🤖
 - **Institute of Advanced Media Arts and Sciences**: [Laptops for students (ノートPC)](https://www.iamas.ac.jp/facility/) 🤖
 - **Kaishi Professional University**: [Makerspace (KAISHI LAB)](https://kaishi-pu.ac.jp/kaishi-lab/) 🤖
 - **Kitami Institute of Technology**: [Laptops for students (ノートパソコン貸与)](https://www.kitami-it.ac.jp/campuslife/kyouikukatei/byod/) 🤖

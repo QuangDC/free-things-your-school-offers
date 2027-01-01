@@ -1,13 +1,14 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Indonesia
 
-**29 offers · 28 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**31 offers · 30 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[Abdurrab University](ID/abdurrab-university.md)** · 1 offer
 - **[Alma Ata University](ID/alma-ata-university.md)** · 1 offer
 - **[Darul Ulum Islamic University](ID/darul-ulum-islamic-university.md)** · 1 offer
+- **[Institut Teknologi Sepuluh Nopember](ID/institut-teknologi-sepuluh-nopember.md)** · 1 offer, 1 software and subscriptions
 - **[Lamongan Islamic University](ID/lamongan-islamic-university.md)** · 1 offer
 - **[Muhammadiyah University of Magelang](ID/muhammadiyah-university-of-magelang.md)** · 1 offer, 1 software and subscriptions
 - **[Muhammadiyah University of Palangkaraya](ID/muhammadiyah-university-of-palangkaraya.md)** · 1 offer
@@ -26,6 +27,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Universitas Muhammadiyah Makassar](ID/universitas-muhammadiyah-makassar.md)** · 1 offer
 - **[Universitas Muhammadiyah Palu](ID/universitas-muhammadiyah-palu.md)** · 1 offer
 - **[Universitas Muslim Indonesia](ID/universitas-muslim-indonesia.md)** · 1 offer
+- **[Universitas Negeri Surabaya](ID/universitas-negeri-surabaya.md)** · 1 offer
 - **[Universitas Pancasakti Tegal](ID/universitas-pancasakti-tegal.md)** · 1 offer
 - **[Universitas Pembangunan Nasional "Veteran" Yogyakarta](ID/universitas-pembangunan-nasional-veteran-yogyakarta.md)** · 1 offer
 - **[Universitas Pradita](ID/universitas-pradita.md)** · 1 offer

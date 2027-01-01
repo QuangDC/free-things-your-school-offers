@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1345 offers · 1164 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1357 offers · 1173 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [AlgoExpert questions](https://education.github.com/pack): Practice questions for programming job interviews.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 882 schools
+## United States · 883 schools
 
 - **Academy of Art University**: [Amber Book ARE test prep](https://architecture.academyart.edu/portfolio-item/ipal-shorter-path-to-licensure/) 🤖
 - **Adelphi University**: [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
@@ -640,6 +640,7 @@
 - **Sandhills Community College**: [Tutoring](https://www.sandhills.edu/student-services/tutoring/index.html) 🤖
 - **Santa Ana College**: [NetTutor](https://sac.edu/division/de/student_software_instructions/index.php) 🤖
 - **Santa Barbara City College**: [Tutoring](https://www.sbcc.edu/studentservices/) 🤖
+- **Santa Clara University**: [Writing help (HUB Writing Center)](https://www.scu.edu/campus-life/student-services/) 🤖, [Technology training classes](https://www.scu.edu/training/) 🤖
 - **Santa Monica College**: [Tutoring (Design Technology)](https://www.smc.edu/student-support/academic-support/tutoring-centers/design-technology-tutoring.php) 🤖
 - **Santiago Canyon College**: [Tutoring for all students](https://www.sccollege.edu/students/studentservices/fysc/tutoring-services) 🤖
 - **Sauk Valley Community College**: [Tutoring](https://www.svcc.edu/departments/learning-commons/tutoring.html) 🤖
@@ -907,7 +908,7 @@
 
 ## Australia · 22 schools
 
-- **Adelaide University**: [Assignment feedback and study help](https://adelaide.edu.au/students/student-services/academic-support/), [Peer Assisted Study Sessions](https://adelaide.edu.au/students/student-services/academic-support/)
+- **Adelaide University**: [Assignment feedback and study help](https://adelaide.edu.au/students/student-services/academic-support/), [Peer Assisted Study Sessions](https://adelaide.edu.au/students/student-services/academic-support/), [Academic support](https://adelaide.edu.au/students/student-services/respect-at-au/) 🤖
 - **Avondale University**: [Studiosity](https://www.avondale.edu.au/library/resources/) 🤖
 - **Bendigo TAFE**: [Study Support](https://www.bendigotafe.edu.au/study-with-us/student-support/BT-Learning-Support) 🤖
 - **Bond University**: [Academic Skills Centre](https://bond.edu.au/current-students/study-information/academic-integrity/academic-misconduct-and-how-to-avoid-it) 🤖
@@ -930,7 +931,7 @@
 - **Victoria University**: [Learning Hub and English Conversation Club](https://www.vu.edu.au/student-experience/advice-support/learning-hub), [LinkedIn Learning](https://www.vu.edu.au/library/find-resources) 🤖
 - **Western Sydney University**: [Tutoring for Success (Indigenous students)](https://www.westernsydney.edu.au/badanami/tutoring) 🤖, [LinkedIn Learning courses](https://www.westernsydney.edu.au/orientation/new-student-hub/student-services/it-survival-guide), [DataCamp](https://www.westernsydney.edu.au/thri/resources/software) 🤖
 
-## United Kingdom · 43 schools
+## United Kingdom · 44 schools
 
 - **Anglia Ruskin University**: [LinkedIn Learning](https://www.aru.ac.uk/student-life/support-and-facilities/careers-and-employability/find-work-and-develop-skills/gaining-graduate-employment) 🤖
 - **Arden University**: [Study skills workshops](https://arden.ac.uk/knowledge-base/student-life/what-support-can-you-expect-at-arden) 🤖, [Academic English programme](https://arden.ac.uk/knowledge-base/student-life/what-support-can-you-expect-at-arden) 🤖
@@ -970,6 +971,7 @@
 - **University of St. Andrews**: [Microsoft Office Specialist certification](https://www.st-andrews.ac.uk/it-support/services/it-training/microsoft-office-specialist-certification/) 🤖
 - **University of Stirling**: [LinkedIn Learning](https://www.stir.ac.uk/about/professional-services/information-services-and-library/current-students-and-staff/it-support-and-resources/linkedin-learning/) 🤖
 - **University of Strathclyde**: [MATLAB Academic Online Training Suite](https://www.strath.ac.uk/professionalservices/is/software/matlab/) 🤖
+- **University of Suffolk**: [Exploratory learning assessment](https://www.uos.ac.uk/life-at-suffolk/student-life/disability--wellbeing/specific-learning-difficulties-faq/) 🤖
 - **University of Surrey**: [LinkedIn Learning](https://my.surrey.ac.uk/employability) 🤖
 - **University of Sussex**: [LinkedIn Learning](https://www.sussex.ac.uk/its/student) 🤖
 - **University of the West of England, Bristol**: [LinkedIn Learning](https://www.uwe.ac.uk/study/library/browse-resources-a-z/linkedin-learning) 🤖
@@ -1003,7 +1005,11 @@
 
 - **Bermuda College**: [Tutoring](https://www.college.bm/index.php/student-resources/centre-for-learning-and-academic-success) 🤖, [Tutor.com](https://www.college.bm/index.php/student-resources/centre-for-learning-and-academic-success) 🤖
 
-## Brazil · 8 schools
+## Bolivia · 1 school
+
+- **Universidad Católica Boliviana**: [Spanish courses (cursos de español)](https://internacional.ucb.edu.bo/programa-de-movilidad-estudiantil/movilidad-estudiantil-entrante/) 🤖
+
+## Brazil · 9 schools
 
 - **Brazilian National Telecommunications Institute**: [Extension courses (cursos de extensão)](https://inatel.br/estudante/) 🤖
 - **Centro Universitário Católica de Quixadá**: [Academic & psychopedagogical support (NAP)](https://unicatolicaquixada.edu.br/nap/) 🤖
@@ -1013,6 +1019,7 @@
 - **Fundação Hermínio Ometto (FHO)**: [Study support (educacional)](https://www.fho.edu.br/nap) 🤖
 - **UNINOVE**: [Voxy](https://www.uninove.br/beneficios-ao-aluno) 🤖
 - **Universidade Municipal de São Caetano do Sul**: [Altissia language courses](https://uscs.edu.br/vantagens-uscs/) 🤖
+- **Universidade Vale do Rio dos Sinos**: [Thesis support group (Grupo TCCendo sem Estresse)](https://www.unisinos.br/servicos/nae-nucleo-de-atencao-ao-estudante) 🤖
 
 ## Canada · 32 schools
 
@@ -1066,9 +1073,14 @@
 - **Universidad de San Buenaventura**: [MATLAB training](https://www.usbbog.edu.co/matlab/) 🤖
 - **Universidad Piloto de Colombia**: [Adobe Educa (free Adobe courses)](https://www.unipiloto.edu.co/centro-de-servicios-de-tecnologia-citius/) 🤖
 
-## Czechia · 2 schools
+## Costa Rica · 1 school
+
+- **Universidad de Costa Rica**: [Statistical consulting (USES)](https://www.ucr.ac.cr/estudiantes/servicios-recursos-estudiantes.html) 🤖
+
+## Czechia · 3 schools
 
 - **Anglo-American University**: [Tutoring](https://www.aauni.edu/es/vida-estudiantil/servicios-de-apoyo-al-estudiante/centro-de-tutoria-academica/) 🤖
+- **Institute of Technology and Business in České Budějovice**: [Tutoring (Doučování)](https://www.vstecb.cz/support-centre/) 🤖
 - **Janáček Academy of Music and Performing Arts**: [Czech lessons (kurzy češtiny)](https://www.jamu.cz/international/erasmus/studenti/prijizdejici_studenti/co-je-potreba/) 🤖
 
 ## Denmark · 1 school
@@ -1132,6 +1144,10 @@
 - **Universität Ulm**: [FIT4U support (FIT4U-Projekt)](https://www.uni-ulm.de/studium/studieren-an-der-uni-ulm/studienlernwerkstatt/) 🤖
 - **Westfälische Hochschule**: [Courses and workshops (Kurse und Workshops)](https://www.w-hs.de/studium) 🤖
 
+## Ghana · 1 school
+
+- **Lancaster University Ghana**: [LinkedIn Learning](https://lancaster.edu.gh/about-us/library/) 🤖
+
 ## Greece · 1 school
 
 - **American College of Greece**: [LinkedIn Learning](https://www.acg.edu/current-students/it-acg/linkedin-learning/) 🤖
@@ -1174,7 +1190,7 @@
 
 - **Dublin City University**: [Writing Centre & Learning Skills](https://www.dcu.ie/studentsupport/build-your-learning-confidence) 🤖
 - **Griffith College**: [LinkedIn Learning](https://www.griffith.ie/offices/it-services/information-technology-training) 🤖
-- **Munster Technological University**: [Academic Learning Centre (ALC)](https://www.mtu.ie/student-services/) 🤖
+- **Munster Technological University**: [Academic Learning Centre (ALC)](https://www.mtu.ie/student-services/) 🤖, [Tutoring (Academic Learning Centre)](https://www.mtu.ie/student-services/) 🤖
 - **University of Limerick**: [LinkedIn Learning](https://www.ul.ie/brightspace/articles/sharing-linkedin-learning-content-on-your-brightspace-courses) 🤖, [Regional Writing Centre tutoring](https://ul.ie/regional-writing-centre/faqs) 🤖
 
 ## Italy · 10 schools
@@ -1190,10 +1206,11 @@
 - **University of Catania**: [Communication training (Comunicazione e ascolto)](https://www.unict.it/it/servizi/counseling-psicologico) 🤖, [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
 - **University of Perugia**: [Educational counselling (counseling pedagogico-didattico)](https://www.unipg.it/servizi/counseling-psicologico-e-pedagogico-didattico) 🤖
 
-## Japan · 21 schools
+## Japan · 22 schools
 
 - **Aichi University**: [ALC NetAcademy NEXT](https://www.aichi-u.ac.jp/guide/op_student) 🤖
 - **Ashikaga Institute of Technology**: [Tutoring (学習支援室)](https://ashikaga.ac.jp/learningsupportoffice/) 🤖
+- **Chiba Institute of Science**: [Learning support (学修支援)](https://www.cis.ac.jp/student/learning-support/) 🤖
 - **Globiz Professional University**: [Qualification prep courses (課外特別講座)](https://gpu.ac.jp/career/) 🤖
 - **Institute of Science Tokyo**: [Accessibility Leader course (アクセシビリティリーダー)](https://www.titech.ac.jp/english/student-support/students/counseling/barrierfree) 🤖
 - **Inter-University Center for Japanese Language Studies**: [WebKIC](http://www.iucjapan.org/html/call_e.html) 🤖
@@ -1227,9 +1244,10 @@
 - **HELP University**: [Masterclasses and workshops](https://university.help.edu.my/campus-life/student-activities-clubs/) 🤖
 - **Quest International University**: [Enhanced Academic Support (EASY)](https://qiu.edu.my/students/) 🤖
 
-## Mexico · 2 schools
+## Mexico · 3 schools
 
 - **Polytechnic University of Puebla**: [Cisco Networking Academy](https://www.uppuebla.edu.mx/academia-cisco-uppue/) 🤖
+- **Universidad Americana de Acapulco**: [English course & TOEFL (Certificación en Inglés)](https://uaa.edu.mx/oferta-educativa/administracion-de-tecnologias-de-la-informacion-escolarizada/) 🤖
 - **Universidad Iberoamericana León**: [Language advising (Asesorías personalizadas)](https://www.iberoleon.mx/idiomas) 🤖, [English reading circles (Círculos de lectura)](https://www.iberoleon.mx/idiomas) 🤖
 
 ## Netherlands · 2 schools

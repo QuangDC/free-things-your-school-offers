@@ -44,3 +44,25 @@ limits = "Up to 5 devices; 100 GB OneDrive (reduced from 1 TB); active only duri
 source = "https://www.ku.de/rechenzentrum/it-services/hard-und-software/software/microsoft-office-365"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "SPSS Statistics"
+category = "software"
+summary = "Free network license for IBM SPSS Statistics (and AMOS on Windows) for teaching and non-commercial research."
+who = "All KU Eichstätt-Ingolstadt members (students and staff)"
+how = "Download from the software page and connect to the KU network or VPN client while using it."
+limits = "Network license (requires KU network or VPN); teaching and non-commercial academic research only."
+source = "https://www.ku.de/rechenzentrum/it-services/hard-und-software/software"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Sophos Antivirus"
+category = "software"
+summary = "Free Sophos antivirus software for private home computers under Bavaria's state licensing agreement."
+who = "KU Eichstätt-Ingolstadt students and staff"
+how = "Download with your user ID and LDAP password at www.ku.de/urz/sophos/."
+limits = "Private or study use only; commercial use is prohibited."
+source = "https://www.ku.de/en/rechenzentrum/it-services/hard-und-software/software/antivirus-software"
+checked = 2027-01-01
+found_by = "script"

@@ -11,3 +11,45 @@ how = "Contact the Career Center at Aarhus BSS"
 source = "https://bss.au.dk/en/programmes/study-environment-and-student-life/future-and-career"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "All Aarhus University students can download and use MATLAB free of charge."
+who = "Aarhus University students"
+how = "Download via the Aarhus University software portal."
+source = "https://studerende.au.dk/it-support/software"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Power-user"
+category = "software"
+summary = "Free Power-user license for Windows PC, allowed for both personal and professional use."
+who = "Aarhus University students"
+how = "Install on Windows and activate with your post.au.dk email and the university license key."
+limits = "Windows PC only."
+source = "https://studerende.au.dk/en/it-support/software"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "SurveyXact"
+category = "software"
+summary = "Online survey tool with standard features covered free under Aarhus University's license."
+who = "Aarhus University students and staff"
+how = "Log in at wayf.survey-xact.dk by choosing Aarhus University and entering your AU ID."
+limits = "Standard features only; add-ons such as SMS points must be paid by the department or project."
+source = "https://studerende.au.dk/it-support/software"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Free student license for NVivo qualitative data analysis software."
+who = "Aarhus University students"
+how = "Order a free license from AU's webshop."
+source = "https://studerende.au.dk/en/it-support/software"
+checked = 2027-01-01
+found_by = "script"
