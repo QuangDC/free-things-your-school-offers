@@ -1,0 +1,14 @@
+name = "Sichuan University"
+local_name = "四川大学"
+country = "CN"
+website = "http://www.scu.edu.cn/"
+
+[[offers]]
+name = "WPS 365 and other licensed software (正版软件)"
+category = "software"
+summary = "Licensed WPS 365 Education edition, 360 security software and other campus apps."
+who = "All enrolled SCU students and staff"
+how = "Access https://soft.scu.edu.cn/index.html with unified identity login."
+source = "https://soft.scu.edu.cn/index.html"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,15 @@
+name = "Soochow University"
+local_name = "苏州大学"
+country = "CN"
+website = "http://www.suda.edu.cn/"
+
+[[offers]]
+name = "Microsoft Windows and Office"
+category = "software"
+summary = "Licensed Microsoft Windows and Office software downloads and campus activation service."
+who = "Soochow University students and staff"
+how = "Download Windows or Office via https://its.suda.edu.cn/wrzbrjfw/list.htm and activate with the activation tool."
+limits = "Requires activation tool after installation (or VL Serializer for Mac Office)."
+source = "https://its.suda.edu.cn/wrzbrjfw/list.htm"
+checked = 2027-01-01
+found_by = "script"

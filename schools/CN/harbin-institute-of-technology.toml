@@ -1,0 +1,14 @@
+name = "Harbin Institute of Technology"
+local_name = "哈尔滨工业大学"
+country = "CN"
+website = "http://www.hit.edu.cn/"
+
+[[offers]]
+name = "Licensed software: Windows, Office, WPS 365 (正版软件)"
+category = "software"
+summary = "Free licensed Windows, Office, Visio, Foxit PDF, Tongyuan MWORKS, Antiy antivirus and WPS 365 Education."
+who = "All HIT students and staff"
+how = "Access via the HIT genuine software platform link on the page and activate with unified ID."
+source = "https://ca.hit.edu.cn/xxxt/ggxxfwtx/zbrjpt1.htm"
+checked = 2027-01-01
+found_by = "script"

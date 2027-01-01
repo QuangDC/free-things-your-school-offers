@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-162 offers · 88 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+163 offers · 89 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -135,6 +135,10 @@
 - **British Columbia Institute of Technology**: [VMware](https://www.bcit.ca/it-services/for-students/student-discounts/) 🤖
 - **Carleton University**: [Microsoft Azure Dev Tools for Teaching](https://carleton.ca/its/all-services/computers/site-licensed-software/microsoft-azure-dev-tools-for-teaching-program-information/) 🤖
 - **Holland College**: [Microsoft Azure Dev Tools for Teaching](https://hollandcollege.com/student-experience/its/) 🤖
+
+## China mainland · 1 school
+
+- **Northeastern University (China)**: [Microsoft Office, JetBrains and NiuTrans](http://software.neu.edu.cn/) 🤖
 
 ## Colombia · 1 school
 

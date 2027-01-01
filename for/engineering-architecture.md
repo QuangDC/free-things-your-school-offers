@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-306 offers · 218 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+318 offers · 230 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -183,11 +183,23 @@
 
 - **Universidad de Chile**: [MATLAB](https://vti.uchile.cl/software-y-aplicaciones/) 🤖
 
-## China mainland · 3 schools
+## China mainland · 15 schools
 
 - **Guilin College**: [Engineering AI (工程数字技术AI知识库)](https://www.glc.edu.cn/tsg/info/1086/14041.htm) 🤖
 - **Huazhong University of Science and Technology**: [MATLAB](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm) 🤖
+- **Jilin University**: [Licensed software: Office, MATLAB, EndNote (正版软件)](http://zbhrj.jlu.edu.cn/) 🤖
+- **Lanzhou University**: [MATLAB and Simulink](https://scc.lzu.edu.cn/lzusc/inform_detail/14/) 🤖
+- **Nanjing University**: [Licensed software: Office, MATLAB, Adobe, Stata (正版软件)](https://itsc.nju.edu.cn/zbrj/listm.htm) 🤖
+- **Shandong University**: [Licensed software: Office, WPS, MATLAB, Origin (正版软件)](https://www.nc.sdu.edu.cn/info/1114/1815.htm) 🤖
+- **Shanghai Jiao Tong University**: [Licensed software: Windows, Office, MATLAB (正版软件)](https://software.sjtu.edu.cn/List/rjlb) 🤖
+- **Shenzhen University**: [Licensed software: WPS, Foxit PDF, MATLAB (正版软件)](https://www1.szu.edu.cn/nc/view.asp?id=64) 🤖
+- **South China University of Technology**: [Licensed software: Windows, Office, MATLAB (正版软件)](https://web.scut.edu.cn/2019/1213/c24534a358259/page.htm) 🤖
+- **Southeast University**: [Licensed software: Office, MATLAB, Adobe, AutoCAD (正版软件)](https://nic.seu.edu.cn/fwzn/xxxtjs/zbrj.htm) 🤖
+- **Sun Yat-sen University**: [Licensed software: Office, MATLAB, Adobe, WPS (正版软件)](https://software.sysu.edu.cn/) 🤖
+- **Tongji University**: [Licensed software: Office, MATLAB, Adobe, WPS (正版软件)](https://nic.tongji.edu.cn/info/1154/1420.htm) 🤖
+- **Tsinghua University**: [Licensed software: Windows, Office, MATLAB, Adobe (正版软件)](https://its.tsinghua.edu.cn/1wzcycejdh_content.jsp?urltype=news.NewsContentUrl&wbtreeid=1773&wbnewsid=3934) 🤖
 - **Xi'an Jiaotong University**: [MATLAB](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖
+- **Zhejiang University**: [Licensed software: Microsoft, Adobe, MATLAB (正版软件)](https://itc.zju.edu.cn/zbhrj/list.htm) 🤖
 
 ## Colombia · 1 school
 

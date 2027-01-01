@@ -1,0 +1,24 @@
+name = "Tongji University"
+local_name = "同济大学"
+country = "CN"
+website = "http://www.tongji.edu.cn/"
+
+[[offers]]
+name = "Licensed software: Office, MATLAB, Adobe, WPS (正版软件)"
+category = "software"
+summary = "Licensed Windows, Office, MATLAB, Adobe Creative Cloud and WPS 365 software platform for Tongji students and staff."
+who = "Tongji students and staff"
+how = "Visit https://software.tongji.edu.cn."
+source = "https://nic.tongji.edu.cn/info/1154/1420.htm"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Tongji cloud drive (同济云盘)"
+category = "storage"
+summary = "Free high-capacity campus cloud storage supporting web, Windows, Mac and mobile clients."
+who = "Enrolled Tongji students and active staff"
+how = "Log in at https://yunpan.tongji.edu.cn with unified identity."
+source = "https://nic.tongji.edu.cn/info/1151/1198.htm"
+checked = 2027-01-01
+found_by = "script"

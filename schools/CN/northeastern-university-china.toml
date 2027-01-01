@@ -23,3 +23,13 @@ limits = "Activation needed on first use; CARSI login works on Windows only; Mac
 source = "http://software.neu.edu.cn/2020/1202/c8248a200780/page.htm"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Office, JetBrains and NiuTrans"
+category = "software"
+summary = "Campus platform providing Microsoft Office, JetBrains IDEs, NeuMate AI agent, NiuTrans translation and endpoint security."
+who = "NEU students and staff"
+how = "Log in at http://software.neu.edu.cn/ with unified identity."
+source = "http://software.neu.edu.cn/"
+checked = 2027-01-01
+found_by = "script"

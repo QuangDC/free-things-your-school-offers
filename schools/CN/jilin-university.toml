@@ -1,0 +1,15 @@
+name = "Jilin University"
+local_name = "吉林大学"
+country = "CN"
+website = "http://www.jlu.edu.cn/"
+
+[[offers]]
+name = "Licensed software: Office, MATLAB, EndNote (正版软件)"
+category = "software"
+summary = "Campus portal providing licensed Windows, Office, Visio, WPS, Yozo Office, Foxit PDF, MATLAB, EndNote, DSS and QiAnXin antivirus."
+who = "JLU students and staff"
+how = "Visit http://zbhrj.jlu.edu.cn/ and use the campus activation client for Microsoft products."
+limits = "Requires campus activation client for Microsoft software."
+source = "http://zbhrj.jlu.edu.cn/"
+checked = 2027-01-01
+found_by = "script"

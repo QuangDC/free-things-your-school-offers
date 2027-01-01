@@ -13,3 +13,13 @@ limits = "Ongoing offer; the free book-loan promotion ended 10 Oct 2026."
 source = "https://www.lib.pku.edu.cn/2xxzzfw/26xwgg/262gglb/eec87621db91453c9d4a05e53aa77d59.htm"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Licensed software: Windows, Office and more (正版软件)"
+category = "software"
+summary = "Free downloads, installation and activation of operating systems, Office and other licensed software on software.pku.edu.cn."
+who = "Enrolled PKU students and staff (incl. Health Science Center)"
+how = "Log in at https://software.pku.edu.cn with 10-digit student/staff ID and portal password."
+source = "https://its.pku.edu.cn/download_software.jsp"
+checked = 2027-01-01
+found_by = "script"

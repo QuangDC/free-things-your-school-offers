@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-416 offers · 337 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+418 offers · 339 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -272,8 +272,10 @@
 - **University of King's College**: [Read&Write](https://libguides.ukings.ca/c.php?g=740427&p=5350557) 🤖
 - **University of Toronto**: [New York Times digital access](https://guides.library.utoronto.ca/az/nyt), [NVivo qualitative analysis software](https://www.dlsph.utoronto.ca/students/current-students/student-resources/software-for-students/) 🤖
 
-## China mainland · 1 school
+## China mainland · 3 schools
 
+- **Fudan University**: [English Writing Center (英文写作中心)](https://cec.fudan.edu.cn/33/dc/c25491a275420/page.htm) 🤖
+- **Jilin University**: [Licensed software: Office, MATLAB, EndNote (正版软件)](http://zbhrj.jlu.edu.cn/) 🤖
 - **Xi'an Jiaotong University**: [EndNote](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖
 
 ## Denmark · 1 school

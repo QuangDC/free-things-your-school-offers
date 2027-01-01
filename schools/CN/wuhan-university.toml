@@ -1,0 +1,15 @@
+name = "Wuhan University"
+local_name = "武汉大学"
+country = "CN"
+website = "http://www.whu.edu.cn/"
+
+[[offers]]
+name = "Licensed software: Adobe, office, GeoScene (正版软件)"
+category = "software"
+summary = "Licensed OS, Adobe software, office software, GeoScene and scientific computing software via Smart Luojia portal."
+who = "WHU students and staff"
+how = "Log in to Smart Luojia portal and search for genuine software platform."
+limits = "Campus network only; off-campus access requires VPN."
+source = "https://oldwww.lib.whu.edu.cn/webfile/category/genuine_software.html"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,15 @@
+name = "Shenzhen University"
+local_name = "深圳大学"
+country = "CN"
+website = "http://www.szu.edu.cn/"
+
+[[offers]]
+name = "Licensed software: WPS, Foxit PDF, MATLAB (正版软件)"
+category = "software"
+summary = "Campus downloads for WPS 2019, Foxit PDF (Win/Mac/web), MATLAB R2023a/R2024b and QiAnXin antivirus."
+who = "SZU students and staff"
+how = "Download inside campus network via https://www1.szu.edu.cn/nc/view.asp?id=64."
+limits = "Campus network only for downloads."
+source = "https://www1.szu.edu.cn/nc/view.asp?id=64"
+checked = 2027-01-01
+found_by = "script"

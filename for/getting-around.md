@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-510 offers · 484 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+512 offers · 486 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -413,6 +413,11 @@
 
 - **Universidad de Tarapacá**: [Campus shuttle buses (Buses de Acercamiento)](https://webdae.uta.cl) 🤖
 - **Universidad Mayor**: [Campus shuttle bus (Campus Huechuraba)](https://www.umayor.cl/um/servicios-estudiantiles/Buses) 🤖
+
+## China mainland · 2 schools
+
+- **Shanghai Jiao Tong University**: [Campus shuttle bus (校园巴士)](https://ourhome.sjtu.edu.cn/article/906) 🤖
+- **University of Science and Technology of China**: [Campus shuttle buses (校园班车)](https://www.ustc.edu.cn/info/1366/25967.htm) 🤖
 
 ## Cyprus · 2 schools
 

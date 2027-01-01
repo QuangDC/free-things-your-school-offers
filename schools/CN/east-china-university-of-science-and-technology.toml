@@ -1,0 +1,14 @@
+name = "East China University of Science and Technology"
+local_name = "华东理工大学"
+country = "CN"
+website = "http://www.ecust.edu.cn/"
+
+[[offers]]
+name = "ECUST cloud drive (华理云)"
+category = "storage"
+summary = "Campus cloud storage (pan.ecust.edu.cn) for file backup, multi-device sync, and personal or group sharing."
+who = "ECUST students and staff"
+how = "Log in at https://pan.ecust.edu.cn or download the desktop/mobile client using unified identity."
+source = "https://xxb.ecust.edu.cn/10003523/list.htm"
+checked = 2027-01-01
+found_by = "script"

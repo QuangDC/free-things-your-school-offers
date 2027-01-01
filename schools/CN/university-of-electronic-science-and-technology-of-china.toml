@@ -1,0 +1,15 @@
+name = "University of Electronic Science and Technology of China"
+local_name = "电子科技大学"
+country = "CN"
+website = "http://www.uestc.edu.cn/"
+
+[[offers]]
+name = "Licensed software: Windows, Office, Visio (正版软件)"
+category = "software"
+summary = "Licensed Windows, Office, Office for Mac, Visio and Foxit PDF Editor for UESTC students and staff."
+who = "UESTC students and staff"
+how = "Download software and the activation client at https://ms.uestc.edu.cn/."
+limits = "Requires the campus activation client to activate software."
+source = "https://ms.uestc.edu.cn/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,15 @@
+name = "South China University of Technology"
+local_name = "华南理工大学"
+country = "CN"
+website = "http://www.scut.edu.cn/"
+
+[[offers]]
+name = "Licensed software: Windows, Office, MATLAB (正版软件)"
+category = "software"
+summary = "Licensed Windows, Office, MATLAB and Foxit PDF Editor for students and staff."
+who = "SCUT students and staff"
+how = "Download via https://msweb.scut.edu.cn or web.scut.edu.cn software portal."
+limits = "Activate on the campus network; the licences run until December 2027"
+source = "https://web.scut.edu.cn/2019/1213/c24534a358259/page.htm"
+checked = 2027-01-01
+found_by = "script"

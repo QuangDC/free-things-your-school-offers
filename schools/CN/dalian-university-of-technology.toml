@@ -1,0 +1,14 @@
+name = "Dalian University of Technology"
+local_name = "大连理工大学"
+country = "CN"
+website = "http://www.dlut.edu.cn/"
+
+[[offers]]
+name = "WPS 365 and Foxit PDF Editor"
+category = "software"
+summary = "WPS 365 cloud platform and Foxit PDF Editor available to all students and staff via unified ID."
+who = "DLUT students and staff"
+how = "WPS 365: download at 365.wps.cn/edu/home and SSO with code 'dlut'. Foxit PDF: download at cn.fuxinsoft.cn/edu/ and log in via CARSI."
+source = "https://yx.dlut.edu.cn/szxy/zbrjzy.htm"
+checked = 2027-01-01
+found_by = "script"

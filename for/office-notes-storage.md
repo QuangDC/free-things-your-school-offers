@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1563 offers · 1320 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1573 offers · 1330 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -996,18 +996,28 @@
 - **Universidad Academia de Humanismo Cristiano**: [Microsoft 365](https://www.academia.cl/servicios-al-estudiante/correo-electronico-institucional-y-uso-de-teams/) 🤖
 - **Universidad de Chile**: [Microsoft 365](https://vti.uchile.cl/software-y-aplicaciones/) 🤖
 
-## China mainland · 10 schools
+## China mainland · 20 schools
 
 - **Anhui University of Finance and Economics**: [Microsoft Office](https://txzx.aufe.edu.cn/wrzbh/list.htm) 🤖
+- **Beihang University**: [Beihang cloud drive, 200 GB (北航云盘)](https://www.buaa.edu.cn/info/1168/2138.htm) 🤖
+- **Beijing Normal University**: [BNU cloud drive, 100 GB (师大云盘)](https://info.bnu.edu.cn/fwzq/xs/83600.html) 🤖
+- **East China University of Science and Technology**: [ECUST cloud drive (华理云)](https://xxb.ecust.edu.cn/10003523/list.htm) 🤖
 - **Fudan University**: [Microsoft Windows](https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm) 🤖, [Microsoft Office](https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm) 🤖
 - **Hebei North University**: [Microsoft Office](https://www.hebeinu.edu.cn/xinxizhongxin/index.php?s=/Show/index/cid/10/id/560.html) 🤖
 - **Huazhong University of Science and Technology**: [Microsoft software series (微软系列软件)](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm) 🤖
 - **Jiujiang University**: [Microsoft Office](https://jjuitc.jju.edu.cn/info/1089/2028.htm) 🤖
 - **Nanjing Audit University**: [Microsoft Office](https://www.nau.edu.cn:443/5821/list.htm) 🤖
+- **Northeastern University (China)**: [Microsoft Office, JetBrains and NiuTrans](http://software.neu.edu.cn/) 🤖
+- **Shanghai Jiao Tong University**: [SJTU cloud drive, 1 TB (交大云盘)](https://net.sjtu.edu.cn/xxfw/jBoxjdyp.htm) 🤖
+- **ShanghaiTech University**: [Licensed software: Office, WPS, SPSS, Acrobat (正版软件)](https://it.shanghaitech.edu.cn/8220/list.htm) 🤖
+- **Soochow University**: [Microsoft Windows and Office](https://its.suda.edu.cn/wrzbrjfw/list.htm) 🤖
+- **Tongji University**: [Tongji cloud drive (同济云盘)](https://nic.tongji.edu.cn/info/1151/1198.htm) 🤖
+- **Tsinghua University**: [Tsinghua Cloud, 1 TB (清华云盘)](https://its.tsinghua.edu.cn/1wzcycejdh_content.jsp?urltype=news.NewsContentUrl&wbtreeid=1773&wbnewsid=3934) 🤖
 - **Wuxi Vocational College of Science and Technology**: [Microsoft Office](http://www.wxstc.cn/zlxm/rjzbhzl.htm) 🤖
 - **Xi'an Jiaotong University**: [Microsoft Office](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖
 - **Yunnan University**: [Microsoft Office Pro Plus & Visio Pro](http://www.itc.ynu.edu.cn/info/1066/1356.htm) 🤖, [360 endpoint antivirus (官方终端杀毒防护软件360)](http://www.itc.ynu.edu.cn/info/1068/1358.htm) 🤖
 - **Zhejiang Chinese Medical University**: [Microsoft Windows](https://itc.zcmu.edu.cn/info/10061/86579.htm) 🤖, [Microsoft Office](https://itc.zcmu.edu.cn/info/10061/86579.htm) 🤖
+- **Zhejiang University**: [Licensed software: Microsoft, Adobe, MATLAB (正版软件)](https://itc.zju.edu.cn/zbhrj/list.htm) 🤖
 
 ## Costa Rica · 1 school
 

@@ -1,0 +1,25 @@
+name = "Shandong University"
+local_name = "山东大学"
+country = "CN"
+website = "http://www.sdu.edu.cn/"
+
+[[offers]]
+name = "Licensed software: Office, WPS, MATLAB, Origin (正版软件)"
+category = "software"
+summary = "Licensed Windows, Office, WPS, MATLAB and OriginPro software portal for SDU students and staff."
+who = "SDU students and staff"
+how = "Download via https://softms.sdu.edu.cn (VPN off campus)."
+limits = "Off-campus access requires VPN."
+source = "https://www.nc.sdu.edu.cn/info/1114/1815.htm"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "DeepSeek AI assistant (山大智能助手)"
+category = "ai"
+summary = "University-deployed 671B DeepSeek-V3/R1 accessible via SDU Smart Assistant web and app."
+who = "SDU students and staff"
+how = "Open SDU Smart Assistant web/app and select DeepSeek-V3/R1 under general AI."
+source = "https://www.media.sdu.edu.cn/info/1002/36929.htm"
+checked = 2027-01-01
+found_by = "script"

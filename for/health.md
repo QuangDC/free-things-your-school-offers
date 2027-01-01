@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-2606 offers · 1982 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+2609 offers · 1985 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1415,9 +1415,12 @@
 - **Universidad Tecnológica Metropolitana**: [Student health service (Servicio de Salud Estudiantil)](https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/) 🤖
 - **University of O'Higgins**: [Counselling (Atención en Salud Mental)](https://www.uoh.cl/universidad/vicerrectoria-academica/servicios-estudiantiles/) 🤖
 
-## China mainland · 1 school
+## China mainland · 4 schools
 
 - **Beijing Normal–Hong Kong Baptist University**: [Campus gym and sports courts (免费开放时段)](https://bnbu.edu.cn/more/sports_complex.htm) 🤖
+- **Huazhong University of Science and Technology**: [Psychological counselling (心理咨询)](https://ese.hust.edu.cn/info/1047/4012.htm) 🤖
+- **ShanghaiTech University**: [Psychological counselling, 8 sessions (心理咨询)](https://life.shanghaitech.edu.cn/xlzx/list.htm) 🤖
+- **University of Science and Technology of China**: [Psychological counselling (心理咨询)](http://smile.ustc.edu.cn/index/lists/001) 🤖
 
 ## Colombia · 3 schools
 

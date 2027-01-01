@@ -1,0 +1,25 @@
+name = "Wuhan University of Technology"
+local_name = "武汉理工大学"
+country = "CN"
+website = "http://www.whut.edu.cn/"
+
+[[offers]]
+name = "Licensed software platform (软件资源服务)"
+category = "software"
+summary = "Software resource service platform providing licensed software for WHUT students and staff."
+who = "WHUT students and staff"
+how = "Visit https://software.whut.edu.cn."
+source = "https://nic.whut.edu.cn/service_guides/software/202609/t20260904_1415680.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "DeepSeek AI service"
+category = "ai"
+summary = "Dual local and cloud deployment of DeepSeek LLM for teaching, research and office use."
+who = "WHUT students and staff"
+how = "Apply via Smart WUT (zhlgd.whut.edu.cn) Service Hall -> LLM Web Version / API Key."
+limits = "Requires application approval (1-3 business days); access opened in batches; max 2 queries/second; no sensitive data."
+source = "https://nic.whut.edu.cn/english/service_guides/ai/202610/t20261021_1424498.html"
+checked = 2027-01-01
+found_by = "script"

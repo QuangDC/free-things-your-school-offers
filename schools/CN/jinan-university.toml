@@ -1,0 +1,14 @@
+name = "Jinan University"
+local_name = "暨南大学"
+country = "CN"
+website = "http://www.jnu.edu.cn/"
+
+[[offers]]
+name = "JNU DeepSeek AI service (暨南大学DeepSeek)"
+category = "ai"
+summary = "Locally deployed DeepSeek AI assistant accessible to JNU students and staff via unified identity login."
+who = "JNU students and staff"
+how = "Log in at https://chat.jnu.edu.cn with your JNU unified identity account."
+source = "https://netc.jnu.edu.cn/2025/0225/c92a830833/page.htm"
+checked = 2027-01-01
+found_by = "script"

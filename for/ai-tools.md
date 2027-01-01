@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-143 offers · 128 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+149 offers · 134 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -115,10 +115,16 @@
 - **University of Toronto**: [Microsoft 365 Copilot Chat](https://easi.its.utoronto.ca/shared-services/office365/m365-copilot/) 🤖
 - **York University**: [Microsoft Copilot](https://www.yorku.ca/uit/student-services/ai/) 🤖
 
-## China mainland · 2 schools
+## China mainland · 8 schools
 
+- **Fudan University**: [DeepSeek-R1 AI service](https://xxb.fudan.edu.cn/4c/c2/c33159a740546/page.htm) 🤖
 - **Guilin College**: [Teacher education AI (师范教育AI知识库)](https://www.glc.edu.cn/tsg/info/1086/14041.htm) 🤖, [Engineering AI (工程数字技术AI知识库)](https://www.glc.edu.cn/tsg/info/1086/14041.htm) 🤖
+- **Jinan University**: [JNU DeepSeek AI service (暨南大学DeepSeek)](https://netc.jnu.edu.cn/2025/0225/c92a830833/page.htm) 🤖
+- **Shandong University**: [DeepSeek AI assistant (山大智能助手)](https://www.media.sdu.edu.cn/info/1002/36929.htm) 🤖
 - **Shanghai Jiao Tong University**: [Qwen Office AI credits (千问办公)](https://net.sjtu.edu.cn/) 🤖
+- **Wuhan University of Technology**: [DeepSeek AI service](https://nic.whut.edu.cn/english/service_guides/ai/202610/t20261021_1424498.html) 🤖
+- **Xi'an Jiaotong University**: [DeepSeek-R1 AI platform (交晓智)](https://news.xjtu.edu.cn/info/1033/218668.htm) 🤖
+- **Xiamen University**: [XMU cloud drive with AI tools (厦大云盘)](https://inc.xmu.edu.cn/info/1101/8421.htm) 🤖
 
 ## Egypt · 1 school
 

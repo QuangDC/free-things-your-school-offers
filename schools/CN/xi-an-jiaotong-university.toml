@@ -101,3 +101,23 @@ limits = "Activation needs campus network; off campus you need SSLVPN first."
 source = "https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe Creative Cloud for teams All Apps suite launched on XJTU campus genuine software platform."
+who = "XJTU students and staff"
+how = "Download and activate via https://adobe.xjtu.edu.cn."
+source = "https://nic.xjtu.edu.cn/info/1017/8423.htm"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "DeepSeek-R1 AI platform (交晓智)"
+category = "ai"
+summary = "University AI application platform integrated with DeepSeek-R1 for teaching and research."
+who = "XJTU students and staff"
+how = "Log in to agent.xjtu.edu.cn with campus unified identity."
+source = "https://news.xjtu.edu.cn/info/1033/218668.htm"
+checked = 2027-01-01
+found_by = "script"

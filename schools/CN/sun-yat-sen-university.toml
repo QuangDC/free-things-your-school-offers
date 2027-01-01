@@ -1,0 +1,15 @@
+name = "Sun Yat-sen University"
+local_name = "中山大学"
+country = "CN"
+website = "https://sysu.edu.cn/"
+
+[[offers]]
+name = "Licensed software: Office, MATLAB, Adobe, WPS (正版软件)"
+category = "software"
+summary = "Windows 11, Office Pro Plus (Visio/Project), WPS 365 Education (cloud/AI), MATLAB & Simulink, Adobe Creative apps, Navicat Education."
+who = "SYSU students and staff"
+how = "Download on campus network at https://software.sysu.edu.cn."
+limits = "For teaching, research and office use; download inside campus network."
+source = "https://software.sysu.edu.cn/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Beijing Normal University"
+local_name = "北京师范大学"
+country = "CN"
+website = "http://www.bnu.edu.cn/"
+
+[[offers]]
+name = "BNU cloud drive, 100 GB (师大云盘)"
+category = "storage"
+summary = "Default 100 GB cloud storage auto-enabled for enrolled students across PC, smartphone and tablet."
+who = "Enrolled BNU students and staff"
+how = "Log in at https://pan.bnu.edu.cn/user/login with unified identity."
+source = "https://info.bnu.edu.cn/fwzq/xs/83600.html"
+checked = 2027-01-01
+found_by = "script"

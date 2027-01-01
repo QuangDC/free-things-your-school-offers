@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1398 offers · 1206 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1400 offers · 1208 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1077,9 +1077,11 @@
 - **Universidad Mayor**: [Extra self-study courses (Curso de autoaprendizaje)](https://advance.umayor.cl/educacion-online/ingenieria-civil-informatica-plan-continuidad) 🤖
 - **Universidad Tecnológica Metropolitana**: [Complementary diplomas (Diplomados)](https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/) 🤖
 
-## China mainland · 1 school
+## China mainland · 3 schools
 
+- **Fudan University**: [English Writing Center (英文写作中心)](https://cec.fudan.edu.cn/33/dc/c25491a275420/page.htm) 🤖
 - **Shengda Economics, Trade and Management College of Zhengzhou**: [New Oriental Online (新东方在线多媒体学习库)](https://lib.shengda.edu.cn/info/1122/4031.htm) 🤖
+- **Tsinghua University**: [Writing tutoring (写作助理)](https://learning.tsinghua.edu.cn/xxyfzxm/fsdf.htm) 🤖
 
 ## Colombia · 3 schools
 

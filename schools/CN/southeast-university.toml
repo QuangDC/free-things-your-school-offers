@@ -1,0 +1,15 @@
+name = "Southeast University"
+local_name = "东南大学"
+country = "CN"
+website = "https://www.seu.edu.cn/"
+
+[[offers]]
+name = "Licensed software: Office, MATLAB, Adobe, AutoCAD (正版软件)"
+category = "software"
+summary = "Licensed Windows, Office, Visio, MATLAB, Adobe Creative Cloud, AutoCAD/Revit, WPS 365 Education and Foxit PDF Editor."
+who = "SEU students and staff"
+how = "Agree to the license terms on the SEU NIC software page and log in to the campus software platform."
+limits = "For teaching, research and administration."
+source = "https://nic.seu.edu.cn/fwzn/xxxtjs/zbrj.htm"
+checked = 2027-01-01
+found_by = "script"

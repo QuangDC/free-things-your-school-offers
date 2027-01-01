@@ -1,0 +1,26 @@
+name = "ShanghaiTech University"
+local_name = "上海科技大学"
+country = "CN"
+website = "https://www.shanghaitech.edu.cn/"
+
+[[offers]]
+name = "Licensed software: Office, WPS, SPSS, Acrobat (正版软件)"
+category = "software"
+summary = "Licensed WPS 365, Microsoft Office & Visio, Adobe Acrobat & InCopy, SPSS, EndNote, LaTeX and QiAnXin antivirus."
+who = "ShanghaiTech students and staff"
+how = "Download via https://it.shanghaitech.edu.cn/8220/list.htm."
+limits = "Campus activation client required for Microsoft software."
+source = "https://it.shanghaitech.edu.cn/8220/list.htm"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Psychological counselling, 8 sessions (心理咨询)"
+category = "health"
+summary = "Free confidential psychological counselling (8 sessions of 50-60 min, extendable on application)."
+who = "Enrolled ShanghaiTech students"
+how = "Book via Egate service platform (http://egate.shanghaitech.edu.cn)."
+limits = "8 free sessions initially; extendable with counselor approval."
+source = "https://life.shanghaitech.edu.cn/xlzx/list.htm"
+checked = 2027-01-01
+found_by = "script"

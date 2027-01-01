@@ -19661,6 +19661,76 @@
   ]
  },
  {
+  "file": "schools/CN/beihang-university.toml",
+  "name": "Beihang University",
+  "local_name": "北京航空航天大学",
+  "country": "CN",
+  "website": "https://buaa.edu.cn/",
+  "offers": [
+   {
+    "name": "Beihang cloud drive, 200 GB (北航云盘)",
+    "category": "storage",
+    "summary": "Free cloud storage without a speed limit offering 200 GB for students and 500 GB for staff across web, PC and mobile.",
+    "who": "Beihang students and staff",
+    "how": "Log in at https://bhpan.buaa.edu.cn with unified identity.",
+    "source": "https://www.buaa.edu.cn/info/1168/2138.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "WPS member edition (金山WPS会员版)",
+    "category": "software",
+    "summary": "Free campus-wide WPS member edition software for students and staff.",
+    "who": "All Beihang students and staff",
+    "how": "Download via https://s.buaa.edu.cn (use VPN off campus).",
+    "limits": "Campus network or VPN needed",
+    "source": "https://www.buaa.edu.cn/info/1168/2138.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/beijing-normal-university.toml",
+  "name": "Beijing Normal University",
+  "local_name": "北京师范大学",
+  "country": "CN",
+  "website": "http://www.bnu.edu.cn/",
+  "offers": [
+   {
+    "name": "BNU cloud drive, 100 GB (师大云盘)",
+    "category": "storage",
+    "summary": "Default 100 GB cloud storage auto-enabled for enrolled students across PC, smartphone and tablet.",
+    "who": "Enrolled BNU students and staff",
+    "how": "Log in at https://pan.bnu.edu.cn/user/login with unified identity.",
+    "source": "https://info.bnu.edu.cn/fwzq/xs/83600.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CN/beijing-normalhong-kong-baptist-university.toml",
   "name": "Beijing Normal–Hong Kong Baptist University",
   "local_name": "北师香港浸会大学",
@@ -19683,6 +19753,85 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/central-south-university.toml",
+  "name": "Central South University",
+  "local_name": "中南大学",
+  "country": "CN",
+  "website": "http://www.csu.edu.cn/",
+  "offers": [
+   {
+    "name": "Licensed software: Office, Visual Studio, Adobe (正版软件)",
+    "category": "software",
+    "summary": "Licensed Windows, Office, Visio, SQL Server, Visual Studio, WPS, Foxit PDF, Adobe and antivirus software.",
+    "who": "CSU students and staff",
+    "how": "Download and activate at https://ms.csu.edu.cn.",
+    "limits": "Requires downloading and running the campus activation client after installation.",
+    "source": "https://ms.csu.edu.cn/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "design-media"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/dalian-university-of-technology.toml",
+  "name": "Dalian University of Technology",
+  "local_name": "大连理工大学",
+  "country": "CN",
+  "website": "http://www.dlut.edu.cn/",
+  "offers": [
+   {
+    "name": "WPS 365 and Foxit PDF Editor",
+    "category": "software",
+    "summary": "WPS 365 cloud platform and Foxit PDF Editor available to all students and staff via unified ID.",
+    "who": "DLUT students and staff",
+    "how": "WPS 365: download at 365.wps.cn/edu/home and SSO with code 'dlut'. Foxit PDF: download at cn.fuxinsoft.cn/edu/ and log in via CARSI.",
+    "source": "https://yx.dlut.edu.cn/szxy/zbrjzy.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/east-china-university-of-science-and-technology.toml",
+  "name": "East China University of Science and Technology",
+  "local_name": "华东理工大学",
+  "country": "CN",
+  "website": "http://www.ecust.edu.cn/",
+  "offers": [
+   {
+    "name": "ECUST cloud drive (华理云)",
+    "category": "storage",
+    "summary": "Campus cloud storage (pan.ecust.edu.cn) for file backup, multi-device sync, and personal or group sharing.",
+    "who": "ECUST students and staff",
+    "how": "Log in at https://pan.ecust.edu.cn or download the desktop/mobile client using unified identity.",
+    "source": "https://xxb.ecust.edu.cn/10003523/list.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -19772,6 +19921,77 @@
     },
     "groups": [
      "science-maths-data"
+    ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Centrally procured Adobe suite including Acrobat Pro, Animate, Photoshop, Premiere Pro and more for campus and personal computers.",
+    "who": "Fudan students and staff",
+    "how": "Download via https://zb.fudan.edu.cn with Fudan UIS login.",
+    "limits": "Campus network required (VPN and campus DNS off campus); non-commercial use only.",
+    "source": "https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "WPS Office and Kingsoft Docs",
+    "category": "software",
+    "summary": "Fudan enterprise-licensed WPS Office and Kingsoft Docs supporting PC, mobile and web real-time collaboration.",
+    "who": "All Fudan students and staff",
+    "how": "Download at https://365.wps.cn/edu/home/ or https://zb.fudan.edu.cn.",
+    "limits": "Paid add-on memberships (e.g. WPS/DaoKe VIP) not included.",
+    "source": "https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "DeepSeek-R1 AI service",
+    "category": "ai",
+    "summary": "University IT-provided DeepSeek-R1 AI service with a built-in math formula editor for students and staff.",
+    "who": "Fudan students and staff",
+    "how": "Log in to Fudan eHall (https://ehall.fudan.edu.cn) and search for 'DeepSeek-R1'.",
+    "source": "https://xxb.fudan.edu.cn/4c/c2/c33159a740546/page.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "English Writing Center (英文写作中心)",
+    "category": "learning",
+    "summary": "Provides English writing and academic communication support services for undergraduates and graduate students.",
+    "who": "Enrolled Fudan undergraduates and graduates",
+    "how": "Access via the Writing Center WeChat account, College English self-study cloud platform, or Graduate School learning platform.",
+    "source": "https://cec.fudan.edu.cn/33/dc/c25491a275420/page.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "help-with-classes"
     ]
    }
   ]
@@ -19870,6 +20090,32 @@
     "groups": [
      "engineering-architecture",
      "ai-tools"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/harbin-institute-of-technology.toml",
+  "name": "Harbin Institute of Technology",
+  "local_name": "哈尔滨工业大学",
+  "country": "CN",
+  "website": "http://www.hit.edu.cn/",
+  "offers": [
+   {
+    "name": "Licensed software: Windows, Office, WPS 365 (正版软件)",
+    "category": "software",
+    "summary": "Free licensed Windows, Office, Visio, Foxit PDF, Tongyuan MWORKS, Antiy antivirus and WPS 365 Education.",
+    "who": "All HIT students and staff",
+    "how": "Access via the HIT genuine software platform link on the page and activate with unified ID.",
+    "source": "https://ca.hit.edu.cn/xxxt/ggxxfwtx/zbrjpt1.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -20052,6 +20298,105 @@
      "engineering-architecture",
      "science-maths-data"
     ]
+   },
+   {
+    "name": "Psychological counselling (心理咨询)",
+    "category": "health",
+    "summary": "Free, strictly confidential psychological counselling at Main Campus (Student Activity Center B101) and Tongji Campus.",
+    "who": "HUST students and staff",
+    "how": "Call 027-87543148 (Main) or 027-83692592 (Tongji), or book via HUST WeChat app.",
+    "source": "https://ese.hust.edu.cn/info/1047/4012.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/hunan-university.toml",
+  "name": "Hunan University",
+  "local_name": "湖南大学",
+  "country": "CN",
+  "website": "https://www.hnu.edu.cn/",
+  "offers": [
+   {
+    "name": "WPS 365 Education",
+    "category": "software",
+    "summary": "Free WPS 365 Education Flagship with large cloud storage, HD video meetings and full AI tools.",
+    "who": "HNU students, staff and alumni up to 2 years post-graduation",
+    "how": "Log in via SSO with school code hnu and unified identity.",
+    "limits": "Meetings 1,200 minutes a month; translation 500 pages a month",
+    "source": "https://its.hnu.edu.cn/info/1015/2188.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/jilin-university.toml",
+  "name": "Jilin University",
+  "local_name": "吉林大学",
+  "country": "CN",
+  "website": "http://www.jlu.edu.cn/",
+  "offers": [
+   {
+    "name": "Licensed software: Office, MATLAB, EndNote (正版软件)",
+    "category": "software",
+    "summary": "Campus portal providing licensed Windows, Office, Visio, WPS, Yozo Office, Foxit PDF, MATLAB, EndNote, DSS and QiAnXin antivirus.",
+    "who": "JLU students and staff",
+    "how": "Visit http://zbhrj.jlu.edu.cn/ and use the campus activation client for Microsoft products.",
+    "limits": "Requires campus activation client for Microsoft software.",
+    "source": "http://zbhrj.jlu.edu.cn/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data",
+     "writing-languages-humanities"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/jinan-university.toml",
+  "name": "Jinan University",
+  "local_name": "暨南大学",
+  "country": "CN",
+  "website": "http://www.jnu.edu.cn/",
+  "offers": [
+   {
+    "name": "JNU DeepSeek AI service (暨南大学DeepSeek)",
+    "category": "ai",
+    "summary": "Locally deployed DeepSeek AI assistant accessible to JNU students and staff via unified identity login.",
+    "who": "JNU students and staff",
+    "how": "Log in at https://chat.jnu.edu.cn with your JNU unified identity account.",
+    "source": "https://netc.jnu.edu.cn/2025/0225/c92a830833/page.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -20096,6 +20441,34 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/lanzhou-university.toml",
+  "name": "Lanzhou University",
+  "local_name": "兰州大学",
+  "country": "CN",
+  "website": "http://www.lzu.edu.cn/",
+  "offers": [
+   {
+    "name": "MATLAB and Simulink",
+    "category": "software",
+    "summary": "Latest MATLAB, Simulink full toolboxes and MathWorks learning resources for LZU students and staff.",
+    "who": "Enrolled LZU students and staff",
+    "how": "Access via my.lzu.edu.cn app market -> genuine software platform.",
+    "limits": "Annual campus license; renew by logging out and back into your MathWorks account.",
+    "source": "https://scc.lzu.edu.cn/lzusc/inform_detail/14/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -20197,6 +20570,35 @@
   ]
  },
  {
+  "file": "schools/CN/nanjing-university.toml",
+  "name": "Nanjing University",
+  "local_name": "南京大学",
+  "country": "CN",
+  "website": "http://www.nju.edu.cn/",
+  "offers": [
+   {
+    "name": "Licensed software: Office, MATLAB, Adobe, Stata (正版软件)",
+    "category": "software",
+    "summary": "Campus licenses for WPS 365 Education, Windows, Office, Office 365, Visio, MATLAB, Adobe, Stata, MathType, Mathematica, Origin, EndNote, ChemDraw, Oracle.",
+    "who": "Enrolled NJU students and active staff",
+    "how": "Download via https://itsc.nju.edu.cn/zbrj/listm.htm using unified identity login.",
+    "limits": "Strictly for teaching, research and office use; no sharing or commercial use.",
+    "source": "https://itsc.nju.edu.cn/zbrj/listm.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "design-media",
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CN/northeastern-university-china.toml",
   "name": "Northeastern University (China)",
   "country": "CN",
@@ -20236,6 +20638,24 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "Microsoft Office, JetBrains and NiuTrans",
+    "category": "software",
+    "summary": "Campus platform providing Microsoft Office, JetBrains IDEs, NeuMate AI agent, NiuTrans translation and endpoint security.",
+    "who": "NEU students and staff",
+    "how": "Log in at http://software.neu.edu.cn/ with unified identity.",
+    "source": "http://software.neu.edu.cn/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "computing",
+     "office-notes-storage"
     ]
    }
   ]
@@ -20291,6 +20711,50 @@
     "groups": [
      "books-library"
     ]
+   },
+   {
+    "name": "Licensed software: Windows, Office and more (正版软件)",
+    "category": "software",
+    "summary": "Free downloads, installation and activation of operating systems, Office and other licensed software on software.pku.edu.cn.",
+    "who": "Enrolled PKU students and staff (incl. Health Science Center)",
+    "how": "Log in at https://software.pku.edu.cn with 10-digit student/staff ID and portal password.",
+    "source": "https://its.pku.edu.cn/download_software.jsp",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/renmin-university-of-china.toml",
+  "name": "Renmin University of China",
+  "local_name": "中国人民大学",
+  "country": "CN",
+  "website": "https://www.ruc.edu.cn/",
+  "offers": [
+   {
+    "name": "Licensed software: Office, WPS, SPSS, Stata (正版软件)",
+    "category": "software",
+    "summary": "Licensed Windows, Office, WPS Education, Kingsoft PDF Pro, SPSS, STATA, ESET, plus links for MATLAB, EndNote and NoteExpress.",
+    "who": "RUC students and staff",
+    "how": "Log in via https://v.ruc.edu.cn or https://gsp.ruc.edu.cn (VPN off campus).",
+    "limits": "Off-campus access requires VPN; 5 activations per account per year; re-activate every 180 days off campus.",
+    "source": "https://it.ruc.edu.cn/xxjszxzygjml/gr/bbaccd61886548a0bd4e8039cd7ecb2c.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -20315,6 +20779,51 @@
     },
     "groups": [
      "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/shandong-university.toml",
+  "name": "Shandong University",
+  "local_name": "山东大学",
+  "country": "CN",
+  "website": "http://www.sdu.edu.cn/",
+  "offers": [
+   {
+    "name": "Licensed software: Office, WPS, MATLAB, Origin (正版软件)",
+    "category": "software",
+    "summary": "Licensed Windows, Office, WPS, MATLAB and OriginPro software portal for SDU students and staff.",
+    "who": "SDU students and staff",
+    "how": "Download via https://softms.sdu.edu.cn (VPN off campus).",
+    "limits": "Off-campus access requires VPN.",
+    "source": "https://www.nc.sdu.edu.cn/info/1114/1815.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "DeepSeek AI assistant (山大智能助手)",
+    "category": "ai",
+    "summary": "University-deployed 671B DeepSeek-V3/R1 accessible via SDU Smart Assistant web and app.",
+    "who": "SDU students and staff",
+    "how": "Open SDU Smart Assistant web/app and select DeepSeek-V3/R1 under general AI.",
+    "source": "https://www.media.sdu.edu.cn/info/1002/36929.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "ai-tools"
     ]
    }
   ]
@@ -20367,6 +20876,59 @@
     },
     "groups": [
      "ai-tools"
+    ]
+   },
+   {
+    "name": "Licensed software: Windows, Office, MATLAB (正版软件)",
+    "category": "software",
+    "summary": "Licensed Windows, Microsoft Office, WPS Office, Foxit PDF Editor, MATLAB, LabVIEW, ChemDraw and more for students and staff.",
+    "who": "SJTU students and staff",
+    "how": "Access via https://software.sjtu.edu.cn/List/rjlb with jAccount.",
+    "source": "https://software.sjtu.edu.cn/List/rjlb",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SJTU cloud drive, 1 TB (交大云盘)",
+    "category": "storage",
+    "summary": "Private university-hosted cloud storage offering 1 TB default space per user for syncing and file sharing.",
+    "who": "SJTU students and staff",
+    "how": "Auto-enabled; log in at https://pan.sjtu.edu.cn with jAccount.",
+    "source": "https://net.sjtu.edu.cn/xxfw/jBoxjdyp.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Campus shuttle bus (校园巴士)",
+    "category": "transport",
+    "summary": "Multiple daily free campus shuttle buses across Minhang campus with onboard SJTU wireless network.",
+    "who": "SJTU students and staff",
+    "how": "Check routes and schedules in the Jiaowoban app (Life Services -> Smart Transport).",
+    "limits": "Minhang campus routes only; campus card required to board.",
+    "source": "https://ourhome.sjtu.edu.cn/article/906",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -20452,6 +21014,52 @@
   ]
  },
  {
+  "file": "schools/CN/shanghaitech-university.toml",
+  "name": "ShanghaiTech University",
+  "local_name": "上海科技大学",
+  "country": "CN",
+  "website": "https://www.shanghaitech.edu.cn/",
+  "offers": [
+   {
+    "name": "Licensed software: Office, WPS, SPSS, Acrobat (正版软件)",
+    "category": "software",
+    "summary": "Licensed WPS 365, Microsoft Office & Visio, Adobe Acrobat & InCopy, SPSS, EndNote, LaTeX and QiAnXin antivirus.",
+    "who": "ShanghaiTech students and staff",
+    "how": "Download via https://it.shanghaitech.edu.cn/8220/list.htm.",
+    "limits": "Campus activation client required for Microsoft software.",
+    "source": "https://it.shanghaitech.edu.cn/8220/list.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "science-maths-data",
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Psychological counselling, 8 sessions (心理咨询)",
+    "category": "health",
+    "summary": "Free confidential psychological counselling (8 sessions of 50-60 min, extendable on application).",
+    "who": "Enrolled ShanghaiTech students",
+    "how": "Book via Egate service platform (http://egate.shanghaitech.edu.cn).",
+    "limits": "8 free sessions initially; extendable with counselor approval.",
+    "source": "https://life.shanghaitech.edu.cn/xlzx/list.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CN/shengda-economics-trade-and-management-college-of-zhengzhou.toml",
   "name": "Shengda Economics, Trade and Management College of Zhengzhou",
   "local_name": "郑州升达经贸管理学院",
@@ -20479,6 +21087,173 @@
   ]
  },
  {
+  "file": "schools/CN/shenzhen-university.toml",
+  "name": "Shenzhen University",
+  "local_name": "深圳大学",
+  "country": "CN",
+  "website": "http://www.szu.edu.cn/",
+  "offers": [
+   {
+    "name": "Licensed software: WPS, Foxit PDF, MATLAB (正版软件)",
+    "category": "software",
+    "summary": "Campus downloads for WPS 2019, Foxit PDF (Win/Mac/web), MATLAB R2023a/R2024b and QiAnXin antivirus.",
+    "who": "SZU students and staff",
+    "how": "Download inside campus network via https://www1.szu.edu.cn/nc/view.asp?id=64.",
+    "limits": "Campus network only for downloads.",
+    "source": "https://www1.szu.edu.cn/nc/view.asp?id=64",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/sichuan-university.toml",
+  "name": "Sichuan University",
+  "local_name": "四川大学",
+  "country": "CN",
+  "website": "http://www.scu.edu.cn/",
+  "offers": [
+   {
+    "name": "WPS 365 and other licensed software (正版软件)",
+    "category": "software",
+    "summary": "Licensed WPS 365 Education edition, 360 security software and other campus apps.",
+    "who": "All enrolled SCU students and staff",
+    "how": "Access https://soft.scu.edu.cn/index.html with unified identity login.",
+    "source": "https://soft.scu.edu.cn/index.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/soochow-university.toml",
+  "name": "Soochow University",
+  "local_name": "苏州大学",
+  "country": "CN",
+  "website": "http://www.suda.edu.cn/",
+  "offers": [
+   {
+    "name": "Microsoft Windows and Office",
+    "category": "software",
+    "summary": "Licensed Microsoft Windows and Office software downloads and campus activation service.",
+    "who": "Soochow University students and staff",
+    "how": "Download Windows or Office via https://its.suda.edu.cn/wrzbrjfw/list.htm and activate with the activation tool.",
+    "limits": "Requires activation tool after installation (or VL Serializer for Mac Office).",
+    "source": "https://its.suda.edu.cn/wrzbrjfw/list.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/south-china-university-of-technology.toml",
+  "name": "South China University of Technology",
+  "local_name": "华南理工大学",
+  "country": "CN",
+  "website": "http://www.scut.edu.cn/",
+  "offers": [
+   {
+    "name": "Licensed software: Windows, Office, MATLAB (正版软件)",
+    "category": "software",
+    "summary": "Licensed Windows, Office, MATLAB and Foxit PDF Editor for students and staff.",
+    "who": "SCUT students and staff",
+    "how": "Download via https://msweb.scut.edu.cn or web.scut.edu.cn software portal.",
+    "limits": "Activate on the campus network; the licences run until December 2027",
+    "source": "https://web.scut.edu.cn/2019/1213/c24534a358259/page.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/southeast-university.toml",
+  "name": "Southeast University",
+  "local_name": "东南大学",
+  "country": "CN",
+  "website": "https://www.seu.edu.cn/",
+  "offers": [
+   {
+    "name": "Licensed software: Office, MATLAB, Adobe, AutoCAD (正版软件)",
+    "category": "software",
+    "summary": "Licensed Windows, Office, Visio, MATLAB, Adobe Creative Cloud, AutoCAD/Revit, WPS 365 Education and Foxit PDF Editor.",
+    "who": "SEU students and staff",
+    "how": "Agree to the license terms on the SEU NIC software page and log in to the campus software platform.",
+    "limits": "For teaching, research and administration.",
+    "source": "https://nic.seu.edu.cn/fwzn/xxxtjs/zbrj.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "design-media",
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/sun-yat-sen-university.toml",
+  "name": "Sun Yat-sen University",
+  "local_name": "中山大学",
+  "country": "CN",
+  "website": "https://sysu.edu.cn/",
+  "offers": [
+   {
+    "name": "Licensed software: Office, MATLAB, Adobe, WPS (正版软件)",
+    "category": "software",
+    "summary": "Windows 11, Office Pro Plus (Visio/Project), WPS 365 Education (cloud/AI), MATLAB & Simulink, Adobe Creative apps, Navicat Education.",
+    "who": "SYSU students and staff",
+    "how": "Download on campus network at https://software.sysu.edu.cn.",
+    "limits": "For teaching, research and office use; download inside campus network.",
+    "source": "https://software.sysu.edu.cn/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "design-media",
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CN/the-chinese-university-of-hong-kong-shenzhen.toml",
   "name": "The Chinese University of Hong Kong, Shenzhen",
   "local_name": "香港中文大学（深圳）",
@@ -20497,6 +21272,160 @@
     "found_by": "script",
     "link": {
      "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/tongji-university.toml",
+  "name": "Tongji University",
+  "local_name": "同济大学",
+  "country": "CN",
+  "website": "http://www.tongji.edu.cn/",
+  "offers": [
+   {
+    "name": "Licensed software: Office, MATLAB, Adobe, WPS (正版软件)",
+    "category": "software",
+    "summary": "Licensed Windows, Office, MATLAB, Adobe Creative Cloud and WPS 365 software platform for Tongji students and staff.",
+    "who": "Tongji students and staff",
+    "how": "Visit https://software.tongji.edu.cn.",
+    "source": "https://nic.tongji.edu.cn/info/1154/1420.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "design-media",
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Tongji cloud drive (同济云盘)",
+    "category": "storage",
+    "summary": "Free high-capacity campus cloud storage supporting web, Windows, Mac and mobile clients.",
+    "who": "Enrolled Tongji students and active staff",
+    "how": "Log in at https://yunpan.tongji.edu.cn with unified identity.",
+    "source": "https://nic.tongji.edu.cn/info/1151/1198.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/tsinghua-university.toml",
+  "name": "Tsinghua University",
+  "local_name": "清华大学",
+  "country": "CN",
+  "website": "http://www.tsinghua.edu.cn/",
+  "offers": [
+   {
+    "name": "Licensed software: Windows, Office, MATLAB, Adobe (正版软件)",
+    "category": "software",
+    "summary": "Free licensed Windows 11, Office, Visio, WPS, Foxit, Xmind, MATLAB, Mathematica, SPSS, Adobe, JetBrains, EndNote, CAD, NOD32, Kaspersky and more.",
+    "who": "Tsinghua students and staff",
+    "how": "Download via https://its.tsinghua.edu.cn on campus network or SSLVPN.",
+    "limits": "Must connect to campus network or SSLVPN to download.",
+    "source": "https://its.tsinghua.edu.cn/1wzcycejdh_content.jsp?urltype=news.NewsContentUrl&wbtreeid=1773&wbnewsid=3934",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "design-media",
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Tsinghua Overleaf (LaTeX editor)",
+    "category": "software",
+    "summary": "University-hosted Overleaf collaborative online LaTeX editing service listed under campus public software.",
+    "who": "Tsinghua students and staff",
+    "how": "Access via Tsinghua ITS portal (https://its.tsinghua.edu.cn).",
+    "source": "https://its.tsinghua.edu.cn/1wzcycejdh_content.jsp?urltype=news.NewsContentUrl&wbtreeid=1773&wbnewsid=3934",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Tsinghua Cloud, 1 TB (清华云盘)",
+    "category": "storage",
+    "summary": "Online cloud storage providing 1 TB of space for data storage, syncing, management and sharing.",
+    "who": "Tsinghua students and staff",
+    "how": "Log in at https://cloud.tsinghua.edu.cn with campus account.",
+    "limits": "For study, research and work purposes.",
+    "source": "https://its.tsinghua.edu.cn/1wzcycejdh_content.jsp?urltype=news.NewsContentUrl&wbtreeid=1773&wbnewsid=3934",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Writing tutoring (写作助理)",
+    "category": "learning",
+    "summary": "One-on-one writing help, workshops and thesis guidance, also in Chinese writing for international students.",
+    "who": "Enrolled Tsinghua students",
+    "how": "Book or attend drop-in sessions via https://learning.tsinghua.edu.cn/xxyfzxm/fsdf.htm.",
+    "limits": "During the semester, online and in person",
+    "source": "https://learning.tsinghua.edu.cn/xxyfzxm/fsdf.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/university-of-electronic-science-and-technology-of-china.toml",
+  "name": "University of Electronic Science and Technology of China",
+  "local_name": "电子科技大学",
+  "country": "CN",
+  "website": "http://www.uestc.edu.cn/",
+  "offers": [
+   {
+    "name": "Licensed software: Windows, Office, Visio (正版软件)",
+    "category": "software",
+    "summary": "Licensed Windows, Office, Office for Mac, Visio and Foxit PDF Editor for UESTC students and staff.",
+    "who": "UESTC students and staff",
+    "how": "Download software and the activation client at https://ms.uestc.edu.cn/.",
+    "limits": "Requires the campus activation client to activate software.",
+    "source": "https://ms.uestc.edu.cn/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
      "day": "2027-01-01"
     },
     "groups": [
@@ -20532,6 +21461,50 @@
   ]
  },
  {
+  "file": "schools/CN/university-of-science-and-technology-of-china.toml",
+  "name": "University of Science and Technology of China",
+  "local_name": "中国科学技术大学",
+  "country": "CN",
+  "website": "http://www.ustc.edu.cn/",
+  "offers": [
+   {
+    "name": "Psychological counselling (心理咨询)",
+    "category": "health",
+    "summary": "Professional confidential counselling for students dealing with stress, growth or adaptation issues.",
+    "who": "Enrolled USTC students",
+    "how": "Call 0551-63606003 (main) / 0551-63600021 (Gaoxin) or visit http://smile.ustc.edu.cn.",
+    "limits": "By appointment",
+    "source": "http://smile.ustc.edu.cn/index/lists/001",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Campus shuttle buses (校园班车)",
+    "category": "transport",
+    "summary": "Inter-campus shuttle buses connecting USTC campuses including Taihu Road campus.",
+    "who": "USTC students and staff",
+    "how": "Check latest schedules on ustc.edu.cn public service notices.",
+    "source": "https://www.ustc.edu.cn/info/1366/25967.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CN/wenzhou-university.toml",
   "name": "Wenzhou University",
   "local_name": "温州大学",
@@ -20553,6 +21526,77 @@
     },
     "groups": [
      "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/wuhan-university-of-technology.toml",
+  "name": "Wuhan University of Technology",
+  "local_name": "武汉理工大学",
+  "country": "CN",
+  "website": "http://www.whut.edu.cn/",
+  "offers": [
+   {
+    "name": "Licensed software platform (软件资源服务)",
+    "category": "software",
+    "summary": "Software resource service platform providing licensed software for WHUT students and staff.",
+    "who": "WHUT students and staff",
+    "how": "Visit https://software.whut.edu.cn.",
+    "source": "https://nic.whut.edu.cn/service_guides/software/202609/t20260904_1415680.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "DeepSeek AI service",
+    "category": "ai",
+    "summary": "Dual local and cloud deployment of DeepSeek LLM for teaching, research and office use.",
+    "who": "WHUT students and staff",
+    "how": "Apply via Smart WUT (zhlgd.whut.edu.cn) Service Hall -> LLM Web Version / API Key.",
+    "limits": "Requires application approval (1-3 business days); access opened in batches; max 2 queries/second; no sensitive data.",
+    "source": "https://nic.whut.edu.cn/english/service_guides/ai/202610/t20261021_1424498.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "ai-tools"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/wuhan-university.toml",
+  "name": "Wuhan University",
+  "local_name": "武汉大学",
+  "country": "CN",
+  "website": "http://www.whu.edu.cn/",
+  "offers": [
+   {
+    "name": "Licensed software: Adobe, office, GeoScene (正版软件)",
+    "category": "software",
+    "summary": "Licensed OS, Adobe software, office software, GeoScene and scientific computing software via Smart Luojia portal.",
+    "who": "WHU students and staff",
+    "how": "Log in to Smart Luojia portal and search for genuine software platform.",
+    "limits": "Campus network only; off-campus access requires VPN.",
+    "source": "https://oldwww.lib.whu.edu.cn/webfile/category/genuine_software.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "design-media"
     ]
    }
   ]
@@ -20771,6 +21815,67 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Adobe Creative Cloud for teams All Apps suite launched on XJTU campus genuine software platform.",
+    "who": "XJTU students and staff",
+    "how": "Download and activate via https://adobe.xjtu.edu.cn.",
+    "source": "https://nic.xjtu.edu.cn/info/1017/8423.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "DeepSeek-R1 AI platform (交晓智)",
+    "category": "ai",
+    "summary": "University AI application platform integrated with DeepSeek-R1 for teaching and research.",
+    "who": "XJTU students and staff",
+    "how": "Log in to agent.xjtu.edu.cn with campus unified identity.",
+    "source": "https://news.xjtu.edu.cn/info/1033/218668.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "ai-tools"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/xiamen-university.toml",
+  "name": "Xiamen University",
+  "local_name": "厦门大学",
+  "country": "CN",
+  "website": "http://www.xmu.edu.cn/",
+  "offers": [
+   {
+    "name": "XMU cloud drive with AI tools (厦大云盘)",
+    "category": "ai",
+    "summary": "XMU Cloud Disk upgraded with AI Q&A (DeepSeek, Doubao, Qwen), AI PPT, AI DOC and AI file reading.",
+    "who": "XMU students and staff",
+    "how": "Log in at https://box.xmu.edu.cn and open the AI tab.",
+    "limits": "300 combined uses/month per person for AI search, file reading and Q&A; no limit on AI PPT/DOC; no sensitive data.",
+    "source": "https://inc.xmu.edu.cn/info/1101/8421.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -20886,6 +21991,36 @@
      "day": "2026-12-31"
     },
     "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/zhejiang-university.toml",
+  "name": "Zhejiang University",
+  "local_name": "浙江大学",
+  "country": "CN",
+  "website": "http://www.zju.edu.cn/",
+  "offers": [
+   {
+    "name": "Licensed software: Microsoft, Adobe, MATLAB (正版软件)",
+    "category": "software",
+    "summary": "7 centrally procured licensed software suites: Microsoft (Windows, Office, Visio), Adobe, MATLAB, WPS, JetBrains, MWORKS and ChemDraw.",
+    "who": "All ZJU students and staff",
+    "how": "Download via https://itc.zju.edu.cn/zbhrj/list.htm using ZJU unified identity login.",
+    "limits": "For teaching, research and office use on personal PCs, labs and servers.",
+    "source": "https://itc.zju.edu.cn/zbhrj/list.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "design-media",
+     "engineering-architecture",
+     "science-maths-data",
      "office-notes-storage"
     ]
    }

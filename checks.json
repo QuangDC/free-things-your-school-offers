@@ -3870,13 +3870,49 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"CN/beihang-university.toml#Beihang cloud drive, 200 GB (北航云盘)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"CN/beihang-university.toml#WPS member edition (金山WPS会员版)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"CN/beijing-normal-university.toml#BNU cloud drive, 100 GB (师大云盘)": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "CN/beijing-normalhong-kong-baptist-university.toml#Campus gym and sports courts (免费开放时段)": {
 "result": "free",
 "day": "2026-12-31"
 },
+"CN/central-south-university.toml#Licensed software: Office, Visual Studio, Adobe (正版软件)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"CN/dalian-university-of-technology.toml#WPS 365 and Foxit PDF Editor": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"CN/east-china-university-of-science-and-technology.toml#ECUST cloud drive (华理云)": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "CN/foshan-university.toml#Library e-books and journals (电子资源)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"CN/fudan-university.toml#Adobe Creative Cloud": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"CN/fudan-university.toml#DeepSeek-R1 AI service": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"CN/fudan-university.toml#English Writing Center (英文写作中心)": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "CN/fudan-university.toml#Microsoft Office": {
 "result": "free",
@@ -3889,6 +3925,10 @@
 "CN/fudan-university.toml#SPSS": {
 "result": "free",
 "day": "2026-12-31"
+},
+"CN/fudan-university.toml#WPS Office and Kingsoft Docs": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "CN/fujian-university-of-technology.toml#OriginPro Learning Edition": {
 "result": "free",
@@ -3905,6 +3945,10 @@
 "CN/guilin-college.toml#Teacher education AI (师范教育AI知识库)": {
 "result": "listed",
 "day": "2026-12-31"
+},
+"CN/harbin-institute-of-technology.toml#Licensed software: Windows, Office, WPS 365 (正版软件)": {
+"result": "free",
+"day": "2027-01-01"
 },
 "CN/hebei-north-university.toml#Microsoft Office": {
 "result": "free",
@@ -3930,6 +3974,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CN/huazhong-university-of-science-and-technology.toml#Psychological counselling (心理咨询)": {
+"result": "free",
+"day": "2027-01-01"
+},
 "CN/huazhong-university-of-science-and-technology.toml#SAS": {
 "result": "free",
 "day": "2026-12-31"
@@ -3938,6 +3986,18 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CN/hunan-university.toml#WPS 365 Education": {
+"result": "free",
+"day": "2027-01-01"
+},
+"CN/jilin-university.toml#Licensed software: Office, MATLAB, EndNote (正版软件)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"CN/jinan-university.toml#JNU DeepSeek AI service (暨南大学DeepSeek)": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "CN/jiujiang-university.toml#Microsoft Office": {
 "result": "free",
 "day": "2026-12-31"
@@ -3945,6 +4005,10 @@
 "CN/jiujiang-university.toml#Windows": {
 "result": "listed",
 "day": "2026-12-31"
+},
+"CN/lanzhou-university.toml#MATLAB and Simulink": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "CN/leshan-vocational-technical-college.toml#Baidu Wenku": {
 "result": "free",
@@ -3962,9 +4026,17 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CN/nanjing-university.toml#Licensed software: Office, MATLAB, Adobe, Stata (正版软件)": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "CN/northeastern-university-china.toml#Foxit PDF Editor": {
 "result": "listed",
 "day": "2026-12-31"
+},
+"CN/northeastern-university-china.toml#Microsoft Office, JetBrains and NiuTrans": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "CN/northeastern-university-china.toml#WPS 365 (education edition)": {
 "result": "free",
@@ -3978,17 +4050,45 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CN/peking-university.toml#Licensed software: Windows, Office and more (正版软件)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"CN/renmin-university-of-china.toml#Licensed software: Office, WPS, SPSS, Stata (正版软件)": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "CN/shandong-university-of-science-and-technology.toml#WPS 365 Education Flagship": {
 "result": "free",
 "day": "2026-12-31"
+},
+"CN/shandong-university.toml#DeepSeek AI assistant (山大智能助手)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"CN/shandong-university.toml#Licensed software: Office, WPS, MATLAB, Origin (正版软件)": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "CN/shanghai-international-studies-university.toml#WPS 365 flagship edition": {
 "result": "free",
 "day": "2026-12-31"
 },
+"CN/shanghai-jiao-tong-university.toml#Campus shuttle bus (校园巴士)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"CN/shanghai-jiao-tong-university.toml#Licensed software: Windows, Office, MATLAB (正版软件)": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "CN/shanghai-jiao-tong-university.toml#Qwen Office AI credits (千问办公)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"CN/shanghai-jiao-tong-university.toml#SJTU cloud drive, 1 TB (交大云盘)": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "CN/shanghai-maritime-university.toml#Dorm utility allowance": {
 "result": "free",
@@ -4002,21 +4102,101 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CN/shanghaitech-university.toml#Licensed software: Office, WPS, SPSS, Acrobat (正版软件)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"CN/shanghaitech-university.toml#Psychological counselling, 8 sessions (心理咨询)": {
+"result": "free",
+"day": "2027-01-01"
+},
 "CN/shengda-economics-trade-and-management-college-of-zhengzhou.toml#New Oriental Online (新东方在线多媒体学习库)": {
 "result": "free",
 "day": "2026-12-31"
 },
+"CN/shenzhen-university.toml#Licensed software: WPS, Foxit PDF, MATLAB (正版软件)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"CN/sichuan-university.toml#WPS 365 and other licensed software (正版软件)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"CN/soochow-university.toml#Microsoft Windows and Office": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"CN/south-china-university-of-technology.toml#Licensed software: Windows, Office, MATLAB (正版软件)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"CN/southeast-university.toml#Licensed software: Office, MATLAB, Adobe, AutoCAD (正版软件)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"CN/sun-yat-sen-university.toml#Licensed software: Office, MATLAB, Adobe, WPS (正版软件)": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "CN/the-chinese-university-of-hong-kong-shenzhen.toml#Think-cell academic license": {
 "result": "free",
+"day": "2027-01-01"
+},
+"CN/tongji-university.toml#Licensed software: Office, MATLAB, Adobe, WPS (正版软件)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"CN/tongji-university.toml#Tongji cloud drive (同济云盘)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"CN/tsinghua-university.toml#Licensed software: Windows, Office, MATLAB, Adobe (正版软件)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"CN/tsinghua-university.toml#Tsinghua Cloud, 1 TB (清华云盘)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"CN/tsinghua-university.toml#Tsinghua Overleaf (LaTeX editor)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"CN/tsinghua-university.toml#Writing tutoring (写作助理)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"CN/university-of-electronic-science-and-technology-of-china.toml#Licensed software: Windows, Office, Visio (正版软件)": {
+"result": "listed",
 "day": "2027-01-01"
 },
 "CN/university-of-science-and-technology-beijing.toml#Campus licensed software (正版软件)": {
 "result": "free",
 "day": "2027-01-01"
 },
+"CN/university-of-science-and-technology-of-china.toml#Campus shuttle buses (校园班车)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"CN/university-of-science-and-technology-of-china.toml#Psychological counselling (心理咨询)": {
+"result": "free",
+"day": "2027-01-01"
+},
 "CN/wenzhou-university.toml#Foxit PDF Editor": {
 "result": "free",
 "day": "2026-12-31"
+},
+"CN/wuhan-university-of-technology.toml#DeepSeek AI service": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"CN/wuhan-university-of-technology.toml#Licensed software platform (软件资源服务)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"CN/wuhan-university.toml#Licensed software: Adobe, office, GeoScene (正版软件)": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "CN/wuxi-vocational-college-of-science-and-technology.toml#Microsoft Office": {
 "result": "listed",
@@ -4025,6 +4205,14 @@
 "CN/wuxi-vocational-college-of-science-and-technology.toml#Windows": {
 "result": "free",
 "day": "2026-12-31"
+},
+"CN/xi-an-jiaotong-university.toml#Adobe Creative Cloud": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"CN/xi-an-jiaotong-university.toml#DeepSeek-R1 AI platform (交晓智)": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "CN/xi-an-jiaotong-university.toml#ESET NOD32": {
 "result": "free",
@@ -4062,6 +4250,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CN/xiamen-university.toml#XMU cloud drive with AI tools (厦大云盘)": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "CN/yunnan-university-of-finance-and-economics.toml#WPS Office": {
 "result": "free",
 "day": "2026-12-31"
@@ -4081,6 +4273,10 @@
 "CN/zhejiang-chinese-medical-university.toml#Microsoft Windows": {
 "result": "free",
 "day": "2026-12-31"
+},
+"CN/zhejiang-university.toml#Licensed software: Microsoft, Adobe, MATLAB (正版软件)": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "CO/corporacion-universitaria-de-la-costa-unicosta.toml#Individual and group tutoring (tutorías)": {
 "result": "free",

@@ -1,0 +1,25 @@
+name = "University of Science and Technology of China"
+local_name = "中国科学技术大学"
+country = "CN"
+website = "http://www.ustc.edu.cn/"
+
+[[offers]]
+name = "Psychological counselling (心理咨询)"
+category = "health"
+summary = "Professional confidential counselling for students dealing with stress, growth or adaptation issues."
+who = "Enrolled USTC students"
+how = "Call 0551-63606003 (main) / 0551-63600021 (Gaoxin) or visit http://smile.ustc.edu.cn."
+limits = "By appointment"
+source = "http://smile.ustc.edu.cn/index/lists/001"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Campus shuttle buses (校园班车)"
+category = "transport"
+summary = "Inter-campus shuttle buses connecting USTC campuses including Taihu Road campus."
+who = "USTC students and staff"
+how = "Check latest schedules on ustc.edu.cn public service notices."
+source = "https://www.ustc.edu.cn/info/1366/25967.htm"
+checked = 2027-01-01
+found_by = "script"

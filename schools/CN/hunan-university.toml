@@ -1,0 +1,15 @@
+name = "Hunan University"
+local_name = "湖南大学"
+country = "CN"
+website = "https://www.hnu.edu.cn/"
+
+[[offers]]
+name = "WPS 365 Education"
+category = "software"
+summary = "Free WPS 365 Education Flagship with large cloud storage, HD video meetings and full AI tools."
+who = "HNU students, staff and alumni up to 2 years post-graduation"
+how = "Log in via SSO with school code hnu and unified identity."
+limits = "Meetings 1,200 minutes a month; translation 500 pages a month"
+source = "https://its.hnu.edu.cn/info/1015/2188.htm"
+checked = 2027-01-01
+found_by = "script"

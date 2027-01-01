@@ -1,0 +1,47 @@
+name = "Tsinghua University"
+local_name = "清华大学"
+country = "CN"
+website = "http://www.tsinghua.edu.cn/"
+
+[[offers]]
+name = "Licensed software: Windows, Office, MATLAB, Adobe (正版软件)"
+category = "software"
+summary = "Free licensed Windows 11, Office, Visio, WPS, Foxit, Xmind, MATLAB, Mathematica, SPSS, Adobe, JetBrains, EndNote, CAD, NOD32, Kaspersky and more."
+who = "Tsinghua students and staff"
+how = "Download via https://its.tsinghua.edu.cn on campus network or SSLVPN."
+limits = "Must connect to campus network or SSLVPN to download."
+source = "https://its.tsinghua.edu.cn/1wzcycejdh_content.jsp?urltype=news.NewsContentUrl&wbtreeid=1773&wbnewsid=3934"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Tsinghua Overleaf (LaTeX editor)"
+category = "software"
+summary = "University-hosted Overleaf collaborative online LaTeX editing service listed under campus public software."
+who = "Tsinghua students and staff"
+how = "Access via Tsinghua ITS portal (https://its.tsinghua.edu.cn)."
+source = "https://its.tsinghua.edu.cn/1wzcycejdh_content.jsp?urltype=news.NewsContentUrl&wbtreeid=1773&wbnewsid=3934"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Tsinghua Cloud, 1 TB (清华云盘)"
+category = "storage"
+summary = "Online cloud storage providing 1 TB of space for data storage, syncing, management and sharing."
+who = "Tsinghua students and staff"
+how = "Log in at https://cloud.tsinghua.edu.cn with campus account."
+limits = "For study, research and work purposes."
+source = "https://its.tsinghua.edu.cn/1wzcycejdh_content.jsp?urltype=news.NewsContentUrl&wbtreeid=1773&wbnewsid=3934"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Writing tutoring (写作助理)"
+category = "learning"
+summary = "One-on-one writing help, workshops and thesis guidance, also in Chinese writing for international students."
+who = "Enrolled Tsinghua students"
+how = "Book or attend drop-in sessions via https://learning.tsinghua.edu.cn/xxyfzxm/fsdf.htm."
+limits = "During the semester, online and in person"
+source = "https://learning.tsinghua.edu.cn/xxyfzxm/fsdf.htm"
+checked = 2027-01-01
+found_by = "script"

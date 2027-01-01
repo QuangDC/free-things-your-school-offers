@@ -1,0 +1,15 @@
+name = "Xiamen University"
+local_name = "厦门大学"
+country = "CN"
+website = "http://www.xmu.edu.cn/"
+
+[[offers]]
+name = "XMU cloud drive with AI tools (厦大云盘)"
+category = "ai"
+summary = "XMU Cloud Disk upgraded with AI Q&A (DeepSeek, Doubao, Qwen), AI PPT, AI DOC and AI file reading."
+who = "XMU students and staff"
+how = "Log in at https://box.xmu.edu.cn and open the AI tab."
+limits = "300 combined uses/month per person for AI search, file reading and Q&A; no limit on AI PPT/DOC; no sensitive data."
+source = "https://inc.xmu.edu.cn/info/1101/8421.htm"
+checked = 2027-01-01
+found_by = "script"

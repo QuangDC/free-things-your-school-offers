@@ -35,3 +35,45 @@ limits = "Limited licences; must stay connected to campus network. Not for macOS
 source = "https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Centrally procured Adobe suite including Acrobat Pro, Animate, Photoshop, Premiere Pro and more for campus and personal computers."
+who = "Fudan students and staff"
+how = "Download via https://zb.fudan.edu.cn with Fudan UIS login."
+limits = "Campus network required (VPN and campus DNS off campus); non-commercial use only."
+source = "https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "WPS Office and Kingsoft Docs"
+category = "software"
+summary = "Fudan enterprise-licensed WPS Office and Kingsoft Docs supporting PC, mobile and web real-time collaboration."
+who = "All Fudan students and staff"
+how = "Download at https://365.wps.cn/edu/home/ or https://zb.fudan.edu.cn."
+limits = "Paid add-on memberships (e.g. WPS/DaoKe VIP) not included."
+source = "https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "DeepSeek-R1 AI service"
+category = "ai"
+summary = "University IT-provided DeepSeek-R1 AI service with a built-in math formula editor for students and staff."
+who = "Fudan students and staff"
+how = "Log in to Fudan eHall (https://ehall.fudan.edu.cn) and search for 'DeepSeek-R1'."
+source = "https://xxb.fudan.edu.cn/4c/c2/c33159a740546/page.htm"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "English Writing Center (英文写作中心)"
+category = "learning"
+summary = "Provides English writing and academic communication support services for undergraduates and graduate students."
+who = "Enrolled Fudan undergraduates and graduates"
+how = "Access via the Writing Center WeChat account, College English self-study cloud platform, or Graduate School learning platform."
+source = "https://cec.fudan.edu.cn/33/dc/c25491a275420/page.htm"
+checked = 2027-01-01
+found_by = "script"

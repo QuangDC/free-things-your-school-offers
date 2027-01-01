@@ -1,0 +1,15 @@
+name = "Lanzhou University"
+local_name = "兰州大学"
+country = "CN"
+website = "http://www.lzu.edu.cn/"
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "Latest MATLAB, Simulink full toolboxes and MathWorks learning resources for LZU students and staff."
+who = "Enrolled LZU students and staff"
+how = "Access via my.lzu.edu.cn app market -> genuine software platform."
+limits = "Annual campus license; renew by logging out and back into your MathWorks account."
+source = "https://scc.lzu.edu.cn/lzusc/inform_detail/14/"
+checked = 2027-01-01
+found_by = "script"

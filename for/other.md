@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-660 offers · 498 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+670 offers · 508 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -313,24 +313,34 @@
 - **Universidad de Chile**: [Zoom](https://vti.uchile.cl/software-y-aplicaciones/) 🤖, [Google Workspace for Education](https://vti.uchile.cl/software-y-aplicaciones/) 🤖
 - **Universidad de Tarapacá**: [Sports tournaments and workshops (DAE Deportes)](https://webdae.uta.cl) 🤖
 
-## China mainland · 19 schools
+## China mainland · 29 schools
 
 - **Anhui University of Finance and Economics**: [Windows](https://txzx.aufe.edu.cn/wrzbh/list.htm) 🤖
+- **Beihang University**: [WPS member edition (金山WPS会员版)](https://www.buaa.edu.cn/info/1168/2138.htm) 🤖
+- **Dalian University of Technology**: [WPS 365 and Foxit PDF Editor](https://yx.dlut.edu.cn/szxy/zbrjzy.htm) 🤖
+- **Fudan University**: [WPS Office and Kingsoft Docs](https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm) 🤖
 - **Fujian University of Technology**: [OriginPro Learning Edition](https://software.fjut.edu.cn/OriginLabxz/list.htm) 🤖
 - **Guangdong University of Finance and Economics**: [WPS Office](https://resource.gdufe.edu.cn/2023/0625/c10027a177101/page.htm) 🤖
+- **Harbin Institute of Technology**: [Licensed software: Windows, Office, WPS 365 (正版软件)](https://ca.hit.edu.cn/xxxt/ggxxfwtx/zbrjpt1.htm) 🤖
 - **Hebei North University**: [Windows Pro](https://www.hebeinu.edu.cn/xinxizhongxin/index.php?s=/Show/index/cid/10/id/560.html) 🤖
 - **Henan Institute of Science and Technology**: [Foxit PDF Editor Pro (福昕高级PDF编辑器教育专享版)](https://www.hist.edu.cn/info/1831/430771.htm) 🤖
 - **Huazhong University of Science and Technology**: [WPS](http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm) 🤖
+- **Hunan University**: [WPS 365 Education](https://its.hnu.edu.cn/info/1015/2188.htm) 🤖
 - **Jiujiang University**: [Windows](https://jjuitc.jju.edu.cn/info/1089/2028.htm) 🤖
 - **Nanjing Audit University**: [Windows](https://www.nau.edu.cn:443/5821/list.htm) 🤖
 - **Northeastern University (China)**: [WPS 365 (education edition)](http://software.neu.edu.cn/2026/1013/c12125a480501/page.htm) 🤖, [Foxit PDF Editor](http://software.neu.edu.cn/2020/1202/c8248a200780/page.htm) 🤖
+- **Peking University**: [Licensed software: Windows, Office and more (正版软件)](https://its.pku.edu.cn/download_software.jsp) 🤖
 - **Shandong University of Science and Technology**: [WPS 365 Education Flagship](https://tech.sdust.edu.cn/) 🤖
 - **Shanghai International Studies University**: [WPS 365 flagship edition](http://itc.shisu.edu.cn) 🤖
 - **Shanghai Maritime University**: [Dorm utility allowance](https://en.shmtu.edu.cn/CampusLife/list.htm) 🤖
 - **Shanghai Normal University**: [NoteExpress](https://lib.shnu.edu.cn/a0/b2/c32823a827570/page.htm) 🤖
+- **Sichuan University**: [WPS 365 and other licensed software (正版软件)](https://soft.scu.edu.cn/index.html) 🤖
 - **The Chinese University of Hong Kong, Shenzhen**: [Think-cell academic license](https://itso.cuhk.edu.cn/en/page/336) 🤖
+- **Tsinghua University**: [Tsinghua Overleaf (LaTeX editor)](https://its.tsinghua.edu.cn/1wzcycejdh_content.jsp?urltype=news.NewsContentUrl&wbtreeid=1773&wbnewsid=3934) 🤖
+- **University of Electronic Science and Technology of China**: [Licensed software: Windows, Office, Visio (正版软件)](https://ms.uestc.edu.cn/) 🤖
 - **University of Science and Technology Beijing**: [Campus licensed software (正版软件)](https://yx.ustb.edu.cn/szbk/zbrj1.htm) 🤖
 - **Wenzhou University**: [Foxit PDF Editor](https://itc.wzu.edu.cn/) 🤖
+- **Wuhan University of Technology**: [Licensed software platform (软件资源服务)](https://nic.whut.edu.cn/service_guides/software/202609/t20260904_1415680.html) 🤖
 - **Wuxi Vocational College of Science and Technology**: [Windows](http://www.wxstc.cn/zlxm/rjzbhzl.htm) 🤖
 - **Xi'an Jiaotong University**: [Windows](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖, [Visio](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖, [WPS Office](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖, [Kingsoft cloud documents (金山办公云文档)](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖, [ESET NOD32](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖, [Foxit PDF Editor (福昕 PDF 文档编辑阅读器)](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖
 - **Yunnan University of Finance and Economics**: [WPS Office](http://www.ynufe.edu.cn/info/1291/291802.htm) 🤖

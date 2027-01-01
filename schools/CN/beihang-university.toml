@@ -1,0 +1,25 @@
+name = "Beihang University"
+local_name = "北京航空航天大学"
+country = "CN"
+website = "https://buaa.edu.cn/"
+
+[[offers]]
+name = "Beihang cloud drive, 200 GB (北航云盘)"
+category = "storage"
+summary = "Free cloud storage without a speed limit offering 200 GB for students and 500 GB for staff across web, PC and mobile."
+who = "Beihang students and staff"
+how = "Log in at https://bhpan.buaa.edu.cn with unified identity."
+source = "https://www.buaa.edu.cn/info/1168/2138.htm"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "WPS member edition (金山WPS会员版)"
+category = "software"
+summary = "Free campus-wide WPS member edition software for students and staff."
+who = "All Beihang students and staff"
+how = "Download via https://s.buaa.edu.cn (use VPN off campus)."
+limits = "Campus network or VPN needed"
+source = "https://www.buaa.edu.cn/info/1168/2138.htm"
+checked = 2027-01-01
+found_by = "script"

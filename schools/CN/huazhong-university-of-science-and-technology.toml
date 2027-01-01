@@ -46,3 +46,13 @@ limits = "Only from the campus network; the platform cannot be used from off cam
 source = "http://ncc.hust.edu.cn/sjyyyfw/fwlb/rjzbh.htm"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Psychological counselling (心理咨询)"
+category = "health"
+summary = "Free, strictly confidential psychological counselling at Main Campus (Student Activity Center B101) and Tongji Campus."
+who = "HUST students and staff"
+how = "Call 027-87543148 (Main) or 027-83692592 (Tongji), or book via HUST WeChat app."
+source = "https://ese.hust.edu.cn/info/1047/4012.htm"
+checked = 2027-01-01
+found_by = "script"

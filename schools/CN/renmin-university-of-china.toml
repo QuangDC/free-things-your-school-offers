@@ -1,0 +1,15 @@
+name = "Renmin University of China"
+local_name = "中国人民大学"
+country = "CN"
+website = "https://www.ruc.edu.cn/"
+
+[[offers]]
+name = "Licensed software: Office, WPS, SPSS, Stata (正版软件)"
+category = "software"
+summary = "Licensed Windows, Office, WPS Education, Kingsoft PDF Pro, SPSS, STATA, ESET, plus links for MATLAB, EndNote and NoteExpress."
+who = "RUC students and staff"
+how = "Log in via https://v.ruc.edu.cn or https://gsp.ruc.edu.cn (VPN off campus)."
+limits = "Off-campus access requires VPN; 5 activations per account per year; re-activate every 180 days off campus."
+source = "https://it.ruc.edu.cn/xxjszxzygjml/gr/bbaccd61886548a0bd4e8039cd7ecb2c.htm"
+checked = 2027-01-01
+found_by = "script"

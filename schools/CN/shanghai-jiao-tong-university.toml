@@ -13,3 +13,34 @@ limits = "2000 credits per month."
 source = "https://net.sjtu.edu.cn/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Licensed software: Windows, Office, MATLAB (正版软件)"
+category = "software"
+summary = "Licensed Windows, Microsoft Office, WPS Office, Foxit PDF Editor, MATLAB, LabVIEW, ChemDraw and more for students and staff."
+who = "SJTU students and staff"
+how = "Access via https://software.sjtu.edu.cn/List/rjlb with jAccount."
+source = "https://software.sjtu.edu.cn/List/rjlb"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "SJTU cloud drive, 1 TB (交大云盘)"
+category = "storage"
+summary = "Private university-hosted cloud storage offering 1 TB default space per user for syncing and file sharing."
+who = "SJTU students and staff"
+how = "Auto-enabled; log in at https://pan.sjtu.edu.cn with jAccount."
+source = "https://net.sjtu.edu.cn/xxfw/jBoxjdyp.htm"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Campus shuttle bus (校园巴士)"
+category = "transport"
+summary = "Multiple daily free campus shuttle buses across Minhang campus with onboard SJTU wireless network."
+who = "SJTU students and staff"
+how = "Check routes and schedules in the Jiaowoban app (Life Services -> Smart Transport)."
+limits = "Minhang campus routes only; campus card required to board."
+source = "https://ourhome.sjtu.edu.cn/article/906"
+checked = 2027-01-01
+found_by = "script"

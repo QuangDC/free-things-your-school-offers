@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-340 offers · 281 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+350 offers · 291 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -274,6 +274,19 @@
 - **Seneca College**: [Adobe Express Premium and Creative Cloud](https://www.senecapolytechnic.ca/student-services-and-support/financial-supports.html) 🤖
 - **Sheridan College**: [Adobe Creative Cloud](https://www.sheridancollege.ca/student-life/campus-services/information-technology) 🤖
 - **University of Victoria**: [Camera and equipment loans](https://www.uvic.ca/library/find-borrow/borrowing/index.php) 🤖
+
+## China mainland · 10 schools
+
+- **Central South University**: [Licensed software: Office, Visual Studio, Adobe (正版软件)](https://ms.csu.edu.cn/) 🤖
+- **Fudan University**: [Adobe Creative Cloud](https://ecampus.fudan.edu.cn/15/67/c31356a398695/page.htm) 🤖
+- **Nanjing University**: [Licensed software: Office, MATLAB, Adobe, Stata (正版软件)](https://itsc.nju.edu.cn/zbrj/listm.htm) 🤖
+- **Southeast University**: [Licensed software: Office, MATLAB, Adobe, AutoCAD (正版软件)](https://nic.seu.edu.cn/fwzn/xxxtjs/zbrj.htm) 🤖
+- **Sun Yat-sen University**: [Licensed software: Office, MATLAB, Adobe, WPS (正版软件)](https://software.sysu.edu.cn/) 🤖
+- **Tongji University**: [Licensed software: Office, MATLAB, Adobe, WPS (正版软件)](https://nic.tongji.edu.cn/info/1154/1420.htm) 🤖
+- **Tsinghua University**: [Licensed software: Windows, Office, MATLAB, Adobe (正版软件)](https://its.tsinghua.edu.cn/1wzcycejdh_content.jsp?urltype=news.NewsContentUrl&wbtreeid=1773&wbnewsid=3934) 🤖
+- **Wuhan University**: [Licensed software: Adobe, office, GeoScene (正版软件)](https://oldwww.lib.whu.edu.cn/webfile/category/genuine_software.html) 🤖
+- **Xi'an Jiaotong University**: [Adobe Creative Cloud](https://nic.xjtu.edu.cn/info/1017/8423.htm) 🤖
+- **Zhejiang University**: [Licensed software: Microsoft, Adobe, MATLAB (正版软件)](https://itc.zju.edu.cn/zbhrj/list.htm) 🤖
 
 ## Colombia · 1 school
 
