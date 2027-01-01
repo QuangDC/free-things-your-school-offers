@@ -67810,6 +67810,74 @@
   ]
  },
  {
+  "file": "schools/MX/benemerita-universidad-autonoma-de-puebla.toml",
+  "name": "Benemérita Universidad Autónoma de Puebla",
+  "country": "MX",
+  "website": "https://www.buap.mx/",
+  "offers": [
+   {
+    "name": "Digital library, Turnitin & Mendeley",
+    "category": "library",
+    "summary": "Digital library, e-books, similarity detection (Turnitin), Mendeley, EndNote, and interlibrary loans.",
+    "who": "BUAP students and faculty",
+    "how": "Access through bibliotecas.buap.mx.",
+    "source": "https://bibliotecas.buap.mx/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "Primary medical & health guidance (DAES)",
+    "category": "health",
+    "summary": "Medical history assessment, contraception and STI guidance, and IMSS/health-insurance navigation.",
+    "who": "BUAP students",
+    "how": "Contact atencionmedica.daes@correo.buap.mx or 222 229 55 00 ext 5916.",
+    "source": "https://daes.buap.mx/salud-integral/promocion-atencion-medica-primaria",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MX/instituto-tecnologico-y-de-estudios-superiores-de-occidente.toml",
+  "name": "Instituto Tecnológico y de Estudios Superiores de Occidente",
+  "country": "MX",
+  "website": "https://www.iteso.mx/",
+  "offers": [
+   {
+    "name": "Psychological accompaniment (CJUVEN)",
+    "category": "health",
+    "summary": "Student psychological accompaniment services coordinated by ITESO's CJUVEN centre.",
+    "who": "ITESO students",
+    "how": "Request an appointment at cjuven.iteso.mx/citaspsicologicas.",
+    "limits": "Brief support only: 1–2 sessions (Entrevista Puntual) or 3–5 sessions (API).",
+    "source": "https://cjuven.iteso.mx/citaspsicologicas",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/MX/national-autonomous-university-of-mexico.toml",
   "name": "National Autonomous University of Mexico",
   "local_name": "Universidad Nacional Autónoma de México",
@@ -67849,6 +67917,173 @@
     "groups": [
      "science-maths-data"
     ]
+   },
+   {
+    "name": "Microsoft Office 365",
+    "category": "software",
+    "summary": "Digital Office 365 licence for UNAM community members via the Software UNAM portal.",
+    "who": "Students and staff with @comunidad.unam.mx or @unam.mx email",
+    "how": "Request the licence through software.unam.mx using your institutional email.",
+    "source": "https://www.software.unam.mx/software/microsoft-office-365",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB (campus licence)",
+    "category": "software",
+    "summary": "MATLAB suite with all toolboxes, tutorials, 14 online courses, and MATLAB Grader.",
+    "who": "UNAM students and staff with an @unam.mx or @comunidad.unam.mx email",
+    "how": "Create a MathWorks account with your @unam.mx or @comunidad.unam.mx email via software.unam.mx/software/matlab.",
+    "source": "https://www.tic.unam.mx/noticias/matlab-disponible-para-comunidad-unam/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Psychological support (UASEP)",
+    "category": "health",
+    "summary": "Central emotional health and psychological support strategies, including mindfulness and alcohol-reduction programs.",
+    "who": "UNAM community",
+    "how": "Register online at saludmental.unam.mx.",
+    "source": "https://saludmental.unam.mx/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Legal support unit, 24 hours (UAJ)",
+    "category": "other",
+    "summary": "Round-the-clock legal support unit of UNAM's Office of the General Counsel for urgent legal situations.",
+    "who": "UNAM community",
+    "how": "Visit Av. Universidad 3000, Ciudad Universitaria (CDMX), call 55 5616 1784 / 55 5622 2447, or email uapoyojuridico.daj@unam.mx.",
+    "limits": "In-person at Ciudad Universitaria, CDMX; covers crimes, civic infractions, towed vehicles, and lost/found, not general legal advice.",
+    "source": "https://uaj.unam.mx/lauaj.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "legal-tax-money"
+    ]
+   },
+   {
+    "name": "Digital library remote access (BiDi UNAM)",
+    "category": "library",
+    "summary": "Remote access to UNAM's digital library collections, e-books, journals, and subscribed databases.",
+    "who": "Enrolled UNAM students and faculty",
+    "how": "Register for a remote access account via bidi.unam.mx under Alumnos UNAM.",
+    "source": "https://bidi.unam.mx/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MX/national-polytechnic-institute.toml",
+  "name": "National Polytechnic Institute",
+  "local_name": "Instituto Politécnico Nacional",
+  "country": "MX",
+  "website": "https://www.ipn.mx/",
+  "offers": [
+   {
+    "name": "Microsoft Office 365",
+    "category": "software",
+    "summary": "Institutional Office 365 account included with IPN's IT services.",
+    "who": "Enrolled IPN students with @alumno.ipn.mx email",
+    "how": "Sign in to Office 365 with your @alumno.ipn.mx account.",
+    "limits": "Alumni are not eligible for Office 365 download.",
+    "source": "https://www.upiip.ipn.mx/servicios/tics.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Digital Library (BNCT DByP)",
+    "category": "library",
+    "summary": "Digital library offering multidisciplinary, medical, engineering, and social science databases and books.",
+    "who": "IPN community",
+    "how": "Create a user profile on the IPN Digital Library portal.",
+    "source": "https://www.ipn.mx/bibliotecas-publicaciones/recursos-digitales/biblioteca-digital.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "Library computer rooms (BNCT)",
+    "category": "hardware",
+    "summary": "Computers to use in the rooms of the National Library of Science and Technology and the Santo Tomás central library.",
+    "who": "IPN students",
+    "how": "Register in the Aleph 500 library system and show a valid IPN ID.",
+    "limits": "Use on site only, in Zacatenco (BNCT) and Santo Tomás (Biblioteca Central).",
+    "source": "https://www.ipn.mx/bibliotecas-publicaciones/usuarios/estudiantes/equipo-de-computo.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Campus medical consultation (Servicio Médico)",
+    "category": "health",
+    "summary": "First-contact medical consultations with starter medication and referrals, plus wound care.",
+    "who": "IPN students",
+    "how": "Visit the medical office in your academic unit.",
+    "limits": "Seen at ESCA Santo Tomás; hours differ by unit; injections need a prescription.",
+    "source": "https://www.escasto.ipn.mx/estudiantes/servicios-estudiantiles.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -67875,6 +68110,59 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MX/tecnologico-de-monterrey.toml",
+  "name": "Tecnologico de Monterrey",
+  "local_name": "Instituto Tecnológico y de Estudios Superiores de Monterrey",
+  "country": "MX",
+  "website": "https://www.tec.mx/",
+  "offers": [
+   {
+    "name": "Academic Software Portfolio (PSA)",
+    "category": "software",
+    "summary": "Catalogue of academic software established by each Tec school for all academic levels.",
+    "who": "Tec de Monterrey students and faculty",
+    "how": "Consult your school's software catalogue at tedu.tec.mx/es/PSA.",
+    "limits": "Available titles vary by school and academic level.",
+    "source": "https://tedu.tec.mx/es/PSA",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MX/tecnologico-nacional-de-mexico.toml",
+  "name": "Tecnológico Nacional de México",
+  "country": "MX",
+  "website": "https://www.tecnm.mx/",
+  "offers": [
+   {
+    "name": "Microsoft Office 365 (Campus Lerdo)",
+    "category": "software",
+    "summary": "Institutional Microsoft Office 365 platform for students of the Lerdo campus.",
+    "who": "TecNM Campus Lerdo students with institutional email",
+    "how": "Access via the campus IT Microsoft Office 365 portal.",
+    "limits": "Seen for the Lerdo campus only.",
+    "source": "https://www.lerdo.tecnm.mx/servicios-informaticos/plataforma-institucional-microsoft-office-365",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -67932,6 +68220,31 @@
   ]
  },
  {
+  "file": "schools/MX/universidad-anahuac.toml",
+  "name": "Universidad Anáhuac",
+  "country": "MX",
+  "website": "https://www.anahuac.mx/",
+  "offers": [
+   {
+    "name": "Digital library",
+    "category": "library",
+    "summary": "Access to over 800,000 e-books and 15,000 e-journals across 173+ multidisciplinary databases.",
+    "who": "Anáhuac students",
+    "how": "Sign in at anahuac.mx/mexico/biblioteca/biblioteca-digital.",
+    "source": "https://www.anahuac.mx/mexico/biblioteca/biblioteca-digital",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/MX/universidad-autonoma-benito-juarez-de-oaxaca.toml",
   "name": "Universidad Autónoma \"Benito Juárez\" de Oaxaca",
   "country": "MX",
@@ -67952,6 +68265,56 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MX/universidad-autonoma-de-campeche.toml",
+  "name": "Universidad Autónoma de Campeche",
+  "country": "MX",
+  "website": "https://www.uacam.mx/",
+  "offers": [
+   {
+    "name": "Microsoft Office 365",
+    "category": "software",
+    "summary": "Office 365 access for university community members with an active institutional email.",
+    "who": "UACAM students with institutional email linked to the portal",
+    "how": "Obtain your password via the portal and download from portal.microsoftonline.com.",
+    "source": "https://www.uacam.mx/paginas/ver/292",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MX/universidad-autonoma-de-chiapas.toml",
+  "name": "Universidad Autónoma de Chiapas",
+  "country": "MX",
+  "website": "https://www.unach.mx/",
+  "offers": [
+   {
+    "name": "Microsoft Office 365 Education",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, OneNote, and Microsoft Teams for students and faculty.",
+    "who": "UNACH students and faculty",
+    "how": "Access through unach.mx/serviciosti/office/ with your institutional account.",
+    "source": "https://www.unach.mx/serviciosti/office/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -67995,6 +68358,41 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Psychological support (CBU)",
+    "category": "health",
+    "summary": "Professional, confidential psychological care with individual orientation and emotional support.",
+    "who": "UACJ students",
+    "how": "Visit the Centros de Bienestar Universitario (CBU) on campus.",
+    "source": "https://www.uacj.mx/bienestar/index.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Medical & legal e-library (BIVIR)",
+    "category": "library",
+    "summary": "Subscribed databases including AccessMedicine (70 medical e-books), OVID Bates, and Tirant Prime.",
+    "who": "UACJ students and faculty",
+    "how": "Access through BIVIR at uacj.mx/bibliotecas/BIVIR/base_datos.html.",
+    "source": "https://www.uacj.mx/bibliotecas/BIVIR/base_datos.html?undefined",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library",
+     "legal-tax-money"
+    ]
    }
   ]
  },
@@ -68024,6 +68422,32 @@
   ]
  },
  {
+  "file": "schools/MX/universidad-autonoma-de-guerrero.toml",
+  "name": "Universidad Autónoma de Guerrero",
+  "country": "MX",
+  "website": "https://www.uagro.mx/",
+  "offers": [
+   {
+    "name": "Taylor & Francis academic resources",
+    "category": "library",
+    "summary": "Access to Taylor & Francis academic journals and resources via the UAGro network or remotely.",
+    "who": "UAGro postgraduate community",
+    "how": "Use UAGro campus Wi-Fi (Red UAGro / UAGro Móvil) or follow the remote access guide linked on the page.",
+    "limits": "Listed for UAGro postgraduate community (posgrado).",
+    "source": "https://micd.uagro.mx/index.php/plataformas-servicios",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/MX/universidad-autonoma-de-la-ciudad-de-mexico.toml",
   "name": "Universidad Autónoma de la Ciudad de México",
   "country": "MX",
@@ -68045,6 +68469,66 @@
     },
     "groups": [
      "books-library"
+    ]
+   },
+   {
+    "name": "Digital library (Biblioteca Digital UACM)",
+    "category": "library",
+    "summary": "Remote access to subscribed e-books, journals, and databases via institutional email.",
+    "who": "UACM students (@estudiante.uacm.edu.mx / @alumnos.uacm.edu.mx) and staff",
+    "how": "Log in via uacm.edu.mx/academica/Recursos-electr%C3%B3nicos using your institutional email.",
+    "source": "https://uacm.edu.mx/academica/Recursos-electr%C3%B3nicos",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MX/universidad-autonoma-de-nuevo-leon.toml",
+  "name": "Universidad Autónoma de Nuevo León",
+  "country": "MX",
+  "website": "https://www.uanl.mx/",
+  "offers": [
+   {
+    "name": "Microsoft Office 365",
+    "category": "software",
+    "summary": "Office 365 licence for UANL university students across multiple devices.",
+    "who": "Active UANL students and faculty with an @uanl.edu.mx email",
+    "how": "Access via dti.uanl.mx/office-para-universitarios-2/ with your university email.",
+    "limits": "Up to 5 PCs/Macs, 5 tablets, and 5 smartphones; download is restricted on campus wuanl Wi-Fi.",
+    "source": "https://dti.uanl.mx/office-para-universitarios-2/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Campus shuttle (TigreBus)",
+    "category": "transport",
+    "summary": "Free shuttle bus service transporting students between faculties and university campuses.",
+    "who": "UANL university community",
+    "how": "Board TigreBus routes across participating UANL campuses.",
+    "source": "https://sds.uanl.mx/tigre-bus/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -68071,6 +68555,160 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MX/universidad-autonoma-del-estado-de-mexico.toml",
+  "name": "Universidad Autónoma del Estado de México",
+  "country": "MX",
+  "website": "https://www.uaemex.mx/",
+  "offers": [
+   {
+    "name": "Campus shuttle (Potrobús)",
+    "category": "transport",
+    "summary": "University school transport system connecting UAEMéx campuses with valid student ID.",
+    "who": "UAEMéx students with valid ID or course schedule",
+    "how": "Show your valid university ID card or class schedule when boarding.",
+    "source": "https://sgau.uaemex.mx/dtu/tr%C3%A1mites.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   },
+   {
+    "name": "Psychological crisis helpline (Call Center UAEméx)",
+    "category": "health",
+    "summary": "Free university phone helpline for brief psychological orientation, emotional containment, and crisis intervention.",
+    "who": "UAEMéx university community",
+    "how": "Call (722) 462 82 87, Monday to Friday from 9:00 to 19:00.",
+    "limits": "Phone only; brief and emergency support (referrals provided if ongoing specialized care is needed).",
+    "source": "http://denms.uaemex.mx/sition/Orientacion/OrientaS.php",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MX/universidad-de-las-americas-puebla.toml",
+  "name": "Universidad de las Américas Puebla",
+  "country": "MX",
+  "website": "https://www.udlap.mx/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 productivity tools and desktop Office installation for UDLAP students.",
+    "who": "UDLAP students, faculty, and staff",
+    "how": "Sign in to Microsoft 365 with your UDLAP account and click Install Office.",
+    "source": "https://www.udlap.mx/habilidadesdigitales/recursos.aspx?id=SobreMicrosoft365",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Psychological counselling (Orientación Psicológica)",
+    "category": "health",
+    "summary": "Student psychological guidance office at UDLAP (Building CE 213).",
+    "who": "UDLAP students",
+    "how": "Email orientacion.psicologica@udlap.mx or call +52 (222) 229 20 00 ext. 2075.",
+    "source": "https://www.udlap.mx/vida-estudiantil/tiempo-libre/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MX/universidad-de-monterrey.toml",
+  "name": "Universidad de Monterrey",
+  "country": "MX",
+  "website": "https://www.udem.edu.mx/",
+  "offers": [
+   {
+    "name": "Campus shuttle (Circuito UDEM)",
+    "category": "transport",
+    "summary": "Free private executive van shuttle exclusive to the UDEM community connecting nearby hubs to campus.",
+    "who": "UDEM community (students and staff)",
+    "how": "Reserve your seat in advance in the Allride app and show your reservation QR code when boarding.",
+    "limits": "Monday to Friday only across 5 routes (6:00–22:00 depending on route); advance reservation in the Allride app required.",
+    "source": "https://www.udem.edu.mx/es/conoce/circuito-udem",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MX/universidad-de-sonora.toml",
+  "name": "Universidad de Sonora",
+  "country": "MX",
+  "website": "https://www.unison.mx/",
+  "offers": [
+   {
+    "name": "Microsoft Office 365",
+    "category": "software",
+    "summary": "Free Office 365 platform provided by Universidad de Sonora for academic work.",
+    "who": "UNISON students and staff",
+    "how": "Sign in at mail.unison.mx with your institutional account.",
+    "source": "https://dti.unison.mx/TIUnison/microsoft.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Psychological support & crisis line (CATIC)",
+    "category": "health",
+    "summary": "Free, confidential individual/group psychological orientation and emergency phone crisis support.",
+    "who": "UNISON students",
+    "how": "Call CATIC at 662 454 8484 or contact your campus psychological support unit.",
+    "limits": "Crisis line covers 3–4 calls (all campuses); in-person units at Hermosillo, Navojoa, Caborca, and Nogales require booking by email.",
+    "source": "https://programasestrategicos.unison.mx/apoyo-psicologico/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -68240,6 +68878,48 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MX/universidad-iberoamericana.toml",
+  "name": "Universidad Iberoamericana",
+  "country": "MX",
+  "website": "https://ibero.mx/",
+  "offers": [
+   {
+    "name": "Psychological care (CBU)",
+    "category": "health",
+    "summary": "Free psychological care at the Clínica de Bienestar Universitario.",
+    "who": "Ibero students",
+    "how": "Contact the Clínica de Bienestar Universitario (CBU).",
+    "source": "https://diab.ibero.mx/faqs.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Student accident insurance",
+    "category": "health",
+    "summary": "School accident insurance covering enrolled undergraduate, graduate, and Somos Uno Más students.",
+    "who": "Enrolled Ibero students",
+    "how": "Details available at ibero.mx/alumnos-seguro-de-accidentes-escolares.",
+    "source": "https://diab.ibero.mx/faqs.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]

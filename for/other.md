@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-649 offers · 489 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+650 offers · 490 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -530,8 +530,9 @@
 
 - **Universiti Tenaga Nasional**: [Sports facilities](https://www.uniten.edu.my/campus-life/putrajaya-campus/facilities/) 🤖
 
-## Mexico · 3 schools
+## Mexico · 4 schools
 
+- **Tecnologico de Monterrey**: [Academic Software Portfolio (PSA)](https://tedu.tec.mx/es/PSA) 🤖
 - **Universidad Autónoma de Ciudad Juárez**: [Childcare (Estancias Infantiles)](https://www.uacj.mx/VidaUniversitaria/Servicios_estudiantes/index.html) 🤖
 - **Universidad Iberoamericana León**: [Visual Studio](https://www.iberoleon.mx/asistencia/descarga-software) 🤖, [SQL Server](https://www.iberoleon.mx/asistencia/descarga-software) 🤖, [Windows Server](https://www.iberoleon.mx/asistencia/descarga-software) 🤖
 - **Universidad Intercontinental**: [MemoQ](https://uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/) 🤖, [Wordfast Pro](https://uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/) 🤖, [XTRF](https://uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/) 🤖

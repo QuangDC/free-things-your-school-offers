@@ -1,0 +1,14 @@
+name = "Instituto Tecnológico y de Estudios Superiores de Occidente"
+country = "MX"
+website = "https://www.iteso.mx/"
+
+[[offers]]
+name = "Psychological accompaniment (CJUVEN)"
+category = "health"
+summary = "Student psychological accompaniment services coordinated by ITESO's CJUVEN centre."
+who = "ITESO students"
+how = "Request an appointment at cjuven.iteso.mx/citaspsicologicas."
+limits = "Brief support only: 1–2 sessions (Entrevista Puntual) or 3–5 sessions (API)."
+source = "https://cjuven.iteso.mx/citaspsicologicas"
+checked = 2027-01-01
+found_by = "script"

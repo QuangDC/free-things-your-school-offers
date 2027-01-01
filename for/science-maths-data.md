@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-551 offers · 310 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+552 offers · 310 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -372,7 +372,7 @@
 
 ## Mexico · 2 schools
 
-- **National Autonomous University of Mexico**: [Mathematica (Wolfram) licence](https://docencia.tic.unam.mx/wordpress/wolfram-academy/) 🤖
+- **National Autonomous University of Mexico**: [Mathematica (Wolfram) licence](https://docencia.tic.unam.mx/wordpress/wolfram-academy/) 🤖, [MATLAB (campus licence)](https://www.tic.unam.mx/noticias/matlab-disponible-para-comunidad-unam/) 🤖
 - **Universidad la Concordia**: [Mathematica](https://www.universidadlaconcordia.edu.mx/laboratorios-virtuales) 🤖
 
 ## Netherlands · 2 schools

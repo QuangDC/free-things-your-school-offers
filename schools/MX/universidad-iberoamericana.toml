@@ -1,0 +1,23 @@
+name = "Universidad Iberoamericana"
+country = "MX"
+website = "https://ibero.mx/"
+
+[[offers]]
+name = "Psychological care (CBU)"
+category = "health"
+summary = "Free psychological care at the Clínica de Bienestar Universitario."
+who = "Ibero students"
+how = "Contact the Clínica de Bienestar Universitario (CBU)."
+source = "https://diab.ibero.mx/faqs.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Student accident insurance"
+category = "health"
+summary = "School accident insurance covering enrolled undergraduate, graduate, and Somos Uno Más students."
+who = "Enrolled Ibero students"
+how = "Details available at ibero.mx/alumnos-seguro-de-accidentes-escolares."
+source = "https://diab.ibero.mx/faqs.html"
+checked = 2027-01-01
+found_by = "script"

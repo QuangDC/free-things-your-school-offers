@@ -1,0 +1,13 @@
+name = "Universidad Anáhuac"
+country = "MX"
+website = "https://www.anahuac.mx/"
+
+[[offers]]
+name = "Digital library"
+category = "library"
+summary = "Access to over 800,000 e-books and 15,000 e-journals across 173+ multidisciplinary databases."
+who = "Anáhuac students"
+how = "Sign in at anahuac.mx/mexico/biblioteca/biblioteca-digital."
+source = "https://www.anahuac.mx/mexico/biblioteca/biblioteca-digital"
+checked = 2027-01-01
+found_by = "script"

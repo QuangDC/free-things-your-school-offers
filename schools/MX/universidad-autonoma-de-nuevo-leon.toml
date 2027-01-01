@@ -1,0 +1,24 @@
+name = "Universidad Autónoma de Nuevo León"
+country = "MX"
+website = "https://www.uanl.mx/"
+
+[[offers]]
+name = "Microsoft Office 365"
+category = "software"
+summary = "Office 365 licence for UANL university students across multiple devices."
+who = "Active UANL students and faculty with an @uanl.edu.mx email"
+how = "Access via dti.uanl.mx/office-para-universitarios-2/ with your university email."
+limits = "Up to 5 PCs/Macs, 5 tablets, and 5 smartphones; download is restricted on campus wuanl Wi-Fi."
+source = "https://dti.uanl.mx/office-para-universitarios-2/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Campus shuttle (TigreBus)"
+category = "transport"
+summary = "Free shuttle bus service transporting students between faculties and university campuses."
+who = "UANL university community"
+how = "Board TigreBus routes across participating UANL campuses."
+source = "https://sds.uanl.mx/tigre-bus/"
+checked = 2027-01-01
+found_by = "script"

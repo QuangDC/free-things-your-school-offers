@@ -3,7 +3,7 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-164 offers · 153 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+166 offers · 155 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -176,6 +176,11 @@
 ## Latvia · 1 school
 
 - **Jāzeps Vītols Latvian Academy of Music**: [Psychologist and legal aid (Psihologa un jurista palīdzība)](https://www.jvlma.lv/studejosiem) 🤖
+
+## Mexico · 2 schools
+
+- **National Autonomous University of Mexico**: [Legal support unit, 24 hours (UAJ)](https://uaj.unam.mx/lauaj.html) 🤖
+- **Universidad Autónoma de Ciudad Juárez**: [Medical & legal e-library (BIVIR)](https://www.uacj.mx/bibliotecas/BIVIR/base_datos.html?undefined) 🤖
 
 ## New Zealand · 1 school
 

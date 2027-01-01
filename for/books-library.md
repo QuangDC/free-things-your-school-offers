@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-317 offers · 294 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+324 offers · 300 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -340,9 +340,15 @@
 - **University of Cyberjaya**: [Little Free Library](https://www.cyberjaya.edu.my/campus-life/library-facilities-services) 🤖
 - **Wawasan Open University**: [Document delivery service](https://lib.wou.edu.my/cgi-bin/koha/opac-page.pl?page_id=16) 🤖
 
-## Mexico · 1 school
+## Mexico · 7 schools
 
-- **Universidad Autónoma de la Ciudad de México**: [Student Library books (Biblioteca del Estudiante)](https://uacm.edu.mx/Organizacion/CoordinacionAcademica/Biblioteca_Estudiante) 🤖
+- **Benemérita Universidad Autónoma de Puebla**: [Digital library, Turnitin & Mendeley](https://bibliotecas.buap.mx/) 🤖
+- **National Autonomous University of Mexico**: [Digital library remote access (BiDi UNAM)](https://bidi.unam.mx/) 🤖
+- **National Polytechnic Institute**: [Digital Library (BNCT DByP)](https://www.ipn.mx/bibliotecas-publicaciones/recursos-digitales/biblioteca-digital.html) 🤖
+- **Universidad Anáhuac**: [Digital library](https://www.anahuac.mx/mexico/biblioteca/biblioteca-digital) 🤖
+- **Universidad Autónoma de Ciudad Juárez**: [Medical & legal e-library (BIVIR)](https://www.uacj.mx/bibliotecas/BIVIR/base_datos.html?undefined) 🤖
+- **Universidad Autónoma de Guerrero**: [Taylor & Francis academic resources](https://micd.uagro.mx/index.php/plataformas-servicios) 🤖
+- **Universidad Autónoma de la Ciudad de México**: [Student Library books (Biblioteca del Estudiante)](https://uacm.edu.mx/Organizacion/CoordinacionAcademica/Biblioteca_Estudiante) 🤖, [Digital library (Biblioteca Digital UACM)](https://uacm.edu.mx/academica/Recursos-electr%C3%B3nicos) 🤖
 
 ## Netherlands · 3 schools
 

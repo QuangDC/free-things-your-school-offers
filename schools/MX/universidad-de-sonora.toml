@@ -1,0 +1,24 @@
+name = "Universidad de Sonora"
+country = "MX"
+website = "https://www.unison.mx/"
+
+[[offers]]
+name = "Microsoft Office 365"
+category = "software"
+summary = "Free Office 365 platform provided by Universidad de Sonora for academic work."
+who = "UNISON students and staff"
+how = "Sign in at mail.unison.mx with your institutional account."
+source = "https://dti.unison.mx/TIUnison/microsoft.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Psychological support & crisis line (CATIC)"
+category = "health"
+summary = "Free, confidential individual/group psychological orientation and emergency phone crisis support."
+who = "UNISON students"
+how = "Call CATIC at 662 454 8484 or contact your campus psychological support unit."
+limits = "Crisis line covers 3–4 calls (all campuses); in-person units at Hermosillo, Navojoa, Caborca, and Nogales require booking by email."
+source = "https://programasestrategicos.unison.mx/apoyo-psicologico/"
+checked = 2027-01-01
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1535 offers · 1292 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1543 offers · 1300 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1278,11 +1278,19 @@
 - **Wawasan Open University**: [Microsoft 365](https://www.wou.edu.my/school/digital-technology/) 🤖
 - **Xiamen University Malaysia**: [Microsoft 365](https://linc.xmu.edu.my/microsoft365/) 🤖
 
-## Mexico · 5 schools
+## Mexico · 13 schools
 
+- **National Autonomous University of Mexico**: [Microsoft Office 365](https://www.software.unam.mx/software/microsoft-office-365) 🤖
+- **National Polytechnic Institute**: [Microsoft Office 365](https://www.upiip.ipn.mx/servicios/tics.html) 🤖
+- **Tecnológico Nacional de México**: [Microsoft Office 365 (Campus Lerdo)](https://www.lerdo.tecnm.mx/servicios-informaticos/plataforma-institucional-microsoft-office-365) 🤖
 - **Universidad Aeronáutica en Querétaro**: [Microsoft 365](https://www.unaq.edu.mx/soyunaq/servicios-informaticos/) 🤖
+- **Universidad Autónoma de Campeche**: [Microsoft Office 365](https://www.uacam.mx/paginas/ver/292) 🤖
+- **Universidad Autónoma de Chiapas**: [Microsoft Office 365 Education](https://www.unach.mx/serviciosti/office/) 🤖
 - **Universidad Autónoma de Coahuila**: [Microsoft 365](http://www.uadec.mx/mail/) 🤖
+- **Universidad Autónoma de Nuevo León**: [Microsoft Office 365](https://dti.uanl.mx/office-para-universitarios-2/) 🤖
 - **Universidad Autónoma del Carmen**: [Microsoft 365](https://www.unacar.mx/office365/index.php) 🤖
+- **Universidad de las Américas Puebla**: [Microsoft 365](https://www.udlap.mx/habilidadesdigitales/recursos.aspx?id=SobreMicrosoft365) 🤖
+- **Universidad de Sonora**: [Microsoft Office 365](https://dti.unison.mx/TIUnison/microsoft.html) 🤖
 - **Universidad Iberoamericana León**: [Microsoft 365](https://www.iberoleon.mx/asistencia/office365) 🤖, [Microsoft Project](https://www.iberoleon.mx/asistencia/descarga-software) 🤖, [Microsoft Visio](https://www.iberoleon.mx/asistencia/descarga-software) 🤖
 - **Universidad Intercontinental**: [Microsoft 365](https://uic.mx/licenciaturas/) 🤖, [OneDrive](https://uic.mx/licenciaturas/) 🤖
 

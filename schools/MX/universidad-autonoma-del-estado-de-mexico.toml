@@ -1,0 +1,24 @@
+name = "Universidad Autónoma del Estado de México"
+country = "MX"
+website = "https://www.uaemex.mx/"
+
+[[offers]]
+name = "Campus shuttle (Potrobús)"
+category = "transport"
+summary = "University school transport system connecting UAEMéx campuses with valid student ID."
+who = "UAEMéx students with valid ID or course schedule"
+how = "Show your valid university ID card or class schedule when boarding."
+source = "https://sgau.uaemex.mx/dtu/tr%C3%A1mites.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Psychological crisis helpline (Call Center UAEméx)"
+category = "health"
+summary = "Free university phone helpline for brief psychological orientation, emotional containment, and crisis intervention."
+who = "UAEMéx university community"
+how = "Call (722) 462 82 87, Monday to Friday from 9:00 to 19:00."
+limits = "Phone only; brief and emergency support (referrals provided if ongoing specialized care is needed)."
+source = "http://denms.uaemex.mx/sition/Orientacion/OrientaS.php"
+checked = 2027-01-01
+found_by = "script"

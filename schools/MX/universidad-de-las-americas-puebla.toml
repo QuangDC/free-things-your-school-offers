@@ -1,0 +1,23 @@
+name = "Universidad de las Américas Puebla"
+country = "MX"
+website = "https://www.udlap.mx/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 productivity tools and desktop Office installation for UDLAP students."
+who = "UDLAP students, faculty, and staff"
+how = "Sign in to Microsoft 365 with your UDLAP account and click Install Office."
+source = "https://www.udlap.mx/habilidadesdigitales/recursos.aspx?id=SobreMicrosoft365"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Psychological counselling (Orientación Psicológica)"
+category = "health"
+summary = "Student psychological guidance office at UDLAP (Building CE 213)."
+who = "UDLAP students"
+how = "Email orientacion.psicologica@udlap.mx or call +52 (222) 229 20 00 ext. 2075."
+source = "https://www.udlap.mx/vida-estudiantil/tiempo-libre/"
+checked = 2027-01-01
+found_by = "script"

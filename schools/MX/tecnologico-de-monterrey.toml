@@ -1,0 +1,15 @@
+name = "Tecnologico de Monterrey"
+local_name = "Instituto Tecnológico y de Estudios Superiores de Monterrey"
+country = "MX"
+website = "https://www.tec.mx/"
+
+[[offers]]
+name = "Academic Software Portfolio (PSA)"
+category = "software"
+summary = "Catalogue of academic software established by each Tec school for all academic levels."
+who = "Tec de Monterrey students and faculty"
+how = "Consult your school's software catalogue at tedu.tec.mx/es/PSA."
+limits = "Available titles vary by school and academic level."
+source = "https://tedu.tec.mx/es/PSA"
+checked = 2027-01-01
+found_by = "script"

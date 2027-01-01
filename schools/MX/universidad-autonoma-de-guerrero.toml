@@ -1,0 +1,14 @@
+name = "Universidad Autónoma de Guerrero"
+country = "MX"
+website = "https://www.uagro.mx/"
+
+[[offers]]
+name = "Taylor & Francis academic resources"
+category = "library"
+summary = "Access to Taylor & Francis academic journals and resources via the UAGro network or remotely."
+who = "UAGro postgraduate community"
+how = "Use UAGro campus Wi-Fi (Red UAGro / UAGro Móvil) or follow the remote access guide linked on the page."
+limits = "Listed for UAGro postgraduate community (posgrado)."
+source = "https://micd.uagro.mx/index.php/plataformas-servicios"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Universidad Autónoma de Chiapas"
+country = "MX"
+website = "https://www.unach.mx/"
+
+[[offers]]
+name = "Microsoft Office 365 Education"
+category = "software"
+summary = "Word, Excel, PowerPoint, OneNote, and Microsoft Teams for students and faculty."
+who = "UNACH students and faculty"
+how = "Access through unach.mx/serviciosti/office/ with your institutional account."
+source = "https://www.unach.mx/serviciosti/office/"
+checked = 2027-01-01
+found_by = "script"

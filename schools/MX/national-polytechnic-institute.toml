@@ -1,0 +1,47 @@
+name = "National Polytechnic Institute"
+local_name = "Instituto Politécnico Nacional"
+country = "MX"
+website = "https://www.ipn.mx/"
+
+[[offers]]
+name = "Microsoft Office 365"
+category = "software"
+summary = "Institutional Office 365 account included with IPN's IT services."
+who = "Enrolled IPN students with @alumno.ipn.mx email"
+how = "Sign in to Office 365 with your @alumno.ipn.mx account."
+limits = "Alumni are not eligible for Office 365 download."
+source = "https://www.upiip.ipn.mx/servicios/tics.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Digital Library (BNCT DByP)"
+category = "library"
+summary = "Digital library offering multidisciplinary, medical, engineering, and social science databases and books."
+who = "IPN community"
+how = "Create a user profile on the IPN Digital Library portal."
+source = "https://www.ipn.mx/bibliotecas-publicaciones/recursos-digitales/biblioteca-digital.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Library computer rooms (BNCT)"
+category = "hardware"
+summary = "Computers to use in the rooms of the National Library of Science and Technology and the Santo Tomás central library."
+who = "IPN students"
+how = "Register in the Aleph 500 library system and show a valid IPN ID."
+limits = "Use on site only, in Zacatenco (BNCT) and Santo Tomás (Biblioteca Central)."
+source = "https://www.ipn.mx/bibliotecas-publicaciones/usuarios/estudiantes/equipo-de-computo.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Campus medical consultation (Servicio Médico)"
+category = "health"
+summary = "First-contact medical consultations with starter medication and referrals, plus wound care."
+who = "IPN students"
+how = "Visit the medical office in your academic unit."
+limits = "Seen at ESCA Santo Tomás; hours differ by unit; injections need a prescription."
+source = "https://www.escasto.ipn.mx/estudiantes/servicios-estudiantiles.html"
+checked = 2027-01-01
+found_by = "script"

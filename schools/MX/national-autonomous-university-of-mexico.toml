@@ -22,3 +22,54 @@ how = "Download it from the UNAM software store at software.unam.mx"
 source = "https://docencia.tic.unam.mx/wordpress/wolfram-academy/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Office 365"
+category = "software"
+summary = "Digital Office 365 licence for UNAM community members via the Software UNAM portal."
+who = "Students and staff with @comunidad.unam.mx or @unam.mx email"
+how = "Request the licence through software.unam.mx using your institutional email."
+source = "https://www.software.unam.mx/software/microsoft-office-365"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "MATLAB (campus licence)"
+category = "software"
+summary = "MATLAB suite with all toolboxes, tutorials, 14 online courses, and MATLAB Grader."
+who = "UNAM students and staff with an @unam.mx or @comunidad.unam.mx email"
+how = "Create a MathWorks account with your @unam.mx or @comunidad.unam.mx email via software.unam.mx/software/matlab."
+source = "https://www.tic.unam.mx/noticias/matlab-disponible-para-comunidad-unam/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Psychological support (UASEP)"
+category = "health"
+summary = "Central emotional health and psychological support strategies, including mindfulness and alcohol-reduction programs."
+who = "UNAM community"
+how = "Register online at saludmental.unam.mx."
+source = "https://saludmental.unam.mx/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Legal support unit, 24 hours (UAJ)"
+category = "other"
+summary = "Round-the-clock legal support unit of UNAM's Office of the General Counsel for urgent legal situations."
+who = "UNAM community"
+how = "Visit Av. Universidad 3000, Ciudad Universitaria (CDMX), call 55 5616 1784 / 55 5622 2447, or email uapoyojuridico.daj@unam.mx."
+limits = "In-person at Ciudad Universitaria, CDMX; covers crimes, civic infractions, towed vehicles, and lost/found, not general legal advice."
+source = "https://uaj.unam.mx/lauaj.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Digital library remote access (BiDi UNAM)"
+category = "library"
+summary = "Remote access to UNAM's digital library collections, e-books, journals, and subscribed databases."
+who = "Enrolled UNAM students and faculty"
+how = "Register for a remote access account via bidi.unam.mx under Alumnos UNAM."
+source = "https://bidi.unam.mx/"
+checked = 2027-01-01
+found_by = "script"

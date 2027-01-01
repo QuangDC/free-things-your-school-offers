@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-2574 offers · 1956 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+2584 offers · 1965 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1921,9 +1921,18 @@
 - **University of Nottingham Malaysia**: [University Counselling Service](https://www.nottingham.edu.my/Wellbeing/Counselling/UniversityCounsellingService.aspx) 🤖, [Mental Health Advisory service](https://www.nottingham.edu.my/Wellbeing/Induction-for-new-Students/Induction.aspx) 🤖, [Campus gym (Sports Complex)](https://www.nottingham.edu.my/CurrentStudents/Facilities/Sport-Complex.aspx) 🤖
 - **Xiamen University Malaysia**: [Counselling](https://www.xmu.edu.my/campus-life/counseling-centre) 🤖
 
-## Mexico · 3 schools
+## Mexico · 12 schools
 
+- **Benemérita Universidad Autónoma de Puebla**: [Primary medical & health guidance (DAES)](https://daes.buap.mx/salud-integral/promocion-atencion-medica-primaria) 🤖
+- **Instituto Tecnológico y de Estudios Superiores de Occidente**: [Psychological accompaniment (CJUVEN)](https://cjuven.iteso.mx/citaspsicologicas) 🤖
+- **National Autonomous University of Mexico**: [Psychological support (UASEP)](https://saludmental.unam.mx/) 🤖
+- **National Polytechnic Institute**: [Campus medical consultation (Servicio Médico)](https://www.escasto.ipn.mx/estudiantes/servicios-estudiantiles.html) 🤖
 - **Universidad Autónoma "Benito Juárez" de Oaxaca**: [University health services (DASU)](https://www.uabjo.mx/la-uabjo-ofrece-servicios-de-salud-gratuitos-para-las-universitarias) 🤖
+- **Universidad Autónoma de Ciudad Juárez**: [Psychological support (CBU)](https://www.uacj.mx/bienestar/index.html) 🤖
+- **Universidad Autónoma del Estado de México**: [Psychological crisis helpline (Call Center UAEméx)](http://denms.uaemex.mx/sition/Orientacion/OrientaS.php) 🤖
+- **Universidad de las Américas Puebla**: [Psychological counselling (Orientación Psicológica)](https://www.udlap.mx/vida-estudiantil/tiempo-libre/) 🤖
+- **Universidad de Sonora**: [Psychological support & crisis line (CATIC)](https://programasestrategicos.unison.mx/apoyo-psicologico/) 🤖
+- **Universidad Iberoamericana**: [Psychological care (CBU)](https://diab.ibero.mx/faqs.html) 🤖, [Student accident insurance](https://diab.ibero.mx/faqs.html) 🤖
 - **Universidad Tecnológica de México**: [Counselling (CADE Orientación)](https://www.unitec.mx/comunidad/apoyo-al-desarrollo-estudiantil/) 🤖
 - **Universidad Tecnológica Emiliano Zapata**: [Reproductive health and contraceptives](https://www.utez.edu.mx/servicios-medicos/) 🤖
 

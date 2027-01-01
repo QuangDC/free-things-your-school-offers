@@ -1,0 +1,13 @@
+name = "Universidad Autónoma de Campeche"
+country = "MX"
+website = "https://www.uacam.mx/"
+
+[[offers]]
+name = "Microsoft Office 365"
+category = "software"
+summary = "Office 365 access for university community members with an active institutional email."
+who = "UACAM students with institutional email linked to the portal"
+how = "Obtain your password via the portal and download from portal.microsoftonline.com."
+source = "https://www.uacam.mx/paginas/ver/292"
+checked = 2027-01-01
+found_by = "script"

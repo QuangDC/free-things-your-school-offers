@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-300 offers · 213 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+301 offers · 214 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -267,6 +267,10 @@
 - **Saga University**: [MATLAB](https://www.cc.saga-u.ac.jp/software-download) 🤖
 - **The University of Tokyo**: [MATLAB campus-wide licence](https://utelecon.adm.u-tokyo.ac.jp/en/matlab/)
 - **Yokohama National University**: [AutoCAD](https://itsc.ynu.ac.jp/class/software_list.html) 🤖
+
+## Mexico · 1 school
+
+- **National Autonomous University of Mexico**: [MATLAB (campus licence)](https://www.tic.unam.mx/noticias/matlab-disponible-para-comunidad-unam/) 🤖
 
 ## Netherlands · 3 schools
 

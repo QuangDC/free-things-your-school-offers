@@ -1,0 +1,14 @@
+name = "Universidad de Monterrey"
+country = "MX"
+website = "https://www.udem.edu.mx/"
+
+[[offers]]
+name = "Campus shuttle (Circuito UDEM)"
+category = "transport"
+summary = "Free private executive van shuttle exclusive to the UDEM community connecting nearby hubs to campus."
+who = "UDEM community (students and staff)"
+how = "Reserve your seat in advance in the Allride app and show your reservation QR code when boarding."
+limits = "Monday to Friday only across 5 routes (6:00–22:00 depending on route); advance reservation in the Allride app required."
+source = "https://www.udem.edu.mx/es/conoce/circuito-udem"
+checked = 2027-01-01
+found_by = "script"

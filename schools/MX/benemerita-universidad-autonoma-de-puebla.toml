@@ -1,0 +1,23 @@
+name = "Benemérita Universidad Autónoma de Puebla"
+country = "MX"
+website = "https://www.buap.mx/"
+
+[[offers]]
+name = "Digital library, Turnitin & Mendeley"
+category = "library"
+summary = "Digital library, e-books, similarity detection (Turnitin), Mendeley, EndNote, and interlibrary loans."
+who = "BUAP students and faculty"
+how = "Access through bibliotecas.buap.mx."
+source = "https://bibliotecas.buap.mx/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Primary medical & health guidance (DAES)"
+category = "health"
+summary = "Medical history assessment, contraception and STI guidance, and IMSS/health-insurance navigation."
+who = "BUAP students"
+how = "Contact atencionmedica.daes@correo.buap.mx or 222 229 55 00 ext 5916."
+source = "https://daes.buap.mx/salud-integral/promocion-atencion-medica-primaria"
+checked = 2027-01-01
+found_by = "script"

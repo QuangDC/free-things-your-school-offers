@@ -12736,17 +12736,73 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"MX/benemerita-universidad-autonoma-de-puebla.toml#Digital library, Turnitin & Mendeley": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"MX/benemerita-universidad-autonoma-de-puebla.toml#Primary medical & health guidance (DAES)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"MX/instituto-tecnologico-y-de-estudios-superiores-de-occidente.toml#Psychological accompaniment (CJUVEN)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"MX/national-autonomous-university-of-mexico.toml#Digital library remote access (BiDi UNAM)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"MX/national-autonomous-university-of-mexico.toml#Legal support unit, 24 hours (UAJ)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"MX/national-autonomous-university-of-mexico.toml#MATLAB (campus licence)": {
+"result": "free",
+"day": "2027-01-01"
+},
 "MX/national-autonomous-university-of-mexico.toml#Mathematica (Wolfram) licence": {
 "result": "free",
 "day": "2026-12-31"
+},
+"MX/national-autonomous-university-of-mexico.toml#Microsoft Office 365": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"MX/national-autonomous-university-of-mexico.toml#Psychological support (UASEP)": {
+"result": "free",
+"day": "2027-01-01"
 },
 "MX/national-autonomous-university-of-mexico.toml#Pumabús campus transport": {
 "result": "blocked",
 "day": "2026-12-30"
 },
+"MX/national-polytechnic-institute.toml#Campus medical consultation (Servicio Médico)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"MX/national-polytechnic-institute.toml#Digital Library (BNCT DByP)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"MX/national-polytechnic-institute.toml#Library computer rooms (BNCT)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"MX/national-polytechnic-institute.toml#Microsoft Office 365": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "MX/polytechnic-university-of-puebla.toml#Cisco Networking Academy": {
 "result": "free",
 "day": "2026-12-31"
+},
+"MX/tecnologico-de-monterrey.toml#Academic Software Portfolio (PSA)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"MX/tecnologico-nacional-de-mexico.toml#Microsoft Office 365 (Campus Lerdo)": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "MX/universidad-aeronautica-en-queretaro.toml#Microsoft 365": {
 "result": "free",
@@ -12756,9 +12812,21 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"MX/universidad-anahuac.toml#Digital library": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "MX/universidad-autonoma-benito-juarez-de-oaxaca.toml#University health services (DASU)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"MX/universidad-autonoma-de-campeche.toml#Microsoft Office 365": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"MX/universidad-autonoma-de-chiapas.toml#Microsoft Office 365 Education": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "MX/universidad-autonoma-de-ciudad-juarez.toml#Campus shuttle bus (Indiobús)": {
 "result": "free",
@@ -12768,17 +12836,69 @@
 "result": "listed",
 "day": "2027-01-01"
 },
+"MX/universidad-autonoma-de-ciudad-juarez.toml#Medical & legal e-library (BIVIR)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"MX/universidad-autonoma-de-ciudad-juarez.toml#Psychological support (CBU)": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "MX/universidad-autonoma-de-coahuila.toml#Microsoft 365": {
 "result": "free",
+"day": "2027-01-01"
+},
+"MX/universidad-autonoma-de-guerrero.toml#Taylor & Francis academic resources": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"MX/universidad-autonoma-de-la-ciudad-de-mexico.toml#Digital library (Biblioteca Digital UACM)": {
+"result": "listed",
 "day": "2027-01-01"
 },
 "MX/universidad-autonoma-de-la-ciudad-de-mexico.toml#Student Library books (Biblioteca del Estudiante)": {
 "result": "free",
 "day": "2026-12-31"
 },
+"MX/universidad-autonoma-de-nuevo-leon.toml#Campus shuttle (TigreBus)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"MX/universidad-autonoma-de-nuevo-leon.toml#Microsoft Office 365": {
+"result": "free",
+"day": "2027-01-01"
+},
 "MX/universidad-autonoma-del-carmen.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
+},
+"MX/universidad-autonoma-del-estado-de-mexico.toml#Campus shuttle (Potrobús)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"MX/universidad-autonoma-del-estado-de-mexico.toml#Psychological crisis helpline (Call Center UAEméx)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"MX/universidad-de-las-americas-puebla.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"MX/universidad-de-las-americas-puebla.toml#Psychological counselling (Orientación Psicológica)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"MX/universidad-de-monterrey.toml#Campus shuttle (Circuito UDEM)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"MX/universidad-de-sonora.toml#Microsoft Office 365": {
+"result": "free",
+"day": "2027-01-01"
+},
+"MX/universidad-de-sonora.toml#Psychological support & crisis line (CATIC)": {
+"result": "free",
+"day": "2027-01-01"
 },
 "MX/universidad-iberoamericana-leon.toml#Azure DevOps Server": {
 "result": "free",
@@ -12815,6 +12935,14 @@
 "MX/universidad-iberoamericana-leon.toml#Windows Server": {
 "result": "listed",
 "day": "2026-12-31"
+},
+"MX/universidad-iberoamericana.toml#Psychological care (CBU)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"MX/universidad-iberoamericana.toml#Student accident insurance": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "MX/universidad-intercontinental.toml#MemoQ": {
 "result": "free",

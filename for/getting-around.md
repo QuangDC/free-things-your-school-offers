@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-501 offers · 476 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+504 offers · 479 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -521,10 +521,13 @@
 
 - **Maldives National University**: [Public transport](https://mnu.edu.mv/current-students/) 🤖
 
-## Mexico · 3 schools
+## Mexico · 6 schools
 
 - **National Autonomous University of Mexico**: [Pumabús campus transport](https://gaceta.facmed.unam.mx/index.php/2025/08/12/movilidad-prevencion-y-seguridad-universitaria/)
 - **Universidad Autónoma de Ciudad Juárez**: [Campus shuttle bus (Indiobús)](https://www.uacj.mx/bienestar/index.html) 🤖
+- **Universidad Autónoma de Nuevo León**: [Campus shuttle (TigreBus)](https://sds.uanl.mx/tigre-bus/) 🤖
+- **Universidad Autónoma del Estado de México**: [Campus shuttle (Potrobús)](https://sgau.uaemex.mx/dtu/tr%C3%A1mites.html) 🤖
+- **Universidad de Monterrey**: [Campus shuttle (Circuito UDEM)](https://www.udem.edu.mx/es/conoce/circuito-udem) 🤖
 - **Universidad Olmeca**: [Campus shuttle (Servicio de Transporte)](https://olmeca.edu.mx/servicio-transporte/) 🤖
 
 ## New Zealand · 2 schools

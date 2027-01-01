@@ -21,3 +21,23 @@ limits = "Monday to Friday, 7:00am to 9:00pm."
 source = "https://www.uacj.mx/VidaUniversitaria/Servicios_estudiantes/index.html"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Psychological support (CBU)"
+category = "health"
+summary = "Professional, confidential psychological care with individual orientation and emotional support."
+who = "UACJ students"
+how = "Visit the Centros de Bienestar Universitario (CBU) on campus."
+source = "https://www.uacj.mx/bienestar/index.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Medical & legal e-library (BIVIR)"
+category = "library"
+summary = "Subscribed databases including AccessMedicine (70 medical e-books), OVID Bates, and Tirant Prime."
+who = "UACJ students and faculty"
+how = "Access through BIVIR at uacj.mx/bibliotecas/BIVIR/base_datos.html."
+source = "https://www.uacj.mx/bibliotecas/BIVIR/base_datos.html?undefined"
+checked = 2027-01-01
+found_by = "script"

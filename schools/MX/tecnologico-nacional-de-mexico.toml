@@ -1,0 +1,14 @@
+name = "Tecnológico Nacional de México"
+country = "MX"
+website = "https://www.tecnm.mx/"
+
+[[offers]]
+name = "Microsoft Office 365 (Campus Lerdo)"
+category = "software"
+summary = "Institutional Microsoft Office 365 platform for students of the Lerdo campus."
+who = "TecNM Campus Lerdo students with institutional email"
+how = "Access via the campus IT Microsoft Office 365 portal."
+limits = "Seen for the Lerdo campus only."
+source = "https://www.lerdo.tecnm.mx/servicios-informaticos/plataforma-institucional-microsoft-office-365"
+checked = 2027-01-01
+found_by = "script"

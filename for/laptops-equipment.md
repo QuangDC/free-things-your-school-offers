@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-691 offers · 571 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+692 offers · 572 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 454 schools
 
@@ -607,6 +607,10 @@
 - **Ochanomizu Women's University**: [Long-term Windows laptop loan](https://www.cc.ocha.ac.jp/index.html) 🤖
 - **Tottori University of Environmental Studies**: [Replacement laptop loan (学生用代替パソコン)](http://www.kankyo-u.ac.jp/about/media/) 🤖
 - **Yamanashi Eiwa College**: [Laptops for students (無償貸与)](https://www.yamanashi-eiwa.ac.jp/u_graduate/support/) 🤖
+
+## Mexico · 1 school
+
+- **National Polytechnic Institute**: [Library computer rooms (BNCT)](https://www.ipn.mx/bibliotecas-publicaciones/usuarios/estudiantes/equipo-de-computo.html) 🤖
 
 ## Netherlands · 1 school
 

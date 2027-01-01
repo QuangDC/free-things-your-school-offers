@@ -12,3 +12,13 @@ limits = "Not for resale."
 source = "https://uacm.edu.mx/Organizacion/CoordinacionAcademica/Biblioteca_Estudiante"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Digital library (Biblioteca Digital UACM)"
+category = "library"
+summary = "Remote access to subscribed e-books, journals, and databases via institutional email."
+who = "UACM students (@estudiante.uacm.edu.mx / @alumnos.uacm.edu.mx) and staff"
+how = "Log in via uacm.edu.mx/academica/Recursos-electr%C3%B3nicos using your institutional email."
+source = "https://uacm.edu.mx/academica/Recursos-electr%C3%B3nicos"
+checked = 2027-01-01
+found_by = "script"
