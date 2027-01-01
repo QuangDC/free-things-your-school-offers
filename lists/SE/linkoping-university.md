@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Linköping University
+# Linköping University (Linköpings universitet)
 
 **1 offer** · [School website](https://www.liu.se/) · [All schools in Sweden](../SE.md) · [Edit this school](../../schools/SE/linkoping-university.toml)
 

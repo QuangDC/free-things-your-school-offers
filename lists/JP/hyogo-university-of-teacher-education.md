@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Hyogo University of Teacher Education
+# Hyogo University of Teacher Education (兵庫教育大学)
 
 **1 offer** · [School website](http://www.hyogo-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/hyogo-university-of-teacher-education.toml)
 

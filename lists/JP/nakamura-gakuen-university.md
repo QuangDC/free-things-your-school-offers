@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Nakamura Gakuen University
+# Nakamura Gakuen University (中村学園大学)
 
 **2 offers** · [School website](http://www.nakamura-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/nakamura-gakuen-university.toml)
 

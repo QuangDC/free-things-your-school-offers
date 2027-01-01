@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Setsunan University
+# Setsunan University (摂南大学)
 
 **1 offer** · [School website](http://www.setsunan.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/setsunan-university.toml)
 

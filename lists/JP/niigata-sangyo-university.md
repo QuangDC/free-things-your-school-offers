@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Niigata Sangyo University
+# Niigata Sangyo University (新潟産業大学)
 
 **2 offers** · [School website](http://www.nsu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/niigata-sangyo-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Sendai University
+# Sendai University (仙台大学)
 
 **2 offers** · [School website](http://www.sendaidaigaku.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/sendai-university.toml)
 

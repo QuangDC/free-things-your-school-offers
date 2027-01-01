@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Osaka University of Economics & Law
+# Osaka University of Economics & Law (大阪経済法科大学)
 
 **2 offers** · [School website](http://www.keiho-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/osaka-university-of-economics-law.toml)
 

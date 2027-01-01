@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Erfurt
+# University of Erfurt (Universität Erfurt)
 
 **3 offers** · [School website](https://www.uni-erfurt.de/) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/university-of-erfurt.toml)
 

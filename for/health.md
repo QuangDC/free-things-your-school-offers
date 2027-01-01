@@ -1797,7 +1797,7 @@
 - **Kyoto University**: [Katsura Exercise & Healing Room](https://www.kyoto-u.ac.jp/ja/education-campus/campuslife/health2) 🤖
 - **Kyoto University of Advanced Science**: [Health and counselling (健康支援・相談課)](https://www.kuas.ac.jp/student-support/student-health-and-counseling-division/) 🤖
 - **Kyushu International University**: [Counselling (学生相談室「やわらかカフェ」)](https://www.kiu.ac.jp/campuslife/counseling/) 🤖
-- **Meiji College of Pharmacy**: [Counselling (学生相談室)](https://www.my-pharm.ac.jp/gakusei/counseling_room/) 🤖
+- **Meiji Pharmaceutical University**: [Counselling (学生相談室)](https://www.my-pharm.ac.jp/gakusei/counseling_room/) 🤖
 - **Meiji University**: [Period products (生理用品の無料提供)](https://www.meiji.ac.jp/campus/sanitary.html) 🤖
 - **Meikai University**: [Student counselling (学生相談)](https://www.meikai.ac.jp/campuslife/urayasu-support/gakuseisoudan/) 🤖
 - **Meirin College**: [Counselling (学生相談室)](https://meirin-c.ac.jp/campuslife/gakuseishiencenter/) 🤖

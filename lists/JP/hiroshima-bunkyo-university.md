@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Hiroshima Bunkyo University
+# Hiroshima Bunkyo University (広島文教大学)
 
 **1 offer** · [School website](http://www.h-bunkyo.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/hiroshima-bunkyo-university.toml)
 

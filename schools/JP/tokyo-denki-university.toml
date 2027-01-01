@@ -1,4 +1,5 @@
 name = "Tokyo Denki University"
+local_name = "東京電機大学"
 country = "JP"
 website = "http://www.dendai.ac.jp/"
 

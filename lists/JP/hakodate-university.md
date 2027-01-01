@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Hakodate University
+# Hakodate University (函館大学)
 
 **1 offer** · [School website](http://www.hakodate-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/hakodate-university.toml)
 

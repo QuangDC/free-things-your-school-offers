@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Aichi Sangyo University
+# Aichi Sangyo University (愛知産業大学)
 
 **2 offers** · [School website](http://www.asu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/aichi-sangyo-university.toml)
 

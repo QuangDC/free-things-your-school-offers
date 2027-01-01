@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Takarazuka University of Art and Design
+# Takarazuka University of Art and Design (宝塚大学)
 
 **2 offers** · [School website](http://www.takara-univ.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/takarazuka-university-of-art-and-design.toml)
 

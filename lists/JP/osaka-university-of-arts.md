@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Osaka University of Arts
+# Osaka University of Arts (大阪芸術大学)
 
 **1 offer** · [School website](http://www.osaka-geidai.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/osaka-university-of-arts.toml)
 

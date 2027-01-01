@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Health Sciences University of Hokkaido
+# Health Sciences University of Hokkaido (北海道医療大学)
 
 **1 offer** · [School website](http://www.hoku-iryo-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/health-sciences-university-of-hokkaido.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kobe Gakuin University
+# Kobe Gakuin University (神戸学院大学)
 
 **2 offers** · [School website](http://www.kobegakuin.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kobe-gakuin-university.toml)
 

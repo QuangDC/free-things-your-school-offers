@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Showa Medical University
+# Showa Medical University (昭和医科大学)
 
 **1 offer** · [School website](http://www.showa-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/showa-medical-university.toml)
 

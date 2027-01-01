@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Sugiyama Jogakuen University
+# Sugiyama Jogakuen University (椙山女学園大学)
 
 **3 offers** · [School website](http://www.sugiyama-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/sugiyama-jogakuen-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Aichi University of Education
+# Aichi University of Education (愛知教育大学)
 
 **1 offer** · [School website](http://www.aichi-edu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/aichi-university-of-education.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Sophia University
+# Sophia University (上智大学)
 
 **2 offers** · [School website](http://www.sophia.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/sophia-university.toml)
 

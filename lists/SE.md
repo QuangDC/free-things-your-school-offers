@@ -9,7 +9,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Chalmers University of Technology](SE/chalmers-university-of-technology.md)** (Chalmers tekniska högskola) · 1 offer
 - **[Jönköping University](SE/jonkoping-university.md)** · 1 offer, 1 software and subscriptions
 - **[Karolinska Institutet](SE/karolinska-institutet.md)** · 2 offers
-- **[Linköping University](SE/linkoping-university.md)** · 1 offer
+- **[Linköping University](SE/linkoping-university.md)** (Linköpings universitet) · 1 offer
 - **[Luleå University of Technology](SE/lulea-university-of-technology.md)** (Luleå tekniska universitet) · 3 offers, 3 software and subscriptions
 - **[Lund University](SE/lund-university.md)** · 2 offers, 2 software and subscriptions
 - **[Malmö University](SE/malmo-university.md)** (Malmö universitet) · 1 offer, 1 software and subscriptions

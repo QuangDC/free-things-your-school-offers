@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Fuji Women's University
+# Fuji Women's University (藤女子大学)
 
 **1 offer** · [School website](http://www.fujijoshi.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/fuji-women-s-university.toml)
 

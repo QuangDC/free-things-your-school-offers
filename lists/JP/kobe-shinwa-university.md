@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kobe Shinwa University
+# Kobe Shinwa University (神戸親和大学)
 
 **1 offer** · [School website](http://www.kobe-shinwa.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kobe-shinwa-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Nara Medical University
+# Nara Medical University (奈良県立医科大学)
 
 **1 offer** · [School website](http://www.naramed-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/nara-medical-university.toml)
 

@@ -16,4 +16,4 @@ Press a school to see what it offers, sorted by field of study.
 - **[National Yunlin University of Science and Technology](TW/national-yunlin-university-of-science-and-technology.md)** (國立雲林科技大學) · 2 offers, 2 software and subscriptions
 - **[Providence University](TW/providence-university.md)** (靜宜大學) · 1 offer
 - **[Shih Chien University](TW/shih-chien-university.md)** (實踐大學) · 1 offer
-- **[Yuan Ze University](TW/yuan-ze-university.md)** · 1 offer, 1 software and subscriptions
+- **[Yuan Ze University](TW/yuan-ze-university.md)** (元智大學) · 1 offer, 1 software and subscriptions

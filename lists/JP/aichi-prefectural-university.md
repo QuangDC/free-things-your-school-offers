@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Aichi Prefectural University
+# Aichi Prefectural University (愛知県立大学)
 
 **1 offer** · [School website](http://www.aichi-pu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/aichi-prefectural-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Gifu Shotoku Gakuen University
+# Gifu Shotoku Gakuen University (岐阜聖徳学園大学)
 
 **3 offers** · [School website](http://www.shotoku.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/gifu-shotoku-gakuen-university.toml)
 

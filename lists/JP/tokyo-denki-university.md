@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tokyo Denki University
+# Tokyo Denki University (東京電機大学)
 
 **1 offer** · [School website](http://www.dendai.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/tokyo-denki-university.toml)
 

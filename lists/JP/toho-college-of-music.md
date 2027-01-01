@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Toho College of Music
+# Toho College of Music (東邦音楽大学)
 
 **2 offers** · [School website](http://www.toho-music.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/toho-college-of-music.toml)
 

@@ -23159,6 +23159,7 @@
  {
   "file": "schools/DE/friedensau-adventist-university.toml",
   "name": "Friedensau Adventist University",
+  "local_name": "Theologische Hochschule Friedensau",
   "country": "DE",
   "website": "http://www.thh-friedensau.de/",
   "offers": [
@@ -28516,6 +28517,7 @@
  {
   "file": "schools/DE/university-of-erfurt.toml",
   "name": "University of Erfurt",
+  "local_name": "Universität Erfurt",
   "country": "DE",
   "website": "https://www.uni-erfurt.de/",
   "offers": [
@@ -56224,6 +56226,7 @@
  {
   "file": "schools/JP/aichi-prefectural-university.toml",
   "name": "Aichi Prefectural University",
+  "local_name": "愛知県立大学",
   "country": "JP",
   "website": "http://www.aichi-pu.ac.jp/",
   "offers": [
@@ -56250,6 +56253,7 @@
  {
   "file": "schools/JP/aichi-sangyo-university.toml",
   "name": "Aichi Sangyo University",
+  "local_name": "愛知産業大学",
   "country": "JP",
   "website": "http://www.asu.ac.jp/",
   "offers": [
@@ -56320,6 +56324,7 @@
  {
   "file": "schools/JP/aichi-university-of-education.toml",
   "name": "Aichi University of Education",
+  "local_name": "愛知教育大学",
   "country": "JP",
   "website": "http://www.aichi-edu.ac.jp/",
   "offers": [
@@ -56721,6 +56726,7 @@
  {
   "file": "schools/JP/chubu-university.toml",
   "name": "Chubu University",
+  "local_name": "中部大学",
   "country": "JP",
   "website": "http://www.chubu.ac.jp/",
   "offers": [
@@ -57181,6 +57187,7 @@
  {
   "file": "schools/JP/fuji-women-s-university.toml",
   "name": "Fuji Women's University",
+  "local_name": "藤女子大学",
   "country": "JP",
   "website": "http://www.fujijoshi.ac.jp/",
   "offers": [
@@ -57508,6 +57515,7 @@
  {
   "file": "schools/JP/gifu-shotoku-gakuen-university.toml",
   "name": "Gifu Shotoku Gakuen University",
+  "local_name": "岐阜聖徳学園大学",
   "country": "JP",
   "website": "http://www.shotoku.ac.jp/",
   "offers": [
@@ -57676,6 +57684,7 @@
  {
   "file": "schools/JP/hakodate-university.toml",
   "name": "Hakodate University",
+  "local_name": "函館大学",
   "country": "JP",
   "website": "http://www.hakodate-u.ac.jp/",
   "offers": [
@@ -57826,6 +57835,7 @@
  {
   "file": "schools/JP/health-sciences-university-of-hokkaido.toml",
   "name": "Health Sciences University of Hokkaido",
+  "local_name": "北海道医療大学",
   "country": "JP",
   "website": "http://www.hoku-iryo-u.ac.jp/",
   "offers": [
@@ -57852,6 +57862,7 @@
  {
   "file": "schools/JP/hiroshima-bunkyo-university.toml",
   "name": "Hiroshima Bunkyo University",
+  "local_name": "広島文教大学",
   "country": "JP",
   "website": "http://www.h-bunkyo.ac.jp/",
   "offers": [
@@ -57967,6 +57978,7 @@
  {
   "file": "schools/JP/hitotsubashi-university.toml",
   "name": "Hitotsubashi University",
+  "local_name": "一橋大学",
   "country": "JP",
   "website": "http://www.hit-u.ac.jp/",
   "offers": [
@@ -58020,6 +58032,7 @@
  {
   "file": "schools/JP/hokusei-gakuen-university.toml",
   "name": "Hokusei Gakuen University",
+  "local_name": "北星学園大学",
   "country": "JP",
   "website": "http://www.hokusei.ac.jp/",
   "offers": [
@@ -58088,6 +58101,7 @@
  {
   "file": "schools/JP/hyogo-university-of-teacher-education.toml",
   "name": "Hyogo University of Teacher Education",
+  "local_name": "兵庫教育大学",
   "country": "JP",
   "website": "http://www.hyogo-u.ac.jp/",
   "offers": [
@@ -58114,6 +58128,7 @@
  {
   "file": "schools/JP/ibaraki-university.toml",
   "name": "Ibaraki University",
+  "local_name": "茨城大学",
   "country": "JP",
   "website": "http://www.ibaraki.ac.jp/",
   "offers": [
@@ -58776,6 +58791,7 @@
  {
   "file": "schools/JP/kanto-gakuin-university.toml",
   "name": "Kanto Gakuin University",
+  "local_name": "関東学院大学",
   "country": "JP",
   "website": "http://www.kanto-gakuin.ac.jp/",
   "offers": [
@@ -58828,6 +58844,7 @@
  {
   "file": "schools/JP/keiwa-college.toml",
   "name": "Keiwa College",
+  "local_name": "敬和学園大学",
   "country": "JP",
   "website": "http://www.keiwa-c.ac.jp/",
   "offers": [
@@ -59170,6 +59187,7 @@
  {
   "file": "schools/JP/kobe-gakuin-university.toml",
   "name": "Kobe Gakuin University",
+  "local_name": "神戸学院大学",
   "country": "JP",
   "website": "http://www.kobegakuin.ac.jp/",
   "offers": [
@@ -59214,6 +59232,7 @@
  {
   "file": "schools/JP/kobe-shinwa-university.toml",
   "name": "Kobe Shinwa University",
+  "local_name": "神戸親和大学",
   "country": "JP",
   "website": "http://www.kobe-shinwa.ac.jp/",
   "offers": [
@@ -59389,6 +59408,7 @@
  {
   "file": "schools/JP/konan-university.toml",
   "name": "Konan University",
+  "local_name": "甲南大学",
   "country": "JP",
   "website": "http://www.konan-u.ac.jp/",
   "offers": [
@@ -60149,6 +60169,7 @@
  {
   "file": "schools/JP/kyoto-tachibana-university.toml",
   "name": "Kyoto Tachibana University",
+  "local_name": "京都橘大学",
   "country": "JP",
   "website": "http://www.tachibana-u.ac.jp/",
   "offers": [
@@ -60262,6 +60283,7 @@
  {
   "file": "schools/JP/kyoto-university.toml",
   "name": "Kyoto University",
+  "local_name": "京都大学",
   "country": "JP",
   "website": "http://www.kyoto-u.ac.jp/",
   "offers": [
@@ -60315,6 +60337,7 @@
  {
   "file": "schools/JP/kyushu-international-university.toml",
   "name": "Kyushu International University",
+  "local_name": "九州国際大学",
   "country": "JP",
   "website": "http://www.kiu.ac.jp/",
   "offers": [
@@ -60384,8 +60407,8 @@
   ]
  },
  {
-  "file": "schools/JP/meiji-college-of-pharmacy.toml",
-  "name": "Meiji College of Pharmacy",
+  "file": "schools/JP/meiji-pharmaceutical-university.toml",
+  "name": "Meiji Pharmaceutical University",
   "country": "JP",
   "website": "http://www.my-pharm.ac.jp/",
   "offers": [
@@ -60399,10 +60422,7 @@
     "source": "https://www.my-pharm.ac.jp/gakusei/counseling_room/",
     "checked": "2027-01-01",
     "found_by": "script",
-    "link": {
-     "result": "missing",
-     "day": "2027-01-01"
-    },
+    "link": {},
     "groups": [
      "health"
     ]
@@ -60582,6 +60602,7 @@
  {
   "file": "schools/JP/meio-university.toml",
   "name": "Meio University",
+  "local_name": "名桜大学",
   "country": "JP",
   "website": "http://www.meio-u.ac.jp/",
   "offers": [
@@ -61199,6 +61220,7 @@
  {
   "file": "schools/JP/nakamura-gakuen-university.toml",
   "name": "Nakamura Gakuen University",
+  "local_name": "中村学園大学",
   "country": "JP",
   "website": "http://www.nakamura-u.ac.jp/",
   "offers": [
@@ -61267,6 +61289,7 @@
  {
   "file": "schools/JP/nara-medical-university.toml",
   "name": "Nara Medical University",
+  "local_name": "奈良県立医科大学",
   "country": "JP",
   "website": "http://www.naramed-u.ac.jp/",
   "offers": [
@@ -61449,6 +61472,7 @@
  {
   "file": "schools/JP/nihon-fukushi-university.toml",
   "name": "Nihon Fukushi University",
+  "local_name": "日本福祉大学",
   "country": "JP",
   "website": "http://www.n-fukushi.ac.jp/",
   "offers": [
@@ -61527,6 +61551,7 @@
  {
   "file": "schools/JP/niigata-sangyo-university.toml",
   "name": "Niigata Sangyo University",
+  "local_name": "新潟産業大学",
   "country": "JP",
   "website": "http://www.nsu.ac.jp/",
   "offers": [
@@ -61955,6 +61980,7 @@
  {
   "file": "schools/JP/osaka-college-of-music.toml",
   "name": "Osaka College of Music",
+  "local_name": "大阪音楽大学",
   "country": "JP",
   "website": "http://www.daion.ac.jp/",
   "offers": [
@@ -62131,6 +62157,7 @@
  {
   "file": "schools/JP/osaka-university-of-arts.toml",
   "name": "Osaka University of Arts",
+  "local_name": "大阪芸術大学",
   "country": "JP",
   "website": "http://www.osaka-geidai.ac.jp/",
   "offers": [
@@ -62157,6 +62184,7 @@
  {
   "file": "schools/JP/osaka-university-of-economics-law.toml",
   "name": "Osaka University of Economics & Law",
+  "local_name": "大阪経済法科大学",
   "country": "JP",
   "website": "http://www.keiho-u.ac.jp/",
   "offers": [
@@ -62855,6 +62883,7 @@
  {
   "file": "schools/JP/sendai-university.toml",
   "name": "Sendai University",
+  "local_name": "仙台大学",
   "country": "JP",
   "website": "http://www.sendaidaigaku.jp/",
   "offers": [
@@ -62971,6 +63000,7 @@
  {
   "file": "schools/JP/setsunan-university.toml",
   "name": "Setsunan University",
+  "local_name": "摂南大学",
   "country": "JP",
   "website": "http://www.setsunan.ac.jp/",
   "offers": [
@@ -63040,6 +63070,7 @@
  {
   "file": "schools/JP/shikoku-university.toml",
   "name": "Shikoku University",
+  "local_name": "四国大学",
   "country": "JP",
   "website": "http://www.shikoku-u.ac.jp/",
   "offers": [
@@ -63135,6 +63166,7 @@
  {
   "file": "schools/JP/shizuoka-sangyo-university.toml",
   "name": "Shizuoka Sangyo University",
+  "local_name": "静岡産業大学",
   "country": "JP",
   "website": "http://www.ssu.ac.jp/",
   "offers": [
@@ -63322,6 +63354,7 @@
  {
   "file": "schools/JP/showa-medical-university.toml",
   "name": "Showa Medical University",
+  "local_name": "昭和医科大学",
   "country": "JP",
   "website": "http://www.showa-u.ac.jp/",
   "offers": [
@@ -63375,6 +63408,7 @@
  {
   "file": "schools/JP/shumei-university.toml",
   "name": "Shumei University",
+  "local_name": "秀明大学",
   "country": "JP",
   "website": "http://www.shumei-u.ac.jp/",
   "offers": [
@@ -63454,6 +63488,7 @@
  {
   "file": "schools/JP/sophia-university.toml",
   "name": "Sophia University",
+  "local_name": "上智大学",
   "country": "JP",
   "website": "http://www.sophia.ac.jp/",
   "offers": [
@@ -63523,6 +63558,7 @@
  {
   "file": "schools/JP/sugiyama-jogakuen-university.toml",
   "name": "Sugiyama Jogakuen University",
+  "local_name": "椙山女学園大学",
   "country": "JP",
   "website": "http://www.sugiyama-u.ac.jp/",
   "offers": [
@@ -63718,6 +63754,7 @@
  {
   "file": "schools/JP/takarazuka-university-of-art-and-design.toml",
   "name": "Takarazuka University of Art and Design",
+  "local_name": "宝塚大学",
   "country": "JP",
   "website": "http://www.takara-univ.ac.jp/",
   "offers": [
@@ -63807,6 +63844,7 @@
  {
   "file": "schools/JP/tama-art-university.toml",
   "name": "Tama Art University",
+  "local_name": "多摩美術大学",
   "country": "JP",
   "website": "http://www.tamabi.ac.jp/",
   "offers": [
@@ -64168,6 +64206,7 @@
  {
   "file": "schools/JP/toho-college-of-music.toml",
   "name": "Toho College of Music",
+  "local_name": "東邦音楽大学",
   "country": "JP",
   "website": "http://www.toho-music.ac.jp/",
   "offers": [
@@ -64290,6 +64329,7 @@
  {
   "file": "schools/JP/toin-university-of-yokohama.toml",
   "name": "Toin University of Yokohama",
+  "local_name": "桐蔭横浜大学",
   "country": "JP",
   "website": "https://toin.ac.jp/",
   "offers": [
@@ -64369,6 +64409,7 @@
  {
   "file": "schools/JP/tokyo-denki-university.toml",
   "name": "Tokyo Denki University",
+  "local_name": "東京電機大学",
   "country": "JP",
   "website": "http://www.dendai.ac.jp/",
   "offers": [
@@ -64388,32 +64429,6 @@
     },
     "groups": [
      "design-media"
-    ]
-   }
-  ]
- },
- {
-  "file": "schools/JP/tokyo-institute-of-polytechnics.toml",
-  "name": "Tokyo Institute of Polytechnics",
-  "country": "JP",
-  "website": "http://www.t-kougei.ac.jp/",
-  "offers": [
-   {
-    "name": "Campus software licenses",
-    "category": "software",
-    "summary": "Free licenses for Microsoft Office, Adobe, Autodesk, MATLAB, and Vectorworks (eligibility varies by app).",
-    "who": "Tokyo Polytechnic University students and faculty/staff",
-    "how": "Follow the installation/registration guides linked on the software licenses page.",
-    "limits": "Eligibility varies by product (e.g., some personal Adobe licenses limited to Faculty of Arts).",
-    "source": "https://www.cc.t-kougei.ac.jp/licenses/",
-    "checked": "2027-01-01",
-    "found_by": "script",
-    "link": {
-     "result": "missing",
-     "day": "2027-01-01"
-    },
-    "groups": [
-     "other"
     ]
    }
   ]
@@ -64441,6 +64456,29 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/tokyo-polytechnic-university.toml",
+  "name": "Tokyo Polytechnic University",
+  "country": "JP",
+  "website": "http://www.t-kougei.ac.jp/",
+  "offers": [
+   {
+    "name": "Campus software licenses",
+    "category": "software",
+    "summary": "Free licenses for Microsoft Office, Adobe, Autodesk, MATLAB, and Vectorworks (eligibility varies by app).",
+    "who": "Tokyo Polytechnic University students and faculty/staff",
+    "how": "Follow the installation/registration guides linked on the software licenses page.",
+    "limits": "Eligibility varies by product (e.g., some personal Adobe licenses limited to Faculty of Arts).",
+    "source": "https://www.cc.t-kougei.ac.jp/licenses/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {},
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -64796,6 +64834,7 @@
  {
   "file": "schools/JP/university-of-the-ryukyus.toml",
   "name": "University of the Ryukyus",
+  "local_name": "琉球大学",
   "country": "JP",
   "website": "http://www.u-ryukyu.ac.jp/",
   "offers": [
@@ -75741,6 +75780,7 @@
  {
   "file": "schools/RO/polytechnic-university-of-timisoara.toml",
   "name": "Polytechnic University of Timisoara",
+  "local_name": "Universitatea Politehnica Timișoara",
   "country": "RO",
   "website": "https://upt.ro/",
   "offers": [
@@ -76202,6 +76242,7 @@
  {
   "file": "schools/RO/university-of-bacau.toml",
   "name": "University of Bacau",
+  "local_name": "Universitatea Vasile Alecsandri",
   "country": "RO",
   "website": "http://www.ub.ro/",
   "offers": [
@@ -79176,6 +79217,7 @@
  {
   "file": "schools/SA/umm-al-qura-university.toml",
   "name": "Umm Al-Qura University",
+  "local_name": "جامعة أم القرى",
   "country": "SA",
   "website": "http://www.uqu.edu.sa/",
   "offers": [
@@ -79590,6 +79632,7 @@
  {
   "file": "schools/SE/linkoping-university.toml",
   "name": "Linköping University",
+  "local_name": "Linköpings universitet",
   "country": "SE",
   "website": "https://www.liu.se/",
   "offers": [
@@ -83339,6 +83382,7 @@
  {
   "file": "schools/TW/yuan-ze-university.toml",
   "name": "Yuan Ze University",
+  "local_name": "元智大學",
   "country": "TW",
   "website": "http://www.yzu.edu.tw/",
   "offers": [

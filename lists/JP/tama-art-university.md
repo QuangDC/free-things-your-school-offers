@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tama Art University
+# Tama Art University (多摩美術大学)
 
 **2 offers** · [School website](http://www.tamabi.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/tama-art-university.toml)
 

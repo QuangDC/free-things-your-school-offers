@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Ibaraki University
+# Ibaraki University (茨城大学)
 
 **1 offer** · [School website](http://www.ibaraki.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/ibaraki-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Nihon Fukushi University
+# Nihon Fukushi University (日本福祉大学)
 
 **1 offer** · [School website](http://www.n-fukushi.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/nihon-fukushi-university.toml)
 

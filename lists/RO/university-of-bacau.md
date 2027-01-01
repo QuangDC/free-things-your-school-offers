@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Bacau
+# University of Bacau (Universitatea Vasile Alecsandri)
 
 **1 offer** · [School website](http://www.ub.ro/) · [All schools in Romania](../RO.md) · [Edit this school](../../schools/RO/university-of-bacau.toml)
 

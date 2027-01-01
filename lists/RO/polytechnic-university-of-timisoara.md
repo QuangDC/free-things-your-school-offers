@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Polytechnic University of Timisoara
+# Polytechnic University of Timisoara (Universitatea Politehnica Timișoara)
 
 **1 offer** · [School website](https://upt.ro/) · [All schools in Romania](../RO.md) · [Edit this school](../../schools/RO/polytechnic-university-of-timisoara.toml)
 

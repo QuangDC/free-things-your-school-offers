@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kyoto University
+# Kyoto University (京都大学)
 
 **1 offer** · [School website](http://www.kyoto-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kyoto-university.toml)
 

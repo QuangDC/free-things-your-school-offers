@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Umm Al-Qura University
+# Umm Al-Qura University (جامعة أم القرى)
 
 **1 offer** · [School website](http://www.uqu.edu.sa/) · [All schools in Saudi Arabia](../SA.md) · [Edit this school](../../schools/SA/umm-al-qura-university.toml)
 

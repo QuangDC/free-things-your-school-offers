@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Shikoku University
+# Shikoku University (四国大学)
 
 **1 offer** · [School website](http://www.shikoku-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/shikoku-university.toml)
 

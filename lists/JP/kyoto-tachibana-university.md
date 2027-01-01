@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kyoto Tachibana University
+# Kyoto Tachibana University (京都橘大学)
 
 **1 offer** · [School website](http://www.tachibana-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kyoto-tachibana-university.toml)
 

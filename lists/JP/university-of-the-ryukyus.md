@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of the Ryukyus
+# University of the Ryukyus (琉球大学)
 
 **2 offers** · [School website](http://www.u-ryukyu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/university-of-the-ryukyus.toml)
 

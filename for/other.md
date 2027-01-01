@@ -500,7 +500,7 @@
 - **Saga University**: [Visio](https://www.cc.saga-u.ac.jp/use/microsoft) 🤖
 - **Takushoku University**: [Zoom (education licence)](https://www.takushoku-u.ac.jp/students/post-24.html) 🤖
 - **Toho College of Music**: [Practice rooms (ピアノ練習室・レッスン室)](https://www.toho-music.ac.jp/college/campuslife/practiceroom.html) 🤖
-- **Tokyo Institute of Polytechnics**: [Campus software licenses](https://www.cc.t-kougei.ac.jp/licenses/) 🤖
+- **Tokyo Polytechnic University**: [Campus software licenses](https://www.cc.t-kougei.ac.jp/licenses/) 🤖
 - **Wako University**: [Minecraft Education](https://www.wako.ac.jp/library/icc/service/office365-freeoffer.html) 🤖
 - **Yokohama National University**: [Apex One](https://itsc.ynu.ac.jp/security/vb_haifu.html) 🤖, [Visual Studio](https://itsc.ynu.ac.jp/class/software_list.html) 🤖, [Visio](https://itsc.ynu.ac.jp/class/software_list.html) 🤖
 - **ZEN University**: [Google Workspace for Education](https://zen.ac.jp/academics/online/live) 🤖

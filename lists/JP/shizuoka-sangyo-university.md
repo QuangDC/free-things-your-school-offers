@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Shizuoka Sangyo University
+# Shizuoka Sangyo University (静岡産業大学)
 
 **1 offer** · [School website](http://www.ssu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/shizuoka-sangyo-university.toml)
 

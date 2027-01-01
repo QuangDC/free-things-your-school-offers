@@ -26,7 +26,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Film Academy Baden-Württemberg](DE/film-academy-baden-wurttemberg.md)** (Filmakademie Baden-Württemberg) · 1 offer
 - **[Folkwang University of the Arts](DE/folkwang-university-of-the-arts.md)** (Folkwang Universität der Künste) · 1 offer
 - **[Freie Universität Berlin](DE/freie-universitat-berlin.md)** · 1 offer
-- **[Friedensau Adventist University](DE/friedensau-adventist-university.md)** · 1 offer, 1 software and subscriptions
+- **[Friedensau Adventist University](DE/friedensau-adventist-university.md)** (Theologische Hochschule Friedensau) · 1 offer, 1 software and subscriptions
 - **[Friedrich-Schiller-Universität Jena](DE/friedrich-schiller-universitat-jena.md)** · 14 offers, 14 software and subscriptions
 - **[HFH Hamburger Fern-Hochschule](DE/hfh-hamburger-fern-hochschule.md)** · 2 offers, 1 software and subscriptions
 - **[HHL Leipzig Graduate School of Management](DE/hhl-leipzig-graduate-school-of-management.md)** · 1 offer
@@ -113,7 +113,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Tierärztliche Hochschule Hannover](DE/tierarztliche-hochschule-hannover.md)** · 3 offers, 2 software and subscriptions
 - **[University of Bamberg](DE/university-of-bamberg.md)** · 2 offers, 2 software and subscriptions
 - **[University of Duisburg-Essen](DE/university-of-duisburg-essen.md)** · 4 offers, 4 software and subscriptions
-- **[University of Erfurt](DE/university-of-erfurt.md)** · 3 offers
+- **[University of Erfurt](DE/university-of-erfurt.md)** (Universität Erfurt) · 3 offers
 - **[University of Koblenz](DE/university-of-koblenz.md)** (Universität Koblenz) · 2 offers, 2 software and subscriptions
 - **[University of Lübeck](DE/university-of-lubeck.md)** · 2 offers
 - **[University of Münster](DE/university-of-munster.md)** · 2 offers, 1 software and subscriptions

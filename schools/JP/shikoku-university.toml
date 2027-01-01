@@ -1,4 +1,5 @@
 name = "Shikoku University"
+local_name = "四国大学"
 country = "JP"
 website = "http://www.shikoku-u.ac.jp/"
 
