@@ -1,0 +1,25 @@
+name = "Hochschule Albstadt-Sigmaringen"
+country = "DE"
+website = "http://www.hs-albsig.de/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Campus-wide licence for the full MATLAB and Simulink suite, installable on campus and personal devices, plus online training."
+who = "Students, faculty and staff of Hochschule Albstadt-Sigmaringen"
+how = "Access via the university's MathWorks MATLAB portal."
+limits = "For research and teaching only; not for commercial use."
+source = "https://www.hs-albsig.de/hochschule/verwaltung/informationszentrum/informationstechnik/matlab/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to Microsoft Office 365 (web and desktop apps) for university members."
+who = "All members (including students) of Hochschule Albstadt-Sigmaringen"
+how = "Sign in at office.com with your university Microsoft ID (Teams login), then choose Apps installieren."
+limits = "Lecturers (Lehrbeauftragte) cannot install locally and must use the web version."
+source = "https://www.hs-albsig.de/hochschule/verwaltung/informationszentrum/informationstechnik/ms-office/"
+checked = 2027-01-01
+found_by = "script"

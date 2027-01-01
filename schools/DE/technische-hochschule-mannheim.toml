@@ -1,0 +1,14 @@
+name = "Technische Hochschule Mannheim"
+country = "DE"
+website = "https://www.hs-mannheim.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 account (Windows and Mac) renewed annually while a member of TH Mannheim."
+who = "Students, staff, PhD candidates and professors of TH Mannheim"
+how = "Register via bildung365.de (h-ma.net portal) using your central student/staff ID and password."
+limits = "Lecturers pay 4.39 EUR/year; Graduate School Rhein-Neckar/cooperation students excluded; Teams not supported."
+source = "https://www.cit.hs-mannheim.de/software/office365.html"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Tokyo University of the Arts"
+country = "JP"
+website = "http://www.geidai.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office products (Word, Excel, PowerPoint, Teams, OneNote, etc.) free for students."
+who = "Students, faculty and staff of Tokyo University of the Arts"
+how = "Sign in to the Microsoft 365 portal using your Geidai email address and password."
+source = "https://amc.geidai.ac.jp/ict/microsoft/"
+checked = 2027-01-01
+found_by = "script"

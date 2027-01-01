@@ -1,0 +1,14 @@
+name = "Cracow University of Technology"
+country = "PL"
+website = "http://www.pk.edu.pl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 A3 Education online and desktop Office apps (Word, Excel, PowerPoint, OneNote, Outlook, Teams, OneDrive)."
+who = "Students and PhD candidates of Cracow University of Technology"
+how = "Activate with your UID and eHMS password; sign in at office.com about 60 min after activation."
+limits = "Up to 5 PCs/Macs, 5 tablets, 5 phones; non-commercial use; active 1 month after graduation."
+source = "https://cc.pk.edu.pl/m365-dla-studentow-doktorantow/"
+checked = 2027-01-01
+found_by = "script"

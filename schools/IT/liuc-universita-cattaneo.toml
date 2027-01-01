@@ -1,0 +1,14 @@
+name = "LIUC - Università Cattaneo"
+country = "IT"
+website = "http://www.liuc.it/"
+
+[[offers]]
+name = "Academic tutoring (Servizio di Tutorship)"
+category = "learning"
+summary = "Free individual and group tutoring to help organize studies, review key course topics, and prepare for exams."
+who = "LIUC bachelor's students in Economics & Management and Management Engineering"
+how = "Access through the Tutorship, Counseling and Well-being service."
+limits = "Only for undergraduate (laurea triennale) students in Economics & Management and Management Engineering."
+source = "https://www.liuc.it/corsi-di-studio/didattica/tutorship-counseling-well-being/"
+checked = 2027-01-01
+found_by = "script"

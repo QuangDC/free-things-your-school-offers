@@ -1,0 +1,14 @@
+name = "Kyushu International University"
+country = "JP"
+website = "http://www.kiu.ac.jp/"
+
+[[offers]]
+name = "Counselling (学生相談室「やわらかカフェ」)"
+category = "health"
+summary = "Student counselling room for problem-solving and self-understanding; also usable as a quiet space when not in use for sessions."
+who = "Students of Kyushu International University and their families"
+how = "Reserve in person, by phone (093-662-8337), or by email (soudan@kiu.ac.jp)."
+limits = "Reservation required; open Mon-Fri 11:00-16:00, closed during long vacations."
+source = "https://www.kiu.ac.jp/campuslife/counseling/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Westminster College of New Wilmington"
+country = "US"
+website = "http://www.westminster.edu/"
+
+[[offers]]
+name = "Laundry in residence halls"
+category = "other"
+summary = "Laundry machines in residence halls are provided at no extra cost."
+who = "Students living in Westminster College residence halls"
+how = "Use the laundry facilities inside your residence building."
+source = "https://www.westminster.edu/campus/around/housing/"
+checked = 2027-01-01
+found_by = "script"

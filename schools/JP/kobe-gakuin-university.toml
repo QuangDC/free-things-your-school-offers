@@ -1,0 +1,25 @@
+name = "Kobe Gakuin University"
+country = "JP"
+website = "http://www.kobegakuin.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free latest Microsoft 365 (Word, Excel, PowerPoint, Outlook, OneDrive, Teams) while enrolled."
+who = "Kobe Gakuin University students"
+how = "Log into the campus info service, open Microsoft 365 with your @s.kobegakuin.ac.jp email, and install."
+limits = "Up to 5 PCs, 5 smartphones, and 5 tablets; valid only while enrolled."
+source = "https://www.kobegakuin.ac.jp/ipc/office365/student.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Annual print points (5,000 pts)"
+category = "printing"
+summary = "5,000 free print points per year (A4 monochrome = 5 pts, color = 20 pts; 1,000 mono or 250 color pages)."
+who = "Undergraduate and graduate students of Kobe Gakuin University"
+how = "Automatically granted every April 1; use in computer labs and libraries."
+limits = "Expires March 31 each year; no rollover; extra points cost 100 yen per 100 points."
+source = "https://www.kobegakuin.ac.jp/ipc/print.html"
+checked = 2027-01-01
+found_by = "script"

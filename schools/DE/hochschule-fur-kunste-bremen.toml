@@ -1,0 +1,14 @@
+name = "Hochschule für Künste Bremen"
+country = "DE"
+website = "https://www.hfk-bremen.de/"
+
+[[offers]]
+name = "Counselling (Psychological and social counselling)"
+category = "health"
+summary = "Free, confidential psychological and social counselling in German and English (in person or online) via Studierendenwerk Bremen."
+who = "Students at all universities in Bremen (including HfK Bremen)"
+how = "Attend open consultation hours or call +49 421 22011131-0 to book an appointment."
+limits = "Appointment required for comprehensive sessions."
+source = "https://www.hfk-bremen.de/en/service-and-contact/advisory-services/psychological-counselling-and-social-counselling"
+checked = 2027-01-01
+found_by = "script"

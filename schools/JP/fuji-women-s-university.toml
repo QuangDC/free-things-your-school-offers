@@ -1,0 +1,14 @@
+name = "Fuji Women's University"
+country = "JP"
+website = "http://www.fujijoshi.ac.jp/"
+
+[[offers]]
+name = "Campus shuttle bus (花川キャンパス無料スクールバス)"
+category = "transport"
+summary = "Free shuttle buses linking Hanakawa Campus with Subway Asabu Station and JR Teine Station (North Exit)."
+who = "Current students of Fuji Women's University only (no public or staff)"
+how = "Board through the front door and show your student ID to the driver."
+limits = "Student ID required; no staff/public; capacity 76 (Asabu) / 27 (Teine); full buses cannot be boarded."
+source = "https://www.fujijoshi.ac.jp/guide/access/school_bus/"
+checked = 2027-01-01
+found_by = "script"

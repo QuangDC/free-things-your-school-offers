@@ -1,0 +1,24 @@
+name = "Nakamura Gakuen University"
+country = "JP"
+website = "http://www.nakamura-u.ac.jp/"
+
+[[offers]]
+name = "Counselling (学生相談室)"
+category = "health"
+summary = "Free counselling with specialist counsellors, located next to the campus infirmary."
+who = "Students of Nakamura Gakuen University"
+how = "Book or apply via the campus infirmary."
+source = "https://www.nakamura-u.ac.jp/campuslife/infirmary.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Psychiatric consultation (精神科の先生の相談日)"
+category = "health"
+summary = "Free consultation days with a psychiatrist."
+who = "Students of Nakamura Gakuen University"
+how = "Apply through the campus infirmary / Student Counselling Room."
+limits = "Held 6 times per year; advance application required."
+source = "https://www.nakamura-u.ac.jp/campuslife/infirmary.html"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,24 @@
+name = "SRH University"
+country = "DE"
+website = "https://www.srh-university.de/"
+
+[[offers]]
+name = "SAP Learning Hub & certificates"
+category = "learning"
+summary = "Free access to SAP Learning Hub and up to two official SAP certification exams per year at no extra cost."
+who = "Students in the M.Sc. IT & Business Transformation programme at SRH University"
+limits = "Up to two official SAP certificates per year; programme-specific."
+source = "https://www.srh-university.de/en/master/information-technology-and-business-transformation/b/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Language courses (Sprachkurse)"
+category = "learning"
+summary = "Free extracurricular language courses from CEFR level A1.1 to C1."
+who = "All students of SRH University"
+how = "Register independently each semester once the course list is published."
+limits = "Extracurricular courses; one sub-level per semester."
+source = "https://www.srh-university.de/de/dein-studium/sprachenzentrum/"
+checked = 2027-01-01
+found_by = "script"

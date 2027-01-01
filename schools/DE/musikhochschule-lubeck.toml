@@ -1,0 +1,13 @@
+name = "Musikhochschule Lübeck"
+country = "DE"
+website = "https://www.mh-luebeck.de/"
+
+[[offers]]
+name = "Counselling (Psychologische und soziale Beratung)"
+category = "health"
+summary = "Free, confidential psychological and social counselling through Studentenwerk Schleswig-Holstein (exam anxiety, writer's block, crises)."
+who = "Students of Musikhochschule Lübeck"
+how = "Visit the Studentenwerk counselling centre (Mönkhofer Weg 241, R: 44)."
+source = "https://www.mh-luebeck.de/hilfe-beratung"
+checked = 2027-01-01
+found_by = "script"

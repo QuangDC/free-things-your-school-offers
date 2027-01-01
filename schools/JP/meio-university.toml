@@ -1,0 +1,14 @@
+name = "Meio University"
+country = "JP"
+website = "http://www.meio-u.ac.jp/"
+
+[[offers]]
+name = "Campus shuttle bus (無料学生送迎バス)"
+category = "transport"
+summary = "Free student shuttle bus serving stops around Meio University (with trial Saturday/Sunday operation)."
+who = "Students of Meio University"
+how = "Check the student shuttle bus route map and timetable on the access page and board."
+limits = "No service on holidays or summer/winter/spring breaks; buses may skip stops when full."
+source = "https://www.meio-u.ac.jp/access/"
+checked = 2027-01-01
+found_by = "script"

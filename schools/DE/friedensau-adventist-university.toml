@@ -1,0 +1,13 @@
+name = "Friedensau Adventist University"
+country = "DE"
+website = "http://www.thh-friedensau.de/"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Full version of Citavi reference management software."
+who = "Students and staff of Friedensau Adventist University"
+how = "Download at citavi.com/friedensau using your @thh-friedensau.de email address (or ask for a voucher code)."
+source = "https://www.thh-friedensau.de/bibliothek-thh/benutzung-und-service/"
+checked = 2027-01-01
+found_by = "script"

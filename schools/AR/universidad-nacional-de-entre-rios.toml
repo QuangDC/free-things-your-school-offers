@@ -1,0 +1,13 @@
+name = "Universidad Nacional de Entre Ríos"
+country = "AR"
+website = "http://www.uner.edu.ar/"
+
+[[offers]]
+name = "Gender-violence support (Protocolo de Género)"
+category = "health"
+summary = "Free reception, advice and accompaniment for situations involving sexist/gender-based violence."
+who = "University community of UNER"
+how = "Use the attention button on protocologenero.uner.edu.ar."
+source = "https://protocologenero.uner.edu.ar/"
+checked = 2027-01-01
+found_by = "script"

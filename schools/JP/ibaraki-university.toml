@@ -1,0 +1,14 @@
+name = "Ibaraki University"
+country = "JP"
+website = "http://www.ibaraki.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free latest Microsoft Office (Word, Excel, PowerPoint, etc.) on personal PCs, tablets, and phones."
+who = "Ibaraki University students"
+how = "Download and install following the guide on the IT Strategy Organization website."
+limits = "Up to 5 PCs signed in simultaneously per person."
+source = "https://www.iims.ibaraki.ac.jp/service/hokatsu.php"
+checked = 2027-01-01
+found_by = "script"

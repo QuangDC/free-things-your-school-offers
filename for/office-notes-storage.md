@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1500 offers · 1261 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1535 offers · 1292 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1079,9 +1079,10 @@
 - **Université Paris-Saclay**: [Microsoft 365](https://www.universite-paris-saclay.fr/vie-de-campus/services-numeriques) 🤖, [OneDrive](https://www.universite-paris-saclay.fr/vie-de-campus/services-numeriques) 🤖
 - **École des hautes études internationales et politiques**: [Microsoft 365](https://www.heip.fr/lecole/les-bons-plans-et-avantages-etudiants-a-heip/) 🤖
 
-## Germany · 47 schools
+## Germany · 60 schools
 
 - **AKAD University**: [Microsoft 365](https://www.akad.de/der-ausgezeichnete-ecampus/) 🤖
+- **Brandenburg University of Technology Cottbus - Senftenberg**: [Microsoft 365](https://www.b-tu.de/en/it-services/basisdienste/software/lizenzvertraege/microsoft-software/microsoft365) 🤖
 - **Catholic University of Eichstätt-Ingolstadt**: [Microsoft 365](https://www.ku.de/rechenzentrum/it-services/hard-und-software/software/microsoft-office-365) 🤖, [Sophos Antivirus](https://www.ku.de/en/rechenzentrum/it-services/hard-und-software/software/antivirus-software) 🤖
 - **Duale Hochschule Baden-Württemberg Heidenheim**: [Microsoft 365](https://www.heidenheim.dhbw.de/service-einrichtungen/it-service-center) 🤖
 - **Duale Hochschule Baden-Württemberg Villingen-Schwenningen**: [Microsoft 365](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖
@@ -1093,12 +1094,15 @@
 - **Fachhochschule Erfurt**: [Microsoft 365](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software) 🤖
 - **Fachhochschule Potsdam**: [Microsoft 365](https://www.fh-potsdam.de/en/campus-services/it-service/software-licences) 🤖
 - **Friedrich-Schiller-Universität Jena**: [Microsoft 365](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453195/Software-Service) 🤖
+- **Hochschule Albstadt-Sigmaringen**: [Microsoft 365](https://www.hs-albsig.de/hochschule/verwaltung/informationszentrum/informationstechnik/ms-office/) 🤖
 - **Hochschule Bielefeld (HSBI)**: [Microsoft 365](https://www.hsbi.de/dvz/it-services/softwarebereitstellung/microsoft365) 🤖
+- **Hochschule Bonn-Rhein-Sieg**: [Sciebo](https://www.h-brs.de/de/bib/e-learning-tools-fuer-studierende) 🤖
 - **Hochschule Fulda**: [Microsoft 365](https://www.hs-fulda.de/hochschule/zentrale-einheiten/rechenzentrum/service-desk-fuer-studierende/infos-fuer-erstis) 🤖
 - **Hochschule Harz, Hochschule für angewandte Wissenschaften (FH)**: [Sophos Antivirus](https://www.hs-harz.de/en/university/about-us/facilities/it-service-centre/list-of-all-services/virus-protection) 🤖, [Microsoft 365](https://www.hs-harz.de/hochschule/einrichtungen/rechenzentrum/liste-aller-dienste/softwareangebote) 🤖
 - **Hochschule Landshut**: [Microsoft 365](https://www.haw-landshut.de/organisation/zentrale-services/service-it/dienste-fuer-studierende) 🤖
 - **Hochschule Neubrandenburg**: [Microsoft 365](https://www.hs-nb.de/zimt/it-dienste/basis-dienste/windows-und-office-software/) 🤖
 - **Hochschule Osnabrück**: [Microsoft 365](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖, [Microsoft Azure Dev Tools for Teaching](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖
+- **Hochschule RheinMain**: [Microsoft 365](https://www.hs-rm.de/en/about-us/organization/university-administration/it-and-media-center/it-services-at-a-glance) 🤖
 - **Hochschule Schmalkalden**: [Microsoft 365](https://www.hs-schmalkalden.de/hochschule/organisation/zentrale-einrichtungen/hochschulrechenzentrum/software/microsoft-office-365-pro-plus) 🤖
 - **Hochschule Stralsund**: [Microsoft 365](https://www.hochschule-stralsund.de/host/einrichtungen-und-verwaltung/zentrum-fuer-informations-und-kommunikationstechnik/) 🤖
 - **Hochschule Trier**: [Seafile](https://www.hochschule-trier.de/en/main-campus/wirtschaft/study/advice-service/software-for-students) 🤖
@@ -1111,17 +1115,26 @@
 - **IU Internationale Hochschule**: [Microsoft 365](https://www.iu-fernstudium.de/bachelor/softwareentwicklung/180-de/) 🤖
 - **Justus Liebig Universität Gießen**: [Microsoft 365](https://www.uni-giessen.de/de/fbz/svc/hrz/svc/services/softwarelizenzen/stud) 🤖, [next.hessenbox](https://www.uni-giessen.de/de/fbz/svc/hrz/svc/services/softwarelizenzen/microsoft/ms365stud) 🤖
 - **Katholische Hochschule Freiburg**: [Microsoft 365](https://www.kh-freiburg.de/de/hochschule/it-abteilung) 🤖
+- **Pädagogische Hochschule Freiburg**: [Zotero unlimited cloud storage](https://www.ph-freiburg.de/bibliothek/beraten/unsere-workshops-und-schulungen/literaturverwaltungsprogramme.html) 🤖
 - **RPTU Kaiserslautern-Landau**: [Microsoft 365](https://rz.rptu.de/dienstleistungen/software-lizenzen/microsoft) 🤖, [OneDrive](https://rz.rptu.de/dienstleistungen/software-lizenzen/microsoft) 🤖
+- **Ruhr-Universität Bochum**: [Microsoft 365](https://www.it-services.ruhr-uni-bochum.de/services/software/microsoft.html.de) 🤖
+- **Technical University of Applied Sciences Augsburg**: [Microsoft Azure Dev Tools for Teaching](https://www.tha.de/en/university/organisation/facilities/central-it/services/microsoft-azure-dev-tools-fuer-den-unterricht/) 🤖, [Microsoft 365](https://www.tha.de/en/university/organisation/facilities/central-it/services/microsoft-azure-dev-tools-fuer-den-unterricht/) 🤖
 - **Technical University of Munich**: [LRZ Cloud Storage](https://doku.lrz.de/cloud-storage-kurzbeschreibung-11476147.html)
+- **Technische Hochschule Mannheim**: [Microsoft 365](https://www.cit.hs-mannheim.de/software/office365.html) 🤖
 - **Technische Hochschule Mittelhessen**: [Microsoft 365](https://www.thm.de/its/it-lizenzmanagement/softwareangebot/microsoft-365.html) 🤖, [OneDrive](https://www.thm.de/its/it-lizenzmanagement/softwareangebot/microsoft-365/faq-zu-ms-365.html) 🤖, [next.Hessenbox](https://www.thm.de/its/it-lizenzmanagement/softwareangebot/microsoft-365/faq-zu-ms-365.html) 🤖
 - **Technische Hochschule Ulm**: [Microsoft 365](https://www.thu.de/studium/im-studium/it-dienste) 🤖
 - **Technische Universität Bergakademie Freiberg**: [Microsoft 365](https://tu-freiberg.de/en/urz/service-portfolio/applications/software/microsoft-office-private-use) 🤖
 - **Technische Universität Berlin**: [TubCloud](https://www.tu.berlin/en/studying/organizing-your-studies/it-services) 🤖, [Microsoft 365](https://www.tu.berlin/campusmanagement/angebot) 🤖
+- **Technische Universität Clausthal**: [Microsoft 365](https://www.rz.tu-clausthal.de/en/for-students/pools-software/office-365-for-students) 🤖
 - **Technische Universität Darmstadt**: [Sophos Antivirus](https://www.hrz.tu-darmstadt.de/services/it_services/campus_software/index.de.jsp) 🤖
 - **Technische Universität Dresden**: [Microsoft 365](https://tu-dresden.de/studium/im-studium/studienorganisation/it-dienste-portale?set_language=en) 🤖
 - **Tierärztliche Hochschule Hannover**: [Academic Cloud Sync](https://www.tiho-hannover.de/universitaet/verwaltung/it-service/academic-cloud) 🤖
+- **University of Bamberg**: [Microsoft 365](https://www.uni-bamberg.de/its/dienstleistungen/pc/einkauf-hard-software/sonderkonditionen/o365/) 🤖
 - **University of Duisburg-Essen**: [Microsoft Azure Dev Tools for Teaching](https://www.uni-due.de/zim/services/software/microsoft-produkte.php) 🤖, [Microsoft 365](https://www.uni-due.de/zim/services/software/microsoft_office-365) 🤖
 - **University of Koblenz**: [Microsoft 365](https://www.uni-koblenz.de/de/zimt/services/microsoft-office-365) 🤖
+- **University of Münster**: [Microsoft 365](https://www.uni-muenster.de/IT/en/services/arbeitsplatz/software/office365.html) 🤖
+- **University of Würzburg**: [Microsoft 365](https://www.rz.uni-wuerzburg.de/en/services/shop/software-for-students/) 🤖
+- **Universität Bremen**: [Microsoft Azure Dev Tools for Teaching](https://www.uni-bremen.de/dezernat8/basisdienste/weitere-it-dienste/software-angebote-in-der-uni-bremen) 🤖
 - **Universität Köln**: [SoFS Cloud Storage](https://itcc.uni-koeln.de/services/accounts-kommunikation/accounts/studierenden-account/ueberblick-angebote) 🤖
 - **Universität Mannheim**: [Microsoft 365](https://www.uni-mannheim.de/it/services-anleitungen/studierende/m365/) 🤖
 - **Universität Potsdam**: [Microsoft 365](https://www.uni-potsdam.de/de/zim/angebote-loesungen/software-campuslizenzen/microsoft-campuslizenz/datenschutz) 🤖
@@ -1186,8 +1199,9 @@
 - **University of Salerno**: [Microsoft 365](https://web.unisa.it/servizi-on-line/office-365) 🤖
 - **University of Urbino**: [Microsoft 365](https://www.uniurb.it/ateneo/servizi-ict/utilita/office-365) 🤖
 
-## Japan · 58 schools
+## Japan · 70 schools
 
+- **Aichi Sangyo University**: [Microsoft 365](https://www.asu.ac.jp/byod) 🤖
 - **Aichi Toho University**: [Microsoft 365](https://www.aichi-toho.ac.jp/about/institutions/learning_info) 🤖
 - **Baika Women's University**: [Microsoft 365](http://www.baika.ac.jp/campuslife/support/study.html) 🤖
 - **Chikushi Jogakuen University**: [Microsoft 365](https://www.chikushi-u.ac.jp/life/map/it/) 🤖
@@ -1196,9 +1210,12 @@
 - **Digital Hollywood University**: [Microsoft 365](https://www.dhw.ac.jp/life/support/) 🤖
 - **Edogawa University**: [Microsoft 365](https://www.edogawa-u.ac.jp/zaigakusei/network/microsoft_office.html) 🤖
 - **Fukuyama University**: [Microsoft 365](https://www.fukuyama-u.ac.jp/campuslife/campus/) 🤖
+- **Gifu Shotoku Gakuen University**: [Microsoft 365](https://www.shotoku.ac.jp/academic-resources/infocente/microsoft365/index.html) 🤖
 - **Gunma University**: [Microsoft 365](https://www.gunma-u.ac.jp/studentlife/stu002/pc_byad) 🤖
 - **Hannan University**: [Microsoft 365](https://www.hannan-u.ac.jp/support/mrrf43000001jytp.html) 🤖
+- **Hiroshima Bunkyo University**: [Microsoft 365](https://www.h-bunkyo.ac.jp/university/campuslife/about_pc/qa/) 🤖
 - **Hiroshima International University**: [Microsoft 365](https://www.hirokoku-u.ac.jp:443/profile/facility/education/pre-entrance/it-must.html) 🤖
+- **Ibaraki University**: [Microsoft 365](https://www.iims.ibaraki.ac.jp/service/hokatsu.php) 🤖
 - **International Budo University**: [Microsoft 365](http://www.budo-u.ac.jp/campuslife/library/) 🤖
 - **Iwate Prefectural University**: [Microsoft 365](https://www.iwate-pu.ac.jp/life/information/laptop) 🤖, [Antivirus software (ウイルス対策ソフト)](https://www.iwate-pu.ac.jp/life/information/laptop) 🤖
 - **Japanese Red Cross College of Nursing**: [Microsoft 365](https://www.redcross.ac.jp/campus-life/pc/) 🤖
@@ -1208,7 +1225,10 @@
 - **Kinjo Gakuin University**: [Microsoft 365](https://www.kinjo-u.ac.jp/ja/campus-life/laptop/) 🤖, [K Drive (Google Drive)](https://www.kinjo-u.ac.jp/ja/campus-life/laptop/) 🤖
 - **Kitakyushu National College of Technology**: [Microsoft 365](https://www.kct.ac.jp/facilities/it-center) 🤖
 - **Kitami Institute of Technology**: [Microsoft 365](https://www.cc.kitami-it.ac.jp/ms365edu/) 🤖, [Anti-virus software (ウイルス対策ソフト)](https://www.kitami-it.ac.jp/campuslife/kyouikukatei/byod/) 🤖, [KitCloud](https://www.kitami-it.ac.jp/campuslife/kyouikukatei/byod/) 🤖
+- **Kobe Gakuin University**: [Microsoft 365](https://www.kobegakuin.ac.jp/ipc/office365/student.html) 🤖
+- **Kobe Shinwa University**: [Microsoft 365](https://www.kobe-shinwa.ac.jp/facilities/info_center/) 🤖
 - **Komazawa Women's University**: [Microsoft 365](https://www.komajo.ac.jp/uni/campuslife/specifications.html) 🤖
+- **Konan University**: [Microsoft 365](https://www.konan-u.ac.jp/system/service/m365-officeinstall) 🤖, [Trend Micro antivirus (ウイルス対策ソフト)](https://www.konan-u.ac.jp/system/service/buster0617) 🤖
 - **Kure National College of Technology**: [Microsoft 365](https://www.kure-nct.ac.jp/campuslife/elearning/) 🤖
 - **Kwansei Gakuin University**: [Microsoft 365](https://ict.kwansei.ac.jp/guide/site_license/1906294/) 🤖, [Adobe Acrobat Studio for Students](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖
 - **Kyoritsu Women's University**: [Microsoft 365](http://www.kyoritsu-wu.ac.jp/about/effort/it-support.html) 🤖
@@ -1227,6 +1247,7 @@
 - **Okayama University**: [Microsoft 365](http://www.okayama-u.ac.jp/tp/life/softwareteikyo.html) 🤖
 - **Osaka Sangyo University**: [Microsoft 365](http://wr19.osaka-sandai.ac.jp/cnt/soft/MS27_EESoffice365.html) 🤖, [OneDrive](http://wr19.osaka-sandai.ac.jp/cnt/soft/MS27_EES00top.html) 🤖
 - **Osaka University of Economics**: [Microsoft 365](https://www.osaka-ue.ac.jp:443/profile/jyohou/jcenter/guide1/office.html) 🤖
+- **Osaka University of Economics & Law**: [Microsoft 365](http://www.keiho-u.ac.jp/life/ict.html) 🤖
 - **Otaru University of Commerce**: [Microsoft 365](https://www.otaru-uc.ac.jp/center/manual/mm.html) 🤖
 - **Otsuma Women's University**: [Microsoft 365](https://www.otsuma.ac.jp/campuslife/supports/it/) 🤖
 - **Professional University of Information and Management for Innovation**: [Startup mailbox at Sumida Campus](https://www.i-u.ac.jp/support/career-paths/) 🤖
@@ -1234,14 +1255,18 @@
 - **Saitama Prefectural University**: [Microsoft 365](https://www.spu.ac.jp/student/tabid419.html) 🤖
 - **Seirei Christopher University**: [Microsoft 365](https://www.seirei.ac.jp/for-students/center/ict/office365/) 🤖
 - **Shiraume Gakuen College**: [Microsoft 365](https://ipc.shiraume.ac.jp/Office365/) 🤖
+- **Shizuoka Sangyo University**: [Microsoft 365](https://www.ssu.ac.jp/for-students/campuslife/office365/) 🤖
 - **Shizuoka University of Welfare**: [Antivirus software](https://suw.ac.jp/campuslife/for-student/system/) 🤖
 - **Shohoku College**: [Microsoft 365](https://www.shohoku.ac.jp/high-school/campus/it.html) 🤖
 - **St. Andrew's University**: [Microsoft 365](https://www.andrew.ac.jp/c-center/office365.html) 🤖
 - **Surugadai University**: [Microsoft 365](https://www.surugadai.ac.jp/student.html) 🤖
 - **Takushoku University**: [Microsoft 365](https://www.takushoku-u.ac.jp/students/post-24.html) 🤖
+- **Temple University, Japan Campus**: [Read & Write](https://www.tuj.ac.jp/services/drs/for-students/assistive-technology) 🤖
 - **The University of Tokyo**: [UTokyo Microsoft License](https://utelecon.adm.u-tokyo.ac.jp/en/oc/)
+- **Tokyo University of the Arts**: [Microsoft 365](https://amc.geidai.ac.jp/ict/microsoft/) 🤖
 - **Toyama University of International Studies**: [Microsoft 365](https://www.tuins.ac.jp/campuslife/insc/) 🤖
 - **University of Niigata Prefecture**: [Microsoft 365](https://www.unii.ac.jp/overview/facilities/base-center/) 🤖
+- **University of the Ryukyus**: [Microsoft 365](https://www.u-ryukyu.ac.jp/campuslife/curriculum/pc-hikkei/) 🤖, [Antivirus software (ウイルス対策ソフト)](https://www.u-ryukyu.ac.jp/campuslife/curriculum/pc-hikkei/) 🤖
 - **Wako University**: [Microsoft 365](https://www.wako.ac.jp/library/icc/service/office365-freeoffer.html) 🤖
 - **Yamanashi Gakuin University**: [Microsoft 365](https://www.ygu.ac.jp/computer/office365/en/) 🤖
 - **Yamanashi University**: [Microsoft 365](https://sojo.yamanashi.ac.jp/en/services-en/software-en/microsoft-365-education-license-a3/) 🤖
@@ -1265,10 +1290,11 @@
 
 - **Moldova State University**: [Microsoft 365](https://microsoft365.usm.md/) 🤖
 
-## Netherlands · 7 schools
+## Netherlands · 8 schools
 
 - **Delft University of Technology**: [Microsoft 365](https://www.tudelft.nl/studenten/mijn-studie-ik/studietools/software) 🤖
 - **Eindhoven University of Technology**: [Microsoft 365](https://educationguide.tue.nl/practical-info/it-services/online-systems/office-365) 🤖
+- **Fontys University of Applied Sciences**: [Microsoft 365](https://www.fontys.nl/Fontys-Helpt/Praktische-informatie-1/Hulp-bij-IT-vragen/Office-365-1.htm) 🤖
 - **HAN University of Applied Sciences**: [Microsoft 365](https://www.hanuniversity.com/en/study-and-living/studying-at-han/online-services/) 🤖
 - **Hogeschool Inholland**: [Microsoft 365](https://www.inholland.nl/voor-studenten-en-medewerkers/) 🤖
 - **Universiteit Leiden**: [Microsoft 365](https://www.student.universiteitleiden.nl/alle-faciliteiten/it-faciliteiten/overige-software/wiskunde-en-natuurwetenschappen) 🤖, [OneDrive](https://www.student.universiteitleiden.nl/alle-faciliteiten/it-faciliteiten/overige-software/wiskunde-en-natuurwetenschappen) 🤖
@@ -1315,18 +1341,20 @@
 
 - **University of San Agustin**: [Microsoft 365](https://usa.edu.ph/faqs/how-can-i-get-a-microsoft-365-account-for-education/) 🤖
 
-## Poland · 5 schools
+## Poland · 6 schools
 
 - **Adam Mickiewicz University of Poznan**: [Microsoft 365](https://amu.edu.pl/intranet) 🤖
 - **Cardinal Stefan Wyszynski University in Warsaw**: [Microsoft 365](https://csi.uksw.edu.pl/en/services/office-365) 🤖
+- **Cracow University of Technology**: [Microsoft 365](https://cc.pk.edu.pl/m365-dla-studentow-doktorantow/) 🤖
 - **Jan Kochanowski University**: [Microsoft 365](https://ujk.edu.pl/pracownicy/uslugi-informatyczne/microsoft-365/) 🤖
 - **Physical Education Academy in Katowice**: [Microsoft 365](https://awf.katowice.pl/uczelnia/wsparcie-it) 🤖, [OneDrive](https://awf.katowice.pl/uczelnia/wsparcie-it) 🤖
 - **University of Gdańsk**: [Microsoft 365](https://en.ug.edu.pl/university/it-services/microsoft-365) 🤖
 
-## Portugal · 6 schools
+## Portugal · 7 schools
 
 - **Escola Nautica Infante D. Henrique**: [Microsoft 365](https://www.enautica.pt/pt/estudantes-142/informatica-212/informatica-1083) 🤖
 - **Instituto Piaget**: [Microsoft 365](https://portaldoestudante.ipiaget.org/) 🤖
+- **Instituto Superior de Gestão - ISG**: [Microsoft 365](https://office365.isg.pt) 🤖
 - **Polytechnic University of Setúbal**: [Microsoft 365](https://www.unips.pt/conhecer/organizacao/informatica/microsoft-unips/) 🤖
 - **Universidade do Algarve**: [Microsoft 365](https://www.ualg.pt/en/software-and-applications) 🤖
 - **Universidade do Porto**: [Microsoft 365](https://www.up.pt/portal/en/updigital/software/community/) 🤖, [OneDrive](https://www.up.pt/portal/en/updigital/software/community/) 🤖, [Microsoft Copilot](https://www.up.pt/portal/en/updigital/software/generative-artificial-intelligence-systems/) 🤖
@@ -1354,10 +1382,11 @@
 
 - **Curtin Singapore**: [Microsoft 365](https://www.curtin.edu.sg/about/campus-facilities/) 🤖
 
-## Slovakia · 3 schools
+## Slovakia · 4 schools
 
 - **Constantine the Philosopher University in Nitra**: [Microsoft 365](https://www.ukf.sk/en/students-and-staffs/helpdesk/microsoft-365-education/) 🤖
 - **Pavol Jozef Safarik University in Kosice**: [Microsoft 365](https://www.upjs.sk/pracoviska/ciakt/navody/office-365/najcastejsie-otazky-a-odpovede/) 🤖
+- **Trnava University**: [Microsoft 365](https://www.truni.sk/aplikacia-microsoft-365) 🤖
 - **University of Performing Arts in Bratislava**: [Microsoft 365](https://www.vsmu.sk/en/school-accounts-office-365/) 🤖, [OneDrive](https://www.vsmu.sk/en/school-accounts-office-365/) 🤖
 
 ## Slovenia · 1 school
@@ -1421,12 +1450,14 @@
 - **Universität Bern**: [Microsoft 365](https://www.unibe.ch/university/campus_and_infrastructure/rund_um_computer/soft_und_hardware/software/microsoft_office/index_eng.html) 🤖
 - **Universität Luzern**: [Microsoft 365](https://it-help.unilu.ch/de_DE/m365/license-terms) 🤖, [SWITCHfilesender](https://it-help.unilu.ch/de_DE/software-catalog) 🤖, [Microsoft 365 Copilot Chat](https://it-help.unilu.ch/de_DE/microsoft-365-copilot-chat/info-microsoft-365-copilot-chat) 🤖
 
-## Taiwan · 4 schools
+## Taiwan · 6 schools
 
 - **Feng Chia University**: [Microsoft 365](https://its.fcu.edu.tw/m365o365) 🤖, [OneDrive](https://its.fcu.edu.tw/m365o365) 🤖
 - **I-Shou University**: [Microsoft Copilot](https://www.isu.edu.tw/page/mQVguHhVcYD6) 🤖
 - **National Chiayi University**: [Microsoft 365](https://website.ncyu.edu.tw/lib/Contents?nodeId=63064) 🤖
+- **National Yang Ming Chiao Tung University**: [Microsoft 365](https://it.nycu.edu.tw/it/ch/app/artwebsite/view?module=artwebsite&id=220&serno=40e18628-1dab-411b-8dc0-aab0905d38b2) 🤖, [Google Workspace storage](https://it.nycu.edu.tw/it/ch/app/artwebsite/view?module=artwebsite&id=153&serno=cc697f15-2df5-4603-9450-2415e0b52e7f) 🤖
 - **National Yunlin University of Science and Technology**: [Microsoft Azure Dev Tools for Teaching](https://tcx.yuntech.edu.tw/index.php/school-software/item/153-microsoft-azure-dev-tools-for-teaching) 🤖, [Microsoft 365](https://tcx.yuntech.edu.tw/index.php/school-software/item/152-office-365) 🤖
+- **Yuan Ze University**: [Office and antivirus software](https://www.yzu.edu.tw/fresh/) 🤖
 
 ## Thailand · 5 schools
 

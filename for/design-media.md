@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-335 offers · 278 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+337 offers · 280 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -304,7 +304,7 @@
 
 - **University of Galway**: [Camera and equipment loans](https://library.universityofgalway.ie/studying/makerspace/) 🤖
 
-## Japan · 18 schools
+## Japan · 20 schools
 
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
 - **Digital Hollywood University**: [Adobe Creative Cloud](https://www.dhw.ac.jp/life/support/) 🤖
@@ -320,7 +320,9 @@
 - **Sanyo Gakuen University**: [Okayama Prefectural Museum of Art (岡山県立美術館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖
 - **Setouchi Vocational College of Tourism**: [Takamatsu Art Museum (高松市美術館)](https://web.seto.ac.jp/campuslife/campusmembers/) 🤖
 - **Surugadai University**: [Adobe Creative Cloud](https://www.surugadai.ac.jp/student.html) 🤖
+- **Tama Art University**: [Adobe Creative Cloud](https://www.tamabi.ac.jp/en/campus-life/adobe-cc/) 🤖
 - **The University of Tokyo**: [National museums' permanent collections](https://www.u-tokyo.ac.jp/ja/students/facility/h17.html)
+- **Tokyo Denki University**: [Adobe Creative Cloud](https://www.mrcl.dendai.ac.jp/mrcl/it-service/software/adobe/) 🤖
 - **Tokyo University of Marine Science and Technology**: [National Art Museums Campus Members](https://www.kaiyodai.ac.jp/campuslife/fee/) 🤖
 - **Yokohama National University**: [Adobe Creative Cloud](https://itsc.ynu.ac.jp/class/adobe_apply.html) 🤖, [Adobe Express](https://itsc.ynu.ac.jp/class/adobe_apply.html) 🤖
 - **ZEN University**: [Adobe Creative Cloud](https://zen.ac.jp/academics/online/live) 🤖

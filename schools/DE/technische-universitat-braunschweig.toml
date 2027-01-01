@@ -1,0 +1,45 @@
+name = "Technische Universität Braunschweig"
+country = "DE"
+website = "https://www.tu-braunschweig.de/"
+
+[[offers]]
+name = "Media equipment loan (Medientechnik zur Ausleihe)"
+category = "hardware"
+summary = "Free lending of professional media production, visualisation and modelling equipment via the Gauß-IT-Zentrum."
+who = "Students and staff of TU Braunschweig"
+how = "Send a project description to multimedia@tu-braunschweig.de or check the Stud.IP group."
+source = "https://www.tu-braunschweig.de/beratungsnavi/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Learning & exam coaching (Lern- und Prüfungscoaching)"
+category = "learning"
+summary = "Free coaching on study planning, learning processes and exam preparation (in person or via BigBlueButton)."
+who = "All students of TU Braunschweig"
+how = "Book an appointment by email or phone with Zentrale Studienberatung."
+limits = "Covers learning processes, not subject-specific tutoring."
+source = "https://www.tu-braunschweig.de/beratungsnavi/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Psychotherapeutische Beratungsstelle)"
+category = "health"
+summary = "Free, strictly confidential counselling, crisis intervention and group sessions by trained therapists (Studentenwerk OstNiedersachsen)."
+who = "Students of TU Braunschweig"
+how = "Book an appointment during office hours Mon, Tue, Wed, Fri 10:00-12:00."
+limits = "Office hours Mon/Tue/Wed/Fri 10:00-12:00; almost continuously has a waiting list."
+source = "https://www.tu-braunschweig.de/beratungsnavi/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Collaboard"
+category = "software"
+summary = "Free GDPR-compliant online whiteboard licence (on-premise via GWDG Academic Cloud)."
+who = "Students and staff of TU Braunschweig"
+how = "Log in via SSO with your TU credentials at Collaboard (academiccloud.de)."
+source = "https://www.tu-braunschweig.de/it/software/"
+checked = 2027-01-01
+found_by = "script"

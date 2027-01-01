@@ -1,0 +1,14 @@
+name = "Hiroshima Bunkyo University"
+country = "JP"
+website = "http://www.h-bunkyo.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free loan of Microsoft Office (Word, Excel, PowerPoint, etc.) license while enrolled."
+who = "Hiroshima Bunkyo University students"
+how = "Use the university-provided Office license instead of buying Office with your laptop."
+limits = "Valid while enrolled."
+source = "https://www.h-bunkyo.ac.jp/university/campuslife/about_pc/qa/"
+checked = 2027-01-01
+found_by = "script"

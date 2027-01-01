@@ -1,0 +1,25 @@
+name = "Tama Art University"
+country = "JP"
+website = "http://www.tamabi.ac.jp/"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Full version of Adobe Creative Cloud All Apps plan for personal computers while enrolled."
+who = "Undergraduate and graduate students of Tama Art University (excludes research/exchange students)"
+how = "Activate your Adobe account via your @stdt.tamabi.ac.jp email and select 'Company or School Account'."
+limits = "One active device at a time (can switch); Adobe Stock, Firefly and Pro generative AI excluded."
+source = "https://www.tamabi.ac.jp/en/campus-life/adobe-cc/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Legal help (弁護士による法律相談)"
+category = "other"
+summary = "Free, confidential online (Zoom) legal consultations with lawyers on artwork, SNS, part-time job and other troubles."
+who = "Students of Tama Art University"
+how = "Contact the Student Affairs Division (042-679-5606)."
+limits = "Online via Zoom."
+source = "https://www.tamabi.ac.jp/for-students/legal/"
+checked = 2027-01-01
+found_by = "script"

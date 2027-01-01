@@ -1,0 +1,12 @@
+name = "Technische Hochschule Brandenburg"
+country = "DE"
+website = "https://www.th-brandenburg.de/"
+
+[[offers]]
+name = "Campus sport (Hochschulsport)"
+category = "other"
+summary = "Free sports courses organised by the student union (Studierendenvertretung)."
+who = "Students of TH Brandenburg"
+source = "https://stuve.th-brandenburg.de/"
+checked = 2027-01-01
+found_by = "script"

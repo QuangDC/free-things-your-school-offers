@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-488 offers · 464 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+500 offers · 476 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 315 schools
 
@@ -379,9 +379,10 @@
 
 - **International University of Business Agriculture and Technology**: [Campus shuttle bus](https://iubat.edu/student/) 🤖
 
-## Brazil · 4 schools
+## Brazil · 5 schools
 
 - **Universidade do Extremo Sul Catarinense**: [Campus bikes (Bicicletas)](https://www.unesc.net/en/sou-estudante-graduacao) 🤖
+- **Universidade Federal do Rio Grande**: [Campus shuttle bus (Ônibus interno)](https://www.furg.br/estudantes/primeiros-passos) 🤖
 - **Universidade Federal Fluminense**: [Campus shuttle bus (BusUFF)](https://www.uff.br/quero-ser/estudante-de-graduacao/) 🤖
 - **University of Caxias do Sul**: [Campus shuttle (Transporte Gratuito)](https://www.ucs.br/site/vida-academica/transporte-gratuito/) 🤖
 - **University of São Paulo**: [BUSP bus pass to the metro](https://www.fea.usp.br/fea/bilhete-unico-e-busp)
@@ -440,9 +441,10 @@
 - **Padmashree College of Hospital Management**: [Campus shuttle bus](https://padmashree.org/campus-life/) 🤖
 - **Woxsen University**: [Campus shuttle bus](https://woxsen.edu.in/campus-life/lab-housing/) 🤖
 
-## Indonesia · 1 school
+## Indonesia · 2 schools
 
 - **Darul Ulum Islamic University**: [Campus shuttle bus (Bus Antar Jemput Kampus)](https://unisda.ac.id/fasilitas/asrama/) 🤖
+- **Universitas Sebelas Maret**: [Campus shuttle bus (Bus Kampus UNS)](https://uns.ac.id/id/fasilitas-kampus/transportasi-kampus) 🤖
 
 ## Ireland · 2 schools
 
@@ -457,31 +459,40 @@
 
 - **Humanitas University**: [E-bike charging (Bike Station)](https://www.hunimed.eu/it/servizi/bike-station/) 🤖
 
-## Japan · 30 schools
+## Japan · 39 schools
 
 - **Aichi Bunkyo University**: [School bus from stations (無料スクールバス)](https://www.abu.ac.jp/about/access/) 🤖
+- **Aichi Sangyo University**: [Campus shuttle bus (スクールバス)](https://www.asu.ac.jp/students/support/detail/2) 🤖
 - **Akamon College of Sendai**: [Campus shuttle bus (無料スクールバス)](https://sendai-akamon.ac.jp/school/campus/) 🤖
 - **Baika Women's University**: [Elegance Express school bus (エレガンスエクスプレス)](http://www.baika.ac.jp/campuslife/support/life.html) 🤖
 - **Chuo Gakuin University**: [School bus (スクールバス)](https://www.cgu.ac.jp/library/information/) 🤖
 - **Fuji University**: [Shuttle bus (無料スクールバス)](http://www.fuji-u.ac.jp/about-ifu/access.html) 🤖
+- **Fuji Women's University**: [Campus shuttle bus (花川キャンパス無料スクールバス)](https://www.fujijoshi.ac.jp/guide/access/school_bus/) 🤖
 - **Fukuyama Heisei University**: [School bus (スクールバス)](https://www.heisei-u.ac.jp/campuslife/tsuugaku/) 🤖
 - **Fukuyama University**: [School bus (無料スクールバス)](https://www.fukuyama-u.ac.jp/campuslife/student-affairs/attending-school/) 🤖
+- **Hakodate University**: [Campus shuttle bus (無料通学バス)](https://www.hakodate-u.ac.jp/access/) 🤖
 - **Hakuoh University**: [Campus shuttle bus](https://hakuoh.jp/access/access_03.html) 🤖
 - **Health Science University**: [Shuttle bus (無料のスクールバス)](https://www.kenkoudai.ac.jp/campus_life/21218/) 🤖
+- **Health Sciences University of Hokkaido**: [Campus shuttle bus (当別町コミュニティバス)](https://manavi.hoku-iryo-u.ac.jp/student-support/) 🤖
 - **Hiroshima International University**: [Kurose town shuttle bus (黒瀬町内シャトルバス)](https://www.hirokoku-u.ac.jp:443/student/support/freebus/) 🤖
 - **Hiroshima University of Economics**: [School shuttle bus (無料スクールバス)](https://www.hue.ac.jp/school_bus/index.html) 🤖
 - **Hokuriku Gakuin University**: [Campus shuttle bus (スクールバス)](https://www.hokurikugakuin.ac.jp/univ/support/bus/) 🤖
+- **Hyogo University of Teacher Education**: [Campus shuttle bus (加東ループ便)](https://www.hyogo-u.ac.jp/campuslife/collegebus.php) 🤖
 - **Jin-ai Women's College**: [Campus shuttle bus (無料シャトルバス)](http://www.jin-ai.ac.jp/library/campusmap.php) 🤖
+- **Keiwa College**: [Dorm-to-campus shuttle bus](https://www.keiwa-c.ac.jp/campuslife/area/) 🤖
 - **Kochi Professional University of Rehabilitation**: [Campus shuttle bus](https://kpur.ac.jp/campuslife/life-support/) 🤖
 - **Kokugakuin University Hokkaido Junior College**: [Campus shuttle bus (無料スクールバス)](https://www.kokugakuin-jc.ac.jp/yanushi/main.html) 🤖
 - **Kurashiki University of Science and the Arts**: [University bus (Kurashiki)](https://www.kusa.ac.jp/about-university/access/) 🤖
 - **Kyoto College of Graduate Studies for Informatics**: [Campus shuttle bus (校舎間シャトルバス)](https://www.kcg.edu/school-info/support) 🤖
 - **Kyoto Seika University**: [Campus shuttle bus (スクールバス)](https://www.kyoto-seika.ac.jp/campuslife/start.html) 🤖
+- **Meio University**: [Campus shuttle bus (無料学生送迎バス)](https://www.meio-u.ac.jp/access/) 🤖
 - **Mejiro University**: [Campus shuttle bus (スクールバス)](https://www.mejiro.ac.jp/library/access/) 🤖
 - **Niigata Institute of Technology**: [Bus rides](https://www.niit.ac.jp/examinees/campuslife/apartment/) 🤖
 - **Niigata University of Health and Welfare**: [Shuttle bus (無料のスクールバス)](https://www.nuhw.ac.jp/campuslife/town-guide.html) 🤖
 - **Niigata University of Rehabilitation**: [Shuttle bus (無料スクールバス)](https://nur.ac.jp/campus_life/school_bus/) 🤖
 - **Nippon Bunri University**: [University school bus (大学スクールバス)](https://www.nbu.ac.jp/access/) 🤖
+- **Osaka University of Arts**: [Campus shuttle bus (スクールバス)](https://www.osaka-geidai.ac.jp/campuslife/support/attend) 🤖
+- **Shikoku University**: [Campus shuttle bus (スクールバス)](https://www.shikoku-u.ac.jp/campus-life/consultation/life/access/) 🤖
 - **Shukutoku University**: [Campus shuttle bus (無料スクールバス)](https://www.shukutoku.ac.jp/campuslife/chiba2/campus.html) 🤖
 - **Surugadai University**: [Campus shuttle bus (スクールバス)](https://www.surugadai.ac.jp/campuslife/bus.html) 🤖
 - **Taisei Gakuin University**: [Campus shuttle bus](https://www.tgu.ac.jp/access/) 🤖
@@ -554,8 +565,9 @@
 - **Florida Universitaria**: [Shuttle bus to Catarroja campus](https://www.floridauniversitaria.es/conocenos/campus-y-vida-universitaria/localizacion-y-transporte/) 🤖
 - **Universidad de Cádiz**: [Electric vehicle charging (Recarga de Vehículos)](https://oficinadelestudiante.uca.es) 🤖
 
-## Sweden · 1 school
+## Sweden · 2 schools
 
+- **Linköping University**: [Campus shuttle bus (Campusbussen)](https://liu.se/utbildning/livet-som-student) 🤖
 - **Mälardalen University**: [MDU bus between Eskilstuna and Västerås campuses](https://www.mdu.se/student/under-studietiden/campus-och-lokaler/mdu-bussen) 🤖
 
 ## Taiwan · 2 schools

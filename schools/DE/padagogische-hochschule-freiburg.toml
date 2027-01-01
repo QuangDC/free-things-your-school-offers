@@ -1,0 +1,25 @@
+name = "Pädagogische Hochschule Freiburg"
+country = "DE"
+website = "http://www.ph-freiburg.de/"
+
+[[offers]]
+name = "Citavi campus license (until March 2027)"
+category = "software"
+summary = "Free Citavi reference management software with 5 GB cloud storage under the campus license (ends after March 2027)."
+who = "PH Freiburg students and staff"
+how = "Activate through the PH Freiburg campus license."
+limits = "Campus license runs until March 2027 and will not be renewed; 5 GB cloud storage included."
+source = "https://www.ph-freiburg.de/bibliothek/beraten/unsere-workshops-und-schulungen/literaturverwaltungsprogramme.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Zotero unlimited cloud storage"
+category = "storage"
+summary = "Unlimited Zotero cloud storage when registering with a PH Freiburg email address (campus license since Sept 2025)."
+who = "PH Freiburg students and staff with a PH email address"
+how = "Register an account with Zotero using your PH Freiburg email address."
+limits = "Requires registration with your PH email address."
+source = "https://www.ph-freiburg.de/bibliothek/beraten/unsere-workshops-und-schulungen/literaturverwaltungsprogramme.html"
+checked = 2027-01-01
+found_by = "script"

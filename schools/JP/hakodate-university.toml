@@ -1,0 +1,14 @@
+name = "Hakodate University"
+country = "JP"
+website = "http://www.hakodate-u.ac.jp/"
+
+[[offers]]
+name = "Campus shuttle bus (無料通学バス)"
+category = "transport"
+summary = "Free commuter shuttle bus operated by Nomata Gakuen."
+who = "Students with a school-issued bus pass"
+how = "Show your school-issued boarding pass when getting on the bus."
+limits = "School-issued boarding pass required."
+source = "https://www.hakodate-u.ac.jp/access/"
+checked = 2027-01-01
+found_by = "script"

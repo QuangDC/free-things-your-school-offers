@@ -1,0 +1,24 @@
+name = "University of Wuppertal"
+country = "DE"
+website = "https://www.uni-wuppertal.de/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Campus licence for MATLAB, Simulink and all toolboxes, plus Polyspace, RoadRunner, MATLAB Grader, Parallel Server and Online Training Suite."
+who = "All students, teachers and employees of the University of Wuppertal"
+how = "Sign in with your ZIM account via the university's MathWorks MATLAB portal."
+limits = "For research, teaching and study use only."
+source = "https://zim.uni-wuppertal.de/de/unsere-dienste/software/lizenzen/matlab/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "IBM SPSS Statistics (Base, Advanced, Amos and many add-on modules) for Windows and macOS."
+who = "All university members, including students, of the University of Wuppertal"
+limits = "12-month licence term starting October 1 with a 30-day grace period."
+source = "https://zim.uni-wuppertal.de/de/unsere-dienste/software/lizenzen/spss/"
+checked = 2027-01-01
+found_by = "script"

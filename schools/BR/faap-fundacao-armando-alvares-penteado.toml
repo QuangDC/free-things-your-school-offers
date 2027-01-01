@@ -1,0 +1,13 @@
+name = "FAAP - Fundação Armando Alvares Penteado"
+country = "BR"
+website = "http://www.faap.br/"
+
+[[offers]]
+name = "Extra elective courses (Formação Múltipla)"
+category = "learning"
+summary = "Undergraduate students can take free courses from other degree programmes at FAAP."
+who = "Undergraduate students of FAAP"
+limits = "Up to 4 courses per semester; no schedule conflict with core courses; subject to available seats."
+source = "https://www.faap.br/manual-do-aluno/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,24 @@
+name = "Universidade Federal do Rio Grande"
+country = "BR"
+website = "http://www.furg.br/"
+
+[[offers]]
+name = "Counselling (Atendimento psicológico)"
+category = "health"
+summary = "Free individual psychological counselling with psychologists, plus a walk-in therapeutic group on Tuesdays 9:00-11:00."
+who = "Students of FURG"
+how = "Book in advance at the Pró-reitoria de Assuntos Estudantis, Mon-Fri 8:00-21:00."
+limits = "Prior appointment required for individual counselling."
+source = "https://www.furg.br/estudantes/saude"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Campus shuttle bus (Ônibus interno)"
+category = "transport"
+summary = "Free internal transport service moving the academic community around the Carreiros campus."
+who = "Academic community of FURG"
+limits = "Operates within the Carreiros campus."
+source = "https://www.furg.br/estudantes/primeiros-passos"
+checked = 2027-01-01
+found_by = "script"

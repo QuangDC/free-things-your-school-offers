@@ -1,0 +1,14 @@
+name = "Tokyo Institute of Polytechnics"
+country = "JP"
+website = "http://www.t-kougei.ac.jp/"
+
+[[offers]]
+name = "Campus software licenses"
+category = "software"
+summary = "Free licenses for Microsoft Office, Adobe, Autodesk, MATLAB, and Vectorworks (eligibility varies by app)."
+who = "Tokyo Polytechnic University students and faculty/staff"
+how = "Follow the installation/registration guides linked on the software licenses page."
+limits = "Eligibility varies by product (e.g., some personal Adobe licenses limited to Faculty of Arts)."
+source = "https://www.cc.t-kougei.ac.jp/licenses/"
+checked = 2027-01-01
+found_by = "script"

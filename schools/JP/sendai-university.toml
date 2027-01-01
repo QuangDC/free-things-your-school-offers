@@ -1,0 +1,24 @@
+name = "Sendai University"
+country = "JP"
+website = "http://www.sendaidaigaku.jp/"
+
+[[offers]]
+name = "Health care (Health Care Center)"
+category = "health"
+summary = "Free on-campus medical care staffed by a full-time doctor and nurses."
+who = "Students, staff and faculty of Sendai University"
+how = "Visit the Health Care Center on campus."
+source = "https://www.sendaidaigaku.jp/english/studentlife.html?name=life"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling (学生支援センター相談)"
+category = "health"
+summary = "Unlimited free counselling sessions at the Student Support Center; you may bring family or friends if anxious."
+who = "Enrolled students of Sendai University"
+how = "Submit the consultation request form."
+limits = "Reservation has priority."
+source = "https://www.sendaidaigaku.jp/syugakushien.html?post=392"
+checked = 2027-01-01
+found_by = "script"

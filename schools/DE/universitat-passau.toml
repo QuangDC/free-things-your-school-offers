@@ -1,0 +1,13 @@
+name = "Universität Passau"
+country = "DE"
+website = "https://www.uni-passau.de/"
+
+[[offers]]
+name = "Psychological counselling (Psycholog. Beratungsstelle)"
+category = "health"
+summary = "Free, confidential individual psychological counselling for difficult life situations, personal crises and mental stress (plus preventive advice)."
+who = "Students of the University of Passau"
+how = "Email psychologische.beratung@uni-passau.de using your university student email address."
+source = "https://www.uni-passau.de/studium/waehrend-des-studiums/gesund-im-studium"
+checked = 2027-01-01
+found_by = "script"

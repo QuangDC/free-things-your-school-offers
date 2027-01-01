@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-312 offers · 291 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+315 offers · 294 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 88 schools
 
@@ -120,6 +120,10 @@
 - **Instituto Universitario de la Policía Federal**: [Astrea Virtual](https://www.universidad-policial.edu.ar/biblioteca.html) 🤖, [Hammurabi Digital](https://www.universidad-policial.edu.ar/biblioteca.html) 🤖
 - **Universidad Nacional de Río Cuarto**: [Library database searches (consulta a bases de datos)](https://www.juanfilloy.bib.unrc.edu.ar/servicios) 🤖
 - **Universidad Nacional de Río Negro**: [Library membership and services (Bibliotecas)](https://www.unrn.edu.ar/section/59/bibliotecas.html) 🤖
+
+## Austria · 1 school
+
+- **University of Applied Sciences Upper Austria**: [Book shipping (Kostenfreier Buchversand)](https://fh-ooe.at/campus-hagenberg/bibliothek/bibliothek-hagenberg) 🤖
 
 ## Bangladesh · 1 school
 
@@ -290,7 +294,7 @@
 - **University of Italian Studies for Foreigners of Siena**: [Interlibrary loan (Prestito interbibliotecario)](https://www.unistrasi.it/1/109/299/Biblioteca_di_Ateneo.htm) 🤖
 - **University of L'Aquila**: [Pandoracampus textbook lending](https://www.univaq.it/section.php?id=1530) 🤖
 
-## Japan · 19 schools
+## Japan · 21 schools
 
 - **Aichi Medical College for Physical and Occupational Therapy**: [Medical Online](https://www.yuai.ac.jp/library/retrieval.html) 🤖
 - **Bunkyo University**: [Interlibrary loan for students (学生ILL)](https://www.bunkyo.ac.jp/library/about/lib/) 🤖
@@ -305,9 +309,11 @@
 - **Kyoto Prefectural University of Medicine**: [Book loans from Kyoto public libraries](https://www.kpu-m.ac.jp/k/library/webservice/k-libnet.html) 🤖
 - **Kyoto University of Foreign Studies**: [K-Libnet interlibrary loan (K-Libnet)](https://www.kufs.ac.jp/toshokan/klibnet.html) 🤖
 - **Meiji University**: [Kanagawa university shared library pass (共通閲覧証)](https://www.meiji.ac.jp/library/use/otherlibraries.html) 🤖
+- **Nara Medical University**: [Unsubscribed journal PDFs (未購読電子ジャーナル無償)](http://www.naramed-u.ac.jp/library/riyoannai/gakunaimuke/getppv.html) 🤖
 - **Naragakuen University**: [Loans from Nara Prefectural Library](https://www.naragakuen-u.jp/campus/library/guide.html) 🤖
 - **Niigata College of Nursing**: [Interlibrary delivery (図書館間の相互貸借)](https://lib.niigata-cn.ac.jp/page-14534/) 🤖
 - **Shibaura Institute of Technology**: [Interlibrary loan and article copies (文献複写・相互貸借)](https://www.shibaura-it.ac.jp/campus_life/facility/library.html) 🤖
+- **Sugiyama Jogakuen University**: [Public library ILL (名古屋市・日進市立図書館借用)](https://www.sugiyama-u.ac.jp/univ/about/center/lib/service/borrow.html) 🤖
 - **Suwa University of Science**: [Interlibrary document copies](https://www.sus.ac.jp/library/howto/) 🤖, [Interlibrary book loans](https://www.sus.ac.jp/library/howto/) 🤖
 - **The Japanese Red Cross Kyushu International College of Nursing**: [Municipal library loans (宗像市民図書館の図書を借りる)](https://www.jrckicn.ac.jp/library/library0201/) 🤖
 - **University of Fukui**: [Interlibrary loans from Fukui libraries](https://www.flib.u-fukui.ac.jp/sogou/use_library/) 🤖

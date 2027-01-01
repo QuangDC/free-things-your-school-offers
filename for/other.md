@@ -3,9 +3,9 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-621 offers · 469 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+643 offers · 489 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 174 schools
+## United States · 175 schools
 
 - **Abraham Baldwin Agricultural College**: [Intramural sports](https://studenthandbook.catalog.abac.edu/studentlife/recreation) 🤖, [Lake Baldwin fishing permit](https://studenthandbook.catalog.abac.edu/studentlife/recreation) 🤖
 - **Alamance Community College**: [OrbitNote](https://www.alamancecc.edu/campus-it/technology-tools.php) 🤖, [EquatIO](https://www.alamancecc.edu/campus-it/technology-tools.php) 🤖
@@ -176,6 +176,7 @@
 - **Washington and Lee University**: [Wolfram Alpha Pro account](https://www.wlu.edu/information-technology-services/services/research-computing/additional-research-software) 🤖
 - **Washtenaw Community College**: [OneNote for current students](https://sites.wccnet.edu/succeed/disability/services/assistive-technology.php) 🤖
 - **Webb Institute**: [Yacht Club boat access](https://www.webb.edu/campus-life/athletics-and-recreation/sailing/) 🤖
+- **Westminster College of New Wilmington**: [Laundry in residence halls](https://www.westminster.edu/campus/around/housing/) 🤖
 - **Whittier College**: [Symantec Endpoint Protection](https://www.whittier.edu/it/userguides) 🤖
 - **Williamsburg Technical College**: [BodyViz](https://www.wiltech.edu/current-students/mis-help-desk/support-bodyviz/) 🤖
 - **Yale University**: [Free laundry machines](https://college.yale.edu/welcome-yale-college/new-student-faqs)
@@ -371,7 +372,7 @@
 - **Université Paris 8 Vincennes-Saint-Denis**: [Sports hall (Salle des sports)](https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-) 🤖, [Student house (Maison de l’étudiant)](https://www.univ-paris8.fr/-DU-Passerelle-de-FLE-pour-etudiant-e-s-en-exil-en-insertion-universitaire-) 🤖
 - **Université Savoie Mont Blanc**: [Educational software (logiciels gratuits)](https://www.univ-smb.fr/vie-etudiante-campus/) 🤖
 
-## Germany · 36 schools
+## Germany · 51 schools
 
 - **Catholic University of Eichstätt-Ingolstadt**: [Citavi](https://www.ku.de/rechenzentrum/it-services/hard-und-software/software) 🤖, [MAXQDA Standard](https://www.ku.de/rechenzentrum/it-services/hard-und-software/software) 🤖
 - **Duale Hochschule Baden-Württemberg Villingen-Schwenningen**: [f4tranSkript](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖, [f4analyse](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖, [DATEV Students Online](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖
@@ -379,8 +380,10 @@
 - **Fachhochschule Dortmund**: [Use of university sports facilities](https://www.fh-dortmund.de/studieren/beratung/zentrale-beratungsstellen/allgemeine-studienberatung.php) 🤖
 - **Fachhochschule Erfurt**: [Citavi](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software-fuer-studierende) 🤖
 - **Fachhochschule Potsdam**: [Zoom](https://www.fh-potsdam.de/en/campus-services/it-service/software-licences) 🤖
+- **Friedensau Adventist University**: [Citavi](https://www.thh-friedensau.de/bibliothek-thh/benutzung-und-service/) 🤖
 - **Friedrich-Schiller-Universität Jena**: [Citavi](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [Sketch Engine](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [OriginPro](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖
 - **HFH Hamburger Fern-Hochschule**: [Citavi](https://www.hfh-fernstudium.de/fernstudium-studieren-bibliothek-literaturrecherche) 🤖
+- **Hochschule Bonn-Rhein-Sieg**: [SciFlow](https://www.h-brs.de/de/bib/e-learning-tools-fuer-studierende) 🤖
 - **Hochschule Bremen**: [Sophos Endpoint](https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/) 🤖, [LimeSurvey](https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/) 🤖, [Zoom](https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/) 🤖
 - **Hochschule Coburg**: [IT helpdesk support](https://www.hs-coburg.de/hochschule/organisation/servicestellen/it-zentrum/) 🤖
 - **Hochschule Fulda**: [Sophos Home Commercial Edition](https://www.hs-fulda.de/hochschule/zentrale-einheiten/rechenzentrum/service-desk-fuer-studierende/infos-fuer-erstis) 🤖
@@ -393,22 +396,35 @@
 - **HTWK Leipzig**: [Sophos Home Premium](https://itsz.htwk-leipzig.de/dienste/software/antiviren-software) 🤖
 - **Justus Liebig Universität Gießen**: [Citavi](https://www.uni-giessen.de/de/fbz/svc/hrz/svc/services/softwarelizenzen/citavi) 🤖
 - **Katholische Hochschule Freiburg**: [Citavi](https://www.kh-freiburg.de/de/hochschule/it-abteilung) 🤖, [think-cell](https://www.kh-freiburg.de/de/hochschule/it-abteilung) 🤖
+- **Katholische Hochschule Mainz**: [Campus sport (Unisport der JGU)](https://www.kh-mz.de/studium/im-studium/campus-und-leben/gesund-und-fit-im-studium) 🤖
 - **Katholische Hochschule Nordrhein-Westfalen**: [Citavi](https://katho-nrw.de/studium/hochschulbibliothek) 🤖
 - **Konrad Wolf Film University of Babelsberg**: [Family Office advice](https://www.filmuniversitaet.de/en/about-us/counseling-services/family-friendly-university-structures-1-1) 🤖
 - **Lutheran University of Applied Sciences Nuremberg**: [Citavi](https://www.evhn.de/de/bibliothek/citavi) 🤖
 - **Munich School of Philosophy**: [Citavi](https://hfph.de/studierende/infohub/it-fuer-studierende/) 🤖
 - **Nordakademie**: [Citavi](https://www.nordakademie.de/deine-nordakademie/bibliothek/) 🤖
+- **Pädagogische Hochschule Freiburg**: [Citavi campus license (until March 2027)](https://www.ph-freiburg.de/bibliothek/beraten/unsere-workshops-und-schulungen/literaturverwaltungsprogramme.html) 🤖
+- **Ruhr-Universität Bochum**: [MAXQDA](https://www.it-services.ruhr-uni-bochum.de/services/software/MAXQDA.html.de) 🤖
 - **RWTH Aachen University**: [Invention and patent consultation](https://www.rwth-aachen.de/cms/root/transfer/Intellectual-Property/~bpgsvq/Erfindung-oder-Software-melden/lidx/1/) 🤖
+- **Technische Hochschule Brandenburg**: [Campus sport (Hochschulsport)](https://stuve.th-brandenburg.de/) 🤖
 - **Technische Hochschule Köln**: [Sophos Home Premium](https://www.th-koeln.de/hochschule/sophos_28111.php) 🤖
 - **Technische Hochschule Mittelhessen**: [Citavi](https://www.thm.de/bibliothek/lernortplus/software/literaturverwaltung) 🤖, [Overleaf](https://www.thm.de/bibliothek/lernortplus/software/latex) 🤖, [Anaconda Academic](https://www.thm.de/its/it-lizenzmanagement/softwareangebot/anaconda.html) 🤖
 - **Technische Universität Berlin**: [Polyspace](https://www.tu.berlin/en/campusmanagement/about/legal-provisions/framework-contracts-software-licensing-conditions/mathworks-campus-license) 🤖, [RoadRunner](https://www.tu.berlin/en/campusmanagement/about/legal-provisions/framework-contracts-software-licensing-conditions/mathworks-campus-license) 🤖
+- **Technische Universität Braunschweig**: [Collaboard](https://www.tu-braunschweig.de/it/software/) 🤖
+- **Technische Universität Chemnitz**: [OriginPro](https://www.tu-chemnitz.de/urz/software/homesoft.php) 🤖
 - **Technische Universität Dortmund**: [Think-cell](https://service.tu-dortmund.de/software) 🤖
 - **Theologische Hochschule Elstal**: [Citavi](https://www.th-elstal.de/im-studium/studium/unterrichtsmaterialien/literaturverwaltung-citavi) 🤖
+- **University of Erfurt**: [Household goods lending (Puzzlekiste)](https://www.uni-erfurt.de/studium/vor-dem-studium/wohnen) 🤖
+- **University of Würzburg**: [Citavi](https://www.rz.uni-wuerzburg.de/en/services/shop/software-for-students/) 🤖, [OriginPro](https://www.rz.uni-wuerzburg.de/dienste/shop/software-fuer-studierende/) 🤖
+- **Universität Bremen**: [Citavi](https://www.uni-bremen.de/dezernat8/basisdienste/weitere-it-dienste/software-angebote-in-der-uni-bremen) 🤖
 - **Universität des Saarlandes**: [University sports courses (UNISPORT)](https://www.uni-saarland.de/einrichtung/unisport.html) 🤖
+- **Universität Hildesheim**: [Campus sport (Hochschulsport)](https://www.uni-hildesheim.de/studium/studierende/uni-a-z/) 🤖
+- **Universität Hohenheim**: [Think-cell](https://kim.uni-hohenheim.de/en/94939) 🤖
 - **Universität Köln**: [Think-cell](https://itcc.uni-koeln.de/services/accounts-kommunikation/accounts/studierenden-account/ueberblick-angebote) 🤖
 - **Universität Stuttgart**: [Citavi](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/) 🤖, [FlexPro](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/) 🤖
+- **Universität Trier**: [Citavi](https://www.uni-trier.de/universitaet/wichtige-anlaufstellen/zimk/services-fuer-studierende/software-fuer-studierende/citavi) 🤖, [Unipark (EFS Survey)](https://www.uni-trier.de/universitaet/wichtige-anlaufstellen/zimk/services-fuer-studierende/software-fuer-studierende/unipark) 🤖
 - **Universität Vechta**: [MaxQDA](https://www.uni-vechta.de/rechenzentrum/it-dienste/analyse-software-maxqda/) 🤖
 - **Universität Witten/Herdecke**: [Hochschulsport (university sports programme)](https://www.uni-wh.de/campus/studierendenleben/sport) 🤖
+- **Vinzenz Pallotti University**: [Citavi](https://vp-uni.de/leben-campus/bibliothek/datenbanken/) 🤖
 
 ## Greece · 5 schools
 
@@ -469,7 +485,7 @@
 - **Suor Orsola Benincasa University of Naples**: [Google Workspace](https://www.unisob.na.it/ateneo/a004_d.htm) 🤖
 - **University of Palermo**: [Anti-violence desk (Sportello antiviolenza)](https://www.unipa.it/La-violenza-comincia-anche-dalle-parole-UniPa-d-voce-a-studentesse-e-studenti-contro-stereotipi-e-discriminazioni-/) 🤖
 
-## Japan · 15 schools
+## Japan · 17 schools
 
 - **Baika Women's University**: [Google Workspace](http://www.baika.ac.jp/campuslife/support/study.html) 🤖
 - **Chuo University**: [ESET Endpoint Security](https://itc.r.chuo-u.ac.jp/com/software/ESET/eset.html) 🤖
@@ -483,6 +499,8 @@
 - **Okayama University**: [Virus Buster (ウイルスバスター)](http://www.okayama-u.ac.jp/tp/life/softwareteikyo.html) 🤖
 - **Saga University**: [Visio](https://www.cc.saga-u.ac.jp/use/microsoft) 🤖
 - **Takushoku University**: [Zoom (education licence)](https://www.takushoku-u.ac.jp/students/post-24.html) 🤖
+- **Toho College of Music**: [Practice rooms (ピアノ練習室・レッスン室)](https://www.toho-music.ac.jp/college/campuslife/practiceroom.html) 🤖
+- **Tokyo Institute of Polytechnics**: [Campus software licenses](https://www.cc.t-kougei.ac.jp/licenses/) 🤖
 - **Wako University**: [Minecraft Education](https://www.wako.ac.jp/library/icc/service/office365-freeoffer.html) 🤖
 - **Yokohama National University**: [Apex One](https://itsc.ynu.ac.jp/security/vb_haifu.html) 🤖, [Visual Studio](https://itsc.ynu.ac.jp/class/software_list.html) 🤖, [Visio](https://itsc.ynu.ac.jp/class/software_list.html) 🤖
 - **ZEN University**: [Google Workspace for Education](https://zen.ac.jp/academics/online/live) 🤖
@@ -549,9 +567,11 @@
 - **Universidade do Algarve**: [Zoom](https://www.ualg.pt/en/it-support) 🤖
 - **Universidade do Porto**: [Google Workspace Education](https://www.up.pt/portal/en/updigital/software/licensed/) 🤖
 
-## Romania · 2 schools
+## Romania · 4 schools
 
+- **Polytechnic University of Timisoara**: [Dorm housing (qualifying students)](https://www.upt.ro/studenti/viata-in-camin) 🤖
 - **Technical University of Iasi**: [Windows](https://dicd.tuiasi.ro/ro/) 🤖
+- **University of Bacau**: [Student camps](https://www.ub.ro/) 🤖
 - **University of Oradea**: [Individual study cabinets](https://www.uoradea.ro/en/library/services-and-fees/) 🤖
 
 ## Russia · 12 schools

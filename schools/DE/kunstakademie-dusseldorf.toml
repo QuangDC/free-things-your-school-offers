@@ -1,0 +1,14 @@
+name = "Kunstakademie Düsseldorf"
+country = "DE"
+website = "http://www.kunstakademie-duesseldorf.de/"
+
+[[offers]]
+name = "University sports classes"
+category = "health"
+summary = "Most university sports courses through Hochschulsport Düsseldorf are free for students."
+who = "All students of Kunstakademie Düsseldorf"
+how = "Check the schedule and register via Hochschulsport Düsseldorf."
+limits = "Exceptions apply for certain sports (e.g., riding, sailing, tennis, weight room)."
+source = "https://kunstakademie-duesseldorf.de/informationen-fuer-studierende/praktische-informationen/hochschulsport/"
+checked = 2027-01-01
+found_by = "script"

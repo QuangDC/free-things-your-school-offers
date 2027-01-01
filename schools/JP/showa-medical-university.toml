@@ -1,0 +1,14 @@
+name = "Showa Medical University"
+country = "JP"
+website = "http://www.showa-u.ac.jp/"
+
+[[offers]]
+name = "Counselling (学生相談室)"
+category = "health"
+summary = "Free counselling with specialist counsellors on any student life or personal concern."
+who = "Students of Showa Medical University"
+how = "Book by phone (Hatanodai: 03-3784-8285, Yokohama: 045-985-6613) or via portal/noticeboard (Fujiyoshida); in-person or web."
+limits = "Reservation required; opening days and hours vary by campus."
+source = "https://www.showa-u.ac.jp/student_life/support/counseling/"
+checked = 2027-01-01
+found_by = "script"

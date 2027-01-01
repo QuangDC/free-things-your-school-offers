@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Italy
 
-**87 offers · 47 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**92 offers · 50 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -22,6 +22,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[John Cabot University](IT/john-cabot-university.md)** · 2 offers
 - **[Libera Accademia di Belle Arti](IT/libera-accademia-di-belle-arti.md)** · 2 offers
 - **[Link Campus University](IT/link-campus-university.md)** · 1 offer, 1 software and subscriptions
+- **[LIUC - Università Cattaneo](IT/liuc-universita-cattaneo.md)** · 1 offer
 - **[Luiss Guido Carli University](IT/luiss-guido-carli-university.md)** · 3 offers, 2 software and subscriptions
 - **[NABA - Nuova Accademia di Belle Arti, Milan](IT/naba-nuova-accademia-di-belle-arti-milan.md)** · 1 offer
 - **[Polimoda](IT/polimoda.md)** · 2 offers
@@ -45,9 +46,11 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Italian Studies for Foreigners of Siena](IT/university-of-italian-studies-for-foreigners-of-siena.md)** · 3 offers
 - **[University of L'Aquila](IT/university-of-l-aquila.md)** (Università degli Studi dell'Aquila) · 3 offers, 1 software and subscriptions
 - **[University of Palermo](IT/university-of-palermo.md)** (Università degli Studi di Palermo) · 2 offers
+- **[University of Parma](IT/university-of-parma.md)** · 2 offers
 - **[University of Perugia](IT/university-of-perugia.md)** (Università degli Studi di Perugia) · 2 offers
 - **[University of Salerno](IT/university-of-salerno.md)** · 4 offers, 4 software and subscriptions
 - **[University of Sannio](IT/university-of-sannio.md)** (Università degli Studi del Sannio) · 1 offer
+- **[University of Teramo](IT/university-of-teramo.md)** · 2 offers
 - **[University of Urbino](IT/university-of-urbino.md)** (Università degli Studi di Urbino Carlo Bo) · 2 offers, 1 software and subscriptions
 - **[Università Campus Bio-Medico di Roma](IT/universita-campus-bio-medico-di-roma.md)** · 3 offers
 - **[Università eCampus](IT/universita-ecampus.md)** · 1 offer

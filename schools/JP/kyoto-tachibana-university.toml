@@ -1,0 +1,13 @@
+name = "Kyoto Tachibana University"
+country = "JP"
+website = "http://www.tachibana-u.ac.jp/"
+
+[[offers]]
+name = "Campus fitness room"
+category = "health"
+summary = "Free access to the training fitness room in the Central Gymnasium (with shower rooms)."
+who = "All Kyoto Tachibana University students"
+how = "Visit the fitness room inside the Central Gymnasium."
+source = "https://www.tachibana-u.ac.jp/about/campus/campus.html"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,43 @@
+name = "Musashino Academia Musicae"
+country = "JP"
+website = "http://www.musashino-music.ac.jp/"
+
+[[offers]]
+name = "Guest professor lessons (外国人客員教授のレッスン)"
+category = "learning"
+summary = "Free lessons and lectures given by visiting foreign guest professors (short-term and long-term)."
+who = "Students of Musashino Academia Musicae"
+source = "https://www.musashino-music.ac.jp/students/scholarship/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Concerts & public lectures (演奏会、公開講座)"
+category = "culture"
+summary = "Free admission to (and student participation in) concerts and public lectures by musicians and students."
+who = "Current students of Musashino Academia Musicae"
+limits = "Excludes a small number of events such as opera performances."
+source = "https://www.musashino-music.ac.jp/students/scholarship/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Extracurricular courses (課外講座)"
+category = "career"
+summary = "Free tuition for extracurricular courses such as teacher-training and job-hunting prep courses."
+who = "Students of Musashino Academia Musicae"
+limits = "A small materials fee may be charged."
+source = "https://www.musashino-music.ac.jp/students/scholarship/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Instrument & practice room loan (楽器・練習室の貸し出し)"
+category = "hardware"
+summary = "Free lending of musical instruments and practice rooms (individual, two-piano and ensemble rooms) for practice and classes."
+who = "Students of Musashino Academia Musicae"
+how = "Reserve practice rooms in advance; borrow instruments via the Instrument Management Room."
+limits = "Pianos for all majors; wind/percussion/strings for major/minor practical students; advance reservation for practice rooms."
+source = "https://www.musashino-music.ac.jp/students/rental/"
+checked = 2027-01-01
+found_by = "script"

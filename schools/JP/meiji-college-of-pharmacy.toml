@@ -1,0 +1,14 @@
+name = "Meiji College of Pharmacy"
+country = "JP"
+website = "http://www.my-pharm.ac.jp/"
+
+[[offers]]
+name = "Counselling (学生相談室)"
+category = "health"
+summary = "Strictly confidential student counselling room."
+who = "Students of Meiji Pharmaceutical University"
+how = "Book by email (hoken@my-pharm.ac.jp) or visit Welfare Bldg 1F; walk-ins accepted if slots are open."
+limits = "Open Mon and Thu 11:00-17:00 only; reservation required in principle; check vacation hours."
+source = "https://www.my-pharm.ac.jp/gakusei/counseling_room/"
+checked = 2027-01-01
+found_by = "script"

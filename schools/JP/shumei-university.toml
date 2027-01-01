@@ -1,0 +1,14 @@
+name = "Shumei University"
+country = "JP"
+website = "http://www.shumei-u.ac.jp/"
+
+[[offers]]
+name = "Mental health counseling"
+category = "health"
+summary = "Counseling with clinical psychologists by phone, web, or in person; in-person sessions free up to 5 times/year."
+who = "Shumei University students"
+how = "Call (9:00-22:00 daily) or submit via the 24/7 web form."
+limits = "In-person sessions free up to 5/year; Japan only (no overseas calls); ID/password from infirmary or Student Affairs; doctor's OK if in care."
+source = "https://www.shumei-u.ac.jp/campus-life/support-desk/health"
+checked = 2027-01-01
+found_by = "script"

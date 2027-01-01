@@ -3,10 +3,11 @@
 
 **Good for:** Groceries and meals when money is short.
 
-489 offers · 467 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+492 offers · 468 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 346 schools
+## United States · 347 schools
 
+- **Aaniiih Nakoda College**: [Student lunch](https://www.ancollege.edu/resources) 🤖, [Daily snacks](https://www.ancollege.edu/resources) 🤖, [ANC Food Lodge (groceries & hygiene)](https://www.ancollege.edu/foodlodge) 🤖
 - **Abraham Baldwin Agricultural College**: [Food pantry](https://www.abac.edu/campus_life/pantry.html) 🤖
 - **Adelphi University**: [Food pantry](https://www.adelphi.edu/student-life/health-wellness-safety/) 🤖
 - **Aiken Technical College**: [Food pantry](https://www.atc.edu/student-life/support-accessibility/assistance-resources) 🤖

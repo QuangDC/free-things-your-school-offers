@@ -1,0 +1,14 @@
+name = "Brandenburg University of Technology Cottbus - Senftenberg"
+country = "DE"
+website = "https://www.b-tu.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 (Student Advantage Benefit) for up to 5 PCs/Macs and 5 mobile devices, usable offline."
+who = "Students and staff of BTU Cottbus-Senftenberg"
+how = "Register with your BTU email address via the Microsoft signup link on the IT Services page."
+limits = "Exclusively for personal use on personal devices; not permitted for university/work purposes or BTU-owned PCs."
+source = "https://www.b-tu.de/en/it-services/basisdienste/software/lizenzvertraege/microsoft-software/microsoft365"
+checked = 2027-01-01
+found_by = "script"

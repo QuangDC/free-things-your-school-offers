@@ -1,0 +1,25 @@
+name = "Universität Trier"
+country = "DE"
+website = "https://www.uni-trier.de/"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Citavi for Windows and CitaviWeb reference management and knowledge organization software for personal devices and PC pools."
+who = "Enrolled students, PhD students, faculty and staff of Trier University"
+how = "Create a Citavi account at citavi.com/uni-trier using your university email and activate Citavi Free."
+limits = "Excludes alumni, former/part-time staff, guest and secondary auditors; licence renews annually."
+source = "https://www.uni-trier.de/universitaet/wichtige-anlaufstellen/zimk/services-fuer-studierende/software-fuer-studierende/citavi"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Unipark (EFS Survey)"
+category = "software"
+summary = "Unlimited campus licence for Unipark / EFS Survey web-based online survey software with unlimited projects."
+who = "All students and staff of Trier University"
+how = "Log in via SSO with your ZIMK credentials at unipark.uni-trier.de."
+limits = "For non-commercial research and teaching at Trier University only."
+source = "https://www.uni-trier.de/universitaet/wichtige-anlaufstellen/zimk/services-fuer-studierende/software-fuer-studierende/unipark"
+checked = 2027-01-01
+found_by = "script"

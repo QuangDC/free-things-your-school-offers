@@ -1,0 +1,14 @@
+name = "Technische Universität Clausthal"
+country = "DE"
+website = "https://www.tu-clausthal.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free installation of Office 365 (Word, Excel, PowerPoint) for private use on up to 10 devices."
+who = "Clausthal University of Technology students"
+how = "Follow the installation instructions on the TU Clausthal Data Center page."
+limits = "Up to 10 devices (computer, tablet, smartphone)."
+source = "https://www.rz.tu-clausthal.de/en/for-students/pools-software/office-365-for-students"
+checked = 2027-01-01
+found_by = "script"

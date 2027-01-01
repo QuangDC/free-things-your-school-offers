@@ -1,0 +1,13 @@
+name = "Umm Al-Qura University"
+country = "SA"
+website = "http://www.uqu.edu.sa/"
+
+[[offers]]
+name = "MATLAB software"
+category = "software"
+summary = "Free MATLAB software license and educational content via MathWorks partnership."
+who = "Umm Al-Qura University affiliates (students and staff) with a university email"
+how = "Register with your university email using the download link on the IT Deanship page."
+source = "https://uqu.edu.sa/en/it/MATLAB"
+checked = 2027-01-01
+found_by = "script"

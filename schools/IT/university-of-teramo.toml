@@ -1,0 +1,24 @@
+name = "University of Teramo"
+country = "IT"
+website = "http://www.unite.it/"
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "Seven free sanitary-pad dispensers installed across UniTE campuses (Teramo, Piano d'Accio, Avezzano, and Lanciano)."
+who = "University of Teramo academic community (students and staff)"
+how = "Use the free dispensers at Campus A. Saliceti, Veterinary Medicine campus, Avezzano, or Lanciano."
+source = "https://www.unite.it/UniTE/Servizi/Benessere_e_inclusione/Salute_e_prevenzione_in_ateneo"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Psychological counseling service"
+category = "health"
+summary = "Free 45-minute counseling sessions with licensed psychologists at the university clinic (Poliambulatorio)."
+who = "Enrolled UniTE students (degree, master's, PhD, single courses, specialization, mobility)"
+how = "Email counseling@unite.it to check available slots and book an appointment."
+limits = "45-minute sessions; maximum of 8 free sessions per student."
+source = "https://www.unite.it/UniTE/Servizi/Benessere_e_inclusione/Counseling_e_supporto_psicologico_per_gli_studenti_di_UniTe"
+checked = 2027-01-01
+found_by = "script"

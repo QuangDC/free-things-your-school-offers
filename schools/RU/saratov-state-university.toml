@@ -1,0 +1,14 @@
+name = "Saratov State University"
+country = "RU"
+website = "https://www.sgu.ru/"
+
+[[offers]]
+name = "Chardym sports and health camp voucher"
+category = "health"
+summary = "Annual voucher for the Chardym sports and health camp; provided free for state-funded students."
+who = "Saratov State University state-funded students (all study forms)"
+how = "Submit an application signed by the deputy dean and student union chair to Building 18, Room 209 (Ul. Zheleznodorozhnaya 72/74)."
+limits = "Once per year; within faculty quota; free for budget-funded students only."
+source = "https://www.sgu.ru/struktura/social/sportivno-ozdorovitelnyy-lager-chardym"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,25 @@
+name = "University of Applied Sciences Upper Austria"
+country = "AT"
+website = "https://www.fh-ooe.at/"
+
+[[offers]]
+name = "Book shipping (Kostenfreier Buchversand)"
+category = "library"
+summary = "Free shipping of library books within Austria to your address."
+who = "All students and staff of FH Upper Austria"
+how = "Order via PRIMO library search and enter your delivery address in the note field."
+limits = "Within Austria only."
+source = "https://fh-ooe.at/campus-hagenberg/bibliothek/bibliothek-hagenberg"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Thesis binding (Binden von Abschlussarbeiten)"
+category = "printing"
+summary = "Free Surebind binding for required thesis copies (up to 500 sheets of 80g/m² paper, takes ~15 min)."
+who = "Students at FH Upper Austria Hagenberg Campus"
+how = "Bring your finished printout to the library during opening hours."
+limits = "Required archival copies for final exams only; max 500 sheets 80g/m²."
+source = "https://fh-ooe.at/campus-hagenberg/bibliothek/bibliothek-hagenberg"
+checked = 2027-01-01
+found_by = "script"

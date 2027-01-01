@@ -1,0 +1,13 @@
+name = "Toin University of Yokohama"
+country = "JP"
+website = "https://toin.ac.jp/"
+
+[[offers]]
+name = "Counselling (学生相談)"
+category = "health"
+summary = "Confidential counselling with faculty, doctors and clinical psychologists on studies, careers, relationships or daily life."
+who = "Students of Toin University of Yokohama"
+how = "Contact the Student Support Department (045-974-5213)."
+source = "https://toin.ac.jp/univ/campuslife/counselor/"
+checked = 2027-01-01
+found_by = "script"

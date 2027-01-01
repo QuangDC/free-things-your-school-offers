@@ -1,0 +1,13 @@
+name = "IST-Hochschule für Management"
+country = "DE"
+website = "https://www.ist-hochschule.de/"
+
+[[offers]]
+name = "Psychological student counseling"
+category = "health"
+summary = "Free, confidential psychological counseling and coaching for study-related and personal issues."
+who = "IST-Hochschule students"
+how = "Arrange an appointment in person, by phone, or by emailing psychologische-beratung@ist-hochschule.de."
+source = "https://www.ist-hochschule.de/psychologische-beratungsstelle"
+checked = 2027-01-01
+found_by = "script"

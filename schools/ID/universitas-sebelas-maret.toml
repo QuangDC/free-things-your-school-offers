@@ -1,0 +1,14 @@
+name = "Universitas Sebelas Maret"
+country = "ID"
+website = "https://uns.ac.id/"
+
+[[offers]]
+name = "Campus shuttle bus (Bus Kampus UNS)"
+category = "transport"
+summary = "Free campus shuttle bus running between stops around Universitas Sebelas Maret."
+who = "All academic community members of UNS"
+how = "Wait at the nearest UNS campus bus stop."
+limits = "Operates Monday to Friday."
+source = "https://uns.ac.id/id/fasilitas-kampus/transportasi-kampus"
+checked = 2027-01-01
+found_by = "script"

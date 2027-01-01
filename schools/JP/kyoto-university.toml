@@ -1,0 +1,14 @@
+name = "Kyoto University"
+country = "JP"
+website = "http://www.kyoto-u.ac.jp/"
+
+[[offers]]
+name = "Katsura Exercise & Healing Room"
+category = "health"
+summary = "Free access to the Exercise and Healing Room at the Katsura Branch Health Management Office for physical and mental wellness."
+who = "Kyoto University students, staff, and researchers"
+how = "Check current availability on the Katsura Branch Health Management Office page."
+limits = "Subject to occasional closure."
+source = "https://www.kyoto-u.ac.jp/ja/education-campus/campuslife/health2"
+checked = 2027-01-01
+found_by = "script"

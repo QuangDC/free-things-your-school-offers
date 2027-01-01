@@ -1,0 +1,24 @@
+name = "Technical University of Applied Sciences Augsburg"
+country = "DE"
+website = "https://www.tha.de/"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free Microsoft software and developer tools (operating systems, development/education tools) for download."
+who = "Enrolled students, staff and faculty of TH Augsburg"
+how = "Sign in at the Azure Dev Tools for Teaching portal with your university email and IT ID password."
+limits = "Educational, teaching and learning use only; no commercial use; Microsoft Office not included."
+source = "https://www.tha.de/en/university/organisation/facilities/central-it/services/microsoft-azure-dev-tools-fuer-den-unterricht/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 suite on personal devices under the Microsoft Campus Agreement."
+who = "Students and staff of TH Augsburg"
+limits = "Personal devices."
+source = "https://www.tha.de/en/university/organisation/facilities/central-it/services/microsoft-azure-dev-tools-fuer-den-unterricht/"
+checked = 2027-01-01
+found_by = "script"

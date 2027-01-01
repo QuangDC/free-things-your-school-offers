@@ -1,0 +1,24 @@
+name = "Universität Hildesheim"
+country = "DE"
+website = "http://www.uni-hildesheim.de/"
+
+[[offers]]
+name = "Campus sport (Hochschulsport)"
+category = "other"
+summary = "Mostly free university sports programme offered each semester and during lecture-free periods."
+who = "Students and staff of University of Hildesheim and HAWK (no externals)"
+limits = "Mostly free; external guests are not permitted to participate."
+source = "https://www.uni-hildesheim.de/studium/studierende/uni-a-z/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Survey software (QuestorPro / Zensus 7)"
+category = "software"
+summary = "Free campus licence for Blubbsoft survey tools (QuestorPro, Zensus 7 and Datendestille) for course, thesis or research surveys."
+who = "Students and staff of the University of Hildesheim"
+how = "Request login credentials via the university evaluation software page."
+limits = "Login requires university network or VPN; unlimited installations."
+source = "https://www.uni-hildesheim.de/qualitaetsmanagement/evaluation/evaluationssoftware/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,12 @@
+name = "Business and Hotel Management School"
+country = "CH"
+website = "https://www.bhms.ch/"
+
+[[offers]]
+name = "Benedict Language Labs"
+category = "learning"
+summary = "Free access to language labs to practice languages you are learning."
+who = "Students of BHMS"
+source = "https://www.bhms.ch/your-life-at-bhms/our-facilities"
+checked = 2027-01-01
+found_by = "script"

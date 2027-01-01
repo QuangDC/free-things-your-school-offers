@@ -1,0 +1,14 @@
+name = "Institut polytechnique des sciences avancees"
+country = "FR"
+website = "http://www.ipsa.fr/"
+
+[[offers]]
+name = "Counselling (IPSA'Ensemble)"
+category = "health"
+summary = "Free, confidential psychological counselling in French and English, in person or via Teams."
+who = "Students of IPSA"
+how = "Book an appointment via the email listed on the health page."
+limits = "By appointment, Mondays or Thursdays 17:00-20:00."
+source = "https://www.ipsa.fr/vie-etudiante/sante-prevention-handicap/"
+checked = 2027-01-01
+found_by = "script"

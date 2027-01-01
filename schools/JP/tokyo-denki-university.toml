@@ -1,0 +1,14 @@
+name = "Tokyo Denki University"
+country = "JP"
+website = "http://www.dendai.ac.jp/"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe Creative Cloud Pro Plus (Acrobat, Photoshop, Illustrator, Premiere Pro, After Effects, Firefly, Express, etc.) including 1,000 monthly AI credits."
+who = "Undergrad and grad students of Tokyo Denki University (no research/non-degree students)"
+how = "Sign in to the Adobe Creative Cloud Desktop app with your university email (@ms.dendai.ac.jp)."
+limits = "Personal devices only (not shared multi-user PCs); excludes research and non-degree students."
+source = "https://www.mrcl.dendai.ac.jp/mrcl/it-service/software/adobe/"
+checked = 2027-01-01
+found_by = "script"

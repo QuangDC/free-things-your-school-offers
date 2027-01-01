@@ -1,0 +1,25 @@
+name = "Toho College of Music"
+country = "JP"
+website = "http://www.toho-music.ac.jp/"
+
+[[offers]]
+name = "Practice rooms (ピアノ練習室・レッスン室)"
+category = "other"
+summary = "Free use of piano practice rooms and lesson rooms (usage fee waived from April 1, 2026)."
+who = "All students of Toho College of Music"
+how = "Book via the facility reservation system (introduced mid-June 2026)."
+limits = "Piano rooms for all; lesson rooms for wind/string/percussion students or accompaniment; open Mon-Fri 7:30-21:00, Sat 7:30-20:00."
+source = "https://www.toho-music.ac.jp/college/campuslife/practiceroom.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling (カウンセラー室)"
+category = "health"
+summary = "Free, confidential counselling with clinical/certified psychologists on any personal, relationship or career concern."
+who = "University, graduate and junior college students (plus guardians and relevant staff)"
+how = "Visit the Counselor Room."
+limits = "Reservation priority; max ~40 min/session; open 8:30-16:00 (reception to 15:30), Mon/Tue/Thu at Kawagoe and Wed/Fri at Bunkyo."
+source = "https://www.toho-music.ac.jp/college/campuslife/counselorroom.html"
+checked = 2027-01-01
+found_by = "script"

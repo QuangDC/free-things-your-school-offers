@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-136 offers · 122 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+138 offers · 124 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -124,13 +124,15 @@
 
 - **American University in Cairo**: [Microsoft Copilot Chat](https://www.aucegypt.edu/digital-transformation/software-catalog/AI-tools) 🤖, [NotebookLM](https://www.aucegypt.edu/digital-transformation/software-catalog/AI-tools) 🤖
 
-## Germany · 5 schools
+## Germany · 7 schools
 
 - **Catholic University of Applied Social Sciences**: [KISSKI Chat-AI](https://www.khsb-berlin.de/hochschule/service/digitale-tools-und-it/digitaler-snack.html) 🤖
 - **Hochschule Wismar**: [KI-Chat (open source)](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
 - **Katholische Hochschule Nordrhein-Westfalen**: [LibreChat](https://katho-nrw.de/studium/innovative-lehre/digitale-angebote) 🤖, [Transcribe](https://katho-nrw.de/studium/innovative-lehre/digitale-angebote) 🤖
 - **Ludwig-Maximilians-Universität München**: [Grammarly](https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/it-services-division/it-servicedesk/zentrale-it-angebote/grammarly/) 🤖
 - **Tierärztliche Hochschule Hannover**: [Chat AI](https://www.tiho-hannover.de/universitaet/verwaltung/it-service/academic-cloud) 🤖
+- **University of Würzburg**: [AI Lab (KI-Lab der Universitätsbibliothek)](https://www.rz.uni-wuerzburg.de/dienste/shop/software/ki-gestuetzte-tools-an-der-jmu-informationen-und-orientierung-des-rechenzentrums/) 🤖
+- **Universität Hohenheim**: [University AI chat (KI-Chatdienst)](https://kim.uni-hohenheim.de/en/94939) 🤖
 
 ## Hong Kong · 1 school
 

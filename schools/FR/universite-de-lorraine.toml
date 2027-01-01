@@ -1,0 +1,24 @@
+name = "Université de Lorraine"
+country = "FR"
+website = "http://www.univ-lorraine.fr/"
+
+[[offers]]
+name = "Health care (SUMPPS)"
+category = "health"
+summary = "Free, confidential medical appointments with doctors, nurses or social assistants at Université de Lorraine SUMPPS health centres."
+who = "Students of Université de Lorraine"
+how = "Contact the SUMPPS centre nearest to your campus (Metz: 8:00-12:30, 13:00-17:00; Nancy: by appointment)."
+source = "https://www.univ-lorraine.fr/en/campus-life/health/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "STI screening (SUMPPS)"
+category = "health"
+summary = "Free, anonymous screening tests for STIs and AIDS through the addiction support and advice unit."
+who = "Students of Université de Lorraine"
+how = "Book an appointment at the Metz SUMPPS addiction support unit."
+limits = "Metz: by appointment; free anonymous screening on Tuesdays 13:30-16:00."
+source = "https://www.univ-lorraine.fr/en/campus-life/health/"
+checked = 2027-01-01
+found_by = "script"

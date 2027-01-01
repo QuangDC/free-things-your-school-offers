@@ -1,0 +1,14 @@
+name = "American University of Beirut"
+country = "LB"
+website = "https://www.aub.edu.lb/"
+
+[[offers]]
+name = "Printing"
+category = "printing"
+summary = "Monthly $10 free printing quota (~100 regular A4 pages at $0.10/page) at Olayan School of Business."
+who = "Active enrolled Olayan School of Business students at AUB"
+how = "Log in with your username and password to check and use your quota."
+limits = "Resets at the end of each month; double major students receive the quota from their primary faculty."
+source = "https://www.aub.edu.lb/osb/TradingRoom/Pages/Software-and-Technology.aspx"
+checked = 2027-01-01
+found_by = "script"

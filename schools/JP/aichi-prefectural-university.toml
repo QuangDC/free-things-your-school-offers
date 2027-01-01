@@ -1,0 +1,14 @@
+name = "Aichi Prefectural University"
+country = "JP"
+website = "http://www.aichi-pu.ac.jp/"
+
+[[offers]]
+name = "Psychiatric mental health consultation"
+category = "health"
+summary = "Consult a school psychiatrist about mental health concerns at no cost."
+who = "Students of Aichi Prefectural University"
+how = "Book in advance; held at Nagakute Campus on listed dates from 11:00 to 15:00."
+limits = "Up to 1 hour per person; reservation required; listed dates run through Jan 19, 2027."
+source = "https://www.aichi-pu.ac.jp/campus_life/counselor.html"
+checked = 2027-01-01
+found_by = "script"

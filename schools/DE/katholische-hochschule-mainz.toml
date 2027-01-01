@@ -1,0 +1,24 @@
+name = "Katholische Hochschule Mainz"
+country = "DE"
+website = "https://www.kh-mz.de/"
+
+[[offers]]
+name = "Campus sport (Unisport der JGU)"
+category = "other"
+summary = "Free access to the university sports programme at Johannes Gutenberg University Mainz."
+who = "Students of KH Mainz"
+how = "Register via the JGU Mainz Unisport portal linked from the university health page."
+source = "https://www.kh-mz.de/studium/im-studium/campus-und-leben/gesund-und-fit-im-studium"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Theatre tickets (Staatstheater Mainz)"
+category = "culture"
+summary = "Free tickets for performances at Staatstheater Mainz."
+who = "Students of KH Mainz"
+how = "Collect at the theatre box office with your student ID from 3 days before a performance."
+limits = "Available from 3 days before the show; excludes premieres and special events."
+source = "https://www.kh-mz.de/studium/im-studium/campus-und-leben/kulturelles"
+checked = 2027-01-01
+found_by = "script"

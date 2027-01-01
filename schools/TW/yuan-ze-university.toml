@@ -1,0 +1,13 @@
+name = "Yuan Ze University"
+country = "TW"
+website = "http://www.yzu.edu.tw/"
+
+[[offers]]
+name = "Office and antivirus software"
+category = "software"
+summary = "Free Microsoft Office and antivirus software downloads for current students."
+who = "Enrolled Yuan Ze University students with a portal account"
+how = "Log into https://vls.yzu.edu.tw/WebHD/ with your student account and password to download."
+source = "https://www.yzu.edu.tw/fresh/"
+checked = 2027-01-01
+found_by = "script"

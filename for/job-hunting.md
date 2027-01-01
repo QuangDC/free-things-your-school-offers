@@ -3,13 +3,13 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-486 offers · 443 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+490 offers · 447 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Interview Cake](https://education.github.com/pack): Practice for programming job interviews.
 
-## United States · 286 schools
+## United States · 287 schools
 
 - **Adelphi University**: [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
 - **Alabama A&M University**: [Career closet](https://www.aamu.edu/campus-life/student-activities/multicultural-affairs/career-closet.html) 🤖
@@ -61,6 +61,7 @@
 - **Clark State College**: [Career closet](https://www.clarkstate.edu/student-life/student-supports/basic-needs/) 🤖
 - **College of Charleston**: [LinkedIn Learning courses](https://charleston.edu/career-center/students.php) 🤖, [Coursera Career Academy](https://charleston.edu/it/empowering-students.php) 🤖
 - **College of The Albemarle**: [Virtual Job Shadow](https://www.albemarle.edu/student-resources/) 🤖, [Career closet](https://www.albemarle.edu/student-resources/) 🤖
+- **College of the Sequoias**: [Career closet](https://catalog.cos.edu/student-services/) 🤖
 - **Colorado State University**: [LinkedIn Learning](https://ascsu.colostate.edu/on-campus-benefits/)
 - **Community College of Allegheny County**: [LinkedIn Learning course catalog](https://helpcenter.ccac.edu/121164-linkedin-learning/accessing-linkedin-learning) 🤖
 - **Concordia University, St. Paul**: [Ignite leadership certificate program](https://www.csp.edu/student-life/) 🤖, [StrengthsFinder assessment](https://www.csp.edu/student-life/ignite-leadership-scholars/) 🤖
@@ -421,12 +422,13 @@
 
 - **Akaki Tsereteli State University**: [CV builder (CV სტუდიო)](https://job.atsu.edu.ge) 🤖
 
-## Germany · 4 schools
+## Germany · 5 schools
 
 - **Fachhochschule Erfurt**: [JobTeaser (Career Center)](https://www.fh-erfurt.de/karriere/career-center) 🤖
 - **Hochschule Bremen**: [Career Gate](https://www.hs-bremen.de/studieren/beratung-und-unterstuetzung/studienfinanzierung/) 🤖
 - **Hochschule der Medien Stuttgart**: [Study & Career coaching](https://hdm-stuttgart.de/im-studium/zusatzangebote-im-studium/study-career/) 🤖
 - **Leibniz Universität Hannover**: [Start-up support (Gründungsservice)](https://www.uni-hannover.de/studium/nach-dem-studium) 🤖
+- **Universität Hohenheim**: [LinkedIn Learning](https://kim.uni-hohenheim.de/en/94939) 🤖
 
 ## Ghana · 1 school
 
@@ -474,12 +476,14 @@
 - **Politecnico di Bari**: [Career Service](https://www.poliba.it/it/domande-frequenti-e-contatti) 🤖
 - **Roma Tre University**: [Help Desk Employment Contract](https://www.uniroma3.it/en/students/graduates/placement-and-career-services/certification-and-counselling/help-desk-employment-contract/) 🤖
 
-## Japan · 10 schools
+## Japan · 12 schools
 
 - **Ehime Prefectural University of Health Science**: [Career services (就職斡旋)](https://www.epu.ac.jp/career/) 🤖
 - **Fukushima Junior College**: [Civil service exam prep (公務員試験対策講座)](https://www.fukushima-college.ac.jp/career_support/) 🤖
 - **Kio University**: [Aptitude test prep (適性検査対策)](https://www.kio.ac.jp/career/support/career/) 🤖
 - **Kyoritsu Women's University**: [Resume and envelope (履歴書・自己紹介書)](http://www.kyoritsu-wu.ac.jp/career/message/students/) 🤖
+- **Musashino Academia Musicae**: [Extracurricular courses (課外講座)](https://www.musashino-music.ac.jp/students/scholarship/) 🤖
+- **Niigata Sangyo University**: [Civil service exam prep (公務員試験対策セミナー)](https://www.nsu.ac.jp/career/student/license-seminar/) 🤖
 - **Professional University of Information and Management for Innovation**: [Startup mailbox at Sumida Campus](https://www.i-u.ac.jp/support/career-paths/) 🤖
 - **Seiwa Gakuen College**: [Certification prep courses (特別講座)](http://www.seiwa.ac.jp/career/free) 🤖
 - **Shizuoka Eiwa Gakuin University**: [Free job placement (無料職業紹介)](https://www.shizuoka-eiwa.ac.jp/career/student-info.html) 🤖

@@ -1,0 +1,13 @@
+name = "Hochschule RheinMain"
+country = "DE"
+website = "https://www.hs-rm.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free use of Microsoft 365 on personal devices under a campus agreement."
+who = "RheinMain University of Applied Sciences students and employees"
+how = "Follow the student installation guide in the IT Service Portal."
+source = "https://www.hs-rm.de/en/about-us/organization/university-administration/it-and-media-center/it-services-at-a-glance"
+checked = 2027-01-01
+found_by = "script"

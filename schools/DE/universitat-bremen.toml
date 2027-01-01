@@ -1,0 +1,23 @@
+name = "Universität Bremen"
+country = "DE"
+website = "https://www.uni-bremen.de/"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Free Citavi reference management rental licence for students."
+who = "Students of the University of Bremen"
+limits = "Rental licence."
+source = "https://www.uni-bremen.de/dezernat8/basisdienste/weitere-it-dienste/software-angebote-in-der-uni-bremen"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "software"
+summary = "Free Microsoft software including Windows upgrade, Access, Project, Visio and Visual Studio (not Office)."
+who = "Students in Faculties (Fachbereiche) 1-5 and 7 at University of Bremen"
+limits = "Faculties 1-5 and 7 only; non-commercial use only; Microsoft Office not included."
+source = "https://www.uni-bremen.de/dezernat8/basisdienste/weitere-it-dienste/software-angebote-in-der-uni-bremen"
+checked = 2027-01-01
+found_by = "script"

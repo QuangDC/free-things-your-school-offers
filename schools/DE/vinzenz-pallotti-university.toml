@@ -1,0 +1,13 @@
+name = "Vinzenz Pallotti University"
+country = "DE"
+website = "https://www.vp-uni.de/"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Free campus licence for Citavi reference management and knowledge organisation software."
+who = "All members of Vinzenz Pallotti University"
+how = "Download the demo version and activate using the campus licence with your university email address."
+source = "https://vp-uni.de/leben-campus/bibliothek/datenbanken/"
+checked = 2027-01-01
+found_by = "script"

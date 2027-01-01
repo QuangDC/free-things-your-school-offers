@@ -1,0 +1,14 @@
+name = "Chiba University"
+country = "JP"
+website = "http://www.chiba-u.ac.jp/"
+
+[[offers]]
+name = "English House"
+category = "learning"
+summary = "Free individual English lessons and workshops with teachers, plus conversation sessions with student assistants, iPads, books and magazines."
+who = "Students of Chiba University"
+how = "Visit General Student Service Center 2F on weekdays 9:00-18:00 (reservations for individual conversation)."
+limits = "Open weekdays 9:00-18:00."
+source = "https://www.chiba-u.ac.jp/e/campus-life/facilities/"
+checked = 2027-01-01
+found_by = "script"

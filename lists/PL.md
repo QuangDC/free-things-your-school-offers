@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Poland
 
-**36 offers · 24 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**37 offers · 25 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -11,6 +11,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Bydgoszcz University of Science and Technology](PL/bydgoszcz-university-of-science-and-technology.md)** · 2 offers
 - **[Cardinal Stefan Wyszynski University in Warsaw](PL/cardinal-stefan-wyszynski-university-in-warsaw.md)** (Uniwersytet Kardynała Stefana Wyszyńskiego w Warszawie) · 2 offers, 2 software and subscriptions
 - **[Chopin University of Music](PL/chopin-university-of-music.md)** · 1 offer
+- **[Cracow University of Technology](PL/cracow-university-of-technology.md)** · 1 offer, 1 software and subscriptions
 - **[Fine Arts Academy in Gdansk](PL/fine-arts-academy-in-gdansk.md)** · 1 offer
 - **[Helena Chodkowska University of Technology and Economics](PL/helena-chodkowska-university-of-technology-and-economics.md)** · 2 offers
 - **[Jan Kochanowski University](PL/jan-kochanowski-university.md)** (Uniwersytet Jana Kochanowskiego w Kielcach) · 1 offer, 1 software and subscriptions

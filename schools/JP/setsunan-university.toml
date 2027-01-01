@@ -1,0 +1,14 @@
+name = "Setsunan University"
+country = "JP"
+website = "http://www.setsunan.ac.jp/"
+
+[[offers]]
+name = "Counselling (学生相談室)"
+category = "health"
+summary = "Confidential counselling with specialist counsellors such as clinical psychologists, plus psychological tests and stress checks."
+who = "Enrolled students (parents may also consult)"
+how = "Reserve in person or by phone at your campus Student Counselling Room (Neyagawa: 072-839-9105; Hirakata: 072-896-5431)."
+limits = "Reservation required; in principle 50 minutes per session; generally at the campus you attend."
+source = "https://www.setsunan.ac.jp/campus-life/health/consultation/"
+checked = 2027-01-01
+found_by = "script"

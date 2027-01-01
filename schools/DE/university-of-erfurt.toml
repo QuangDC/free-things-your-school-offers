@@ -1,0 +1,36 @@
+name = "University of Erfurt"
+country = "DE"
+website = "https://www.uni-erfurt.de/"
+
+[[offers]]
+name = "Counselling (Psychosoziale Beratung)"
+category = "health"
+summary = "Free psychosocial counselling with neutral advisors for study-related problems and personal conflicts. Also available in English on request."
+who = "All students at higher education institutions in Thuringia"
+how = "Contact the Psychosoziale Beratung (PSB) via the university advising page."
+limits = "Available in English on request."
+source = "https://www.uni-erfurt.de/studium/beratungsangebote/studienberatung"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Legal help (Rechtsberatung)"
+category = "other"
+summary = "Free legal advice provided by independent lawyers through Studierendenwerk."
+who = "All students of the University of Erfurt"
+how = "Contact the Studierendenwerk legal advice service listed on the advising page."
+limits = "Held during the lecture period only."
+source = "https://www.uni-erfurt.de/studium/beratungsangebote/studienberatung"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Household goods lending (Puzzlekiste)"
+category = "other"
+summary = "Borrow or drop off pots, dishes, towels and other household items free of charge."
+who = "International students at the University of Erfurt (all students/staff may donate)"
+how = "Book an appointment and visit the Puzzlekiste in building C07, room 3b/-112."
+limits = "Borrowing is aimed at international students; subject to availability; appointment required."
+source = "https://www.uni-erfurt.de/studium/vor-dem-studium/wohnen"
+checked = 2027-01-01
+found_by = "script"

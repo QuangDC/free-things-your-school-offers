@@ -1,0 +1,21 @@
+name = "Temple University, Japan Campus"
+country = "JP"
+website = "http://www.tuj.ac.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential counselling in English and Japanese, including individual sessions, drop-in hours, psychiatric referrals and workshops."
+who = "Students of Temple University, Japan Campus"
+source = "https://www.tuj.ac.jp/ug/about/campus-life"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Read & Write"
+category = "software"
+summary = "Text-to-speech program for PDF and Word files with highlight extraction and vocabulary list builder."
+who = "All Temple University students"
+source = "https://www.tuj.ac.jp/services/drs/for-students/assistive-technology"
+checked = 2027-01-01
+found_by = "script"

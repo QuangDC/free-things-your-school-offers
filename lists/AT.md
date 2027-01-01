@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Austria
 
-**42 offers · 18 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**44 offers · 19 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -16,6 +16,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Technische Universität Graz](AT/technische-universitat-graz.md)** · 1 offer
 - **[Technische Universität Wien](AT/technische-universitat-wien.md)** · 1 offer
 - **[UMIT TIROL](AT/umit-tirol.md)** · 2 offers, 2 software and subscriptions
+- **[University of Applied Sciences Upper Austria](AT/university-of-applied-sciences-upper-austria.md)** · 2 offers
 - **[University of Applied Sciences Wiener Neustadt](AT/university-of-applied-sciences-wiener-neustadt.md)** · 1 offer
 - **[University of Art and Design Linz](AT/university-of-art-and-design-linz.md)** (Universität für künstlerische und industrielle Gestaltung Linz) · 6 offers, 6 software and subscriptions
 - **[University of Graz](AT/university-of-graz.md)** (Universität Graz) · 6 offers, 6 software and subscriptions

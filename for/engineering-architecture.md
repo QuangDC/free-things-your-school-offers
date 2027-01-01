@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-290 offers · 205 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+298 offers · 213 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -208,22 +208,28 @@
 - **Aalto University**: [MATLAB](https://www.aalto.fi/en/services/free-software-for-home-computers) 🤖
 - **South Eastern Finland University of Applied Sciences**: [Autodesk software](https://www.xamk.fi/koulutus/opiskelijalle/uusi-opiskelija/oman-tietokoneen-laitesuositus/) 🤖
 
-## Germany · 17 schools
+## Germany · 23 schools
 
 - **Duale Hochschule Baden-Württemberg Heidenheim**: [MATLAB](https://www.heidenheim.dhbw.de/service-einrichtungen/it-service-center) 🤖
 - **Duale Hochschule Baden-Württemberg Villingen-Schwenningen**: [MATLAB](https://www.dhbw-vs.de/en/about-us/central-departments/it-service-center/software-24610139.html) 🤖
 - **Eberhard Karls Universität Tübingen**: [MATLAB](https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/matlab-einzelplatzlizenz/) 🤖
 - **Fachhochschule Erfurt**: [ArcGIS](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software-fuer-studierende) 🤖, [MATLAB](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software) 🤖
 - **Friedrich-Schiller-Universität Jena**: [ArcGIS Pro](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [LabVIEW](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [MATLAB](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖, [SOLIDWORKS](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖
+- **Hochschule Albstadt-Sigmaringen**: [MATLAB](https://www.hs-albsig.de/hochschule/verwaltung/informationszentrum/informationstechnik/matlab/) 🤖
 - **Hochschule Bremen**: [MATLAB](https://www.hs-bremen.de/studieren/im-studium/zugaenge-und-portale/) 🤖
+- **Hochschule für Technik und Wirtschaft Berlin**: [MATLAB](https://www.f1.htw-berlin.de/it-serviceportal/software/matlab) 🤖
 - **Hochschule Osnabrück**: [MATLAB](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖
 - **Hochschule Wismar**: [MATLAB](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
 - **Hochschule Zittau/Görlitz (FH)**: [MATLAB](https://hrz.hszg.de/hard-software/software-fuer-studierende) 🤖
 - **HTWK Leipzig**: [MATLAB](https://itsz.htwk-leipzig.de/dienste/software/matlab) 🤖
 - **RPTU Kaiserslautern-Landau**: [MATLAB](https://rz.rptu.de/dienstleistungen/software-lizenzen/matlab) 🤖
+- **Ruhr-Universität Bochum**: [MATLAB](https://www.it-services.ruhr-uni-bochum.de/services/software/matlab_simulink.html.de) 🤖
 - **Technische Hochschule Ulm**: [LabVIEW](https://www.thu.de/en/studies/at-university/it-services) 🤖, [MATLAB](https://www.thu.de/en/studies/at-university/it-services) 🤖, [Simulink](https://www.thu.de/en/studies/at-university/it-services) 🤖
 - **Technische Universität Berlin**: [MATLAB](https://www.tu.berlin/en/campusmanagement/about/legal-provisions/framework-contracts-software-licensing-conditions/mathworks-campus-license) 🤖, [Simulink](https://www.tu.berlin/en/campusmanagement/about/legal-provisions/framework-contracts-software-licensing-conditions/mathworks-campus-license) 🤖
 - **University of Duisburg-Essen**: [MATLAB](https://www.uni-due.de/zim/services/software/matlab) 🤖
+- **University of Wuppertal**: [MATLAB](https://zim.uni-wuppertal.de/de/unsere-dienste/software/lizenzen/matlab/) 🤖
+- **University of Würzburg**: [ArcGIS Online](https://www.rz.uni-wuerzburg.de/en/services/shop/software-for-students/) 🤖
+- **Universität Hohenheim**: [ArcGIS](https://kim.uni-hohenheim.de/en/94939) 🤖
 - **Universität Rostock**: [MATLAB](https://www.itmz.uni-rostock.de/anwendungen/software/rahmenvertraege/matlab-/-simulink/) 🤖
 - **Universität Siegen**: [MATLAB](https://www.uni-siegen.de/en/nt/licenses) 🤖
 - **Universität Stuttgart**: [ArcGIS Pro](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/) 🤖, [SolidWorks](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/) 🤖, [Creo](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/) 🤖, [MATLAB](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/) 🤖, [Simulink](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/) 🤖
@@ -260,9 +266,10 @@
 - **The University of Tokyo**: [MATLAB campus-wide licence](https://utelecon.adm.u-tokyo.ac.jp/en/matlab/)
 - **Yokohama National University**: [AutoCAD](https://itsc.ynu.ac.jp/class/software_list.html) 🤖
 
-## Netherlands · 2 schools
+## Netherlands · 3 schools
 
 - **Delft University of Technology**: [MATLAB](https://www.tudelft.nl/en/student/my-study-me/study-tools/software) 🤖, [LabVIEW](https://www.tudelft.nl/en/student/my-study-me/study-tools/software) 🤖
+- **Fontys University of Applied Sciences**: [3D printing at Makersplayce](https://www.fontys.nl/en/About-Fontys/Fontys-Technology/Facilities-and-learning-environment.htm) 🤖
 - **University of Twente**: [MATLAB](https://www.utwente.nl/en/service-portal/hardware-software-network/software) 🤖
 
 ## Nigeria · 1 school
@@ -290,6 +297,10 @@
 
 - **Technical University of Iasi**: [MATLAB](https://dicd.tuiasi.ro/ro/) 🤖
 - **Transilvania University of Brasov**: [MATLAB](https://unitbv.ro/servicii-it.html) 🤖
+
+## Saudi Arabia · 1 school
+
+- **Umm Al-Qura University**: [MATLAB software](https://uqu.edu.sa/en/it/MATLAB) 🤖
 
 ## Singapore · 1 school
 

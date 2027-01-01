@@ -1,0 +1,25 @@
+name = "Fontys University of Applied Sciences"
+country = "NL"
+website = "https://www.fontys.nl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 cloud environment with OneDrive (50 GB) and desktop/mobile app installation."
+who = "Students and course participants of Fontys"
+how = "Sign in at m365.cloud.microsoft/apps using your Fontys account credentials."
+limits = "Install on max 5 laptops/smartphones; access lasts while enrolled."
+source = "https://www.fontys.nl/Fontys-Helpt/Praktische-informatie-1/Hulp-bij-IT-vragen/Office-365-1.htm"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "3D printing at Makersplayce"
+category = "hardware"
+summary = "Free use of nearly 30 3D printers (Ultimakers, BambuLabs and a Nexa resin printer) for study projects."
+who = "Students of Fontys Technology"
+how = "Submit a 3D print order form through the Makersplayce portal."
+limits = "Free for study projects only; private projects are charged material costs."
+source = "https://www.fontys.nl/en/About-Fontys/Fontys-Technology/Facilities-and-learning-environment.htm"
+checked = 2027-01-01
+found_by = "script"

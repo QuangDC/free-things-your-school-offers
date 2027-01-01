@@ -1,0 +1,13 @@
+name = "Shikoku University"
+country = "JP"
+website = "http://www.shikoku-u.ac.jp/"
+
+[[offers]]
+name = "Campus shuttle bus (スクールバス)"
+category = "transport"
+summary = "Three large shuttle buses running free between Shikoku University and Shikoku University Koryu Plaza (JR Tokushima Station West), about 10 minutes."
+who = "Students of Shikoku University"
+how = "Check the shuttle bus timetable and board at the university or Koryu Plaza."
+source = "https://www.shikoku-u.ac.jp/campus-life/consultation/life/access/"
+checked = 2027-01-01
+found_by = "script"

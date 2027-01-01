@@ -1,0 +1,13 @@
+name = "Munich Business School"
+country = "DE"
+website = "https://www.munich-business-school.de/"
+
+[[offers]]
+name = "German A1.1 course (Deutschkurs)"
+category = "learning"
+summary = "Optional beginner German language course (6 ECTS) offered alongside the Pre-Master programme."
+who = "Pre-Master students at Munich Business School"
+limits = "Optional add-on for Pre-Master students (German A1.1)."
+source = "https://www.munich-business-school.de/master/pre-master"
+checked = 2027-01-01
+found_by = "script"

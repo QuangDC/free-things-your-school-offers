@@ -1,0 +1,14 @@
+name = "Nara Medical University"
+country = "JP"
+website = "http://www.naramed-u.ac.jp/"
+
+[[offers]]
+name = "Unsubscribed journal PDFs (未購読電子ジャーナル無償)"
+category = "library"
+summary = "Library covers pay-per-view fees for full-text PDFs from selected unsubscribed electronic journals."
+who = "Students and staff of Nara Medical University"
+how = "Email getppv@naramed-u.ac.jp with subject 'PPV入手費用無償提供希望' and your student/staff ID."
+limits = "Up to 5 articles per day; excludes open access or already subscribed titles; ends if publisher quota is reached."
+source = "http://www.naramed-u.ac.jp/library/riyoannai/gakunaimuke/getppv.html"
+checked = 2027-01-01
+found_by = "script"

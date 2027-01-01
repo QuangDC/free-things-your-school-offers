@@ -1,0 +1,14 @@
+name = "Osaka College of Music"
+country = "JP"
+website = "http://www.daion.ac.jp/"
+
+[[offers]]
+name = "Counselling (心の相談室)"
+category = "health"
+summary = "Free, confidential counselling room for any university life or personal worries."
+who = "Students of Osaka College of Music"
+how = "Book through the university portal system (dates are posted on campus noticeboards)."
+limits = "Reservation required; open only 3 days per month from 12:00 to 16:00."
+source = "https://www.daion.ac.jp/student/follow/"
+checked = 2027-01-01
+found_by = "script"

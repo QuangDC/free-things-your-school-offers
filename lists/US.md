@@ -1,11 +1,12 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # United States
 
-**6081 offers · 1750 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**6091 offers · 1753 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
 - **[A.T. Still University](US/a-t-still-university.md)** · 4 offers, 1 software and subscriptions
+- **[Aaniiih Nakoda College](US/aaniiih-nakoda-college.md)** · 4 offers
 - **[Abraham Baldwin Agricultural College](US/abraham-baldwin-agricultural-college.md)** · 6 offers, 1 software and subscriptions
 - **[Academy of Art University](US/academy-of-art-university.md)** · 1 offer
 - **[Adams State University](US/adams-state-university.md)** · 1 offer
@@ -319,6 +320,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[College of the Desert](US/college-of-the-desert.md)** · 3 offers, 1 software and subscriptions
 - **[College of the Mainland](US/college-of-the-mainland.md)** · 1 offer, 1 software and subscriptions
 - **[College of the Redwoods](US/college-of-the-redwoods.md)** · 3 offers, 1 software and subscriptions
+- **[College of the Sequoias](US/college-of-the-sequoias.md)** · 5 offers, 1 software and subscriptions
 - **[College of the Siskiyous](US/college-of-the-siskiyous.md)** · 6 offers, 1 software and subscriptions
 - **[College of William and Mary](US/college-of-william-and-mary.md)** · 5 offers
 - **[College of Wooster](US/college-of-wooster.md)** · 5 offers, 3 software and subscriptions
@@ -1709,6 +1711,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Western Technical College](US/western-technical-college.md)** · 3 offers, 1 software and subscriptions
 - **[Western University of Health Sciences](US/western-university-of-health-sciences.md)** · 3 offers
 - **[Western Washington University](US/western-washington-university.md)** · 2 offers
+- **[Westminster College of New Wilmington](US/westminster-college-of-new-wilmington.md)** · 1 offer
 - **[Westminster University](US/westminster-university.md)** · 4 offers, 1 software and subscriptions
 - **[Wharton County Junior College](US/wharton-county-junior-college.md)** · 2 offers
 - **[White Mountains Community College](US/white-mountains-community-college.md)** · 5 offers

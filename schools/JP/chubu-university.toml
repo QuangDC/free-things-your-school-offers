@@ -1,0 +1,13 @@
+name = "Chubu University"
+country = "JP"
+website = "http://www.chubu.ac.jp/"
+
+[[offers]]
+name = "Museum entry (徳川美術館・提携施設)"
+category = "culture"
+summary = "Free admission to the Tokugawa Art Museum (and Hosa Library), normally 1,200 yen for university students, through Chubu University's affiliated facilities."
+who = "Current students of Chubu University"
+how = "Show your student ID at the ticket booth."
+source = "https://www.chubu.ac.jp/student-life/support/affiliated-museum/"
+checked = 2027-01-01
+found_by = "script"

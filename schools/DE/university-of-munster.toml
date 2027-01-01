@@ -1,0 +1,23 @@
+name = "University of Münster"
+country = "DE"
+website = "http://www.uni-muenster.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 web apps and desktop software (Word, Excel, PowerPoint, Outlook, Teams, SharePoint, OneNote)."
+who = "Enrolled students and active staff of the University of Münster"
+how = "Register for Microsoft Entra via the IT Portal, then download from the Microsoft online portal."
+limits = "License for max 5 devices; device must connect to the internet at least monthly; access ends upon de-registration."
+source = "https://www.uni-muenster.de/IT/en/services/arbeitsplatz/software/office365.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Software training courses (Softwareschulungen)"
+category = "learning"
+summary = "Free compact training courses covering over 20 software topics such as Word, Excel, Photoshop, Citavi and SPSS."
+who = "Students of the University of Münster"
+source = "https://www.uni-muenster.de/IT/erstis/index.html"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,25 @@
+name = "Hochschule Bonn-Rhein-Sieg"
+country = "DE"
+website = "https://www.h-brs.de/"
+
+[[offers]]
+name = "SciFlow"
+category = "software"
+summary = "Free academic writing and formatting tool licence during your studies."
+who = "Students of Hochschule Bonn-Rhein-Sieg"
+how = "Access via the university's e-learning tools page."
+limits = "Valid during your studies."
+source = "https://www.h-brs.de/de/bib/e-learning-tools-fuer-studierende"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Sciebo"
+category = "storage"
+summary = "Free Sciebo cloud storage licence during your studies."
+who = "Students of Hochschule Bonn-Rhein-Sieg"
+how = "Access via the university's e-learning tools page."
+limits = "Valid during your studies."
+source = "https://www.h-brs.de/de/bib/e-learning-tools-fuer-studierende"
+checked = 2027-01-01
+found_by = "script"

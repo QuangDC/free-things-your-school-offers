@@ -1,0 +1,14 @@
+name = "Universidade Fernando Pessoa"
+country = "PT"
+website = "http://www.ufp.pt/"
+
+[[offers]]
+name = "Counselling (Gabinete de Psicologia)"
+category = "health"
+summary = "Free, confidential psychological counselling and psychotherapeutic support."
+who = "Students and staff of Universidade Fernando Pessoa"
+how = "Contact Rua Delfim Maia, 334, Porto or call (+351) 22 507 1317."
+limits = "Open Tue & Thu 17:00-20:00 and Wed 08:00-11:00 only."
+source = "https://www.ufp.pt/servicos-de-saude/"
+checked = 2027-01-01
+found_by = "script"

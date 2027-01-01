@@ -3,7 +3,7 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-161 offers · 150 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+164 offers · 153 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -152,23 +152,26 @@
 - **Nantes Université**: [Legal help](https://www.univ-nantes.fr/vie-de-campus/aides-sociales-financieres/consultations-gratuites-avec-des-avocates-et-avocats-specialises) 🤖
 - **Université Paris-Est Créteil**: [Legal advice (Permanence juridique)](https://www.u-pec.fr/fr/vie-de-campus/social/permanence-juridique-de-lupec-consultation-gratuite-et-anonyme) 🤖
 
-## Germany · 6 schools
+## Germany · 8 schools
 
+- **Hochschule für Gestaltung Schwäbisch Gmünd**: [Legal help](https://www.hfg-gmuend.de/en/studium/financial-aid-and-advisory-services) 🤖
 - **Hochschule für Musik Detmold**: [Legal advice on abuse of power](https://www.hfm-detmold.de/beratung/hilfe/) 🤖
 - **Hochschule für Musik Trossingen**: [Legal help (Rechtsberatung)](https://www.hfm-trossingen.de/infothek/studierendenwerk) 🤖
 - **Konrad Wolf Film University of Babelsberg**: [Themis psychological & legal advice](https://www.filmuniversitaet.de/en/about-us/counseling-support/translate-to-englisch-gleichstellung-diversitaet-antidiskriminierung) 🤖
 - **Staatliche Studienakademie Dresden**: [Legal help (Rechtsberatung)](https://www.dhsn.de/dresden/fuer-studierende/beratungsangebote-des-studentenwerks-dresden) 🤖
 - **Technical University of Munich**: [Student legal advisory service](https://www.studierendenwerk-muenchen-oberbayern.de/en/advice-and-counselling/legal-advisory-service/)
+- **University of Erfurt**: [Legal help (Rechtsberatung)](https://www.uni-erfurt.de/studium/beratungsangebote/studienberatung) 🤖
 - **Universität Bayreuth**: [Legal advice (Kostenlose Rechtsberatung)](https://www.uni-bayreuth.de/services-studierende) 🤖
 
 ## India · 1 school
 
 - **Miranda House**: [Legal help](https://www.mirandahouse.ac.in/studentlife/legalcounselling.php) 🤖
 
-## Japan · 2 schools
+## Japan · 3 schools
 
 - **Hosei University**: [Legal consultation (法律相談)](https://www.hosei.ac.jp/campuslife/support/sodanmadoguchi/gakusei-sodanshitsu/) 🤖
 - **Seijo University**: [Student legal consultation (学生法律相談)](https://www.seijo.ac.jp/students/campus-life/law-service/index.html) 🤖
+- **Tama Art University**: [Legal help (弁護士による法律相談)](https://www.tamabi.ac.jp/for-students/legal/) 🤖
 
 ## Latvia · 1 school
 

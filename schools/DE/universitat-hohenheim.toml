@@ -1,0 +1,58 @@
+name = "Universität Hohenheim"
+country = "DE"
+website = "http://www.uni-hohenheim.de/"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online courses in business, technology, creativity and soft skills, licensed by the university."
+who = "Students of the University of Hohenheim"
+how = "Access via the KIM IT services portal."
+limits = "For use as part of your studies."
+source = "https://kim.uni-hohenheim.de/en/94939"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Labster"
+category = "learning"
+summary = "Access to virtual laboratories to supplement teaching, lab work and practising methods."
+who = "Students of the University of Hohenheim"
+how = "Access via the KIM IT services portal."
+limits = "For use as part of your studies."
+source = "https://kim.uni-hohenheim.de/en/94939"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "University AI chat (KI-Chatdienst)"
+category = "ai"
+summary = "AI chat service of the University of Hohenheim providing ChatGPT and open-source models."
+who = "Students of the University of Hohenheim"
+how = "Access via the KIM IT services portal."
+limits = "For use as part of your studies."
+source = "https://kim.uni-hohenheim.de/en/94939"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "ArcGIS"
+category = "software"
+summary = "ArcGIS geographic information system to collect, edit, organize and analyze geographical data."
+who = "Students of the University of Hohenheim"
+how = "Access via the KIM IT services portal."
+limits = "For use as part of your studies."
+source = "https://kim.uni-hohenheim.de/en/94939"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Think-cell"
+category = "software"
+summary = "Add-in for creating professional charts quickly in Excel and PowerPoint."
+who = "Students of the University of Hohenheim"
+how = "Access via the KIM IT services portal."
+limits = "For use as part of your studies."
+source = "https://kim.uni-hohenheim.de/en/94939"
+checked = 2027-01-01
+found_by = "script"

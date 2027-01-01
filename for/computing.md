@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-159 offers · 85 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+161 offers · 87 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -160,13 +160,15 @@
 
 - **Université d'Angers**: [Azure Dev Tools for Teaching](https://www.univ-angers.fr/fr/vie-des-campus/numerique/materiels-et-logiciels.html) 🤖
 
-## Germany · 6 schools
+## Germany · 8 schools
 
 - **Fachhochschule Erfurt**: [Azure Dev Tools for Teaching](https://www.fh-erfurt.de/zentrale-einrichtungen/hochschulrechenzentrum/software) 🤖
 - **Hochschule Osnabrück**: [Microsoft Azure Dev Tools for Teaching](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖, [Virtual desktops](https://www.hs-osnabrueck.de/en/servicedesk/other-it-services/) 🤖
 - **Hochschule Wismar**: [Microsoft Azure Dev Tools for Teaching](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/software-und-lizenzen/microsoft-azure-dev-tools-for-teaching/) 🤖, [VMware Horizon](https://www.hs-wismar.de/hochschule/einrichtungen/itsmz/it-info/) 🤖
 - **Hochschule Worms**: [Microsoft Azure Dev Tools for Teaching](https://www.hs-worms.de/en/rechenzentrum/rz-faq/microsoft-azure-dev-tools-for-teaching/) 🤖
+- **Technical University of Applied Sciences Augsburg**: [Microsoft Azure Dev Tools for Teaching](https://www.tha.de/en/university/organisation/facilities/central-it/services/microsoft-azure-dev-tools-fuer-den-unterricht/) 🤖
 - **University of Duisburg-Essen**: [Microsoft Azure Dev Tools for Teaching](https://www.uni-due.de/zim/services/software/microsoft-produkte.php) 🤖
+- **Universität Bremen**: [Microsoft Azure Dev Tools for Teaching](https://www.uni-bremen.de/dezernat8/basisdienste/weitere-it-dienste/software-angebote-in-der-uni-bremen) 🤖
 - **Westfälische Hochschule**: [Azure Dev Tools for Teaching](https://www.w-hs.de/win/service/softwarelizenzen/) 🤖, [Microsoft Azure software (Azure-Programm)](https://www.w-hs.de/win/service/softwarelizenzen/) 🤖
 
 ## Greece · 3 schools

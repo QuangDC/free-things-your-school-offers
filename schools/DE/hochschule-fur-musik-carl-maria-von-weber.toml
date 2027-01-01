@@ -1,0 +1,14 @@
+name = "Hochschule für Musik Carl Maria von Weber"
+country = "DE"
+website = "https://www.hfmdd.de/"
+
+[[offers]]
+name = "Admission to HfM Dresden events"
+category = "culture"
+summary = "Free admission to concerts and events hosted by HfM Dresden on its own premises."
+who = "Students and apprentices at all higher education institutions in Dresden"
+how = "Show your student ID at the box office."
+limits = "Events held on HfM Dresden premises only."
+source = "https://www.hfmdd.de/en/visit/students-at-dresden-education-institutions"
+checked = 2027-01-01
+found_by = "script"

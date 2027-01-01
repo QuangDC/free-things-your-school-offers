@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Brazil
 
-**50 offers · 39 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**53 offers · 41 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -14,6 +14,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Centro Universitário do Cerrado Patrocínio](BR/centro-universitario-do-cerrado-patrocinio.md)** · 1 offer
 - **[Centro Universitário Filadélfia](BR/centro-universitario-filadelfia.md)** · 2 offers
 - **[Centro Universitário Octávio Bastos](BR/centro-universitario-octavio-bastos.md)** · 2 offers
+- **[FAAP - Fundação Armando Alvares Penteado](BR/faap-fundacao-armando-alvares-penteado.md)** · 1 offer
 - **[Federal Institute of Mato Grosso](BR/federal-institute-of-mato-grosso.md)** (Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso) · 1 offer
 - **[Fundação Hermínio Ometto (FHO)](BR/fundacao-herminio-ometto-fho.md)** · 3 offers
 - **[Mato Grosso do Sul State University](BR/mato-grosso-do-sul-state-university.md)** (Universidade Estadual de Mato Grosso do Sul) · 1 offer, 1 software and subscriptions
@@ -35,6 +36,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Universidade Federal do Estado do Rio de Janeiro (UNIRIO)](BR/universidade-federal-do-estado-do-rio-de-janeiro-unirio.md)** · 1 offer, 1 software and subscriptions
 - **[Universidade Federal do Paraná](BR/universidade-federal-do-parana.md)** · 1 offer
 - **[Universidade Federal do Rio de Janeiro](BR/universidade-federal-do-rio-de-janeiro.md)** · 1 offer
+- **[Universidade Federal do Rio Grande](BR/universidade-federal-do-rio-grande.md)** · 2 offers
 - **[Universidade Federal Fluminense](BR/universidade-federal-fluminense.md)** · 1 offer
 - **[Universidade Federal Rural do Semi-Árido](BR/universidade-federal-rural-do-semi-arido.md)** · 1 offer
 - **[Universidade Municipal de São Caetano do Sul](BR/universidade-municipal-de-sao-caetano-do-sul.md)** · 2 offers, 1 software and subscriptions

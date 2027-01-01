@@ -1,0 +1,14 @@
+name = "Technische Universität Chemnitz"
+country = "DE"
+website = "http://www.tu-chemnitz.de/"
+
+[[offers]]
+name = "OriginPro"
+category = "software"
+summary = "OriginPro visualization and graphics software for home use."
+who = "Students and staff of TU Chemnitz"
+how = "Obtain through the URZ Software@Home portal."
+limits = "A special serial number is required."
+source = "https://www.tu-chemnitz.de/urz/software/homesoft.php"
+checked = 2027-01-01
+found_by = "script"

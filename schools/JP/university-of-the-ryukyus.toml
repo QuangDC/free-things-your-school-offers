@@ -1,0 +1,25 @@
+name = "University of the Ryukyus"
+country = "JP"
+website = "http://www.u-ryukyu.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Apps for Enterprise (Word, Excel, PowerPoint, etc.) while enrolled."
+who = "Enrolled students of University of the Ryukyus"
+how = "Details provided at orientation after enrollment."
+limits = "Valid while enrolled."
+source = "https://www.u-ryukyu.ac.jp/campuslife/curriculum/pc-hikkei/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Antivirus software (ウイルス対策ソフト)"
+category = "software"
+summary = "Free antivirus software provided while enrolled."
+who = "Enrolled students of University of the Ryukyus"
+how = "Details provided at orientation after enrollment."
+limits = "Valid while enrolled."
+source = "https://www.u-ryukyu.ac.jp/campuslife/curriculum/pc-hikkei/"
+checked = 2027-01-01
+found_by = "script"

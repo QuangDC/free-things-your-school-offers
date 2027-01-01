@@ -1,0 +1,14 @@
+name = "Linköping University"
+country = "SE"
+website = "https://www.liu.se/"
+
+[[offers]]
+name = "Campus shuttle bus (Campusbussen)"
+category = "transport"
+summary = "Free Campusbussen shuttle running between the Norrköping, Campus US and Valla campuses in Linköping."
+who = "Students with a valid LiU card"
+how = "Show your valid LiU card when boarding."
+limits = "Valid LiU card required."
+source = "https://liu.se/utbildning/livet-som-student"
+checked = 2027-01-01
+found_by = "script"

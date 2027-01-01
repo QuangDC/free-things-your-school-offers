@@ -1,0 +1,14 @@
+name = "Kwassui Women's University"
+country = "JP"
+website = "http://www.kwassui.ac.jp/"
+
+[[offers]]
+name = "Museum entry (長崎歴史文化博物館)"
+category = "culture"
+summary = "Free admission to permanent and special exhibitions at Nagasaki Museum of History and Culture and the Former HSBC Nagasaki Branch Memorial Museum."
+who = "Students of Kwassui Women's University"
+how = "Show your student ID at the museum entrance."
+limits = "Student ID required."
+source = "https://kwassui.ac.jp/university/campuslife/support.html"
+checked = 2027-01-01
+found_by = "script"

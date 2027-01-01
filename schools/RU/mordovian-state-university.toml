@@ -1,0 +1,14 @@
+name = "Mordovian State University"
+country = "RU"
+website = "http://www.mrsu.ru/"
+
+[[offers]]
+name = "Laptops for students (Аренда ноутбуков)"
+category = "hardware"
+summary = "Free lending of laptops with Wi-Fi internet and access to subscribed resources for in-library use."
+who = "Students and library users of Mordovia State University"
+how = "Request at the Scientific Library."
+limits = "For use inside the Information-Situational Center and reading rooms only."
+source = "https://mrsu.ru/ru/university/library/readers/"
+checked = 2027-01-01
+found_by = "script"

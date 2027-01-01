@@ -1,0 +1,14 @@
+name = "Universität der Künste Berlin"
+country = "DE"
+website = "https://www.udk-berlin.de/"
+
+[[offers]]
+name = "Musicians' clinic (Musikermedizinische Sprechstunde)"
+category = "health"
+summary = "Free diagnostics, counselling and therapy for work-related medical or performance-psychology issues at the Berliner Centrum für Musikermedizin (BCMM)."
+who = "Students and teachers of UdK Berlin and HfM Hanns Eisler (and other musicians with a referral)"
+how = "Contact BCMM (Tel. 030 450 555 125 or musikermedizin@charite.de)."
+limits = "Free for UdK Berlin and HfM Hanns Eisler students/teachers; other musicians need a referral slip."
+source = "https://www.udk-berlin.de/universitaet/fakultaet-musik/institute/kurt-singer-institut-fuer-musikphysiologie-und-musikergesundheit/musikermedizinische-sprechstunde/"
+checked = 2027-01-01
+found_by = "script"

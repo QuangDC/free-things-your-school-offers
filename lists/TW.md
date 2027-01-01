@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Taiwan
 
-**21 offers · 10 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**24 offers · 12 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -12,6 +12,8 @@ Press a school to see what it offers, sorted by field of study.
 - **[Meiho University](TW/meiho-university.md)** (美和科技大學) · 1 offer, 1 software and subscriptions
 - **[National Chiayi University](TW/national-chiayi-university.md)** (國立嘉義大學) · 6 offers, 3 software and subscriptions
 - **[National United University](TW/national-united-university.md)** (國立聯合大學) · 1 offer
+- **[National Yang Ming Chiao Tung University](TW/national-yang-ming-chiao-tung-university.md)** · 2 offers, 2 software and subscriptions
 - **[National Yunlin University of Science and Technology](TW/national-yunlin-university-of-science-and-technology.md)** (國立雲林科技大學) · 2 offers, 2 software and subscriptions
 - **[Providence University](TW/providence-university.md)** (靜宜大學) · 1 offer
 - **[Shih Chien University](TW/shih-chien-university.md)** (實踐大學) · 1 offer
+- **[Yuan Ze University](TW/yuan-ze-university.md)** · 1 offer, 1 software and subscriptions

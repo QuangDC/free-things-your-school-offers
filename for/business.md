@@ -3,7 +3,7 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-290 offers · 264 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+292 offers · 266 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -277,6 +277,11 @@
 ## France · 1 school
 
 - **American University of Paris**: [LinkedIn Learning](https://www.aup.edu/it-services/get-started/student) 🤖
+
+## Germany · 2 schools
+
+- **Universität Hildesheim**: [Survey software (QuestorPro / Zensus 7)](https://www.uni-hildesheim.de/qualitaetsmanagement/evaluation/evaluationssoftware/) 🤖
+- **Universität Hohenheim**: [LinkedIn Learning](https://kim.uni-hohenheim.de/en/94939) 🤖
 
 ## Ghana · 1 school
 

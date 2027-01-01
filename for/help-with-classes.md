@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1378 offers · 1191 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1397 offers · 1206 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [AlgoExpert questions](https://education.github.com/pack): Practice questions for programming job interviews.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 888 schools
+## United States · 889 schools
 
 - **Academy of Art University**: [Amber Book ARE test prep](https://architecture.academyart.edu/portfolio-item/ipal-shorter-path-to-licensure/) 🤖
 - **Adelphi University**: [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
@@ -178,6 +178,7 @@
 - **College of The Albemarle**: [Tutoring](https://www.albemarle.edu/student-resources/technology-faq/) 🤖
 - **College of the Canyons**: [Tutoring](https://www.canyons.edu/academics/tlc/) 🤖
 - **College of the Desert**: [Tutoring](https://www.collegeofthedesert.edu/students/free-early-college/dual-enrollment/program-resources.php) 🤖
+- **College of the Sequoias**: [Tutoring](https://catalog.cos.edu/student-services/tutorial-services/) 🤖, [Math Lab tutoring](https://catalog.cos.edu/student-services/tutorial-services/) 🤖, [NetTutor](https://www.cos.edu/en-us/library/online-tutoring) 🤖
 - **College of the Siskiyous**: [Tutoring](https://www.siskiyous.edu/tutoring/) 🤖
 - **Collin County Community College District**: [Tutoring](https://www.collin.edu/studentresources/personal/Onlineresources) 🤖
 - **Colorado Mesa University**: [Tutoring at the Center for Academic Support](https://www.coloradomesa.edu/academic-support/index.html) 🤖
@@ -1019,13 +1020,14 @@
 
 - **Universidad Católica Boliviana**: [Spanish courses (cursos de español)](https://internacional.ucb.edu.bo/programa-de-movilidad-estudiantil/movilidad-estudiantil-entrante/) 🤖
 
-## Brazil · 10 schools
+## Brazil · 11 schools
 
 - **Brazilian National Telecommunications Institute**: [Extension courses (cursos de extensão)](https://inatel.br/estudante/) 🤖
 - **Centro Universitário Católica de Quixadá**: [Academic & psychopedagogical support (NAP)](https://unicatolicaquixada.edu.br/nap/) 🤖
 - **Centro Universitário De Goiás - UNIGOIÁS**: [Digital skills course (Inclusão Digital)](https://unigoias.com.br/extensao/) 🤖
 - **Centro Universitário do Cerrado Patrocínio**: [Academic leveling courses](https://www.unicerp.edu.br/programa-de-apoio/) 🤖
 - **Centro Universitário Filadélfia**: [Red Hat Academy courses (RH124 & CL110)](https://unifil.br/presencial/engenharia-de-software-bacharelado/) 🤖
+- **FAAP - Fundação Armando Alvares Penteado**: [Extra elective courses (Formação Múltipla)](https://www.faap.br/manual-do-aluno/) 🤖
 - **Fundação Hermínio Ometto (FHO)**: [Study support (educacional)](https://www.fho.edu.br/nap) 🤖
 - **UNINOVE**: [Voxy](https://www.uninove.br/beneficios-ao-aluno) 🤖
 - **Universidade de Ribeirão Preto**: [Academic support courses (Qualificação Curricular)](https://www.unaerp.br:443/estude-na-unaerp/outros-beneficios/) 🤖
@@ -1116,11 +1118,12 @@
 
 - **University of Helsinki**: [Finnish language courses](https://www.helsinki.fi/en/admissions-and-education/international-students/student-life-helsinki/benefits-and-services-students), [Library courses and workshops](https://www.helsinki.fi/en/helsinki-university-library/using-collections/courses-and-workshops/reference-management-software) 🤖
 
-## France · 16 schools
+## France · 17 schools
 
 - **American University of Paris**: [LinkedIn Learning](https://www.aup.edu/it-services/get-started/student) 🤖
 - **Ecole Nationale de la Statistique et de l'Administration Economique**: [Public speaking training (Agora)](https://www.ensae.fr/en/vie-ecole/associations-etudiantes) 🤖
 - **Ecole Nationale Supérieure de Techniques Avancées**: [Aid'ENSTA past exam papers](https://www.ensta.fr/en/campus/student-life/student-associations) 🤖
+- **ENSAI**: [French as a Foreign Language (FLE)](https://ensai.fr/accueil-des-etudiants/) 🤖
 - **ESSEC Business School**: [Science tutoring (ESSEC Club of Sciences)](https://www.essec.edu:443/fr/pages/associations-etudiantes/) 🤖
 - **Gustave Eiffel University**: [French language courses (FLE / FLS)](https://www.univ-gustave-eiffel.fr/international/etudiants-internationaux) 🤖
 - **Librarians-Documentalists School**: [English coaching (TREMPLIN English Coaching)](https://www.ebd.fr/ecole-handi-accueillante/) 🤖
@@ -1135,7 +1138,7 @@
 - **Université Sorbonne Paris Nord**: [First aid training (Formations gratuites)](https://www.univ-spn.fr/service-de-sante-etudiante-sse/) 🤖
 - **École nationale supérieure d'architecture de La Réunion**: [ToutApprendre](https://www.lareunion-archi.fr/lecole/ressources-documentaires/) 🤖
 
-## Germany · 17 schools
+## Germany · 23 schools
 
 - **Cologne University of Catholic Theology**: [German language support (Sprachenförderung)](https://www.khkt.de/campusleben/sprachenfoerderung) 🤖
 - **Evangelische Hochschule Hessen**: [Online language courses (Online-Sprachkurse)](https://www.eh-hessen.de/hochschule/einrichtungen/international-office/erasmus/studierende/auslandsstudium/) 🤖
@@ -1143,14 +1146,20 @@
 - **Hochschule Biberach**: [HERDT Campus All-you-can-read](https://www.hochschule-biberach.de/hochschule/einrichtungen/rechenzentrum) 🤖
 - **Hochschule Esslingen**: [Language courses (Sprachkurse)](https://www.hs-esslingen.de/internationales/wege-ins-ausland/freemover-und-kurzaufenthalte) 🤖
 - **Hochschule Fulda**: [German courses (Deutschkurse)](https://www.hs-fulda.de/international/internationale-studierende/austauschstudierende-incoming) 🤖
+- **Hochschule für Gestaltung Schwäbisch Gmünd**: [German language course](https://www.hfg-gmuend.de/studium/international-students) 🤖
 - **Hochschule für Musik Detmold**: [German courses (Deutschkurse)](https://www.hfm-detmold.de/studium/deutschkurse/) 🤖
 - **Hochschule Harz, Hochschule für angewandte Wissenschaften (FH)**: [CH!P student IT courses and help](https://www.hs-harz.de/en/university/about-us/facilities/it-service-centre/it-services-for-the-start-of-your-studies) 🤖
 - **Hochschule Stralsund**: [Math prep course (Mathe-Vorkurs)](https://www.hochschule-stralsund.de/studium-und-lehre/mein-studium/ankommen-orientieren/) 🤖
 - **Katholische Hochschule Freiburg**: [German course online (Online-Deutschkurs)](https://www.kh-freiburg.de/de/internationales/wege-an-die-kh/studierende) 🤖
+- **Munich Business School**: [German A1.1 course (Deutschkurs)](https://www.munich-business-school.de/master/pre-master) 🤖
 - **Pädagogische Hochschule Weingarten**: [Medical first aider training (Sanitätshelfer)](https://www.ph-weingarten.de/de/studium/studierendenservice/studentisches-hochschulleben) 🤖
+- **SRH University**: [SAP Learning Hub & certificates](https://www.srh-university.de/en/master/information-technology-and-business-transformation/b/) 🤖, [Language courses (Sprachkurse)](https://www.srh-university.de/de/dein-studium/sprachenzentrum/) 🤖
 - **Technical University of Munich**: [Online German courses from the Virtual University of Bavaria](https://www.sprachenzentrum.tum.de/en/sz/languages/german/)
 - **Technische Hochschule Deggendorf**: [Online courses (Virtuelle Hochschule Bayern)](https://www.th-deg.de/de/studierende/digitales-und-it-services) 🤖, [German course for exchange students (Deutschkurs)](https://www.th-deg.de/de/studieninteressierte/infos-fuer-internationale-austauschstudierende) 🤖, [DAAD language certificate (DAAD Sprachzeugnis)](https://www.th-deg.de/de/studierende/awp-und-sprachenzentrum) 🤖
 - **Technische Hochschule Ulm**: [MathWorks free online courses (Kostenlose Online-Kurse)](https://www.thu.de/studium/im-studium/it-dienste) 🤖
+- **Technische Universität Braunschweig**: [Learning & exam coaching (Lern- und Prüfungscoaching)](https://www.tu-braunschweig.de/beratungsnavi/) 🤖
+- **University of Münster**: [Software training courses (Softwareschulungen)](https://www.uni-muenster.de/IT/erstis/index.html) 🤖
+- **Universität Hohenheim**: [LinkedIn Learning](https://kim.uni-hohenheim.de/en/94939) 🤖, [Labster](https://kim.uni-hohenheim.de/en/94939) 🤖
 - **Universität Potsdam**: [MathWorks free workshops](https://www.uni-potsdam.de/de/zim/angebote-loesungen/software-campuslizenzen/matlab) 🤖
 - **Universität Ulm**: [FIT4U support (FIT4U-Projekt)](https://www.uni-ulm.de/studium/studieren-an-der-uni-ulm/studienlernwerkstatt/) 🤖
 - **Westfälische Hochschule**: [Courses and workshops (Kurse und Workshops)](https://www.w-hs.de/studium) 🤖
@@ -1204,11 +1213,12 @@
 - **Munster Technological University**: [Academic Learning Centre (ALC)](https://www.mtu.ie/student-services/) 🤖, [Tutoring (Academic Learning Centre)](https://www.mtu.ie/student-services/) 🤖
 - **University of Limerick**: [LinkedIn Learning](https://www.ul.ie/brightspace/articles/sharing-linkedin-learning-content-on-your-brightspace-courses) 🤖, [Regional Writing Centre tutoring](https://ul.ie/regional-writing-centre/faqs) 🤖
 
-## Italy · 12 schools
+## Italy · 14 schools
 
 - **Collegio Carlo Alberto**: [Student guidance](https://www.carloalberto.org/education/student-services/) 🤖
 - **IULM University**: [SuperReading reading course (Corso SuperReading)](https://www.iulm.it/it/vivere-in-iulm/tutorato-e-counseling/studenti-disabilita) 🤖
 - **Libera Accademia di Belle Arti**: [Programme tutor (Tutor d’indirizzo)](https://laba.biz/servizi/supporto-didattico/tutor/) 🤖
+- **LIUC - Università Cattaneo**: [Academic tutoring (Servizio di Tutorship)](https://www.liuc.it/corsi-di-studio/didattica/tutorship-counseling-well-being/) 🤖
 - **Polimoda**: [Italian courses (Corsi di italiano)](https://www.polimoda.com/it/student-life/discounts/cultura-e-musei/) 🤖
 - **Politecnico di Bari**: [Language Training Labs](https://www.poliba.it/it/centro-linguistico-di-ateneo) 🤖, [Language Courses](https://www.poliba.it/it/centro-linguistico-di-ateneo) 🤖, [Soft skills training (Poliba Soft Skill Training Academy)](https://www.poliba.it/it/studenti-e-laureati) 🤖
 - **Pontifical University of Saint Thomas Aquinas**: [Writing tutoring (Tutor di scrittura)](https://angelicum.it/it/studenti/writing-tutors/) 🤖
@@ -1216,14 +1226,16 @@
 - **University of Campania Luigi Vanvitelli**: [Rosetta Stone language courses](https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform) 🤖
 - **University of Catania**: [Communication training (Comunicazione e ascolto)](https://www.unict.it/it/servizi/counseling-psicologico) 🤖, [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
 - **University of Genoa**: [MATLAB online training courses](https://ict.unige.it/matlab) 🤖
+- **University of Parma**: [Tutoring (Servizio di Tutorato)](https://gspi.unipr.it/servizi/tutorato) 🤖
 - **University of Perugia**: [Educational counselling (counseling pedagogico-didattico)](https://www.unipg.it/servizi/counseling-psicologico-e-pedagogico-didattico) 🤖
 - **University of Sannio**: [MATLAB online training courses](https://www.unisannio.it/it/studente/studente-iscritto/servizi) 🤖
 
-## Japan · 22 schools
+## Japan · 25 schools
 
 - **Aichi University**: [ALC NetAcademy NEXT](https://www.aichi-u.ac.jp/guide/op_student) 🤖
 - **Ashikaga Institute of Technology**: [Tutoring (学習支援室)](https://ashikaga.ac.jp/learningsupportoffice/) 🤖
 - **Chiba Institute of Science**: [Learning support (学修支援)](https://www.cis.ac.jp/student/learning-support/) 🤖
+- **Chiba University**: [English House](https://www.chiba-u.ac.jp/e/campus-life/facilities/) 🤖
 - **Globiz Professional University**: [Qualification prep courses (課外特別講座)](https://gpu.ac.jp/career/) 🤖
 - **Institute of Science Tokyo**: [Accessibility Leader course (アクセシビリティリーダー)](https://www.titech.ac.jp/english/student-support/students/counseling/barrierfree) 🤖
 - **Inter-University Center for Japanese Language Studies**: [WebKIC](http://www.iucjapan.org/html/call_e.html) 🤖
@@ -1233,6 +1245,7 @@
 - **Kwansei Gakuin University**: [IELTS preparation course (IELTS無料対策講座)](https://ciec.kwansei.ac.jp/abroad/preparation/english-support/free-courses) 🤖, [Exam practice book loan (問題集の貸出)](https://ciec.kwansei.ac.jp/abroad/preparation/english-support/free-courses) 🤖, [TOEFL ITP (free test)](https://www.kwansei.ac.jp/campuslife/) 🤖
 - **Kyoritsu Women's University**: [E-learning English course (e-learning 英語塾)](http://www.kyoritsu-wu.ac.jp/about/effort/it-support.html) 🤖
 - **Kyoto College of Economics**: [Exam preparation (ダブルスクール)](https://www.kyoto-econ.ac.jp/about/) 🤖
+- **Musashino Academia Musicae**: [Guest professor lessons (外国人客員教授のレッスン)](https://www.musashino-music.ac.jp/students/scholarship/) 🤖
 - **Nagoya University of Foreign Studies**: [TOEIC L&R IP test](https://www.nufs.ac.jp/learning_support/ttss/free/) 🤖
 - **National University Corporation Tsukuba University of Technology**: [Tutoring (チューター)](https://www.tsukuba-tech.ac.jp/department/it/amakubo_environment/15280.html) 🤖
 - **Niigata University of Management**: [TAC Qualification Exam Prep (資格試験対策)](https://www.niigataum.ac.jp/qualification/) 🤖
@@ -1240,6 +1253,7 @@
 - **Osaka University of Economics**: [E-learning self-study content (e-Learning)](https://www.osaka-ue.ac.jp:443/profile/jyohou/jcenter/guide1.html) 🤖
 - **Sapporo University**: [Learning support centre SULAC (スーラック)](https://www.sapporo-u.ac.jp/campuslife/) 🤖
 - **Senri Kinran University**: [Teacher and civil service exam courses](https://www.kinran.ac.jp/campus/facilities.html) 🤖
+- **Sugiyama Jogakuen University**: [Workschool](https://www.sugiyama-u.ac.jp/univ/career/license.html) 🤖
 - **Tohoku Seikatsu Bunka College**: [English conversation (イングリッシュトーク)](https://www.mishima.ac.jp/tsb/englishtalk/) 🤖
 - **Tokyo Management University**: [Ohara online qualification courses (資格の大原)](https://tokyomanagement-u.ac.jp/about/o-shikaku/) 🤖
 - **Toyohashi University of Technology**: [Japanese language courses](https://www.tut.ac.jp/english/student/studentlife/language.html) 🤖
@@ -1358,8 +1372,9 @@
 
 - **The Future University**: [English and math crash courses](https://fu.edu.sd/Student-Affairs) 🤖
 
-## Switzerland · 5 schools
+## Switzerland · 6 schools
 
+- **Business and Hotel Management School**: [Benedict Language Labs](https://www.bhms.ch/your-life-at-bhms/our-facilities) 🤖
 - **EHL Hospitality Business School**: [Writing Center](https://www.ehl.edu/en/life-at-ehl/wellbeing-and-support) 🤖
 - **University of Applied Sciences of the Grisons**: [Student workshops (Workshops)](https://www.fhgr.ch/studium/student-services/) 🤖
 - **University of Neuchâtel**: [Français midi French courses](https://www.unine.ch/formations/programme-escabeau/) 🤖

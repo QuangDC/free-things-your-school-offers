@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # France
 
-**152 offers · 75 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**158 offers · 80 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -26,6 +26,8 @@ Press a school to see what it offers, sorted by field of study.
 - **[Ecole Nationale Vétérinaire de Toulouse](FR/ecole-nationale-veterinaire-de-toulouse.md)** · 1 offer
 - **[Ecole Polytechnique Universitaire de Lille](FR/ecole-polytechnique-universitaire-de-lille.md)** · 1 offer
 - **[Ecole Supérieure d'Ingénieurs en Génie Electrique](FR/ecole-superieure-d-ingenieurs-en-genie-electrique.md)** · 1 offer
+- **[ENSAI](FR/ensai.md)** · 1 offer
+- **[ESIEA](FR/esiea.md)** · 1 offer
 - **[ESIEE](FR/esiee.md)** · 1 offer
 - **[Esmod](FR/esmod.md)** · 5 offers, 3 software and subscriptions
 - **[ESSEC Business School](FR/essec-business-school.md)** · 2 offers
@@ -33,6 +35,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Institut d'études politiques de Bordeaux](FR/institut-d-etudes-politiques-de-bordeaux.md)** · 1 offer
 - **[Institut d'études politiques de Saint-Germain-en-Laye](FR/institut-d-etudes-politiques-de-saint-germain-en-laye.md)** · 3 offers
 - **[Institut national universitaire Champollion](FR/institut-national-universitaire-champollion.md)** · 2 offers
+- **[Institut polytechnique des sciences avancees](FR/institut-polytechnique-des-sciences-avancees.md)** · 1 offer
 - **[Institut Supérieure d'Electronique de Paris](FR/institut-superieure-d-electronique-de-paris.md)** · 1 offer
 - **[Institut Textile et Chimique de Lyon](FR/institut-textile-et-chimique-de-lyon.md)** · 1 offer
 - **[Librarians-Documentalists School](FR/librarians-documentalists-school.md)** · 1 offer
@@ -51,7 +54,9 @@ Press a school to see what it offers, sorted by field of study.
 - **[Université d'Angers](FR/universite-d-angers.md)** · 2 offers, 1 software and subscriptions
 - **[Université d'Artois](FR/universite-d-artois.md)** · 2 offers
 - **[Université d'Orléans](FR/universite-d-orleans.md)** · 3 offers, 1 software and subscriptions
+- **[Université de Bretagne Occidentale](FR/universite-de-bretagne-occidentale.md)** · 1 offer
 - **[Université de La Rochelle](FR/universite-de-la-rochelle.md)** · 1 offer
+- **[Université de Lorraine](FR/universite-de-lorraine.md)** · 2 offers
 - **[Université de Montpellier](FR/universite-de-montpellier.md)** · 4 offers, 1 software and subscriptions
 - **[Université de Montpellier Paul-Valéry](FR/universite-de-montpellier-paul-valery.md)** · 1 offer
 - **[Université de Nimes](FR/universite-de-nimes.md)** · 2 offers

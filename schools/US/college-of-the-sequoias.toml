@@ -1,0 +1,55 @@
+name = "College of the Sequoias"
+country = "US"
+website = "http://www.cos.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free face-to-face and online tutoring across subjects, plus workshops and laptop/calculator checkout at the General Tutorial Center."
+who = "Current College of the Sequoias students"
+how = "Visit the General Tutorial Center (e.g., Tulare Bldg A Rm 207E) or join online via Zoom; call (559) 730-3820."
+source = "https://catalog.cos.edu/student-services/tutorial-services/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Math Lab tutoring"
+category = "learning"
+summary = "Free in-person walk-in and remote online math tutoring by faculty, staff and trained tutors."
+who = "Current College of the Sequoias students"
+how = "Walk in at the Math Lab or book remotely via Accudemia; call (559) 583-2571."
+source = "https://catalog.cos.edu/student-services/tutorial-services/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "NetTutor"
+category = "learning"
+summary = "Free online tutoring with qualified tutors (live or drop-off questions) for subjects not covered by COS tutors."
+who = "Enrolled College of the Sequoias students"
+how = "Access via the COS Library online tutoring page."
+limits = "For subjects not covered by COS tutors."
+source = "https://www.cos.edu/en-us/library/online-tutoring"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Academic planning, personal and social counselling to support student success."
+who = "College of the Sequoias students"
+how = "Daytime: appointment, walk-in or online request. Evening: by appointment only."
+limits = "Evening counselling is by appointment only."
+source = "https://catalog.cos.edu/student-services/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Career closet"
+category = "career"
+summary = "Giant Threads mobile closet offering free professional business clothing for interviews, job fairs, networking or new jobs."
+who = "College of the Sequoias students"
+how = "Visit Visalia Campus Sequoia 104 or call (559) 730-5364."
+source = "https://catalog.cos.edu/student-services/"
+checked = 2027-01-01
+found_by = "script"

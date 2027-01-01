@@ -1,0 +1,24 @@
+name = "Zurich University of Teacher Education"
+country = "CH"
+website = "https://phzh.ch/"
+
+[[offers]]
+name = "Lunchtime yoga, volleyball and unihockey"
+category = "health"
+summary = "Free weekly lunchtime yoga, volleyball, and unihockey sessions led by staff for PHZH members."
+who = "PH Zürich students and staff"
+how = "Join the weekly midday sessions organized on campus."
+limits = "Once a week during lunchtime."
+source = "https://phzh.ch/studium/studieren-an-der-phzh/rund-ums-studium/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Psychological counseling service"
+category = "health"
+summary = "Free, confidential psychological counseling for study-related and personal issues."
+who = "All enrolled PH Zürich students"
+how = "Contact the counseling office at LAD 007 (Sihlhof) or call +41 43 305 50 80."
+source = "https://phzh.ch/studium/studieren-an-der-phzh/organisatorisches/unterstuetzung-und-beratung/"
+checked = 2027-01-01
+found_by = "script"

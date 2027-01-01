@@ -1,0 +1,13 @@
+name = "Université de Bretagne Occidentale"
+country = "FR"
+website = "http://www.univ-brest.fr/"
+
+[[offers]]
+name = "Period products"
+category = "health"
+summary = "Dispensers supplying free organic, locally sourced period products across all UBO campuses."
+who = "UBO students"
+how = "Use the dispensers located on campus (see the map on the student life page)."
+source = "https://www.univ-brest.fr/vie-etudiante/fr/page/des-distributeurs-de-protections-periodiques-gratuites"
+checked = 2027-01-01
+found_by = "script"

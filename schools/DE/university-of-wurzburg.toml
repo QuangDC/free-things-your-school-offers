@@ -1,0 +1,80 @@
+name = "University of Würzburg"
+country = "DE"
+website = "http://www.uni-wuerzburg.de/"
+
+[[offers]]
+name = "ArcGIS Online"
+category = "software"
+summary = "ESRI ArcGIS Online geographic information system (GIS) licence for students."
+who = "Students of JMU Würzburg (some degree programmes only)"
+how = "Order free of charge via StudiSoft."
+limits = "Some software products on StudiSoft are restricted to specific degree programmes."
+source = "https://www.rz.uni-wuerzburg.de/en/services/shop/software-for-students/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Citavi"
+category = "software"
+summary = "Latest version of Citavi for Windows reference management software, including home use and CIP computer centres."
+who = "All students at the University of Würzburg"
+how = "Order via StudiSoft."
+limits = "Windows version only; staff pay a fee."
+source = "https://www.rz.uni-wuerzburg.de/en/services/shop/software-for-students/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "EndNote reference management software for Windows and Mac, including home use."
+who = "All students at the University of Würzburg"
+how = "Download via StudiSoft."
+limits = "Exclusively for research, teaching and study purposes; no commercial use."
+source = "https://www.rz.uni-wuerzburg.de/en/services/shop/software-for-students/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 A3 with university-selected services for the duration of studies."
+who = "Students at the University of Würzburg"
+how = "Access via the Microsoft Office portal."
+limits = "For university purposes only; not for personal or part-time work use."
+source = "https://www.rz.uni-wuerzburg.de/en/services/shop/software-for-students/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "OriginPro"
+category = "software"
+summary = "OriginPro data analysis and statistics software for personal devices (home use)."
+who = "Students at the University of Würzburg who are not also university employees"
+how = "Download via StudiSoft."
+limits = "Not free for students who also have an employment contract with the university; academic use only."
+source = "https://www.rz.uni-wuerzburg.de/dienste/shop/software-fuer-studierende/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "IBM SPSS Statistics network licence for statistical analysis and data management."
+who = "Students at the University of Würzburg"
+how = "Access network licences via StudiSoft."
+limits = "Network licence only (single-user licences for private PCs are paid); teaching and non-commercial research only."
+source = "https://www.rz.uni-wuerzburg.de/dienste/shop/software/spss/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "AI Lab (KI-Lab der Universitätsbibliothek)"
+category = "ai"
+summary = "Free use of Consensus Pro, Elicit Pro, Keenious Plus, ChatGPT Business, Claude Team and DeepL Write Pro at dedicated library workstations."
+who = "Students and library users at JMU Würzburg"
+how = "Use the dedicated workstations in the University Library AI Lab."
+limits = "Only available at the dedicated workstations in the library."
+source = "https://www.rz.uni-wuerzburg.de/dienste/shop/software/ki-gestuetzte-tools-an-der-jmu-informationen-und-orientierung-des-rechenzentrums/"
+checked = 2027-01-01
+found_by = "script"

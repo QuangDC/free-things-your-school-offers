@@ -1,0 +1,14 @@
+name = "Health Sciences University of Hokkaido"
+country = "JP"
+website = "http://www.hoku-iryo-u.ac.jp/"
+
+[[offers]]
+name = "Campus shuttle bus (当別町コミュニティバス)"
+category = "transport"
+summary = "Free rides on the Tobetsu Town Community Bus (Ainosato-Kanazawa line) between Tobetsu Campus, JR Tobetsu Station and Ainosato Campus."
+who = "Students of Health Sciences University of Hokkaido"
+how = "Board the Tobetsu Fureai Bus on the Ainosato-Kanazawa line between the designated campus/station stops."
+limits = "Free only between Hokkaido Iryo Daigaku (Tobetsu Campus), JR Tobetsu Station and Ainosato Campus."
+source = "https://manavi.hoku-iryo-u.ac.jp/student-support/"
+checked = 2027-01-01
+found_by = "script"

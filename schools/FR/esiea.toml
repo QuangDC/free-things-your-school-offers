@@ -1,0 +1,12 @@
+name = "ESIEA"
+country = "FR"
+website = "http://www.esiea.fr/"
+
+[[offers]]
+name = "Counselling (Soutien psychologique)"
+category = "health"
+summary = "Free and anonymous psychological listening and support service with a psychologist for personal or academic difficulties."
+who = "All students of ESIEA"
+source = "https://www.esiea.fr/vie-sur-campus/"
+checked = 2027-01-01
+found_by = "script"

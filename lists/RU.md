@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Russia
 
-**90 offers · 63 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**93 offers · 66 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -23,6 +23,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[K.G. Razumovsky Moscow State University of Technology and Management](RU/k-g-razumovsky-moscow-state-university-of-technology-and-management.md)** (Московский государственный университет технологий и управления) · 2 offers
 - **[Kadyrov Chechen State University](RU/kadyrov-chechen-state-university.md)** (Чеченский государственный университет им. А.А. Кадырова) · 1 offer
 - **[Kaliningrad State Technical University](RU/kaliningrad-state-technical-university.md)** (Калининградский государственный технический университет) · 1 offer
+- **[Mordovian State University](RU/mordovian-state-university.md)** · 1 offer
 - **[Moscow Humanitarian Economic University](RU/moscow-humanitarian-economic-university.md)** · 1 offer
 - **[Moscow Polytechnic University](RU/moscow-polytechnic-university.md)** (Московский политехнический университет) · 2 offers
 - **[Moscow State Academy of Veterinary Medicine and Biotechnology](RU/moscow-state-academy-of-veterinary-medicine-and-biotechnology.md)** · 2 offers
@@ -49,6 +50,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Samara State Technical University](RU/samara-state-technical-university.md)** (Самарский государственный технический университет) · 2 offers
 - **[Samara State Transport University](RU/samara-state-transport-university.md)** (Приволжский государственный университет путей сообщения) · 1 offer
 - **[Saratov State Medical University](RU/saratov-state-medical-university.md)** (Саратовский государственный медицинский университет) · 1 offer
+- **[Saratov State University](RU/saratov-state-university.md)** · 1 offer
 - **[Siberian Law University](RU/siberian-law-university.md)** (Сибирский юридический университет) · 1 offer
 - **[Siberian State Transport University](RU/siberian-state-transport-university.md)** (Сибирский государственный университет путей сообщения) · 1 offer
 - **[Sochi State University](RU/sochi-state-university.md)** (Сочинский государственный университет) · 1 offer
@@ -57,6 +59,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[State University of Land Use Planning](RU/state-university-of-land-use-planning.md)** (Государственный университет по землеустройству) · 1 offer
 - **[Stavropol State Agrarian University](RU/stavropol-state-agrarian-university.md)** (Ставропольский государственный аграрный университет) · 1 offer
 - **[Togliatti State University](RU/togliatti-state-university.md)** (Тольяттинский государственный университет) · 1 offer
+- **[Tomsk Polytechnic University](RU/tomsk-polytechnic-university.md)** · 1 offer
 - **[Tomsk State University](RU/tomsk-state-university.md)** · 4 offers
 - **[Tver State Technical University](RU/tver-state-technical-university.md)** (Тверской государственный технический университет) · 1 offer
 - **[Tyumen State University](RU/tyumen-state-university.md)** (Тюменский государственный университет) · 1 offer

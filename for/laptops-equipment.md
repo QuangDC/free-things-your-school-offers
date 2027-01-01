@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-686 offers · 566 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+691 offers · 571 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 454 schools
 
@@ -565,11 +565,12 @@
 - **Cifacom**: [Equipment loans (matériel)](https://www.cifacom.com/etudiants-cifacom-avantages) 🤖
 - **University of Lille**: [Laptops for students](https://www.univ-lille.fr/en/campus-life/benefit-from-assistance-and-resources/grants-financial-and-material-support) 🤖
 
-## Germany · 5 schools
+## Germany · 6 schools
 
 - **Eberhard Karls Universität Tübingen**: [PC pools](https://uni-tuebingen.de/einrichtungen/zentrum-fuer-datenverarbeitung/dienstleistungen/clients/software/) 🤖
 - **HTWK Leipzig**: [Equipment loans (Technik-Ausleihe)](https://www.htwk-leipzig.de/studieren/im-studium) 🤖
 - **Pädagogische Hochschule Weingarten**: [MARS media device loan (Mediengeräte-Ausleihe)](https://www.ph-weingarten.de/de/hochschule/einrichtungen/it-und-medientechnik) 🤖
+- **Technische Universität Braunschweig**: [Media equipment loan (Medientechnik zur Ausleihe)](https://www.tu-braunschweig.de/beratungsnavi/) 🤖
 - **Universität Bielefeld**: [MEDiS laptop first aid (Erste Hilfe für Laptops)](https://www.uni-bielefeld.de/einrichtungen/bits/index.xml) 🤖
 - **Universität Köln**: [Laptop Loan (Laptopverleih - Computer ReUse)](https://itcc.uni-koeln.de/services/accounts-kommunikation/accounts/studierenden-account/ueberblick-angebote) 🤖
 
@@ -591,7 +592,7 @@
 
 - **Academy of Fine Arts, Florence**: [C-Pen Exam Reader](https://www.accademia.firenze.it/it/studenti-2/studenti-dsa) 🤖
 
-## Japan · 11 schools
+## Japan · 13 schools
 
 - **Edogawa University**: [Laptops for students (ノートパソコンの無償貸与)](https://www.edogawa-u.ac.jp/zaigakusei/network/pc/) 🤖
 - **Institute of Advanced Media Arts and Sciences**: [Laptops for students (ノートPC)](https://www.iamas.ac.jp/facility/) 🤖
@@ -599,18 +600,25 @@
 - **Kitami Institute of Technology**: [Laptops for students (ノートパソコン貸与)](https://www.kitami-it.ac.jp/campuslife/kyouikukatei/byod/) 🤖
 - **Kyushu Dental University**: [Laptop loan for remote classes (遠隔授業のためのパソコン無償貸与制度)](https://www.kyu-dent.ac.jp/campuslife/expenses/) 🤖
 - **Matsumoto University**: [Laptops for students](http://www.matsumoto-u.ac.jp/introduction/support/information/) 🤖
+- **Musashino Academia Musicae**: [Instrument & practice room loan (楽器・練習室の貸し出し)](https://www.musashino-music.ac.jp/students/rental/) 🤖
 - **Nagoya Institute of Technology**: [Loan of assistive devices (Roger NeckLoop)](https://www.nitech.ac.jp/campus/counsel/all_rental.html) 🤖
 - **Nagoya University of Commerce and Business**: [MacBook Neo](https://www.nucba.ac.jp/it/it.html) 🤖
 - **Niigata University of International and Information Studies**: [Laptop for freshmen (ノートパソコン無償配布)](https://www.nuis.ac.jp/student-support/) 🤖
+- **Ochanomizu Women's University**: [Long-term Windows laptop loan](https://www.cc.ocha.ac.jp/index.html) 🤖
 - **Tottori University of Environmental Studies**: [Replacement laptop loan (学生用代替パソコン)](http://www.kankyo-u.ac.jp/about/media/) 🤖
 - **Yamanashi Eiwa College**: [Laptops for students (無償貸与)](https://www.yamanashi-eiwa.ac.jp/u_graduate/support/) 🤖
+
+## Netherlands · 1 school
+
+- **Fontys University of Applied Sciences**: [3D printing at Makersplayce](https://www.fontys.nl/en/About-Fontys/Fontys-Technology/Facilities-and-learning-environment.htm) 🤖
 
 ## Poland · 1 school
 
 - **The College of Strategic Planning in Dąbrowa Górnicza**: [Electronic magnifier (przenośną lupę elektroniczną)](https://wsps.pl/strefa-studenta/biblioteka/biblioteka-bez-barier/) 🤖
 
-## Russia · 1 school
+## Russia · 2 schools
 
+- **Mordovian State University**: [Laptops for students (Аренда ноутбуков)](https://mrsu.ru/ru/university/library/readers/) 🤖
 - **Tomsk State University**: [Laptop loan (Выдача ноутбуков)](https://www.lib.tsu.ru/ru/servis) 🤖
 
 ## South Korea · 1 school

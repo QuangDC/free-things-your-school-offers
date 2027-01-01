@@ -1,0 +1,25 @@
+name = "Niigata Sangyo University"
+country = "JP"
+website = "http://www.nsu.ac.jp/"
+
+[[offers]]
+name = "Civil service exam prep (公務員試験対策セミナー)"
+category = "career"
+summary = "Free online lecture seminar preparing students for civil service exams."
+who = "Students of Niigata Sangyo University"
+how = "Check the Career Office noticeboard for dates and application details."
+limits = "Online lectures only; other exam prep courses charge 200 yen per session."
+source = "https://www.nsu.ac.jp/career/student/license-seminar/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling (カウンセリング)"
+category = "health"
+summary = "Monthly counselling sessions with specialist counsellors."
+who = "Students of Niigata Sangyo University"
+how = "Sign up at the campus infirmary; check noticeboards or portal for schedule."
+limits = "Held monthly."
+source = "https://www.nsu.ac.jp/campuslife/support/"
+checked = 2027-01-01
+found_by = "script"

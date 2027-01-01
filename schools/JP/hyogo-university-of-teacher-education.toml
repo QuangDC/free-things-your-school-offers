@@ -1,0 +1,14 @@
+name = "Hyogo University of Teacher Education"
+country = "JP"
+website = "http://www.hyogo-u.ac.jp/"
+
+[[offers]]
+name = "Campus shuttle bus (加東ループ便)"
+category = "transport"
+summary = "Free Kato Loop shuttle bus service on campus."
+who = "Students of Hyogo University of Teacher Education"
+how = "Check the Kato Loop timetable PDF and board."
+limits = "Capacity 33 passengers; operates Monday to Friday (not on holidays, year-end/New Year or closure days)."
+source = "https://www.hyogo-u.ac.jp/campuslife/collegebus.php"
+checked = 2027-01-01
+found_by = "script"

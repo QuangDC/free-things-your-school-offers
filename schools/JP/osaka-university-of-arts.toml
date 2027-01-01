@@ -1,0 +1,14 @@
+name = "Osaka University of Arts"
+country = "JP"
+website = "http://www.osaka-geidai.ac.jp/"
+
+[[offers]]
+name = "Campus shuttle bus (スクールバス)"
+category = "transport"
+summary = "Chartered shuttle bus running between Kintetsu Kishi Station and the university campus."
+who = "Students of Osaka University of Arts"
+how = "Board at Kintetsu Kishi Station or campus according to the bus timetable."
+limits = "Free except in special cases; normally runs only during regular class and exam periods. Limited seating."
+source = "https://www.osaka-geidai.ac.jp/campuslife/support/attend"
+checked = 2027-01-01
+found_by = "script"

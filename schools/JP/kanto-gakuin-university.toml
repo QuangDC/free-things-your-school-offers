@@ -1,0 +1,14 @@
+name = "Kanto Gakuin University"
+country = "JP"
+website = "http://www.kanto-gakuin.ac.jp/"
+
+[[offers]]
+name = "Counseling Center"
+category = "health"
+summary = "Free counseling in person, by phone, or via Zoom; a specialist physician is also available once a month."
+who = "Kanto Gakuin University students (friends, family, or staff may also join)"
+how = "Book in person, by phone, or by emailing ccyoyaku@kanto-gakuin.ac.jp (Mon-Fri 9:00-17:00)."
+limits = "Reservation required (same-day available if open); specialist doctor once a month."
+source = "https://univ.kanto-gakuin.ac.jp/campus-life/student-life-support-health-care.html"
+checked = 2027-01-01
+found_by = "script"

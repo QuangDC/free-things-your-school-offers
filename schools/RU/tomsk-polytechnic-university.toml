@@ -1,0 +1,13 @@
+name = "Tomsk Polytechnic University"
+country = "RU"
+website = "https://tpu.ru/"
+
+[[offers]]
+name = "Psychological support"
+category = "health"
+summary = "Free psychological assistance on request for students."
+who = "Tomsk Polytechnic University students"
+how = "Contact the psychologist assigned to your school at the Youth Policy Center."
+source = "https://tpu.ru/student/family-support/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,24 @@
+name = "Sophia University"
+country = "JP"
+website = "http://www.sophia.ac.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential individual and group counselling in English and Japanese for stress, anxiety, academic, career and relationship concerns."
+who = "Students of Sophia University"
+how = "Make an initial appointment in person or by phone."
+limits = "45-minute sessions; please notify in advance to cancel."
+source = "https://piloti.sophia.ac.jp/eng/soudan/counseling/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Telephone health counselling"
+category = "health"
+summary = "Free telephone health counselling with nurses and public health nurses on medical care, mental health, nursing/childcare and local clinics."
+who = "Current students of Sophia University and their guarantors"
+how = "Call the Telephone Health Counseling Service."
+source = "https://www.sophia.ac.jp/eng/campuslife/soudan/service/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,24 @@
+name = "Osaka University of Economics & Law"
+country = "JP"
+website = "http://www.keiho-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free installation of the latest Microsoft Office (Word, Excel, PowerPoint, etc.) on personal devices while enrolled."
+who = "Osaka University of Economics and Law students"
+how = "Install via the university's Microsoft 365 campus agreement."
+limits = "Valid while enrolled."
+source = "http://www.keiho-u.ac.jp/life/ict.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Campus printing"
+category = "printing"
+summary = "Free printing for reports and handouts at campus Academic Information Centers/Libraries and Yao Ekimae PC study room."
+who = "Osaka University of Economics and Law students"
+how = "Print at the Academic Information Center/Library on each campus or Room 503 PC study room at Yao Ekimae Campus."
+source = "http://www.keiho-u.ac.jp/life/ict.html"
+checked = 2027-01-01
+found_by = "script"

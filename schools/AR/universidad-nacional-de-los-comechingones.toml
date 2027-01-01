@@ -1,0 +1,14 @@
+name = "Universidad Nacional de los Comechingones"
+country = "AR"
+website = "https://unlc.edu.ar/"
+
+[[offers]]
+name = "Physical training sessions"
+category = "health"
+summary = "Free physical conditioning activity every Tuesday from 18:00 to 19:00 at the SUM/Playón Universitario."
+who = "UNLC students"
+how = "Download the health form and submit it at the university offices."
+limits = "Tuesdays 18:00-19:00."
+source = "https://unlc.edu.ar/preparacion-fisica-para-estudiantes/"
+checked = 2027-01-01
+found_by = "script"

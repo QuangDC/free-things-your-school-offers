@@ -1,0 +1,14 @@
+name = "Shizuoka Sangyo University"
+country = "JP"
+website = "http://www.ssu.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 (Word, Excel, PowerPoint, Teams, Access, etc.) for personal devices, always updated to the latest version."
+who = "Students, faculty and staff of Shizuoka Sangyo University"
+how = "Sign in at office.com with your university email (@ssu.ac.jp) and download Microsoft 365 Apps."
+limits = "Up to 15 devices (5 PCs, 5 tablets, 5 smartphones); max 5 simultaneous sign-ins; valid until graduation."
+source = "https://www.ssu.ac.jp/for-students/campuslife/office365/"
+checked = 2027-01-01
+found_by = "script"

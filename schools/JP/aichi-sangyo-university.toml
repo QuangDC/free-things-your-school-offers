@@ -1,0 +1,25 @@
+name = "Aichi Sangyo University"
+country = "JP"
+website = "http://www.asu.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 (Word, Excel, PowerPoint etc.) to install and use from enrollment until graduation."
+who = "Enrolled students of Aichi Sangyo University"
+how = "Instructions are given in the first Information Literacy I class."
+limits = "Valid from enrollment until graduation only."
+source = "https://www.asu.ac.jp/byod"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Campus shuttle bus (スクールバス)"
+category = "transport"
+summary = "Free daily shuttle bus between the bus terminal in front of Meitetsu Fujikawa Station and the campus."
+who = "Students of Aichi Sangyo University"
+how = "Check the timetable and board at Fujikawa Station or campus."
+limits = "Does not run on Saturdays, Sundays, holidays or long vacation periods."
+source = "https://www.asu.ac.jp/students/support/detail/2"
+checked = 2027-01-01
+found_by = "script"

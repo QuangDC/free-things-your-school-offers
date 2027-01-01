@@ -1,0 +1,14 @@
+name = "Hitotsubashi University"
+country = "JP"
+website = "http://www.hit-u.ac.jp/"
+
+[[offers]]
+name = "Counselling (学生相談室)"
+category = "health"
+summary = "Free student counselling service on campus."
+who = "Students of Hitotsubashi University"
+how = "Book in person, by email or by phone (West Campus Lecture Building 2, 1F)."
+limits = "Open Mon-Fri 10:00-17:00; closed on public holidays."
+source = "https://www.hit-u.ac.jp/soudan/counseling/guide/"
+checked = 2027-01-01
+found_by = "script"

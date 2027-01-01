@@ -1,0 +1,13 @@
+name = "ENSAI"
+country = "FR"
+website = "http://www.ensai.fr/"
+
+[[offers]]
+name = "French as a Foreign Language (FLE)"
+category = "learning"
+summary = "Free French as a Foreign Language (FLE) courses offered by the International Relations Office."
+who = "International students at ENSAI"
+how = "Contact the International Relations Office (DRI)."
+source = "https://ensai.fr/accueil-des-etudiants/"
+checked = 2027-01-01
+found_by = "script"

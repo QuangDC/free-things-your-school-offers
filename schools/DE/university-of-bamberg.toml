@@ -1,0 +1,25 @@
+name = "University of Bamberg"
+country = "DE"
+website = "http://www.uni-bamberg.de/"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "IBM SPSS and Amos network licence for free use on personal computers while connected to the university network."
+who = "Students of the University of Bamberg"
+how = "Order via the StudiSoft portal of the University of Würzburg using your Bamberg account."
+limits = "Requires permanent connection to the university network; offline single-user licences are paid (Amos 5 EUR, SPSS 7 EUR/month)."
+source = "https://www.uni-bamberg.de/its/dienstleistungen/pc/einkauf-hard-software/sonderkonditionen/ibm-spss-fuer-studierende/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 and Microsoft 365 Apps for Enterprise (Word, Excel, PowerPoint, Access, Outlook, etc.) for up to 5 devices."
+who = "Students of the University of Bamberg (duration of enrollment)"
+how = "Switch to the Microsoft 365 email system via the IAM portal if needed, then download via Microsoft 365."
+limits = "Up to 5 Windows/macOS devices; download requires using Microsoft 365 as your email system."
+source = "https://www.uni-bamberg.de/its/dienstleistungen/pc/einkauf-hard-software/sonderkonditionen/o365/"
+checked = 2027-01-01
+found_by = "script"

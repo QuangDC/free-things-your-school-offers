@@ -1,0 +1,14 @@
+name = "Hokusei Gakuen University"
+country = "JP"
+website = "http://www.hokusei.ac.jp/"
+
+[[offers]]
+name = "Psychiatric consultation (精神科医による心の健康相談)"
+category = "health"
+summary = "Free consultations with a psychiatrist inside the Student Counselling Room."
+who = "Students of Hokusei Gakuen University"
+how = "Apply in advance at the Student Counselling Room; dates are posted on the n*star portal."
+limits = "Generally held twice a month; advance application required."
+source = "https://cgw.hokusei.ac.jp/support/support_room/"
+checked = 2027-01-01
+found_by = "script"

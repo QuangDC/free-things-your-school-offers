@@ -1,0 +1,36 @@
+name = "Gifu Shotoku Gakuen University"
+country = "JP"
+website = "http://www.shotoku.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest Microsoft Office products (Word, Excel, PowerPoint, Teams, etc.) for up to 15 personal devices while enrolled."
+who = "Undergraduate/graduate students and full-time staff of Gifu Shotoku Gakuen University"
+how = "Sign in with your university account (@gifu.shotoku.ac.jp) and follow the installation guide."
+limits = "Up to 15 devices (5 PCs/Macs, 5 tablets, 5 phones); monthly internet check required; uninstall after graduation."
+source = "https://www.shotoku.ac.jp/academic-resources/infocente/microsoft365/index.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Printing (印刷ポイント)"
+category = "printing"
+summary = "300 free printing points per year (B&W print 1 pt/page, colour print 5 pt/page, colour copy 25 pt/page)."
+who = "Students of Gifu Shotoku Gakuen University"
+how = "Use the campus printing service."
+limits = "300 points per year."
+source = "https://www.shotoku.ac.jp/academic-resources/infocente/print/index.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Psychiatric consultation (精神科校医の相談)"
+category = "health"
+summary = "Free monthly consultation with the campus psychiatrist."
+who = "Students of Gifu Shotoku Gakuen University"
+how = "Request through your Student Counselling Room counsellor."
+limits = "Held once a month; medication/treatment requires visiting an outside medical clinic."
+source = "https://www.shotoku.ac.jp/student-life/student-counselling.html"
+checked = 2027-01-01
+found_by = "script"

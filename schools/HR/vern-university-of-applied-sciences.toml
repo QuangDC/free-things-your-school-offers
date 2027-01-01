@@ -1,0 +1,13 @@
+name = "VERN' University of Applied Sciences"
+country = "HR"
+website = "http://www.vern.hr/"
+
+[[offers]]
+name = "Campus gym / fitness centres (VERN'sport)"
+category = "other"
+summary = "Free access to fitness centre services through the VERN'sport programme."
+who = "Students of VERN' University"
+how = "Contact the Sports Department (marijo.strahonja@vern.hr)."
+source = "https://vern.hr/vern-sport/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,10 +1,11 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Switzerland
 
-**62 offers · 22 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**67 offers · 25 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
+- **[Business and Hotel Management School](CH/business-and-hotel-management-school.md)** · 1 offer
 - **[César Ritz Colleges](CH/cesar-ritz-colleges.md)** · 1 offer
 - **[EHL Hospitality Business School](CH/ehl-hospitality-business-school.md)** · 1 offer
 - **[ETH Zurich](CH/eth-zurich.md)** (Eidgenössische Technische Hochschule Zürich) · 3 offers, 1 software and subscriptions
@@ -26,4 +27,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[Universität Luzern](CH/universitat-luzern.md)** · 7 offers, 5 software and subscriptions
 - **[Universität St. Gallen (HSG)](CH/universitat-st-gallen-hsg.md)** · 1 offer
 - **[Université de Lausanne](CH/universite-de-lausanne.md)** · 1 offer
+- **[ZHdK - Zurich University of the Arts](CH/zhdk-zurich-university-of-the-arts.md)** · 2 offers
 - **[Zurich University of Applied Sciences (ZHAW)](CH/zurich-university-of-applied-sciences-zhaw.md)** · 3 offers
+- **[Zurich University of Teacher Education](CH/zurich-university-of-teacher-education.md)** · 2 offers

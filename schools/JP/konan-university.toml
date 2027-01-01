@@ -1,0 +1,25 @@
+name = "Konan University"
+country = "JP"
+website = "http://www.konan-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest Microsoft Office apps (Word, Excel, PowerPoint, Teams, Outlook, OneDrive, OneNote, Publisher, Access) for personal devices."
+who = "Students and staff of Konan University"
+how = "Sign in to Microsoft 365 with your Konan email and click Install Microsoft 365 Apps."
+limits = "Up to 5 PCs/Macs, 5 smartphones and 5 tablets per account; Publisher and Access Windows only."
+source = "https://www.konan-u.ac.jp/system/service/m365-officeinstall"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Trend Micro antivirus (ウイルス対策ソフト)"
+category = "software"
+summary = "TrendMicro Campus Agreement for Endpoint antivirus software for student-owned devices while enrolled."
+who = "Undergraduate and graduate students of Konan University"
+how = "Apply through the Microsoft 365 application form on the IT Services page."
+limits = "Up to 3 devices used on campus (no home-only PCs); install on campus network; Mac needs campus check-in every 30 days; valid while enrolled."
+source = "https://www.konan-u.ac.jp/system/service/buster0617"
+checked = 2027-01-01
+found_by = "script"

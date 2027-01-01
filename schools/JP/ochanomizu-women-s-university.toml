@@ -1,0 +1,25 @@
+name = "Ochanomizu Women's University"
+country = "JP"
+website = "http://www.ocha.ac.jp/"
+
+[[offers]]
+name = "National museum admission"
+category = "culture"
+summary = "Free permanent-exhibition entry at partner museums (Nature & Science, Tokyo National, Modern Art, Western Art) and discounts on special shows."
+who = "Ochanomizu University students"
+how = "Show your student ID at the ticket counter and mention university partnership / Campus Members membership."
+limits = "Permanent exhibitions only (special exhibitions discounted); excludes permanent-collection admission at The National Art Center."
+source = "https://www.ocha.ac.jp/campuslife/info/museum.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Long-term Windows laptop loan"
+category = "hardware"
+summary = "Free medium/long-term loan of a Windows laptop with built-in camera and microphone."
+who = "Ochanomizu University undergraduate students in year 2 or above"
+how = "Reserve by appointment on weekdays (around 9:45-16:30) through the Information Technology Center."
+limits = "Reservation required; apply to extend each semester; connect to campus network about every 3 months for software license checks."
+source = "https://www.cc.ocha.ac.jp/index.html"
+checked = 2027-01-01
+found_by = "script"

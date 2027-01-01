@@ -1,0 +1,44 @@
+name = "Aaniiih Nakoda College"
+country = "US"
+website = "http://www.ancollege.edu/"
+
+[[offers]]
+name = "Morning Star Counseling"
+category = "health"
+summary = "Free mental health counseling services for students and staff."
+who = "Aaniiih Nakoda College students and staff"
+how = "Visit morningstar-anc.com or call (402)-327-9711."
+source = "https://www.ancollege.edu/resources"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Student lunch"
+category = "food"
+summary = "Free lunch served Monday through Thursday from 11:00 am to 1:00 pm at Little River Learning Lodge."
+who = "Aaniiih Nakoda College students"
+how = "Stop by Little River Learning Lodge Monday-Thursday, 11am-1pm."
+limits = "Mon-Thu, 11am-1pm."
+source = "https://www.ancollege.edu/resources"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Daily snacks"
+category = "food"
+summary = "Free snacks available daily in the Nakoda Hall Success Center."
+who = "Aaniiih Nakoda College students"
+how = "Visit the Nakoda Hall Success Center."
+source = "https://www.ancollege.edu/resources"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "ANC Food Lodge (groceries & hygiene)"
+category = "food"
+summary = "Free groceries and essential personal hygiene items (shampoo, toothpaste, deodorant)."
+who = "All Aaniiih Nakoda College students and staff"
+how = "Stop by Returning Buffalo building, 2nd floor, Room 211."
+source = "https://www.ancollege.edu/foodlodge"
+checked = 2027-01-01
+found_by = "script"

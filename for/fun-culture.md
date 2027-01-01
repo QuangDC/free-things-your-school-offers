@@ -3,7 +3,7 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-224 offers · 186 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+234 offers · 196 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 94 schools
 
@@ -182,17 +182,20 @@
 - **Université Polytechnique Hauts-de-France**: [Cultural outings (Salidas culturales)](https://www.uphf.fr/es/formacion/solicitudes-registros/estudiantes-internacionales-en-intercambio-internacional) 🤖
 - **École nationale supérieure d'architecture de La Réunion**: [Médiathèque Numérique](https://www.lareunion-archi.fr/lecole/ressources-documentaires/) 🤖, [MusicMe](https://www.lareunion-archi.fr/lecole/ressources-documentaires/) 🤖
 
-## Germany · 9 schools
+## Germany · 12 schools
 
 - **Fachhochschule des Mittelstands (FHM)**: [Deutschlandsemesterticket (Germany semester ticket)](https://www.fh-mittelstand.de/dein-studium/faq/) 🤖
 - **Hochschule für Künste im Sozialen, Ottersberg**: [Culture semester ticket (Kultursemesterticket)](https://www.hks-ottersberg.de/studium/Arts-and-community/) 🤖
+- **Hochschule für Musik Carl Maria von Weber**: [Admission to HfM Dresden events](https://www.hfmdd.de/en/visit/students-at-dresden-education-institutions) 🤖
 - **Hochschule für Musik Detmold**: [Musicians' Health](https://www.hfm-detmold.de/en/study/musicians-health/qa/downloads/) 🤖
 - **Hochschule für Musik und Tanz Köln**: [Music health consultation (Musikermedizin)](https://www.hfmt-koeln.de/informationen-fuer/studierende/service-beratung/psychische-und-physische-gesundheit/) 🤖
 - **Hochschule für Musik, Theater und Medien Hannover**: [Digital Concert Hall](https://www.hmtm-hannover.de/de/studium/hochschulbibliothek/datenbanken-und-andere-informationsquellen/) 🤖
 - **htw saar**: [Tickets: Saarland State Theatre and concerts](https://www.htwsaar.de/studium-und-lehre/im-studium/organisation/htw-card) 🤖
+- **Katholische Hochschule Mainz**: [Theatre tickets (Staatstheater Mainz)](https://www.kh-mz.de/studium/im-studium/campus-und-leben/kulturelles) 🤖
 - **Konrad Wolf Film University of Babelsberg**: [Arte Campus](https://www.filmuniversitaet.de/en/about-us/translate-to-englisch-universitaetsbibliothek-1-1/library-research) 🤖
 - **Tierärztliche Hochschule Hannover**: [Theatre Flat Rate](https://www.tiho-hannover.de/en/studies-education/student-life/allgemeiner-studierenden-ausschuss-asta/asta-departments/freshmen-and-culture) 🤖
 - **University of Lübeck**: [Theatre tickets (Theatercard)](https://www2.uni-luebeck.de/studium/campusleben/) 🤖
+- **Universität der Künste Berlin**: [Musicians' clinic (Musikermedizinische Sprechstunde)](https://www.udk-berlin.de/universitaet/fakultaet-musik/institute/kurt-singer-institut-fuer-musikphysiologie-und-musikergesundheit/musikermedizinische-sprechstunde/) 🤖
 
 ## Greece · 1 school
 
@@ -216,9 +219,11 @@
 - **University of Italian Studies for Foreigners of Siena**: [Siena FC match tickets (Ingressi gratuiti)](https://www.unistrasi.it/1/9/Avvisi.htm) 🤖
 - **Università Campus Bio-Medico di Roma**: [University choir (Coro universitario)](https://www.unicampus.it/servizi/campus-life/coro-universitario/) 🤖, [Theatre workshop (Laboratorio Teatrale)](https://www.unicampus.it/servizi/campus-life/laboratorio-teatrale/) 🤖
 
-## Japan · 20 schools
+## Japan · 26 schools
 
+- **Aichi University of Education**: [Museum entry (徳川美術館・名古屋市美術館・愛知県陶磁美術館)](https://www.aichi-edu.ac.jp/campus/student/free.html) 🤖
 - **Bunka Gakuen University**: [Bunka Gakuen Costume Museum (文化学園服飾博物館)](https://bwu.bunka.ac.jp/campus-life/facility.php) 🤖
+- **Chubu University**: [Museum entry (徳川美術館・提携施設)](https://www.chubu.ac.jp/student-life/support/affiliated-museum/) 🤖
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖, [Nagoya City Museum (名古屋市博物館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
 - **Fuji University**: [Hanamaki cultural facilities pass (花巻フリーパス)](http://www.fuji-u.ac.jp/life/support.html) 🤖
 - **Fukuyama Heisei University**: [Fukuyama City Campus Members (福山市キャンパスメンバーズ制度)](https://www.heisei-u.ac.jp/campuslife/campusmembers/) 🤖
@@ -226,16 +231,20 @@
 - **J. F. Oberlin University**: [Tokyo National Museum (東京国立博物館)](https://www.obirin.ac.jp/campus_life/free_entrance_in_museum.html) 🤖, [National Museum of Nature and Science (国立科学博物館)](https://www.obirin.ac.jp/campus_life/free_entrance_in_museum.html) 🤖
 - **Kobe Design University**: [National art museums entry (国立近代美術館・国立国際美術館)](https://www.kobe-du.ac.jp/support/campuslife/discount/) 🤖, [Hyogo Prefectural Museum entry (兵庫県立美術館)](https://www.kobe-du.ac.jp/support/campuslife/discount/) 🤖
 - **Kwansei Gakuin University**: [Kyoto National Museum (京都国立博物館)](https://www.kwansei.ac.jp/campuslife/student_merit.html) 🤖, [National Museum of Ethnology (国立民族学博物館)](https://www.kwansei.ac.jp/campuslife/student_merit.html) 🤖
+- **Kwassui Women's University**: [Museum entry (長崎歴史文化博物館)](https://kwassui.ac.jp/university/campuslife/support.html) 🤖
 - **Meikai University**: [National Museum of Nature and Science (国立科学博物館大学パートナーシップ)](https://www.meikai.ac.jp/campuslife/partnership/) 🤖
 - **Miyagi Gakuin Women's University**: [Miyagi Museum of Art (campus members)](https://www.mgu.ac.jp/campus/campuslife/campus_members/) 🤖
+- **Musashino Academia Musicae**: [Concerts & public lectures (演奏会、公開講座)](https://www.musashino-music.ac.jp/students/scholarship/) 🤖
 - **Nagoya City University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖, [Nagoya City Art Museum free entry (名古屋市美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖
 - **Nagoya University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-u.ac.jp/academics/campuslife/membership/index.html) 🤖
 - **Nagoya University of Arts and Sciences**: [Tokugawa Art Museum (徳川美術館)](http://www.nuas.ac.jp/profile/campuslife/membership/index.html) 🤖
 - **Nara Institute of Science and Technology**: [Tennis and Basketball Courts](https://www.naist.jp/en/campuslife/recreational_facilities.html) 🤖
+- **Ochanomizu Women's University**: [National museum admission](https://www.ocha.ac.jp/campuslife/info/museum.html) 🤖
 - **Sanyo Gakuen University**: [Okayama Korakuen (岡山後楽園)](https://www.sguc.ac.jp/student/lifesupport/) 🤖, [Okayama Prefectural Museum of Art (岡山県立美術館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖, [Okayama Prefectural Museum (岡山県立博物館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖
 - **Sendai Shirayuri Women's College**: [Museum admission (キャンパスメンバーズ)](https://sendai-shirayuri.ac.jp/sslibrary) 🤖
 - **Setouchi Vocational College of Tourism**: [Cultural admissions (キャンパスメンバーズ制度)](https://web.seto.ac.jp/campuslife/campusmembers/) 🤖, [Takamatsu Art Museum (高松市美術館)](https://web.seto.ac.jp/campuslife/campusmembers/) 🤖
 - **Showa Academia Musicae**: [Music practice rooms (練習室)](https://www.tosei-showa-music.ac.jp/student/facility/) 🤖
+- **Takarazuka University of Art and Design**: [Museum and film center admission](http://www.takara-univ.ac.jp/tokyo/student_life/other/index.html) 🤖
 - **The University of Tokyo**: [National museums' permanent collections](https://www.u-tokyo.ac.jp/ja/students/facility/h17.html)
 - **Tokyo University of Marine Science and Technology**: [National Museum of Nature and Science](https://www.kaiyodai.ac.jp/campuslife/fee/) 🤖, [National Art Museums Campus Members](https://www.kaiyodai.ac.jp/campuslife/fee/) 🤖
 
@@ -258,13 +267,14 @@
 - **Gnesin Russian Academy of Music**: [E-MUSICA (ЭБС «E-MUSICA»)](https://gnesin-academy.ru/sveden/struct/library/services/) 🤖
 - **Yaroslavl State Technical University**: [Student theatre tickets](https://ystu.ru/information/students/sotsialnaya-pomoshch/) 🤖
 
-## Switzerland · 5 schools
+## Switzerland · 6 schools
 
 - **César Ritz Colleges**: [Organized excursions](https://www.cesarritzcolleges.edu/en/living-in-switzerland/) 🤖
 - **Haute école de musique de Genève**: [Show tickets (billets offerts)](https://www.hesge.ch/vie-etudiante/vie-culturelle-sportive-associative) 🤖
 - **University of Teacher Education in Special Needs (HfH)**: [Museum für Gestaltung (Freier Eintritt)](https://www.hfh.ch/studierendenportal/studium/a-z) 🤖
 - **University of Teacher Education Zug**: [Voice and singing lessons (Stimmbildung und Gesang)](https://phzg.ch/studium/studium-an-der-ph-zug/unterstuetzungsangebote-ict-support) 🤖
 - **Universität Bern**: [Unisport (Uni-Sport programme)](https://www.unibe.ch/studium/auf_einen_blick/index_ger.html) 🤖
+- **ZHdK - Zurich University of the Arts**: [Music physiology help (Musikphysiologische Beratung)](https://www.zhdk.ch/departemente/dmu/musikphysiologie/musikphysiologische-beratungsangebote-22150) 🤖
 
 ## Thailand · 1 school
 

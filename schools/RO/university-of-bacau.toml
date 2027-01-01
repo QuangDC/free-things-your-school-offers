@@ -1,0 +1,13 @@
+name = "University of Bacau"
+country = "RO"
+website = "http://www.ub.ro/"
+
+[[offers]]
+name = "Student camps"
+category = "other"
+summary = "Opportunity to receive a free spot in student camps organized by the university."
+who = "Students of Vasile Alecsandri University of Bacău"
+how = "Follow the details link on the university homepage for camp applications."
+source = "https://www.ub.ro/"
+checked = 2027-01-01
+found_by = "script"

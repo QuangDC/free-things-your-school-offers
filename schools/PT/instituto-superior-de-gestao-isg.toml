@@ -1,0 +1,14 @@
+name = "Instituto Superior de Gestão - ISG"
+country = "PT"
+website = "http://www.isg.pt/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest Office 365 apps (Word, Excel, PowerPoint, Outlook, OneNote) plus online Office and unlimited OneDrive cloud storage."
+who = "Students of ISG Business & Economics School"
+how = "Access via the ISG Office portal (office365.isg.pt)."
+limits = "Up to 5 PCs/Macs, 5 tablets and 5 smartphones; valid while enrolled."
+source = "https://office365.isg.pt"
+checked = 2027-01-01
+found_by = "script"

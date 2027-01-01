@@ -1,0 +1,34 @@
+name = "Sugiyama Jogakuen University"
+country = "JP"
+website = "http://www.sugiyama-u.ac.jp/"
+
+[[offers]]
+name = "Workschool"
+category = "learning"
+summary = "Free e-learning platform for IT skills (Java, C, PHP, Ruby, Linux, data science) and digital marketing."
+who = "All students of Sugiyama Jogakuen University"
+source = "https://www.sugiyama-u.ac.jp/univ/career/license.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling (学生相談室)"
+category = "health"
+summary = "Free counselling with certified and clinical psychologists, plus quiet lunch-break spaces and twice-yearly group activities."
+who = "All students of Sugiyama Jogakuen University and their relatives/guardians"
+how = "Check opening hours in the S*map journal or campus noticeboards."
+limits = "Hours change on event days and outside class periods."
+source = "https://www.sugiyama-u.ac.jp/univ/campus/health/counseling.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Public library ILL (名古屋市・日進市立図書館借用)"
+category = "library"
+summary = "Borrow books from Nagoya City Library and Nisshin City Library via the university library free of charge with no shipping fee."
+who = "Students holding a Sugiyama Jogakuen University student ID"
+how = "Submit the interlibrary loan form at the library service counter."
+limits = "Nagoya City Library: max 3 books, 2 weeks; Nisshin City Library: max 2 books, 2 weeks. In-library viewing only."
+source = "https://www.sugiyama-u.ac.jp/univ/about/center/lib/service/borrow.html"
+checked = 2027-01-01
+found_by = "script"

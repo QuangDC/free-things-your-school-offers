@@ -1,0 +1,14 @@
+name = "Hochschule für Technik und Wirtschaft Berlin"
+country = "DE"
+website = "https://www.htw-berlin.de/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Full campus licence for MATLAB including all available toolboxes, installable on personal devices."
+who = "All students and members of HTW Berlin"
+how = "Install via the IT service portal; no personal MathWorks account required."
+limits = "MATLAB Cloud ended at end of 2024; requires active campus network or VPN connection for validation and use."
+source = "https://www.f1.htw-berlin.de/it-serviceportal/software/matlab"
+checked = 2027-01-01
+found_by = "script"

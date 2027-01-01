@@ -1,0 +1,23 @@
+name = "University of Parma"
+country = "IT"
+website = "http://www.unipr.it/"
+
+[[offers]]
+name = "Counselling (Servizio Counseling Psicologico)"
+category = "health"
+summary = "Free psychological support to promote study continuity and wellbeing."
+who = "All members of the University of Parma academic community"
+how = "Access via the CAI services page."
+source = "https://www.unipr.it/cai"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Tutoring (Servizio di Tutorato)"
+category = "learning"
+summary = "Free peer tutoring by senior students and PhD candidates to help with study methods and time management."
+who = "Students of the Dept. of Law, Political and International Studies, Univ. of Parma"
+limits = "Listed tutoring programmes apply to degree courses in the Department of Law, Political and International Studies."
+source = "https://gspi.unipr.it/servizi/tutorato"
+checked = 2027-01-01
+found_by = "script"

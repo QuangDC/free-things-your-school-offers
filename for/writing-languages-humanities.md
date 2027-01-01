@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-398 offers · 323 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+409 offers · 334 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -281,11 +281,12 @@
 
 - **University of Helsinki**: [Finnish language courses](https://www.helsinki.fi/en/admissions-and-education/international-students/student-life-helsinki/benefits-and-services-students)
 
-## France · 9 schools
+## France · 10 schools
 
 - **American Business School of Paris**: [KipUp](https://www.american-business-college-paris.com/student-life/student-services) 🤖
 - **Conservatoire National des Arts et Métiers**: [Arts et Métiers museum (Musée des Arts et Métiers)](https://culture.cnam.fr/) 🤖
 - **Ecole des Ingénieurs de la Ville de Paris**: [Theatre and museum outings (sorties gratuites)](http://www.eivp-paris.fr/campus-eivp/vie-etudiante-et-associative) 🤖
+- **ENSAI**: [French as a Foreign Language (FLE)](https://ensai.fr/accueil-des-etudiants/) 🤖
 - **Gustave Eiffel University**: [French language courses (FLE / FLS)](https://www.univ-gustave-eiffel.fr/international/etudiants-internationaux) 🤖
 - **University of Côte d'Azur**: [Language Resource Centers (Centres de Ressources en Langues)](https://univ-cotedazur.eu/developing-your-career/finding-or-changing-your-career-path) 🤖
 - **Université d'Angers**: [Anjou Inter Langues language courses](https://www.univ-angers.fr/fr/vous-etes/etudiant-e/enseignements-d-ouverture-optionnels-2.html) 🤖
@@ -293,17 +294,20 @@
 - **Université Le Havre Normandie**: [French as a foreign language courses (FLE)](https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/) 🤖
 - **École nationale supérieure d'architecture de La Réunion**: [Cafeyn](https://www.lareunion-archi.fr/lecole/ressources-documentaires/) 🤖
 
-## Germany · 9 schools
+## Germany · 12 schools
 
 - **Cologne University of Catholic Theology**: [German language support (Sprachenförderung)](https://www.khkt.de/campusleben/sprachenfoerderung) 🤖
 - **Evangelische Hochschule Hessen**: [Online language courses (Online-Sprachkurse)](https://www.eh-hessen.de/hochschule/einrichtungen/international-office/erasmus/studierende/auslandsstudium/) 🤖
 - **Friedrich-Schiller-Universität Jena**: [EndNote](https://wiki.uni-jena.de/spaces/URZ010SD/pages/22453199/Software+f%C3%BCr+Studierende+Promovenden) 🤖
 - **Hochschule Esslingen**: [Language courses (Sprachkurse)](https://www.hs-esslingen.de/internationales/wege-ins-ausland/freemover-und-kurzaufenthalte) 🤖
+- **Hochschule für Gestaltung Schwäbisch Gmünd**: [German language course](https://www.hfg-gmuend.de/studium/international-students) 🤖
 - **Hochschule Schmalkalden**: [EndNote](https://www.hs-schmalkalden.de/hochschule/organisation/zentrale-einrichtungen/cellarius-hochschulbibliothek/service/literaturverwaltungssoftware/literaturverwaltung-mit-endnote) 🤖
 - **Ludwig-Maximilians-Universität München**: [Grammarly](https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/it-services-division/it-servicedesk/zentrale-it-angebote/grammarly/) 🤖
+- **SRH University**: [Language courses (Sprachkurse)](https://www.srh-university.de/de/dein-studium/sprachenzentrum/) 🤖
 - **Technical University of Munich**: [Online German courses from the Virtual University of Bavaria](https://www.sprachenzentrum.tum.de/en/sz/languages/german/)
 - **Technische Hochschule Deggendorf**: [DAAD language certificate (DAAD Sprachzeugnis)](https://www.th-deg.de/de/studierende/awp-und-sprachenzentrum) 🤖
 - **Technische Hochschule Mittelhessen**: [EndNote](https://www.thm.de/bibliothek/lernortplus/software/literaturverwaltung) 🤖
+- **University of Würzburg**: [EndNote](https://www.rz.uni-wuerzburg.de/en/services/shop/software-for-students/) 🤖
 
 ## Hungary · 2 schools
 
@@ -332,24 +336,30 @@
 - **University of Campania Luigi Vanvitelli**: [Rosetta Stone language courses](https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform) 🤖
 - **University of Catania**: [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
 
-## Japan · 21 schools
+## Japan · 27 schools
 
+- **Aichi University of Education**: [Museum entry (徳川美術館・名古屋市美術館・愛知県陶磁美術館)](https://www.aichi-edu.ac.jp/campus/student/free.html) 🤖
 - **Bunka Gakuen University**: [Bunka Gakuen Costume Museum (文化学園服飾博物館)](https://bwu.bunka.ac.jp/campus-life/facility.php) 🤖
+- **Chubu University**: [Museum entry (徳川美術館・提携施設)](https://www.chubu.ac.jp/student-life/support/affiliated-museum/) 🤖
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖, [Nagoya City Museum (名古屋市博物館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
 - **Hiroshima International University**: [Yamato Museum (大和ミュージアム)](https://www.hirokoku-u.ac.jp:443/student/support/museum.html) 🤖
 - **J. F. Oberlin University**: [Tokyo National Museum (東京国立博物館)](https://www.obirin.ac.jp/campus_life/free_entrance_in_museum.html) 🤖, [National Museum of Nature and Science (国立科学博物館)](https://www.obirin.ac.jp/campus_life/free_entrance_in_museum.html) 🤖
 - **Japan Institute of the Moving Image**: [Language tutoring](https://www.eiga.ac.jp/en) 🤖
 - **Kobe Design University**: [National art museums entry (国立近代美術館・国立国際美術館)](https://www.kobe-du.ac.jp/support/campuslife/discount/) 🤖, [Hyogo Prefectural Museum entry (兵庫県立美術館)](https://www.kobe-du.ac.jp/support/campuslife/discount/) 🤖
 - **Kwansei Gakuin University**: [Kyoto National Museum (京都国立博物館)](https://www.kwansei.ac.jp/campuslife/student_merit.html) 🤖, [National Museum of Ethnology (国立民族学博物館)](https://www.kwansei.ac.jp/campuslife/student_merit.html) 🤖
+- **Kwassui Women's University**: [Museum entry (長崎歴史文化博物館)](https://kwassui.ac.jp/university/campuslife/support.html) 🤖
 - **Meikai University**: [National Museum of Nature and Science (国立科学博物館大学パートナーシップ)](https://www.meikai.ac.jp/campuslife/partnership/) 🤖
 - **Miyagi Gakuin Women's University**: [Miyagi Museum of Art (campus members)](https://www.mgu.ac.jp/campus/campuslife/campus_members/) 🤖
 - **Nagoya City University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖, [Nagoya City Art Museum free entry (名古屋市美術館)](https://www.nagoya-cu.ac.jp/education/campus-life/museum/) 🤖
 - **Nagoya University**: [Tokugawa Art Museum free entry (徳川美術館)](https://www.nagoya-u.ac.jp/academics/campuslife/membership/index.html) 🤖
 - **Nagoya University of Arts and Sciences**: [Tokugawa Art Museum (徳川美術館)](http://www.nuas.ac.jp/profile/campuslife/membership/index.html) 🤖
 - **Niigata University of International and Information Studies**: [Nikkei Asia](https://cc.nuis.ac.jp/library/) 🤖
+- **Ochanomizu Women's University**: [National museum admission](https://www.ocha.ac.jp/campuslife/info/museum.html) 🤖
 - **Sanyo Gakuen University**: [Okayama Prefectural Museum of Art (岡山県立美術館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖, [Okayama Prefectural Museum (岡山県立博物館)](https://www.sguc.ac.jp/student/lifesupport/) 🤖
 - **Sendai Shirayuri Women's College**: [Museum admission (キャンパスメンバーズ)](https://sendai-shirayuri.ac.jp/sslibrary) 🤖
 - **Setouchi Vocational College of Tourism**: [Takamatsu Art Museum (高松市美術館)](https://web.seto.ac.jp/campuslife/campusmembers/) 🤖
+- **Takarazuka University of Art and Design**: [Museum and film center admission](http://www.takara-univ.ac.jp/tokyo/student_life/other/index.html) 🤖
+- **Temple University, Japan Campus**: [Read & Write](https://www.tuj.ac.jp/services/drs/for-students/assistive-technology) 🤖
 - **Tenri University**: [EndNote Fusion](https://www.tenri-u.ac.jp/library/) 🤖
 - **The University of Tokyo**: [National museums' permanent collections](https://www.u-tokyo.ac.jp/ja/students/facility/h17.html)
 - **Tohoku Seikatsu Bunka College**: [English conversation (イングリッシュトーク)](https://www.mishima.ac.jp/tsb/englishtalk/) 🤖
@@ -415,8 +425,9 @@
 
 - **Malmö University**: [EndNote](https://student.mau.se/stod/it-service/program-och-tjanster/) 🤖
 
-## Switzerland · 3 schools
+## Switzerland · 4 schools
 
+- **Business and Hotel Management School**: [Benedict Language Labs](https://www.bhms.ch/your-life-at-bhms/our-facilities) 🤖
 - **EHL Hospitality Business School**: [Writing Center](https://www.ehl.edu/en/life-at-ehl/wellbeing-and-support) 🤖
 - **HES-SO : UAS Western Switzerland**: [Hémisphères Magazine](https://www.hes-so.ch/la-hes-so/etudier-a-la-hes-so/services-aux-etudiant-es/offres-et-bons-plans) 🤖, [Bilan Campus](https://www.hes-so.ch/la-hes-so/etudier-a-la-hes-so/services-aux-etudiant-es/offres-et-bons-plans) 🤖
 - **University of Teacher Education in Special Needs (HfH)**: [Museum für Gestaltung (Freier Eintritt)](https://www.hfh.ch/studierendenportal/studium/a-z) 🤖

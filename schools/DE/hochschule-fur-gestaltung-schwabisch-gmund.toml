@@ -1,0 +1,35 @@
+name = "Hochschule für Gestaltung Schwäbisch Gmünd"
+country = "DE"
+website = "http://www.hfg-gmuend.de/"
+
+[[offers]]
+name = "German language course"
+category = "learning"
+summary = "Free weekly German language course offered during the semester for exchange/international students."
+who = "Exchange / international students at HfG Schwäbisch Gmünd"
+limits = "Once a week during the semester."
+source = "https://www.hfg-gmuend.de/studium/international-students"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Psychosocial Counseling Center)"
+category = "health"
+summary = "Free, confidential individual consultations and courses for personal or study-related problems via Studierendenwerk Ulm."
+who = "Students of HfG Schwäbisch Gmünd"
+how = "Arrange an appointment in Schwäbisch Gmünd, Aalen, or at PH Schwäbisch Gmünd."
+limits = "By appointment."
+source = "https://www.hfg-gmuend.de/en/studium/financial-aid-and-advisory-services"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Free legal advice offered by Studierendenwerk Ulm, e.g. on tenant legal issues."
+who = "Students of HfG Schwäbisch Gmünd"
+how = "Access via the Student Services Organization (Studierendenwerk) legal advice page."
+limits = "Within the scope of Studierendenwerk's tasks and responsibilities."
+source = "https://www.hfg-gmuend.de/en/studium/financial-aid-and-advisory-services"
+checked = 2027-01-01
+found_by = "script"

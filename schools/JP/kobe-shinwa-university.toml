@@ -1,0 +1,13 @@
+name = "Kobe Shinwa University"
+country = "JP"
+website = "http://www.kobe-shinwa.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest version of Microsoft Office products (Microsoft 365 Apps for enterprise) for personal computers."
+who = "Students of Kobe Shinwa University"
+how = "Follow the Microsoft 365 Apps for enterprise installation manual on the Information Center page."
+source = "https://www.kobe-shinwa.ac.jp/facilities/info_center/"
+checked = 2027-01-01
+found_by = "script"

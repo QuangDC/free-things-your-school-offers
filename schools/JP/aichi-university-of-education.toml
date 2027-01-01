@@ -1,0 +1,14 @@
+name = "Aichi University of Education"
+country = "JP"
+website = "http://www.aichi-edu.ac.jp/"
+
+[[offers]]
+name = "Museum entry (徳川美術館・名古屋市美術館・愛知県陶磁美術館)"
+category = "culture"
+summary = "Free admission to the Tokugawa Art Museum, Nagoya City Art Museum and Aichi Prefectural Ceramic Museum."
+who = "Students of Aichi University of Education"
+how = "Present your student ID at the museum."
+limits = "Student ID required."
+source = "https://www.aichi-edu.ac.jp/campus/student/free.html"
+checked = 2027-01-01
+found_by = "script"

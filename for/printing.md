@@ -3,7 +3,7 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-304 offers · 301 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+310 offers · 307 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 235 schools
 
@@ -267,6 +267,10 @@
 
 - **American University of Armenia**: [Printing](https://icts.aua.am/student-printing/) 🤖
 
+## Austria · 1 school
+
+- **University of Applied Sciences Upper Austria**: [Thesis binding (Binden von Abschlussarbeiten)](https://fh-ooe.at/campus-hagenberg/bibliothek/bibliothek-hagenberg) 🤖
+
 ## Canada · 4 schools
 
 - **Alberta Bible College**: [Printing](https://www.abccampus.ca/current-students/library/) 🤖
@@ -323,11 +327,14 @@
 - **Ghislieri College**: [Photocopying (fotocopiatrice)](https://www.ghislieri.it/la-vita-in-ghislieri/) 🤖
 - **University of Genoa**: [UniGe Print credit and free scanning](https://unige.it/studenti/unigeprint) 🤖
 
-## Japan · 7 schools
+## Japan · 10 schools
 
 - **Fuji University**: [Printing (A4)](http://www.fuji-u.ac.jp/about-ifu/campus-guide.html) 🤖
+- **Gifu Shotoku Gakuen University**: [Printing (印刷ポイント)](https://www.shotoku.ac.jp/academic-resources/infocente/print/index.html) 🤖
 - **Japan Lutheran College**: [Medical article copies (文献複写)](https://www.luther.ac.jp/library/document/databases.html) 🤖
+- **Kobe Gakuin University**: [Annual print points (5,000 pts)](https://www.kobegakuin.ac.jp/ipc/print.html) 🤖
 - **Kyoto Notre Dame University**: [Printing service (印刷サービス)](https://www.notredame.ac.jp/education/technology/dx/) 🤖
+- **Osaka University of Economics & Law**: [Campus printing](http://www.keiho-u.ac.jp/life/ict.html) 🤖
 - **Reitaku University**: [Printing (1,000 sheets/yr, プリントアウト無料)](https://www.reitaku-u.ac.jp/campuslife/leader-seminar/?grid=sp_mn) 🤖
 - **Saku University**: [Photocopying (資料の複写)](https://www.saku.ac.jp/library/guide/) 🤖
 - **Tama University**: [Printing](https://mss-sgs.tama.ac.jp/) 🤖
@@ -337,6 +344,10 @@
 
 - **American University of Kuwait**: [Photocopying and printing balance](https://www.auk.edu.kw/academics/library/services) 🤖
 
+## Lebanon · 1 school
+
+- **American University of Beirut**: [Printing](https://www.aub.edu.lb/osb/TradingRoom/Pages/Software-and-Technology.aspx) 🤖
+
 ## Lithuania · 2 schools
 
 - **Mykolas Romeris University**: [Printing and copying (120 pages a month)](https://www.mruni.eu/en/library/services/) 🤖
@@ -345,6 +356,10 @@
 ## Malaysia · 1 school
 
 - **University of Reading Malaysia**: [Scanning on campus](https://www.reading.edu.my/student-life/student-resources/it-services) 🤖
+
+## Netherlands · 1 school
+
+- **Fontys University of Applied Sciences**: [3D printing at Makersplayce](https://www.fontys.nl/en/About-Fontys/Fontys-Technology/Facilities-and-learning-environment.htm) 🤖
 
 ## New Zealand · 2 schools
 

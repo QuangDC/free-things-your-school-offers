@@ -1,0 +1,23 @@
+name = "ZHdK - Zurich University of the Arts"
+country = "CH"
+website = "https://www.zhdk.ch/"
+
+[[offers]]
+name = "Counselling (Psychological counselling)"
+category = "health"
+summary = "Free psychological counselling in partnership with IAP Institute for Applied Psychology and ZADZ Zurich."
+who = "All students and employees of ZHdK"
+how = "See registration details on the ZHdK intranet."
+source = "https://www.zhdk.ch/en/jobs/psychological-counselling-5269"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Music physiology help (Musikphysiologische Beratung)"
+category = "health"
+summary = "Free music physiology/medicine counselling on posture, ergonomics, breathing, stage confidence, stress and practice strategy."
+who = "Music students and faculty at ZHdK"
+limits = "ZHdK Music students and teachers only."
+source = "https://www.zhdk.ch/departemente/dmu/musikphysiologie/musikphysiologische-beratungsangebote-22150"
+checked = 2027-01-01
+found_by = "script"

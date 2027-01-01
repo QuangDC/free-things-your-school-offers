@@ -1,0 +1,25 @@
+name = "Takarazuka University of Art and Design"
+country = "JP"
+website = "http://www.takara-univ.ac.jp/"
+
+[[offers]]
+name = "Museum and film center admission"
+category = "culture"
+summary = "Unlimited free admission to collection exhibitions at partner national museums and the National Film Archive exhibition room."
+who = "Takarazuka University (Tokyo) students"
+how = "Present your student ID at partner museum venues."
+limits = "Excludes National Art Center; special exhibitions are discounted; film archive free entry covers exhibition room only."
+source = "http://www.takara-univ.ac.jp/tokyo/student_life/other/index.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Tokyu Sports Oasis fitness clubs"
+category = "health"
+summary = "Free access to all Tokyu Sports Oasis fitness club locations in the Kanto region."
+who = "Tokyo Media Arts Faculty students of Takarazuka University"
+how = "Use your partner club access at any Kanto-area Tokyu Sports Oasis location (e.g., Shinjuku)."
+limits = "Tokyo Media Arts Faculty students only; Kanto region locations."
+source = "http://www.takara-univ.ac.jp/tokyo/facilities/"
+checked = 2027-01-01
+found_by = "script"

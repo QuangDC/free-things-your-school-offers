@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Romania
 
-**50 offers · 27 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**52 offers · 29 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -14,6 +14,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Maritime University](RO/maritime-university.md)** (Universitatea Maritimă) · 1 offer, 1 software and subscriptions
 - **[National School of Political and Administrative Studies Bucharest](RO/national-school-of-political-and-administrative-studies-bucharest.md)** · 1 offer
 - **[Politehnica University of Bucharest](RO/politehnica-university-of-bucharest.md)** · 4 offers, 2 software and subscriptions
+- **[Polytechnic University of Timisoara](RO/polytechnic-university-of-timisoara.md)** · 1 offer
 - **[Roman Catholic Theological Institute of Iași](RO/roman-catholic-theological-institute-of-iasi.md)** (Institutul Teologic Romano-Catolic din Iași) · 1 offer
 - **[Romanian-American University](RO/romanian-american-university.md)** (Universitatea Româno-Americană) · 2 offers, 1 software and subscriptions
 - **[Sapientia University](RO/sapientia-university.md)** (Universitatea Sapientia) · 2 offers
@@ -24,6 +25,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Transilvania University of Brasov](RO/transilvania-university-of-brasov.md)** · 6 offers, 3 software and subscriptions
 - **[Universitatea de Vest "Vasile Goldiş"](RO/universitatea-de-vest-vasile-goldis.md)** · 2 offers
 - **[University of Agronomic Sciences and Veterinary Medicine of Bucharest](RO/university-of-agronomic-sciences-and-veterinary-medicine-of-bucharest.md)** (Universitatea de Științe Agronomice și Medicină Veterinară din București) · 1 offer
+- **[University of Bacau](RO/university-of-bacau.md)** · 1 offer
 - **[University of Bucharest](RO/university-of-bucharest.md)** · 4 offers
 - **[University of Iasi](RO/university-of-iasi.md)** (Universitatea Alexandru Ioan Cuza) · 1 offer
 - **[University of Medicine and Pharmacy of Cluj-Napoca](RO/university-of-medicine-and-pharmacy-of-cluj-napoca.md)** · 1 offer

@@ -1,0 +1,14 @@
+name = "Trnava University"
+country = "SK"
+website = "http://www.truni.sk/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 Apps license (Office, Teams, OneDrive) installable on up to 5 devices."
+who = "Trnava University students and staff with a university email address"
+how = "Sign in at portal.office.com with your TUID@tvu.sk account after activating IDM access."
+limits = "Up to 5 devices; expires when studies or employment end; MFA required."
+source = "https://www.truni.sk/aplikacia-microsoft-365"
+checked = 2027-01-01
+found_by = "script"

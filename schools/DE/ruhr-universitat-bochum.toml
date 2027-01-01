@@ -1,0 +1,36 @@
+name = "Ruhr-Universität Bochum"
+country = "DE"
+website = "http://www.ruhr-uni-bochum.de/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Office apps (Word, Excel, PowerPoint, Outlook, Access, Publisher, local unsynced OneNote) for study use."
+who = "Enrolled students and employees with a RUB contract (excluding university clinics)"
+how = "Register via rub.de/login and sign in with your @ruhr-uni-bochum.de address."
+limits = "Max 5 devices; study/work use only (no private or commercial use); cloud services like OneDrive, SharePoint and Teams excluded."
+source = "https://www.it-services.ruhr-uni-bochum.de/services/software/microsoft.html.de"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB, Simulink and all toolboxes, plus Polyspace, RoadRunner, MATLAB Grader, Parallel Server and Online Training Suite."
+who = "Students and employees with a RUB contract (excluding university clinics)"
+how = "Sign in via SSO with your RUB LoginID on the RUB MathWorks portal."
+limits = "For research, teaching and study use only; university clinic staff excluded."
+source = "https://www.it-services.ruhr-uni-bochum.de/services/software/matlab_simulink.html.de"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "MAXQDA"
+category = "software"
+summary = "MAXQDA Standard university licence for qualitative and mixed-methods research, including the AI Assist free add-on and 60 minutes of transcription."
+who = "Students and employees with a RUB contract (excluding associated institutes and clinics)"
+how = "Download via the Campus Software Portal."
+limits = "Teaching and research only (no commercial or private use); 60 min transcription free once (extra paid); Teamcloud is paid."
+source = "https://www.it-services.ruhr-uni-bochum.de/services/software/MAXQDA.html.de"
+checked = 2027-01-01
+found_by = "script"
