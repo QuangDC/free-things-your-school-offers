@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Suwa University of Science
+# Suwa University of Science (公立諏訪東京理科大学)
 
 **2 offers** · [School website](https://www.sus.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/suwa-university-of-science.toml)
 

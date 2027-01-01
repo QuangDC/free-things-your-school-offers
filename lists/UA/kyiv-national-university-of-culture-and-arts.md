@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kyiv National University of Culture and Arts
+# Kyiv National University of Culture and Arts (Київський національний університет культури і мистецтв)
 
 **1 offer** · [School website](http://www.knukim.edu.ua) · [All schools in Ukraine](../UA.md) · [Edit this school](../../schools/UA/kyiv-national-university-of-culture-and-arts.toml)
 

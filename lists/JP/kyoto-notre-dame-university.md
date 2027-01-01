@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kyoto Notre Dame University
+# Kyoto Notre Dame University (京都ノートルダム女子大学)
 
 **2 offers** · [School website](https://www.notredame.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kyoto-notre-dame-university.toml)
 

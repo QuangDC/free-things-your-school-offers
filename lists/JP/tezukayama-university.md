@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tezukayama University
+# Tezukayama University (帝塚山大学)
 
 **1 offer** · [School website](http://www.tezukayama-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/tezukayama-university.toml)
 

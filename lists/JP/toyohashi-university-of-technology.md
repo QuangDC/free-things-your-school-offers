@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Toyohashi University of Technology
+# Toyohashi University of Technology (豊橋技術科学大学)
 
 **1 offer** · [School website](http://www.tut.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/toyohashi-university-of-technology.toml)
 

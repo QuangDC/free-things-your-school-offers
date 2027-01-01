@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Seirei Christopher University
+# Seirei Christopher University (聖隷クリストファー大学)
 
 **1 offer** · [School website](https://www.seirei.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/seirei-christopher-university.toml)
 

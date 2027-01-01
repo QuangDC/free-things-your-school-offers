@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Nagoya University of Commerce and Business
+# Nagoya University of Commerce and Business (名古屋商科大学)
 
 **2 offers** · [School website](http://www.nucba.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/nagoya-university-of-commerce-and-business.toml)
 

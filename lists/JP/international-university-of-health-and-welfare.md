@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# International University of Health and Welfare
+# International University of Health and Welfare (国際医療福祉大学)
 
 **1 offer** · [School website](http://www.iuhw.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/international-university-of-health-and-welfare.toml)
 

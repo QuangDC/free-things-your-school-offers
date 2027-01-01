@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Iceland Academy of the Arts
+# Iceland Academy of the Arts (Listaháskóli Íslands)
 
 **3 offers** · [School website](http://www.lhi.is/) · [All schools in Iceland](../IS.md) · [Edit this school](../../schools/IS/iceland-academy-of-the-arts.toml)
 

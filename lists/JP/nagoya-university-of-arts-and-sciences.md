@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Nagoya University of Arts and Sciences
+# Nagoya University of Arts and Sciences (名古屋学芸大学)
 
 **1 offer** · [School website](http://www.nuas.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/nagoya-university-of-arts-and-sciences.toml)
 

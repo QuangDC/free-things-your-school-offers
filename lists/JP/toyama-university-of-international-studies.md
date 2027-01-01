@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Toyama University of International Studies
+# Toyama University of International Studies (富山国際大学)
 
 **3 offers** · [School website](http://www.tuins.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/toyama-university-of-international-studies.toml)
 

@@ -1,4 +1,5 @@
 name = "Hoseo University"
+local_name = "호서대학교"
 country = "KR"
 website = "http://www.hoseo.ac.kr/"
 

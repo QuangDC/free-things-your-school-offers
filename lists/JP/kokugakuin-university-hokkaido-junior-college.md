@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kokugakuin University Hokkaido Junior College
+# Kokugakuin University Hokkaido Junior College (國學院大學北海道短期大学部)
 
 **1 offer** · [School website](http://www.kokugakuin-jc.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kokugakuin-university-hokkaido-junior-college.toml)
 

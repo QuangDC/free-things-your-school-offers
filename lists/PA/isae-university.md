@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# ISAE University
+# ISAE University (ISAE Universidad)
 
 **1 offer** · [School website](https://www.isaeuniversidad.ac.pa/) · [All schools in Panama](../PA.md) · [Edit this school](../../schools/PA/isae-university.toml)
 

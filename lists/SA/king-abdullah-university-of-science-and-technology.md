@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# King Abdullah University of Science and Technology
+# King Abdullah University of Science and Technology (جامعة الملك عبد الله للعلوم والتقنية)
 
 **1 offer** · [School website](http://www.kaust.edu.sa/) · [All schools in Saudi Arabia](../SA.md) · [Edit this school](../../schools/SA/king-abdullah-university-of-science-and-technology.toml)
 

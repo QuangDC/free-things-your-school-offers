@@ -5,14 +5,14 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Aix-Marseille Université](FR/aix-marseille-universite.md)** · 1 offer
+- **[Aix-Marseille Université](FR/aix-marseille-universite.md)** (Université d'Aix-Marseille) · 1 offer
 - **[American Business School of Paris](FR/american-business-school-of-paris.md)** · 2 offers, 2 software and subscriptions
 - **[American University of Paris](FR/american-university-of-paris.md)** · 3 offers, 3 software and subscriptions
-- **[Catholic University of Lyon](FR/catholic-university-of-lyon.md)** · 1 offer
+- **[Catholic University of Lyon](FR/catholic-university-of-lyon.md)** (Université catholique de Lyon) · 1 offer
 - **[CentraleSupélec](FR/centralesupelec.md)** · 1 offer
 - **[Cifacom](FR/cifacom.md)** · 2 offers
 - **[Conservatoire National des Arts et Métiers](FR/conservatoire-national-des-arts-et-metiers.md)** · 1 offer
-- **[CY Cergy Paris University](FR/cy-cergy-paris-university.md)** · 3 offers
+- **[CY Cergy Paris University](FR/cy-cergy-paris-university.md)** (CY Cergy Paris Université) · 3 offers
 - **[Ecole Centrale de Lyon](FR/ecole-centrale-de-lyon.md)** · 1 offer
 - **[Ecole des Ingénieurs de la Ville de Paris](FR/ecole-des-ingenieurs-de-la-ville-de-paris.md)** · 1 offer
 - **[Ecole Nationale d'Ingénieurs de Metz](FR/ecole-nationale-d-ingenieurs-de-metz.md)** · 1 offer
@@ -29,7 +29,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[ESIEE](FR/esiee.md)** · 1 offer
 - **[Esmod](FR/esmod.md)** · 5 offers, 3 software and subscriptions
 - **[ESSEC Business School](FR/essec-business-school.md)** · 2 offers
-- **[Gustave Eiffel University](FR/gustave-eiffel-university.md)** · 1 offer
+- **[Gustave Eiffel University](FR/gustave-eiffel-university.md)** (Université Gustave-Eiffel) · 1 offer
 - **[Institut d'études politiques de Bordeaux](FR/institut-d-etudes-politiques-de-bordeaux.md)** · 1 offer
 - **[Institut d'études politiques de Saint-Germain-en-Laye](FR/institut-d-etudes-politiques-de-saint-germain-en-laye.md)** · 3 offers
 - **[Institut national universitaire Champollion](FR/institut-national-universitaire-champollion.md)** · 2 offers
@@ -38,12 +38,12 @@ Press a school to see what it offers, sorted by field of study.
 - **[Librarians-Documentalists School](FR/librarians-documentalists-school.md)** · 1 offer
 - **[Nantes Université](FR/nantes-universite.md)** · 3 offers
 - **[Nîmes School of Fine Arts](FR/nimes-school-of-fine-arts.md)** · 1 offer
-- **[Panthéon-Assas University Paris](FR/pantheon-assas-university-paris.md)** · 1 offer
-- **[Paris Cité University](FR/paris-cite-university.md)** · 1 offer
-- **[Sciences Po](FR/sciences-po.md)** · 1 offer
-- **[Toulouse School of Economics](FR/toulouse-school-of-economics.md)** · 3 offers
-- **[University of Côte d'Azur](FR/university-of-cote-d-azur.md)** · 1 offer
-- **[University of Lille](FR/university-of-lille.md)** · 1 offer
+- **[Panthéon-Assas University Paris](FR/pantheon-assas-university-paris.md)** (Université Paris-Panthéon-Assas) · 1 offer
+- **[Paris Cité University](FR/paris-cite-university.md)** (Université Paris-Cité) · 1 offer
+- **[Sciences Po](FR/sciences-po.md)** (Institut d'études politiques de Paris) · 1 offer
+- **[Toulouse School of Economics](FR/toulouse-school-of-economics.md)** (École d'économie de Toulouse) · 3 offers
+- **[University of Côte d'Azur](FR/university-of-cote-d-azur.md)** (Université Côte-d'Azur) · 1 offer
+- **[University of Lille](FR/university-of-lille.md)** (Université de Lille) · 1 offer
 - **[University of Paris 1 Pantheon-Sorbonne](FR/university-of-paris-1-pantheon-sorbonne.md)** · 1 offer
 - **[Université Bourgogne Europe](FR/universite-bourgogne-europe.md)** · 2 offers
 - **[Université Catholique de l' Ouest](FR/universite-catholique-de-l-ouest.md)** · 1 offer

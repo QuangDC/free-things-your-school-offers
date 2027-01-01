@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Peoples' Friendship University of Russia
+# Peoples' Friendship University of Russia (Российский университет дружбы народов)
 
 **2 offers** · [School website](http://www.rudn.ru) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/peoples-friendship-university-of-russia.toml)
 

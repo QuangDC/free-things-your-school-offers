@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Mykolas Romeris University
+# Mykolas Romeris University (Mykolo Romerio universitetas)
 
 **2 offers** · [School website](http://www.mruni.eu/) · [All schools in Lithuania](../LT.md) · [Edit this school](../../schools/LT/mykolas-romeris-university.toml)
 

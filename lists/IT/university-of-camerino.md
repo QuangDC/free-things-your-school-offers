@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Camerino
+# University of Camerino (Università degli Studi di Camerino)
 
 **1 offer** · [School website](https://www.unicam.it/) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/university-of-camerino.toml)
 

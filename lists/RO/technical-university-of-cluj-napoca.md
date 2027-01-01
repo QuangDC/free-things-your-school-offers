@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Technical University of Cluj-Napoca
+# Technical University of Cluj-Napoca (Universitatea Tehnică Cluj-Napoca)
 
 **1 offer** · [School website](http://www.utcluj.ro/) · [All schools in Romania](../RO.md) · [Edit this school](../../schools/RO/technical-university-of-cluj-napoca.toml)
 

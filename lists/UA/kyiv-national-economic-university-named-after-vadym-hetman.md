@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kyiv National Economic University named after Vadym Hetman
+# Kyiv National Economic University named after Vadym Hetman (Київський національний економічний університет імені Вадима Гетьмана)
 
 **1 offer** · [School website](https://kneu.edu.ua/) · [All schools in Ukraine](../UA.md) · [Edit this school](../../schools/UA/kyiv-national-economic-university-named-after-vadym-hetman.toml)
 

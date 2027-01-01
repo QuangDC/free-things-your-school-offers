@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Fudan University
+# Fudan University (复旦大学)
 
 **3 offers** · [School website](http://www.fudan.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/fudan-university.toml)
 

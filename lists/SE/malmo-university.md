@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Malmö University
+# Malmö University (Malmö universitet)
 
 **1 offer** · [School website](https://www.mau.se) · [All schools in Sweden](../SE.md) · [Edit this school](../../schools/SE/malmo-university.toml)
 

@@ -15,9 +15,9 @@ Press a school to see what it offers, sorted by field of study.
 - **[Howest University of Applied Sciences](BE/howest-university-of-applied-sciences.md)** · 1 offer
 - **[Katholieke Universiteit Leuven, Campus Kortrijk](BE/katholieke-universiteit-leuven-campus-kortrijk.md)** · 3 offers
 - **[Louvain School of Management](BE/louvain-school-of-management.md)** · 1 offer
-- **[University of Antwerp](BE/university-of-antwerp.md)** · 1 offer, 1 software and subscriptions
+- **[University of Antwerp](BE/university-of-antwerp.md)** (Universiteit Antwerpen) · 1 offer, 1 software and subscriptions
 - **[University of Liège](BE/university-of-liege.md)** · 3 offers, 3 software and subscriptions
-- **[University of Mons](BE/university-of-mons.md)** · 1 offer
+- **[University of Mons](BE/university-of-mons.md)** (Université de Mons) · 1 offer
 - **[Université Libre de Bruxelles](BE/universite-libre-de-bruxelles.md)** · 1 offer
 - **[École nationale supérieure des arts visuels de La Cambre](BE/ecole-nationale-superieure-des-arts-visuels-de-la-cambre.md)** · 2 offers
 - **[École pratique des hautes études commerciales](BE/ecole-pratique-des-hautes-etudes-commerciales.md)** · 2 offers

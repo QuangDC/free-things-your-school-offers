@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Suranaree University of Technology
+# Suranaree University of Technology (มหาวิทยาลัยเทคโนโลยีสุรนารี)
 
 **1 offer** · [School website](http://www.sut.ac.th/) · [All schools in Thailand](../TH.md) · [Edit this school](../../schools/TH/suranaree-university-of-technology.toml)
 

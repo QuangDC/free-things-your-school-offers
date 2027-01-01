@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Nagano University
+# Nagano University (長野大学)
 
 **1 offer** · [School website](http://www.nagano.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/nagano-university.toml)
 

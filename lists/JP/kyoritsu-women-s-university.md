@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kyoritsu Women's University
+# Kyoritsu Women's University (共立女子大学)
 
 **4 offers** · [School website](http://www.kyoritsu-wu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kyoritsu-women-s-university.toml)
 

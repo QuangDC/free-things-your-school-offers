@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Baewha Women's University
+# Baewha Women's University (배화여자대학교)
 
 **2 offers** · [School website](http://www.baewha.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/baewha-women-s-university.toml)
 

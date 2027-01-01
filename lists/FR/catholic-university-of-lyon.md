@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Catholic University of Lyon
+# Catholic University of Lyon (Université catholique de Lyon)
 
 **1 offer** · [School website](https://www.ucly.fr) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/catholic-university-of-lyon.toml)
 

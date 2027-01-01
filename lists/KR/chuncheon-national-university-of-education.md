@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Chuncheon National University of Education
+# Chuncheon National University of Education (춘천교육대학교)
 
 **1 offer** · [School website](https://www.cnue.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/chuncheon-national-university-of-education.toml)
 

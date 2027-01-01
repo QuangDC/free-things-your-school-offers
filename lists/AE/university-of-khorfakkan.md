@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Khorfakkan
+# University of Khorfakkan (جامعة خورفكان)
 
 **1 offer** · [School website](https://www.ukf.ac.ae/en/) · [All schools in United Arab Emirates](../AE.md) · [Edit this school](../../schools/AE/university-of-khorfakkan.toml)
 

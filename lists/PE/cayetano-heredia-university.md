@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Cayetano Heredia University
+# Cayetano Heredia University (Universidad Peruana Cayetano Heredia)
 
 **1 offer** · [School website](http://www.cayetano.edu.pe/) · [All schools in Peru](../PE.md) · [Edit this school](../../schools/PE/cayetano-heredia-university.toml)
 

@@ -5,7 +5,7 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[College of Professional Studies for Information Technologies Belgrade](RS/college-of-professional-studies-for-information-technologies-belgrade.md)** · 1 offer
-- **[Singidunum University](RS/singidunum-university.md)** · 1 offer, 1 software and subscriptions
+- **[College of Professional Studies for Information Technologies Belgrade](RS/college-of-professional-studies-for-information-technologies-belgrade.md)** (Висока школа струковних студија за информационе технологије Београд) · 1 offer
+- **[Singidunum University](RS/singidunum-university.md)** (Универзитет Сингидунум) · 1 offer, 1 software and subscriptions
 - **[University of Novi Sad](RS/university-of-novi-sad.md)** · 2 offers
-- **[University of Priština](RS/university-of-pristina.md)** · 1 offer
+- **[University of Priština](RS/university-of-pristina.md)** (Универзитет у Приштини) · 1 offer

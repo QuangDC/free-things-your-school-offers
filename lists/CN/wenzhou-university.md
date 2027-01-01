@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Wenzhou University
+# Wenzhou University (温州大学)
 
 **1 offer** · [School website](http://www.wzu.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/wenzhou-university.toml)
 

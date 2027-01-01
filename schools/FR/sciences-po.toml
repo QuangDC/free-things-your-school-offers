@@ -1,4 +1,5 @@
 name = "Sciences Po"
+local_name = "Institut d'études politiques de Paris"
 country = "FR"
 website = "https://www.sciencespo.fr/"
 

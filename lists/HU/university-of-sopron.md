@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Sopron
+# University of Sopron (Soproni Egyetem)
 
 **1 offer** · [School website](http://uni-sopron.hu/) · [All schools in Hungary](../HU.md) · [Edit this school](../../schools/HU/university-of-sopron.toml)
 

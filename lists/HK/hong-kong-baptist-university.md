@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Hong Kong Baptist University
+# Hong Kong Baptist University (香港浸會大學)
 
 **3 offers** · [School website](https://www.hkbu.edu.hk/) · [All schools in Hong Kong](../HK.md) · [Edit this school](../../schools/HK/hong-kong-baptist-university.toml)
 

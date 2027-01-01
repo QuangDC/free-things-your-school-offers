@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# International School for Business and Social Studies
+# International School for Business and Social Studies (Mednarodna fakulteta za družbene in poslovne študije)
 
 **1 offer** · [School website](http://mfdps.si/en) · [All schools in Slovenia](../SI.md) · [Edit this school](../../schools/SI/international-school-for-business-and-social-studies.toml)
 

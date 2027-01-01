@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Business Academy Aarhus
+# Business Academy Aarhus (Erhvervsakademi Aarhus)
 
 **1 offer** · [School website](http://www.baaa.dk/) · [All schools in Denmark](../DK.md) · [Edit this school](../../schools/DK/business-academy-aarhus.toml)
 

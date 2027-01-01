@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Fukuoka Women's University
+# Fukuoka Women's University (福岡女子大学)
 
 **1 offer** · [School website](http://www.fwu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/fukuoka-women-s-university.toml)
 

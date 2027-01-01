@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Privolzhsky Research Medical University
+# Privolzhsky Research Medical University (Приволжский исследовательский медицинский университет)
 
 **1 offer** · [School website](https://pimunn.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/privolzhsky-research-medical-university.toml)
 

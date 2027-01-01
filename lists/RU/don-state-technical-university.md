@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Don State Technical University
+# Don State Technical University (Донской государственный технический университет)
 
 **1 offer** · [School website](https://donstu.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/don-state-technical-university.toml)
 

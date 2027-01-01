@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Fukui
+# University of Fukui (福井大学)
 
 **1 offer** · [School website](http://www.u-fukui.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/university-of-fukui.toml)
 

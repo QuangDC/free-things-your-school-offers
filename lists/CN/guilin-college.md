@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Guilin College
+# Guilin College (桂林学院)
 
 **2 offers** · [School website](https://www.glc.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/guilin-college.toml)
 

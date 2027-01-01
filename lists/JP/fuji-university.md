@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Fuji University
+# Fuji University (富士大学)
 
 **3 offers** · [School website](http://www.fuji-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/fuji-university.toml)
 

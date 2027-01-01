@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Gakushuin University
+# Gakushuin University (学習院大学)
 
 **1 offer** · [School website](http://www.gakushuin.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/gakushuin-university.toml)
 

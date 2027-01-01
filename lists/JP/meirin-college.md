@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Meirin College
+# Meirin College (明倫短期大学)
 
 **1 offer** · [School website](http://www.meirin-c.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/meirin-college.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Huazhong University of Science and Technology
+# Huazhong University of Science and Technology (华中科技大学)
 
 **4 offers** · [School website](http://www.hust.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/huazhong-university-of-science-and-technology.toml)
 

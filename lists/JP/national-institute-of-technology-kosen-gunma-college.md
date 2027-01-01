@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# National Institute of Technology(KOSEN), Gunma College
+# National Institute of Technology(KOSEN), Gunma College (群馬工業高等専門学校)
 
 **1 offer** · [School website](http://www.gunma-ct.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/national-institute-of-technology-kosen-gunma-college.toml)
 

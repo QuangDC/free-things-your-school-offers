@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Shizuoka University of Art and Culture
+# Shizuoka University of Art and Culture (静岡文化芸術大学)
 
 **1 offer** · [School website](http://www.suac.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/shizuoka-university-of-art-and-culture.toml)
 

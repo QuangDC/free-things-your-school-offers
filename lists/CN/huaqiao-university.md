@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Huaqiao University
+# Huaqiao University (华侨大学)
 
 **1 offer** · [School website](http://www.hqu.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/huaqiao-university.toml)
 

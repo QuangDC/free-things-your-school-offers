@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Moscow University for the Humanities
+# Moscow University for the Humanities (Московский гуманитарный университет)
 
 **1 offer** · [School website](https://mosgu.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/moscow-university-for-the-humanities.toml)
 

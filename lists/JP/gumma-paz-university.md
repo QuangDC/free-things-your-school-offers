@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Gumma Paz University
+# Gumma Paz University (群馬パース大学)
 
 **1 offer** · [School website](http://www.paz.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/gumma-paz-university.toml)
 

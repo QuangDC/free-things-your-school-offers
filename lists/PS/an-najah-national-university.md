@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# An-Najah National University
+# An-Najah National University (جامعة النجاح الوطنية)
 
 **1 offer** · [School website](http://www.najah.edu/) · [All schools in Palestinian Territories](../PS.md) · [Edit this school](../../schools/PS/an-najah-national-university.toml)
 

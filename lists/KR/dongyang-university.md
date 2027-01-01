@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Dongyang University
+# Dongyang University (동양대학교)
 
 **1 offer** · [School website](http://www.dyu.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/dongyang-university.toml)
 

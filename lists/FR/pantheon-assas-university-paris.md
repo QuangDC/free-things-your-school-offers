@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Panthéon-Assas University Paris
+# Panthéon-Assas University Paris (Université Paris-Panthéon-Assas)
 
 **1 offer** · [School website](https://www.assas-universite.fr) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/pantheon-assas-university-paris.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Jiujiang University
+# Jiujiang University (九江学院)
 
 **2 offers** · [School website](http://www.jju.edu.cn) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/jiujiang-university.toml)
 

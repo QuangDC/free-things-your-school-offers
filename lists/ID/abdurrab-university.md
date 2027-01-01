@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Abdurrab University
+# Abdurrab University (Universitas Abdurrab)
 
 **1 offer** · [School website](http://www.univrab.ac.id/) · [All schools in Indonesia](../ID.md) · [Edit this school](../../schools/ID/abdurrab-university.toml)
 

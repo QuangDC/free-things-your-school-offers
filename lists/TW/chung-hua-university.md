@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Chung Hua University
+# Chung Hua University (中華大學)
 
 **1 offer** · [School website](http://www.chu.edu.tw/) · [All schools in Taiwan](../TW.md) · [Edit this school](../../schools/TW/chung-hua-university.toml)
 

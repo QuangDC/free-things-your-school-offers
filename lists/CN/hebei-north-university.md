@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Hebei North University
+# Hebei North University (河北北方学院)
 
 **2 offers** · [School website](http://www.hebeinu.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/hebei-north-university.toml)
 

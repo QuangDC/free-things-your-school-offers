@@ -5,7 +5,7 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Catholic University of El Salvador](SV/catholic-university-of-el-salvador.md)** · 1 offer
+- **[Catholic University of El Salvador](SV/catholic-university-of-el-salvador.md)** (Universidad Católica de El Salvador) · 1 offer
 - **[Universidad Centroamericana José Simeón Cañas](SV/universidad-centroamericana-jose-simeon-canas.md)** · 1 offer
 - **[Universidad Evangélica de El Salvador](SV/universidad-evangelica-de-el-salvador.md)** · 1 offer
 - **[Universidad Francisco Gavidia](SV/universidad-francisco-gavidia.md)** · 1 offer

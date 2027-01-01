@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Widya Mandala Catholic University
+# Widya Mandala Catholic University (Universitas Katolik Widya Mandala Surabaya)
 
 **1 offer** · [School website](https://www.ukwms.ac.id) · [All schools in Indonesia](../ID.md) · [Edit this school](../../schools/ID/widya-mandala-catholic-university.toml)
 

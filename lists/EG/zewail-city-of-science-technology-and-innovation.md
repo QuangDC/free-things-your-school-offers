@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Zewail City of Science, Technology and Innovation
+# Zewail City of Science, Technology and Innovation (مدينة زويل للعلوم والتكنولوجيا)
 
 **1 offer** · [School website](https://www.zewailcity.edu.eg/) · [All schools in Egypt](../EG.md) · [Edit this school](../../schools/EG/zewail-city-of-science-technology-and-innovation.toml)
 

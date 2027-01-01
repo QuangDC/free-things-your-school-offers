@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Sonoda Women's University
+# Sonoda Women's University (園田学園女子大学)
 
 **1 offer** · [School website](http://www.sonoda-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/sonoda-women-s-university.toml)
 

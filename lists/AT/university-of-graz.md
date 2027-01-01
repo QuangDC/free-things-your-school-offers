@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Graz
+# University of Graz (Universität Graz)
 
 **6 offers** · [School website](https://www.uni-graz.at/de/) · [All schools in Austria](../AT.md) · [Edit this school](../../schools/AT/university-of-graz.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Novosibirsk State Technical University
+# Novosibirsk State Technical University (Новосибирский государственный технический университет)
 
 **1 offer** · [School website](http://www.nstu.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/novosibirsk-state-technical-university.toml)
 

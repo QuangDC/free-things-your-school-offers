@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Chuo Gakuin University
+# Chuo Gakuin University (中央学院大学)
 
 **2 offers** · [School website](http://www.cgu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/chuo-gakuin-university.toml)
 

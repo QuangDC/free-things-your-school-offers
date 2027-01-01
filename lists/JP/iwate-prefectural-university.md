@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Iwate Prefectural University
+# Iwate Prefectural University (岩手県立大学)
 
 **2 offers** · [School website](http://www.iwate-pu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/iwate-prefectural-university.toml)
 

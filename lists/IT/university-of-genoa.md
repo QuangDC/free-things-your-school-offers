@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Genoa
+# University of Genoa (Università di Genova)
 
 **2 offers** · [School website](http://www.unige.it/) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/university-of-genoa.toml)
 

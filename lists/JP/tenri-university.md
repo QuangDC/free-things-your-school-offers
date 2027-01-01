@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tenri University
+# Tenri University (天理大学)
 
 **2 offers** · [School website](http://www.tenri-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/tenri-university.toml)
 

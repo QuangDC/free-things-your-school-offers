@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Miyagi Gakuin Women's University
+# Miyagi Gakuin Women's University (宮城学院女子大学)
 
 **1 offer** · [School website](http://www.mgu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/miyagi-gakuin-women-s-university.toml)
 

@@ -5,4 +5,4 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Al Akhawayn University](MA/al-akhawayn-university.md)** · 1 offer
+- **[Al Akhawayn University](MA/al-akhawayn-university.md)** (جامعة الأخوين) · 1 offer

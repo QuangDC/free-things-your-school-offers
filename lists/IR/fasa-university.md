@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Fasa University
+# Fasa University (دانشگاه فسا)
 
 **1 offer** · [School website](http://www.fasau.ac.ir/) · [All schools in Iran](../IR.md) · [Edit this school](../../schools/IR/fasa-university.toml)
 

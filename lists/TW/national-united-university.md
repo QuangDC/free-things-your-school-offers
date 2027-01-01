@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# National United University
+# National United University (國立聯合大學)
 
 **1 offer** · [School website](http://www.nuu.edu.tw/) · [All schools in Taiwan](../TW.md) · [Edit this school](../../schools/TW/national-united-university.toml)
 

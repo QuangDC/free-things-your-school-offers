@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Agricultural University of Kraków
+# Agricultural University of Kraków (Uniwersytet Rolniczy im. Hugona Kołłątaja w Krakowie)
 
 **3 offers** · [School website](https://urk.edu.pl/) · [All schools in Poland](../PL.md) · [Edit this school](../../schools/PL/agricultural-university-of-krakow.toml)
 

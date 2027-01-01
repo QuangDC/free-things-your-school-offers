@@ -1,4 +1,5 @@
 name = "Daido University"
+local_name = "大同大学"
 country = "JP"
 website = "http://www.daido-it.ac.jp/"
 

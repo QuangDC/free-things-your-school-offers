@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Suor Orsola Benincasa University of Naples
+# Suor Orsola Benincasa University of Naples (Università degli Studi Suor Orsola Benincasa)
 
 **2 offers** · [School website](http://www.unisob.na.it/) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/suor-orsola-benincasa-university-of-naples.toml)
 

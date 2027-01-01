@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Niigata University of Rehabilitation
+# Niigata University of Rehabilitation (新潟リハビリテーション大学)
 
 **1 offer** · [School website](http://nur.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/niigata-university-of-rehabilitation.toml)
 

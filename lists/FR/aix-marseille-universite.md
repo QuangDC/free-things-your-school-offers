@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Aix-Marseille Université
+# Aix-Marseille Université (Université d'Aix-Marseille)
 
 **1 offer** · [School website](http://www.univ-amu.fr/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/aix-marseille-universite.toml)
 

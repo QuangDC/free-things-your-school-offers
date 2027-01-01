@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Film Academy Baden-Württemberg
+# Film Academy Baden-Württemberg (Filmakademie Baden-Württemberg)
 
 **1 offer** · [School website](http://www.filmakademie.de/) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/film-academy-baden-wurttemberg.toml)
 

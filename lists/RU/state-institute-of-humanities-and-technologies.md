@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# State Institute of Humanities and Technologies
+# State Institute of Humanities and Technologies (Государственный гуманитарно-технологический университет)
 
 **3 offers** · [School website](http://www.ggtu.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/state-institute-of-humanities-and-technologies.toml)
 

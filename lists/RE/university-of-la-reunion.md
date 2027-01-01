@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of La Réunion
+# University of La Réunion (Université de La Réunion)
 
 **1 offer** · [School website](http://www.univ-reunion.fr/) · [All schools in Réunion](../RE.md) · [Edit this school](../../schools/RE/university-of-la-reunion.toml)
 

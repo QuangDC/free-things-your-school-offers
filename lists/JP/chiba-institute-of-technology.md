@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Chiba Institute of Technology
+# Chiba Institute of Technology (千葉工業大学)
 
 **1 offer** · [School website](https://www.chibatech.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/chiba-institute-of-technology.toml)
 

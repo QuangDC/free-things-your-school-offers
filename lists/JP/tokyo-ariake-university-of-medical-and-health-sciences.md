@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tokyo Ariake University of Medical and Health Sciences
+# Tokyo Ariake University of Medical and Health Sciences (東京有明医療大学)
 
 **1 offer** · [School website](http://www.tau.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/tokyo-ariake-university-of-medical-and-health-sciences.toml)
 

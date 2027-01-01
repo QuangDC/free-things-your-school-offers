@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Catholic University of Eichstätt-Ingolstadt
+# Catholic University of Eichstätt-Ingolstadt (Katholische Universität Eichstätt-Ingolstadt)
 
 **6 offers** · [School website](https://www.ku.de/en/) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/catholic-university-of-eichstatt-ingolstadt.toml)
 

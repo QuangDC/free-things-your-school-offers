@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Nizhny Novgorod State Technical University
+# Nizhny Novgorod State Technical University (Нижегородский государственный технический университет)
 
 **2 offers** · [School website](http://nntu.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/nizhny-novgorod-state-technical-university.toml)
 

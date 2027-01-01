@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of West Attica
+# University of West Attica (Πανεπιστήμιο Δυτικής Αττικής)
 
 **1 offer** · [School website](https://www.uniwa.gr/) · [All schools in Greece](../GR.md) · [Edit this school](../../schools/GR/university-of-west-attica.toml)
 

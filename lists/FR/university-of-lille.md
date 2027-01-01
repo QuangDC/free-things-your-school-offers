@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Lille
+# University of Lille (Université de Lille)
 
 **1 offer** · [School website](https://www.univ-lille.fr/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/university-of-lille.toml)
 

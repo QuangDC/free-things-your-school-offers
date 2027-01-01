@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Shohoku College
+# Shohoku College (湘北短期大学)
 
 **1 offer** · [School website](http://www.shohoku.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/shohoku-college.toml)
 

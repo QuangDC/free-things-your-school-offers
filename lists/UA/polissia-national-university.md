@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Polissia National University
+# Polissia National University (Поліський національний університет)
 
 **1 offer** · [School website](https://polissiauniver.edu.ua/) · [All schools in Ukraine](../UA.md) · [Edit this school](../../schools/UA/polissia-national-university.toml)
 

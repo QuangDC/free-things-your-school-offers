@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Škoda Auto University
+# Škoda Auto University (Škoda Auto Vysoká škola)
 
 **2 offers** · [School website](http://www.savs.cz/) · [All schools in Czechia](../CZ.md) · [Edit this school](../../schools/CZ/skoda-auto-university.toml)
 

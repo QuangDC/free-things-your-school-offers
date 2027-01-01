@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Azerbaijan State Marine Academy
+# Azerbaijan State Marine Academy (Azərbaycan Dövlət Dəniz Akademiyası)
 
 **1 offer** · [School website](http://www.adda.edu.az/) · [All schools in Azerbaijan](../AZ.md) · [Edit this school](../../schools/AZ/azerbaijan-state-marine-academy.toml)
 

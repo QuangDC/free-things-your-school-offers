@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Otsuma Women's University
+# Otsuma Women's University (大妻女子大学)
 
 **1 offer** · [School website](https://www.otsuma.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/otsuma-women-s-university.toml)
 

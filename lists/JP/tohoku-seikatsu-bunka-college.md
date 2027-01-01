@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tohoku Seikatsu Bunka College
+# Tohoku Seikatsu Bunka College (東北生活文化大学)
 
 **1 offer** · [School website](http://www.mishima.ac.jp/univ/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/tohoku-seikatsu-bunka-college.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Sumer University
+# Sumer University (جامعة سومر)
 
 **1 offer** · [School website](https://uos.edu.iq/) · [All schools in Iraq](../IQ.md) · [Edit this school](../../schools/IQ/sumer-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Niigata University of Health and Welfare
+# Niigata University of Health and Welfare (新潟医療福祉大学)
 
 **1 offer** · [School website](https://www.nuhw.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/niigata-university-of-health-and-welfare.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kure National College of Technology
+# Kure National College of Technology (呉工業高等専門学校)
 
 **1 offer** · [School website](http://www.kure-nct.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kure-national-college-of-technology.toml)
 

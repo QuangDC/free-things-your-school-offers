@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Stavropol State Agrarian University
+# Stavropol State Agrarian University (Ставропольский государственный аграрный университет)
 
 **1 offer** · [School website](http://www.stgau.ru) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/stavropol-state-agrarian-university.toml)
 

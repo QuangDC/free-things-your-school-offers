@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Chiba Institute of Science
+# Chiba Institute of Science (千葉科学大学)
 
 **2 offers** · [School website](https://www.cis.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/chiba-institute-of-science.toml)
 

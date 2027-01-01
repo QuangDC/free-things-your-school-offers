@@ -5,6 +5,6 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Iceland Academy of the Arts](IS/iceland-academy-of-the-arts.md)** · 3 offers, 2 software and subscriptions
-- **[Reykjavík University](IS/reykjavik-university.md)** · 2 offers
-- **[University of Akureyri](IS/university-of-akureyri.md)** · 2 offers
+- **[Iceland Academy of the Arts](IS/iceland-academy-of-the-arts.md)** (Listaháskóli Íslands) · 3 offers, 2 software and subscriptions
+- **[Reykjavík University](IS/reykjavik-university.md)** (Háskólinn í Reykjavík) · 2 offers
+- **[University of Akureyri](IS/university-of-akureyri.md)** (Háskólinn á Akureyri) · 2 offers

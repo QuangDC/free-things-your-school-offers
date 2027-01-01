@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# National Chiayi University
+# National Chiayi University (國立嘉義大學)
 
 **6 offers** · [School website](https://www.ncyu.edu.tw/) · [All schools in Taiwan](../TW.md) · [Edit this school](../../schools/TW/national-chiayi-university.toml)
 

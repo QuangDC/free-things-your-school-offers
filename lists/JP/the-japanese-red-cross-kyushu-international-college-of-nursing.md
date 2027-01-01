@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# The Japanese Red Cross Kyushu International College of Nursing
+# The Japanese Red Cross Kyushu International College of Nursing (日本赤十字九州国際看護大学)
 
 **2 offers** · [School website](http://www.jrckicn.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/the-japanese-red-cross-kyushu-international-college-of-nursing.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Mozarteum University Salzburg
+# Mozarteum University Salzburg (Universität Mozarteum Salzburg)
 
 **1 offer** · [School website](https://www.moz.ac.at/) · [All schools in Austria](../AT.md) · [Edit this school](../../schools/AT/mozarteum-university-salzburg.toml)
 

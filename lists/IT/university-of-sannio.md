@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Sannio
+# University of Sannio (Università degli Studi del Sannio)
 
 **1 offer** · [School website](http://www.unisannio.it/) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/university-of-sannio.toml)
 

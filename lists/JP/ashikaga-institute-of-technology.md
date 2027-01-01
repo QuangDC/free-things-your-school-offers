@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Ashikaga Institute of Technology
+# Ashikaga Institute of Technology (足利大学)
 
 **2 offers** · [School website](https://www.ashikaga.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/ashikaga-institute-of-technology.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Shanghai Maritime University
+# Shanghai Maritime University (上海海事大学)
 
 **1 offer** · [School website](http://www.shmtu.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/shanghai-maritime-university.toml)
 

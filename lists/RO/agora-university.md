@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Agora University
+# Agora University (Universitatea Agora)
 
 **1 offer** · [School website](http://univagora.ro/) · [All schools in Romania](../RO.md) · [Edit this school](../../schools/RO/agora-university.toml)
 

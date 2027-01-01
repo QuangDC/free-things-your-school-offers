@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Japan Lutheran College
+# Japan Lutheran College (ルーテル学院大学)
 
 **1 offer** · [School website](http://www.luther.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/japan-lutheran-college.toml)
 

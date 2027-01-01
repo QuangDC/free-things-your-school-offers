@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Ewha Womans University
+# Ewha Womans University (이화여자대학교)
 
 **1 offer** · [School website](http://www.ewha.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/ewha-womans-university.toml)
 

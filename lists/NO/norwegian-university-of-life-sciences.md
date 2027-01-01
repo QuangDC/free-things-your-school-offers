@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Norwegian University of Life Sciences
+# Norwegian University of Life Sciences (Norges miljø- og biovitenskapelige universitet)
 
 **1 offer** · [School website](http://www.nmbu.no/) · [All schools in Norway](../NO.md) · [Edit this school](../../schools/NO/norwegian-university-of-life-sciences.toml)
 

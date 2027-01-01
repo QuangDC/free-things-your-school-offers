@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Jin-ai Women's College
+# Jin-ai Women's College (仁愛女子短期大学)
 
 **1 offer** · [School website](http://www.jin-ai.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/jin-ai-women-s-college.toml)
 

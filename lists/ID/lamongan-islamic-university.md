@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Lamongan Islamic University
+# Lamongan Islamic University (Universitas Islam Lamongan)
 
 **1 offer** · [School website](https://unisla.ac.id/) · [All schools in Indonesia](../ID.md) · [Edit this school](../../schools/ID/lamongan-islamic-university.toml)
 

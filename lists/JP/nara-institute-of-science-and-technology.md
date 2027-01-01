@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Nara Institute of Science and Technology
+# Nara Institute of Science and Technology (奈良先端科学技術大学院大学)
 
 **1 offer** · [School website](https://www.naist.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/nara-institute-of-science-and-technology.toml)
 

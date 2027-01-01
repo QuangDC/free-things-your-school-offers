@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# West Pomeranian University of Technology in Szczecin
+# West Pomeranian University of Technology in Szczecin (Zachodniopomorski Uniwersytet Technologiczny w Szczecinie)
 
 **1 offer** · [School website](http://www.zut.edu.pl/) · [All schools in Poland](../PL.md) · [Edit this school](../../schools/PL/west-pomeranian-university-of-technology-in-szczecin.toml)
 

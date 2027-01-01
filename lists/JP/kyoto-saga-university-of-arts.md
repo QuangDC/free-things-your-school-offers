@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kyoto Saga University of Arts
+# Kyoto Saga University of Arts (嵯峨美術大学)
 
 **1 offer** · [School website](http://www.kyoto-saga.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kyoto-saga-university-of-arts.toml)
 

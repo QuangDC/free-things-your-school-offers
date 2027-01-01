@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kinjo Gakuin University
+# Kinjo Gakuin University (金城学院大学)
 
 **2 offers** · [School website](http://www.kinjo-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kinjo-gakuin-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# King Abdulaziz University
+# King Abdulaziz University (جامعة الملك عبد العزيز)
 
 **2 offers** · [School website](http://www.kau.edu.sa/) · [All schools in Saudi Arabia](../SA.md) · [Edit this school](../../schools/SA/king-abdulaziz-university.toml)
 

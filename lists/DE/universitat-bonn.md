@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Universität Bonn
+# Universität Bonn (Rheinische Friedrich-Wilhelms-Universität Bonn)
 
 **2 offers** · [School website](https://www.uni-bonn.de/) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/universitat-bonn.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Academy of Fine Arts, Florence
+# Academy of Fine Arts, Florence (Accademia di belle arti di Firenze)
 
 **2 offers** · [School website](http://www.accademia.firenze.it) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/academy-of-fine-arts-florence.toml)
 

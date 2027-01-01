@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kyoto Seika University
+# Kyoto Seika University (京都精華大学)
 
 **3 offers** · [School website](http://www.kyoto-seika.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kyoto-seika-university.toml)
 

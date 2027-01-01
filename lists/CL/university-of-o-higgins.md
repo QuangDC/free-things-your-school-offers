@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of O'Higgins
+# University of O'Higgins (Universidad de O'Higgins)
 
 **1 offer** · [School website](http://uoh.cl/) · [All schools in Chile](../CL.md) · [Edit this school](../../schools/CL/university-of-o-higgins.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Abbès Laghrour University of Khenchela
+# Abbès Laghrour University of Khenchela (جامعة عباس لغرور خنشلة)
 
 **1 offer** · [School website](http://www.univ-khenchela.dz/) · [All schools in Algeria](../DZ.md) · [Edit this school](../../schools/DZ/abbes-laghrour-university-of-khenchela.toml)
 

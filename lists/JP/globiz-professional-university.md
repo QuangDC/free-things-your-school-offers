@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Globiz Professional University
+# Globiz Professional University (グローバルBiz専門職大学)
 
 **1 offer** · [School website](https://gpu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/globiz-professional-university.toml)
 

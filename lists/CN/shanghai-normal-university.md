@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Shanghai Normal University
+# Shanghai Normal University (上海师范大学)
 
 **1 offer** · [School website](http://www.shnu.edu.cn) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/shanghai-normal-university.toml)
 

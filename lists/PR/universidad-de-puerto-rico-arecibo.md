@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Universidad de Puerto Rico, Arecibo
+# Universidad de Puerto Rico, Arecibo (Universidad de Puerto Rico en Arecibo)
 
 **1 offer** · [School website](http://www.upra.edu/) · [All schools in Puerto Rico](../PR.md) · [Edit this school](../../schools/PR/universidad-de-puerto-rico-arecibo.toml)
 

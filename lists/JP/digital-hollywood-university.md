@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Digital Hollywood University
+# Digital Hollywood University (デジタルハリウッド大学)
 
 **3 offers** · [School website](http://www.dhw.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/digital-hollywood-university.toml)
 

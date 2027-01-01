@@ -5,4 +5,4 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[University of La Réunion](RE/university-of-la-reunion.md)** · 1 offer
+- **[University of La Réunion](RE/university-of-la-reunion.md)** (Université de La Réunion) · 1 offer

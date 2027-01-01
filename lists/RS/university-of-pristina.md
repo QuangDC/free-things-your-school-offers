@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Priština
+# University of Priština (Универзитет у Приштини)
 
 **1 offer** · [School website](http://www.pr.ac.rs/) · [All schools in Serbia](../RS.md) · [Edit this school](../../schools/RS/university-of-pristina.toml)
 

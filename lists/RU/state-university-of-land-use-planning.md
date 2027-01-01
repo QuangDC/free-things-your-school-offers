@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# State University of Land Use Planning
+# State University of Land Use Planning (Государственный университет по землеустройству)
 
 **1 offer** · [School website](http://www.guz.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/state-university-of-land-use-planning.toml)
 

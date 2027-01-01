@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Saga University
+# Saga University (佐賀大学)
 
 **5 offers** · [School website](http://www.saga-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/saga-university.toml)
 

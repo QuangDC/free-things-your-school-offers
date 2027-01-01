@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Ostrava
+# University of Ostrava (Ostravská univerzita)
 
 **1 offer** · [School website](http://www.osu.eu/) · [All schools in Czechia](../CZ.md) · [Edit this school](../../schools/CZ/university-of-ostrava.toml)
 

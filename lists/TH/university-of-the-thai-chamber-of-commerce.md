@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of the Thai Chamber of Commerce
+# University of the Thai Chamber of Commerce (มหาวิทยาลัยหอการค้าไทย)
 
 **2 offers** · [School website](https://www.utcc.ac.th/) · [All schools in Thailand](../TH.md) · [Edit this school](../../schools/TH/university-of-the-thai-chamber-of-commerce.toml)
 

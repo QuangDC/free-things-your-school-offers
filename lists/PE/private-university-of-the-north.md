@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Private University of the North
+# Private University of the North (Universidad Privada del Norte)
 
 **1 offer** · [School website](http://www.upn.edu.pe) · [All schools in Peru](../PE.md) · [Edit this school](../../schools/PE/private-university-of-the-north.toml)
 

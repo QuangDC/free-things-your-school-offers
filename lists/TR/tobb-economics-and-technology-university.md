@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tobb Economics and Technology University
+# Tobb Economics and Technology University (TOBB Ekonomi ve Teknoloji Üniversitesi)
 
 **4 offers** · [School website](http://www.etu.edu.tr/) · [All schools in Türkiye](../TR.md) · [Edit this school](../../schools/TR/tobb-economics-and-technology-university.toml)
 

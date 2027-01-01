@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kyoto University of Foreign Studies
+# Kyoto University of Foreign Studies (京都外国語大学)
 
 **2 offers** · [School website](http://www.kufs.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kyoto-university-of-foreign-studies.toml)
 

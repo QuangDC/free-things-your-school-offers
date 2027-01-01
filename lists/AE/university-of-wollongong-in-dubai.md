@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Wollongong in Dubai
+# University of Wollongong in Dubai (جامعة ولونغونغ في دبي)
 
 **1 offer** · [School website](http://www.uowdubai.ac.ae/) · [All schools in United Arab Emirates](../AE.md) · [Edit this school](../../schools/AE/university-of-wollongong-in-dubai.toml)
 

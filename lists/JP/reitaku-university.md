@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Reitaku University
+# Reitaku University (麗澤大学)
 
 **6 offers** · [School website](http://www.reitaku-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/reitaku-university.toml)
 

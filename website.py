@@ -36,11 +36,23 @@ def plain(s):
 ALIASES = {"AU/university-of-sydney": "usyd", "US/university-of-california-berkeley": "ucb cal"}
 
 
+# Another name of the school, for the search only: the English one when the list has the name in the school's own language, or an old one.
+OTHER = json.loads((ROOT / "other_names.json").read_text("utf-8"))
+
+
+def more_words(d):
+    """Extra words the search knows: the other name, and "university" for Universität, Università, Uniwersytet..."""
+    extra = OTHER.get(d["path"][:-5], "")
+    if re.search(r"\b(universi[dt]|univerz|uniwers|sveucilist|yliopisto|egyetem)", plain(d["name"])) and "university" not in plain(f"{d['name']} {extra}"):
+        extra += " university"
+    return extra.strip()
+
+
 def nicknames(d):
     """Short names people type: first letters (HUST, and BKHN from the local name), U of T, and the name in the web address (ucla.edu)."""
     found = []
     for name in (d["name"], d.get("local_name", "")):
-        words = [w for w in re.findall(r"[a-z0-9]+", plain(name)) if w not in SMALL]
+        words = [w for w in re.findall(r"[a-z0-9\u0370-\u052f]+", plain(name)) if w not in SMALL | {"и", "та", "імені", "имени", "και"}]
         if len(words) > 1:
             found.append("".join(w[0] for w in words))
             short = [w for w in words if w not in {"truong", "dai", "hoc", "vien"}]
@@ -164,10 +176,10 @@ def main():
     for d in schools:
         by.setdefault(d["country"], []).append(d)
     for c, L in by.items():
-        rows = "".join(f'<li><a href="{d["path"]}">{esc(d["name"])}</a> <small>{len(d["offers"])}</small></li>' for d in sorted(L, key=lambda d: plain(d["name"])))
+        rows = "".join(f'<li><a href="{d["path"]}">{esc(d["name"])}</a> <small>{len(d["offers"])}{" · " + esc(d["local_name"]) if d.get("local_name") and d["local_name"] != d["name"] else ""}</small></li>' for d in sorted(L, key=lambda d: plain(d["name"])))
         page(f"{c}.html", f"Free things for students in {COUNTRIES[c]}", f"What {len(L)} schools in {COUNTRIES[c]} give their students for free.",
              f'<h1>{esc(COUNTRIES[c])}</h1><p class="sub">{len(L)} school{"s" * (len(L) != 1)}. The number is how many things we found.</p><ul class="names">{rows}</ul>')
-    (OUT / "schools.json").write_text(json.dumps({"countries": {c: COUNTRIES[c] for c in by}, "schools": [[d["path"][3:-5], d["country"], d["name"], d.get("local_name", ""), nicknames(d), len(d["offers"])] for d in schools]}, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    (OUT / "schools.json").write_text(json.dumps({"countries": {c: COUNTRIES[c] for c in by}, "schools": [[d["path"][3:-5], d["country"], d["name"], d.get("local_name", ""), nicknames(d), len(d["offers"]), more_words(d)] for d in schools]}, ensure_ascii=False, separators=(",", ":")), "utf-8")
 
     total = sum(len(d["offers"]) for d in schools)
     places = "".join(f'<li><a href="{c}.html">{esc(COUNTRIES[c])}</a> <small>{len(by[c])}</small></li>' for c in sorted(by, key=lambda c: plain(COUNTRIES[c])))

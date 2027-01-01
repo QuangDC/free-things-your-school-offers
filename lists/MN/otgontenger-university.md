@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Otgontenger University
+# Otgontenger University (Отгонтэнгэр Их Сургууль)
 
 **1 offer** · [School website](http://www.otgontenger.edu.mn/) · [All schools in Mongolia](../MN.md) · [Edit this school](../../schools/MN/otgontenger-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Rudolf Steiner University College
+# Rudolf Steiner University College (Steinerhøyskolen)
 
 **1 offer** · [School website](http://www.steinerhoyskolen.no) · [All schools in Norway](../NO.md) · [Edit this school](../../schools/NO/rudolf-steiner-university-college.toml)
 

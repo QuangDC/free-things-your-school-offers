@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Foshan University
+# Foshan University (佛山大学)
 
 **1 offer** · [School website](http://www.fosu.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/foshan-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Cyprus International University
+# Cyprus International University (Uluslararası Kıbrıs Üniversitesi)
 
 **3 offers** · [School website](http://www.ciu.edu.tr/) · [All schools in Cyprus](../CY.md) · [Edit this school](../../schools/CY/cyprus-international-university.toml)
 

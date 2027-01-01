@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Ulsan National Institute of Science and Technology
+# Ulsan National Institute of Science and Technology (울산과학기술원)
 
 **1 offer** · [School website](https://www.unist.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/ulsan-national-institute-of-science-and-technology.toml)
 

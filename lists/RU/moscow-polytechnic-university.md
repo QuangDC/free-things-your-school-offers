@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Moscow Polytechnic University
+# Moscow Polytechnic University (Московский политехнический университет)
 
 **2 offers** · [School website](http://www.mospolytech.ru/index.php?eng) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/moscow-polytechnic-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Art and Design Linz
+# University of Art and Design Linz (Universität für künstlerische und industrielle Gestaltung Linz)
 
 **6 offers** · [School website](https://www.kunstuni-linz.at/) · [All schools in Austria](../AT.md) · [Edit this school](../../schools/AT/university-of-art-and-design-linz.toml)
 

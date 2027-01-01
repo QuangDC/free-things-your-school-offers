@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Hannam University
+# Hannam University (한남대학교)
 
 **1 offer** · [School website](http://www.hannam.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/hannam-university.toml)
 

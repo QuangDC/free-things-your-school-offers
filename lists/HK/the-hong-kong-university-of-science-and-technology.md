@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# The Hong Kong University of Science and Technology
+# The Hong Kong University of Science and Technology (香港科技大學)
 
 **1 offer** · [School website](https://hkust.edu.hk/) · [All schools in Hong Kong](../HK.md) · [Edit this school](../../schools/HK/the-hong-kong-university-of-science-and-technology.toml)
 

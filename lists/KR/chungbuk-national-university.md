@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Chungbuk National University
+# Chungbuk National University (충북대학교)
 
 **1 offer** · [School website](https://www.cbnu.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/chungbuk-national-university.toml)
 

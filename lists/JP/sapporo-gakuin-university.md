@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Sapporo Gakuin University
+# Sapporo Gakuin University (札幌学院大学)
 
 **1 offer** · [School website](http://www.sgu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/sapporo-gakuin-university.toml)
 

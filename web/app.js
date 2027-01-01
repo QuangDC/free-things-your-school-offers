@@ -58,14 +58,15 @@ if (kind === 'home') {
   const q = $('#q'), found = $('#found');
   let data = null, loading = null;
   const load = () => loading ??= fetch('schools.json').then(r => r.json()).then(j => {
-    data = j.schools.map(([slug, c, name, local, nick, n]) => ({ url: `${c}/${slug}.html`, name, local, n, country: j.countries[c], nick: nick.split(' '), a: plain(name), words: plain(`${name} ${local} ${nick} ${j.countries[c]}`).split(/[^\p{L}\p{N}]+/u) }));
+    data = j.schools.map(([slug, c, name, local, nick, n, more]) => ({ url: `${c}/${slug}.html`, name, local, n, country: j.countries[c], nick: nick.split(' '), a: plain(name), words: plain(`${name} ${local} ${more} ${nick} ${j.countries[c]}`).split(/[^\p{L}\p{N}]+/u) }));
   }).catch(() => { loading = null; throw new Error('offline'); });
   const score = (s, t, parts, anywhere) => {
     if (!parts.every(p => s.words.some(w => w.startsWith(p) || (anywhere || /[^\u0000-\u024f]/.test(p)) && p.length > 1 && w.includes(p)))) return 0;
     return (s.nick.includes(t) ? 100 : 0) + (s.a === t ? 90 : s.a.startsWith(t) ? 60 : 0) + parts.filter(p => s.words.includes(p)).length * 10 + Math.min(s.n, 20) / 10 + 1;
   };
   const search = () => {
-    const t = plain(q.value.trim()), parts = t.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+    const t = plain(q.value.trim()), all = t.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+    const big = all.filter(p => !['of', 'the', 'and', 'at', 'in'].includes(p)), parts = big.length ? big : all;
     if (!parts.length || !data) return [];
     const best = anywhere => data.map(s => [score(s, t, parts, anywhere), s]).filter(x => x[0]).sort((a, b) => b[0] - a[0] || a[1].name.localeCompare(b[1].name)).map(x => x[1]);
     const hits = best(false);

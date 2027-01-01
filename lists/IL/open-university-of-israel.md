@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Open University of Israel
+# Open University of Israel (האוניברסיטה הפתוחה)
 
 **1 offer** · [School website](http://www.openu.ac.il/) · [All schools in Israel](../IL.md) · [Edit this school](../../schools/IL/open-university-of-israel.toml)
 

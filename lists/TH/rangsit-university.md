@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Rangsit University
+# Rangsit University (มหาวิทยาลัยรังสิต)
 
 **1 offer** · [School website](https://www2.rsu.ac.th/) · [All schools in Thailand](../TH.md) · [Edit this school](../../schools/TH/rangsit-university.toml)
 

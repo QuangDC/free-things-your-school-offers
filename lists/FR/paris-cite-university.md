@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Paris Cité University
+# Paris Cité University (Université Paris-Cité)
 
 **1 offer** · [School website](https://u-paris.fr) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/paris-cite-university.toml)
 

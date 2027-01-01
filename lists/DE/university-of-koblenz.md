@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Koblenz
+# University of Koblenz (Universität Koblenz)
 
 **2 offers** · [School website](https://www.uni-koblenz.de/de) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/university-of-koblenz.toml)
 

@@ -5,10 +5,10 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Cayetano Heredia University](PE/cayetano-heredia-university.md)** · 1 offer
-- **[ESAN University](PE/esan-university.md)** · 1 offer
+- **[Cayetano Heredia University](PE/cayetano-heredia-university.md)** (Universidad Peruana Cayetano Heredia) · 1 offer
+- **[ESAN University](PE/esan-university.md)** (Universidad ESAN) · 1 offer
 - **[National University of Music](PE/national-university-of-music.md)** · 1 offer
-- **[Private University of the North](PE/private-university-of-the-north.md)** · 1 offer, 1 software and subscriptions
+- **[Private University of the North](PE/private-university-of-the-north.md)** (Universidad Privada del Norte) · 1 offer, 1 software and subscriptions
 - **[Universidad Católica Los Ángeles de Chimbote](PE/universidad-catolica-los-angeles-de-chimbote.md)** · 1 offer
 - **[Universidad Continental](PE/universidad-continental.md)** · 1 offer
 - **[Universidad de Ciencias y Humanidades](PE/universidad-de-ciencias-y-humanidades.md)** · 1 offer

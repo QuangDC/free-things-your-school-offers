@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Volgograd State Technical University
+# Volgograd State Technical University (Волгоградский государственный технический университет)
 
 **2 offers** · [School website](http://www.vstu.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/volgograd-state-technical-university.toml)
 

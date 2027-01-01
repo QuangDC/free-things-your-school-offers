@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of L'Aquila
+# University of L'Aquila (Università degli Studi dell'Aquila)
 
 **3 offers** · [School website](http://www.univaq.it/) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/university-of-l-aquila.toml)
 

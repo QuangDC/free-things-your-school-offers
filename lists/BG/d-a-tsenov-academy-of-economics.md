@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# D. A. Tsenov Academy of Economics
+# D. A. Tsenov Academy of Economics (Стопанска академия „Димитър А. Ценов“)
 
 **1 offer** · [School website](http://www.uni-svishtov.bg/) · [All schools in Bulgaria](../BG.md) · [Edit this school](../../schools/BG/d-a-tsenov-academy-of-economics.toml)
 

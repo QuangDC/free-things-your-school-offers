@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# National University of Science and Technology
+# National University of Science and Technology (الجامعة الوطنية للعلوم والتكنولوجيا)
 
 **1 offer** · [School website](https://nu.edu.om/) · [All schools in Oman](../OM.md) · [Edit this school](../../schools/OM/national-university-of-science-and-technology.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Chuo University
+# Chuo University (中央大学)
 
 **2 offers** · [School website](http://www.chuo-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/chuo-university.toml)
 

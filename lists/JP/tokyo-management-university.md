@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tokyo Management University
+# Tokyo Management University (東京経営大学)
 
 **1 offer** · [School website](https://tokyomanagement-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/tokyo-management-university.toml)
 

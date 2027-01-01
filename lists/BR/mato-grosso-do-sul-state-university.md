@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Mato Grosso do Sul State University
+# Mato Grosso do Sul State University (Universidade Estadual de Mato Grosso do Sul)
 
 **1 offer** · [School website](http://www.uems.br) · [All schools in Brazil](../BR.md) · [Edit this school](../../schools/BR/mato-grosso-do-sul-state-university.toml)
 

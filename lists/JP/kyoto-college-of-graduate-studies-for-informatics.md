@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kyoto College of Graduate Studies for Informatics
+# Kyoto College of Graduate Studies for Informatics (京都情報大学院大学)
 
 **1 offer** · [School website](http://en.kcg.edu/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kyoto-college-of-graduate-studies-for-informatics.toml)
 

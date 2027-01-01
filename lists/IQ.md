@@ -6,6 +6,6 @@
 Press a school to see what it offers, sorted by field of study.
 
 - **[Cihan University](IQ/cihan-university.md)** · 1 offer
-- **[Islamic University of Najaf](IQ/islamic-university-of-najaf.md)** · 1 offer
-- **[Sumer University](IQ/sumer-university.md)** · 1 offer
+- **[Islamic University of Najaf](IQ/islamic-university-of-najaf.md)** (الجامعة الإسلامية) · 1 offer
+- **[Sumer University](IQ/sumer-university.md)** (جامعة سومر) · 1 offer
 - **[University of Human Development (Kurdistan Region)](IQ/university-of-human-development-kurdistan-region.md)** · 1 offer

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Zhejiang Chinese Medical University
+# Zhejiang Chinese Medical University (浙江中医药大学)
 
 **2 offers** · [School website](https://www.zcmu.edu.cn) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/zhejiang-chinese-medical-university.toml)
 

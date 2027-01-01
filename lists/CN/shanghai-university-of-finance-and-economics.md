@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Shanghai University of Finance and Economics
+# Shanghai University of Finance and Economics (上海财经大学)
 
 **1 offer** · [School website](https://www.sufe.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/shanghai-university-of-finance-and-economics.toml)
 

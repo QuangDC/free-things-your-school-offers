@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Darul Ulum Islamic University
+# Darul Ulum Islamic University (Universitas Islam Darul Ulum Lamongan)
 
 **1 offer** · [School website](http://unisda.ac.id/) · [All schools in Indonesia](../ID.md) · [Edit this school](../../schools/ID/darul-ulum-islamic-university.toml)
 

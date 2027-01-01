@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Savonia University of Applied Sciences
+# Savonia University of Applied Sciences (Savonia-ammattikorkeakoulu)
 
 **4 offers** · [School website](http://www.savonia.fi) · [All schools in Finland](../FI.md) · [Edit this school](../../schools/FI/savonia-university-of-applied-sciences.toml)
 

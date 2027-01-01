@@ -15,4 +15,4 @@ Press a school to see what it offers, sorted by field of study.
 - **[Universidad Finis Terrae](CL/universidad-finis-terrae.md)** · 2 offers
 - **[Universidad Mayor](CL/universidad-mayor.md)** · 3 offers
 - **[Universidad Tecnológica Metropolitana](CL/universidad-tecnologica-metropolitana.md)** · 4 offers
-- **[University of O'Higgins](CL/university-of-o-higgins.md)** · 1 offer
+- **[University of O'Higgins](CL/university-of-o-higgins.md)** (Universidad de O'Higgins) · 1 offer

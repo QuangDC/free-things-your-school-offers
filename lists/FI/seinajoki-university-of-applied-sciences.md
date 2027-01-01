@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Seinäjoki University of Applied Sciences
+# Seinäjoki University of Applied Sciences (Seinäjoen ammattikorkeakoulu)
 
 **2 offers** · [School website](https://www.seamk.fi/) · [All schools in Finland](../FI.md) · [Edit this school](../../schools/FI/seinajoki-university-of-applied-sciences.toml)
 

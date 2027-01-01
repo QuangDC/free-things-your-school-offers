@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Shizuoka University of Welfare
+# Shizuoka University of Welfare (静岡福祉大学)
 
 **1 offer** · [School website](http://www.suw.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/shizuoka-university-of-welfare.toml)
 

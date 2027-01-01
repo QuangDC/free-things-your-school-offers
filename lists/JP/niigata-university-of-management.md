@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Niigata University of Management
+# Niigata University of Management (新潟経営大学)
 
 **1 offer** · [School website](http://www.niigataum.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/niigata-university-of-management.toml)
 

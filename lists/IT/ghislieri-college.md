@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Ghislieri College
+# Ghislieri College (Collegio Ghislieri)
 
 **2 offers** · [School website](http://www.ghislieri.it) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/ghislieri-college.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Bryansk State University
+# Bryansk State University (Брянский государственный университет имени академика И. Г. Петровского)
 
 **1 offer** · [School website](http://www.brgu.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/bryansk-state-university.toml)
 

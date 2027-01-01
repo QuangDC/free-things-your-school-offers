@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Umeå University
+# Umeå University (Umeå universitet)
 
 **1 offer** · [School website](https://www.umu.se/) · [All schools in Sweden](../SE.md) · [Edit this school](../../schools/SE/umea-university.toml)
 

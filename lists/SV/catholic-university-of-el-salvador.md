@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Catholic University of El Salvador
+# Catholic University of El Salvador (Universidad Católica de El Salvador)
 
 **1 offer** · [School website](https://www.catolica.edu.sv) · [All schools in El Salvador](../SV.md) · [Edit this school](../../schools/SV/catholic-university-of-el-salvador.toml)
 

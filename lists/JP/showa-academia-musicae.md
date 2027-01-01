@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Showa Academia Musicae
+# Showa Academia Musicae (昭和音楽大学)
 
 **1 offer** · [School website](https://www.tosei-showa-music.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/showa-academia-musicae.toml)
 

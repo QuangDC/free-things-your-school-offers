@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Daejeon Health Institute of Technology
+# Daejeon Health Institute of Technology (대전보건대학교)
 
 **1 offer** · [School website](http://www.hit.ac.kr) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/daejeon-health-institute-of-technology.toml)
 

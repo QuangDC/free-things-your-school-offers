@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Seijo University
+# Seijo University (成城大学)
 
 **2 offers** · [School website](http://www.seijo.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/seijo-university.toml)
 

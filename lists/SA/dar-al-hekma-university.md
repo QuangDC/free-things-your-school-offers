@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Dar Al-Hekma University
+# Dar Al-Hekma University (جامعة دار الحكمة)
 
 **1 offer** · [School website](https://www.dah.edu.sa/) · [All schools in Saudi Arabia](../SA.md) · [Edit this school](../../schools/SA/dar-al-hekma-university.toml)
 

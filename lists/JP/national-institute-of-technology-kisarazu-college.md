@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# National Institute of Technology, Kisarazu College
+# National Institute of Technology, Kisarazu College (木更津工業高等専門学校)
 
 **1 offer** · [School website](http://www.kisarazu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/national-institute-of-technology-kisarazu-college.toml)
 

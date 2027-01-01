@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Gifu College of Nursing
+# Gifu College of Nursing (岐阜県立看護大学)
 
 **1 offer** · [School website](http://www.gifu-cn.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/gifu-college-of-nursing.toml)
 

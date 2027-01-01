@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Aichi Medical College for Physical and Occupational Therapy
+# Aichi Medical College for Physical and Occupational Therapy (愛知医療学院短期大学)
 
 **1 offer** · [School website](http://www.yuai.ac.jp) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/aichi-medical-college-for-physical-and-occupational-therapy.toml)
 

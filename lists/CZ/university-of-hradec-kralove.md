@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Hradec Králové
+# University of Hradec Králové (Univerzita Hradec Králové)
 
 **1 offer** · [School website](http://www.uhk.cz) · [All schools in Czechia](../CZ.md) · [Edit this school](../../schools/CZ/university-of-hradec-kralove.toml)
 

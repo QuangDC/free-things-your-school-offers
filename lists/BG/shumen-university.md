@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Shumen University
+# Shumen University (Шуменски университет „Епископ Константин Преславски“)
 
 **1 offer** · [School website](https://www.shu.bg/) · [All schools in Bulgaria](../BG.md) · [Edit this school](../../schools/BG/shumen-university.toml)
 

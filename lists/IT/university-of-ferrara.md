@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Ferrara
+# University of Ferrara (Università di Ferrara)
 
 **1 offer** · [School website](http://www.unife.it/) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/university-of-ferrara.toml)
 

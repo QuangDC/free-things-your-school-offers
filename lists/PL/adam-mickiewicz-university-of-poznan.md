@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Adam Mickiewicz University of Poznan
+# Adam Mickiewicz University of Poznan (Uniwersytet im. Adama Mickiewicza w Poznaniu)
 
 **1 offer** · [School website](http://www.amu.edu.pl/) · [All schools in Poland](../PL.md) · [Edit this school](../../schools/PL/adam-mickiewicz-university-of-poznan.toml)
 

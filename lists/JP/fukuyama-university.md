@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Fukuyama University
+# Fukuyama University (福山大学)
 
 **2 offers** · [School website](http://www.fukuyama-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/fukuyama-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Shomal University
+# Shomal University (دانشگاه شمال)
 
 **2 offers** · [School website](http://www.shomal.ac.ir/) · [All schools in Iran](../IR.md) · [Edit this school](../../schools/IR/shomal-university.toml)
 

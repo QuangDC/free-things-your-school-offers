@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kangwon National University
+# Kangwon National University (강원대학교)
 
 **1 offer** · [School website](http://www.kangwon.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/kangwon-national-university.toml)
 

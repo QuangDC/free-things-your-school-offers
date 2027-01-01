@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Russian State University for the Humanities
+# Russian State University for the Humanities (Российский государственный гуманитарный университет)
 
 **2 offers** · [School website](http://www.rsuh.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/russian-state-university-for-the-humanities.toml)
 

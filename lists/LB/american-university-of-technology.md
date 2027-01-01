@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# American University of Technology
+# American University of Technology (الجامعة الأمريكية للتكنولوجيا)
 
 **1 offer** · [School website](http://www.aut.edu/) · [All schools in Lebanon](../LB.md) · [Edit this school](../../schools/LB/american-university-of-technology.toml)
 

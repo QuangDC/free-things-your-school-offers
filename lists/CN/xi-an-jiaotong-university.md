@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Xi'an Jiaotong University
+# Xi'an Jiaotong University (西安交通大学)
 
 **9 offers** · [School website](http://www.xjtu.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/xi-an-jiaotong-university.toml)
 

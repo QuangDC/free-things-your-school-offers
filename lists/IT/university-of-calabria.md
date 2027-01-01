@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Calabria
+# University of Calabria (Università della Calabria)
 
 **3 offers** · [School website](http://www.unical.it/) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/university-of-calabria.toml)
 

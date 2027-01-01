@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Shandong University of Science and Technology
+# Shandong University of Science and Technology (山东科技大学)
 
 **1 offer** · [School website](http://www.sdust.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/shandong-university-of-science-and-technology.toml)
 

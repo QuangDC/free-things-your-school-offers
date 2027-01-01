@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Yamagata Prefectural Yonezawa University of Nutrition Sciences
+# Yamagata Prefectural Yonezawa University of Nutrition Sciences (山形県立米沢栄養大学)
 
 **1 offer** · [School website](http://www.u.yone.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/yamagata-prefectural-yonezawa-university-of-nutrition-sciences.toml)
 

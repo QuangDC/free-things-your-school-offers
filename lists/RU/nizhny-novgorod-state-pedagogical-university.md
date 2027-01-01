@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Nizhny Novgorod State Pedagogical University
+# Nizhny Novgorod State Pedagogical University (Мининский университет)
 
 **1 offer** · [School website](http://www.mininuniver.ru) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/nizhny-novgorod-state-pedagogical-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Otaru University of Commerce
+# Otaru University of Commerce (小樽商科大学)
 
 **1 offer** · [School website](http://www.otaru-uc.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/otaru-university-of-commerce.toml)
 

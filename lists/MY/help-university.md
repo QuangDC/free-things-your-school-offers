@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# HELP University
+# HELP University (Universiti HELP)
 
 **3 offers** · [School website](https://www.help.edu.my/) · [All schools in Malaysia](../MY.md) · [Edit this school](../../schools/MY/help-university.toml)
 

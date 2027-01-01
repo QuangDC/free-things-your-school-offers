@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kaishi Professional University
+# Kaishi Professional University (開志専門職大学)
 
 **1 offer** · [School website](https://kaishi-pu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kaishi-professional-university.toml)
 

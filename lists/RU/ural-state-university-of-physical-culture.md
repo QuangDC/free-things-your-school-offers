@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Ural State University of Physical Culture
+# Ural State University of Physical Culture (Уральский государственный университет физической культуры)
 
 **1 offer** · [School website](https://www.uralgufk.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/ural-state-university-of-physical-culture.toml)
 

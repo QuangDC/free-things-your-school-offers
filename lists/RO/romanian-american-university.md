@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Romanian-American University
+# Romanian-American University (Universitatea Româno-Americană)
 
 **2 offers** · [School website](http://www.rau.ro/) · [All schools in Romania](../RO.md) · [Edit this school](../../schools/RO/romanian-american-university.toml)
 

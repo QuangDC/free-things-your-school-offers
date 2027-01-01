@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# CEU San Pablo University
+# CEU San Pablo University (Universidad CEU San Pablo)
 
 **1 offer** · [School website](https://www.uspceu.com) · [All schools in Spain](../ES.md) · [Edit this school](../../schools/ES/ceu-san-pablo-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Design School Kolding
+# Design School Kolding (Designskolen Kolding)
 
 **1 offer** · [School website](https://www.designskolenkolding.dk/) · [All schools in Denmark](../DK.md) · [Edit this school](../../schools/DK/design-school-kolding.toml)
 

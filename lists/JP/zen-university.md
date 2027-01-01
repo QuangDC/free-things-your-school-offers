@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# ZEN University
+# ZEN University (ZEN大学)
 
 **2 offers** · [School website](https://zen.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/zen-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Caxias do Sul
+# University of Caxias do Sul (Universidade de Caxias do Sul)
 
 **1 offer** · [School website](http://www.ucs.br) · [All schools in Brazil](../BR.md) · [Edit this school](../../schools/BR/university-of-caxias-do-sul.toml)
 

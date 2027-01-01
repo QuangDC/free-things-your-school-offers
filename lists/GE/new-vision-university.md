@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# New Vision University
+# New Vision University (ნიუ ვიჟენ უნივერსიტეტი)
 
 **1 offer** · [School website](https://newvision.ge/) · [All schools in Georgia](../GE.md) · [Edit this school](../../schools/GE/new-vision-university.toml)
 

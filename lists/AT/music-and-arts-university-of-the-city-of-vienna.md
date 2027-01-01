@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Music and Arts University of the City of Vienna
+# Music and Arts University of the City of Vienna (Musik und Kunst Privatuniversität der Stadt Wien)
 
 **1 offer** · [School website](https://muk.ac.at) · [All schools in Austria](../AT.md) · [Edit this school](../../schools/AT/music-and-arts-university-of-the-city-of-vienna.toml)
 

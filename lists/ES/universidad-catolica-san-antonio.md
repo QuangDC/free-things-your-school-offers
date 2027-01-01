@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Universidad Católica San Antonio
+# Universidad Católica San Antonio (Universidad Católica San Antonio de Murcia)
 
 **1 offer** · [School website](http://www.ucam.edu/) · [All schools in Spain](../ES.md) · [Edit this school](../../schools/ES/universidad-catolica-san-antonio.toml)
 

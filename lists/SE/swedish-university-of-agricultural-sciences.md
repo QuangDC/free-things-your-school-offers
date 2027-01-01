@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Swedish University of Agricultural Sciences
+# Swedish University of Agricultural Sciences (Sveriges lantbruksuniversitet)
 
 **2 offers** · [School website](https://www.slu.se/) · [All schools in Sweden](../SE.md) · [Edit this school](../../schools/SE/swedish-university-of-agricultural-sciences.toml)
 

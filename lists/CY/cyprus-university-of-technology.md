@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Cyprus University of Technology
+# Cyprus University of Technology (Τεχνολογικό Πανεπιστήμιο Κύπρου)
 
 **2 offers** · [School website](https://www.cut.ac.cy/) · [All schools in Cyprus](../CY.md) · [Edit this school](../../schools/CY/cyprus-university-of-technology.toml)
 

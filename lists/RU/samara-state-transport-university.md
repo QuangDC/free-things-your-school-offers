@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Samara State Transport University
+# Samara State Transport University (Приволжский государственный университет путей сообщения)
 
 **1 offer** · [School website](http://www.samgups.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/samara-state-transport-university.toml)
 

@@ -5,4 +5,4 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[American University of Armenia](AM/american-university-of-armenia.md)** · 2 offers
+- **[American University of Armenia](AM/american-university-of-armenia.md)** (Հայաստանի ամերիկյան համալսարան) · 2 offers

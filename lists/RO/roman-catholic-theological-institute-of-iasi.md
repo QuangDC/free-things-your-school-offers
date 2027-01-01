@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Roman Catholic Theological Institute of Iași
+# Roman Catholic Theological Institute of Iași (Institutul Teologic Romano-Catolic din Iași)
 
 **1 offer** · [School website](http://www.itrc.ro/) · [All schools in Romania](../RO.md) · [Edit this school](../../schools/RO/roman-catholic-theological-institute-of-iasi.toml)
 

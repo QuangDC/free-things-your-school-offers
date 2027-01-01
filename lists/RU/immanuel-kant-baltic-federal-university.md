@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Immanuel Kant Baltic Federal University
+# Immanuel Kant Baltic Federal University (Балтийский федеральный университет имени Иммануила Канта)
 
 **1 offer** · [School website](https://www.kantiana.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/immanuel-kant-baltic-federal-university.toml)
 

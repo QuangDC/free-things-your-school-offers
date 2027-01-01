@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Doha for Science and Technology
+# University of Doha for Science and Technology (جامعة الدوحة للعلوم والتكنولوجيا)
 
 **1 offer** · [School website](https://www.udst.edu.qa/) · [All schools in Qatar](../QA.md) · [Edit this school](../../schools/QA/university-of-doha-for-science-and-technology.toml)
 

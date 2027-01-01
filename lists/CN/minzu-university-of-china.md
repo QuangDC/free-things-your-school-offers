@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Minzu University of China
+# Minzu University of China (中央民族大学)
 
 **1 offer** · [School website](https://www.muc.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/minzu-university-of-china.toml)
 

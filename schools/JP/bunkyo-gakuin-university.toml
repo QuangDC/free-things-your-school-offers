@@ -1,4 +1,5 @@
 name = "Bunkyo Gakuin University"
+local_name = "文京学院大学"
 country = "JP"
 website = "https://www.bgu.ac.jp/"
 

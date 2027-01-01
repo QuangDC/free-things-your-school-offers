@@ -5,5 +5,5 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[American University of Kuwait](KW/american-university-of-kuwait.md)** · 2 offers
-- **[American University of the Middle East](KW/american-university-of-the-middle-east.md)** · 1 offer
+- **[American University of Kuwait](KW/american-university-of-kuwait.md)** (الجامعة الأمريكية في الكويت) · 2 offers
+- **[American University of the Middle East](KW/american-university-of-the-middle-east.md)** (جامعة الشرق الأوسط الأمريكية) · 1 offer

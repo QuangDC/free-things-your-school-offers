@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# International University of Japan
+# International University of Japan (国際大学)
 
 **2 offers** · [School website](http://www.iuj.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/international-university-of-japan.toml)
 

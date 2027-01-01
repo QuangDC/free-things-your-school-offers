@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Nagoya University of Economics
+# Nagoya University of Economics (名古屋経済大学)
 
 **3 offers** · [School website](http://www.nagoya-ku.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/nagoya-university-of-economics.toml)
 

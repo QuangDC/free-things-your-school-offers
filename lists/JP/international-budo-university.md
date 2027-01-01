@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# International Budo University
+# International Budo University (国際武道大学)
 
 **3 offers** · [School website](http://www.budo-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/international-budo-university.toml)
 

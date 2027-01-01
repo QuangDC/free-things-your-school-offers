@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Vilnius Academy of Arts
+# Vilnius Academy of Arts (Vilniaus dailės akademija)
 
 **1 offer** · [School website](https://www.vda.lt/) · [All schools in Lithuania](../LT.md) · [Edit this school](../../schools/LT/vilnius-academy-of-arts.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# City University Ajman
+# City University Ajman (جامعة المدينة عجمان)
 
 **2 offers** · [School website](https://www.cu.ac.ae/) · [All schools in United Arab Emirates](../AE.md) · [Edit this school](../../schools/AE/city-university-ajman.toml)
 

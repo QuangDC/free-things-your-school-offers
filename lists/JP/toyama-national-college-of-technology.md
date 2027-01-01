@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Toyama National College of Technology
+# Toyama National College of Technology (富山高等専門学校)
 
 **1 offer** · [School website](http://www.nc-toyama.ac.jp/c5/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/toyama-national-college-of-technology.toml)
 

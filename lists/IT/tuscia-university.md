@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tuscia University
+# Tuscia University (Università degli Studi della Tuscia)
 
 **1 offer** · [School website](http://www.unitus.it/) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/tuscia-university.toml)
 

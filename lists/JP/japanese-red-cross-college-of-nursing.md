@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Japanese Red Cross College of Nursing
+# Japanese Red Cross College of Nursing (日本赤十字看護大学)
 
 **1 offer** · [School website](http://www.redcross.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/japanese-red-cross-college-of-nursing.toml)
 

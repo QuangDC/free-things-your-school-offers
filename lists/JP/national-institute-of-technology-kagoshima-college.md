@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# National Institute of Technology, Kagoshima College
+# National Institute of Technology, Kagoshima College (鹿児島工業高等専門学校)
 
 **1 offer** · [School website](http://www.kagoshima-ct.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/national-institute-of-technology-kagoshima-college.toml)
 

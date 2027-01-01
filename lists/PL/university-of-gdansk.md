@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Gdańsk
+# University of Gdańsk (Uniwersytet Gdański)
 
 **1 offer** · [School website](https://www.ug.edu.pl/) · [All schools in Poland](../PL.md) · [Edit this school](../../schools/PL/university-of-gdansk.toml)
 

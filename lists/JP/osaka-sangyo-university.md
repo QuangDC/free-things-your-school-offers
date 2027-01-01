@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Osaka Sangyo University
+# Osaka Sangyo University (大阪産業大学)
 
 **2 offers** · [School website](http://www.osaka-sandai.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/osaka-sangyo-university.toml)
 

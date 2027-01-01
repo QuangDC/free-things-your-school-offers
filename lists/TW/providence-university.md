@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Providence University
+# Providence University (靜宜大學)
 
 **1 offer** · [School website](https://www.pu.edu.tw/) · [All schools in Taiwan](../TW.md) · [Edit this school](../../schools/TW/providence-university.toml)
 

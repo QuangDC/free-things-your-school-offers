@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# The Future University
+# The Future University (جامعة المستقبل)
 
 **2 offers** · [School website](http://fu.edu.sd/) · [All schools in Sudan](../SD.md) · [Edit this school](../../schools/SD/the-future-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Taisei Gakuin University
+# Taisei Gakuin University (太成学院大学)
 
 **1 offer** · [School website](http://www.tgu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/taisei-gakuin-university.toml)
 

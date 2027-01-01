@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Pskov State University
+# Pskov State University (Псковский государственный университет)
 
 **3 offers** · [School website](https://www.pskgu.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/pskov-state-university.toml)
 

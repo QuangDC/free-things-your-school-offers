@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Ivano-Frankivsk National University of Oil and Gas
+# Ivano-Frankivsk National University of Oil and Gas (Івано-Франківський національний технічний університет нафти і газу)
 
 **1 offer** · [School website](https://nung.edu.ua/) · [All schools in Ukraine](../UA.md) · [Edit this school](../../schools/UA/ivano-frankivsk-national-university-of-oil-and-gas.toml)
 

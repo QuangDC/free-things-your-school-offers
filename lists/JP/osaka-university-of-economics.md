@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Osaka University of Economics
+# Osaka University of Economics (大阪経済大学)
 
 **2 offers** · [School website](http://www.osaka-ue.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/osaka-university-of-economics.toml)
 

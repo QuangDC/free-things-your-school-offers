@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Shengda Economics, Trade and Management College of Zhengzhou
+# Shengda Economics, Trade and Management College of Zhengzhou (郑州升达经贸管理学院)
 
 **1 offer** · [School website](http://www.shengda.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/shengda-economics-trade-and-management-college-of-zhengzhou.toml)
 

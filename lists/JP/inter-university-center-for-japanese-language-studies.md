@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Inter-University Center for Japanese Language Studies
+# Inter-University Center for Japanese Language Studies (アメリカ・カナダ大学連合日本研究センター)
 
 **1 offer** · [School website](http://www.iucjapan.org) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/inter-university-center-for-japanese-language-studies.toml)
 

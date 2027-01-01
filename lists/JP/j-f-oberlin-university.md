@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# J. F. Oberlin University
+# J. F. Oberlin University (桜美林大学)
 
 **2 offers** · [School website](http://www.obirin.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/j-f-oberlin-university.toml)
 

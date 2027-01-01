@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Nagoya University of Foreign Studies
+# Nagoya University of Foreign Studies (名古屋外国語大学)
 
 **1 offer** · [School website](http://www.nufs.ac.jp/index.html) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/nagoya-university-of-foreign-studies.toml)
 

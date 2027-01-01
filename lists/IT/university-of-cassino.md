@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Cassino
+# University of Cassino (Università degli Studi di Cassino e del Lazio Meridionale)
 
 **1 offer** · [School website](http://www.unicas.it/) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/university-of-cassino.toml)
 

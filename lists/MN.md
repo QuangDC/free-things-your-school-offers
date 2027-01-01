@@ -5,4 +5,4 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Otgontenger University](MN/otgontenger-university.md)** · 1 offer
+- **[Otgontenger University](MN/otgontenger-university.md)** (Отгонтэнгэр Их Сургууль) · 1 offer

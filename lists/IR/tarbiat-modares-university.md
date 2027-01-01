@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tarbiat Modares University
+# Tarbiat Modares University (دانشگاه تربیت مدرس)
 
 **1 offer** · [School website](http://www.modares.ac.ir/) · [All schools in Iran](../IR.md) · [Edit this school](../../schools/IR/tarbiat-modares-university.toml)
 

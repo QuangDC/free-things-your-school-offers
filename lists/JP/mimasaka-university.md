@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Mimasaka University
+# Mimasaka University (美作大学)
 
 **1 offer** · [School website](https://www.mimasaka.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/mimasaka-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tyumen State University
+# Tyumen State University (Тюменский государственный университет)
 
 **1 offer** · [School website](https://www.utmn.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/tyumen-state-university.toml)
 

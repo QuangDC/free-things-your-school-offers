@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Gunma University
+# Gunma University (群馬大学)
 
 **1 offer** · [School website](http://www.gunma-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/gunma-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Anhui University of Finance and Economics
+# Anhui University of Finance and Economics (安徽财经大学)
 
 **2 offers** · [School website](http://www.aufe.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/anhui-university-of-finance-and-economics.toml)
 

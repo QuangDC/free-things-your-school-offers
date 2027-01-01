@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# American University of the Middle East
+# American University of the Middle East (جامعة الشرق الأوسط الأمريكية)
 
 **1 offer** · [School website](http://www.aum.edu.kw/) · [All schools in Kuwait](../KW.md) · [Edit this school](../../schools/KW/american-university-of-the-middle-east.toml)
 

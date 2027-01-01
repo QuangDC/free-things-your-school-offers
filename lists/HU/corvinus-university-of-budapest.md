@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Corvinus University of Budapest
+# Corvinus University of Budapest (Budapesti Corvinus Egyetem)
 
 **4 offers** · [School website](https://www.uni-corvinus.hu/) · [All schools in Hungary](../HU.md) · [Edit this school](../../schools/HU/corvinus-university-of-budapest.toml)
 

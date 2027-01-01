@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Gazi University
+# Gazi University (Gazi Üniversitesi)
 
 **1 offer** · [School website](http://www.gazi.edu.tr/) · [All schools in Türkiye](../TR.md) · [Edit this school](../../schools/TR/gazi-university.toml)
 

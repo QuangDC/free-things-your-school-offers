@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Catholic University of Applied Social Sciences
+# Catholic University of Applied Social Sciences (Katholische Hochschule für Sozialwesen Berlin)
 
 **1 offer** · [School website](https://www.khsb-berlin.de/) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/catholic-university-of-applied-social-sciences.toml)
 

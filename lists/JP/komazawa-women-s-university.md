@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Komazawa Women's University
+# Komazawa Women's University (駒沢女子大学)
 
 **1 offer** · [School website](https://www.komajo.ac.jp/uni/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/komazawa-women-s-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Qassim University
+# Qassim University (جامعة القصيم)
 
 **1 offer** · [School website](http://www.qu.edu.sa/) · [All schools in Saudi Arabia](../SA.md) · [Edit this school](../../schools/SA/qassim-university.toml)
 

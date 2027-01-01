@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Applied Science University
+# Applied Science University (جامعة العلوم التطبيقية)
 
 **1 offer** · [School website](http://www.asu.edu.bh/) · [All schools in Bahrain](../BH.md) · [Edit this school](../../schools/BH/applied-science-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# State University of Minas Gerais
+# State University of Minas Gerais (Universidade do Estado de Minas Gerais)
 
 **1 offer** · [School website](http://www.uemg.br) · [All schools in Brazil](../BR.md) · [Edit this school](../../schools/BR/state-university-of-minas-gerais.toml)
 

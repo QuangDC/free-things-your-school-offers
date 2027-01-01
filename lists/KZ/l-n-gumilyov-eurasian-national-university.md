@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# L.N. Gumilyov Eurasian National University
+# L.N. Gumilyov Eurasian National University (Еуразия ұлттық университеті)
 
 **1 offer** · [School website](https://www.enu.kz/) · [All schools in Kazakhstan](../KZ.md) · [Edit this school](../../schools/KZ/l-n-gumilyov-eurasian-national-university.toml)
 

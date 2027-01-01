@@ -7,4 +7,4 @@ Press a school to see what it offers, sorted by field of study.
 
 - **[Al-Farabi Kazakh National University](KZ/al-farabi-kazakh-national-university.md)** · 2 offers, 1 software and subscriptions
 - **[Bolashaq Academy](KZ/bolashaq-academy.md)** · 2 offers
-- **[L.N. Gumilyov Eurasian National University](KZ/l-n-gumilyov-eurasian-national-university.md)** · 1 offer
+- **[L.N. Gumilyov Eurasian National University](KZ/l-n-gumilyov-eurasian-national-university.md)** (Еуразия ұлттық университеті) · 1 offer

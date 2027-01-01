@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Thai Binh Duong University
+# Thai Binh Duong University (Trường Đại học Thái Bình Dương)
 
 **1 offer** · [School website](https://tbd.edu.vn) · [All schools in Vietnam](../VN.md) · [Edit this school](../../schools/VN/thai-binh-duong-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Dubrovnik
+# University of Dubrovnik (Sveučilište u Dubrovniku)
 
 **1 offer** · [School website](https://www.unidu.hr/) · [All schools in Croatia](../HR.md) · [Edit this school](../../schools/HR/university-of-dubrovnik.toml)
 

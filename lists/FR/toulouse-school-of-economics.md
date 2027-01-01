@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Toulouse School of Economics
+# Toulouse School of Economics (École d'économie de Toulouse)
 
 **3 offers** · [School website](https://www.tse-fr.eu/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/toulouse-school-of-economics.toml)
 

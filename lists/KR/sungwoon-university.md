@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Sungwoon University
+# Sungwoon University (성운대학교)
 
 **1 offer** · [School website](https://www.sw.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/sungwoon-university.toml)
 

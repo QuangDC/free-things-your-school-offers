@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Islamic University of Najaf
+# Islamic University of Najaf (الجامعة الإسلامية)
 
 **1 offer** · [School website](https://iunajaf.edu.iq) · [All schools in Iraq](../IQ.md) · [Edit this school](../../schools/IQ/islamic-university-of-najaf.toml)
 

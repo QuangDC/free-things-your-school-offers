@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Ajman University
+# Ajman University (جامعة عجمان)
 
 **1 offer** · [School website](http://www.ajman.ac.ae/) · [All schools in United Arab Emirates](../AE.md) · [Edit this school](../../schools/AE/ajman-university.toml)
 

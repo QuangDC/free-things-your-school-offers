@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Brno University of Technology
+# Brno University of Technology (Vysoké učení technické v Brně)
 
 **1 offer** · [School website](https://www.vut.cz/) · [All schools in Czechia](../CZ.md) · [Edit this school](../../schools/CZ/brno-university-of-technology.toml)
 

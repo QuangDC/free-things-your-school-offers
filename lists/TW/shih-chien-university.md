@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Shih Chien University
+# Shih Chien University (實踐大學)
 
 **1 offer** · [School website](http://www.usc.edu.tw/) · [All schools in Taiwan](../TW.md) · [Edit this school](../../schools/TW/shih-chien-university.toml)
 

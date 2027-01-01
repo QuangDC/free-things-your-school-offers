@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Károli Gáspár University of the Reformed Church in Hungary
+# Károli Gáspár University of the Reformed Church in Hungary (Károli Gáspár Református Egyetem)
 
 **1 offer** · [School website](http://www.kre.hu/english/) · [All schools in Hungary](../HU.md) · [Edit this school](../../schools/HU/karoli-gaspar-university-of-the-reformed-church-in-hungary.toml)
 

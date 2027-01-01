@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Vita-Salute San Raffaele University
+# Vita-Salute San Raffaele University (Università Vita-Salute San Raffaele)
 
 **2 offers** · [School website](https://www.unisr.it) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/vita-salute-san-raffaele-university.toml)
 

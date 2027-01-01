@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Ionian University
+# Ionian University (Ιόνιο Πανεπιστήμιο)
 
 **1 offer** · [School website](https://ionio.gr/) · [All schools in Greece](../GR.md) · [Edit this school](../../schools/GR/ionian-university.toml)
 

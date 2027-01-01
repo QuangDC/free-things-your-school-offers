@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Iasi
+# University of Iasi (Universitatea Alexandru Ioan Cuza)
 
 **1 offer** · [School website](http://www.uaic.ro/) · [All schools in Romania](../RO.md) · [Edit this school](../../schools/RO/university-of-iasi.toml)
 

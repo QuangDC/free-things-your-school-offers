@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Sahmyook University
+# Sahmyook University (삼육대학교)
 
 **1 offer** · [School website](http://www.syu.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/sahmyook-university.toml)
 

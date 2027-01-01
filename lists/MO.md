@@ -5,4 +5,4 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Macau University of Science and Technology](MO/macau-university-of-science-and-technology.md)** · 1 offer
+- **[Macau University of Science and Technology](MO/macau-university-of-science-and-technology.md)** (澳門科技大學) · 1 offer

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Antwerp
+# University of Antwerp (Universiteit Antwerpen)
 
 **1 offer** · [School website](https://www.uantwerpen.be/) · [All schools in Belgium](../BE.md) · [Edit this school](../../schools/BE/university-of-antwerp.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Keisen University
+# Keisen University (恵泉女学園大学)
 
 **1 offer** · [School website](http://www.keisen.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/keisen-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kadyrov Chechen State University
+# Kadyrov Chechen State University (Чеченский государственный университет им. А.А. Кадырова)
 
 **1 offer** · [School website](http://www.chesu.ru) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/kadyrov-chechen-state-university.toml)
 

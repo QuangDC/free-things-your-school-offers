@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Nanjing Audit University
+# Nanjing Audit University (南京审计大学)
 
 **2 offers** · [School website](http://www.nau.edu.cn) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/nanjing-audit-university.toml)
 

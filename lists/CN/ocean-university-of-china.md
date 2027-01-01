@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Ocean University of China
+# Ocean University of China (中国海洋大学)
 
 **1 offer** · [School website](http://www.ouc.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/ocean-university-of-china.toml)
 

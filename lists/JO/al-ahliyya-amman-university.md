@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Al-Ahliyya Amman University
+# Al-Ahliyya Amman University (جامعة عمان الأهلية)
 
 **1 offer** · [School website](http://www.ammanu.edu.jo/) · [All schools in Jordan](../JO.md) · [Edit this school](../../schools/JO/al-ahliyya-amman-university.toml)
 

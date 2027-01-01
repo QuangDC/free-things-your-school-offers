@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# K.G. Razumovsky Moscow State University of Technology and Management
+# K.G. Razumovsky Moscow State University of Technology and Management (Московский государственный университет технологий и управления)
 
 **2 offers** · [School website](https://www.mgutm.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/k-g-razumovsky-moscow-state-university-of-technology-and-management.toml)
 

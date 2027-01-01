@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Daido University
+# Daido University (大同大学)
 
 **2 offers** · [School website](http://www.daido-it.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/daido-university.toml)
 

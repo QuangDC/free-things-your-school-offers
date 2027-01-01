@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Leshan Vocational & Technical College
+# Leshan Vocational & Technical College (乐山职业技术学院)
 
 **1 offer** · [School website](https://www.lszyxy.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/leshan-vocational-technical-college.toml)
 

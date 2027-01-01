@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# National University of Food Technologies
+# National University of Food Technologies (Національний університет харчових технологій)
 
 **2 offers** · [School website](https://nuft.edu.ua/) · [All schools in Ukraine](../UA.md) · [Edit this school](../../schools/UA/national-university-of-food-technologies.toml)
 

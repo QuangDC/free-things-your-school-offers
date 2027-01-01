@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Centro Universitário - Católica de Santa Catarina
+# Centro Universitário - Católica de Santa Catarina (Centro Universitário de Jaraguá do Sul)
 
 **1 offer** · [School website](http://www.catolicasc.org.br) · [All schools in Brazil](../BR.md) · [Edit this school](../../schools/BR/centro-universitario-catolica-de-santa-catarina.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Stamford International University
+# Stamford International University (มหาวิทยาลัยนานาชาติแสตมฟอร์ด)
 
 **2 offers** · [School website](https://www.stamford.edu/) · [All schools in Thailand](../TH.md) · [Edit this school](../../schools/TH/stamford-international-university.toml)
 

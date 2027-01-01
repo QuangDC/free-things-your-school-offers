@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Singidunum University
+# Singidunum University (Универзитет Сингидунум)
 
 **1 offer** · [School website](https://www.singidunum.ac.rs/) · [All schools in Serbia](../RS.md) · [Edit this school](../../schools/RS/singidunum-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Maritime University
+# Maritime University (Universitatea Maritimă)
 
 **1 offer** · [School website](https://cmu-edu.eu/) · [All schools in Romania](../RO.md) · [Edit this school](../../schools/RO/maritime-university.toml)
 

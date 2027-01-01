@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Shiraume Gakuen College
+# Shiraume Gakuen College (白梅学園大学)
 
 **1 offer** · [School website](http://daigaku.shiraume.ac.jp/index.html) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/shiraume-gakuen-college.toml)
 

@@ -5,5 +5,5 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[American University of Technology](LB/american-university-of-technology.md)** · 1 offer, 1 software and subscriptions
+- **[American University of Technology](LB/american-university-of-technology.md)** (الجامعة الأمريكية للتكنولوجيا) · 1 offer, 1 software and subscriptions
 - **[Balamand University](LB/balamand-university.md)** · 1 offer

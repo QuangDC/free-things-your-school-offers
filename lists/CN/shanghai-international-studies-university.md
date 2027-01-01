@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Shanghai International Studies University
+# Shanghai International Studies University (上海外国语大学)
 
 **1 offer** · [School website](http://www.shisu.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/shanghai-international-studies-university.toml)
 

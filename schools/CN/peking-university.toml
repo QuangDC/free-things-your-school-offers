@@ -1,4 +1,5 @@
 name = "Peking University"
+local_name = "北京大学"
 country = "CN"
 website = "http://www.pku.edu.cn/"
 

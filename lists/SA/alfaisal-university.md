@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Alfaisal University
+# Alfaisal University (جامعة الفيصل)
 
 **3 offers** · [School website](https://www.alfaisal.edu/) · [All schools in Saudi Arabia](../SA.md) · [Edit this school](../../schools/SA/alfaisal-university.toml)
 

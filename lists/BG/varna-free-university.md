@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Varna Free University
+# Varna Free University (Варненски свободен университет)
 
 **1 offer** · [School website](http://www.vfu.bg/) · [All schools in Bulgaria](../BG.md) · [Edit this school](../../schools/BG/varna-free-university.toml)
 

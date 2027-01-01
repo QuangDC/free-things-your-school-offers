@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kyoto Prefectural University
+# Kyoto Prefectural University (京都府立大学)
 
 **1 offer** · [School website](http://www.kpu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kyoto-prefectural-university.toml)
 

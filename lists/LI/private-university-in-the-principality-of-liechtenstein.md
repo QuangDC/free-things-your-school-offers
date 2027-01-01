@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Private University in the Principality of Liechtenstein
+# Private University in the Principality of Liechtenstein (Private Universität im Fürstentum Liechtenstein)
 
 **1 offer** · [School website](https://www.ufl.li/) · [All schools in Liechtenstein](../LI.md) · [Edit this school](../../schools/LI/private-university-in-the-principality-of-liechtenstein.toml)
 

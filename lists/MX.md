@@ -6,7 +6,7 @@
 Press a school to see what it offers, sorted by field of study.
 
 - **[National Autonomous University of Mexico](MX/national-autonomous-university-of-mexico.md)** (Universidad Nacional Autónoma de México) · 2 offers, 1 software and subscriptions
-- **[Polytechnic University of Puebla](MX/polytechnic-university-of-puebla.md)** · 1 offer
+- **[Polytechnic University of Puebla](MX/polytechnic-university-of-puebla.md)** (Universidad Politécnica de Puebla) · 1 offer
 - **[Universidad Aeronáutica en Querétaro](MX/universidad-aeronautica-en-queretaro.md)** · 1 offer, 1 software and subscriptions
 - **[Universidad Americana de Acapulco](MX/universidad-americana-de-acapulco.md)** · 1 offer
 - **[Universidad Autónoma "Benito Juárez" de Oaxaca](MX/universidad-autonoma-benito-juarez-de-oaxaca.md)** · 1 offer

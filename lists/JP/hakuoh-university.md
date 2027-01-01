@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Hakuoh University
+# Hakuoh University (白鷗大学)
 
 **2 offers** · [School website](http://hakuoh.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/hakuoh-university.toml)
 

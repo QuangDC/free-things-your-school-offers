@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Thessaly
+# University of Thessaly (Πανεπιστήμιο Θεσσαλίας)
 
 **3 offers** · [School website](https://www.uth.gr/) · [All schools in Greece](../GR.md) · [Edit this school](../../schools/GR/university-of-thessaly.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Hansei University
+# Hansei University (한세대학교)
 
 **1 offer** · [School website](http://www.hansei.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/hansei-university.toml)
 

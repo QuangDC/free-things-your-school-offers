@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tomas Bata University in Zlín
+# Tomas Bata University in Zlín (Univerzita Tomáše Bati ve Zlíně)
 
 **1 offer** · [School website](http://www.utb.cz/) · [All schools in Czechia](../CZ.md) · [Edit this school](../../schools/CZ/tomas-bata-university-in-zlin.toml)
 

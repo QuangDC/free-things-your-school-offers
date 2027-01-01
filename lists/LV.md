@@ -5,5 +5,5 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Jāzeps Vītols Latvian Academy of Music](LV/jazeps-vitols-latvian-academy-of-music.md)** · 1 offer
+- **[Jāzeps Vītols Latvian Academy of Music](LV/jazeps-vitols-latvian-academy-of-music.md)** (Jāzepa Vītola Latvijas Mūzikas akadēmija) · 1 offer
 - **[Stockholm School of Economics in Riga](LV/stockholm-school-of-economics-in-riga.md)** · 2 offers

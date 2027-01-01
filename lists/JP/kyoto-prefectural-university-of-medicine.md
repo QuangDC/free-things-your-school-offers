@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kyoto Prefectural University of Medicine
+# Kyoto Prefectural University of Medicine (京都府立医科大学)
 
 **1 offer** · [School website](http://www.kpu-m.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kyoto-prefectural-university-of-medicine.toml)
 

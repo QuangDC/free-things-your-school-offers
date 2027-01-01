@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# CY Cergy Paris University
+# CY Cergy Paris University (CY Cergy Paris Université)
 
 **3 offers** · [School website](https://www.cyu.fr) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/cy-cergy-paris-university.toml)
 

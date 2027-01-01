@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Hiroshima International University
+# Hiroshima International University (広島国際大学)
 
 **3 offers** · [School website](http://www.hirokoku-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/hiroshima-international-university.toml)
 

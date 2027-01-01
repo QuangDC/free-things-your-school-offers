@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Macau University of Science and Technology
+# Macau University of Science and Technology (澳門科技大學)
 
 **1 offer** · [School website](http://www.must.edu.mo/) · [All schools in Macao](../MO.md) · [Edit this school](../../schools/MO/macau-university-of-science-and-technology.toml)
 

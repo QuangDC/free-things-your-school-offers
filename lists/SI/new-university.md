@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# New University
+# New University (Nova univerza)
 
 **1 offer** · [School website](https://nova-uni.si/) · [All schools in Slovenia](../SI.md) · [Edit this school](../../schools/SI/new-university.toml)
 

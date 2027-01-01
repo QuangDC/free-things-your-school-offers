@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Hanyang Cyber University
+# Hanyang Cyber University (한양사이버대학교)
 
 **1 offer** · [School website](https://www.hycu.ac.kr) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/hanyang-cyber-university.toml)
 

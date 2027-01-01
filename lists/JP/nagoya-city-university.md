@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Nagoya City University
+# Nagoya City University (名古屋市立大学)
 
 **3 offers** · [School website](http://www.nagoya-cu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/nagoya-city-university.toml)
 

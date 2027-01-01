@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tottori University of Environmental Studies
+# Tottori University of Environmental Studies (公立鳥取環境大学)
 
 **1 offer** · [School website](http://www.kankyo-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/tottori-university-of-environmental-studies.toml)
 

@@ -2,7 +2,7 @@ name: Publish the website
 on:
   push:
     branches: [main]
-    paths: ["schools/**", "web/**", "website.py", "majors.py", "groups.py", "build.py", "countries.json", "checks.json", ".github/workflows/website.yml"]
+    paths: ["schools/**", "web/**", "website.py", "majors.py", "groups.py", "build.py", "countries.json", "other_names.json", "checks.json", ".github/workflows/website.yml"]
   workflow_run:   # the weekly link check saves its results without starting other jobs, so wait for it here
     workflows: ["Open every link again"]
     types: [completed]

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Teikyo Heisei University
+# Teikyo Heisei University (帝京平成大学)
 
 **1 offer** · [School website](http://www.teikyo-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/teikyo-heisei-university.toml)
 

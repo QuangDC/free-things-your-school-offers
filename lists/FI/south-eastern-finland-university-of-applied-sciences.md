@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# South Eastern Finland University of Applied Sciences
+# South Eastern Finland University of Applied Sciences (Kaakkois-Suomen ammattikorkeakoulu)
 
 **3 offers** · [School website](http://www.xamk.fi/) · [All schools in Finland](../FI.md) · [Edit this school](../../schools/FI/south-eastern-finland-university-of-applied-sciences.toml)
 

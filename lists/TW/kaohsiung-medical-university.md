@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kaohsiung Medical University
+# Kaohsiung Medical University (高雄醫學大學)
 
 **1 offer** · [School website](https://www.kmu.edu.tw/) · [All schools in Taiwan](../TW.md) · [Edit this school](../../schools/TW/kaohsiung-medical-university.toml)
 

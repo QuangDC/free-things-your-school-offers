@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kangnam University
+# Kangnam University (강남대학교)
 
 **1 offer** · [School website](http://www.kangnam.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/kangnam-university.toml)
 

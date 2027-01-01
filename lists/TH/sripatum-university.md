@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Sripatum University
+# Sripatum University (มหาวิทยาลัยศรีปทุม)
 
 **2 offers** · [School website](https://www.spu.ac.th/) · [All schools in Thailand](../TH.md) · [Edit this school](../../schools/TH/sripatum-university.toml)
 

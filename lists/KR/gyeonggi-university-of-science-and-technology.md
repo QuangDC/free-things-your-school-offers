@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Gyeonggi University of Science and Technology
+# Gyeonggi University of Science and Technology (경기과학기술대학교)
 
 **1 offer** · [School website](http://www.gtec.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/gyeonggi-university-of-science-and-technology.toml)
 

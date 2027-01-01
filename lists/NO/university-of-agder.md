@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Agder
+# University of Agder (Universitetet i Agder)
 
 **4 offers** · [School website](https://www.uia.no/) · [All schools in Norway](../NO.md) · [Edit this school](../../schools/NO/university-of-agder.toml)
 

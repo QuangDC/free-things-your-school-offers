@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Soka University
+# Soka University (創価大学)
 
 **1 offer** · [School website](http://www.soka.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/soka-university.toml)
 

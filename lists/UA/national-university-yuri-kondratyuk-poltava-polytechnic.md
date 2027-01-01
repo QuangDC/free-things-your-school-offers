@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# National University «Yuri Kondratyuk Poltava Polytechnic»
+# National University «Yuri Kondratyuk Poltava Polytechnic» (Національний університет «Полтавська політехніка імені Юрія Кондратюка»)
 
 **2 offers** · [School website](https://nupp.edu.ua/) · [All schools in Ukraine](../UA.md) · [Edit this school](../../schools/UA/national-university-yuri-kondratyuk-poltava-polytechnic.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Oradea
+# University of Oradea (Universitatea din Oradea)
 
 **2 offers** · [School website](http://www.uoradea.ro/) · [All schools in Romania](../RO.md) · [Edit this school](../../schools/RO/university-of-oradea.toml)
 

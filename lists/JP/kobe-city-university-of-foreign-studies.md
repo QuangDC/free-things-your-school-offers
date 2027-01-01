@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kobe City University of Foreign Studies
+# Kobe City University of Foreign Studies (神戸市外国語大学)
 
 **1 offer** · [School website](https://www.kobe-cufs.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kobe-city-university-of-foreign-studies.toml)
 

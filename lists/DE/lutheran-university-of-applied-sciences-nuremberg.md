@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Lutheran University of Applied Sciences Nuremberg
+# Lutheran University of Applied Sciences Nuremberg (Evangelische Hochschule Nürnberg)
 
 **2 offers** · [School website](https://www.evhn.de/) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/lutheran-university-of-applied-sciences-nuremberg.toml)
 

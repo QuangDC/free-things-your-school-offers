@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kookje College
+# Kookje College (국제대학교)
 
 **2 offers** · [School website](http://www.kookje.ac.kr) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/kookje-college.toml)
 

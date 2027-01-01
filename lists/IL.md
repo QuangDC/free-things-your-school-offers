@@ -6,6 +6,6 @@
 Press a school to see what it offers, sorted by field of study.
 
 - **[Bezalel Academy of Art and Design](IL/bezalel-academy-of-art-and-design.md)** · 1 offer, 1 software and subscriptions
-- **[Hebrew University of Jerusalem](IL/hebrew-university-of-jerusalem.md)** · 1 offer
-- **[Open University of Israel](IL/open-university-of-israel.md)** · 1 offer
+- **[Hebrew University of Jerusalem](IL/hebrew-university-of-jerusalem.md)** (האוניברסיטה העברית בירושלים) · 1 offer
+- **[Open University of Israel](IL/open-university-of-israel.md)** (האוניברסיטה הפתוחה) · 1 offer
 - **[Tel Aviv University](IL/tel-aviv-university.md)** · 5 offers, 5 software and subscriptions

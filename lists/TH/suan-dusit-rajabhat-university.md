@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Suan Dusit Rajabhat University
+# Suan Dusit Rajabhat University (มหาวิทยาลัยสวนดุสิต)
 
 **3 offers** · [School website](http://www.dusit.ac.th/) · [All schools in Thailand](../TH.md) · [Edit this school](../../schools/TH/suan-dusit-rajabhat-university.toml)
 

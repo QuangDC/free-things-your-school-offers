@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Khmelnytskyi National University
+# Khmelnytskyi National University (Хмельницький національний університет)
 
 **1 offer** · [School website](https://khmnu.edu.ua/) · [All schools in Ukraine](../UA.md) · [Edit this school](../../schools/UA/khmelnytskyi-national-university.toml)
 

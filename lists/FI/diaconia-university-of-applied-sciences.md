@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Diaconia University of Applied Sciences
+# Diaconia University of Applied Sciences (Diakonia-ammattikorkeakoulu)
 
 **1 offer** · [School website](http://www.diak.fi/) · [All schools in Finland](../FI.md) · [Edit this school](../../schools/FI/diaconia-university-of-applied-sciences.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tokiwa University
+# Tokiwa University (常磐大学)
 
 **1 offer** · [School website](http://www.tokiwa.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/tokiwa-university.toml)
 

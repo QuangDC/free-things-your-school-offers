@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Eötvös Loránd University
+# Eötvös Loránd University (Eötvös Loránd Tudományegyetem)
 
 **2 offers** · [School website](http://www.elte.hu/) · [All schools in Hungary](../HU.md) · [Edit this school](../../schools/HU/eotvos-lorand-university.toml)
 

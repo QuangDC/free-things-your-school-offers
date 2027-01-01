@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Georgian Technical University
+# Georgian Technical University (საქართველოს ტექნიკური უნივერსიტეტი)
 
 **1 offer** · [School website](http://www.gtu.edu.ge/) · [All schools in Georgia](../GE.md) · [Edit this school](../../schools/GE/georgian-technical-university.toml)
 

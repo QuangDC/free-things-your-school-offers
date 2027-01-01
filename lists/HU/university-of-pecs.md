@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Pecs
+# University of Pecs (Pécsi Tudományegyetem)
 
 **2 offers** · [School website](http://www.pte.hu/) · [All schools in Hungary](../HU.md) · [Edit this school](../../schools/HU/university-of-pecs.toml)
 

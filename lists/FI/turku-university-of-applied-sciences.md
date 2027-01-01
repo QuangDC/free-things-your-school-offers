@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Turku University of Applied Sciences
+# Turku University of Applied Sciences (Turun ammattikorkeakoulu)
 
 **1 offer** · [School website](http://www.turkuamk.fi/) · [All schools in Finland](../FI.md) · [Edit this school](../../schools/FI/turku-university-of-applied-sciences.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of National Education
+# University of National Education (Universitas Pendidikan Nasional)
 
 **1 offer** · [School website](http://www.undiknas.ac.id/) · [All schools in Indonesia](../ID.md) · [Edit this school](../../schools/ID/university-of-national-education.toml)
 

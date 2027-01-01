@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tsukuba International University
+# Tsukuba International University (つくば国際大学)
 
 **1 offer** · [School website](https://www.tius.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/tsukuba-international-university.toml)
 

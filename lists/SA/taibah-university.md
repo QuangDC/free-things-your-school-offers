@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Taibah University
+# Taibah University (جامعة طيبة)
 
 **3 offers** · [School website](https://www.taibahu.edu.sa/) · [All schools in Saudi Arabia](../SA.md) · [Edit this school](../../schools/SA/taibah-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Edogawa University
+# Edogawa University (江戸川大学)
 
 **2 offers** · [School website](http://www.edogawa-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/edogawa-university.toml)
 

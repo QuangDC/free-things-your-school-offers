@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Multimedia Nusantara University
+# Multimedia Nusantara University (Universitas Multimedia Nusantara)
 
 **1 offer** · [School website](http://umn.ac.id/) · [All schools in Indonesia](../ID.md) · [Edit this school](../../schools/ID/multimedia-nusantara-university.toml)
 

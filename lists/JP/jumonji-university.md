@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Jumonji University
+# Jumonji University (十文字学園女子大学)
 
 **1 offer** · [School website](https://www.jumonji-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/jumonji-university.toml)
 

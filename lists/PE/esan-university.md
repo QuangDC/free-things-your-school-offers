@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# ESAN University
+# ESAN University (Universidad ESAN)
 
 **1 offer** · [School website](http://www.ue.edu.pe/) · [All schools in Peru](../PE.md) · [Edit this school](../../schools/PE/esan-university.toml)
 

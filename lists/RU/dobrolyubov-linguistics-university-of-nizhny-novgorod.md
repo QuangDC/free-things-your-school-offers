@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Dobrolyubov Linguistics University of Nizhny Novgorod
+# Dobrolyubov Linguistics University of Nizhny Novgorod (Нижегородский государственный лингвистический университет им. Н. А. Добролюбова)
 
 **1 offer** · [School website](http://www.lunn.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/dobrolyubov-linguistics-university-of-nizhny-novgorod.toml)
 

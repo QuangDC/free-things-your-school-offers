@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Mazandaran University of Science & Technology
+# Mazandaran University of Science & Technology (دانشگاه علوم و فنون مازندران)
 
 **1 offer** · [School website](http://www.ustmb.ac.ir/) · [All schools in Iran](../IR.md) · [Edit this school](../../schools/IR/mazandaran-university-of-science-technology.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Aichi Bunkyo University
+# Aichi Bunkyo University (愛知文教大学)
 
 **1 offer** · [School website](http://www.abu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/aichi-bunkyo-university.toml)
 

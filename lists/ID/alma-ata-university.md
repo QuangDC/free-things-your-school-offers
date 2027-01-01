@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Alma Ata University
+# Alma Ata University (Universitas Alma Ata)
 
 **1 offer** · [School website](https://almaata.ac.id) · [All schools in Indonesia](../ID.md) · [Edit this school](../../schools/ID/alma-ata-university.toml)
 

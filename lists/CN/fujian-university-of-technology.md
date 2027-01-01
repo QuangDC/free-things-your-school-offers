@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Fujian University of Technology
+# Fujian University of Technology (福建理工大学)
 
 **1 offer** · [School website](https://www.fjut.edu.cn) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/fujian-university-of-technology.toml)
 

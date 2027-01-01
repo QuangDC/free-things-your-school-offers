@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Daegu National University of Education
+# Daegu National University of Education (대구교육대학교)
 
 **2 offers** · [School website](http://www.dnue.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/daegu-national-university-of-education.toml)
 

@@ -5,8 +5,8 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Brazilian National Telecommunications Institute](BR/brazilian-national-telecommunications-institute.md)** · 1 offer
-- **[Centro Universitário - Católica de Santa Catarina](BR/centro-universitario-catolica-de-santa-catarina.md)** · 1 offer, 1 software and subscriptions
+- **[Brazilian National Telecommunications Institute](BR/brazilian-national-telecommunications-institute.md)** (Instituto Nacional de Telecomunicações) · 1 offer
+- **[Centro Universitário - Católica de Santa Catarina](BR/centro-universitario-catolica-de-santa-catarina.md)** (Centro Universitário de Jaraguá do Sul) · 1 offer, 1 software and subscriptions
 - **[Centro Universitário Católica de Quixadá](BR/centro-universitario-catolica-de-quixada.md)** · 1 offer
 - **[Centro Universitário de Formiga](BR/centro-universitario-de-formiga.md)** · 1 offer
 - **[Centro Universitário De Goiás - UNIGOIÁS](BR/centro-universitario-de-goias-unigoias.md)** · 1 offer
@@ -14,11 +14,11 @@ Press a school to see what it offers, sorted by field of study.
 - **[Centro Universitário do Cerrado Patrocínio](BR/centro-universitario-do-cerrado-patrocinio.md)** · 1 offer
 - **[Centro Universitário Filadélfia](BR/centro-universitario-filadelfia.md)** · 2 offers
 - **[Centro Universitário Octávio Bastos](BR/centro-universitario-octavio-bastos.md)** · 2 offers
-- **[Federal Institute of Mato Grosso](BR/federal-institute-of-mato-grosso.md)** · 1 offer
+- **[Federal Institute of Mato Grosso](BR/federal-institute-of-mato-grosso.md)** (Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso) · 1 offer
 - **[Fundação Hermínio Ometto (FHO)](BR/fundacao-herminio-ometto-fho.md)** · 3 offers
-- **[Mato Grosso do Sul State University](BR/mato-grosso-do-sul-state-university.md)** · 1 offer, 1 software and subscriptions
+- **[Mato Grosso do Sul State University](BR/mato-grosso-do-sul-state-university.md)** (Universidade Estadual de Mato Grosso do Sul) · 1 offer, 1 software and subscriptions
 - **[Pontifícia Universidade Católica do Rio de Janeiro](BR/pontificia-universidade-catolica-do-rio-de-janeiro.md)** · 1 offer
-- **[State University of Minas Gerais](BR/state-university-of-minas-gerais.md)** · 1 offer
+- **[State University of Minas Gerais](BR/state-university-of-minas-gerais.md)** (Universidade do Estado de Minas Gerais) · 1 offer
 - **[UNINOVE](BR/uninove.md)** · 3 offers
 - **[Universidade de Fortaleza](BR/universidade-de-fortaleza.md)** · 1 offer
 - **[Universidade de Mogi das Cruzes](BR/universidade-de-mogi-das-cruzes.md)** · 1 offer
@@ -41,6 +41,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[Universidade Tecnológica Federal do Paraná](BR/universidade-tecnologica-federal-do-parana.md)** · 1 offer, 1 software and subscriptions
 - **[Universidade Tiradentes](BR/universidade-tiradentes.md)** · 1 offer, 1 software and subscriptions
 - **[Universidade Vale do Rio dos Sinos](BR/universidade-vale-do-rio-dos-sinos.md)** · 1 offer
-- **[University of Caxias do Sul](BR/university-of-caxias-do-sul.md)** · 1 offer
+- **[University of Caxias do Sul](BR/university-of-caxias-do-sul.md)** (Universidade de Caxias do Sul) · 1 offer
 - **[University of São Paulo](BR/university-of-sao-paulo.md)** (Universidade de São Paulo) · 2 offers
 - **[University of Taquari Valley](BR/university-of-taquari-valley.md)** · 2 offers, 2 software and subscriptions

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Samara State Technical University
+# Samara State Technical University (Самарский государственный технический университет)
 
 **2 offers** · [School website](http://www.samgtu.ru) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/samara-state-technical-university.toml)
 

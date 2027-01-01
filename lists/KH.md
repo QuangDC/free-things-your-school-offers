@@ -5,4 +5,4 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Royal University of Phnom Penh](KH/royal-university-of-phnom-penh.md)** · 1 offer
+- **[Royal University of Phnom Penh](KH/royal-university-of-phnom-penh.md)** (សាកលវិទ្យាល័យភូមិន្ទភ្នំពេញ) · 1 offer

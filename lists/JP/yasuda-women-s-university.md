@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Yasuda Women's University
+# Yasuda Women's University (安田女子大学)
 
 **1 offer** · [School website](http://www.yasuda-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/yasuda-women-s-university.toml)
 

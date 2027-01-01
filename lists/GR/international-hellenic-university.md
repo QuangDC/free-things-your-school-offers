@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# International Hellenic University
+# International Hellenic University (Διεθνές Πανεπιστήμιο της Ελλάδος)
 
 **2 offers** · [School website](https://www.ihu.gr/) · [All schools in Greece](../GR.md) · [Edit this school](../../schools/GR/international-hellenic-university.toml)
 

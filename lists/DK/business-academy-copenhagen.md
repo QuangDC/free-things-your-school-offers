@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Business Academy Copenhagen
+# Business Academy Copenhagen (Erhvervsakademi København)
 
 **1 offer** · [School website](https://www.ek.dk) · [All schools in Denmark](../DK.md) · [Edit this school](../../schools/DK/business-academy-copenhagen.toml)
 

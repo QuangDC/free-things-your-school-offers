@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Karl Landsteiner University
+# Karl Landsteiner University (Karl Landsteiner Privatuniversität)
 
 **1 offer** · [School website](http://www.kl.ac.at/) · [All schools in Austria](../AT.md) · [Edit this school](../../schools/AT/karl-landsteiner-university.toml)
 

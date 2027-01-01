@@ -5,4 +5,4 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[The Future University](SD/the-future-university.md)** · 2 offers
+- **[The Future University](SD/the-future-university.md)** (جامعة المستقبل) · 2 offers

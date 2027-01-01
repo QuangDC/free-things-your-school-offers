@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kochi Professional University of Rehabilitation
+# Kochi Professional University of Rehabilitation (高知リハビリテーション専門職大学)
 
 **1 offer** · [School website](https://kpur.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kochi-professional-university-of-rehabilitation.toml)
 

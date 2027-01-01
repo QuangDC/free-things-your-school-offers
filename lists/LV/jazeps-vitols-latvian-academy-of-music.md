@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Jāzeps Vītols Latvian Academy of Music
+# Jāzeps Vītols Latvian Academy of Music (Jāzepa Vītola Latvijas Mūzikas akadēmija)
 
 **1 offer** · [School website](https://www.jvlma.lv/) · [All schools in Latvia](../LV.md) · [Edit this school](../../schools/LV/jazeps-vitols-latvian-academy-of-music.toml)
 

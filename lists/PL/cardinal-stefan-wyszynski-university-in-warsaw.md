@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Cardinal Stefan Wyszynski University in Warsaw
+# Cardinal Stefan Wyszynski University in Warsaw (Uniwersytet Kardynała Stefana Wyszyńskiego w Warszawie)
 
 **2 offers** · [School website](http://www.uksw.edu.pl/) · [All schools in Poland](../PL.md) · [Edit this school](../../schools/PL/cardinal-stefan-wyszynski-university-in-warsaw.toml)
 

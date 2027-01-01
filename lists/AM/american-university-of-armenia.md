@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# American University of Armenia
+# American University of Armenia (Հայաստանի ամերիկյան համալսարան)
 
 **2 offers** · [School website](http://www.aua.am/) · [All schools in Armenia](../AM.md) · [Edit this school](../../schools/AM/american-university-of-armenia.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Institute of Advanced Media Arts and Sciences
+# Institute of Advanced Media Arts and Sciences (情報科学芸術大学院大学)
 
 **2 offers** · [School website](https://www.iamas.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/institute-of-advanced-media-arts-and-sciences.toml)
 

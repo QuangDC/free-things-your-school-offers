@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Hebrew University of Jerusalem
+# Hebrew University of Jerusalem (האוניברסיטה העברית בירושלים)
 
 **1 offer** · [School website](http://www.huji.ac.il/) · [All schools in Israel](../IL.md) · [Edit this school](../../schools/IL/hebrew-university-of-jerusalem.toml)
 

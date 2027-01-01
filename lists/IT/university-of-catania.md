@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Catania
+# University of Catania (Università di Catania)
 
 **3 offers** · [School website](http://www.unict.it/) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/university-of-catania.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Konrad Wolf Film University of Babelsberg
+# Konrad Wolf Film University of Babelsberg (Filmuniversität Babelsberg „Konrad Wolf“)
 
 **3 offers** · [School website](http://www.filmuniversitaet.de/) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/konrad-wolf-film-university-of-babelsberg.toml)
 

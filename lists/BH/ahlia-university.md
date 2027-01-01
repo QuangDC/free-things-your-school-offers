@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Ahlia University
+# Ahlia University (الجامعة الأهلية)
 
 **1 offer** · [School website](http://www.ahlia.edu.bh/) · [All schools in Bahrain](../BH.md) · [Edit this school](../../schools/BH/ahlia-university.toml)
 

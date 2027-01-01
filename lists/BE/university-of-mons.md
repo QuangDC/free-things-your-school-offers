@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Mons
+# University of Mons (Université de Mons)
 
 **1 offer** · [School website](https://web.umons.ac.be) · [All schools in Belgium](../BE.md) · [Edit this school](../../schools/BE/university-of-mons.toml)
 

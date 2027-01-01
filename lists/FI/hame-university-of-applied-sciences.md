@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Häme University of Applied Sciences
+# Häme University of Applied Sciences (Hämeen ammattikorkeakoulu)
 
 **3 offers** · [School website](https://www.hamk.fi/) · [All schools in Finland](../FI.md) · [Edit this school](../../schools/FI/hame-university-of-applied-sciences.toml)
 

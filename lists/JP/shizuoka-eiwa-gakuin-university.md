@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Shizuoka Eiwa Gakuin University
+# Shizuoka Eiwa Gakuin University (静岡英和学院大学)
 
 **2 offers** · [School website](http://www.shizuoka-eiwa.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/shizuoka-eiwa-gakuin-university.toml)
 

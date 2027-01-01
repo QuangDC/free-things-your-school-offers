@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Alamein International University
+# Alamein International University (جامعة العلمين الدولية)
 
 **3 offers** · [School website](https://aiu.edu.eg/) · [All schools in Egypt](../EG.md) · [Edit this school](../../schools/EG/alamein-international-university.toml)
 

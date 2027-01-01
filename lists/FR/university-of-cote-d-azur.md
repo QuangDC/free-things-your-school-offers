@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Côte d'Azur
+# University of Côte d'Azur (Université Côte-d'Azur)
 
 **1 offer** · [School website](https://univ-cotedazur.eu/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/university-of-cote-d-azur.toml)
 

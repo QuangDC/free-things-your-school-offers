@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# American University in Bulgaria
+# American University in Bulgaria (Американски университет в България)
 
 **1 offer** · [School website](https://www.aubg.edu/) · [All schools in Bulgaria](../BG.md) · [Edit this school](../../schools/BG/american-university-in-bulgaria.toml)
 

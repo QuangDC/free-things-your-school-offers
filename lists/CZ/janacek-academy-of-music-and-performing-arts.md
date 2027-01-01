@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Janáček Academy of Music and Performing Arts
+# Janáček Academy of Music and Performing Arts (Janáčkova akademie múzických umění)
 
 **1 offer** · [School website](https://www.jamu.cz) · [All schools in Czechia](../CZ.md) · [Edit this school](../../schools/CZ/janacek-academy-of-music-and-performing-arts.toml)
 

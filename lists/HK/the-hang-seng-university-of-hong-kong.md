@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# The Hang Seng University of Hong Kong
+# The Hang Seng University of Hong Kong (香港恒生大學)
 
 **1 offer** · [School website](http://www.hsu.edu.hk/) · [All schools in Hong Kong](../HK.md) · [Edit this school](../../schools/HK/the-hang-seng-university-of-hong-kong.toml)
 

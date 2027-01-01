@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Jikei University School of Medicine
+# Jikei University School of Medicine (東京慈恵会医科大学)
 
 **1 offer** · [School website](http://www.jikei.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/jikei-university-school-of-medicine.toml)
 

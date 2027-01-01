@@ -5,4 +5,4 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[ISAE University](PA/isae-university.md)** · 1 offer
+- **[ISAE University](PA/isae-university.md)** (ISAE Universidad) · 1 offer

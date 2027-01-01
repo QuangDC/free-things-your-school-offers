@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Yaroslavl State Technical University
+# Yaroslavl State Technical University (Ярославский государственный технический университет)
 
 **1 offer** · [School website](http://www.ystu.ru) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/yaroslavl-state-technical-university.toml)
 

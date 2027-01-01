@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tibiscus University of Timișoara
+# Tibiscus University of Timișoara (Universitatea Tibiscus)
 
 **1 offer** · [School website](https://tibiscus.ro/) · [All schools in Romania](../RO.md) · [Edit this school](../../schools/RO/tibiscus-university-of-timisoara.toml)
 

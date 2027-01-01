@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kyoto University of Advanced Science
+# Kyoto University of Advanced Science (京都先端科学大学)
 
 **2 offers** · [School website](https://www.kuas.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kyoto-university-of-advanced-science.toml)
 

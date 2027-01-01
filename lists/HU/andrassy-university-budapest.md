@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Andrássy University Budapest
+# Andrássy University Budapest (Andrássy Gyula Budapesti Német Nyelvű Egyetem)
 
 **3 offers** · [School website](https://www.aub.eu/) · [All schools in Hungary](../HU.md) · [Edit this school](../../schools/HU/andrassy-university-budapest.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# ISM University of Management and Economics
+# ISM University of Management and Economics (ISM Vadybos ir ekonomikos universitetas)
 
 **1 offer** · [School website](http://www.ism.lt/) · [All schools in Lithuania](../LT.md) · [Edit this school](../../schools/LT/ism-university-of-management-and-economics.toml)
 

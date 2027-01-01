@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Jan Kochanowski University
+# Jan Kochanowski University (Uniwersytet Jana Kochanowskiego w Kielcach)
 
 **1 offer** · [School website](http://www.ujk.edu.pl/) · [All schools in Poland](../PL.md) · [Edit this school](../../schools/PL/jan-kochanowski-university.toml)
 

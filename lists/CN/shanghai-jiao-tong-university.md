@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Shanghai Jiao Tong University
+# Shanghai Jiao Tong University (上海交通大学)
 
 **1 offer** · [School website](http://www.sjtu.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/shanghai-jiao-tong-university.toml)
 

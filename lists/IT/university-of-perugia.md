@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Perugia
+# University of Perugia (Università degli Studi di Perugia)
 
 **2 offers** · [School website](http://www.unipg.it/) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/university-of-perugia.toml)
 

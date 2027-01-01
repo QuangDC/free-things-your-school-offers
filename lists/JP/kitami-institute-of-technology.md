@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kitami Institute of Technology
+# Kitami Institute of Technology (北見工業大学)
 
 **5 offers** · [School website](http://www.kitami-it.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kitami-institute-of-technology.toml)
 

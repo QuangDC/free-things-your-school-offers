@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Setouchi Vocational College of Tourism
+# Setouchi Vocational College of Tourism (せとうち観光専門職短期大学)
 
 **2 offers** · [School website](https://web.seto.ac.jp) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/setouchi-vocational-college-of-tourism.toml)
 

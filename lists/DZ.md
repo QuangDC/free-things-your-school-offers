@@ -5,4 +5,4 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Abbès Laghrour University of Khenchela](DZ/abbes-laghrour-university-of-khenchela.md)** · 1 offer
+- **[Abbès Laghrour University of Khenchela](DZ/abbes-laghrour-university-of-khenchela.md)** (جامعة عباس لغرور خنشلة) · 1 offer

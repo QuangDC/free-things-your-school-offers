@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Maejo University
+# Maejo University (มหาวิทยาลัยแม่โจ้)
 
 **2 offers** · [School website](https://www.mju.ac.th/) · [All schools in Thailand](../TH.md) · [Edit this school](../../schools/TH/maejo-university.toml)
 

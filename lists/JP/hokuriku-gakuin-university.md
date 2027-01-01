@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Hokuriku Gakuin University
+# Hokuriku Gakuin University (北陸学院大学)
 
 **1 offer** · [School website](https://www.hokurikugakuin.ac.jp/univ/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/hokuriku-gakuin-university.toml)
 

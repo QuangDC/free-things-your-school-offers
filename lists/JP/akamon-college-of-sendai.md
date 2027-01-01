@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Akamon College of Sendai
+# Akamon College of Sendai (仙台赤門短期大学)
 
 **1 offer** · [School website](https://sendai-akamon.ac.jp) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/akamon-college-of-sendai.toml)
 

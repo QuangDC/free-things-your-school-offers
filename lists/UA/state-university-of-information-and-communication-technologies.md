@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# State University of Information and Communication Technologies
+# State University of Information and Communication Technologies (Державний університет інформаційно-комунікаційних технологій)
 
 **1 offer** · [School website](https://duikt.edu.ua/ua/) · [All schools in Ukraine](../UA.md) · [Edit this school](../../schools/UA/state-university-of-information-and-communication-technologies.toml)
 

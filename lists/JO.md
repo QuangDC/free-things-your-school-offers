@@ -5,5 +5,5 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Al-Ahliyya Amman University](JO/al-ahliyya-amman-university.md)** · 1 offer
-- **[Applied Science University](JO/applied-science-university.md)** · 1 offer
+- **[Al-Ahliyya Amman University](JO/al-ahliyya-amman-university.md)** (جامعة عمان الأهلية) · 1 offer
+- **[Applied Science University](JO/applied-science-university.md)** (جامعة العلوم التطبيقية الخاصة) · 1 offer

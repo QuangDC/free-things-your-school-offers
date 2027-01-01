@@ -5,6 +5,6 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Hamad Bin Khalifa University](QA/hamad-bin-khalifa-university.md)** · 2 offers
+- **[Hamad Bin Khalifa University](QA/hamad-bin-khalifa-university.md)** (جامعة حمد بن خليفة) · 2 offers
 - **[Qatar University](QA/qatar-university.md)** · 1 offer
-- **[University of Doha for Science and Technology](QA/university-of-doha-for-science-and-technology.md)** · 1 offer
+- **[University of Doha for Science and Technology](QA/university-of-doha-for-science-and-technology.md)** (جامعة الدوحة للعلوم والتكنولوجيا) · 1 offer

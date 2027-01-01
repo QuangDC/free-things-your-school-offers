@@ -1,4 +1,5 @@
 name = "Ewha Womans University"
+local_name = "이화여자대학교"
 country = "KR"
 website = "http://www.ewha.ac.kr/"
 

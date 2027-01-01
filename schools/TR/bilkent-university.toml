@@ -1,4 +1,5 @@
 name = "Bilkent University"
+local_name = "Bilkent Üniversitesi"
 country = "TR"
 website = "http://www.bilkent.edu.tr/"
 

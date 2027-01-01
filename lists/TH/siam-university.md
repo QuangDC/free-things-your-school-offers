@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Siam University
+# Siam University (มหาวิทยาลัยสยาม)
 
 **1 offer** · [School website](https://www.siam.edu/) · [All schools in Thailand](../TH.md) · [Edit this school](../../schools/TH/siam-university.toml)
 

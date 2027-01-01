@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University American College Skopje
+# University American College Skopje (Универзитет Американ Колеџ Скопје)
 
 **1 offer** · [School website](http://www.uacs.edu.mk/) · [All schools in North Macedonia](../MK.md) · [Edit this school](../../schools/MK/university-american-college-skopje.toml)
 

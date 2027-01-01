@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Federal Institute of Mato Grosso
+# Federal Institute of Mato Grosso (Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso)
 
 **1 offer** · [School website](http://www.ifmt.edu.br) · [All schools in Brazil](../BR.md) · [Edit this school](../../schools/BR/federal-institute-of-mato-grosso.toml)
 

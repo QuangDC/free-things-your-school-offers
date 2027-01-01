@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Belgorod State Technological University
+# Belgorod State Technological University (Белгородский государственный технологический университет имени В. Г. Шухова)
 
 **1 offer** · [School website](http://www.bstu.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/belgorod-state-technological-university.toml)
 

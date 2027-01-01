@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Baika Women's University
+# Baika Women's University (梅花女子大学)
 
 **4 offers** · [School website](http://www.baika.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/baika-women-s-university.toml)
 

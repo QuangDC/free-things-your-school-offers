@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Hoseo University
+# Hoseo University (호서대학교)
 
 **2 offers** · [School website](http://www.hoseo.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/hoseo-university.toml)
 

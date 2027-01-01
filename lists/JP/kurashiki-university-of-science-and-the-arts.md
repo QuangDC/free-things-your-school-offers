@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kurashiki University of Science and the Arts
+# Kurashiki University of Science and the Arts (倉敷芸術科学大学)
 
 **1 offer** · [School website](http://www.kusa.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kurashiki-university-of-science-and-the-arts.toml)
 

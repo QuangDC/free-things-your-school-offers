@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Fukuoka Jo Gakuin University
+# Fukuoka Jo Gakuin University (福岡女学院大学)
 
 **1 offer** · [School website](http://www.fukujo.ac.jp/university/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/fukuoka-jo-gakuin-university.toml)
 

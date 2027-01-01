@@ -1,4 +1,5 @@
 name = "Norwegian University of Science and Technology"
+local_name = "NTNU"
 country = "NO"
 website = "https://www.ntnu.no/"
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Haaga-Helia University of Applied Sciences
+# Haaga-Helia University of Applied Sciences (Haaga-Helia ammattikorkeakoulu)
 
 **1 offer** · [School website](https://www.haaga-helia.fi/) · [All schools in Finland](../FI.md) · [Edit this school](../../schools/FI/haaga-helia-university-of-applied-sciences.toml)
 

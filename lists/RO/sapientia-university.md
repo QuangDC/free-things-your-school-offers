@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Sapientia University
+# Sapientia University (Universitatea Sapientia)
 
 **2 offers** · [School website](http://www.sapientia.ro) · [All schools in Romania](../RO.md) · [Edit this school](../../schools/RO/sapientia-university.toml)
 

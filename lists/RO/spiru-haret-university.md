@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Spiru Haret University
+# Spiru Haret University (Universitatea Spiru Haret)
 
 **1 offer** · [School website](http://www.spiruharet.ro/) · [All schools in Romania](../RO.md) · [Edit this school](../../schools/RO/spiru-haret-university.toml)
 

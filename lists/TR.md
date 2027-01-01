@@ -10,16 +10,16 @@ Press a school to see what it offers, sorted by field of study.
 - **[Bartın University](TR/bartn-university.md)** · 1 offer, 1 software and subscriptions
 - **[Beykent University](TR/beykent-university.md)** · 1 offer, 1 software and subscriptions
 - **[Bilecik University](TR/bilecik-university.md)** · 2 offers
-- **[Bilkent University](TR/bilkent-university.md)** · 1 offer, 1 software and subscriptions
+- **[Bilkent University](TR/bilkent-university.md)** (Bilkent Üniversitesi) · 1 offer, 1 software and subscriptions
 - **[Boğaziçi University](TR/bogazici-university.md)** · 1 offer
 - **[Celal Bayar University](TR/celal-bayar-university.md)** · 1 offer, 1 software and subscriptions
 - **[Düzce University](TR/duzce-university.md)** · 2 offers
 - **[Fatih Sultan Mehmet Vakıf University](TR/fatih-sultan-mehmet-vakf-university.md)** · 1 offer, 1 software and subscriptions
 - **[Fırat University](TR/frat-university.md)** · 1 offer
-- **[Gazi University](TR/gazi-university.md)** · 1 offer, 1 software and subscriptions
+- **[Gazi University](TR/gazi-university.md)** (Gazi Üniversitesi) · 1 offer, 1 software and subscriptions
 - **[Hitit University](TR/hitit-university.md)** · 1 offer, 1 software and subscriptions
 - **[Istanbul Arel University](TR/istanbul-arel-university.md)** · 2 offers, 2 software and subscriptions
-- **[Istanbul Kent University](TR/istanbul-kent-university.md)** · 1 offer
+- **[Istanbul Kent University](TR/istanbul-kent-university.md)** (İstanbul Kent Üniversitesi) · 1 offer
 - **[Istanbul Medipol University](TR/istanbul-medipol-university.md)** · 1 offer
 - **[Istanbul Technical University](TR/istanbul-technical-university.md)** · 1 offer
 - **[Izmir Institute of Technology](TR/izmir-institute-of-technology.md)** · 1 offer
@@ -31,6 +31,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[Nevsehir Haci Bektas Veli University](TR/nevsehir-haci-bektas-veli-university.md)** · 1 offer
 - **[Nuh Naci Yazgan University](TR/nuh-naci-yazgan-university.md)** · 2 offers
 - **[TED University](TR/ted-university.md)** · 2 offers
-- **[Tobb Economics and Technology University](TR/tobb-economics-and-technology-university.md)** · 4 offers, 2 software and subscriptions
+- **[Tobb Economics and Technology University](TR/tobb-economics-and-technology-university.md)** (TOBB Ekonomi ve Teknoloji Üniversitesi) · 4 offers, 2 software and subscriptions
 - **[Uludag University](TR/uludag-university.md)** · 1 offer, 1 software and subscriptions
 - **[University of Health Sciences, Istanbul](TR/university-of-health-sciences-istanbul.md)** · 1 offer

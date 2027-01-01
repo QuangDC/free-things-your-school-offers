@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Meiho University
+# Meiho University (美和科技大學)
 
 **1 offer** · [School website](http://www.meiho.edu.tw/) · [All schools in Taiwan](../TW.md) · [Edit this school](../../schools/TW/meiho-university.toml)
 

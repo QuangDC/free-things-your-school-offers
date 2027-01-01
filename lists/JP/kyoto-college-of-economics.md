@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kyoto College of Economics
+# Kyoto College of Economics (京都経済短期大学)
 
 **1 offer** · [School website](http://www.kyoto-econ.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kyoto-college-of-economics.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Seojeong University
+# Seojeong University (서정대학교)
 
 **2 offers** · [School website](https://www.seojeong.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/seojeong-university.toml)
 

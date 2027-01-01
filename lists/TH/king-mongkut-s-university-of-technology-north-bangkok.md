@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# King Mongkut's University of Technology North Bangkok
+# King Mongkut's University of Technology North Bangkok (มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ)
 
 **9 offers** · [School website](https://www.kmutnb.ac.th/) · [All schools in Thailand](../TH.md) · [Edit this school](../../schools/TH/king-mongkut-s-university-of-technology-north-bangkok.toml)
 

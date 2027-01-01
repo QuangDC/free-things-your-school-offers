@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# British University in Egypt
+# British University in Egypt (الجامعة البريطانية في مصر)
 
 **1 offer** · [School website](https://www.bue.edu.eg/) · [All schools in Egypt](../EG.md) · [Edit this school](../../schools/EG/british-university-in-egypt.toml)
 

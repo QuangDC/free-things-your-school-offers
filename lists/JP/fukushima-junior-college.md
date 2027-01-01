@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Fukushima Junior College
+# Fukushima Junior College (福島学院大学短期大学部)
 
 **1 offer** · [School website](http://www.fukushima-college.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/fukushima-junior-college.toml)
 

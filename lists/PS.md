@@ -6,4 +6,4 @@
 Press a school to see what it offers, sorted by field of study.
 
 - **[Al-Quds University - The Arab University in Jerusalem](PS/al-quds-university-the-arab-university-in-jerusalem.md)** · 1 offer
-- **[An-Najah National University](PS/an-najah-national-university.md)** · 1 offer
+- **[An-Najah National University](PS/an-najah-national-university.md)** (جامعة النجاح الوطنية) · 1 offer

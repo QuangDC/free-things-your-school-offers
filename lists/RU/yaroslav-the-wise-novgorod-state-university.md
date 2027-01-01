@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Yaroslav-the-Wise Novgorod State University
+# Yaroslav-the-Wise Novgorod State University (Новгородский государственный университет имени Ярослава Мудрого)
 
 **2 offers** · [School website](http://www.novsu.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/yaroslav-the-wise-novgorod-state-university.toml)
 

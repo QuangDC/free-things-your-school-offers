@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Gangdong University
+# Gangdong University (강동대학교)
 
 **2 offers** · [School website](http://www.gangdong.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/gangdong-university.toml)
 

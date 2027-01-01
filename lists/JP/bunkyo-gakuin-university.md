@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Bunkyo Gakuin University
+# Bunkyo Gakuin University (文京学院大学)
 
 **1 offer** · [School website](https://www.bgu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/bunkyo-gakuin-university.toml)
 

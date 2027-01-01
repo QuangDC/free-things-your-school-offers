@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tongwon College
+# Tongwon College (동원대학교)
 
 **3 offers** · [School website](http://www.tw.ac.kr) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/tongwon-college.toml)
 

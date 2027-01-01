@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Ural Federal University
+# Ural Federal University (Уральский федеральный университет)
 
 **1 offer** · [School website](https://urfu.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/ural-federal-university.toml)
 

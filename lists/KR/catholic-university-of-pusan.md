@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Catholic University of Pusan
+# Catholic University of Pusan (부산가톨릭대학교)
 
 **1 offer** · [School website](https://www.cup.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/catholic-university-of-pusan.toml)
 

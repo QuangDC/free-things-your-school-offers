@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Akureyri
+# University of Akureyri (Háskólinn á Akureyri)
 
 **2 offers** · [School website](http://www.unak.is/) · [All schools in Iceland](../IS.md) · [Edit this school](../../schools/IS/university-of-akureyri.toml)
 

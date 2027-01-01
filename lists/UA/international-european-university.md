@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# International European University
+# International European University (Міжнародний Європейський Університет)
 
 **1 offer** · [School website](https://ieu.edu.ua/) · [All schools in Ukraine](../UA.md) · [Edit this school](../../schools/UA/international-european-university.toml)
 

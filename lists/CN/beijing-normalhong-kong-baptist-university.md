@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Beijing Normal–Hong Kong Baptist University
+# Beijing Normal–Hong Kong Baptist University (北师香港浸会大学)
 
 **1 offer** · [School website](https://bnbu.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/beijing-normalhong-kong-baptist-university.toml)
 

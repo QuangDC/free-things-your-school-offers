@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# United Arab Emirates University
+# United Arab Emirates University (جامعة الإمارات العربية المتحدة)
 
 **2 offers** · [School website](https://www.uaeu.ac.ae/) · [All schools in United Arab Emirates](../AE.md) · [Edit this school](../../schools/AE/united-arab-emirates-university.toml)
 

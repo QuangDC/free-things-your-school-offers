@@ -1,4 +1,5 @@
 name = "Reykjavík University"
+local_name = "Háskólinn í Reykjavík"
 country = "IS"
 website = "http://www.ru.is/"
 

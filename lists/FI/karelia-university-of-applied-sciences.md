@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Karelia University of Applied Sciences
+# Karelia University of Applied Sciences (Karelia-ammattikorkeakoulu)
 
 **1 offer** · [School website](http://www.karelia.fi/) · [All schools in Finland](../FI.md) · [Edit this school](../../schools/FI/karelia-university-of-applied-sciences.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Reykjavík University
+# Reykjavík University (Háskólinn í Reykjavík)
 
 **2 offers** · [School website](http://www.ru.is/) · [All schools in Iceland](../IS.md) · [Edit this school](../../schools/IS/reykjavik-university.toml)
 

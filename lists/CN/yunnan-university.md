@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Yunnan University
+# Yunnan University (云南大学)
 
 **2 offers** · [School website](http://www.ynu.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/yunnan-university.toml)
 

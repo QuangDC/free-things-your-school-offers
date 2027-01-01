@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Sohar University
+# Sohar University (جامعة صحار)
 
 **5 offers** · [School website](https://www.su.edu.om/) · [All schools in Oman](../OM.md) · [Edit this school](../../schools/OM/sohar-university.toml)
 

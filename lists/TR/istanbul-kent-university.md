@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Istanbul Kent University
+# Istanbul Kent University (İstanbul Kent Üniversitesi)
 
 **1 offer** · [School website](https://www.kent.edu.tr/) · [All schools in Türkiye](../TR.md) · [Edit this school](../../schools/TR/istanbul-kent-university.toml)
 

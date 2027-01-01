@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Surabaya Shipbuilding State Polytechnic
+# Surabaya Shipbuilding State Polytechnic (Politeknik Perkapalan Negeri Surabaya)
 
 **1 offer** · [School website](http://ships.ppns.ac.id) · [All schools in Indonesia](../ID.md) · [Edit this school](../../schools/ID/surabaya-shipbuilding-state-polytechnic.toml)
 

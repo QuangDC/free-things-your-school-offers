@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kharkiv National University
+# Kharkiv National University (Харківський національний університет імені Василя Каразіна)
 
 **1 offer** · [School website](https://karazin.ua/) · [All schools in Ukraine](../UA.md) · [Edit this school](../../schools/UA/kharkiv-national-university.toml)
 

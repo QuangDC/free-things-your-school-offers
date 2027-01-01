@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Nizhyn Gogol State University
+# Nizhyn Gogol State University (Ніжинський державний університет імені Миколи Гоголя)
 
 **2 offers** · [School website](http://www.ndu.edu.ua/) · [All schools in Ukraine](../UA.md) · [Edit this school](../../schools/UA/nizhyn-gogol-state-university.toml)
 

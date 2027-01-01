@@ -5,4 +5,4 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Azerbaijan State Marine Academy](AZ/azerbaijan-state-marine-academy.md)** · 1 offer
+- **[Azerbaijan State Marine Academy](AZ/azerbaijan-state-marine-academy.md)** (Azərbaycan Dövlət Dəniz Akademiyası) · 1 offer

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Blagoveshchensk State Pedagogical University
+# Blagoveshchensk State Pedagogical University (Благовещенский государственный педагогический университет)
 
 **3 offers** · [School website](http://www.bgpu.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/blagoveshchensk-state-pedagogical-university.toml)
 

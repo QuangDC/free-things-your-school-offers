@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Bahrain Polytechnic
+# Bahrain Polytechnic (بوليتكنك البحرين)
 
 **2 offers** · [School website](http://www.polytechnic.bh/) · [All schools in Bahrain](../BH.md) · [Edit this school](../../schools/BH/bahrain-polytechnic.toml)
 

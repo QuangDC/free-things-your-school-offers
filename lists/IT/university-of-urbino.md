@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Urbino
+# University of Urbino (Università degli Studi di Urbino Carlo Bo)
 
 **2 offers** · [School website](http://www.uniurb.it/) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/university-of-urbino.toml)
 

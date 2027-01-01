@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kyushu Dental University
+# Kyushu Dental University (九州歯科大学)
 
 **1 offer** · [School website](http://www.kyu-dent.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kyushu-dental-university.toml)
 

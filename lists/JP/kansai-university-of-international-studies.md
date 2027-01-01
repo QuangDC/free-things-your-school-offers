@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kansai University of International Studies
+# Kansai University of International Studies (関西国際大学)
 
 **1 offer** · [School website](http://www.kuins.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kansai-university-of-international-studies.toml)
 

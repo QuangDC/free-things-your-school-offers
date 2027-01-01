@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Saint Petersburg State Forest Technical University
+# Saint Petersburg State Forest Technical University (Санкт-Петербургский государственный лесотехнический университет)
 
 **3 offers** · [School website](http://spbftu.ru) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/saint-petersburg-state-forest-technical-university.toml)
 

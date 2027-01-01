@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Henan Institute of Science and Technology
+# Henan Institute of Science and Technology (河南科技学院)
 
 **1 offer** · [School website](http://www.hist.edu.cn) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/henan-institute-of-science-and-technology.toml)
 

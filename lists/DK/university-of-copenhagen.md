@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Copenhagen
+# University of Copenhagen (Københavns Universitet)
 
 **1 offer** · [School website](http://www.ku.dk/) · [All schools in Denmark](../DK.md) · [Edit this school](../../schools/DK/university-of-copenhagen.toml)
 

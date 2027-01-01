@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Seoul National University
+# Seoul National University (서울대학교)
 
 **13 offers** · [School website](http://www.snu.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/seoul-national-university.toml)
 

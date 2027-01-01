@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University Oil- Gas Ploiesti
+# University Oil- Gas Ploiesti (Universitatea Petrol-Gaze din Ploiești)
 
 **1 offer** · [School website](http://www.upg-ploiesti.ro/) · [All schools in Romania](../RO.md) · [Edit this school](../../schools/RO/university-oil-gas-ploiesti.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Crete
+# University of Crete (Πανεπιστήμιο Κρήτης)
 
 **3 offers** · [School website](https://www.uoc.gr/) · [All schools in Greece](../GR.md) · [Edit this school](../../schools/GR/university-of-crete.toml)
 

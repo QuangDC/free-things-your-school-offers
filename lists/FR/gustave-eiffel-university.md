@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Gustave Eiffel University
+# Gustave Eiffel University (Université Gustave-Eiffel)
 
 **1 offer** · [School website](https://www.univ-gustave-eiffel.fr/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/gustave-eiffel-university.toml)
 

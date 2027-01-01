@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Charles University
+# Charles University (Univerzita Karlova)
 
 **1 offer** · [School website](http://www.cuni.cz/) · [All schools in Czechia](../CZ.md) · [Edit this school](../../schools/CZ/charles-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tokyo University of Marine Science and Technology
+# Tokyo University of Marine Science and Technology (東京海洋大学)
 
 **2 offers** · [School website](https://www.kaiyodai.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/tokyo-university-of-marine-science-and-technology.toml)
 

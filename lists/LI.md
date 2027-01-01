@@ -5,4 +5,4 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[Private University in the Principality of Liechtenstein](LI/private-university-in-the-principality-of-liechtenstein.md)** · 1 offer, 1 software and subscriptions
+- **[Private University in the Principality of Liechtenstein](LI/private-university-in-the-principality-of-liechtenstein.md)** (Private Universität im Fürstentum Liechtenstein) · 1 offer, 1 software and subscriptions

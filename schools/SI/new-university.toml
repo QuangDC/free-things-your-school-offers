@@ -1,4 +1,5 @@
 name = "New University"
+local_name = "Nova univerza"
 country = "SI"
 website = "https://nova-uni.si/"
 

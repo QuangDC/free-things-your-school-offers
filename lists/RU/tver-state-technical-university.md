@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tver State Technical University
+# Tver State Technical University (Тверской государственный технический университет)
 
 **1 offer** · [School website](http://www.tstu.tver.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/tver-state-technical-university.toml)
 

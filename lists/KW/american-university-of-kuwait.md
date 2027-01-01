@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# American University of Kuwait
+# American University of Kuwait (الجامعة الأمريكية في الكويت)
 
 **2 offers** · [School website](http://www.auk.edu.kw/) · [All schools in Kuwait](../KW.md) · [Edit this school](../../schools/KW/american-university-of-kuwait.toml)
 

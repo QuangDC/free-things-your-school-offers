@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Hong Kong Shue Yan University
+# Hong Kong Shue Yan University (香港樹仁大學)
 
 **2 offers** · [School website](https://www.hksyu.edu/) · [All schools in Hong Kong](../HK.md) · [Edit this school](../../schools/HK/hong-kong-shue-yan-university.toml)
 

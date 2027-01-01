@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Sanyo Gakuen University
+# Sanyo Gakuen University (山陽学園大学)
 
 **3 offers** · [School website](http://www.sguc.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/sanyo-gakuen-university.toml)
 

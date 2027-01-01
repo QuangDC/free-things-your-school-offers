@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tohoku Fukushi University
+# Tohoku Fukushi University (東北福祉大学)
 
 **1 offer** · [School website](http://www.tfu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/tohoku-fukushi-university.toml)
 

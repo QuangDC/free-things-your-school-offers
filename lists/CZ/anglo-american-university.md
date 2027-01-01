@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Anglo-American University
+# Anglo-American University (Anglo-americká vysoká škola)
 
 **5 offers** · [School website](http://www.aauni.edu/) · [All schools in Czechia](../CZ.md) · [Edit this school](../../schools/CZ/anglo-american-university.toml)
 

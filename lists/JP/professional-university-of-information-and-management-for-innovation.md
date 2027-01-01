@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Professional University of Information and Management for Innovation
+# Professional University of Information and Management for Innovation (情報経営イノベーション専門職大学)
 
 **1 offer** · [School website](https://www.i-u.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/professional-university-of-information-and-management-for-innovation.toml)
 

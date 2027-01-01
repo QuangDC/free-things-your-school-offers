@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Fukui University of Technology
+# Fukui University of Technology (福井工業大学)
 
 **1 offer** · [School website](http://www.fukui-ut.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/fukui-university-of-technology.toml)
 

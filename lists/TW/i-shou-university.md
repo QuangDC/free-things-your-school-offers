@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# I-Shou University
+# I-Shou University (義守大學)
 
 **3 offers** · [School website](http://www.isu.edu.tw/) · [All schools in Taiwan](../TW.md) · [Edit this school](../../schools/TW/i-shou-university.toml)
 

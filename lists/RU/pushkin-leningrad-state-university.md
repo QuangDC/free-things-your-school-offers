@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Pushkin Leningrad State University
+# Pushkin Leningrad State University (Ленинградский государственный университет имени А. С. Пушкина)
 
 **1 offer** · [School website](https://www.lengu.ru) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/pushkin-leningrad-state-university.toml)
 

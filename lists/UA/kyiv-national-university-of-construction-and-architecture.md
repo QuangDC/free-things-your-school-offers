@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kyiv National University of Construction and Architecture
+# Kyiv National University of Construction and Architecture (Київський національний університет будівництва і архітектури)
 
 **3 offers** · [School website](http://www.knuba.edu.ua/) · [All schools in Ukraine](../UA.md) · [Edit this school](../../schools/UA/kyiv-national-university-of-construction-and-architecture.toml)
 

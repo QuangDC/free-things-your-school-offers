@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Chelyabinsk State University
+# Chelyabinsk State University (Челябинский государственный университет)
 
 **1 offer** · [School website](http://www.csu.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/chelyabinsk-state-university.toml)
 

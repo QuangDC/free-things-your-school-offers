@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of the Sacred Heart Tokyo
+# University of the Sacred Heart Tokyo (聖心女子大学)
 
 **1 offer** · [School website](http://www.u-sacred-heart.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/university-of-the-sacred-heart-tokyo.toml)
 

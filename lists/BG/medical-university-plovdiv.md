@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Medical University Plovdiv
+# Medical University Plovdiv (Медицински университет (Пловдив))
 
 **1 offer** · [School website](https://www.mu-plovdiv.bg/) · [All schools in Bulgaria](../BG.md) · [Edit this school](../../schools/BG/medical-university-plovdiv.toml)
 

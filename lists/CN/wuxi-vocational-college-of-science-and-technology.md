@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Wuxi Vocational College of Science and Technology
+# Wuxi Vocational College of Science and Technology (无锡科技职业学院)
 
 **2 offers** · [School website](http://www.wxstc.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/wuxi-vocational-college-of-science-and-technology.toml)
 

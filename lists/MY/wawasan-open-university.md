@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Wawasan Open University
+# Wawasan Open University (Universiti Terbuka Wawasan)
 
 **2 offers** · [School website](http://www.wou.edu.my/) · [All schools in Malaysia](../MY.md) · [Edit this school](../../schools/MY/wawasan-open-university.toml)
 

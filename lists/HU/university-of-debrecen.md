@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Debrecen
+# University of Debrecen (Debreceni Egyetem)
 
 **2 offers** · [School website](http://www.unideb.hu/) · [All schools in Hungary](../HU.md) · [Edit this school](../../schools/HU/university-of-debrecen.toml)
 

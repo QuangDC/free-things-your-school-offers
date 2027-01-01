@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# College of Professional Studies for Information Technologies Belgrade
+# College of Professional Studies for Information Technologies Belgrade (Висока школа струковних студија за информационе технологије Београд)
 
 **1 offer** · [School website](https://www.its.edu.rs/) · [All schools in Serbia](../RS.md) · [Edit this school](../../schools/RS/college-of-professional-studies-for-information-technologies-belgrade.toml)
 

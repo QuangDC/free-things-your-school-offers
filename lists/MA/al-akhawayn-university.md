@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Al Akhawayn University
+# Al Akhawayn University (جامعة الأخوين)
 
 **1 offer** · [School website](http://www.aui.ma/) · [All schools in Morocco](../MA.md) · [Edit this school](../../schools/MA/al-akhawayn-university.toml)
 

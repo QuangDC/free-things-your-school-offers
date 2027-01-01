@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kharkiv National Automobile and Highway University
+# Kharkiv National Automobile and Highway University (Харківський національний автомобільно-дорожній університет)
 
 **1 offer** · [School website](http://www.khadi.kharkov.ua/) · [All schools in Ukraine](../UA.md) · [Edit this school](../../schools/UA/kharkiv-national-automobile-and-highway-university.toml)
 

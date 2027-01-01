@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Estonian University of Life Sciences
+# Estonian University of Life Sciences (Eesti Maaülikool)
 
 **1 offer** · [School website](http://www.emu.ee/) · [All schools in Estonia](../EE.md) · [Edit this school](../../schools/EE/estonian-university-of-life-sciences.toml)
 

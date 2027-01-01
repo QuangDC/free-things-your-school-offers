@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Saint Petersburg State Agrarian University
+# Saint Petersburg State Agrarian University (Санкт-Петербургский государственный аграрный университет)
 
 **1 offer** · [School website](http://spbgau.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/saint-petersburg-state-agrarian-university.toml)
 

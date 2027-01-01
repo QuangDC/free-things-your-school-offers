@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Surugadai University
+# Surugadai University (駿河台大学)
 
 **3 offers** · [School website](http://www.surugadai.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/surugadai-university.toml)
 

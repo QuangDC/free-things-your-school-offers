@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Hamad Bin Khalifa University
+# Hamad Bin Khalifa University (جامعة حمد بن خليفة)
 
 **2 offers** · [School website](https://www.hbku.edu.qa/) · [All schools in Qatar](../QA.md) · [Edit this school](../../schools/QA/hamad-bin-khalifa-university.toml)
 

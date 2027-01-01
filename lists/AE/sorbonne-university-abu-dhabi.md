@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Sorbonne University Abu Dhabi
+# Sorbonne University Abu Dhabi (جامعة السوربون أبو ظبي)
 
 **1 offer** · [School website](http://www.sorbonne.ae/) · [All schools in United Arab Emirates](../AE.md) · [Edit this school](../../schools/AE/sorbonne-university-abu-dhabi.toml)
 

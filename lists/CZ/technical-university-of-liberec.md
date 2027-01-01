@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Technical University of Liberec
+# Technical University of Liberec (Technická univerzita v Liberci)
 
 **3 offers** · [School website](http://www.tul.cz/) · [All schools in Czechia](../CZ.md) · [Edit this school](../../schools/CZ/technical-university-of-liberec.toml)
 

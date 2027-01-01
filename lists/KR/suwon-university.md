@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Suwon University
+# Suwon University (수원대학교)
 
 **2 offers** · [School website](http://www.suwon.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/suwon-university.toml)
 

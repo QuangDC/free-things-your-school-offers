@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# The Chinese University of Hong Kong, Shenzhen
+# The Chinese University of Hong Kong, Shenzhen (香港中文大学（深圳）)
 
 **1 offer** · [School website](https://www.cuhk.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/the-chinese-university-of-hong-kong-shenzhen.toml)
 

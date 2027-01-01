@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Niigata University of International and Information Studies
+# Niigata University of International and Information Studies (新潟国際情報大学)
 
 **2 offers** · [School website](http://www.nuis.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/niigata-university-of-international-and-information-studies.toml)
 

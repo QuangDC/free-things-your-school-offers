@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Uzhhorod National University
+# Uzhhorod National University (Ужгородський національний університет)
 
 **2 offers** · [School website](http://www.uzhnu.edu.ua/en/affiliations=) · [All schools in Ukraine](../UA.md) · [Edit this school](../../schools/UA/uzhhorod-national-university.toml)
 

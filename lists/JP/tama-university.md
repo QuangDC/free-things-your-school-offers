@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tama University
+# Tama University (多摩大学)
 
 **1 offer** · [School website](https://www.tama.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/tama-university.toml)
 

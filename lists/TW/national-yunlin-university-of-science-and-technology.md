@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# National Yunlin University of Science and Technology
+# National Yunlin University of Science and Technology (國立雲林科技大學)
 
 **2 offers** · [School website](http://www.yuntech.edu.tw/) · [All schools in Taiwan](../TW.md) · [Edit this school](../../schools/TW/national-yunlin-university-of-science-and-technology.toml)
 

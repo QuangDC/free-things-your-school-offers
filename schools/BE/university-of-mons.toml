@@ -1,4 +1,5 @@
 name = "University of Mons"
+local_name = "Université de Mons"
 country = "BE"
 website = "https://web.umons.ac.be"
 

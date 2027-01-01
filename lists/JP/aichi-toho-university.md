@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Aichi Toho University
+# Aichi Toho University (愛知東邦大学)
 
 **1 offer** · [School website](http://www.aichi-toho.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/aichi-toho-university.toml)
 

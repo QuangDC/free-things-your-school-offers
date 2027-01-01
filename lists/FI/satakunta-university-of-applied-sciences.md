@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Satakunta University of Applied Sciences
+# Satakunta University of Applied Sciences (Satakunnan ammattikorkeakoulu)
 
 **2 offers** · [School website](http://www.samk.fi/) · [All schools in Finland](../FI.md) · [Edit this school](../../schools/FI/satakunta-university-of-applied-sciences.toml)
 

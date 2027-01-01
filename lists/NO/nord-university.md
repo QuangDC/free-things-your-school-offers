@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Nord University
+# Nord University (Nord universitet)
 
 **1 offer** · [School website](https://www.nord.no/) · [All schools in Norway](../NO.md) · [Edit this school](../../schools/NO/nord-university.toml)
 

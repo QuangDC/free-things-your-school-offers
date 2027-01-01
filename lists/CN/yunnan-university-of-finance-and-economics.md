@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Yunnan University of Finance and Economics
+# Yunnan University of Finance and Economics (云南财经大学)
 
 **1 offer** · [School website](http://www.ynufe.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/yunnan-university-of-finance-and-economics.toml)
 

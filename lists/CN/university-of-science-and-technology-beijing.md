@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Science and Technology Beijing
+# University of Science and Technology Beijing (北京科技大学)
 
 **1 offer** · [School website](http://www.ustb.edu.cn/) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/university-of-science-and-technology-beijing.toml)
 

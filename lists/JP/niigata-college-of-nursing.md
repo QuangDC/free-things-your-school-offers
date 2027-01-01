@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Niigata College of Nursing
+# Niigata College of Nursing (新潟県立看護大学)
 
 **1 offer** · [School website](http://www.niigata-cn.ac.jp/index.htm) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/niigata-college-of-nursing.toml)
 

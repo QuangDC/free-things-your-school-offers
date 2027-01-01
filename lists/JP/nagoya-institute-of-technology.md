@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Nagoya Institute of Technology
+# Nagoya Institute of Technology (名古屋工業大学)
 
 **3 offers** · [School website](http://www.nitech.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/nagoya-institute-of-technology.toml)
 

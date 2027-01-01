@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Moscow State Technical University of Civil Aviation
+# Moscow State Technical University of Civil Aviation (Московский государственный технический университет гражданской авиации)
 
 **1 offer** · [School website](http://www.mstuca.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/moscow-state-technical-university-of-civil-aviation.toml)
 

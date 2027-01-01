@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Campania Luigi Vanvitelli
+# University of Campania Luigi Vanvitelli (Università degli Studi della Campania "Luigi Vanvitelli")
 
 **1 offer** · [School website](https://unina2.it/) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/university-of-campania-luigi-vanvitelli.toml)
 

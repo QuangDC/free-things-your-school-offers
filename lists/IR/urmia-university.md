@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Urmia University
+# Urmia University (دانشگاه ارومیه)
 
 **4 offers** · [School website](https://www.urmia.ac.ir/) · [All schools in Iran](../IR.md) · [Edit this school](../../schools/IR/urmia-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kansai Women's College
+# Kansai Women's College (関西女子短期大学)
 
 **1 offer** · [School website](http://www.kwc.ac.jp) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kansai-women-s-college.toml)
 

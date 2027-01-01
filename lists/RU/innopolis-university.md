@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Innopolis University
+# Innopolis University (Университет Иннополис)
 
 **1 offer** · [School website](https://innopolis.university/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/innopolis-university.toml)
 

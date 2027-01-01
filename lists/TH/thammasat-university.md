@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Thammasat University
+# Thammasat University (มหาวิทยาลัยธรรมศาสตร์)
 
 **3 offers** · [School website](https://www.tu.ac.th/) · [All schools in Thailand](../TH.md) · [Edit this school](../../schools/TH/thammasat-university.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Cologne University of Catholic Theology
+# Cologne University of Catholic Theology (Kölner Hochschule für Katholische Theologie)
 
 **1 offer** · [School website](https://www.khkt.de/) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/cologne-university-of-catholic-theology.toml)
 

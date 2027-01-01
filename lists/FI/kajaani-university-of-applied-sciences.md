@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kajaani University of Applied Sciences
+# Kajaani University of Applied Sciences (Kajaanin ammattikorkeakoulu)
 
 **1 offer** · [School website](https://www.kamk.fi/en) · [All schools in Finland](../FI.md) · [Edit this school](../../schools/FI/kajaani-university-of-applied-sciences.toml)
 

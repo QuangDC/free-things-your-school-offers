@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kobe Design University
+# Kobe Design University (神戸芸術工科大学)
 
 **3 offers** · [School website](http://www.kobe-du.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kobe-design-university.toml)
 

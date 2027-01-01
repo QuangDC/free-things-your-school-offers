@@ -5,4 +5,4 @@
 
 Press a school to see what it offers, sorted by field of study.
 
-- **[University American College Skopje](MK/university-american-college-skopje.md)** · 1 offer
+- **[University American College Skopje](MK/university-american-college-skopje.md)** (Универзитет Американ Колеџ Скопје) · 1 offer

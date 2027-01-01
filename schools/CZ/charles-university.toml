@@ -1,4 +1,5 @@
 name = "Charles University"
+local_name = "Univerzita Karlova"
 country = "CZ"
 website = "http://www.cuni.cz/"
 

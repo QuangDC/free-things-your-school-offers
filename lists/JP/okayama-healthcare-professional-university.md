@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Okayama Healthcare Professional University
+# Okayama Healthcare Professional University (岡山医療専門職大学)
 
 **1 offer** · [School website](https://opu.ac.jp) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/okayama-healthcare-professional-university.toml)
 

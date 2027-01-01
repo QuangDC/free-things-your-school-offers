@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Patras
+# University of Patras (Πανεπιστήμιο Πατρών)
 
 **1 offer** · [School website](https://www.upatras.gr/) · [All schools in Greece](../GR.md) · [Edit this school](../../schools/GR/university-of-patras.toml)
 

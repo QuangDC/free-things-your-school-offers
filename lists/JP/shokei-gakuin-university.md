@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Shokei Gakuin University
+# Shokei Gakuin University (尚絅学院大学)
 
 **1 offer** · [School website](http://www.shokei.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/shokei-gakuin-university.toml)
 

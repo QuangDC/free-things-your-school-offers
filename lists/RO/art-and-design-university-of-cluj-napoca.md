@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Art and Design University of Cluj-Napoca
+# Art and Design University of Cluj-Napoca (Universitatea de Artă și Design)
 
 **1 offer** · [School website](http://www.uad.ro/) · [All schools in Romania](../RO.md) · [Edit this school](../../schools/RO/art-and-design-university-of-cluj-napoca.toml)
 

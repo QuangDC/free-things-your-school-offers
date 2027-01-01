@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Sciences Po
+# Sciences Po (Institut d'études politiques de Paris)
 
 **1 offer** · [School website](https://www.sciencespo.fr/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/sciences-po.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Agricultural University of Athens
+# Agricultural University of Athens (Γεωπονικό Πανεπιστήμιο Αθηνών)
 
 **1 offer** · [School website](https://www.aua.gr/) · [All schools in Greece](../GR.md) · [Edit this school](../../schools/GR/agricultural-university-of-athens.toml)
 

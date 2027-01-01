@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Brazilian National Telecommunications Institute
+# Brazilian National Telecommunications Institute (Instituto Nacional de Telecomunicações)
 
 **1 offer** · [School website](http://www.inatel.br) · [All schools in Brazil](../BR.md) · [Edit this school](../../schools/BR/brazilian-national-telecommunications-institute.toml)
 

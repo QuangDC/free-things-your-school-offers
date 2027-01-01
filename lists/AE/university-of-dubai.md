@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Dubai
+# University of Dubai (جامعة دبي)
 
 **2 offers** · [School website](https://www.ud.ac.ae/) · [All schools in United Arab Emirates](../AE.md) · [Edit this school](../../schools/AE/university-of-dubai.toml)
 

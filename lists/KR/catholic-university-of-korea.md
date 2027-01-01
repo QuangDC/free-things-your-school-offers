@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Catholic University of Korea
+# Catholic University of Korea (가톨릭대학교)
 
 **3 offers** · [School website](http://www.cuk.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/catholic-university-of-korea.toml)
 

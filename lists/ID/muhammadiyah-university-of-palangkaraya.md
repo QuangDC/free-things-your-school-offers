@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Muhammadiyah University of Palangkaraya
+# Muhammadiyah University of Palangkaraya (Universitas Muhammadiyah Palangkaraya)
 
 **1 offer** · [School website](https://umpr.ac.id/) · [All schools in Indonesia](../ID.md) · [Edit this school](../../schools/ID/muhammadiyah-university-of-palangkaraya.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Open University of Cyprus
+# Open University of Cyprus (Ανοικτό Πανεπιστήμιο Κύπρου)
 
 **2 offers** · [School website](http://www.ouc.ac.cy/) · [All schools in Cyprus](../CY.md) · [Edit this school](../../schools/CY/open-university-of-cyprus.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Bilkent University
+# Bilkent University (Bilkent Üniversitesi)
 
 **1 offer** · [School website](http://www.bilkent.edu.tr/) · [All schools in Türkiye](../TR.md) · [Edit this school](../../schools/TR/bilkent-university.toml)
 

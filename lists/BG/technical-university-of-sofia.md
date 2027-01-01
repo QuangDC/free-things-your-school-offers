@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Technical University of Sofia
+# Technical University of Sofia (Технически университет – София)
 
 **1 offer** · [School website](http://www.tu-sofia.bg/) · [All schools in Bulgaria](../BG.md) · [Edit this school](../../schools/BG/technical-university-of-sofia.toml)
 

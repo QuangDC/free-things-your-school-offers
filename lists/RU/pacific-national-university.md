@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Pacific National University
+# Pacific National University (Тихоокеанский государственный университет)
 
 **1 offer** · [School website](https://togudv.ru/ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/pacific-national-university.toml)
 

@@ -1,4 +1,5 @@
 name = "ZEN University"
+local_name = "ZEN大学"
 country = "JP"
 website = "https://zen.ac.jp/"
 

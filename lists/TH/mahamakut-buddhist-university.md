@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Mahamakut Buddhist University
+# Mahamakut Buddhist University (มหาวิทยาลัยมหามกุฏราชวิทยาลัย)
 
 **1 offer** · [School website](http://www.mbu.ac.th/) · [All schools in Thailand](../TH.md) · [Edit this school](../../schools/TH/mahamakut-buddhist-university.toml)
 

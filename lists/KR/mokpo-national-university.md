@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Mokpo National University
+# Mokpo National University (국립목포대학교)
 
 **1 offer** · [School website](http://www.mokpo.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/mokpo-national-university.toml)
 

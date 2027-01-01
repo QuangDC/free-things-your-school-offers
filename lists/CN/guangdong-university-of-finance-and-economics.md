@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Guangdong University of Finance and Economics
+# Guangdong University of Finance and Economics (广东财经大学)
 
 **1 offer** · [School website](https://www.gdufe.edu.cn) · [All schools in China mainland](../CN.md) · [Edit this school](../../schools/CN/guangdong-university-of-finance-and-economics.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Hungarian University of Agriculture and Life Sciences (MATE)
+# Hungarian University of Agriculture and Life Sciences (MATE) (Magyar Agrár- és Élettudományi Egyetem)
 
 **3 offers** · [School website](https://www.uni-mate.hu/) · [All schools in Hungary](../HU.md) · [Edit this school](../../schools/HU/hungarian-university-of-agriculture-and-life-sciences-mate.toml)
 

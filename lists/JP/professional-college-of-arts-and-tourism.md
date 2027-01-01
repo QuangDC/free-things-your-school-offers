@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Professional College of Arts and Tourism
+# Professional College of Arts and Tourism (芸術文化観光専門職大学)
 
 **1 offer** · [School website](https://www.at-hyogo.jp) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/professional-college-of-arts-and-tourism.toml)
 

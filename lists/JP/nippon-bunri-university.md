@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Nippon Bunri University
+# Nippon Bunri University (日本文理大学)
 
 **1 offer** · [School website](http://www.nbu.ac.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/nippon-bunri-university.toml)
 

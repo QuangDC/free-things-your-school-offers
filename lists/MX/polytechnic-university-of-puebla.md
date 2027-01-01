@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Polytechnic University of Puebla
+# Polytechnic University of Puebla (Universidad Politécnica de Puebla)
 
 **1 offer** · [School website](http://www.uppuebla.edu.mx/) · [All schools in Mexico](../MX.md) · [Edit this school](../../schools/MX/polytechnic-university-of-puebla.toml)
 

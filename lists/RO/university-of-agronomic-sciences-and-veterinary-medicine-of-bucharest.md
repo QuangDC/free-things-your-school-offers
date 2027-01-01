@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# University of Agronomic Sciences and Veterinary Medicine of Bucharest
+# University of Agronomic Sciences and Veterinary Medicine of Bucharest (Universitatea de Științe Agronomice și Medicină Veterinară din București)
 
 **1 offer** · [School website](http://www.usamv.ro/) · [All schools in Romania](../RO.md) · [Edit this school](../../schools/RO/university-of-agronomic-sciences-and-veterinary-medicine-of-bucharest.toml)
 

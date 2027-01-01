@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Kanagawa Institute of Technology
+# Kanagawa Institute of Technology (神奈川工科大学)
 
 **1 offer** · [School website](https://www.kait.jp/) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/kanagawa-institute-of-technology.toml)
 

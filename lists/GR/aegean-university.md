@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Aegean University
+# Aegean University (Πανεπιστήμιο Αιγαίου)
 
 **2 offers** · [School website](https://www.aegean.gr/) · [All schools in Greece](../GR.md) · [Edit this school](../../schools/GR/aegean-university.toml)
 

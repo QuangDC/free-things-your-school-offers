@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Russian Biotechnological University (BIOTECH)
+# Russian Biotechnological University (BIOTECH) (Российский биотехнологический университет)
 
 **1 offer** · [School website](https://rosbiotech.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/russian-biotechnological-university-biotech.toml)
 

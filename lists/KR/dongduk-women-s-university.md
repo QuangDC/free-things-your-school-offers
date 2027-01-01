@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Dongduk Women's University
+# Dongduk Women's University (동덕여자대학교)
 
 **1 offer** · [School website](http://www.dongduk.ac.kr/) · [All schools in South Korea](../KR.md) · [Edit this school](../../schools/KR/dongduk-women-s-university.toml)
 

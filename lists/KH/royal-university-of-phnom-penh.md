@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Royal University of Phnom Penh
+# Royal University of Phnom Penh (សាកលវិទ្យាល័យភូមិន្ទភ្នំពេញ)
 
 **1 offer** · [School website](http://www.rupp.edu.kh/) · [All schools in Cambodia](../KH.md) · [Edit this school](../../schools/KH/royal-university-of-phnom-penh.toml)
 

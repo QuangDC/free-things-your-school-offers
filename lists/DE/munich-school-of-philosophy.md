@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Munich School of Philosophy
+# Munich School of Philosophy (Hochschule für Philosophie München)
 
 **1 offer** · [School website](http://www.hfph.de/) · [All schools in Germany](../DE.md) · [Edit this school](../../schools/DE/munich-school-of-philosophy.toml)
 

@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Yaroslav Mudryi National Law University
+# Yaroslav Mudryi National Law University (Національний юридичний університет імені Ярослава Мудрого)
 
 **1 offer** · [School website](https://nlu.edu.ua/) · [All schools in Ukraine](../UA.md) · [Edit this school](../../schools/UA/yaroslav-mudryi-national-law-university.toml)
 

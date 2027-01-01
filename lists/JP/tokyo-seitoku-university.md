@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Tokyo Seitoku University
+# Tokyo Seitoku University (東京成徳大学)
 
 **1 offer** · [School website](http://www.tsu.ac.jp) · [All schools in Japan](../JP.md) · [Edit this school](../../schools/JP/tokyo-seitoku-university.toml)
 

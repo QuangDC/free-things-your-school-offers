@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Chulalongkorn University
+# Chulalongkorn University (จุฬาลงกรณ์มหาวิทยาลัย)
 
 **1 offer** · [School website](https://www.chula.ac.th/) · [All schools in Thailand](../TH.md) · [Edit this school](../../schools/TH/chulalongkorn-university.toml)
 

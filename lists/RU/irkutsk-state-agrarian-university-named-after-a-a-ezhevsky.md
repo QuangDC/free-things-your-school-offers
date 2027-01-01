@@ -1,5 +1,5 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
-# Irkutsk State Agrarian University named after A.A. Ezhevsky
+# Irkutsk State Agrarian University named after A.A. Ezhevsky (Иркутский государственный аграрный университет имени А.А. Ежевского)
 
 **1 offer** · [School website](https://irsau.ru/) · [All schools in Russia](../RU.md) · [Edit this school](../../schools/RU/irkutsk-state-agrarian-university-named-after-a-a-ezhevsky.toml)
 

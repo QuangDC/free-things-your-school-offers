@@ -2,6 +2,7 @@
  {
   "file": "schools/AE/ajman-university.toml",
   "name": "Ajman University",
+  "local_name": "جامعة عجمان",
   "country": "AE",
   "website": "http://www.ajman.ac.ae/",
   "offers": [
@@ -28,6 +29,7 @@
  {
   "file": "schools/AE/city-university-ajman.toml",
   "name": "City University Ajman",
+  "local_name": "جامعة المدينة عجمان",
   "country": "AE",
   "website": "https://www.cu.ac.ae/",
   "offers": [
@@ -121,6 +123,7 @@
  {
   "file": "schools/AE/sorbonne-university-abu-dhabi.toml",
   "name": "Sorbonne University Abu Dhabi",
+  "local_name": "جامعة السوربون أبو ظبي",
   "country": "AE",
   "website": "http://www.sorbonne.ae/",
   "offers": [
@@ -146,6 +149,7 @@
  {
   "file": "schools/AE/united-arab-emirates-university.toml",
   "name": "United Arab Emirates University",
+  "local_name": "جامعة الإمارات العربية المتحدة",
   "country": "AE",
   "website": "https://www.uaeu.ac.ae/",
   "offers": [
@@ -189,6 +193,7 @@
  {
   "file": "schools/AE/university-of-dubai.toml",
   "name": "University of Dubai",
+  "local_name": "جامعة دبي",
   "country": "AE",
   "website": "https://www.ud.ac.ae/",
   "offers": [
@@ -231,6 +236,7 @@
  {
   "file": "schools/AE/university-of-khorfakkan.toml",
   "name": "University of Khorfakkan",
+  "local_name": "جامعة خورفكان",
   "country": "AE",
   "website": "https://www.ukf.ac.ae/en/",
   "offers": [
@@ -256,6 +262,7 @@
  {
   "file": "schools/AE/university-of-wollongong-in-dubai.toml",
   "name": "University of Wollongong in Dubai",
+  "local_name": "جامعة ولونغونغ في دبي",
   "country": "AE",
   "website": "http://www.uowdubai.ac.ae/",
   "offers": [
@@ -358,6 +365,7 @@
  {
   "file": "schools/AM/american-university-of-armenia.toml",
   "name": "American University of Armenia",
+  "local_name": "Հայաստանի ամերիկյան համալսարան",
   "country": "AM",
   "website": "http://www.aua.am/",
   "offers": [
@@ -1453,6 +1461,7 @@
  {
   "file": "schools/AT/karl-landsteiner-university.toml",
   "name": "Karl Landsteiner University",
+  "local_name": "Karl Landsteiner Privatuniversität",
   "country": "AT",
   "website": "http://www.kl.ac.at/",
   "offers": [
@@ -1598,6 +1607,7 @@
  {
   "file": "schools/AT/mozarteum-university-salzburg.toml",
   "name": "Mozarteum University Salzburg",
+  "local_name": "Universität Mozarteum Salzburg",
   "country": "AT",
   "website": "https://www.moz.ac.at/",
   "offers": [
@@ -1623,6 +1633,7 @@
  {
   "file": "schools/AT/music-and-arts-university-of-the-city-of-vienna.toml",
   "name": "Music and Arts University of the City of Vienna",
+  "local_name": "Musik und Kunst Privatuniversität der Stadt Wien",
   "country": "AT",
   "website": "https://muk.ac.at",
   "offers": [
@@ -1891,6 +1902,7 @@
  {
   "file": "schools/AT/university-of-art-and-design-linz.toml",
   "name": "University of Art and Design Linz",
+  "local_name": "Universität für künstlerische und industrielle Gestaltung Linz",
   "country": "AT",
   "website": "https://www.kunstuni-linz.at/",
   "offers": [
@@ -2002,6 +2014,7 @@
  {
   "file": "schools/AT/university-of-graz.toml",
   "name": "University of Graz",
+  "local_name": "Universität Graz",
   "country": "AT",
   "website": "https://www.uni-graz.at/de/",
   "offers": [
@@ -8125,6 +8138,7 @@
  {
   "file": "schools/AZ/azerbaijan-state-marine-academy.toml",
   "name": "Azerbaijan State Marine Academy",
+  "local_name": "Azərbaycan Dövlət Dəniz Akademiyası",
   "country": "AZ",
   "website": "http://www.adda.edu.az/",
   "offers": [
@@ -8922,6 +8936,7 @@
  {
   "file": "schools/BE/university-of-antwerp.toml",
   "name": "University of Antwerp",
+  "local_name": "Universiteit Antwerpen",
   "country": "BE",
   "website": "https://www.uantwerpen.be/",
   "offers": [
@@ -9008,6 +9023,7 @@
  {
   "file": "schools/BE/university-of-mons.toml",
   "name": "University of Mons",
+  "local_name": "Université de Mons",
   "country": "BE",
   "website": "https://web.umons.ac.be",
   "offers": [
@@ -9059,6 +9075,7 @@
  {
   "file": "schools/BG/american-university-in-bulgaria.toml",
   "name": "American University in Bulgaria",
+  "local_name": "Американски университет в България",
   "country": "BG",
   "website": "https://www.aubg.edu/",
   "offers": [
@@ -9085,6 +9102,7 @@
  {
   "file": "schools/BG/d-a-tsenov-academy-of-economics.toml",
   "name": "D. A. Tsenov Academy of Economics",
+  "local_name": "Стопанска академия „Димитър А. Ценов“",
   "country": "BG",
   "website": "http://www.uni-svishtov.bg/",
   "offers": [
@@ -9111,6 +9129,7 @@
  {
   "file": "schools/BG/medical-university-plovdiv.toml",
   "name": "Medical University Plovdiv",
+  "local_name": "Медицински университет (Пловдив)",
   "country": "BG",
   "website": "https://www.mu-plovdiv.bg/",
   "offers": [
@@ -9137,6 +9156,7 @@
  {
   "file": "schools/BG/shumen-university.toml",
   "name": "Shumen University",
+  "local_name": "Шуменски университет „Епископ Константин Преславски“",
   "country": "BG",
   "website": "https://www.shu.bg/",
   "offers": [
@@ -9162,6 +9182,7 @@
  {
   "file": "schools/BG/technical-university-of-sofia.toml",
   "name": "Technical University of Sofia",
+  "local_name": "Технически университет – София",
   "country": "BG",
   "website": "http://www.tu-sofia.bg/",
   "offers": [
@@ -9237,6 +9258,7 @@
  {
   "file": "schools/BG/varna-free-university.toml",
   "name": "Varna Free University",
+  "local_name": "Варненски свободен университет",
   "country": "BG",
   "website": "http://www.vfu.bg/",
   "offers": [
@@ -9263,6 +9285,7 @@
  {
   "file": "schools/BH/ahlia-university.toml",
   "name": "Ahlia University",
+  "local_name": "الجامعة الأهلية",
   "country": "BH",
   "website": "http://www.ahlia.edu.bh/",
   "offers": [
@@ -9289,6 +9312,7 @@
  {
   "file": "schools/BH/applied-science-university.toml",
   "name": "Applied Science University",
+  "local_name": "جامعة العلوم التطبيقية",
   "country": "BH",
   "website": "http://www.asu.edu.bh/",
   "offers": [
@@ -9314,6 +9338,7 @@
  {
   "file": "schools/BH/bahrain-polytechnic.toml",
   "name": "Bahrain Polytechnic",
+  "local_name": "بوليتكنك البحرين",
   "country": "BH",
   "website": "http://www.polytechnic.bh/",
   "offers": [
@@ -9645,6 +9670,7 @@
  {
   "file": "schools/BR/brazilian-national-telecommunications-institute.toml",
   "name": "Brazilian National Telecommunications Institute",
+  "local_name": "Instituto Nacional de Telecomunicações",
   "country": "BR",
   "website": "http://www.inatel.br",
   "offers": [
@@ -9694,6 +9720,7 @@
  {
   "file": "schools/BR/centro-universitario-catolica-de-santa-catarina.toml",
   "name": "Centro Universitário - Católica de Santa Catarina",
+  "local_name": "Centro Universitário de Jaraguá do Sul",
   "country": "BR",
   "website": "http://www.catolicasc.org.br",
   "offers": [
@@ -9924,6 +9951,7 @@
  {
   "file": "schools/BR/federal-institute-of-mato-grosso.toml",
   "name": "Federal Institute of Mato Grosso",
+  "local_name": "Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso",
   "country": "BR",
   "website": "http://www.ifmt.edu.br",
   "offers": [
@@ -10008,6 +10036,7 @@
  {
   "file": "schools/BR/mato-grosso-do-sul-state-university.toml",
   "name": "Mato Grosso do Sul State University",
+  "local_name": "Universidade Estadual de Mato Grosso do Sul",
   "country": "BR",
   "website": "http://www.uems.br",
   "offers": [
@@ -10059,6 +10088,7 @@
  {
   "file": "schools/BR/state-university-of-minas-gerais.toml",
   "name": "State University of Minas Gerais",
+  "local_name": "Universidade do Estado de Minas Gerais",
   "country": "BR",
   "website": "http://www.uemg.br",
   "offers": [
@@ -10714,6 +10744,7 @@
  {
   "file": "schools/BR/university-of-caxias-do-sul.toml",
   "name": "University of Caxias do Sul",
+  "local_name": "Universidade de Caxias do Sul",
   "country": "BR",
   "website": "http://www.ucs.br",
   "offers": [
@@ -19189,6 +19220,7 @@
  {
   "file": "schools/CL/university-of-o-higgins.toml",
   "name": "University of O'Higgins",
+  "local_name": "Universidad de O'Higgins",
   "country": "CL",
   "website": "http://uoh.cl/",
   "offers": [
@@ -19311,6 +19343,7 @@
  {
   "file": "schools/CN/anhui-university-of-finance-and-economics.toml",
   "name": "Anhui University of Finance and Economics",
+  "local_name": "安徽财经大学",
   "country": "CN",
   "website": "http://www.aufe.edu.cn/",
   "offers": [
@@ -19355,6 +19388,7 @@
  {
   "file": "schools/CN/beijing-normalhong-kong-baptist-university.toml",
   "name": "Beijing Normal–Hong Kong Baptist University",
+  "local_name": "北师香港浸会大学",
   "country": "CN",
   "website": "https://bnbu.edu.cn/",
   "offers": [
@@ -19381,6 +19415,7 @@
  {
   "file": "schools/CN/foshan-university.toml",
   "name": "Foshan University",
+  "local_name": "佛山大学",
   "country": "CN",
   "website": "http://www.fosu.edu.cn/",
   "offers": [
@@ -19406,6 +19441,7 @@
  {
   "file": "schools/CN/fudan-university.toml",
   "name": "Fudan University",
+  "local_name": "复旦大学",
   "country": "CN",
   "website": "http://www.fudan.edu.cn/",
   "offers": [
@@ -19468,6 +19504,7 @@
  {
   "file": "schools/CN/fujian-university-of-technology.toml",
   "name": "Fujian University of Technology",
+  "local_name": "福建理工大学",
   "country": "CN",
   "website": "https://www.fjut.edu.cn",
   "offers": [
@@ -19494,6 +19531,7 @@
  {
   "file": "schools/CN/guangdong-university-of-finance-and-economics.toml",
   "name": "Guangdong University of Finance and Economics",
+  "local_name": "广东财经大学",
   "country": "CN",
   "website": "https://www.gdufe.edu.cn",
   "offers": [
@@ -19520,6 +19558,7 @@
  {
   "file": "schools/CN/guilin-college.toml",
   "name": "Guilin College",
+  "local_name": "桂林学院",
   "country": "CN",
   "website": "https://www.glc.edu.cn/",
   "offers": [
@@ -19563,6 +19602,7 @@
  {
   "file": "schools/CN/hebei-north-university.toml",
   "name": "Hebei North University",
+  "local_name": "河北北方学院",
   "country": "CN",
   "website": "http://www.hebeinu.edu.cn/",
   "offers": [
@@ -19607,6 +19647,7 @@
  {
   "file": "schools/CN/henan-institute-of-science-and-technology.toml",
   "name": "Henan Institute of Science and Technology",
+  "local_name": "河南科技学院",
   "country": "CN",
   "website": "http://www.hist.edu.cn",
   "offers": [
@@ -19633,6 +19674,7 @@
  {
   "file": "schools/CN/huaqiao-university.toml",
   "name": "Huaqiao University",
+  "local_name": "华侨大学",
   "country": "CN",
   "website": "http://www.hqu.edu.cn/",
   "offers": [
@@ -19659,6 +19701,7 @@
  {
   "file": "schools/CN/huazhong-university-of-science-and-technology.toml",
   "name": "Huazhong University of Science and Technology",
+  "local_name": "华中科技大学",
   "country": "CN",
   "website": "http://www.hust.edu.cn/",
   "offers": [
@@ -19740,6 +19783,7 @@
  {
   "file": "schools/CN/jiujiang-university.toml",
   "name": "Jiujiang University",
+  "local_name": "九江学院",
   "country": "CN",
   "website": "http://www.jju.edu.cn",
   "offers": [
@@ -19784,6 +19828,7 @@
  {
   "file": "schools/CN/leshan-vocational-technical-college.toml",
   "name": "Leshan Vocational & Technical College",
+  "local_name": "乐山职业技术学院",
   "country": "CN",
   "website": "https://www.lszyxy.edu.cn/",
   "offers": [
@@ -19810,6 +19855,7 @@
  {
   "file": "schools/CN/minzu-university-of-china.toml",
   "name": "Minzu University of China",
+  "local_name": "中央民族大学",
   "country": "CN",
   "website": "https://www.muc.edu.cn/",
   "offers": [
@@ -19835,6 +19881,7 @@
  {
   "file": "schools/CN/nanjing-audit-university.toml",
   "name": "Nanjing Audit University",
+  "local_name": "南京审计大学",
   "country": "CN",
   "website": "http://www.nau.edu.cn",
   "offers": [
@@ -19921,6 +19968,7 @@
  {
   "file": "schools/CN/ocean-university-of-china.toml",
   "name": "Ocean University of China",
+  "local_name": "中国海洋大学",
   "country": "CN",
   "website": "http://www.ouc.edu.cn/",
   "offers": [
@@ -19947,6 +19995,7 @@
  {
   "file": "schools/CN/peking-university.toml",
   "name": "Peking University",
+  "local_name": "北京大学",
   "country": "CN",
   "website": "http://www.pku.edu.cn/",
   "offers": [
@@ -19973,6 +20022,7 @@
  {
   "file": "schools/CN/shandong-university-of-science-and-technology.toml",
   "name": "Shandong University of Science and Technology",
+  "local_name": "山东科技大学",
   "country": "CN",
   "website": "http://www.sdust.edu.cn/",
   "offers": [
@@ -19997,6 +20047,7 @@
  {
   "file": "schools/CN/shanghai-international-studies-university.toml",
   "name": "Shanghai International Studies University",
+  "local_name": "上海外国语大学",
   "country": "CN",
   "website": "http://www.shisu.edu.cn/",
   "offers": [
@@ -20021,6 +20072,7 @@
  {
   "file": "schools/CN/shanghai-jiao-tong-university.toml",
   "name": "Shanghai Jiao Tong University",
+  "local_name": "上海交通大学",
   "country": "CN",
   "website": "http://www.sjtu.edu.cn/",
   "offers": [
@@ -20047,6 +20099,7 @@
  {
   "file": "schools/CN/shanghai-maritime-university.toml",
   "name": "Shanghai Maritime University",
+  "local_name": "上海海事大学",
   "country": "CN",
   "website": "http://www.shmtu.edu.cn/",
   "offers": [
@@ -20073,6 +20126,7 @@
  {
   "file": "schools/CN/shanghai-normal-university.toml",
   "name": "Shanghai Normal University",
+  "local_name": "上海师范大学",
   "country": "CN",
   "website": "http://www.shnu.edu.cn",
   "offers": [
@@ -20099,6 +20153,7 @@
  {
   "file": "schools/CN/shanghai-university-of-finance-and-economics.toml",
   "name": "Shanghai University of Finance and Economics",
+  "local_name": "上海财经大学",
   "country": "CN",
   "website": "https://www.sufe.edu.cn/",
   "offers": [
@@ -20124,6 +20179,7 @@
  {
   "file": "schools/CN/shengda-economics-trade-and-management-college-of-zhengzhou.toml",
   "name": "Shengda Economics, Trade and Management College of Zhengzhou",
+  "local_name": "郑州升达经贸管理学院",
   "country": "CN",
   "website": "http://www.shengda.edu.cn/",
   "offers": [
@@ -20150,6 +20206,7 @@
  {
   "file": "schools/CN/the-chinese-university-of-hong-kong-shenzhen.toml",
   "name": "The Chinese University of Hong Kong, Shenzhen",
+  "local_name": "香港中文大学（深圳）",
   "country": "CN",
   "website": "https://www.cuhk.edu.cn/",
   "offers": [
@@ -20176,6 +20233,7 @@
  {
   "file": "schools/CN/university-of-science-and-technology-beijing.toml",
   "name": "University of Science and Technology Beijing",
+  "local_name": "北京科技大学",
   "country": "CN",
   "website": "http://www.ustb.edu.cn/",
   "offers": [
@@ -20201,6 +20259,7 @@
  {
   "file": "schools/CN/wenzhou-university.toml",
   "name": "Wenzhou University",
+  "local_name": "温州大学",
   "country": "CN",
   "website": "http://www.wzu.edu.cn/",
   "offers": [
@@ -20226,6 +20285,7 @@
  {
   "file": "schools/CN/wuxi-vocational-college-of-science-and-technology.toml",
   "name": "Wuxi Vocational College of Science and Technology",
+  "local_name": "无锡科技职业学院",
   "country": "CN",
   "website": "http://www.wxstc.cn/",
   "offers": [
@@ -20270,6 +20330,7 @@
  {
   "file": "schools/CN/xi-an-jiaotong-university.toml",
   "name": "Xi'an Jiaotong University",
+  "local_name": "西安交通大学",
   "country": "CN",
   "website": "http://www.xjtu.edu.cn/",
   "offers": [
@@ -20441,6 +20502,7 @@
  {
   "file": "schools/CN/yunnan-university-of-finance-and-economics.toml",
   "name": "Yunnan University of Finance and Economics",
+  "local_name": "云南财经大学",
   "country": "CN",
   "website": "http://www.ynufe.edu.cn/",
   "offers": [
@@ -20467,6 +20529,7 @@
  {
   "file": "schools/CN/yunnan-university.toml",
   "name": "Yunnan University",
+  "local_name": "云南大学",
   "country": "CN",
   "website": "http://www.ynu.edu.cn/",
   "offers": [
@@ -20511,6 +20574,7 @@
  {
   "file": "schools/CN/zhejiang-chinese-medical-university.toml",
   "name": "Zhejiang Chinese Medical University",
+  "local_name": "浙江中医药大学",
   "country": "CN",
   "website": "https://www.zcmu.edu.cn",
   "offers": [
@@ -20946,6 +21010,7 @@
  {
   "file": "schools/CY/cyprus-international-university.toml",
   "name": "Cyprus International University",
+  "local_name": "Uluslararası Kıbrıs Üniversitesi",
   "country": "CY",
   "website": "http://www.ciu.edu.tr/",
   "offers": [
@@ -21007,6 +21072,7 @@
  {
   "file": "schools/CY/cyprus-university-of-technology.toml",
   "name": "Cyprus University of Technology",
+  "local_name": "Τεχνολογικό Πανεπιστήμιο Κύπρου",
   "country": "CY",
   "website": "https://www.cut.ac.cy/",
   "offers": [
@@ -21153,6 +21219,7 @@
  {
   "file": "schools/CY/open-university-of-cyprus.toml",
   "name": "Open University of Cyprus",
+  "local_name": "Ανοικτό Πανεπιστήμιο Κύπρου",
   "country": "CY",
   "website": "http://www.ouc.ac.cy/",
   "offers": [
@@ -21222,6 +21289,7 @@
  {
   "file": "schools/CZ/anglo-american-university.toml",
   "name": "Anglo-American University",
+  "local_name": "Anglo-americká vysoká škola",
   "country": "CZ",
   "website": "http://www.aauni.edu/",
   "offers": [
@@ -21319,6 +21387,7 @@
  {
   "file": "schools/CZ/brno-university-of-technology.toml",
   "name": "Brno University of Technology",
+  "local_name": "Vysoké učení technické v Brně",
   "country": "CZ",
   "website": "https://www.vut.cz/",
   "offers": [
@@ -21346,6 +21415,7 @@
  {
   "file": "schools/CZ/charles-university.toml",
   "name": "Charles University",
+  "local_name": "Univerzita Karlova",
   "country": "CZ",
   "website": "http://www.cuni.cz/",
   "offers": [
@@ -21441,6 +21511,7 @@
  {
   "file": "schools/CZ/janacek-academy-of-music-and-performing-arts.toml",
   "name": "Janáček Academy of Music and Performing Arts",
+  "local_name": "Janáčkova akademie múzických umění",
   "country": "CZ",
   "website": "https://www.jamu.cz",
   "offers": [
@@ -21466,6 +21537,7 @@
  {
   "file": "schools/CZ/skoda-auto-university.toml",
   "name": "Škoda Auto University",
+  "local_name": "Škoda Auto Vysoká škola",
   "country": "CZ",
   "website": "http://www.savs.cz/",
   "offers": [
@@ -21510,6 +21582,7 @@
  {
   "file": "schools/CZ/technical-university-of-liberec.toml",
   "name": "Technical University of Liberec",
+  "local_name": "Technická univerzita v Liberci",
   "country": "CZ",
   "website": "http://www.tul.cz/",
   "offers": [
@@ -21567,6 +21640,7 @@
  {
   "file": "schools/CZ/tomas-bata-university-in-zlin.toml",
   "name": "Tomas Bata University in Zlín",
+  "local_name": "Univerzita Tomáše Bati ve Zlíně",
   "country": "CZ",
   "website": "http://www.utb.cz/",
   "offers": [
@@ -21593,6 +21667,7 @@
  {
   "file": "schools/CZ/university-of-hradec-kralove.toml",
   "name": "University of Hradec Králové",
+  "local_name": "Univerzita Hradec Králové",
   "country": "CZ",
   "website": "http://www.uhk.cz",
   "offers": [
@@ -21680,6 +21755,7 @@
  {
   "file": "schools/CZ/university-of-ostrava.toml",
   "name": "University of Ostrava",
+  "local_name": "Ostravská univerzita",
   "country": "CZ",
   "website": "http://www.osu.eu/",
   "offers": [
@@ -21798,6 +21874,7 @@
  {
   "file": "schools/DE/catholic-university-of-applied-social-sciences.toml",
   "name": "Catholic University of Applied Social Sciences",
+  "local_name": "Katholische Hochschule für Sozialwesen Berlin",
   "country": "DE",
   "website": "https://www.khsb-berlin.de/",
   "offers": [
@@ -21823,6 +21900,7 @@
  {
   "file": "schools/DE/catholic-university-of-eichstatt-ingolstadt.toml",
   "name": "Catholic University of Eichstätt-Ingolstadt",
+  "local_name": "Katholische Universität Eichstätt-Ingolstadt",
   "country": "DE",
   "website": "https://www.ku.de/en/",
   "offers": [
@@ -21938,6 +22016,7 @@
  {
   "file": "schools/DE/cologne-university-of-catholic-theology.toml",
   "name": "Cologne University of Catholic Theology",
+  "local_name": "Kölner Hochschule für Katholische Theologie",
   "country": "DE",
   "website": "https://www.khkt.de/",
   "offers": [
@@ -22701,6 +22780,7 @@
  {
   "file": "schools/DE/film-academy-baden-wurttemberg.toml",
   "name": "Film Academy Baden-Württemberg",
+  "local_name": "Filmakademie Baden-Württemberg",
   "country": "DE",
   "website": "http://www.filmakademie.de/",
   "offers": [
@@ -22726,6 +22806,7 @@
  {
   "file": "schools/DE/folkwang-university-of-the-arts.toml",
   "name": "Folkwang University of the Arts",
+  "local_name": "Folkwang Universität der Künste",
   "country": "DE",
   "website": "http://www.folkwang-uni.de/",
   "offers": [
@@ -24981,6 +25062,7 @@
  {
   "file": "schools/DE/konrad-wolf-film-university-of-babelsberg.toml",
   "name": "Konrad Wolf Film University of Babelsberg",
+  "local_name": "Filmuniversität Babelsberg „Konrad Wolf“",
   "country": "DE",
   "website": "http://www.filmuniversitaet.de/",
   "offers": [
@@ -25135,6 +25217,7 @@
  {
   "file": "schools/DE/lutheran-university-of-applied-sciences-nuremberg.toml",
   "name": "Lutheran University of Applied Sciences Nuremberg",
+  "local_name": "Evangelische Hochschule Nürnberg",
   "country": "DE",
   "website": "https://www.evhn.de/",
   "offers": [
@@ -25179,6 +25262,7 @@
  {
   "file": "schools/DE/munich-school-of-philosophy.toml",
   "name": "Munich School of Philosophy",
+  "local_name": "Hochschule für Philosophie München",
   "country": "DE",
   "website": "http://www.hfph.de/",
   "offers": [
@@ -26298,6 +26382,7 @@
  {
   "file": "schools/DE/universitat-bonn.toml",
   "name": "Universität Bonn",
+  "local_name": "Rheinische Friedrich-Wilhelms-Universität Bonn",
   "country": "DE",
   "website": "https://www.uni-bonn.de/",
   "offers": [
@@ -27004,6 +27089,7 @@
  {
   "file": "schools/DE/university-of-koblenz.toml",
   "name": "University of Koblenz",
+  "local_name": "Universität Koblenz",
   "country": "DE",
   "website": "https://www.uni-koblenz.de/de",
   "offers": [
@@ -27290,6 +27376,7 @@
  {
   "file": "schools/DK/business-academy-aarhus.toml",
   "name": "Business Academy Aarhus",
+  "local_name": "Erhvervsakademi Aarhus",
   "country": "DK",
   "website": "http://www.baaa.dk/",
   "offers": [
@@ -27314,6 +27401,7 @@
  {
   "file": "schools/DK/business-academy-copenhagen.toml",
   "name": "Business Academy Copenhagen",
+  "local_name": "Erhvervsakademi København",
   "country": "DK",
   "website": "https://www.ek.dk",
   "offers": [
@@ -27339,6 +27427,7 @@
  {
   "file": "schools/DK/design-school-kolding.toml",
   "name": "Design School Kolding",
+  "local_name": "Designskolen Kolding",
   "country": "DK",
   "website": "https://www.designskolenkolding.dk/",
   "offers": [
@@ -27452,6 +27541,7 @@
  {
   "file": "schools/DK/university-of-copenhagen.toml",
   "name": "University of Copenhagen",
+  "local_name": "Københavns Universitet",
   "country": "DK",
   "website": "http://www.ku.dk/",
   "offers": [
@@ -27699,6 +27789,7 @@
  {
   "file": "schools/DZ/abbes-laghrour-university-of-khenchela.toml",
   "name": "Abbès Laghrour University of Khenchela",
+  "local_name": "جامعة عباس لغرور خنشلة",
   "country": "DZ",
   "website": "http://www.univ-khenchela.dz/",
   "offers": [
@@ -27913,6 +28004,7 @@
  {
   "file": "schools/EE/estonian-university-of-life-sciences.toml",
   "name": "Estonian University of Life Sciences",
+  "local_name": "Eesti Maaülikool",
   "country": "EE",
   "website": "http://www.emu.ee/",
   "offers": [
@@ -27984,6 +28076,7 @@
  {
   "file": "schools/EG/alamein-international-university.toml",
   "name": "Alamein International University",
+  "local_name": "جامعة العلمين الدولية",
   "country": "EG",
   "website": "https://aiu.edu.eg/",
   "offers": [
@@ -28093,6 +28186,7 @@
  {
   "file": "schools/EG/british-university-in-egypt.toml",
   "name": "British University in Egypt",
+  "local_name": "الجامعة البريطانية في مصر",
   "country": "EG",
   "website": "https://www.bue.edu.eg/",
   "offers": [
@@ -28118,6 +28212,7 @@
  {
   "file": "schools/EG/zewail-city-of-science-technology-and-innovation.toml",
   "name": "Zewail City of Science, Technology and Innovation",
+  "local_name": "مدينة زويل للعلوم والتكنولوجيا",
   "country": "EG",
   "website": "https://www.zewailcity.edu.eg/",
   "offers": [
@@ -28144,6 +28239,7 @@
  {
   "file": "schools/ES/ceu-san-pablo-university.toml",
   "name": "CEU San Pablo University",
+  "local_name": "Universidad CEU San Pablo",
   "country": "ES",
   "website": "https://www.uspceu.com",
   "offers": [
@@ -28402,6 +28498,7 @@
  {
   "file": "schools/ES/universidad-catolica-san-antonio.toml",
   "name": "Universidad Católica San Antonio",
+  "local_name": "Universidad Católica San Antonio de Murcia",
   "country": "ES",
   "website": "http://www.ucam.edu/",
   "offers": [
@@ -29000,6 +29097,7 @@
  {
   "file": "schools/FI/diaconia-university-of-applied-sciences.toml",
   "name": "Diaconia University of Applied Sciences",
+  "local_name": "Diakonia-ammattikorkeakoulu",
   "country": "FI",
   "website": "http://www.diak.fi/",
   "offers": [
@@ -29026,6 +29124,7 @@
  {
   "file": "schools/FI/haaga-helia-university-of-applied-sciences.toml",
   "name": "Haaga-Helia University of Applied Sciences",
+  "local_name": "Haaga-Helia ammattikorkeakoulu",
   "country": "FI",
   "website": "https://www.haaga-helia.fi/",
   "offers": [
@@ -29051,6 +29150,7 @@
  {
   "file": "schools/FI/hame-university-of-applied-sciences.toml",
   "name": "Häme University of Applied Sciences",
+  "local_name": "Hämeen ammattikorkeakoulu",
   "country": "FI",
   "website": "https://www.hamk.fi/",
   "offers": [
@@ -29111,6 +29211,7 @@
  {
   "file": "schools/FI/kajaani-university-of-applied-sciences.toml",
   "name": "Kajaani University of Applied Sciences",
+  "local_name": "Kajaanin ammattikorkeakoulu",
   "country": "FI",
   "website": "https://www.kamk.fi/en",
   "offers": [
@@ -29137,6 +29238,7 @@
  {
   "file": "schools/FI/karelia-university-of-applied-sciences.toml",
   "name": "Karelia University of Applied Sciences",
+  "local_name": "Karelia-ammattikorkeakoulu",
   "country": "FI",
   "website": "http://www.karelia.fi/",
   "offers": [
@@ -29163,6 +29265,7 @@
  {
   "file": "schools/FI/lab-university-of-applied-sciences.toml",
   "name": "LAB University of Applied Sciences",
+  "local_name": "LAB-ammattikorkeakoulu",
   "country": "FI",
   "website": "https://www.lab.fi/en",
   "offers": [
@@ -29188,6 +29291,7 @@
  {
   "file": "schools/FI/satakunta-university-of-applied-sciences.toml",
   "name": "Satakunta University of Applied Sciences",
+  "local_name": "Satakunnan ammattikorkeakoulu",
   "country": "FI",
   "website": "http://www.samk.fi/",
   "offers": [
@@ -29232,6 +29336,7 @@
  {
   "file": "schools/FI/savonia-university-of-applied-sciences.toml",
   "name": "Savonia University of Applied Sciences",
+  "local_name": "Savonia-ammattikorkeakoulu",
   "country": "FI",
   "website": "http://www.savonia.fi",
   "offers": [
@@ -29311,6 +29416,7 @@
  {
   "file": "schools/FI/seinajoki-university-of-applied-sciences.toml",
   "name": "Seinäjoki University of Applied Sciences",
+  "local_name": "Seinäjoen ammattikorkeakoulu",
   "country": "FI",
   "website": "https://www.seamk.fi/",
   "offers": [
@@ -29354,6 +29460,7 @@
  {
   "file": "schools/FI/south-eastern-finland-university-of-applied-sciences.toml",
   "name": "South Eastern Finland University of Applied Sciences",
+  "local_name": "Kaakkois-Suomen ammattikorkeakoulu",
   "country": "FI",
   "website": "http://www.xamk.fi/",
   "offers": [
@@ -29414,6 +29521,7 @@
  {
   "file": "schools/FI/turku-university-of-applied-sciences.toml",
   "name": "Turku University of Applied Sciences",
+  "local_name": "Turun ammattikorkeakoulu",
   "country": "FI",
   "website": "http://www.turkuamk.fi/",
   "offers": [
@@ -29527,6 +29635,7 @@
  {
   "file": "schools/FR/aix-marseille-universite.toml",
   "name": "Aix-Marseille Université",
+  "local_name": "Université d'Aix-Marseille",
   "country": "FR",
   "website": "http://www.univ-amu.fr/",
   "offers": [
@@ -29656,6 +29765,7 @@
  {
   "file": "schools/FR/catholic-university-of-lyon.toml",
   "name": "Catholic University of Lyon",
+  "local_name": "Université catholique de Lyon",
   "country": "FR",
   "website": "https://www.ucly.fr",
   "offers": [
@@ -29773,6 +29883,7 @@
  {
   "file": "schools/FR/cy-cergy-paris-university.toml",
   "name": "CY Cergy Paris University",
+  "local_name": "CY Cergy Paris Université",
   "country": "FR",
   "website": "https://www.cyu.fr",
   "offers": [
@@ -30518,6 +30629,7 @@
  {
   "file": "schools/FR/gustave-eiffel-university.toml",
   "name": "Gustave Eiffel University",
+  "local_name": "Université Gustave-Eiffel",
   "country": "FR",
   "website": "https://www.univ-gustave-eiffel.fr/",
   "offers": [
@@ -30835,6 +30947,7 @@
  {
   "file": "schools/FR/pantheon-assas-university-paris.toml",
   "name": "Panthéon-Assas University Paris",
+  "local_name": "Université Paris-Panthéon-Assas",
   "country": "FR",
   "website": "https://www.assas-universite.fr",
   "offers": [
@@ -30860,6 +30973,7 @@
  {
   "file": "schools/FR/paris-cite-university.toml",
   "name": "Paris Cité University",
+  "local_name": "Université Paris-Cité",
   "country": "FR",
   "website": "https://u-paris.fr",
   "offers": [
@@ -30886,6 +31000,7 @@
  {
   "file": "schools/FR/sciences-po.toml",
   "name": "Sciences Po",
+  "local_name": "Institut d'études politiques de Paris",
   "country": "FR",
   "website": "https://www.sciencespo.fr/",
   "offers": [
@@ -30911,6 +31026,7 @@
  {
   "file": "schools/FR/toulouse-school-of-economics.toml",
   "name": "Toulouse School of Economics",
+  "local_name": "École d'économie de Toulouse",
   "country": "FR",
   "website": "https://www.tse-fr.eu/",
   "offers": [
@@ -32680,6 +32796,7 @@
  {
   "file": "schools/FR/university-of-cote-d-azur.toml",
   "name": "University of Côte d'Azur",
+  "local_name": "Université Côte-d'Azur",
   "country": "FR",
   "website": "https://univ-cotedazur.eu/",
   "offers": [
@@ -32706,6 +32823,7 @@
  {
   "file": "schools/FR/university-of-lille.toml",
   "name": "University of Lille",
+  "local_name": "Université de Lille",
   "country": "FR",
   "website": "https://www.univ-lille.fr/",
   "offers": [
@@ -44308,6 +44426,7 @@
  {
   "file": "schools/GE/georgian-technical-university.toml",
   "name": "Georgian Technical University",
+  "local_name": "საქართველოს ტექნიკური უნივერსიტეტი",
   "country": "GE",
   "website": "http://www.gtu.edu.ge/",
   "offers": [
@@ -44332,6 +44451,7 @@
  {
   "file": "schools/GE/new-vision-university.toml",
   "name": "New Vision University",
+  "local_name": "ნიუ ვიჟენ უნივერსიტეტი",
   "country": "GE",
   "website": "https://newvision.ge/",
   "offers": [
@@ -44462,6 +44582,7 @@
  {
   "file": "schools/GR/aegean-university.toml",
   "name": "Aegean University",
+  "local_name": "Πανεπιστήμιο Αιγαίου",
   "country": "GR",
   "website": "https://www.aegean.gr/",
   "offers": [
@@ -44506,6 +44627,7 @@
  {
   "file": "schools/GR/agricultural-university-of-athens.toml",
   "name": "Agricultural University of Athens",
+  "local_name": "Γεωπονικό Πανεπιστήμιο Αθηνών",
   "country": "GR",
   "website": "https://www.aua.gr/",
   "offers": [
@@ -44884,6 +45006,7 @@
  {
   "file": "schools/GR/international-hellenic-university.toml",
   "name": "International Hellenic University",
+  "local_name": "Διεθνές Πανεπιστήμιο της Ελλάδος",
   "country": "GR",
   "website": "https://www.ihu.gr/",
   "offers": [
@@ -44928,6 +45051,7 @@
  {
   "file": "schools/GR/ionian-university.toml",
   "name": "Ionian University",
+  "local_name": "Ιόνιο Πανεπιστήμιο",
   "country": "GR",
   "website": "https://ionio.gr/",
   "offers": [
@@ -44954,6 +45078,7 @@
  {
   "file": "schools/GR/metropolitan-college.toml",
   "name": "Metropolitan College",
+  "local_name": "Μητροπολιτικό Κολλέγιο",
   "country": "GR",
   "website": "https://www.mitropolitiko.edu.gr/",
   "offers": [
@@ -44979,6 +45104,7 @@
  {
   "file": "schools/GR/national-technical-university-of-athens.toml",
   "name": "National Technical University of Athens",
+  "local_name": "Εθνικό Μετσόβιο Πολυτεχνείο",
   "country": "GR",
   "website": "https://www.ntua.gr/",
   "offers": [
@@ -45005,6 +45131,7 @@
  {
   "file": "schools/GR/university-of-crete.toml",
   "name": "University of Crete",
+  "local_name": "Πανεπιστήμιο Κρήτης",
   "country": "GR",
   "website": "https://www.uoc.gr/",
   "offers": [
@@ -45110,6 +45237,7 @@
  {
   "file": "schools/GR/university-of-patras.toml",
   "name": "University of Patras",
+  "local_name": "Πανεπιστήμιο Πατρών",
   "country": "GR",
   "website": "https://www.upatras.gr/",
   "offers": [
@@ -45136,6 +45264,7 @@
  {
   "file": "schools/GR/university-of-thessaly.toml",
   "name": "University of Thessaly",
+  "local_name": "Πανεπιστήμιο Θεσσαλίας",
   "country": "GR",
   "website": "https://www.uth.gr/",
   "offers": [
@@ -45197,6 +45326,7 @@
  {
   "file": "schools/GR/university-of-west-attica.toml",
   "name": "University of West Attica",
+  "local_name": "Πανεπιστήμιο Δυτικής Αττικής",
   "country": "GR",
   "website": "https://www.uniwa.gr/",
   "offers": [
@@ -45274,6 +45404,7 @@
  {
   "file": "schools/HK/hong-kong-baptist-university.toml",
   "name": "Hong Kong Baptist University",
+  "local_name": "香港浸會大學",
   "country": "HK",
   "website": "https://www.hkbu.edu.hk/",
   "offers": [
@@ -45337,6 +45468,7 @@
  {
   "file": "schools/HK/hong-kong-shue-yan-university.toml",
   "name": "Hong Kong Shue Yan University",
+  "local_name": "香港樹仁大學",
   "country": "HK",
   "website": "https://www.hksyu.edu/",
   "offers": [
@@ -45381,6 +45513,7 @@
  {
   "file": "schools/HK/the-hang-seng-university-of-hong-kong.toml",
   "name": "The Hang Seng University of Hong Kong",
+  "local_name": "香港恒生大學",
   "country": "HK",
   "website": "http://www.hsu.edu.hk/",
   "offers": [
@@ -45407,6 +45540,7 @@
  {
   "file": "schools/HK/the-hong-kong-university-of-science-and-technology.toml",
   "name": "The Hong Kong University of Science and Technology",
+  "local_name": "香港科技大學",
   "country": "HK",
   "website": "https://hkust.edu.hk/",
   "offers": [
@@ -45662,6 +45796,7 @@
  {
   "file": "schools/HR/university-of-dubrovnik.toml",
   "name": "University of Dubrovnik",
+  "local_name": "Sveučilište u Dubrovniku",
   "country": "HR",
   "website": "https://www.unidu.hr/",
   "offers": [
@@ -45687,6 +45822,7 @@
  {
   "file": "schools/HR/university-of-pula.toml",
   "name": "University of Pula",
+  "local_name": "Sveučilište Jurja Dobrile u Puli",
   "country": "HR",
   "website": "http://www.unipu.hr/",
   "offers": [
@@ -45712,6 +45848,7 @@
  {
   "file": "schools/HR/university-of-rijeka.toml",
   "name": "University of Rijeka",
+  "local_name": "Sveučilište u Rijeci",
   "country": "HR",
   "website": "http://www.uniri.hr/",
   "offers": [
@@ -45789,6 +45926,7 @@
  {
   "file": "schools/HU/andrassy-university-budapest.toml",
   "name": "Andrássy University Budapest",
+  "local_name": "Andrássy Gyula Budapesti Német Nyelvű Egyetem",
   "country": "HU",
   "website": "https://www.aub.eu/",
   "offers": [
@@ -45912,6 +46050,7 @@
  {
   "file": "schools/HU/corvinus-university-of-budapest.toml",
   "name": "Corvinus University of Budapest",
+  "local_name": "Budapesti Corvinus Egyetem",
   "country": "HU",
   "website": "https://www.uni-corvinus.hu/",
   "offers": [
@@ -45992,6 +46131,7 @@
  {
   "file": "schools/HU/eotvos-lorand-university.toml",
   "name": "Eötvös Loránd University",
+  "local_name": "Eötvös Loránd Tudományegyetem",
   "country": "HU",
   "website": "http://www.elte.hu/",
   "offers": [
@@ -46036,6 +46176,7 @@
  {
   "file": "schools/HU/hungarian-university-of-agriculture-and-life-sciences-mate.toml",
   "name": "Hungarian University of Agriculture and Life Sciences (MATE)",
+  "local_name": "Magyar Agrár- és Élettudományi Egyetem",
   "country": "HU",
   "website": "https://www.uni-mate.hu/",
   "offers": [
@@ -46098,6 +46239,7 @@
  {
   "file": "schools/HU/karoli-gaspar-university-of-the-reformed-church-in-hungary.toml",
   "name": "Károli Gáspár University of the Reformed Church in Hungary",
+  "local_name": "Károli Gáspár Református Egyetem",
   "country": "HU",
   "website": "http://www.kre.hu/english/",
   "offers": [
@@ -46124,6 +46266,7 @@
  {
   "file": "schools/HU/university-of-debrecen.toml",
   "name": "University of Debrecen",
+  "local_name": "Debreceni Egyetem",
   "country": "HU",
   "website": "http://www.unideb.hu/",
   "offers": [
@@ -46167,6 +46310,7 @@
  {
   "file": "schools/HU/university-of-pecs.toml",
   "name": "University of Pecs",
+  "local_name": "Pécsi Tudományegyetem",
   "country": "HU",
   "website": "http://www.pte.hu/",
   "offers": [
@@ -46210,6 +46354,7 @@
  {
   "file": "schools/HU/university-of-sopron.toml",
   "name": "University of Sopron",
+  "local_name": "Soproni Egyetem",
   "country": "HU",
   "website": "http://uni-sopron.hu/",
   "offers": [
@@ -46279,6 +46424,7 @@
  {
   "file": "schools/ID/abdurrab-university.toml",
   "name": "Abdurrab University",
+  "local_name": "Universitas Abdurrab",
   "country": "ID",
   "website": "http://www.univrab.ac.id/",
   "offers": [
@@ -46305,6 +46451,7 @@
  {
   "file": "schools/ID/alma-ata-university.toml",
   "name": "Alma Ata University",
+  "local_name": "Universitas Alma Ata",
   "country": "ID",
   "website": "https://almaata.ac.id",
   "offers": [
@@ -46331,6 +46478,7 @@
  {
   "file": "schools/ID/darul-ulum-islamic-university.toml",
   "name": "Darul Ulum Islamic University",
+  "local_name": "Universitas Islam Darul Ulum Lamongan",
   "country": "ID",
   "website": "http://unisda.ac.id/",
   "offers": [
@@ -46382,6 +46530,7 @@
  {
   "file": "schools/ID/lamongan-islamic-university.toml",
   "name": "Lamongan Islamic University",
+  "local_name": "Universitas Islam Lamongan",
   "country": "ID",
   "website": "https://unisla.ac.id/",
   "offers": [
@@ -46408,6 +46557,7 @@
  {
   "file": "schools/ID/muhammadiyah-university-of-magelang.toml",
   "name": "Muhammadiyah University of Magelang",
+  "local_name": "Universitas Muhammadiyah Magelang",
   "country": "ID",
   "website": "https://www.unimma.ac.id",
   "offers": [
@@ -46434,6 +46584,7 @@
  {
   "file": "schools/ID/muhammadiyah-university-of-palangkaraya.toml",
   "name": "Muhammadiyah University of Palangkaraya",
+  "local_name": "Universitas Muhammadiyah Palangkaraya",
   "country": "ID",
   "website": "https://umpr.ac.id/",
   "offers": [
@@ -46460,6 +46611,7 @@
  {
   "file": "schools/ID/muhammadiyah-university-of-palembang.toml",
   "name": "Muhammadiyah University of Palembang",
+  "local_name": "Universitas Muhammadiyah Palembang",
   "country": "ID",
   "website": "https://www.um-palembang.ac.id",
   "offers": [
@@ -46486,6 +46638,7 @@
  {
   "file": "schools/ID/multimedia-nusantara-university.toml",
   "name": "Multimedia Nusantara University",
+  "local_name": "Universitas Multimedia Nusantara",
   "country": "ID",
   "website": "http://umn.ac.id/",
   "offers": [
@@ -46511,6 +46664,7 @@
  {
   "file": "schools/ID/national-institute-of-technology.toml",
   "name": "National Institute of Technology",
+  "local_name": "Institut Teknologi Nasional (Bandung)",
   "country": "ID",
   "website": "https://www.itenas.ac.id",
   "offers": [
@@ -46603,6 +46757,7 @@
  {
   "file": "schools/ID/surabaya-shipbuilding-state-polytechnic.toml",
   "name": "Surabaya Shipbuilding State Polytechnic",
+  "local_name": "Politeknik Perkapalan Negeri Surabaya",
   "country": "ID",
   "website": "http://ships.ppns.ac.id",
   "offers": [
@@ -47089,6 +47244,7 @@
  {
   "file": "schools/ID/university-of-national-education.toml",
   "name": "University of National Education",
+  "local_name": "Universitas Pendidikan Nasional",
   "country": "ID",
   "website": "http://www.undiknas.ac.id/",
   "offers": [
@@ -47115,6 +47271,7 @@
  {
   "file": "schools/ID/widya-mandala-catholic-university.toml",
   "name": "Widya Mandala Catholic University",
+  "local_name": "Universitas Katolik Widya Mandala Surabaya",
   "country": "ID",
   "website": "https://www.ukwms.ac.id",
   "offers": [
@@ -48174,6 +48331,7 @@
  {
   "file": "schools/IL/hebrew-university-of-jerusalem.toml",
   "name": "Hebrew University of Jerusalem",
+  "local_name": "האוניברסיטה העברית בירושלים",
   "country": "IL",
   "website": "http://www.huji.ac.il/",
   "offers": [
@@ -48200,6 +48358,7 @@
  {
   "file": "schools/IL/open-university-of-israel.toml",
   "name": "Open University of Israel",
+  "local_name": "האוניברסיטה הפתוחה",
   "country": "IL",
   "website": "http://www.openu.ac.il/",
   "offers": [
@@ -51466,6 +51625,7 @@
  {
   "file": "schools/IQ/islamic-university-of-najaf.toml",
   "name": "Islamic University of Najaf",
+  "local_name": "الجامعة الإسلامية",
   "country": "IQ",
   "website": "https://iunajaf.edu.iq",
   "offers": [
@@ -51492,6 +51652,7 @@
  {
   "file": "schools/IQ/sumer-university.toml",
   "name": "Sumer University",
+  "local_name": "جامعة سومر",
   "country": "IQ",
   "website": "https://uos.edu.iq/",
   "offers": [
@@ -51568,6 +51729,7 @@
  {
   "file": "schools/IR/fasa-university.toml",
   "name": "Fasa University",
+  "local_name": "دانشگاه فسا",
   "country": "IR",
   "website": "http://www.fasau.ac.ir/",
   "offers": [
@@ -51595,6 +51757,7 @@
  {
   "file": "schools/IR/mazandaran-university-of-science-technology.toml",
   "name": "Mazandaran University of Science & Technology",
+  "local_name": "دانشگاه علوم و فنون مازندران",
   "country": "IR",
   "website": "http://www.ustmb.ac.ir/",
   "offers": [
@@ -51646,6 +51809,7 @@
  {
   "file": "schools/IR/shomal-university.toml",
   "name": "Shomal University",
+  "local_name": "دانشگاه شمال",
   "country": "IR",
   "website": "http://www.shomal.ac.ir/",
   "offers": [
@@ -51689,6 +51853,7 @@
  {
   "file": "schools/IR/tarbiat-modares-university.toml",
   "name": "Tarbiat Modares University",
+  "local_name": "دانشگاه تربیت مدرس",
   "country": "IR",
   "website": "http://www.modares.ac.ir/",
   "offers": [
@@ -51715,6 +51880,7 @@
  {
   "file": "schools/IR/urmia-university.toml",
   "name": "Urmia University",
+  "local_name": "دانشگاه ارومیه",
   "country": "IR",
   "website": "https://www.urmia.ac.ir/",
   "offers": [
@@ -51793,6 +51959,7 @@
  {
   "file": "schools/IS/iceland-academy-of-the-arts.toml",
   "name": "Iceland Academy of the Arts",
+  "local_name": "Listaháskóli Íslands",
   "country": "IS",
   "website": "http://www.lhi.is/",
   "offers": [
@@ -51855,6 +52022,7 @@
  {
   "file": "schools/IS/reykjavik-university.toml",
   "name": "Reykjavík University",
+  "local_name": "Háskólinn í Reykjavík",
   "country": "IS",
   "website": "http://www.ru.is/",
   "offers": [
@@ -51899,6 +52067,7 @@
  {
   "file": "schools/IS/university-of-akureyri.toml",
   "name": "University of Akureyri",
+  "local_name": "Háskólinn á Akureyri",
   "country": "IS",
   "website": "http://www.unak.is/",
   "offers": [
@@ -51943,6 +52112,7 @@
  {
   "file": "schools/IT/academy-of-fine-arts-florence.toml",
   "name": "Academy of Fine Arts, Florence",
+  "local_name": "Accademia di belle arti di Firenze",
   "country": "IT",
   "website": "http://www.accademia.firenze.it",
   "offers": [
@@ -52224,6 +52394,7 @@
  {
   "file": "schools/IT/ghislieri-college.toml",
   "name": "Ghislieri College",
+  "local_name": "Collegio Ghislieri",
   "country": "IT",
   "website": "http://www.ghislieri.it",
   "offers": [
@@ -52958,6 +53129,7 @@
  {
   "file": "schools/IT/suor-orsola-benincasa-university-of-naples.toml",
   "name": "Suor Orsola Benincasa University of Naples",
+  "local_name": "Università degli Studi Suor Orsola Benincasa",
   "country": "IT",
   "website": "http://www.unisob.na.it/",
   "offers": [
@@ -53001,6 +53173,7 @@
  {
   "file": "schools/IT/tuscia-university.toml",
   "name": "Tuscia University",
+  "local_name": "Università degli Studi della Tuscia",
   "country": "IT",
   "website": "http://www.unitus.it/",
   "offers": [
@@ -53166,6 +53339,7 @@
  {
   "file": "schools/IT/university-of-calabria.toml",
   "name": "University of Calabria",
+  "local_name": "Università della Calabria",
   "country": "IT",
   "website": "http://www.unical.it/",
   "offers": [
@@ -53225,6 +53399,7 @@
  {
   "file": "schools/IT/university-of-camerino.toml",
   "name": "University of Camerino",
+  "local_name": "Università degli Studi di Camerino",
   "country": "IT",
   "website": "https://www.unicam.it/",
   "offers": [
@@ -53251,6 +53426,7 @@
  {
   "file": "schools/IT/university-of-campania-luigi-vanvitelli.toml",
   "name": "University of Campania Luigi Vanvitelli",
+  "local_name": "Università degli Studi della Campania \"Luigi Vanvitelli\"",
   "country": "IT",
   "website": "https://unina2.it/",
   "offers": [
@@ -53278,6 +53454,7 @@
  {
   "file": "schools/IT/university-of-cassino.toml",
   "name": "University of Cassino",
+  "local_name": "Università degli Studi di Cassino e del Lazio Meridionale",
   "country": "IT",
   "website": "http://www.unicas.it/",
   "offers": [
@@ -53304,6 +53481,7 @@
  {
   "file": "schools/IT/university-of-catania.toml",
   "name": "University of Catania",
+  "local_name": "Università di Catania",
   "country": "IT",
   "website": "http://www.unict.it/",
   "offers": [
@@ -53365,6 +53543,7 @@
  {
   "file": "schools/IT/university-of-ferrara.toml",
   "name": "University of Ferrara",
+  "local_name": "Università di Ferrara",
   "country": "IT",
   "website": "http://www.unife.it/",
   "offers": [
@@ -53391,6 +53570,7 @@
  {
   "file": "schools/IT/university-of-genoa.toml",
   "name": "University of Genoa",
+  "local_name": "Università di Genova",
   "country": "IT",
   "website": "http://www.unige.it/",
   "offers": [
@@ -53496,6 +53676,7 @@
  {
   "file": "schools/IT/university-of-l-aquila.toml",
   "name": "University of L'Aquila",
+  "local_name": "Università degli Studi dell'Aquila",
   "country": "IT",
   "website": "http://www.univaq.it/",
   "offers": [
@@ -53557,6 +53738,7 @@
  {
   "file": "schools/IT/university-of-palermo.toml",
   "name": "University of Palermo",
+  "local_name": "Università degli Studi di Palermo",
   "country": "IT",
   "website": "http://www.unipa.it/",
   "offers": [
@@ -53599,6 +53781,7 @@
  {
   "file": "schools/IT/university-of-perugia.toml",
   "name": "University of Perugia",
+  "local_name": "Università degli Studi di Perugia",
   "country": "IT",
   "website": "http://www.unipg.it/",
   "offers": [
@@ -53724,6 +53907,7 @@
  {
   "file": "schools/IT/university-of-sannio.toml",
   "name": "University of Sannio",
+  "local_name": "Università degli Studi del Sannio",
   "country": "IT",
   "website": "http://www.unisannio.it/",
   "offers": [
@@ -53752,6 +53936,7 @@
  {
   "file": "schools/IT/university-of-urbino.toml",
   "name": "University of Urbino",
+  "local_name": "Università degli Studi di Urbino Carlo Bo",
   "country": "IT",
   "website": "http://www.uniurb.it/",
   "offers": [
@@ -53795,6 +53980,7 @@
  {
   "file": "schools/IT/vita-salute-san-raffaele-university.toml",
   "name": "Vita-Salute San Raffaele University",
+  "local_name": "Università Vita-Salute San Raffaele",
   "country": "IT",
   "website": "https://www.unisr.it",
   "offers": [
@@ -53890,6 +54076,7 @@
  {
   "file": "schools/JO/al-ahliyya-amman-university.toml",
   "name": "Al-Ahliyya Amman University",
+  "local_name": "جامعة عمان الأهلية",
   "country": "JO",
   "website": "http://www.ammanu.edu.jo/",
   "offers": [
@@ -53916,6 +54103,7 @@
  {
   "file": "schools/JO/applied-science-university.toml",
   "name": "Applied Science University",
+  "local_name": "جامعة العلوم التطبيقية الخاصة",
   "country": "JO",
   "website": "http://www.asu.edu.jo/",
   "offers": [
@@ -53941,6 +54129,7 @@
  {
   "file": "schools/JP/aichi-bunkyo-university.toml",
   "name": "Aichi Bunkyo University",
+  "local_name": "愛知文教大学",
   "country": "JP",
   "website": "http://www.abu.ac.jp/",
   "offers": [
@@ -53967,6 +54156,7 @@
  {
   "file": "schools/JP/aichi-medical-college-for-physical-and-occupational-therapy.toml",
   "name": "Aichi Medical College for Physical and Occupational Therapy",
+  "local_name": "愛知医療学院短期大学",
   "country": "JP",
   "website": "http://www.yuai.ac.jp",
   "offers": [
@@ -53993,6 +54183,7 @@
  {
   "file": "schools/JP/aichi-toho-university.toml",
   "name": "Aichi Toho University",
+  "local_name": "愛知東邦大学",
   "country": "JP",
   "website": "http://www.aichi-toho.ac.jp/",
   "offers": [
@@ -54044,6 +54235,7 @@
  {
   "file": "schools/JP/akamon-college-of-sendai.toml",
   "name": "Akamon College of Sendai",
+  "local_name": "仙台赤門短期大学",
   "country": "JP",
   "website": "https://sendai-akamon.ac.jp",
   "offers": [
@@ -54068,6 +54260,7 @@
  {
   "file": "schools/JP/ashikaga-institute-of-technology.toml",
   "name": "Ashikaga Institute of Technology",
+  "local_name": "足利大学",
   "country": "JP",
   "website": "https://www.ashikaga.ac.jp/",
   "offers": [
@@ -54111,6 +54304,7 @@
  {
   "file": "schools/JP/baika-women-s-university.toml",
   "name": "Baika Women's University",
+  "local_name": "梅花女子大学",
   "country": "JP",
   "website": "http://www.baika.ac.jp/",
   "offers": [
@@ -54189,6 +54383,7 @@
  {
   "file": "schools/JP/bunka-gakuen-university.toml",
   "name": "Bunka Gakuen University",
+  "local_name": "文化学園大学",
   "country": "JP",
   "website": "http://bwu.bunka.ac.jp/",
   "offers": [
@@ -54214,6 +54409,7 @@
  {
   "file": "schools/JP/bunkyo-gakuin-university.toml",
   "name": "Bunkyo Gakuin University",
+  "local_name": "文京学院大学",
   "country": "JP",
   "website": "https://www.bgu.ac.jp/",
   "offers": [
@@ -54239,6 +54435,7 @@
  {
   "file": "schools/JP/bunkyo-university.toml",
   "name": "Bunkyo University",
+  "local_name": "文教大学",
   "country": "JP",
   "website": "http://www.bunkyo.ac.jp/",
   "offers": [
@@ -54264,6 +54461,7 @@
  {
   "file": "schools/JP/chiba-institute-of-science.toml",
   "name": "Chiba Institute of Science",
+  "local_name": "千葉科学大学",
   "country": "JP",
   "website": "https://www.cis.ac.jp/",
   "offers": [
@@ -54306,6 +54504,7 @@
  {
   "file": "schools/JP/chiba-institute-of-technology.toml",
   "name": "Chiba Institute of Technology",
+  "local_name": "千葉工業大学",
   "country": "JP",
   "website": "https://www.chibatech.ac.jp/",
   "offers": [
@@ -54332,6 +54531,7 @@
  {
   "file": "schools/JP/chikushi-jogakuen-university.toml",
   "name": "Chikushi Jogakuen University",
+  "local_name": "筑紫女学園大学",
   "country": "JP",
   "website": "http://www.chikushi-u.ac.jp/",
   "offers": [
@@ -54440,6 +54640,7 @@
  {
   "file": "schools/JP/chuo-gakuin-university.toml",
   "name": "Chuo Gakuin University",
+  "local_name": "中央学院大学",
   "country": "JP",
   "website": "http://www.cgu.ac.jp/",
   "offers": [
@@ -54482,6 +54683,7 @@
  {
   "file": "schools/JP/chuo-university.toml",
   "name": "Chuo University",
+  "local_name": "中央大学",
   "country": "JP",
   "website": "http://www.chuo-u.ac.jp/",
   "offers": [
@@ -54526,6 +54728,7 @@
  {
   "file": "schools/JP/daido-university.toml",
   "name": "Daido University",
+  "local_name": "大同大学",
   "country": "JP",
   "website": "http://www.daido-it.ac.jp/",
   "offers": [
@@ -54594,6 +54797,7 @@
  {
   "file": "schools/JP/digital-hollywood-university.toml",
   "name": "Digital Hollywood University",
+  "local_name": "デジタルハリウッド大学",
   "country": "JP",
   "website": "http://www.dhw.ac.jp/",
   "offers": [
@@ -54653,6 +54857,7 @@
  {
   "file": "schools/JP/edogawa-university.toml",
   "name": "Edogawa University",
+  "local_name": "江戸川大学",
   "country": "JP",
   "website": "http://www.edogawa-u.ac.jp/",
   "offers": [
@@ -54697,6 +54902,7 @@
  {
   "file": "schools/JP/ehime-prefectural-university-of-health-science.toml",
   "name": "Ehime Prefectural University of Health Science",
+  "local_name": "愛媛県立医療技術大学",
   "country": "JP",
   "website": "http://www.epu.ac.jp/",
   "offers": [
@@ -54722,6 +54928,7 @@
  {
   "file": "schools/JP/fuji-university.toml",
   "name": "Fuji University",
+  "local_name": "富士大学",
   "country": "JP",
   "website": "http://www.fuji-u.ac.jp/",
   "offers": [
@@ -54784,6 +54991,7 @@
  {
   "file": "schools/JP/fukui-university-of-technology.toml",
   "name": "Fukui University of Technology",
+  "local_name": "福井工業大学",
   "country": "JP",
   "website": "http://www.fukui-ut.ac.jp/",
   "offers": [
@@ -54810,6 +55018,7 @@
  {
   "file": "schools/JP/fukuoka-jo-gakuin-university.toml",
   "name": "Fukuoka Jo Gakuin University",
+  "local_name": "福岡女学院大学",
   "country": "JP",
   "website": "http://www.fukujo.ac.jp/university/",
   "offers": [
@@ -54836,6 +55045,7 @@
  {
   "file": "schools/JP/fukuoka-prefectural-university.toml",
   "name": "Fukuoka Prefectural University",
+  "local_name": "福岡県立大学",
   "country": "JP",
   "website": "http://www.fukuoka-pu.ac.jp/",
   "offers": [
@@ -54862,6 +55072,7 @@
  {
   "file": "schools/JP/fukuoka-university.toml",
   "name": "Fukuoka University",
+  "local_name": "福岡大学",
   "country": "JP",
   "website": "http://www.fukuoka-u.ac.jp/",
   "offers": [
@@ -54888,6 +55099,7 @@
  {
   "file": "schools/JP/fukuoka-women-s-university.toml",
   "name": "Fukuoka Women's University",
+  "local_name": "福岡女子大学",
   "country": "JP",
   "website": "http://www.fwu.ac.jp/",
   "offers": [
@@ -54914,6 +55126,7 @@
  {
   "file": "schools/JP/fukushima-junior-college.toml",
   "name": "Fukushima Junior College",
+  "local_name": "福島学院大学短期大学部",
   "country": "JP",
   "website": "http://www.fukushima-college.ac.jp/",
   "offers": [
@@ -54938,6 +55151,7 @@
  {
   "file": "schools/JP/fukuyama-heisei-university.toml",
   "name": "Fukuyama Heisei University",
+  "local_name": "福山平成大学",
   "country": "JP",
   "website": "http://www.heisei-u.ac.jp/",
   "offers": [
@@ -54981,6 +55195,7 @@
  {
   "file": "schools/JP/fukuyama-university.toml",
   "name": "Fukuyama University",
+  "local_name": "福山大学",
   "country": "JP",
   "website": "http://www.fukuyama-u.ac.jp/",
   "offers": [
@@ -55023,6 +55238,7 @@
  {
   "file": "schools/JP/gakushuin-university.toml",
   "name": "Gakushuin University",
+  "local_name": "学習院大学",
   "country": "JP",
   "website": "http://www.gakushuin.ac.jp/",
   "offers": [
@@ -55049,6 +55265,7 @@
  {
   "file": "schools/JP/gifu-college-of-nursing.toml",
   "name": "Gifu College of Nursing",
+  "local_name": "岐阜県立看護大学",
   "country": "JP",
   "website": "http://www.gifu-cn.ac.jp/",
   "offers": [
@@ -55075,6 +55292,7 @@
  {
   "file": "schools/JP/globiz-professional-university.toml",
   "name": "Globiz Professional University",
+  "local_name": "グローバルBiz専門職大学",
   "country": "JP",
   "website": "https://gpu.ac.jp/",
   "offers": [
@@ -55099,6 +55317,7 @@
  {
   "file": "schools/JP/gumma-paz-university.toml",
   "name": "Gumma Paz University",
+  "local_name": "群馬パース大学",
   "country": "JP",
   "website": "http://www.paz.ac.jp/",
   "offers": [
@@ -55125,6 +55344,7 @@
  {
   "file": "schools/JP/gunma-mirai-university.toml",
   "name": "Gunma Mirai University",
+  "local_name": "ぐんま未来大学",
   "country": "JP",
   "website": "https://www.gmu.ac.jp/",
   "offers": [
@@ -55151,6 +55371,7 @@
  {
   "file": "schools/JP/gunma-university.toml",
   "name": "Gunma University",
+  "local_name": "群馬大学",
   "country": "JP",
   "website": "http://www.gunma-u.ac.jp/",
   "offers": [
@@ -55177,6 +55398,7 @@
  {
   "file": "schools/JP/hakuoh-university.toml",
   "name": "Hakuoh University",
+  "local_name": "白鷗大学",
   "country": "JP",
   "website": "http://hakuoh.jp/",
   "offers": [
@@ -55273,6 +55495,7 @@
  {
   "file": "schools/JP/health-science-university.toml",
   "name": "Health Science University",
+  "local_name": "健康科学大学",
   "country": "JP",
   "website": "http://www.kenkoudai.ac.jp/",
   "offers": [
@@ -55299,6 +55522,7 @@
  {
   "file": "schools/JP/hiroshima-international-university.toml",
   "name": "Hiroshima International University",
+  "local_name": "広島国際大学",
   "country": "JP",
   "website": "http://www.hirokoku-u.ac.jp/",
   "offers": [
@@ -55387,6 +55611,7 @@
  {
   "file": "schools/JP/hokuriku-gakuin-university.toml",
   "name": "Hokuriku Gakuin University",
+  "local_name": "北陸学院大学",
   "country": "JP",
   "website": "https://www.hokurikugakuin.ac.jp/univ/",
   "offers": [
@@ -55455,6 +55680,7 @@
  {
   "file": "schools/JP/institute-of-advanced-media-arts-and-sciences.toml",
   "name": "Institute of Advanced Media Arts and Sciences",
+  "local_name": "情報科学芸術大学院大学",
   "country": "JP",
   "website": "https://www.iamas.ac.jp/",
   "offers": [
@@ -55497,6 +55723,7 @@
  {
   "file": "schools/JP/institute-of-science-tokyo.toml",
   "name": "Institute of Science Tokyo",
+  "local_name": "東京科学大学",
   "country": "JP",
   "website": "http://www.titech.ac.jp/",
   "offers": [
@@ -55541,6 +55768,7 @@
  {
   "file": "schools/JP/inter-university-center-for-japanese-language-studies.toml",
   "name": "Inter-University Center for Japanese Language Studies",
+  "local_name": "アメリカ・カナダ大学連合日本研究センター",
   "country": "JP",
   "website": "http://www.iucjapan.org",
   "offers": [
@@ -55566,6 +55794,7 @@
  {
   "file": "schools/JP/international-budo-university.toml",
   "name": "International Budo University",
+  "local_name": "国際武道大学",
   "country": "JP",
   "website": "http://www.budo-u.ac.jp/",
   "offers": [
@@ -55628,6 +55857,7 @@
  {
   "file": "schools/JP/international-university-of-health-and-welfare.toml",
   "name": "International University of Health and Welfare",
+  "local_name": "国際医療福祉大学",
   "country": "JP",
   "website": "http://www.iuhw.ac.jp/",
   "offers": [
@@ -55654,6 +55884,7 @@
  {
   "file": "schools/JP/international-university-of-japan.toml",
   "name": "International University of Japan",
+  "local_name": "国際大学",
   "country": "JP",
   "website": "http://www.iuj.ac.jp/",
   "offers": [
@@ -55698,6 +55929,7 @@
  {
   "file": "schools/JP/iwate-prefectural-university.toml",
   "name": "Iwate Prefectural University",
+  "local_name": "岩手県立大学",
   "country": "JP",
   "website": "http://www.iwate-pu.ac.jp/",
   "offers": [
@@ -55742,6 +55974,7 @@
  {
   "file": "schools/JP/j-f-oberlin-university.toml",
   "name": "J. F. Oberlin University",
+  "local_name": "桜美林大学",
   "country": "JP",
   "website": "http://www.obirin.ac.jp/",
   "offers": [
@@ -55788,6 +56021,7 @@
  {
   "file": "schools/JP/japan-institute-of-the-moving-image.toml",
   "name": "Japan Institute of the Moving Image",
+  "local_name": "日本映画大学",
   "country": "JP",
   "website": "https://www.eiga.ac.jp/en",
   "offers": [
@@ -55814,6 +56048,7 @@
  {
   "file": "schools/JP/japan-lutheran-college.toml",
   "name": "Japan Lutheran College",
+  "local_name": "ルーテル学院大学",
   "country": "JP",
   "website": "http://www.luther.ac.jp/",
   "offers": [
@@ -55840,6 +56075,7 @@
  {
   "file": "schools/JP/japanese-red-cross-college-of-nursing.toml",
   "name": "Japanese Red Cross College of Nursing",
+  "local_name": "日本赤十字看護大学",
   "country": "JP",
   "website": "http://www.redcross.ac.jp/",
   "offers": [
@@ -55866,6 +56102,7 @@
  {
   "file": "schools/JP/jikei-university-school-of-medicine.toml",
   "name": "Jikei University School of Medicine",
+  "local_name": "東京慈恵会医科大学",
   "country": "JP",
   "website": "http://www.jikei.ac.jp/",
   "offers": [
@@ -55892,6 +56129,7 @@
  {
   "file": "schools/JP/jin-ai-women-s-college.toml",
   "name": "Jin-ai Women's College",
+  "local_name": "仁愛女子短期大学",
   "country": "JP",
   "website": "http://www.jin-ai.ac.jp/",
   "offers": [
@@ -55918,6 +56156,7 @@
  {
   "file": "schools/JP/jumonji-university.toml",
   "name": "Jumonji University",
+  "local_name": "十文字学園女子大学",
   "country": "JP",
   "website": "https://www.jumonji-u.ac.jp/",
   "offers": [
@@ -55943,6 +56182,7 @@
  {
   "file": "schools/JP/kaishi-professional-university.toml",
   "name": "Kaishi Professional University",
+  "local_name": "開志専門職大学",
   "country": "JP",
   "website": "https://kaishi-pu.ac.jp/",
   "offers": [
@@ -55969,6 +56209,7 @@
  {
   "file": "schools/JP/kanagawa-institute-of-technology.toml",
   "name": "Kanagawa Institute of Technology",
+  "local_name": "神奈川工科大学",
   "country": "JP",
   "website": "https://www.kait.jp/",
   "offers": [
@@ -55995,6 +56236,7 @@
  {
   "file": "schools/JP/kanagawa-university.toml",
   "name": "Kanagawa University",
+  "local_name": "神奈川大学",
   "country": "JP",
   "website": "http://www.kanagawa-u.ac.jp/",
   "offers": [
@@ -56021,6 +56263,7 @@
  {
   "file": "schools/JP/kansai-university-of-international-studies.toml",
   "name": "Kansai University of International Studies",
+  "local_name": "関西国際大学",
   "country": "JP",
   "website": "http://www.kuins.ac.jp/",
   "offers": [
@@ -56047,6 +56290,7 @@
  {
   "file": "schools/JP/kansai-women-s-college.toml",
   "name": "Kansai Women's College",
+  "local_name": "関西女子短期大学",
   "country": "JP",
   "website": "http://www.kwc.ac.jp",
   "offers": [
@@ -56072,6 +56316,7 @@
  {
   "file": "schools/JP/keisen-university.toml",
   "name": "Keisen University",
+  "local_name": "恵泉女学園大学",
   "country": "JP",
   "website": "http://www.keisen.ac.jp/",
   "offers": [
@@ -56097,6 +56342,7 @@
  {
   "file": "schools/JP/kinjo-gakuin-university.toml",
   "name": "Kinjo Gakuin University",
+  "local_name": "金城学院大学",
   "country": "JP",
   "website": "http://www.kinjo-u.ac.jp/",
   "offers": [
@@ -56141,6 +56387,7 @@
  {
   "file": "schools/JP/kio-university.toml",
   "name": "Kio University",
+  "local_name": "畿央大学",
   "country": "JP",
   "website": "http://www.kio.ac.jp/",
   "offers": [
@@ -56166,6 +56413,7 @@
  {
   "file": "schools/JP/kitakyushu-national-college-of-technology.toml",
   "name": "Kitakyushu National College of Technology",
+  "local_name": "北九州工業高等専門学校",
   "country": "JP",
   "website": "http://www.kct.ac.jp/",
   "offers": [
@@ -56191,6 +56439,7 @@
  {
   "file": "schools/JP/kitakyushu-university.toml",
   "name": "Kitakyushu University",
+  "local_name": "北九州市立大学",
   "country": "JP",
   "website": "http://www.kitakyu-u.ac.jp/",
   "offers": [
@@ -56217,6 +56466,7 @@
  {
   "file": "schools/JP/kitami-institute-of-technology.toml",
   "name": "Kitami Institute of Technology",
+  "local_name": "北見工業大学",
   "country": "JP",
   "website": "http://www.kitami-it.ac.jp/",
   "offers": [
@@ -56316,6 +56566,7 @@
  {
   "file": "schools/JP/kobe-city-university-of-foreign-studies.toml",
   "name": "Kobe City University of Foreign Studies",
+  "local_name": "神戸市外国語大学",
   "country": "JP",
   "website": "https://www.kobe-cufs.ac.jp/",
   "offers": [
@@ -56342,6 +56593,7 @@
  {
   "file": "schools/JP/kobe-design-university.toml",
   "name": "Kobe Design University",
+  "local_name": "神戸芸術工科大学",
   "country": "JP",
   "website": "http://www.kobe-du.ac.jp/",
   "offers": [
@@ -56407,6 +56659,7 @@
  {
   "file": "schools/JP/kochi-professional-university-of-rehabilitation.toml",
   "name": "Kochi Professional University of Rehabilitation",
+  "local_name": "高知リハビリテーション専門職大学",
   "country": "JP",
   "website": "https://kpur.ac.jp/",
   "offers": [
@@ -56433,6 +56686,7 @@
  {
   "file": "schools/JP/kogakkan-university.toml",
   "name": "Kogakkan University",
+  "local_name": "皇學館大学",
   "country": "JP",
   "website": "http://www.kogakkan-u.ac.jp/",
   "offers": [
@@ -56459,6 +56713,7 @@
  {
   "file": "schools/JP/kokugakuin-university-hokkaido-junior-college.toml",
   "name": "Kokugakuin University Hokkaido Junior College",
+  "local_name": "國學院大學北海道短期大学部",
   "country": "JP",
   "website": "http://www.kokugakuin-jc.ac.jp/",
   "offers": [
@@ -56527,6 +56782,7 @@
  {
   "file": "schools/JP/komazawa-women-s-university.toml",
   "name": "Komazawa Women's University",
+  "local_name": "駒沢女子大学",
   "country": "JP",
   "website": "https://www.komajo.ac.jp/uni/",
   "offers": [
@@ -56553,6 +56809,7 @@
  {
   "file": "schools/JP/kurashiki-university-of-science-and-the-arts.toml",
   "name": "Kurashiki University of Science and the Arts",
+  "local_name": "倉敷芸術科学大学",
   "country": "JP",
   "website": "http://www.kusa.ac.jp/",
   "offers": [
@@ -56579,6 +56836,7 @@
  {
   "file": "schools/JP/kure-national-college-of-technology.toml",
   "name": "Kure National College of Technology",
+  "local_name": "呉工業高等専門学校",
   "country": "JP",
   "website": "http://www.kure-nct.ac.jp/",
   "offers": [
@@ -56901,6 +57159,7 @@
  {
   "file": "schools/JP/kyoritsu-women-s-university.toml",
   "name": "Kyoritsu Women's University",
+  "local_name": "共立女子大学",
   "country": "JP",
   "website": "http://www.kyoritsu-wu.ac.jp/",
   "offers": [
@@ -56977,6 +57236,7 @@
  {
   "file": "schools/JP/kyoto-city-university-of-arts.toml",
   "name": "Kyoto City University of Arts",
+  "local_name": "京都市立芸術大学",
   "country": "JP",
   "website": "http://www.kcua.ac.jp/",
   "offers": [
@@ -57003,6 +57263,7 @@
  {
   "file": "schools/JP/kyoto-college-of-economics.toml",
   "name": "Kyoto College of Economics",
+  "local_name": "京都経済短期大学",
   "country": "JP",
   "website": "http://www.kyoto-econ.ac.jp/",
   "offers": [
@@ -57027,6 +57288,7 @@
  {
   "file": "schools/JP/kyoto-college-of-graduate-studies-for-informatics.toml",
   "name": "Kyoto College of Graduate Studies for Informatics",
+  "local_name": "京都情報大学院大学",
   "country": "JP",
   "website": "http://en.kcg.edu/",
   "offers": [
@@ -57051,6 +57313,7 @@
  {
   "file": "schools/JP/kyoto-notre-dame-university.toml",
   "name": "Kyoto Notre Dame University",
+  "local_name": "京都ノートルダム女子大学",
   "country": "JP",
   "website": "https://www.notredame.ac.jp/",
   "offers": [
@@ -57093,6 +57356,7 @@
  {
   "file": "schools/JP/kyoto-prefectural-university-of-medicine.toml",
   "name": "Kyoto Prefectural University of Medicine",
+  "local_name": "京都府立医科大学",
   "country": "JP",
   "website": "http://www.kpu-m.ac.jp/",
   "offers": [
@@ -57119,6 +57383,7 @@
  {
   "file": "schools/JP/kyoto-prefectural-university.toml",
   "name": "Kyoto Prefectural University",
+  "local_name": "京都府立大学",
   "country": "JP",
   "website": "http://www.kpu.ac.jp/",
   "offers": [
@@ -57144,6 +57409,7 @@
  {
   "file": "schools/JP/kyoto-saga-university-of-arts.toml",
   "name": "Kyoto Saga University of Arts",
+  "local_name": "嵯峨美術大学",
   "country": "JP",
   "website": "http://www.kyoto-saga.ac.jp/",
   "offers": [
@@ -57170,6 +57436,7 @@
  {
   "file": "schools/JP/kyoto-seika-university.toml",
   "name": "Kyoto Seika University",
+  "local_name": "京都精華大学",
   "country": "JP",
   "website": "http://www.kyoto-seika.ac.jp/",
   "offers": [
@@ -57231,6 +57498,7 @@
  {
   "file": "schools/JP/kyoto-university-of-advanced-science.toml",
   "name": "Kyoto University of Advanced Science",
+  "local_name": "京都先端科学大学",
   "country": "JP",
   "website": "https://www.kuas.ac.jp/",
   "offers": [
@@ -57274,6 +57542,7 @@
  {
   "file": "schools/JP/kyoto-university-of-foreign-studies.toml",
   "name": "Kyoto University of Foreign Studies",
+  "local_name": "京都外国語大学",
   "country": "JP",
   "website": "http://www.kufs.ac.jp/",
   "offers": [
@@ -57317,6 +57586,7 @@
  {
   "file": "schools/JP/kyushu-dental-university.toml",
   "name": "Kyushu Dental University",
+  "local_name": "九州歯科大学",
   "country": "JP",
   "website": "http://www.kyu-dent.ac.jp/",
   "offers": [
@@ -57343,6 +57613,7 @@
  {
   "file": "schools/JP/matsumoto-university.toml",
   "name": "Matsumoto University",
+  "local_name": "松本大学",
   "country": "JP",
   "website": "http://www.matsumoto-u.ac.jp/",
   "offers": [
@@ -57387,6 +57658,7 @@
  {
   "file": "schools/JP/meiji-university-of-integrative-medicine.toml",
   "name": "Meiji University of Integrative Medicine",
+  "local_name": "明治国際医療大学",
   "country": "JP",
   "website": "http://www.meiji-u.ac.jp/",
   "offers": [
@@ -57510,6 +57782,7 @@
  {
   "file": "schools/JP/meikai-university.toml",
   "name": "Meikai University",
+  "local_name": "明海大学",
   "country": "JP",
   "website": "http://www.meikai.ac.jp/",
   "offers": [
@@ -57555,6 +57828,7 @@
  {
   "file": "schools/JP/meirin-college.toml",
   "name": "Meirin College",
+  "local_name": "明倫短期大学",
   "country": "JP",
   "website": "http://www.meirin-c.ac.jp/",
   "offers": [
@@ -57581,6 +57855,7 @@
  {
   "file": "schools/JP/mejiro-university.toml",
   "name": "Mejiro University",
+  "local_name": "目白大学",
   "country": "JP",
   "website": "http://www.mejiro.ac.jp/",
   "offers": [
@@ -57642,6 +57917,7 @@
  {
   "file": "schools/JP/mimasaka-university.toml",
   "name": "Mimasaka University",
+  "local_name": "美作大学",
   "country": "JP",
   "website": "https://www.mimasaka.jp/",
   "offers": [
@@ -57668,6 +57944,7 @@
  {
   "file": "schools/JP/miyagi-gakuin-women-s-university.toml",
   "name": "Miyagi Gakuin Women's University",
+  "local_name": "宮城学院女子大学",
   "country": "JP",
   "website": "http://www.mgu.ac.jp/",
   "offers": [
@@ -57696,6 +57973,7 @@
  {
   "file": "schools/JP/morinomiya-university-of-medical-sciences.toml",
   "name": "Morinomiya University of Medical Sciences",
+  "local_name": "森ノ宮医療大学",
   "country": "JP",
   "website": "https://www.morinomiya-u.ac.jp/",
   "offers": [
@@ -57722,6 +58000,7 @@
  {
   "file": "schools/JP/nagano-university.toml",
   "name": "Nagano University",
+  "local_name": "長野大学",
   "country": "JP",
   "website": "http://www.nagano.ac.jp/",
   "offers": [
@@ -57748,6 +58027,7 @@
  {
   "file": "schools/JP/nagoya-city-university.toml",
   "name": "Nagoya City University",
+  "local_name": "名古屋市立大学",
   "country": "JP",
   "website": "http://www.nagoya-cu.ac.jp/",
   "offers": [
@@ -57812,6 +58092,7 @@
  {
   "file": "schools/JP/nagoya-institute-of-technology.toml",
   "name": "Nagoya Institute of Technology",
+  "local_name": "名古屋工業大学",
   "country": "JP",
   "website": "http://www.nitech.ac.jp/",
   "offers": [
@@ -57873,6 +58154,7 @@
  {
   "file": "schools/JP/nagoya-university-of-arts-and-sciences.toml",
   "name": "Nagoya University of Arts and Sciences",
+  "local_name": "名古屋学芸大学",
   "country": "JP",
   "website": "http://www.nuas.ac.jp/",
   "offers": [
@@ -57901,6 +58183,7 @@
  {
   "file": "schools/JP/nagoya-university-of-commerce-and-business.toml",
   "name": "Nagoya University of Commerce and Business",
+  "local_name": "名古屋商科大学",
   "country": "JP",
   "website": "http://www.nucba.ac.jp/",
   "offers": [
@@ -57945,6 +58228,7 @@
  {
   "file": "schools/JP/nagoya-university-of-economics.toml",
   "name": "Nagoya University of Economics",
+  "local_name": "名古屋経済大学",
   "country": "JP",
   "website": "http://www.nagoya-ku.ac.jp/",
   "offers": [
@@ -58006,6 +58290,7 @@
  {
   "file": "schools/JP/nagoya-university-of-foreign-studies.toml",
   "name": "Nagoya University of Foreign Studies",
+  "local_name": "名古屋外国語大学",
   "country": "JP",
   "website": "http://www.nufs.ac.jp/index.html",
   "offers": [
@@ -58058,6 +58343,7 @@
  {
   "file": "schools/JP/nara-institute-of-science-and-technology.toml",
   "name": "Nara Institute of Science and Technology",
+  "local_name": "奈良先端科学技術大学院大学",
   "country": "JP",
   "website": "https://www.naist.jp/",
   "offers": [
@@ -58108,6 +58394,7 @@
  {
   "file": "schools/JP/national-institute-of-fitness-and-sports-kanoya.toml",
   "name": "National Institute of Fitness and Sports Kanoya",
+  "local_name": "鹿屋体育大学",
   "country": "JP",
   "website": "http://www.nifs-k.ac.jp/",
   "offers": [
@@ -58133,6 +58420,7 @@
  {
   "file": "schools/JP/national-institute-of-technology-kagoshima-college.toml",
   "name": "National Institute of Technology, Kagoshima College",
+  "local_name": "鹿児島工業高等専門学校",
   "country": "JP",
   "website": "http://www.kagoshima-ct.ac.jp/",
   "offers": [
@@ -58159,6 +58447,7 @@
  {
   "file": "schools/JP/national-institute-of-technology-kisarazu-college.toml",
   "name": "National Institute of Technology, Kisarazu College",
+  "local_name": "木更津工業高等専門学校",
   "country": "JP",
   "website": "http://www.kisarazu.ac.jp/",
   "offers": [
@@ -58184,6 +58473,7 @@
  {
   "file": "schools/JP/national-institute-of-technology-kosen-gunma-college.toml",
   "name": "National Institute of Technology(KOSEN), Gunma College",
+  "local_name": "群馬工業高等専門学校",
   "country": "JP",
   "website": "http://www.gunma-ct.ac.jp/",
   "offers": [
@@ -58209,6 +58499,7 @@
  {
   "file": "schools/JP/national-university-corporation-tsukuba-university-of-technology.toml",
   "name": "National University Corporation Tsukuba University of Technology",
+  "local_name": "筑波技術大学",
   "country": "JP",
   "website": "https://www.tsukuba-tech.ac.jp/index.html",
   "offers": [
@@ -58233,6 +58524,7 @@
  {
   "file": "schools/JP/niigata-college-of-nursing.toml",
   "name": "Niigata College of Nursing",
+  "local_name": "新潟県立看護大学",
   "country": "JP",
   "website": "http://www.niigata-cn.ac.jp/index.htm",
   "offers": [
@@ -58258,6 +58550,7 @@
  {
   "file": "schools/JP/niigata-institute-of-technology.toml",
   "name": "Niigata Institute of Technology",
+  "local_name": "新潟工科大学",
   "country": "JP",
   "website": "http://www.niit.ac.jp/",
   "offers": [
@@ -58284,6 +58577,7 @@
  {
   "file": "schools/JP/niigata-university-of-health-and-welfare.toml",
   "name": "Niigata University of Health and Welfare",
+  "local_name": "新潟医療福祉大学",
   "country": "JP",
   "website": "https://www.nuhw.ac.jp/",
   "offers": [
@@ -58309,6 +58603,7 @@
  {
   "file": "schools/JP/niigata-university-of-international-and-information-studies.toml",
   "name": "Niigata University of International and Information Studies",
+  "local_name": "新潟国際情報大学",
   "country": "JP",
   "website": "http://www.nuis.ac.jp/",
   "offers": [
@@ -58353,6 +58648,7 @@
  {
   "file": "schools/JP/niigata-university-of-management.toml",
   "name": "Niigata University of Management",
+  "local_name": "新潟経営大学",
   "country": "JP",
   "website": "http://www.niigataum.ac.jp/",
   "offers": [
@@ -58379,6 +58675,7 @@
  {
   "file": "schools/JP/niigata-university-of-rehabilitation.toml",
   "name": "Niigata University of Rehabilitation",
+  "local_name": "新潟リハビリテーション大学",
   "country": "JP",
   "website": "http://nur.ac.jp/",
   "offers": [
@@ -58404,6 +58701,7 @@
  {
   "file": "schools/JP/niigata-university.toml",
   "name": "Niigata University",
+  "local_name": "新潟大学",
   "country": "JP",
   "website": "http://www.niigata-u.ac.jp/",
   "offers": [
@@ -58449,6 +58747,7 @@
  {
   "file": "schools/JP/nippon-bunri-university.toml",
   "name": "Nippon Bunri University",
+  "local_name": "日本文理大学",
   "country": "JP",
   "website": "http://www.nbu.ac.jp/",
   "offers": [
@@ -58475,6 +58774,7 @@
  {
   "file": "schools/JP/oita-university.toml",
   "name": "Oita University",
+  "local_name": "大分大学",
   "country": "JP",
   "website": "http://www.oita-u.ac.jp/",
   "offers": [
@@ -58501,6 +58801,7 @@
  {
   "file": "schools/JP/okayama-healthcare-professional-university.toml",
   "name": "Okayama Healthcare Professional University",
+  "local_name": "岡山医療専門職大学",
   "country": "JP",
   "website": "https://opu.ac.jp",
   "offers": [
@@ -58526,6 +58827,7 @@
  {
   "file": "schools/JP/okayama-university.toml",
   "name": "Okayama University",
+  "local_name": "岡山大学",
   "country": "JP",
   "website": "http://www.okayama-u.ac.jp/",
   "offers": [
@@ -58587,6 +58889,7 @@
  {
   "file": "schools/JP/okinawa-christian-university.toml",
   "name": "Okinawa Christian University",
+  "local_name": "沖縄キリスト教学院大学",
   "country": "JP",
   "website": "http://www.ocjc.ac.jp/",
   "offers": [
@@ -58613,6 +58916,7 @@
  {
   "file": "schools/JP/osaka-gakuin-university.toml",
   "name": "Osaka Gakuin University",
+  "local_name": "大阪学院大学",
   "country": "JP",
   "website": "https://www.ogu.ac.jp/",
   "offers": [
@@ -58664,6 +58968,7 @@
  {
   "file": "schools/JP/osaka-ohtani-university.toml",
   "name": "Osaka Ohtani University",
+  "local_name": "大阪大谷大学",
   "country": "JP",
   "website": "https://www.osaka-ohtani.ac.jp/",
   "offers": [
@@ -58690,6 +58995,7 @@
  {
   "file": "schools/JP/osaka-sangyo-university.toml",
   "name": "Osaka Sangyo University",
+  "local_name": "大阪産業大学",
   "country": "JP",
   "website": "http://www.osaka-sandai.ac.jp/",
   "offers": [
@@ -58734,6 +59040,7 @@
  {
   "file": "schools/JP/osaka-shoin-women-s-university.toml",
   "name": "Osaka Shoin Women's University",
+  "local_name": "大阪樟蔭女子大学",
   "country": "JP",
   "website": "http://www.osaka-shoin.ac.jp/",
   "offers": [
@@ -58759,6 +59066,7 @@
  {
   "file": "schools/JP/osaka-university-of-economics.toml",
   "name": "Osaka University of Economics",
+  "local_name": "大阪経済大学",
   "country": "JP",
   "website": "http://www.osaka-ue.ac.jp/",
   "offers": [
@@ -58802,6 +59110,7 @@
  {
   "file": "schools/JP/otaru-university-of-commerce.toml",
   "name": "Otaru University of Commerce",
+  "local_name": "小樽商科大学",
   "country": "JP",
   "website": "http://www.otaru-uc.ac.jp/",
   "offers": [
@@ -58828,6 +59137,7 @@
  {
   "file": "schools/JP/otsuma-women-s-university.toml",
   "name": "Otsuma Women's University",
+  "local_name": "大妻女子大学",
   "country": "JP",
   "website": "https://www.otsuma.ac.jp/",
   "offers": [
@@ -58854,6 +59164,7 @@
  {
   "file": "schools/JP/professional-college-of-arts-and-tourism.toml",
   "name": "Professional College of Arts and Tourism",
+  "local_name": "芸術文化観光専門職大学",
   "country": "JP",
   "website": "https://www.at-hyogo.jp",
   "offers": [
@@ -58879,6 +59190,7 @@
  {
   "file": "schools/JP/professional-university-of-information-and-management-for-innovation.toml",
   "name": "Professional University of Information and Management for Innovation",
+  "local_name": "情報経営イノベーション専門職大学",
   "country": "JP",
   "website": "https://www.i-u.ac.jp/",
   "offers": [
@@ -58906,6 +59218,7 @@
  {
   "file": "schools/JP/reitaku-university.toml",
   "name": "Reitaku University",
+  "local_name": "麗澤大学",
   "country": "JP",
   "website": "http://www.reitaku-u.ac.jp/",
   "offers": [
@@ -59014,6 +59327,7 @@
  {
   "file": "schools/JP/saga-university.toml",
   "name": "Saga University",
+  "local_name": "佐賀大学",
   "country": "JP",
   "website": "http://www.saga-u.ac.jp/",
   "offers": [
@@ -59113,6 +59427,7 @@
  {
   "file": "schools/JP/saitama-prefectural-university.toml",
   "name": "Saitama Prefectural University",
+  "local_name": "埼玉県立大学",
   "country": "JP",
   "website": "http://www.spu.ac.jp/",
   "offers": [
@@ -59139,6 +59454,7 @@
  {
   "file": "schools/JP/saku-university.toml",
   "name": "Saku University",
+  "local_name": "佐久大学",
   "country": "JP",
   "website": "http://www.saku.ac.jp/",
   "offers": [
@@ -59165,6 +59481,7 @@
  {
   "file": "schools/JP/sanyo-gakuen-university.toml",
   "name": "Sanyo Gakuen University",
+  "local_name": "山陽学園大学",
   "country": "JP",
   "website": "http://www.sguc.ac.jp/",
   "offers": [
@@ -59229,6 +59546,7 @@
  {
   "file": "schools/JP/sapporo-gakuin-university.toml",
   "name": "Sapporo Gakuin University",
+  "local_name": "札幌学院大学",
   "country": "JP",
   "website": "http://www.sgu.ac.jp/",
   "offers": [
@@ -59278,6 +59596,7 @@
  {
   "file": "schools/JP/seijo-university.toml",
   "name": "Seijo University",
+  "local_name": "成城大学",
   "country": "JP",
   "website": "http://www.seijo.ac.jp/",
   "offers": [
@@ -59322,6 +59641,7 @@
  {
   "file": "schools/JP/seirei-christopher-university.toml",
   "name": "Seirei Christopher University",
+  "local_name": "聖隷クリストファー大学",
   "country": "JP",
   "website": "https://www.seirei.ac.jp/",
   "offers": [
@@ -59348,6 +59668,7 @@
  {
   "file": "schools/JP/seiwa-gakuen-college.toml",
   "name": "Seiwa Gakuen College",
+  "local_name": "聖和学園短期大学",
   "country": "JP",
   "website": "http://www.seiwa.ac.jp/",
   "offers": [
@@ -59372,6 +59693,7 @@
  {
   "file": "schools/JP/sendai-shirayuri-women-s-college.toml",
   "name": "Sendai Shirayuri Women's College",
+  "local_name": "仙台白百合女子大学",
   "country": "JP",
   "website": "http://sendai-shirayuri.ac.jp/",
   "offers": [
@@ -59399,6 +59721,7 @@
  {
   "file": "schools/JP/senri-kinran-university.toml",
   "name": "Senri Kinran University",
+  "local_name": "千里金蘭大学",
   "country": "JP",
   "website": "https://www.kinran.ac.jp/",
   "offers": [
@@ -59424,6 +59747,7 @@
  {
   "file": "schools/JP/setouchi-vocational-college-of-tourism.toml",
   "name": "Setouchi Vocational College of Tourism",
+  "local_name": "せとうち観光専門職短期大学",
   "country": "JP",
   "website": "https://web.seto.ac.jp",
   "offers": [
@@ -59513,6 +59837,7 @@
  {
   "file": "schools/JP/shiraume-gakuen-college.toml",
   "name": "Shiraume Gakuen College",
+  "local_name": "白梅学園大学",
   "country": "JP",
   "website": "http://daigaku.shiraume.ac.jp/index.html",
   "offers": [
@@ -59538,6 +59863,7 @@
  {
   "file": "schools/JP/shizuoka-eiwa-gakuin-university.toml",
   "name": "Shizuoka Eiwa Gakuin University",
+  "local_name": "静岡英和学院大学",
   "country": "JP",
   "website": "http://www.shizuoka-eiwa.ac.jp/",
   "offers": [
@@ -59581,6 +59907,7 @@
  {
   "file": "schools/JP/shizuoka-university-of-art-and-culture.toml",
   "name": "Shizuoka University of Art and Culture",
+  "local_name": "静岡文化芸術大学",
   "country": "JP",
   "website": "http://www.suac.ac.jp/",
   "offers": [
@@ -59607,6 +59934,7 @@
  {
   "file": "schools/JP/shizuoka-university-of-welfare.toml",
   "name": "Shizuoka University of Welfare",
+  "local_name": "静岡福祉大学",
   "country": "JP",
   "website": "http://www.suw.ac.jp/",
   "offers": [
@@ -59633,6 +59961,7 @@
  {
   "file": "schools/JP/shohoku-college.toml",
   "name": "Shohoku College",
+  "local_name": "湘北短期大学",
   "country": "JP",
   "website": "http://www.shohoku.ac.jp/",
   "offers": [
@@ -59658,6 +59987,7 @@
  {
   "file": "schools/JP/shokei-gakuin-university.toml",
   "name": "Shokei Gakuin University",
+  "local_name": "尚絅学院大学",
   "country": "JP",
   "website": "http://www.shokei.jp/",
   "offers": [
@@ -59684,6 +60014,7 @@
  {
   "file": "schools/JP/shonan-kamakura-university-of-medical-sciences.toml",
   "name": "Shonan Kamakura University of Medical Sciences",
+  "local_name": "湘南鎌倉医療大学",
   "country": "JP",
   "website": "https://www.sku.ac.jp/",
   "offers": [
@@ -59710,6 +60041,7 @@
  {
   "file": "schools/JP/showa-academia-musicae.toml",
   "name": "Showa Academia Musicae",
+  "local_name": "昭和音楽大学",
   "country": "JP",
   "website": "https://www.tosei-showa-music.ac.jp/",
   "offers": [
@@ -59736,6 +60068,7 @@
  {
   "file": "schools/JP/shukutoku-university.toml",
   "name": "Shukutoku University",
+  "local_name": "淑徳大学",
   "country": "JP",
   "website": "http://www.shukutoku.ac.jp/",
   "offers": [
@@ -59762,6 +60095,7 @@
  {
   "file": "schools/JP/soka-university.toml",
   "name": "Soka University",
+  "local_name": "創価大学",
   "country": "JP",
   "website": "http://www.soka.ac.jp/",
   "offers": [
@@ -59788,6 +60122,7 @@
  {
   "file": "schools/JP/sonoda-women-s-university.toml",
   "name": "Sonoda Women's University",
+  "local_name": "園田学園女子大学",
   "country": "JP",
   "website": "http://www.sonoda-u.ac.jp/",
   "offers": [
@@ -59839,6 +60174,7 @@
  {
   "file": "schools/JP/surugadai-university.toml",
   "name": "Surugadai University",
+  "local_name": "駿河台大学",
   "country": "JP",
   "website": "http://www.surugadai.ac.jp/",
   "offers": [
@@ -59901,6 +60237,7 @@
  {
   "file": "schools/JP/suwa-university-of-science.toml",
   "name": "Suwa University of Science",
+  "local_name": "公立諏訪東京理科大学",
   "country": "JP",
   "website": "https://www.sus.ac.jp/",
   "offers": [
@@ -59945,6 +60282,7 @@
  {
   "file": "schools/JP/taisei-gakuin-university.toml",
   "name": "Taisei Gakuin University",
+  "local_name": "太成学院大学",
   "country": "JP",
   "website": "http://www.tgu.ac.jp/",
   "offers": [
@@ -60015,6 +60353,7 @@
  {
   "file": "schools/JP/tama-university.toml",
   "name": "Tama University",
+  "local_name": "多摩大学",
   "country": "JP",
   "website": "https://www.tama.ac.jp/",
   "offers": [
@@ -60040,6 +60379,7 @@
  {
   "file": "schools/JP/teikyo-heisei-university.toml",
   "name": "Teikyo Heisei University",
+  "local_name": "帝京平成大学",
   "country": "JP",
   "website": "http://www.teikyo-u.ac.jp/",
   "offers": [
@@ -60066,6 +60406,7 @@
  {
   "file": "schools/JP/tenri-university.toml",
   "name": "Tenri University",
+  "local_name": "天理大学",
   "country": "JP",
   "website": "http://www.tenri-u.ac.jp/",
   "offers": [
@@ -60109,6 +60450,7 @@
  {
   "file": "schools/JP/tezukayama-university.toml",
   "name": "Tezukayama University",
+  "local_name": "帝塚山大学",
   "country": "JP",
   "website": "http://www.tezukayama-u.ac.jp/",
   "offers": [
@@ -60134,6 +60476,7 @@
  {
   "file": "schools/JP/the-japanese-red-cross-kyushu-international-college-of-nursing.toml",
   "name": "The Japanese Red Cross Kyushu International College of Nursing",
+  "local_name": "日本赤十字九州国際看護大学",
   "country": "JP",
   "website": "http://www.jrckicn.ac.jp/",
   "offers": [
@@ -60177,6 +60520,7 @@
  {
   "file": "schools/JP/the-university-of-nagano.toml",
   "name": "The University of Nagano",
+  "local_name": "長野県立大学",
   "country": "JP",
   "website": "https://www.u-nagano.ac.jp",
   "offers": [
@@ -60285,6 +60629,7 @@
  {
   "file": "schools/JP/tohoku-fukushi-university.toml",
   "name": "Tohoku Fukushi University",
+  "local_name": "東北福祉大学",
   "country": "JP",
   "website": "http://www.tfu.ac.jp/",
   "offers": [
@@ -60310,6 +60655,7 @@
  {
   "file": "schools/JP/tohoku-seikatsu-bunka-college.toml",
   "name": "Tohoku Seikatsu Bunka College",
+  "local_name": "東北生活文化大学",
   "country": "JP",
   "website": "http://www.mishima.ac.jp/univ/",
   "offers": [
@@ -60361,6 +60707,7 @@
  {
   "file": "schools/JP/tokiwa-university.toml",
   "name": "Tokiwa University",
+  "local_name": "常磐大学",
   "country": "JP",
   "website": "http://www.tokiwa.ac.jp/",
   "offers": [
@@ -60387,6 +60734,7 @@
  {
   "file": "schools/JP/tokyo-ariake-university-of-medical-and-health-sciences.toml",
   "name": "Tokyo Ariake University of Medical and Health Sciences",
+  "local_name": "東京有明医療大学",
   "country": "JP",
   "website": "http://www.tau.ac.jp/",
   "offers": [
@@ -60413,6 +60761,7 @@
  {
   "file": "schools/JP/tokyo-management-university.toml",
   "name": "Tokyo Management University",
+  "local_name": "東京経営大学",
   "country": "JP",
   "website": "https://tokyomanagement-u.ac.jp/",
   "offers": [
@@ -60439,6 +60788,7 @@
  {
   "file": "schools/JP/tokyo-seitoku-university.toml",
   "name": "Tokyo Seitoku University",
+  "local_name": "東京成徳大学",
   "country": "JP",
   "website": "http://www.tsu.ac.jp",
   "offers": [
@@ -60491,6 +60841,7 @@
  {
   "file": "schools/JP/tokyo-university-of-marine-science-and-technology.toml",
   "name": "Tokyo University of Marine Science and Technology",
+  "local_name": "東京海洋大学",
   "country": "JP",
   "website": "https://www.kaiyodai.ac.jp/",
   "offers": [
@@ -60538,6 +60889,7 @@
  {
   "file": "schools/JP/tottori-university-of-environmental-studies.toml",
   "name": "Tottori University of Environmental Studies",
+  "local_name": "公立鳥取環境大学",
   "country": "JP",
   "website": "http://www.kankyo-u.ac.jp/",
   "offers": [
@@ -60564,6 +60916,7 @@
  {
   "file": "schools/JP/toyama-national-college-of-technology.toml",
   "name": "Toyama National College of Technology",
+  "local_name": "富山高等専門学校",
   "country": "JP",
   "website": "http://www.nc-toyama.ac.jp/c5/",
   "offers": [
@@ -60589,6 +60942,7 @@
  {
   "file": "schools/JP/toyama-university-of-international-studies.toml",
   "name": "Toyama University of International Studies",
+  "local_name": "富山国際大学",
   "country": "JP",
   "website": "http://www.tuins.ac.jp/",
   "offers": [
@@ -60650,6 +61004,7 @@
  {
   "file": "schools/JP/toyohashi-university-of-technology.toml",
   "name": "Toyohashi University of Technology",
+  "local_name": "豊橋技術科学大学",
   "country": "JP",
   "website": "http://www.tut.ac.jp/",
   "offers": [
@@ -60676,6 +61031,7 @@
  {
   "file": "schools/JP/tsukuba-international-university.toml",
   "name": "Tsukuba International University",
+  "local_name": "つくば国際大学",
   "country": "JP",
   "website": "https://www.tius.ac.jp/",
   "offers": [
@@ -60701,6 +61057,7 @@
  {
   "file": "schools/JP/university-of-fukui.toml",
   "name": "University of Fukui",
+  "local_name": "福井大学",
   "country": "JP",
   "website": "http://www.u-fukui.ac.jp/",
   "offers": [
@@ -60727,6 +61084,7 @@
  {
   "file": "schools/JP/university-of-niigata-prefecture.toml",
   "name": "University of Niigata Prefecture",
+  "local_name": "新潟県立大学",
   "country": "JP",
   "website": "http://www.unii.ac.jp/",
   "offers": [
@@ -60753,6 +61111,7 @@
  {
   "file": "schools/JP/university-of-the-sacred-heart-tokyo.toml",
   "name": "University of the Sacred Heart Tokyo",
+  "local_name": "聖心女子大学",
   "country": "JP",
   "website": "http://www.u-sacred-heart.ac.jp/",
   "offers": [
@@ -60779,6 +61138,7 @@
  {
   "file": "schools/JP/urawa-university.toml",
   "name": "Urawa University",
+  "local_name": "浦和大学",
   "country": "JP",
   "website": "http://www.urawa.ac.jp/",
   "offers": [
@@ -60867,6 +61227,7 @@
  {
   "file": "schools/JP/yamagata-prefectural-yonezawa-university-of-nutrition-sciences.toml",
   "name": "Yamagata Prefectural Yonezawa University of Nutrition Sciences",
+  "local_name": "山形県立米沢栄養大学",
   "country": "JP",
   "website": "http://www.u.yone.ac.jp/",
   "offers": [
@@ -60936,6 +61297,7 @@
  {
   "file": "schools/JP/yamanashi-eiwa-college.toml",
   "name": "Yamanashi Eiwa College",
+  "local_name": "山梨英和大学",
   "country": "JP",
   "website": "http://www.yamanashi-eiwa.ac.jp",
   "offers": [
@@ -61004,6 +61366,7 @@
  {
   "file": "schools/JP/yamanashi-university.toml",
   "name": "Yamanashi University",
+  "local_name": "山梨大学",
   "country": "JP",
   "website": "http://www.yamanashi.ac.jp/",
   "offers": [
@@ -61030,6 +61393,7 @@
  {
   "file": "schools/JP/yamano-college-of-aesthetics.toml",
   "name": "Yamano College of Aesthetics",
+  "local_name": "山野美容芸術短期大学",
   "country": "JP",
   "website": "http://www.yamano.ac.jp/",
   "offers": [
@@ -61055,6 +61419,7 @@
  {
   "file": "schools/JP/yasuda-women-s-university.toml",
   "name": "Yasuda Women's University",
+  "local_name": "安田女子大学",
   "country": "JP",
   "website": "http://www.yasuda-u.ac.jp/",
   "offers": [
@@ -61081,6 +61446,7 @@
  {
   "file": "schools/JP/yokohama-city-university.toml",
   "name": "Yokohama City University",
+  "local_name": "横浜市立大学",
   "country": "JP",
   "website": "http://www.yokohama-cu.ac.jp/",
   "offers": [
@@ -61239,6 +61605,7 @@
  {
   "file": "schools/JP/zen-university.toml",
   "name": "ZEN University",
+  "local_name": "ZEN大学",
   "country": "JP",
   "website": "https://zen.ac.jp/",
   "offers": [
@@ -61329,6 +61696,7 @@
  {
   "file": "schools/KH/royal-university-of-phnom-penh.toml",
   "name": "Royal University of Phnom Penh",
+  "local_name": "សាកលវិទ្យាល័យភូមិន្ទភ្នំពេញ",
   "country": "KH",
   "website": "http://www.rupp.edu.kh/",
   "offers": [
@@ -61355,6 +61723,7 @@
  {
   "file": "schools/KR/baewha-women-s-university.toml",
   "name": "Baewha Women's University",
+  "local_name": "배화여자대학교",
   "country": "KR",
   "website": "http://www.baewha.ac.kr/",
   "offers": [
@@ -61399,6 +61768,7 @@
  {
   "file": "schools/KR/catholic-university-of-korea.toml",
   "name": "Catholic University of Korea",
+  "local_name": "가톨릭대학교",
   "country": "KR",
   "website": "http://www.cuk.ac.kr/",
   "offers": [
@@ -61459,6 +61829,7 @@
  {
   "file": "schools/KR/catholic-university-of-pusan.toml",
   "name": "Catholic University of Pusan",
+  "local_name": "부산가톨릭대학교",
   "country": "KR",
   "website": "https://www.cup.ac.kr/",
   "offers": [
@@ -61537,6 +61908,7 @@
  {
   "file": "schools/KR/chuncheon-national-university-of-education.toml",
   "name": "Chuncheon National University of Education",
+  "local_name": "춘천교육대학교",
   "country": "KR",
   "website": "https://www.cnue.ac.kr/",
   "offers": [
@@ -61563,6 +61935,7 @@
  {
   "file": "schools/KR/chungbuk-national-university.toml",
   "name": "Chungbuk National University",
+  "local_name": "충북대학교",
   "country": "KR",
   "website": "https://www.cbnu.ac.kr/",
   "offers": [
@@ -61589,6 +61962,7 @@
  {
   "file": "schools/KR/daegu-national-university-of-education.toml",
   "name": "Daegu National University of Education",
+  "local_name": "대구교육대학교",
   "country": "KR",
   "website": "http://www.dnue.ac.kr/",
   "offers": [
@@ -61633,6 +62007,7 @@
  {
   "file": "schools/KR/daejeon-health-institute-of-technology.toml",
   "name": "Daejeon Health Institute of Technology",
+  "local_name": "대전보건대학교",
   "country": "KR",
   "website": "http://www.hit.ac.kr",
   "offers": [
@@ -61722,6 +62097,7 @@
  {
   "file": "schools/KR/dongduk-women-s-university.toml",
   "name": "Dongduk Women's University",
+  "local_name": "동덕여자대학교",
   "country": "KR",
   "website": "http://www.dongduk.ac.kr/",
   "offers": [
@@ -61748,6 +62124,7 @@
  {
   "file": "schools/KR/dongyang-university.toml",
   "name": "Dongyang University",
+  "local_name": "동양대학교",
   "country": "KR",
   "website": "http://www.dyu.ac.kr/",
   "offers": [
@@ -61773,6 +62150,7 @@
  {
   "file": "schools/KR/ewha-womans-university.toml",
   "name": "Ewha Womans University",
+  "local_name": "이화여자대학교",
   "country": "KR",
   "website": "http://www.ewha.ac.kr/",
   "offers": [
@@ -61798,6 +62176,7 @@
  {
   "file": "schools/KR/gangdong-university.toml",
   "name": "Gangdong University",
+  "local_name": "강동대학교",
   "country": "KR",
   "website": "http://www.gangdong.ac.kr/",
   "offers": [
@@ -61842,6 +62221,7 @@
  {
   "file": "schools/KR/gyeonggi-university-of-science-and-technology.toml",
   "name": "Gyeonggi University of Science and Technology",
+  "local_name": "경기과학기술대학교",
   "country": "KR",
   "website": "http://www.gtec.ac.kr/",
   "offers": [
@@ -61868,6 +62248,7 @@
  {
   "file": "schools/KR/hannam-university.toml",
   "name": "Hannam University",
+  "local_name": "한남대학교",
   "country": "KR",
   "website": "http://www.hannam.ac.kr/",
   "offers": [
@@ -61894,6 +62275,7 @@
  {
   "file": "schools/KR/hansei-university.toml",
   "name": "Hansei University",
+  "local_name": "한세대학교",
   "country": "KR",
   "website": "http://www.hansei.ac.kr/",
   "offers": [
@@ -61920,6 +62302,7 @@
  {
   "file": "schools/KR/hanyang-cyber-university.toml",
   "name": "Hanyang Cyber University",
+  "local_name": "한양사이버대학교",
   "country": "KR",
   "website": "https://www.hycu.ac.kr",
   "offers": [
@@ -61946,6 +62329,7 @@
  {
   "file": "schools/KR/hoseo-university.toml",
   "name": "Hoseo University",
+  "local_name": "호서대학교",
   "country": "KR",
   "website": "http://www.hoseo.ac.kr/",
   "offers": [
@@ -61990,6 +62374,7 @@
  {
   "file": "schools/KR/kangnam-university.toml",
   "name": "Kangnam University",
+  "local_name": "강남대학교",
   "country": "KR",
   "website": "http://www.kangnam.ac.kr/",
   "offers": [
@@ -62016,6 +62401,7 @@
  {
   "file": "schools/KR/kangwon-national-university.toml",
   "name": "Kangwon National University",
+  "local_name": "강원대학교",
   "country": "KR",
   "website": "http://www.kangwon.ac.kr/",
   "offers": [
@@ -62042,6 +62428,7 @@
  {
   "file": "schools/KR/kookje-college.toml",
   "name": "Kookje College",
+  "local_name": "국제대학교",
   "country": "KR",
   "website": "http://www.kookje.ac.kr",
   "offers": [
@@ -62155,6 +62542,7 @@
  {
   "file": "schools/KR/mokpo-national-university.toml",
   "name": "Mokpo National University",
+  "local_name": "국립목포대학교",
   "country": "KR",
   "website": "http://www.mokpo.ac.kr/",
   "offers": [
@@ -62180,6 +62568,7 @@
  {
   "file": "schools/KR/sahmyook-university.toml",
   "name": "Sahmyook University",
+  "local_name": "삼육대학교",
   "country": "KR",
   "website": "http://www.syu.ac.kr/",
   "offers": [
@@ -62206,6 +62595,7 @@
  {
   "file": "schools/KR/seojeong-university.toml",
   "name": "Seojeong University",
+  "local_name": "서정대학교",
   "country": "KR",
   "website": "https://www.seojeong.ac.kr/",
   "offers": [
@@ -62276,6 +62666,7 @@
  {
   "file": "schools/KR/seoul-national-university.toml",
   "name": "Seoul National University",
+  "local_name": "서울대학교",
   "country": "KR",
   "website": "http://www.snu.ac.kr/",
   "offers": [
@@ -62533,6 +62924,7 @@
  {
   "file": "schools/KR/sungwoon-university.toml",
   "name": "Sungwoon University",
+  "local_name": "성운대학교",
   "country": "KR",
   "website": "https://www.sw.ac.kr/",
   "offers": [
@@ -62560,6 +62952,7 @@
  {
   "file": "schools/KR/suwon-university.toml",
   "name": "Suwon University",
+  "local_name": "수원대학교",
   "country": "KR",
   "website": "http://www.suwon.ac.kr/",
   "offers": [
@@ -62604,6 +62997,7 @@
  {
   "file": "schools/KR/tongwon-college.toml",
   "name": "Tongwon College",
+  "local_name": "동원대학교",
   "country": "KR",
   "website": "http://www.tw.ac.kr",
   "offers": [
@@ -62665,6 +63059,7 @@
  {
   "file": "schools/KR/ulsan-national-institute-of-science-and-technology.toml",
   "name": "Ulsan National Institute of Science and Technology",
+  "local_name": "울산과학기술원",
   "country": "KR",
   "website": "https://www.unist.ac.kr/",
   "offers": [
@@ -62691,6 +63086,7 @@
  {
   "file": "schools/KW/american-university-of-kuwait.toml",
   "name": "American University of Kuwait",
+  "local_name": "الجامعة الأمريكية في الكويت",
   "country": "KW",
   "website": "http://www.auk.edu.kw/",
   "offers": [
@@ -62734,6 +63130,7 @@
  {
   "file": "schools/KW/american-university-of-the-middle-east.toml",
   "name": "American University of the Middle East",
+  "local_name": "جامعة الشرق الأوسط الأمريكية",
   "country": "KW",
   "website": "http://www.aum.edu.kw/",
   "offers": [
@@ -62842,6 +63239,7 @@
  {
   "file": "schools/KZ/l-n-gumilyov-eurasian-national-university.toml",
   "name": "L.N. Gumilyov Eurasian National University",
+  "local_name": "Еуразия ұлттық университеті",
   "country": "KZ",
   "website": "https://www.enu.kz/",
   "offers": [
@@ -62867,6 +63265,7 @@
  {
   "file": "schools/LB/american-university-of-technology.toml",
   "name": "American University of Technology",
+  "local_name": "الجامعة الأمريكية للتكنولوجيا",
   "country": "LB",
   "website": "http://www.aut.edu/",
   "offers": [
@@ -62918,6 +63317,7 @@
  {
   "file": "schools/LI/private-university-in-the-principality-of-liechtenstein.toml",
   "name": "Private University in the Principality of Liechtenstein",
+  "local_name": "Private Universität im Fürstentum Liechtenstein",
   "country": "LI",
   "website": "https://www.ufl.li/",
   "offers": [
@@ -63073,6 +63473,7 @@
  {
   "file": "schools/LT/ism-university-of-management-and-economics.toml",
   "name": "ISM University of Management and Economics",
+  "local_name": "ISM Vadybos ir ekonomikos universitetas",
   "country": "LT",
   "website": "http://www.ism.lt/",
   "offers": [
@@ -63142,6 +63543,7 @@
  {
   "file": "schools/LT/mykolas-romeris-university.toml",
   "name": "Mykolas Romeris University",
+  "local_name": "Mykolo Romerio universitetas",
   "country": "LT",
   "website": "http://www.mruni.eu/",
   "offers": [
@@ -63186,6 +63588,7 @@
  {
   "file": "schools/LT/vilnius-academy-of-arts.toml",
   "name": "Vilnius Academy of Arts",
+  "local_name": "Vilniaus dailės akademija",
   "country": "LT",
   "website": "https://www.vda.lt/",
   "offers": [
@@ -63312,6 +63715,7 @@
  {
   "file": "schools/LV/jazeps-vitols-latvian-academy-of-music.toml",
   "name": "Jāzeps Vītols Latvian Academy of Music",
+  "local_name": "Jāzepa Vītola Latvijas Mūzikas akadēmija",
   "country": "LV",
   "website": "https://www.jvlma.lv/",
   "offers": [
@@ -63382,6 +63786,7 @@
  {
   "file": "schools/MA/al-akhawayn-university.toml",
   "name": "Al Akhawayn University",
+  "local_name": "جامعة الأخوين",
   "country": "MA",
   "website": "http://www.aui.ma/",
   "offers": [
@@ -63458,6 +63863,7 @@
  {
   "file": "schools/MK/university-american-college-skopje.toml",
   "name": "University American College Skopje",
+  "local_name": "Универзитет Американ Колеџ Скопје",
   "country": "MK",
   "website": "http://www.uacs.edu.mk/",
   "offers": [
@@ -63508,6 +63914,7 @@
  {
   "file": "schools/MN/otgontenger-university.toml",
   "name": "Otgontenger University",
+  "local_name": "Отгонтэнгэр Их Сургууль",
   "country": "MN",
   "website": "http://www.otgontenger.edu.mn/",
   "offers": [
@@ -63532,6 +63939,7 @@
  {
   "file": "schools/MO/macau-university-of-science-and-technology.toml",
   "name": "Macau University of Science and Technology",
+  "local_name": "澳門科技大學",
   "country": "MO",
   "website": "http://www.must.edu.mo/",
   "offers": [
@@ -63652,6 +64060,7 @@
  {
   "file": "schools/MX/polytechnic-university-of-puebla.toml",
   "name": "Polytechnic University of Puebla",
+  "local_name": "Universidad Politécnica de Puebla",
   "country": "MX",
   "website": "http://www.uppuebla.edu.mx/",
   "offers": [
@@ -64423,6 +64832,7 @@
  {
   "file": "schools/MY/help-university.toml",
   "name": "HELP University",
+  "local_name": "Universiti HELP",
   "country": "MY",
   "website": "https://www.help.edu.my/",
   "offers": [
@@ -65017,6 +65427,7 @@
  {
   "file": "schools/MY/wawasan-open-university.toml",
   "name": "Wawasan Open University",
+  "local_name": "Universiti Terbuka Wawasan",
   "country": "MY",
   "website": "http://www.wou.edu.my/",
   "offers": [
@@ -66445,6 +66856,7 @@
  {
   "file": "schools/NO/nord-university.toml",
   "name": "Nord University",
+  "local_name": "Nord universitet",
   "country": "NO",
   "website": "https://www.nord.no/",
   "offers": [
@@ -66536,6 +66948,7 @@
  {
   "file": "schools/NO/norwegian-university-of-life-sciences.toml",
   "name": "Norwegian University of Life Sciences",
+  "local_name": "Norges miljø- og biovitenskapelige universitet",
   "country": "NO",
   "website": "http://www.nmbu.no/",
   "offers": [
@@ -66562,6 +66975,7 @@
  {
   "file": "schools/NO/norwegian-university-of-science-and-technology.toml",
   "name": "Norwegian University of Science and Technology",
+  "local_name": "NTNU",
   "country": "NO",
   "website": "https://www.ntnu.no/",
   "offers": [
@@ -66799,6 +67213,7 @@
  {
   "file": "schools/NO/rudolf-steiner-university-college.toml",
   "name": "Rudolf Steiner University College",
+  "local_name": "Steinerhøyskolen",
   "country": "NO",
   "website": "http://www.steinerhoyskolen.no",
   "offers": [
@@ -66825,6 +67240,7 @@
  {
   "file": "schools/NO/university-of-agder.toml",
   "name": "University of Agder",
+  "local_name": "Universitetet i Agder",
   "country": "NO",
   "website": "https://www.uia.no/",
   "offers": [
@@ -67763,6 +68179,7 @@
  {
   "file": "schools/OM/national-university-of-science-and-technology.toml",
   "name": "National University of Science and Technology",
+  "local_name": "الجامعة الوطنية للعلوم والتكنولوجيا",
   "country": "OM",
   "website": "https://nu.edu.om/",
   "offers": [
@@ -67787,6 +68204,7 @@
  {
   "file": "schools/OM/sohar-university.toml",
   "name": "Sohar University",
+  "local_name": "جامعة صحار",
   "country": "OM",
   "website": "https://www.su.edu.om/",
   "offers": [
@@ -67883,6 +68301,7 @@
  {
   "file": "schools/PA/isae-university.toml",
   "name": "ISAE University",
+  "local_name": "ISAE Universidad",
   "country": "PA",
   "website": "https://www.isaeuniversidad.ac.pa/",
   "offers": [
@@ -67909,6 +68328,7 @@
  {
   "file": "schools/PE/cayetano-heredia-university.toml",
   "name": "Cayetano Heredia University",
+  "local_name": "Universidad Peruana Cayetano Heredia",
   "country": "PE",
   "website": "http://www.cayetano.edu.pe/",
   "offers": [
@@ -67935,6 +68355,7 @@
  {
   "file": "schools/PE/esan-university.toml",
   "name": "ESAN University",
+  "local_name": "Universidad ESAN",
   "country": "PE",
   "website": "http://www.ue.edu.pe/",
   "offers": [
@@ -67987,6 +68408,7 @@
  {
   "file": "schools/PE/private-university-of-the-north.toml",
   "name": "Private University of the North",
+  "local_name": "Universidad Privada del Norte",
   "country": "PE",
   "website": "http://www.upn.edu.pe",
   "offers": [
@@ -69321,6 +69743,7 @@
  {
   "file": "schools/PL/adam-mickiewicz-university-of-poznan.toml",
   "name": "Adam Mickiewicz University of Poznan",
+  "local_name": "Uniwersytet im. Adama Mickiewicza w Poznaniu",
   "country": "PL",
   "website": "http://www.amu.edu.pl/",
   "offers": [
@@ -69373,6 +69796,7 @@
  {
   "file": "schools/PL/agricultural-university-of-krakow.toml",
   "name": "Agricultural University of Kraków",
+  "local_name": "Uniwersytet Rolniczy im. Hugona Kołłątaja w Krakowie",
   "country": "PL",
   "website": "https://urk.edu.pl/",
   "offers": [
@@ -69479,6 +69903,7 @@
  {
   "file": "schools/PL/cardinal-stefan-wyszynski-university-in-warsaw.toml",
   "name": "Cardinal Stefan Wyszynski University in Warsaw",
+  "local_name": "Uniwersytet Kardynała Stefana Wyszyńskiego w Warszawie",
   "country": "PL",
   "website": "http://www.uksw.edu.pl/",
   "offers": [
@@ -69618,6 +70043,7 @@
  {
   "file": "schools/PL/jan-kochanowski-university.toml",
   "name": "Jan Kochanowski University",
+  "local_name": "Uniwersytet Jana Kochanowskiego w Kielcach",
   "country": "PL",
   "website": "http://www.ujk.edu.pl/",
   "offers": [
@@ -69937,6 +70363,7 @@
  {
   "file": "schools/PL/university-of-gdansk.toml",
   "name": "University of Gdańsk",
+  "local_name": "Uniwersytet Gdański",
   "country": "PL",
   "website": "https://www.ug.edu.pl/",
   "offers": [
@@ -70102,6 +70529,7 @@
  {
   "file": "schools/PL/west-pomeranian-university-of-technology-in-szczecin.toml",
   "name": "West Pomeranian University of Technology in Szczecin",
+  "local_name": "Zachodniopomorski Uniwersytet Technologiczny w Szczecinie",
   "country": "PL",
   "website": "http://www.zut.edu.pl/",
   "offers": [
@@ -70178,6 +70606,7 @@
  {
   "file": "schools/PR/universidad-de-puerto-rico-arecibo.toml",
   "name": "Universidad de Puerto Rico, Arecibo",
+  "local_name": "Universidad de Puerto Rico en Arecibo",
   "country": "PR",
   "website": "http://www.upra.edu/",
   "offers": [
@@ -70271,6 +70700,7 @@
  {
   "file": "schools/PS/an-najah-national-university.toml",
   "name": "An-Najah National University",
+  "local_name": "جامعة النجاح الوطنية",
   "country": "PS",
   "website": "http://www.najah.edu/",
   "offers": [
@@ -71023,6 +71453,7 @@
  {
   "file": "schools/QA/hamad-bin-khalifa-university.toml",
   "name": "Hamad Bin Khalifa University",
+  "local_name": "جامعة حمد بن خليفة",
   "country": "QA",
   "website": "https://www.hbku.edu.qa/",
   "offers": [
@@ -71093,6 +71524,7 @@
  {
   "file": "schools/QA/university-of-doha-for-science-and-technology.toml",
   "name": "University of Doha for Science and Technology",
+  "local_name": "جامعة الدوحة للعلوم والتكنولوجيا",
   "country": "QA",
   "website": "https://www.udst.edu.qa/",
   "offers": [
@@ -71118,6 +71550,7 @@
  {
   "file": "schools/RE/university-of-la-reunion.toml",
   "name": "University of La Réunion",
+  "local_name": "Université de La Réunion",
   "country": "RE",
   "website": "http://www.univ-reunion.fr/",
   "offers": [
@@ -71170,6 +71603,7 @@
  {
   "file": "schools/RO/agora-university.toml",
   "name": "Agora University",
+  "local_name": "Universitatea Agora",
   "country": "RO",
   "website": "http://univagora.ro/",
   "offers": [
@@ -71196,6 +71630,7 @@
  {
   "file": "schools/RO/art-and-design-university-of-cluj-napoca.toml",
   "name": "Art and Design University of Cluj-Napoca",
+  "local_name": "Universitatea de Artă și Design",
   "country": "RO",
   "website": "http://www.uad.ro/",
   "offers": [
@@ -71298,6 +71733,7 @@
  {
   "file": "schools/RO/maritime-university.toml",
   "name": "Maritime University",
+  "local_name": "Universitatea Maritimă",
   "country": "RO",
   "website": "https://cmu-edu.eu/",
   "offers": [
@@ -71426,6 +71862,7 @@
  {
   "file": "schools/RO/roman-catholic-theological-institute-of-iasi.toml",
   "name": "Roman Catholic Theological Institute of Iași",
+  "local_name": "Institutul Teologic Romano-Catolic din Iași",
   "country": "RO",
   "website": "http://www.itrc.ro/",
   "offers": [
@@ -71450,6 +71887,7 @@
  {
   "file": "schools/RO/romanian-american-university.toml",
   "name": "Romanian-American University",
+  "local_name": "Universitatea Româno-Americană",
   "country": "RO",
   "website": "http://www.rau.ro/",
   "offers": [
@@ -71493,6 +71931,7 @@
  {
   "file": "schools/RO/sapientia-university.toml",
   "name": "Sapientia University",
+  "local_name": "Universitatea Sapientia",
   "country": "RO",
   "website": "http://www.sapientia.ro",
   "offers": [
@@ -71533,6 +71972,7 @@
  {
   "file": "schools/RO/spiru-haret-university.toml",
   "name": "Spiru Haret University",
+  "local_name": "Universitatea Spiru Haret",
   "country": "RO",
   "website": "http://www.spiruharet.ro/",
   "offers": [
@@ -71559,6 +71999,7 @@
  {
   "file": "schools/RO/technical-university-of-cluj-napoca.toml",
   "name": "Technical University of Cluj-Napoca",
+  "local_name": "Universitatea Tehnică Cluj-Napoca",
   "country": "RO",
   "website": "http://www.utcluj.ro/",
   "offers": [
@@ -71644,6 +72085,7 @@
  {
   "file": "schools/RO/tibiscus-university-of-timisoara.toml",
   "name": "Tibiscus University of Timișoara",
+  "local_name": "Universitatea Tibiscus",
   "country": "RO",
   "website": "https://tibiscus.ro/",
   "offers": [
@@ -71829,6 +72271,7 @@
  {
   "file": "schools/RO/university-of-agronomic-sciences-and-veterinary-medicine-of-bucharest.toml",
   "name": "University of Agronomic Sciences and Veterinary Medicine of Bucharest",
+  "local_name": "Universitatea de Științe Agronomice și Medicină Veterinară din București",
   "country": "RO",
   "website": "http://www.usamv.ro/",
   "offers": [
@@ -71932,6 +72375,7 @@
  {
   "file": "schools/RO/university-of-iasi.toml",
   "name": "University of Iasi",
+  "local_name": "Universitatea Alexandru Ioan Cuza",
   "country": "RO",
   "website": "http://www.uaic.ro/",
   "offers": [
@@ -72065,6 +72509,7 @@
  {
   "file": "schools/RO/university-of-oradea.toml",
   "name": "University of Oradea",
+  "local_name": "Universitatea din Oradea",
   "country": "RO",
   "website": "http://www.uoradea.ro/",
   "offers": [
@@ -72166,6 +72611,7 @@
  {
   "file": "schools/RO/university-oil-gas-ploiesti.toml",
   "name": "University Oil- Gas Ploiesti",
+  "local_name": "Universitatea Petrol-Gaze din Ploiești",
   "country": "RO",
   "website": "http://www.upg-ploiesti.ro/",
   "offers": [
@@ -72236,6 +72682,7 @@
  {
   "file": "schools/RS/college-of-professional-studies-for-information-technologies-belgrade.toml",
   "name": "College of Professional Studies for Information Technologies Belgrade",
+  "local_name": "Висока школа струковних студија за информационе технологије Београд",
   "country": "RS",
   "website": "https://www.its.edu.rs/",
   "offers": [
@@ -72261,6 +72708,7 @@
  {
   "file": "schools/RS/singidunum-university.toml",
   "name": "Singidunum University",
+  "local_name": "Универзитет Сингидунум",
   "country": "RS",
   "website": "https://www.singidunum.ac.rs/",
   "offers": [
@@ -72330,6 +72778,7 @@
  {
   "file": "schools/RS/university-of-pristina.toml",
   "name": "University of Priština",
+  "local_name": "Универзитет у Приштини",
   "country": "RS",
   "website": "http://www.pr.ac.rs/",
   "offers": [
@@ -72452,6 +72901,7 @@
  {
   "file": "schools/RU/baikal-state-university.toml",
   "name": "Baikal State University",
+  "local_name": "Байкальский государственный университет",
   "country": "RU",
   "website": "http://bgu.ru",
   "offers": [
@@ -72478,6 +72928,7 @@
  {
   "file": "schools/RU/belgorod-state-technological-university.toml",
   "name": "Belgorod State Technological University",
+  "local_name": "Белгородский государственный технологический университет имени В. Г. Шухова",
   "country": "RU",
   "website": "http://www.bstu.ru/",
   "offers": [
@@ -72504,6 +72955,7 @@
  {
   "file": "schools/RU/blagoveshchensk-state-pedagogical-university.toml",
   "name": "Blagoveshchensk State Pedagogical University",
+  "local_name": "Благовещенский государственный педагогический университет",
   "country": "RU",
   "website": "http://www.bgpu.ru/",
   "offers": [
@@ -72565,6 +73017,7 @@
  {
   "file": "schools/RU/bryansk-state-university.toml",
   "name": "Bryansk State University",
+  "local_name": "Брянский государственный университет имени академика И. Г. Петровского",
   "country": "RU",
   "website": "http://www.brgu.ru/",
   "offers": [
@@ -72590,6 +73043,7 @@
  {
   "file": "schools/RU/buryat-state-university.toml",
   "name": "Buryat State University",
+  "local_name": "Бурятский государственный университет",
   "country": "RU",
   "website": "http://www.bsu.ru/",
   "offers": [
@@ -72614,6 +73068,7 @@
  {
   "file": "schools/RU/chelyabinsk-state-university.toml",
   "name": "Chelyabinsk State University",
+  "local_name": "Челябинский государственный университет",
   "country": "RU",
   "website": "http://www.csu.ru/",
   "offers": [
@@ -72639,6 +73094,7 @@
  {
   "file": "schools/RU/dobrolyubov-linguistics-university-of-nizhny-novgorod.toml",
   "name": "Dobrolyubov Linguistics University of Nizhny Novgorod",
+  "local_name": "Нижегородский государственный лингвистический университет им. Н. А. Добролюбова",
   "country": "RU",
   "website": "http://www.lunn.ru/",
   "offers": [
@@ -72665,6 +73121,7 @@
  {
   "file": "schools/RU/don-state-technical-university.toml",
   "name": "Don State Technical University",
+  "local_name": "Донской государственный технический университет",
   "country": "RU",
   "website": "https://donstu.ru/",
   "offers": [
@@ -72735,6 +73192,7 @@
  {
   "file": "schools/RU/immanuel-kant-baltic-federal-university.toml",
   "name": "Immanuel Kant Baltic Federal University",
+  "local_name": "Балтийский федеральный университет имени Иммануила Канта",
   "country": "RU",
   "website": "https://www.kantiana.ru/",
   "offers": [
@@ -72760,6 +73218,7 @@
  {
   "file": "schools/RU/innopolis-university.toml",
   "name": "Innopolis University",
+  "local_name": "Университет Иннополис",
   "country": "RU",
   "website": "https://innopolis.university/",
   "offers": [
@@ -72811,6 +73270,7 @@
  {
   "file": "schools/RU/irkutsk-state-agrarian-university-named-after-a-a-ezhevsky.toml",
   "name": "Irkutsk State Agrarian University named after A.A. Ezhevsky",
+  "local_name": "Иркутский государственный аграрный университет имени А.А. Ежевского",
   "country": "RU",
   "website": "https://irsau.ru/",
   "offers": [
@@ -72863,6 +73323,7 @@
  {
   "file": "schools/RU/k-g-razumovsky-moscow-state-university-of-technology-and-management.toml",
   "name": "K.G. Razumovsky Moscow State University of Technology and Management",
+  "local_name": "Московский государственный университет технологий и управления",
   "country": "RU",
   "website": "https://www.mgutm.ru/",
   "offers": [
@@ -72906,6 +73367,7 @@
  {
   "file": "schools/RU/kadyrov-chechen-state-university.toml",
   "name": "Kadyrov Chechen State University",
+  "local_name": "Чеченский государственный университет им. А.А. Кадырова",
   "country": "RU",
   "website": "http://www.chesu.ru",
   "offers": [
@@ -72930,6 +73392,7 @@
  {
   "file": "schools/RU/kaliningrad-state-technical-university.toml",
   "name": "Kaliningrad State Technical University",
+  "local_name": "Калининградский государственный технический университет",
   "country": "RU",
   "website": "https://klgtu.ru/",
   "offers": [
@@ -72981,6 +73444,7 @@
  {
   "file": "schools/RU/moscow-polytechnic-university.toml",
   "name": "Moscow Polytechnic University",
+  "local_name": "Московский политехнический университет",
   "country": "RU",
   "website": "http://www.mospolytech.ru/index.php?eng",
   "offers": [
@@ -73066,6 +73530,7 @@
  {
   "file": "schools/RU/moscow-state-technical-university-of-civil-aviation.toml",
   "name": "Moscow State Technical University of Civil Aviation",
+  "local_name": "Московский государственный технический университет гражданской авиации",
   "country": "RU",
   "website": "http://www.mstuca.ru/",
   "offers": [
@@ -73092,6 +73557,7 @@
  {
   "file": "schools/RU/moscow-university-for-the-humanities.toml",
   "name": "Moscow University for the Humanities",
+  "local_name": "Московский гуманитарный университет",
   "country": "RU",
   "website": "https://mosgu.ru/",
   "offers": [
@@ -73117,6 +73583,7 @@
  {
   "file": "schools/RU/nizhny-novgorod-state-pedagogical-university.toml",
   "name": "Nizhny Novgorod State Pedagogical University",
+  "local_name": "Мининский университет",
   "country": "RU",
   "website": "http://www.mininuniver.ru",
   "offers": [
@@ -73142,6 +73609,7 @@
  {
   "file": "schools/RU/nizhny-novgorod-state-technical-university.toml",
   "name": "Nizhny Novgorod State Technical University",
+  "local_name": "Нижегородский государственный технический университет",
   "country": "RU",
   "website": "http://nntu.ru/",
   "offers": [
@@ -73186,6 +73654,7 @@
  {
   "file": "schools/RU/northern-arctic-federal-university.toml",
   "name": "Northern (Arctic) Federal University",
+  "local_name": "Северный (Арктический) федеральный университет имени М. В. Ломоносова",
   "country": "RU",
   "website": "https://www.narfu.ru/",
   "offers": [
@@ -73211,6 +73680,7 @@
  {
   "file": "schools/RU/novosibirsk-state-technical-university.toml",
   "name": "Novosibirsk State Technical University",
+  "local_name": "Новосибирский государственный технический университет",
   "country": "RU",
   "website": "http://www.nstu.ru/",
   "offers": [
@@ -73289,6 +73759,7 @@
  {
   "file": "schools/RU/pacific-national-university.toml",
   "name": "Pacific National University",
+  "local_name": "Тихоокеанский государственный университет",
   "country": "RU",
   "website": "https://togudv.ru/ru/",
   "offers": [
@@ -73314,6 +73785,7 @@
  {
   "file": "schools/RU/peoples-friendship-university-of-russia.toml",
   "name": "Peoples' Friendship University of Russia",
+  "local_name": "Российский университет дружбы народов",
   "country": "RU",
   "website": "http://www.rudn.ru",
   "offers": [
@@ -73400,6 +73872,7 @@
  {
   "file": "schools/RU/privolzhsky-research-medical-university.toml",
   "name": "Privolzhsky Research Medical University",
+  "local_name": "Приволжский исследовательский медицинский университет",
   "country": "RU",
   "website": "https://pimunn.ru/",
   "offers": [
@@ -73424,6 +73897,7 @@
  {
   "file": "schools/RU/pskov-state-university.toml",
   "name": "Pskov State University",
+  "local_name": "Псковский государственный университет",
   "country": "RU",
   "website": "https://www.pskgu.ru/",
   "offers": [
@@ -73483,6 +73957,7 @@
  {
   "file": "schools/RU/pushkin-leningrad-state-university.toml",
   "name": "Pushkin Leningrad State University",
+  "local_name": "Ленинградский государственный университет имени А. С. Пушкина",
   "country": "RU",
   "website": "https://www.lengu.ru",
   "offers": [
@@ -73508,6 +73983,7 @@
  {
   "file": "schools/RU/russian-biotechnological-university-biotech.toml",
   "name": "Russian Biotechnological University (BIOTECH)",
+  "local_name": "Российский биотехнологический университет",
   "country": "RU",
   "website": "https://rosbiotech.ru/",
   "offers": [
@@ -73532,6 +74008,7 @@
  {
   "file": "schools/RU/russian-international-olympic-university.toml",
   "name": "Russian International Olympic University",
+  "local_name": "Российский международный олимпийский университет",
   "country": "RU",
   "website": "http://olympicuniversity.ru",
   "offers": [
@@ -73556,6 +74033,7 @@
  {
   "file": "schools/RU/russian-new-university.toml",
   "name": "Russian New University",
+  "local_name": "Российский новый университет",
   "country": "RU",
   "website": "http://www.rosnou.ru/",
   "offers": [
@@ -73581,6 +74059,7 @@
  {
   "file": "schools/RU/russian-state-university-for-the-humanities.toml",
   "name": "Russian State University for the Humanities",
+  "local_name": "Российский государственный гуманитарный университет",
   "country": "RU",
   "website": "http://www.rsuh.ru/",
   "offers": [
@@ -73624,6 +74103,7 @@
  {
   "file": "schools/RU/saint-petersburg-state-agrarian-university.toml",
   "name": "Saint Petersburg State Agrarian University",
+  "local_name": "Санкт-Петербургский государственный аграрный университет",
   "country": "RU",
   "website": "http://spbgau.ru/",
   "offers": [
@@ -73649,6 +74129,7 @@
  {
   "file": "schools/RU/saint-petersburg-state-forest-technical-university.toml",
   "name": "Saint Petersburg State Forest Technical University",
+  "local_name": "Санкт-Петербургский государственный лесотехнический университет",
   "country": "RU",
   "website": "http://spbftu.ru",
   "offers": [
@@ -73708,6 +74189,7 @@
  {
   "file": "schools/RU/samara-state-technical-university.toml",
   "name": "Samara State Technical University",
+  "local_name": "Самарский государственный технический университет",
   "country": "RU",
   "website": "http://www.samgtu.ru",
   "offers": [
@@ -73752,6 +74234,7 @@
  {
   "file": "schools/RU/samara-state-transport-university.toml",
   "name": "Samara State Transport University",
+  "local_name": "Приволжский государственный университет путей сообщения",
   "country": "RU",
   "website": "http://www.samgups.ru/",
   "offers": [
@@ -73778,6 +74261,7 @@
  {
   "file": "schools/RU/saratov-state-medical-university.toml",
   "name": "Saratov State Medical University",
+  "local_name": "Саратовский государственный медицинский университет",
   "country": "RU",
   "website": "http://www.sgmu.ru/",
   "offers": [
@@ -73804,6 +74288,7 @@
  {
   "file": "schools/RU/siberian-law-university.toml",
   "name": "Siberian Law University",
+  "local_name": "Сибирский юридический университет",
   "country": "RU",
   "website": "https://siblu.ru/",
   "offers": [
@@ -73830,6 +74315,7 @@
  {
   "file": "schools/RU/siberian-state-transport-university.toml",
   "name": "Siberian State Transport University",
+  "local_name": "Сибирский государственный университет путей сообщения",
   "country": "RU",
   "website": "http://www.stu.ru/",
   "offers": [
@@ -73856,6 +74342,7 @@
  {
   "file": "schools/RU/sochi-state-university.toml",
   "name": "Sochi State University",
+  "local_name": "Сочинский государственный университет",
   "country": "RU",
   "website": "https://sochi.university/",
   "offers": [
@@ -73908,6 +74395,7 @@
  {
   "file": "schools/RU/state-institute-of-humanities-and-technologies.toml",
   "name": "State Institute of Humanities and Technologies",
+  "local_name": "Государственный гуманитарно-технологический университет",
   "country": "RU",
   "website": "http://www.ggtu.ru/",
   "offers": [
@@ -73964,6 +74452,7 @@
  {
   "file": "schools/RU/state-university-of-land-use-planning.toml",
   "name": "State University of Land Use Planning",
+  "local_name": "Государственный университет по землеустройству",
   "country": "RU",
   "website": "http://www.guz.ru/",
   "offers": [
@@ -73989,6 +74478,7 @@
  {
   "file": "schools/RU/stavropol-state-agrarian-university.toml",
   "name": "Stavropol State Agrarian University",
+  "local_name": "Ставропольский государственный аграрный университет",
   "country": "RU",
   "website": "http://www.stgau.ru",
   "offers": [
@@ -74013,6 +74503,7 @@
  {
   "file": "schools/RU/togliatti-state-university.toml",
   "name": "Togliatti State University",
+  "local_name": "Тольяттинский государственный университет",
   "country": "RU",
   "website": "http://www.tltsu.ru/",
   "offers": [
@@ -74117,6 +74608,7 @@
  {
   "file": "schools/RU/tver-state-technical-university.toml",
   "name": "Tver State Technical University",
+  "local_name": "Тверской государственный технический университет",
   "country": "RU",
   "website": "http://www.tstu.tver.ru/",
   "offers": [
@@ -74142,6 +74634,7 @@
  {
   "file": "schools/RU/tyumen-state-university.toml",
   "name": "Tyumen State University",
+  "local_name": "Тюменский государственный университет",
   "country": "RU",
   "website": "https://www.utmn.ru/",
   "offers": [
@@ -74167,6 +74660,7 @@
  {
   "file": "schools/RU/udmurt-state-university.toml",
   "name": "Udmurt State University",
+  "local_name": "Удмуртский государственный университет",
   "country": "RU",
   "website": "http://udsu.ru",
   "offers": [
@@ -74236,6 +74730,7 @@
  {
   "file": "schools/RU/ural-federal-university.toml",
   "name": "Ural Federal University",
+  "local_name": "Уральский федеральный университет",
   "country": "RU",
   "website": "https://urfu.ru/",
   "offers": [
@@ -74262,6 +74757,7 @@
  {
   "file": "schools/RU/ural-state-university-of-physical-culture.toml",
   "name": "Ural State University of Physical Culture",
+  "local_name": "Уральский государственный университет физической культуры",
   "country": "RU",
   "website": "https://www.uralgufk.ru/",
   "offers": [
@@ -74287,6 +74783,7 @@
  {
   "file": "schools/RU/volgograd-state-technical-university.toml",
   "name": "Volgograd State Technical University",
+  "local_name": "Волгоградский государственный технический университет",
   "country": "RU",
   "website": "http://www.vstu.ru/",
   "offers": [
@@ -74331,6 +74828,7 @@
  {
   "file": "schools/RU/voronezh-state-medical-academy.toml",
   "name": "Voronezh State Medical Academy",
+  "local_name": "Воронежский государственный медицинский университет",
   "country": "RU",
   "website": "http://www.vrngmu.ru/",
   "offers": [
@@ -74356,6 +74854,7 @@
  {
   "file": "schools/RU/yaroslav-the-wise-novgorod-state-university.toml",
   "name": "Yaroslav-the-Wise Novgorod State University",
+  "local_name": "Новгородский государственный университет имени Ярослава Мудрого",
   "country": "RU",
   "website": "http://www.novsu.ru/",
   "offers": [
@@ -74399,6 +74898,7 @@
  {
   "file": "schools/RU/yaroslavl-state-technical-university.toml",
   "name": "Yaroslavl State Technical University",
+  "local_name": "Ярославский государственный технический университет",
   "country": "RU",
   "website": "http://www.ystu.ru",
   "offers": [
@@ -74424,6 +74924,7 @@
  {
   "file": "schools/SA/alfaisal-university.toml",
   "name": "Alfaisal University",
+  "local_name": "جامعة الفيصل",
   "country": "SA",
   "website": "https://www.alfaisal.edu/",
   "offers": [
@@ -74484,6 +74985,7 @@
  {
   "file": "schools/SA/dar-al-hekma-university.toml",
   "name": "Dar Al-Hekma University",
+  "local_name": "جامعة دار الحكمة",
   "country": "SA",
   "website": "https://www.dah.edu.sa/",
   "offers": [
@@ -74510,6 +75012,7 @@
  {
   "file": "schools/SA/king-abdulaziz-university.toml",
   "name": "King Abdulaziz University",
+  "local_name": "جامعة الملك عبد العزيز",
   "country": "SA",
   "website": "http://www.kau.edu.sa/",
   "offers": [
@@ -74553,6 +75056,7 @@
  {
   "file": "schools/SA/king-abdullah-university-of-science-and-technology.toml",
   "name": "King Abdullah University of Science and Technology",
+  "local_name": "جامعة الملك عبد الله للعلوم والتقنية",
   "country": "SA",
   "website": "http://www.kaust.edu.sa/",
   "offers": [
@@ -74578,6 +75082,7 @@
  {
   "file": "schools/SA/qassim-university.toml",
   "name": "Qassim University",
+  "local_name": "جامعة القصيم",
   "country": "SA",
   "website": "http://www.qu.edu.sa/",
   "offers": [
@@ -74603,6 +75108,7 @@
  {
   "file": "schools/SA/taibah-university.toml",
   "name": "Taibah University",
+  "local_name": "جامعة طيبة",
   "country": "SA",
   "website": "https://www.taibahu.edu.sa/",
   "offers": [
@@ -74746,6 +75252,7 @@
  {
   "file": "schools/SD/the-future-university.toml",
   "name": "The Future University",
+  "local_name": "جامعة المستقبل",
   "country": "SD",
   "website": "http://fu.edu.sd/",
   "offers": [
@@ -74953,6 +75460,7 @@
  {
   "file": "schools/SE/chalmers-university-of-technology.toml",
   "name": "Chalmers University of Technology",
+  "local_name": "Chalmers tekniska högskola",
   "country": "SE",
   "website": "https://www.chalmers.se/",
   "offers": [
@@ -75049,6 +75557,7 @@
  {
   "file": "schools/SE/lulea-university-of-technology.toml",
   "name": "Luleå University of Technology",
+  "local_name": "Luleå tekniska universitet",
   "country": "SE",
   "website": "https://www.ltu.se/",
   "offers": [
@@ -75180,6 +75689,7 @@
  {
   "file": "schools/SE/malmo-university.toml",
   "name": "Malmö University",
+  "local_name": "Malmö universitet",
   "country": "SE",
   "website": "https://www.mau.se",
   "offers": [
@@ -75206,6 +75716,7 @@
  {
   "file": "schools/SE/orebro-university.toml",
   "name": "Örebro University",
+  "local_name": "Örebro universitet",
   "country": "SE",
   "website": "http://www.oru.se/",
   "offers": [
@@ -75336,6 +75847,7 @@
  {
   "file": "schools/SE/swedish-university-of-agricultural-sciences.toml",
   "name": "Swedish University of Agricultural Sciences",
+  "local_name": "Sveriges lantbruksuniversitet",
   "country": "SE",
   "website": "https://www.slu.se/",
   "offers": [
@@ -75379,6 +75891,7 @@
  {
   "file": "schools/SE/umea-university.toml",
   "name": "Umeå University",
+  "local_name": "Umeå universitet",
   "country": "SE",
   "website": "https://www.umu.se/",
   "offers": [
@@ -75538,6 +76051,7 @@
  {
   "file": "schools/SE/uppsala-university.toml",
   "name": "Uppsala University",
+  "local_name": "Uppsala universitet",
   "country": "SE",
   "website": "http://www.uu.se/",
   "offers": [
@@ -75701,6 +76215,7 @@
  {
   "file": "schools/SI/international-school-for-business-and-social-studies.toml",
   "name": "International School for Business and Social Studies",
+  "local_name": "Mednarodna fakulteta za družbene in poslovne študije",
   "country": "SI",
   "website": "http://mfdps.si/en",
   "offers": [
@@ -75726,6 +76241,7 @@
  {
   "file": "schools/SI/new-university.toml",
   "name": "New University",
+  "local_name": "Nova univerza",
   "country": "SI",
   "website": "https://nova-uni.si/",
   "offers": [
@@ -76293,6 +76809,7 @@
  {
   "file": "schools/SV/catholic-university-of-el-salvador.toml",
   "name": "Catholic University of El Salvador",
+  "local_name": "Universidad Católica de El Salvador",
   "country": "SV",
   "website": "https://www.catolica.edu.sv",
   "offers": [
@@ -76530,6 +77047,7 @@
  {
   "file": "schools/TH/chulalongkorn-university.toml",
   "name": "Chulalongkorn University",
+  "local_name": "จุฬาลงกรณ์มหาวิทยาลัย",
   "country": "TH",
   "website": "https://www.chula.ac.th/",
   "offers": [
@@ -76556,6 +77074,7 @@
  {
   "file": "schools/TH/king-mongkut-s-university-of-technology-north-bangkok.toml",
   "name": "King Mongkut's University of Technology North Bangkok",
+  "local_name": "มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ",
   "country": "TH",
   "website": "https://www.kmutnb.ac.th/",
   "offers": [
@@ -76719,6 +77238,7 @@
  {
   "file": "schools/TH/maejo-university.toml",
   "name": "Maejo University",
+  "local_name": "มหาวิทยาลัยแม่โจ้",
   "country": "TH",
   "website": "https://www.mju.ac.th/",
   "offers": [
@@ -76764,6 +77284,7 @@
  {
   "file": "schools/TH/mahamakut-buddhist-university.toml",
   "name": "Mahamakut Buddhist University",
+  "local_name": "มหาวิทยาลัยมหามกุฏราชวิทยาลัย",
   "country": "TH",
   "website": "http://www.mbu.ac.th/",
   "offers": [
@@ -76789,6 +77310,7 @@
  {
   "file": "schools/TH/rajamangala-university-of-technology-phra-nakhon.toml",
   "name": "Rajamangala University of Technology, Phra Nakhon",
+  "local_name": "มหาวิทยาลัยเทคโนโลยีราชมงคลพระนคร",
   "country": "TH",
   "website": "https://www.rmutp.ac.th/",
   "offers": [
@@ -76816,6 +77338,7 @@
  {
   "file": "schools/TH/rangsit-university.toml",
   "name": "Rangsit University",
+  "local_name": "มหาวิทยาลัยรังสิต",
   "country": "TH",
   "website": "https://www2.rsu.ac.th/",
   "offers": [
@@ -76843,6 +77366,7 @@
  {
   "file": "schools/TH/siam-university.toml",
   "name": "Siam University",
+  "local_name": "มหาวิทยาลัยสยาม",
   "country": "TH",
   "website": "https://www.siam.edu/",
   "offers": [
@@ -76869,6 +77393,7 @@
  {
   "file": "schools/TH/sripatum-university.toml",
   "name": "Sripatum University",
+  "local_name": "มหาวิทยาลัยศรีปทุม",
   "country": "TH",
   "website": "https://www.spu.ac.th/",
   "offers": [
@@ -76912,6 +77437,7 @@
  {
   "file": "schools/TH/stamford-international-university.toml",
   "name": "Stamford International University",
+  "local_name": "มหาวิทยาลัยนานาชาติแสตมฟอร์ด",
   "country": "TH",
   "website": "https://www.stamford.edu/",
   "offers": [
@@ -76955,6 +77481,7 @@
  {
   "file": "schools/TH/suan-dusit-rajabhat-university.toml",
   "name": "Suan Dusit Rajabhat University",
+  "local_name": "มหาวิทยาลัยสวนดุสิต",
   "country": "TH",
   "website": "http://www.dusit.ac.th/",
   "offers": [
@@ -77015,6 +77542,7 @@
  {
   "file": "schools/TH/suranaree-university-of-technology.toml",
   "name": "Suranaree University of Technology",
+  "local_name": "มหาวิทยาลัยเทคโนโลยีสุรนารี",
   "country": "TH",
   "website": "http://www.sut.ac.th/",
   "offers": [
@@ -77040,6 +77568,7 @@
  {
   "file": "schools/TH/thammasat-university.toml",
   "name": "Thammasat University",
+  "local_name": "มหาวิทยาลัยธรรมศาสตร์",
   "country": "TH",
   "website": "https://www.tu.ac.th/",
   "offers": [
@@ -77099,6 +77628,7 @@
  {
   "file": "schools/TH/university-of-the-thai-chamber-of-commerce.toml",
   "name": "University of the Thai Chamber of Commerce",
+  "local_name": "มหาวิทยาลัยหอการค้าไทย",
   "country": "TH",
   "website": "https://www.utcc.ac.th/",
   "offers": [
@@ -77330,6 +77860,7 @@
  {
   "file": "schools/TR/bilkent-university.toml",
   "name": "Bilkent University",
+  "local_name": "Bilkent Üniversitesi",
   "country": "TR",
   "website": "http://www.bilkent.edu.tr/",
   "offers": [
@@ -77504,6 +78035,7 @@
  {
   "file": "schools/TR/gazi-university.toml",
   "name": "Gazi University",
+  "local_name": "Gazi Üniversitesi",
   "country": "TR",
   "website": "http://www.gazi.edu.tr/",
   "offers": [
@@ -77602,6 +78134,7 @@
  {
   "file": "schools/TR/istanbul-kent-university.toml",
   "name": "Istanbul Kent University",
+  "local_name": "İstanbul Kent Üniversitesi",
   "country": "TR",
   "website": "https://www.kent.edu.tr/",
   "offers": [
@@ -78020,6 +78553,7 @@
  {
   "file": "schools/TR/tobb-economics-and-technology-university.toml",
   "name": "Tobb Economics and Technology University",
+  "local_name": "TOBB Ekonomi ve Teknoloji Üniversitesi",
   "country": "TR",
   "website": "http://www.etu.edu.tr/",
   "offers": [
@@ -78216,6 +78750,7 @@
  {
   "file": "schools/TW/chung-hua-university.toml",
   "name": "Chung Hua University",
+  "local_name": "中華大學",
   "country": "TW",
   "website": "http://www.chu.edu.tw/",
   "offers": [
@@ -78319,6 +78854,7 @@
  {
   "file": "schools/TW/i-shou-university.toml",
   "name": "I-Shou University",
+  "local_name": "義守大學",
   "country": "TW",
   "website": "http://www.isu.edu.tw/",
   "offers": [
@@ -78380,6 +78916,7 @@
  {
   "file": "schools/TW/kaohsiung-medical-university.toml",
   "name": "Kaohsiung Medical University",
+  "local_name": "高雄醫學大學",
   "country": "TW",
   "website": "https://www.kmu.edu.tw/",
   "offers": [
@@ -78406,6 +78943,7 @@
  {
   "file": "schools/TW/meiho-university.toml",
   "name": "Meiho University",
+  "local_name": "美和科技大學",
   "country": "TW",
   "website": "http://www.meiho.edu.tw/",
   "offers": [
@@ -78432,6 +78970,7 @@
  {
   "file": "schools/TW/national-chiayi-university.toml",
   "name": "National Chiayi University",
+  "local_name": "國立嘉義大學",
   "country": "TW",
   "website": "https://www.ncyu.edu.tw/",
   "offers": [
@@ -78545,6 +79084,7 @@
  {
   "file": "schools/TW/national-united-university.toml",
   "name": "National United University",
+  "local_name": "國立聯合大學",
   "country": "TW",
   "website": "http://www.nuu.edu.tw/",
   "offers": [
@@ -78571,6 +79111,7 @@
  {
   "file": "schools/TW/national-yunlin-university-of-science-and-technology.toml",
   "name": "National Yunlin University of Science and Technology",
+  "local_name": "國立雲林科技大學",
   "country": "TW",
   "website": "http://www.yuntech.edu.tw/",
   "offers": [
@@ -78615,6 +79156,7 @@
  {
   "file": "schools/TW/providence-university.toml",
   "name": "Providence University",
+  "local_name": "靜宜大學",
   "country": "TW",
   "website": "https://www.pu.edu.tw/",
   "offers": [
@@ -78641,6 +79183,7 @@
  {
   "file": "schools/TW/shih-chien-university.toml",
   "name": "Shih Chien University",
+  "local_name": "實踐大學",
   "country": "TW",
   "website": "http://www.usc.edu.tw/",
   "offers": [
@@ -78760,6 +79303,7 @@
  {
   "file": "schools/UA/international-european-university.toml",
   "name": "International European University",
+  "local_name": "Міжнародний Європейський Університет",
   "country": "UA",
   "website": "https://ieu.edu.ua/",
   "offers": [
@@ -78785,6 +79329,7 @@
  {
   "file": "schools/UA/ivano-frankivsk-national-university-of-oil-and-gas.toml",
   "name": "Ivano-Frankivsk National University of Oil and Gas",
+  "local_name": "Івано-Франківський національний технічний університет нафти і газу",
   "country": "UA",
   "website": "https://nung.edu.ua/",
   "offers": [
@@ -78811,6 +79356,7 @@
  {
   "file": "schools/UA/kharkiv-national-automobile-and-highway-university.toml",
   "name": "Kharkiv National Automobile and Highway University",
+  "local_name": "Харківський національний автомобільно-дорожній університет",
   "country": "UA",
   "website": "http://www.khadi.kharkov.ua/",
   "offers": [
@@ -78862,6 +79408,7 @@
  {
   "file": "schools/UA/kharkiv-national-university.toml",
   "name": "Kharkiv National University",
+  "local_name": "Харківський національний університет імені Василя Каразіна",
   "country": "UA",
   "website": "https://karazin.ua/",
   "offers": [
@@ -78887,6 +79434,7 @@
  {
   "file": "schools/UA/khmelnytskyi-national-university.toml",
   "name": "Khmelnytskyi National University",
+  "local_name": "Хмельницький національний університет",
   "country": "UA",
   "website": "https://khmnu.edu.ua/",
   "offers": [
@@ -78958,6 +79506,7 @@
  {
   "file": "schools/UA/kyiv-national-economic-university-named-after-vadym-hetman.toml",
   "name": "Kyiv National Economic University named after Vadym Hetman",
+  "local_name": "Київський національний економічний університет імені Вадима Гетьмана",
   "country": "UA",
   "website": "https://kneu.edu.ua/",
   "offers": [
@@ -78983,6 +79532,7 @@
  {
   "file": "schools/UA/kyiv-national-university-of-construction-and-architecture.toml",
   "name": "Kyiv National University of Construction and Architecture",
+  "local_name": "Київський національний університет будівництва і архітектури",
   "country": "UA",
   "website": "http://www.knuba.edu.ua/",
   "offers": [
@@ -79046,6 +79596,7 @@
  {
   "file": "schools/UA/kyiv-national-university-of-culture-and-arts.toml",
   "name": "Kyiv National University of Culture and Arts",
+  "local_name": "Київський національний університет культури і мистецтв",
   "country": "UA",
   "website": "http://www.knukim.edu.ua",
   "offers": [
@@ -79071,6 +79622,7 @@
  {
   "file": "schools/UA/national-university-of-food-technologies.toml",
   "name": "National University of Food Technologies",
+  "local_name": "Національний університет харчових технологій",
   "country": "UA",
   "website": "https://nuft.edu.ua/",
   "offers": [
@@ -79113,6 +79665,7 @@
  {
   "file": "schools/UA/national-university-yuri-kondratyuk-poltava-polytechnic.toml",
   "name": "National University «Yuri Kondratyuk Poltava Polytechnic»",
+  "local_name": "Національний університет «Полтавська політехніка імені Юрія Кондратюка»",
   "country": "UA",
   "website": "https://nupp.edu.ua/",
   "offers": [
@@ -79157,6 +79710,7 @@
  {
   "file": "schools/UA/nizhyn-gogol-state-university.toml",
   "name": "Nizhyn Gogol State University",
+  "local_name": "Ніжинський державний університет імені Миколи Гоголя",
   "country": "UA",
   "website": "http://www.ndu.edu.ua/",
   "offers": [
@@ -79224,6 +79778,7 @@
  {
   "file": "schools/UA/polissia-national-university.toml",
   "name": "Polissia National University",
+  "local_name": "Поліський національний університет",
   "country": "UA",
   "website": "https://polissiauniver.edu.ua/",
   "offers": [
@@ -79249,6 +79804,7 @@
  {
   "file": "schools/UA/state-university-of-information-and-communication-technologies.toml",
   "name": "State University of Information and Communication Technologies",
+  "local_name": "Державний університет інформаційно-комунікаційних технологій",
   "country": "UA",
   "website": "https://duikt.edu.ua/ua/",
   "offers": [
@@ -79301,6 +79857,7 @@
  {
   "file": "schools/UA/uzhhorod-national-university.toml",
   "name": "Uzhhorod National University",
+  "local_name": "Ужгородський національний університет",
   "country": "UA",
   "website": "http://www.uzhnu.edu.ua/en/affiliations=",
   "offers": [
@@ -79369,6 +79926,7 @@
  {
   "file": "schools/UA/yaroslav-mudryi-national-law-university.toml",
   "name": "Yaroslav Mudryi National Law University",
+  "local_name": "Національний юридичний університет імені Ярослава Мудрого",
   "country": "UA",
   "website": "https://nlu.edu.ua/",
   "offers": [
@@ -200518,6 +201076,7 @@
  {
   "file": "schools/VN/thai-binh-duong-university.toml",
   "name": "Thai Binh Duong University",
+  "local_name": "Trường Đại học Thái Bình Dương",
   "country": "VN",
   "website": "https://tbd.edu.vn",
   "offers": [
