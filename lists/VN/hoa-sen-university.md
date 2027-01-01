@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Hoa Sen University (Trường Đại học Hoa Sen)
 
-**3 offers** · [School website](https://www.hoasen.edu.vn) · [All schools in Vietnam](../VN.md) · [Edit this school](../../schools/VN/hoa-sen-university.toml)
+**5 offers** · [School website](https://www.hoasen.edu.vn) · [All schools in Vietnam](../VN.md) · [Edit this school](../../schools/VN/hoa-sen-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -18,6 +18,11 @@ Details for each one are under its field below.
 ## Books and library · 1
 
 - **[Library borrowing](https://www.hoasen.edu.vn/mo-khoa-hanh-trinh-dai-hoc-cung-cam-nang-tan-sinh-vien-hoa-sen/)**: Borrow from a collection of more than 75,000 titles at no charge. Loan rules are not given on this page. Use your student account and card at the library. *For: Hoa Sen students.* Checked 2026-12-30
+
+## Health, counselling and gym · 2
+
+- **[Campus Health Rooms (Y tế học đường)](https://www.hoasen.edu.vn/so-tay-sinh-vien/y-te-hoc-duong/)**: On-campus health support across all four campuses providing first aid and medication dispensing. Visit Room 707 (Nguyen Van Trang), Room 102A (Thanh Thai), Room 009 (Quang Trung), or Room 206 (Cao Thang). *For: Hoa Sen University students.* Checked 2027-01-01 ❔ 🤖
+- **[Psychological Counselling (Trung tâm Tham vấn Tâm lý)](https://www.hoasen.edu.vn/so-tay-sinh-vien/khong-gian-chia-se-tu-van-tam-ly/)**: Confidential individual psychological counselling and personal development training programs for students. Contact the Research and Psychological Counselling Center as listed in the Student Handbook. *For: Hoa Sen University students.* Checked 2027-01-01 ❔ 🤖
 
 ## Everything else · 1
 

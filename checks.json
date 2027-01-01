@@ -40258,6 +40258,10 @@
 "day": "2026-12-30",
 "times": 1
 },
+"VN/duy-tan-university.toml#Psychological Counselling Center (Trung tâm Tham vấn Tâm lý)": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "VN/eastern-international-university.toml#EIU shuttle bus": {
 "result": "blocked",
 "day": "2026-12-30"
@@ -40266,15 +40270,39 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"VN/foreign-trade-university.toml#1-on-1 Psychological Counselling (Tham vấn tâm lý)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"VN/foreign-trade-university.toml#Microsoft Office 365 Account": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"VN/hanoi-university-of-industry.toml#Microsoft Office 365": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "VN/hanoi-university-of-science-and-technology.toml#Full-text digital library": {
 "result": "missing",
 "day": "2026-12-30",
 "times": 1
 },
+"VN/hanoi-university-of-science-and-technology.toml#Gift point (ATM quà)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"VN/hanoi-university-of-science-and-technology.toml#Microsoft Office 365": {
+"result": "free",
+"day": "2027-01-01"
+},
 "VN/hanoi-university-of-science-and-technology.toml#Psychological counselling office": {
 "result": "missing",
 "day": "2026-12-30",
 "times": 1
+},
+"VN/hanoi-university.toml#Psychological counselling (HANU is home)": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "VN/ho-chi-minh-city-university-of-economics-and-finance.toml#Counselling and legal advice": {
 "result": "missing",
@@ -40298,6 +40326,10 @@
 "day": "2026-12-30",
 "times": 1
 },
+"VN/hoa-sen-university.toml#Campus Health Rooms (Y tế học đường)": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "VN/hoa-sen-university.toml#Canva Pro Education for students": {
 "result": "free",
 "day": "2026-12-31"
@@ -40311,14 +40343,30 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"VN/hoa-sen-university.toml#Psychological Counselling (Trung tâm Tham vấn Tâm lý)": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "VN/hutech-university.toml#Annual student health check": {
 "result": "missing",
 "day": "2026-12-30",
 "times": 1
 },
+"VN/industrial-university-of-ho-chi-minh-city.toml#Microsoft online tools": {
+"result": "free",
+"day": "2027-01-01"
+},
 "VN/national-economics-university.toml#Microsoft 365 desktop apps": {
 "result": "listed",
 "day": "2026-12-30"
+},
+"VN/nguyen-tat-thanh-university.toml#Campus Health Rooms (Phòng Y tế)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"VN/nguyen-tat-thanh-university.toml#Psychological Counselling (Phòng Tham vấn tâm lý)": {
+"result": "free",
+"day": "2027-01-01"
 },
 "VN/nha-trang-university.toml#Basic library services": {
 "result": "missing",
@@ -40357,6 +40405,10 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"VN/rmit-university-vietnam.toml#Medical Center (Trung tâm y tế International SOS)": {
+"result": "free",
+"day": "2027-01-01"
+},
 "VN/rmit-university-vietnam.toml#Microsoft Office 365 apps": {
 "result": "free",
 "day": "2026-12-30"
@@ -40372,6 +40424,18 @@
 "VN/thai-binh-duong-university.toml#Second foreign language courses (Học ngoại ngữ 2)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"VN/thuyloi-university.toml#Microsoft Office 365 Online (Education License)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"VN/ton-duc-thang-university.toml#Domestic Interlibrary Loan (Mượn liên thư viện)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"VN/ton-duc-thang-university.toml#Psychological Counselling (Tham vấn tâm lý học đường)": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "VN/university-of-economics-ho-chi-minh-city.toml#500 free print or photocopy pages per year": {
 "result": "free",
@@ -40390,14 +40454,38 @@
 "result": "free",
 "day": "2026-12-30"
 },
+"VN/university-of-information-technology-vnu-hcm.toml#Microsoft Office 365 License": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"VN/university-of-information-technology-vnu-hcm.toml#Psychological Counselling (Trung tâm MHRS)": {
+"result": "free",
+"day": "2027-01-01"
+},
 "VN/university-of-information-technology-vnu-hcm.toml#Shared VNU-HCM library databases": {
 "result": "missing",
 "day": "2026-12-30",
 "times": 1
 },
+"VN/university-of-languages-and-international-studies-vnu-hanoi.toml#1-on-1 Psychological Counselling (Trung tâm UPC)": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "VN/university-of-science-and-technology-the-university-of-danang.toml#Microsoft 365 A3 for students": {
 "result": "listed",
 "day": "2026-12-30"
+},
+"VN/university-of-science-vnu-hcm.toml#Campus Health Clinic (Trạm Y tế)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"VN/university-of-science-vnu-hcm.toml#Interlibrary Loan (Mượn liên thư viện)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"VN/university-of-science-vnu-hcm.toml#MATLAB & Simulink Campus-Wide License": {
+"result": "free",
+"day": "2027-01-01"
 },
 "VN/university-of-science-vnu-hcm.toml#Mental health support and counselling": {
 "result": "missing",
@@ -40413,6 +40501,10 @@
 "day": "2026-12-30",
 "times": 1
 },
+"VN/van-lang-university.toml#Psychological Counselling Office (Phòng Tham vấn Tâm lý)": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "VN/vietnam-national-university-hanoi.toml#Digital library with one VNU account": {
 "result": "listed",
 "day": "2026-12-30"
@@ -40422,9 +40514,17 @@
 "day": "2026-12-30",
 "times": 1
 },
+"VN/vietnam-women-s-academy.toml#Microsoft Office 365": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "VN/vietnamese-german-university.toml#Interlibrary borrowing": {
 "result": "free",
 "day": "2026-12-30"
+},
+"VN/vnu-international-school.toml#Psychological Counselling Service (Tham vấn tâm lý)": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "XK/universum-international-college.toml#Azure for Education": {
 "result": "free",

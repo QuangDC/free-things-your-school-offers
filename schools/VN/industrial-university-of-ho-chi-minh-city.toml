@@ -1,0 +1,14 @@
+name = "Industrial University of Ho Chi Minh City"
+local_name = "Trường Đại học Công nghiệp TP.HCM"
+country = "VN"
+website = "https://iuh.edu.vn"
+
+[[offers]]
+name = "Microsoft online tools"
+category = "software"
+summary = "Microsoft online tools with the IUH student e-mail account."
+who = "IUH students"
+how = "Register for an IUH e-mail at csm.iuh.edu.vn using your sv.iuh.edu.vn login, then sign in at outlook.office365.com and set up Microsoft Authenticator."
+source = "https://csm.iuh.edu.vn/upload/files/huongdan/huongdansudungemail20122024.pdf"
+checked = 2027-01-01
+found_by = "script"

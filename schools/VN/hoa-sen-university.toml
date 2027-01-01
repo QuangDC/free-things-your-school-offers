@@ -33,3 +33,23 @@ limits = "The article does not state any limits, duration or sign-up steps."
 source = "https://www.hoasen.edu.vn/sv-hsu-duoc-huong-nguon-bao-cao-data-cua-tat-ca-linh-vuc-thong-qua-phan-mem-metric-vn/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Psychological Counselling (Trung tâm Tham vấn Tâm lý)"
+category = "health"
+summary = "Confidential individual psychological counselling and personal development training programs for students."
+who = "Hoa Sen University students"
+how = "Contact the Research and Psychological Counselling Center as listed in the Student Handbook."
+source = "https://www.hoasen.edu.vn/so-tay-sinh-vien/khong-gian-chia-se-tu-van-tam-ly/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Campus Health Rooms (Y tế học đường)"
+category = "health"
+summary = "On-campus health support across all four campuses providing first aid and medication dispensing."
+who = "Hoa Sen University students"
+how = "Visit Room 707 (Nguyen Van Trang), Room 102A (Thanh Thai), Room 009 (Quang Trung), or Room 206 (Cao Thang)."
+source = "https://www.hoasen.edu.vn/so-tay-sinh-vien/y-te-hoc-duong/"
+checked = 2027-01-01
+found_by = "script"

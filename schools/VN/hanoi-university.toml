@@ -1,0 +1,14 @@
+name = "Hanoi University"
+local_name = "Trường Đại học Hà Nội"
+country = "VN"
+website = "https://www.hanu.vn"
+
+[[offers]]
+name = "Psychological counselling (HANU is home)"
+category = "health"
+summary = "Confidential counselling by volunteer teachers in the 'HANU is home' project."
+who = "HANU students"
+how = "Register online using the Google Form link on the HANU is home page."
+source = "https://www.hanu.vn/a/304866/HANU-IS-HOME-Tua-vao-de-binh-yen-se-chia-de-vung-buoc?c=11481"
+checked = 2027-01-01
+found_by = "script"

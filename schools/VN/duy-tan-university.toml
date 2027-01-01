@@ -1,0 +1,14 @@
+name = "Duy Tan University"
+local_name = "Đại học Duy Tân"
+country = "VN"
+website = "https://duytan.edu.vn"
+
+[[offers]]
+name = "Psychological Counselling Center (Trung tâm Tham vấn Tâm lý)"
+category = "health"
+summary = "Dedicated centre offering mental health, depression/anxiety, emotional management, relationship, and career guidance support."
+who = "Duy Tan University students"
+how = "Visit tamly.duytan.edu.vn or email thamvantamlydtu@gmail.com to connect with a counsellor."
+source = "https://tamly.duytan.edu.vn/"
+checked = 2027-01-01
+found_by = "script"

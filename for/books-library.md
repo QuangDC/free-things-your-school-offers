@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-324 offers · 300 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+326 offers · 302 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -474,7 +474,7 @@
 
 - **United Arab Emirates University**: [Literature review help (مراجعة الأدبيات)](https://www.uaeu.ac.ae/ar/library/faqs.shtml) 🤖
 
-## Vietnam · 10 schools
+## Vietnam · 12 schools
 
 - **Can Tho University**: [Library research databases](https://lrc.ctu.edu.vn/index.php/resources/online-database/online-db-registered)
 - **Hanoi University of Science and Technology**: [Full-text digital library](https://library.hust.edu.vn/vi/node/529)
@@ -482,7 +482,9 @@
 - **Ho Chi Minh City University of Technology and Education**: [Thu Vien Phap Luat legal database](https://lib.hcmute.edu.vn/bai-viet/thong-bao-csdl-thu-vien-phap-luat)
 - **Hoa Sen University**: [Library borrowing](https://www.hoasen.edu.vn/mo-khoa-hanh-trinh-dai-hoc-cung-cam-nang-tan-sinh-vien-hoa-sen/)
 - **Nha Trang University**: [Basic library services](https://thuvien.ntu.edu.vn/contentbrowser.aspx?contentid=375)
+- **Ton Duc Thang University**: [Domestic Interlibrary Loan (Mượn liên thư viện)](https://lib.tdtu.edu.vn/vi/dich-vu/muon-lien-thu-vien/trong-nuoc) 🤖
 - **University of Economics Ho Chi Minh City**: [Smart Library data sets and e-journals](https://nhaphoc.ueh.edu.vn/dinh-huong-sau-nhap-hoc/hoc-tap-tai-ueh/khai-thac-nguon-hoc-lieu/khai-thac-nguon-hoc-lieu-tai-ueh/)
 - **University of Information Technology, VNU-HCM**: [Shared VNU-HCM library databases](https://thuvien.uit.edu.vn/page/tai-khoan-thu-vien)
+- **University of Science, VNU-HCM**: [Interlibrary Loan (Mượn liên thư viện)](https://hcmus.edu.vn/wp-content/uploads/2025/08/STSV2025_ONLINE.pdf) 🤖
 - **Vietnam National University, Hanoi**: [Digital library with one VNU account](https://vnu.edu.vn/vnu-lic-san-sang-dong-hanh-cung-khoang-17000-sinh-vien-tai-hoa-lac-ket-noi-tri-thuc-so-khoi-nguon-sang-tao-trong-khong-gian-dai-hoc-moi-post40370.html)
 - **Vietnamese-German University**: [Interlibrary borrowing](https://library.vgu.edu.vn/)

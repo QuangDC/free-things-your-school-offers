@@ -1,0 +1,14 @@
+name = "Vietnam Women's Academy"
+local_name = "Học viện Phụ nữ Việt Nam"
+country = "VN"
+website = "https://hvpnvn.edu.vn"
+
+[[offers]]
+name = "Microsoft Office 365"
+category = "software"
+summary = "Word, Excel and PowerPoint online, Teams and OneDrive with the academy account."
+who = "Students with an @hpn.edu.vn account"
+how = "Sign in to Office 365 with your @hpn.edu.vn account."
+source = "https://kttc.hvpnvn.edu.vn/UserFiles/Files/2_DangNhapOffice365.pdf"
+checked = 2027-01-01
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-2584 offers · 1965 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+2598 offers · 1975 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -2293,16 +2293,26 @@
 - **Instituto Universitario de Tecnología Readic**: [Medical consultations (Servicios médicos)](https://unir.edu.ve/servicios-medicos/) 🤖
 - **Universidad José Maria Vargas**: [Medical care (Sistema Integral de Salud)](https://www.ujmv.edu/estudiantes) 🤖
 
-## Vietnam · 8 schools
+## Vietnam · 18 schools
 
+- **Duy Tan University**: [Psychological Counselling Center (Trung tâm Tham vấn Tâm lý)](https://tamly.duytan.edu.vn/) 🤖
+- **Foreign Trade University**: [1-on-1 Psychological Counselling (Tham vấn tâm lý)](https://fssc.ftu.edu.vn/hoat-dong/tu-van-tham-van/gioi-thieu-hoat-dong-tu-van-tham-van-tam-ly/tu-van-tham-van-tam-ly/) 🤖
+- **Hanoi University**: [Psychological counselling (HANU is home)](https://www.hanu.vn/a/304866/HANU-IS-HOME-Tua-vao-de-binh-yen-se-chia-de-vung-buoc?c=11481) 🤖
 - **Hanoi University of Science and Technology**: [Psychological counselling office](https://scls.hust.edu.vn/vi/tuyen-sinh/quy-che-diem-chuan/scls-hoc-tap-va-danh-gia-79.html)
 - **Ho Chi Minh City University of Economics and Finance**: [Counselling and legal advice](https://www.uef.edu.vn/tttvtl_htpl/quy-trinh-dang-ky-tham-van/dang-ky-16144)
 - **Ho Chi Minh City University of Industry and Trade**: [Periodic health checkup (khám sức khỏe định kỳ)](https://huit.edu.vn/current-students) 🤖
+- **Hoa Sen University**: [Psychological Counselling (Trung tâm Tham vấn Tâm lý)](https://www.hoasen.edu.vn/so-tay-sinh-vien/khong-gian-chia-se-tu-van-tam-ly/) 🤖, [Campus Health Rooms (Y tế học đường)](https://www.hoasen.edu.vn/so-tay-sinh-vien/y-te-hoc-duong/) 🤖
 - **HUTECH University**: [Annual student health check](https://www.hutech.edu.vn/phongctsv/tin-tuc-su-kien/14635125-hutech-to-chuc-kham-suc-khoe-mien-phi-danh-cho-sinh-vien-toan-truong)
+- **Nguyen Tat Thanh University**: [Psychological Counselling (Phòng Tham vấn tâm lý)](https://dbcl.ntt.edu.vn/17-sdgs/335-ho-tro-suc-khoe-tam-than-mien-phi-cho-nguoi-hoc-tai-nttu/) 🤖, [Campus Health Rooms (Phòng Y tế)](https://ctsv.ntt.edu.vn/wp-content/uploads/2025/09/So-tay-sinh-vien-nam-hoc-2025-2026_ebook-1_compressed.pdf) 🤖
 - **Phan Chau Trinh University**: [Psychological counselling room](https://pctu.edu.vn/en/pctu-launches-its-psychological-counseling-room.html) 🤖
-- **RMIT University Vietnam**: [Counselling and Psychological Services](https://www.rmit.edu.vn/about-us/rmit-parents-and-family/family-connect/resources), [Fitness classes and sports courts](https://www.rmit.edu.vn/students/student-news-and-events/student-news/newbie-101-the-essential-guide-hub)
+- **RMIT University Vietnam**: [Counselling and Psychological Services](https://www.rmit.edu.vn/about-us/rmit-parents-and-family/family-connect/resources), [Fitness classes and sports courts](https://www.rmit.edu.vn/students/student-news-and-events/student-news/newbie-101-the-essential-guide-hub), [Medical Center (Trung tâm y tế International SOS)](https://huongnghiep.rmit.edu.vn/kham-pha-rmit/rmit-cham-soc-suc-khoe-va-tam-ly-cho-sinh-vien-nhu-the-nao/) 🤖
+- **Ton Duc Thang University**: [Psychological Counselling (Tham vấn tâm lý học đường)](https://undergrad.tdtu.edu.vn/don-vi-quan-ly-hoc-vu/tham-van-tam-ly) 🤖
 - **University of Economics Ho Chi Minh City**: [Psychological counselling](https://future.ueh.edu.vn/335-ho-tro-suc-khoe-tinh-than-cho-sinh-vien/)
-- **University of Science, VNU-HCM**: [Mental health support and counselling](https://ctsv.hcmus.edu.vn/news/sinh-vien-hieu-gi-ve-suc-khoe-tinh-than)
+- **University of Information Technology, VNU-HCM**: [Psychological Counselling (Trung tâm MHRS)](https://ctsv.uit.edu.vn/bai-viet/thong-bao-ve-hoat-dong-tham-van-tam-ly-mien-phi-danh-cho-sinh-vien-dhqg-hcm-nam-2025-mhrs) 🤖
+- **University of Languages and International Studies, VNU-Hanoi**: [1-on-1 Psychological Counselling (Trung tâm UPC)](https://fple.ulis.vnu.edu.vn/dang-ky-tham-van/) 🤖
+- **University of Science, VNU-HCM**: [Mental health support and counselling](https://ctsv.hcmus.edu.vn/news/sinh-vien-hieu-gi-ve-suc-khoe-tinh-than), [Campus Health Clinic (Trạm Y tế)](https://hcmus.edu.vn/wp-content/uploads/2025/08/STSV2025_ONLINE.pdf) 🤖
+- **Van Lang University**: [Psychological Counselling Office (Phòng Tham vấn Tâm lý)](https://www.vlu.edu.vn/news/truong-dai-hoc-van-lang-dau-tu-cham-soc-suc-khoe-tinh-than-cho-sinh-vien-va-giang-vien) 🤖
+- **VNU International School**: [Psychological Counselling Service (Tham vấn tâm lý)](https://www.is.vnu.edu.vn/doi-song-sinh-vien/tham-van-tam-ly/) 🤖
 
 ## Zimbabwe · 2 schools
 

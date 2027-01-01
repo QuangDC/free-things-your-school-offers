@@ -72,3 +72,13 @@ how = "Use the campus REC service; details are on the sports and fitness page."
 limits = "The guide is undated and facilities may differ between campuses."
 source = "https://www.rmit.edu.vn/students/student-news-and-events/student-news/newbie-101-the-essential-guide-hub"
 checked = 2026-12-30
+
+[[offers]]
+name = "Medical Center (Trung tâm y tế International SOS)"
+category = "health"
+summary = "On-campus Medical Center staffed by International SOS doctors and nurses offering free, confidential medical consultations."
+who = "RMIT Vietnam students"
+how = "Book a confidential appointment at the Medical Center on your campus."
+source = "https://huongnghiep.rmit.edu.vn/kham-pha-rmit/rmit-cham-soc-suc-khoe-va-tam-ly-cho-sinh-vien-nhu-the-nao/"
+checked = 2027-01-01
+found_by = "script"

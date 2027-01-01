@@ -1,0 +1,25 @@
+name = "Nguyen Tat Thanh University"
+local_name = "Trường Đại học Nguyễn Tất Thành"
+country = "VN"
+website = "https://ntt.edu.vn"
+
+[[offers]]
+name = "Psychological Counselling (Phòng Tham vấn tâm lý)"
+category = "health"
+summary = "Confidential individual psychological counselling staffed by trained counsellors under the Faculty of Psychology and Education."
+who = "All NTTU students needing mental health or academic/life support"
+how = "Book an appointment via email (phongthamvantamlynttu@gmail.com), hotline (0896.44.88.34), or the counselling office fanpage."
+limits = "Monday to Friday, 07:00–11:00 and 13:00–17:00"
+source = "https://dbcl.ntt.edu.vn/17-sdgs/335-ho-tro-suc-khoe-tam-than-mien-phi-cho-nguoi-hoc-tai-nttu/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Campus Health Rooms (Phòng Y tế)"
+category = "health"
+summary = "On-campus health rooms offering first aid, basic medication dispensing, and referral papers for higher-level medical examinations."
+who = "NTTU students"
+how = "Visit the campus health room (e.g. Ground Floor Block A at 300A Nguyen Tat Thanh, 331 Do Muoi, or 458/3F Nguyen Huu Tho; 1900 2039 ext 711)."
+source = "https://ctsv.ntt.edu.vn/wp-content/uploads/2025/09/So-tay-sinh-vien-nam-hoc-2025-2026_ebook-1_compressed.pdf"
+checked = 2027-01-01
+found_by = "script"

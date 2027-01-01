@@ -12,3 +12,24 @@ how = "Use the library account built from your student ID; contact the VNU-HCM C
 limits = "Free for the first year only for students, then 25,000 VND a year; postgraduates pay."
 source = "https://thuvien.uit.edu.vn/page/tai-khoan-thu-vien"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft Office 365 License"
+category = "software"
+summary = "University-created Microsoft Office 365 licensed account for active students."
+who = "Current UIT students with active enrollment status (Đang học)"
+how = "Check account credentials on student.uit.edu.vn under menu Sinh viên -> Tra cứu -> Thông tin tài khoản Office365."
+limits = "Only available while actively enrolled at UIT."
+source = "https://ctsv.uit.edu.vn/node/573"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Psychological Counselling (Trung tâm MHRS)"
+category = "health"
+summary = "Free psychological counselling for all VNU-HCM students at the Mental Health Research and Support Center (MHRS)."
+who = "All VNU-HCM students, including UIT students"
+how = "Register through the MHRS channels listed on the UIT Student Affairs notice."
+source = "https://ctsv.uit.edu.vn/bai-viet/thong-bao-ve-hoat-dong-tham-van-tam-ly-mien-phi-danh-cho-sinh-vien-dhqg-hcm-nam-2025-mhrs"
+checked = 2027-01-01
+found_by = "script"

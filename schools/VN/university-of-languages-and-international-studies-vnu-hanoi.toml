@@ -1,0 +1,14 @@
+name = "University of Languages and International Studies, VNU-Hanoi"
+local_name = "Trường Đại học Ngoại ngữ - ĐHQGHN"
+country = "VN"
+website = "https://ulis.vnu.edu.vn"
+
+[[offers]]
+name = "1-on-1 Psychological Counselling (Trung tâm UPC)"
+category = "health"
+summary = "One-on-one support and counselling appointments with psychologists at the Center for Counselling and Personal Development (UPC)."
+who = "ULIS students (and parents/external visitors via a separate form)"
+how = "Book online via the ULIS student link, email upc.tlgd.ulis@gmail.com, or visit 4th floor Building B2, ULIS."
+source = "https://fple.ulis.vnu.edu.vn/dang-ky-tham-van/"
+checked = 2027-01-01
+found_by = "script"

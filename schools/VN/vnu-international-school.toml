@@ -1,0 +1,14 @@
+name = "VNU International School"
+local_name = "Trường Quốc tế - ĐHQGHN"
+country = "VN"
+website = "https://www.is.vnu.edu.vn"
+
+[[offers]]
+name = "Psychological Counselling Service (Tham vấn tâm lý)"
+category = "health"
+summary = "Student Affairs psychological counselling using the Stepped Care Model for depression, anxiety, stress, academic pressure, and career/relationship issues."
+who = "VNU International School students (ISers)"
+how = "Book via the Google Form on is.vnu.edu.vn, email phuongntn@vnuis.edu.vn, or call hotline +84 966 408 685."
+source = "https://www.is.vnu.edu.vn/doi-song-sinh-vien/tham-van-tam-ly/"
+checked = 2027-01-01
+found_by = "script"

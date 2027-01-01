@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-650 offers · 490 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+651 offers · 491 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -677,8 +677,9 @@
 
 - **University of Khorfakkan**: [Campus sports complex](https://www.ukf.ac.ae/en/faq/) 🤖
 
-## Vietnam · 3 schools
+## Vietnam · 4 schools
 
+- **Hanoi University of Science and Technology**: [Gift point (ATM quà)](https://ctsv.hust.edu.vn/so-tay-sinh-vien) 🤖
 - **Hoa Sen University**: [Metric.vn e-commerce data reports](https://www.hoasen.edu.vn/sv-hsu-duoc-huong-nguon-bao-cao-data-cua-tat-ca-linh-vuc-thong-qua-phan-mem-metric-vn/) 🤖
 - **Van Lang University**: [Campus Wi-Fi](https://www.vlu.edu.vn/life-at-vlu/it-services/tien-ich-it)
 - **Vietnam National University, Hanoi**: [Hoa Lac campus Wi-Fi](https://vnu.edu.vn/q-a-hoc-tap-tai-hoa-lac-nhung-khong-gian-va-tien-ich-tan-sinh-vien-can-biet-post40381.html)

@@ -1,0 +1,14 @@
+name = "Hanoi University of Industry"
+local_name = "Trường Đại học Công nghiệp Hà Nội"
+country = "VN"
+website = "https://www.haui.edu.vn"
+
+[[offers]]
+name = "Microsoft Office 365"
+category = "software"
+summary = "Microsoft Office 365 with the student e-mail account."
+who = "HaUI students"
+how = "Activate your student e-mail account as shown in the IT centre's guide."
+source = "https://itc.haui.edu.vn/vn/ung-dung/huong-dan-kich-hoat-tai-khoan-email-dai-hoc-cong-nghiep-ha-noi-va-microsoft-office-365-danh-cho-sinh-vien/63723"
+checked = 2027-01-01
+found_by = "script"

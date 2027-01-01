@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-552 offers · 310 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+553 offers · 311 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -441,3 +441,7 @@
 - **Celal Bayar University**: [MATLAB](https://www.mcbu.edu.tr:443/Sayfa/matlab) 🤖
 - **Hitit University**: [MATLAB](https://hitit.edu.tr/tr/bidb/matlab-akademik-kampus-lisansi) 🤖
 - **Marmara University**: [Mathematica](https://bidb.marmara.edu.tr/en/services/softwares-academic-staff) 🤖
+
+## Vietnam · 1 school
+
+- **University of Science, VNU-HCM**: [MATLAB & Simulink Campus-Wide License](https://sdh.hcmus.edu.vn/2025/07/03/truong-dai-hoc-khoa-hoc-tu-nhien-dhqg-hcm-so-huu-ban-quyen-toan-dien-phan-mem-matlab-simulink-den-nam-2029/) 🤖

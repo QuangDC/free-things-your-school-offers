@@ -205574,6 +205574,32 @@
   ]
  },
  {
+  "file": "schools/VN/duy-tan-university.toml",
+  "name": "Duy Tan University",
+  "local_name": "Đại học Duy Tân",
+  "country": "VN",
+  "website": "https://duytan.edu.vn",
+  "offers": [
+   {
+    "name": "Psychological Counselling Center (Trung tâm Tham vấn Tâm lý)",
+    "category": "health",
+    "summary": "Dedicated centre offering mental health, depression/anxiety, emotional management, relationship, and career guidance support.",
+    "who": "Duy Tan University students",
+    "how": "Visit tamly.duytan.edu.vn or email thamvantamlydtu@gmail.com to connect with a counsellor.",
+    "source": "https://tamly.duytan.edu.vn/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/VN/eastern-international-university.toml",
   "name": "Eastern International University",
   "local_name": "Trường Đại học Quốc tế Miền Đông",
@@ -205616,6 +205642,76 @@
   ]
  },
  {
+  "file": "schools/VN/foreign-trade-university.toml",
+  "name": "Foreign Trade University",
+  "local_name": "Trường Đại học Ngoại thương",
+  "country": "VN",
+  "website": "https://ftu.edu.vn",
+  "offers": [
+   {
+    "name": "Microsoft Office 365 Account",
+    "category": "software",
+    "summary": "Microsoft Office 365 account issued alongside the official @ftu.edu.vn student email immediately after enrollment.",
+    "who": "FTU Ho Chi Minh City Branch (Campus II) undergraduate and graduate students",
+    "how": "Issued upon enrollment; submit the Campus II Microsoft Office 365 support form on the notice page if you need technical help.",
+    "limits": "For the Ho Chi Minh City campus; closed when you graduate or leave.",
+    "source": "https://hcmc.ftu.edu.vn/nguoi-hoc/thong-bao-nguoi-hoc/huong-dan-cho-tan-sinh-vien-ve-email-va-tai-khoan-ms365/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "1-on-1 Psychological Counselling (Tham vấn tâm lý)",
+    "category": "health",
+    "summary": "Confidential one-on-one psychological counselling with experienced specialists organized by FTU Student Service Center (FSSC) at no charge.",
+    "who": "FTU students",
+    "how": "Register via the Google Form link on fssc.ftu.edu.vn or contact Room F105, 91 Chua Lang, Hanoi (hotrosinhvien.fssc@ftu.edu.vn, 0972 902 711).",
+    "source": "https://fssc.ftu.edu.vn/hoat-dong/tu-van-tham-van/gioi-thieu-hoat-dong-tu-van-tham-van-tam-ly/tu-van-tham-van-tam-ly/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/VN/hanoi-university-of-industry.toml",
+  "name": "Hanoi University of Industry",
+  "local_name": "Trường Đại học Công nghiệp Hà Nội",
+  "country": "VN",
+  "website": "https://www.haui.edu.vn",
+  "offers": [
+   {
+    "name": "Microsoft Office 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 with the student e-mail account.",
+    "who": "HaUI students",
+    "how": "Activate your student e-mail account as shown in the IT centre's guide.",
+    "source": "https://itc.haui.edu.vn/vn/ung-dung/huong-dan-kich-hoat-tai-khoan-email-dai-hoc-cong-nghiep-ha-noi-va-microsoft-office-365-danh-cho-sinh-vien/63723",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/VN/hanoi-university-of-science-and-technology.toml",
   "name": "Hanoi University of Science and Technology",
   "local_name": "Đại học Bách khoa Hà Nội",
@@ -205653,6 +205749,67 @@
      "result": "missing",
      "day": "2026-12-30",
      "times": 1
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Microsoft Office 365",
+    "category": "software",
+    "summary": "A licensed Office 365 account, including Teams, for every student.",
+    "who": "All HUST students and staff",
+    "how": "Follow the guide on the student affairs site; the network centre gives help.",
+    "source": "https://ctsv.hust.edu.vn/nhap-hoc/thong-tin/59/huong-dan-su-dung-phan-mem-office-365-va-hoc-truc-tuyen",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Gift point (ATM quà)",
+    "category": "other",
+    "summary": "A place in the iCTSV app where students give away and pick up new or used things.",
+    "who": "HUST students",
+    "how": "Open ATM quà in the iCTSV app.",
+    "limits": "Depends on what others give away",
+    "source": "https://ctsv.hust.edu.vn/so-tay-sinh-vien",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/VN/hanoi-university.toml",
+  "name": "Hanoi University",
+  "local_name": "Trường Đại học Hà Nội",
+  "country": "VN",
+  "website": "https://www.hanu.vn",
+  "offers": [
+   {
+    "name": "Psychological counselling (HANU is home)",
+    "category": "health",
+    "summary": "Confidential counselling by volunteer teachers in the 'HANU is home' project.",
+    "who": "HANU students",
+    "how": "Register online using the Google Form link on the HANU is home page.",
+    "source": "https://www.hanu.vn/a/304866/HANU-IS-HOME-Tua-vao-de-binh-yen-se-chia-de-vung-buoc?c=11481",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
     },
     "groups": [
      "health"
@@ -205844,6 +206001,40 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Psychological Counselling (Trung tâm Tham vấn Tâm lý)",
+    "category": "health",
+    "summary": "Confidential individual psychological counselling and personal development training programs for students.",
+    "who": "Hoa Sen University students",
+    "how": "Contact the Research and Psychological Counselling Center as listed in the Student Handbook.",
+    "source": "https://www.hoasen.edu.vn/so-tay-sinh-vien/khong-gian-chia-se-tu-van-tam-ly/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Campus Health Rooms (Y tế học đường)",
+    "category": "health",
+    "summary": "On-campus health support across all four campuses providing first aid and medication dispensing.",
+    "who": "Hoa Sen University students",
+    "how": "Visit Room 707 (Nguyen Van Trang), Room 102A (Thanh Thai), Room 009 (Quang Trung), or Room 206 (Cao Thang).",
+    "source": "https://www.hoasen.edu.vn/so-tay-sinh-vien/y-te-hoc-duong/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -205875,6 +206066,32 @@
   ]
  },
  {
+  "file": "schools/VN/industrial-university-of-ho-chi-minh-city.toml",
+  "name": "Industrial University of Ho Chi Minh City",
+  "local_name": "Trường Đại học Công nghiệp TP.HCM",
+  "country": "VN",
+  "website": "https://iuh.edu.vn",
+  "offers": [
+   {
+    "name": "Microsoft online tools",
+    "category": "software",
+    "summary": "Microsoft online tools with the IUH student e-mail account.",
+    "who": "IUH students",
+    "how": "Register for an IUH e-mail at csm.iuh.edu.vn using your sv.iuh.edu.vn login, then sign in at outlook.office365.com and set up Microsoft Authenticator.",
+    "source": "https://csm.iuh.edu.vn/upload/files/huongdan/huongdansudungemail20122024.pdf",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/VN/national-economics-university.toml",
   "name": "National Economics University",
   "local_name": "Đại học Kinh tế Quốc dân",
@@ -205896,6 +206113,50 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/VN/nguyen-tat-thanh-university.toml",
+  "name": "Nguyen Tat Thanh University",
+  "local_name": "Trường Đại học Nguyễn Tất Thành",
+  "country": "VN",
+  "website": "https://ntt.edu.vn",
+  "offers": [
+   {
+    "name": "Psychological Counselling (Phòng Tham vấn tâm lý)",
+    "category": "health",
+    "summary": "Confidential individual psychological counselling staffed by trained counsellors under the Faculty of Psychology and Education.",
+    "who": "All NTTU students needing mental health or academic/life support",
+    "how": "Book an appointment via email (phongthamvantamlynttu@gmail.com), hotline (0896.44.88.34), or the counselling office fanpage.",
+    "limits": "Monday to Friday, 07:00–11:00 and 13:00–17:00",
+    "source": "https://dbcl.ntt.edu.vn/17-sdgs/335-ho-tro-suc-khoe-tam-than-mien-phi-cho-nguoi-hoc-tai-nttu/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Campus Health Rooms (Phòng Y tế)",
+    "category": "health",
+    "summary": "On-campus health rooms offering first aid, basic medication dispensing, and referral papers for higher-level medical examinations.",
+    "who": "NTTU students",
+    "how": "Visit the campus health room (e.g. Ground Floor Block A at 300A Nguyen Tat Thanh, 331 Do Muoi, or 458/3F Nguyen Huu Tho; 1900 2039 ext 711).",
+    "source": "https://ctsv.ntt.edu.vn/wp-content/uploads/2025/09/So-tay-sinh-vien-nam-hoc-2025-2026_ebook-1_compressed.pdf",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -206146,6 +206407,23 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Medical Center (Trung tâm y tế International SOS)",
+    "category": "health",
+    "summary": "On-campus Medical Center staffed by International SOS doctors and nurses offering free, confidential medical consultations.",
+    "who": "RMIT Vietnam students",
+    "how": "Book a confidential appointment at the Medical Center on your campus.",
+    "source": "https://huongnghiep.rmit.edu.vn/kham-pha-rmit/rmit-cham-soc-suc-khoe-va-tam-ly-cho-sinh-vien-nhu-the-nao/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -206171,6 +206449,77 @@
     "groups": [
      "writing-languages-humanities",
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/VN/thuyloi-university.toml",
+  "name": "Thuyloi University",
+  "local_name": "Trường Đại học Thủy lợi",
+  "country": "VN",
+  "website": "https://tlu.edu.vn",
+  "offers": [
+   {
+    "name": "Microsoft Office 365 Online (Education License)",
+    "category": "software",
+    "summary": "Licensed online Microsoft Office 365 suite and OneDrive storage provided with the @e.tlu.edu.vn student account.",
+    "who": "Thuyloi University students and alumni",
+    "how": "Sign in with your university-issued @e.tlu.edu.vn account.",
+    "limits": "Online apps; the page does not mention desktop apps.",
+    "source": "https://env.tlu.edu.vn/tai-lieu-tham-khao/trien-khai-email-cho-sinh-vien-va-cuu-sinh-vien-384",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/VN/ton-duc-thang-university.toml",
+  "name": "Ton Duc Thang University",
+  "local_name": "Trường Đại học Tôn Đức Thắng",
+  "country": "VN",
+  "website": "https://tdtu.edu.vn",
+  "offers": [
+   {
+    "name": "Domestic Interlibrary Loan (Mượn liên thư viện)",
+    "category": "library",
+    "summary": "Borrow materials not held in the TDTU INSPiRE Library from partner libraries in Vietnam at no charge for study and research.",
+    "who": "TDTU students, staff, and researchers using materials for coursework or research",
+    "how": "Submit the interlibrary loan registration form online and wait for a confirmation email from a librarian within 36 hours.",
+    "limits": "Only for research, teaching or study; the loan period follows the partner library.",
+    "source": "https://lib.tdtu.edu.vn/vi/dich-vu/muon-lien-thu-vien/trong-nuoc",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "Psychological Counselling (Tham vấn tâm lý học đường)",
+    "category": "health",
+    "summary": "Confidential school psychological counselling for academic stress, personal life, relationships, and career orientation.",
+    "who": "TDTU students",
+    "how": "Visit the Counselling and Student Support Office or contact via the university portal.",
+    "source": "https://undergrad.tdtu.edu.vn/don-vi-quan-ly-hoc-vu/tham-van-tam-ly",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -206279,6 +206628,67 @@
     "groups": [
      "books-library"
     ]
+   },
+   {
+    "name": "Microsoft Office 365 License",
+    "category": "software",
+    "summary": "University-created Microsoft Office 365 licensed account for active students.",
+    "who": "Current UIT students with active enrollment status (Đang học)",
+    "how": "Check account credentials on student.uit.edu.vn under menu Sinh viên -> Tra cứu -> Thông tin tài khoản Office365.",
+    "limits": "Only available while actively enrolled at UIT.",
+    "source": "https://ctsv.uit.edu.vn/node/573",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Psychological Counselling (Trung tâm MHRS)",
+    "category": "health",
+    "summary": "Free psychological counselling for all VNU-HCM students at the Mental Health Research and Support Center (MHRS).",
+    "who": "All VNU-HCM students, including UIT students",
+    "how": "Register through the MHRS channels listed on the UIT Student Affairs notice.",
+    "source": "https://ctsv.uit.edu.vn/bai-viet/thong-bao-ve-hoat-dong-tham-van-tam-ly-mien-phi-danh-cho-sinh-vien-dhqg-hcm-nam-2025-mhrs",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/VN/university-of-languages-and-international-studies-vnu-hanoi.toml",
+  "name": "University of Languages and International Studies, VNU-Hanoi",
+  "local_name": "Trường Đại học Ngoại ngữ - ĐHQGHN",
+  "country": "VN",
+  "website": "https://ulis.vnu.edu.vn",
+  "offers": [
+   {
+    "name": "1-on-1 Psychological Counselling (Trung tâm UPC)",
+    "category": "health",
+    "summary": "One-on-one support and counselling appointments with psychologists at the Center for Counselling and Personal Development (UPC).",
+    "who": "ULIS students (and parents/external visitors via a separate form)",
+    "how": "Book online via the ULIS student link, email upc.tlgd.ulis@gmail.com, or visit 4th floor Building B2, ULIS.",
+    "source": "https://fple.ulis.vnu.edu.vn/dang-ky-tham-van/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -206349,6 +206759,59 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "MATLAB & Simulink Campus-Wide License",
+    "category": "software",
+    "summary": "Full Campus-Wide License for MATLAB and Simulink including hundreds of toolboxes for simulation, analysis, machine learning, and signal processing.",
+    "who": "All faculty, researchers, undergraduate, master's, and doctoral students of HCMUS",
+    "how": "Create a MathWorks account using your university email and download MATLAB & Simulink from mathworks.com.",
+    "limits": "Valid through June 2029; unlimited versions and users.",
+    "source": "https://sdh.hcmus.edu.vn/2025/07/03/truong-dai-hoc-khoa-hoc-tu-nhien-dhqg-hcm-so-huu-ban-quyen-toan-dien-phan-mem-matlab-simulink-den-nam-2029/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Campus Health Clinic (Trạm Y tế)",
+    "category": "health",
+    "summary": "On-campus health station providing medical examination, first aid, and medication dispensing for students at both campuses.",
+    "who": "HCMUS students",
+    "how": "Visit Room B.01 (227 Nguyen Van Cu campus) or Room 2.7, 2nd floor Admin Building (VNU-HCM Urban Area campus; tel 028 62884499 ext 1103).",
+    "source": "https://hcmus.edu.vn/wp-content/uploads/2025/08/STSV2025_ONLINE.pdf",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Interlibrary Loan (Mượn liên thư viện)",
+    "category": "library",
+    "summary": "Book and material borrowing service between libraries to meet student and researcher material needs beyond HCMUS holdings.",
+    "who": "HCMUS undergraduates, postgraduates, faculty, and staff",
+    "how": "Contact Reference Room at Campus 1 (10th floor, Building I; btkphuong@hcmus.edu.vn, 039 681 4334).",
+    "source": "https://hcmus.edu.vn/wp-content/uploads/2025/08/STSV2025_ONLINE.pdf",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
+    ]
    }
   ]
  },
@@ -206375,6 +206838,23 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "Psychological Counselling Office (Phòng Tham vấn Tâm lý)",
+    "category": "health",
+    "summary": "Dedicated psychological counselling office supporting student mental health on campus and online.",
+    "who": "Van Lang University students and faculty",
+    "how": "Book an appointment through the VLU Psychological Counselling Office.",
+    "source": "https://www.vlu.edu.vn/news/truong-dai-hoc-van-lang-dau-tu-cham-soc-suc-khoe-tinh-than-cho-sinh-vien-va-giang-vien",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -206424,6 +206904,32 @@
   ]
  },
  {
+  "file": "schools/VN/vietnam-women-s-academy.toml",
+  "name": "Vietnam Women's Academy",
+  "local_name": "Học viện Phụ nữ Việt Nam",
+  "country": "VN",
+  "website": "https://hvpnvn.edu.vn",
+  "offers": [
+   {
+    "name": "Microsoft Office 365",
+    "category": "software",
+    "summary": "Word, Excel and PowerPoint online, Teams and OneDrive with the academy account.",
+    "who": "Students with an @hpn.edu.vn account",
+    "how": "Sign in to Office 365 with your @hpn.edu.vn account.",
+    "source": "https://kttc.hvpnvn.edu.vn/UserFiles/Files/2_DangNhapOffice365.pdf",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/VN/vietnamese-german-university.toml",
   "name": "Vietnamese-German University",
   "local_name": "Trường Đại học Việt Đức",
@@ -206445,6 +206951,32 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/VN/vnu-international-school.toml",
+  "name": "VNU International School",
+  "local_name": "Trường Quốc tế - ĐHQGHN",
+  "country": "VN",
+  "website": "https://www.is.vnu.edu.vn",
+  "offers": [
+   {
+    "name": "Psychological Counselling Service (Tham vấn tâm lý)",
+    "category": "health",
+    "summary": "Student Affairs psychological counselling using the Stepped Care Model for depression, anxiety, stress, academic pressure, and career/relationship issues.",
+    "who": "VNU International School students (ISers)",
+    "how": "Book via the Google Form on is.vnu.edu.vn, email phuongntn@vnuis.edu.vn, or call hotline +84 966 408 685.",
+    "source": "https://www.is.vnu.edu.vn/doi-song-sinh-vien/tham-van-tam-ly/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]

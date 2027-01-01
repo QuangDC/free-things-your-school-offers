@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-301 offers · 214 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+302 offers · 215 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -343,3 +343,7 @@
 ## Ukraine · 1 school
 
 - **Khmelnytskyi National University**: [SOLIDWORKS certification exams](https://khmnu.edu.ua/en/nash-universytet-lider-mizhnarodnoyi-sertyfikacziyi-solidworks-sered-zvo-ukrayiny-u-grudni-studenty-otrymaly-shhe-12-mizhnarodnyh-sertyfikativ/) 🤖
+
+## Vietnam · 1 school
+
+- **University of Science, VNU-HCM**: [MATLAB & Simulink Campus-Wide License](https://sdh.hcmus.edu.vn/2025/07/03/truong-dai-hoc-khoa-hoc-tu-nhien-dhqg-hcm-so-huu-ban-quyen-toan-dien-phan-mem-matlab-simulink-den-nam-2029/) 🤖

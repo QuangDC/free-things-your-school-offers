@@ -1,0 +1,15 @@
+name = "Thuyloi University"
+local_name = "Trường Đại học Thủy lợi"
+country = "VN"
+website = "https://tlu.edu.vn"
+
+[[offers]]
+name = "Microsoft Office 365 Online (Education License)"
+category = "software"
+summary = "Licensed online Microsoft Office 365 suite and OneDrive storage provided with the @e.tlu.edu.vn student account."
+who = "Thuyloi University students and alumni"
+how = "Sign in with your university-issued @e.tlu.edu.vn account."
+limits = "Online apps; the page does not mention desktop apps."
+source = "https://env.tlu.edu.vn/tai-lieu-tham-khao/trien-khai-email-cho-sinh-vien-va-cuu-sinh-vien-384"
+checked = 2027-01-01
+found_by = "script"

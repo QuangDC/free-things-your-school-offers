@@ -22,3 +22,34 @@ how = "Book a session with the student affairs office, or refer a friend who nee
 limits = "The page gives no session cap and no visible date."
 source = "https://ctsv.hcmus.edu.vn/news/sinh-vien-hieu-gi-ve-suc-khoe-tinh-than"
 checked = 2026-12-30
+
+[[offers]]
+name = "MATLAB & Simulink Campus-Wide License"
+category = "software"
+summary = "Full Campus-Wide License for MATLAB and Simulink including hundreds of toolboxes for simulation, analysis, machine learning, and signal processing."
+who = "All faculty, researchers, undergraduate, master's, and doctoral students of HCMUS"
+how = "Create a MathWorks account using your university email and download MATLAB & Simulink from mathworks.com."
+limits = "Valid through June 2029; unlimited versions and users."
+source = "https://sdh.hcmus.edu.vn/2025/07/03/truong-dai-hoc-khoa-hoc-tu-nhien-dhqg-hcm-so-huu-ban-quyen-toan-dien-phan-mem-matlab-simulink-den-nam-2029/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Campus Health Clinic (Trạm Y tế)"
+category = "health"
+summary = "On-campus health station providing medical examination, first aid, and medication dispensing for students at both campuses."
+who = "HCMUS students"
+how = "Visit Room B.01 (227 Nguyen Van Cu campus) or Room 2.7, 2nd floor Admin Building (VNU-HCM Urban Area campus; tel 028 62884499 ext 1103)."
+source = "https://hcmus.edu.vn/wp-content/uploads/2025/08/STSV2025_ONLINE.pdf"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary Loan (Mượn liên thư viện)"
+category = "library"
+summary = "Book and material borrowing service between libraries to meet student and researcher material needs beyond HCMUS holdings."
+who = "HCMUS undergraduates, postgraduates, faculty, and staff"
+how = "Contact Reference Room at Campus 1 (10th floor, Building I; btkphuong@hcmus.edu.vn, 039 681 4334)."
+source = "https://hcmus.edu.vn/wp-content/uploads/2025/08/STSV2025_ONLINE.pdf"
+checked = 2027-01-01
+found_by = "script"

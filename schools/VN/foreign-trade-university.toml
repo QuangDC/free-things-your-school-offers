@@ -1,0 +1,25 @@
+name = "Foreign Trade University"
+local_name = "Trường Đại học Ngoại thương"
+country = "VN"
+website = "https://ftu.edu.vn"
+
+[[offers]]
+name = "Microsoft Office 365 Account"
+category = "software"
+summary = "Microsoft Office 365 account issued alongside the official @ftu.edu.vn student email immediately after enrollment."
+who = "FTU Ho Chi Minh City Branch (Campus II) undergraduate and graduate students"
+how = "Issued upon enrollment; submit the Campus II Microsoft Office 365 support form on the notice page if you need technical help."
+limits = "For the Ho Chi Minh City campus; closed when you graduate or leave."
+source = "https://hcmc.ftu.edu.vn/nguoi-hoc/thong-bao-nguoi-hoc/huong-dan-cho-tan-sinh-vien-ve-email-va-tai-khoan-ms365/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "1-on-1 Psychological Counselling (Tham vấn tâm lý)"
+category = "health"
+summary = "Confidential one-on-one psychological counselling with experienced specialists organized by FTU Student Service Center (FSSC) at no charge."
+who = "FTU students"
+how = "Register via the Google Form link on fssc.ftu.edu.vn or contact Room F105, 91 Chua Lang, Hanoi (hotrosinhvien.fssc@ftu.edu.vn, 0972 902 711)."
+source = "https://fssc.ftu.edu.vn/hoat-dong/tu-van-tham-van/gioi-thieu-hoat-dong-tu-van-tham-van-tam-ly/tu-van-tham-van-tam-ly/"
+checked = 2027-01-01
+found_by = "script"

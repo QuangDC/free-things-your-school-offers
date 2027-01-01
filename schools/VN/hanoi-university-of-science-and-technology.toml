@@ -22,3 +22,24 @@ how = "Contact the university's psychological counselling office."
 limits = "The page gives no booking details or session cap."
 source = "https://scls.hust.edu.vn/vi/tuyen-sinh/quy-che-diem-chuan/scls-hoc-tap-va-danh-gia-79.html"
 checked = 2026-12-30
+
+[[offers]]
+name = "Microsoft Office 365"
+category = "software"
+summary = "A licensed Office 365 account, including Teams, for every student."
+who = "All HUST students and staff"
+how = "Follow the guide on the student affairs site; the network centre gives help."
+source = "https://ctsv.hust.edu.vn/nhap-hoc/thong-tin/59/huong-dan-su-dung-phan-mem-office-365-va-hoc-truc-tuyen"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Gift point (ATM quà)"
+category = "other"
+summary = "A place in the iCTSV app where students give away and pick up new or used things."
+who = "HUST students"
+how = "Open ATM quà in the iCTSV app."
+limits = "Depends on what others give away"
+source = "https://ctsv.hust.edu.vn/so-tay-sinh-vien"
+checked = 2027-01-01
+found_by = "script"

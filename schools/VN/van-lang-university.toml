@@ -12,3 +12,13 @@ how = "Join the VLID - Students network and sign in with your VLU account."
 limits = "On campus only."
 source = "https://www.vlu.edu.vn/life-at-vlu/it-services/tien-ich-it"
 checked = 2026-12-30
+
+[[offers]]
+name = "Psychological Counselling Office (Phòng Tham vấn Tâm lý)"
+category = "health"
+summary = "Dedicated psychological counselling office supporting student mental health on campus and online."
+who = "Van Lang University students and faculty"
+how = "Book an appointment through the VLU Psychological Counselling Office."
+source = "https://www.vlu.edu.vn/news/truong-dai-hoc-van-lang-dau-tu-cham-soc-suc-khoe-tinh-than-cho-sinh-vien-va-giang-vien"
+checked = 2027-01-01
+found_by = "script"

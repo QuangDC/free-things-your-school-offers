@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # RMIT University Vietnam (Đại học RMIT Việt Nam)
 
-**7 offers** · [School website](https://www.rmit.edu.vn) · [All schools in Vietnam](../VN.md) · [Edit this school](../../schools/VN/rmit-university-vietnam.toml)
+**8 offers** · [School website](https://www.rmit.edu.vn) · [All schools in Vietnam](../VN.md) · [Edit this school](../../schools/VN/rmit-university-vietnam.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -31,7 +31,8 @@ Details for each one are under its field below.
 
 - **[Airport pick-up for new international students](https://www.rmit.edu.vn/students/my-studies/international-students)**: One ride from the airport on first arrival, at any hour. One time only; cancelled if you do not reply to the supplier within 48 hours. Send the pick-up form at least 5 business days before arrival and answer the supplier's email. *For: New international students arriving in Vietnam for the first time.* Checked 2026-12-30 ✅
 
-## Health, counselling and gym · 2
+## Health, counselling and gym · 3
 
 - **[Counselling and Psychological Services](https://www.rmit.edu.vn/about-us/rmit-parents-and-family/family-connect/resources)**: Confidential talks with a counsellor about personal, mental health or study issues. No session cap is stated on the page. Book a session through the Wellbeing team. *For: RMIT Vietnam students.* Checked 2026-12-30 ❔
 - **[Fitness classes and sports courts](https://www.rmit.edu.vn/students/student-news-and-events/student-news/newbie-101-the-essential-guide-hub)**: Recreation service with fitness classes, sports courts and towel rental. The guide is undated and facilities may differ between campuses. Use the campus REC service; details are on the sports and fitness page. *For: RMIT Vietnam students.* Checked 2026-12-30 ✅
+- **[Medical Center (Trung tâm y tế International SOS)](https://huongnghiep.rmit.edu.vn/kham-pha-rmit/rmit-cham-soc-suc-khoe-va-tam-ly-cho-sinh-vien-nhu-the-nao/)**: On-campus Medical Center staffed by International SOS doctors and nurses offering free, confidential medical consultations. Book a confidential appointment at the Medical Center on your campus. *For: RMIT Vietnam students.* Checked 2027-01-01 ✅ 🤖

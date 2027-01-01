@@ -1,0 +1,25 @@
+name = "Ton Duc Thang University"
+local_name = "Trường Đại học Tôn Đức Thắng"
+country = "VN"
+website = "https://tdtu.edu.vn"
+
+[[offers]]
+name = "Domestic Interlibrary Loan (Mượn liên thư viện)"
+category = "library"
+summary = "Borrow materials not held in the TDTU INSPiRE Library from partner libraries in Vietnam at no charge for study and research."
+who = "TDTU students, staff, and researchers using materials for coursework or research"
+how = "Submit the interlibrary loan registration form online and wait for a confirmation email from a librarian within 36 hours."
+limits = "Only for research, teaching or study; the loan period follows the partner library."
+source = "https://lib.tdtu.edu.vn/vi/dich-vu/muon-lien-thu-vien/trong-nuoc"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Psychological Counselling (Tham vấn tâm lý học đường)"
+category = "health"
+summary = "Confidential school psychological counselling for academic stress, personal life, relationships, and career orientation."
+who = "TDTU students"
+how = "Visit the Counselling and Student Support Office or contact via the university portal."
+source = "https://undergrad.tdtu.edu.vn/don-vi-quan-ly-hoc-vu/tham-van-tam-ly"
+checked = 2027-01-01
+found_by = "script"
