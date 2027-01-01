@@ -1,0 +1,13 @@
+name = "Universitas Andalas"
+country = "ID"
+website = "https://www.unand.ac.id/"
+
+[[offers]]
+name = "Microsoft 365 (Email, OneDrive, Teams)"
+category = "software"
+summary = "Microsoft 365 suite with Email, OneDrive, and Teams via @unand.ac.id login."
+who = "Unand students, lecturers, and staff"
+how = "Activate your @unand.ac.id institutional email via the DTI guide, then sign in at webmail.unand.ac.id or portal.office.com."
+source = "https://dti.unand.ac.id/panduan/mengaktifkan-email-institusi"
+checked = 2027-01-01
+found_by = "script"

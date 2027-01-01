@@ -9375,9 +9375,45 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"ID/binus-university.toml#Academic & personal counseling (SASC)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"ID/binus-university.toml#E-journals (ScienceDirect, IEEE, EBSCO, Scopus)": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "ID/darul-ulum-islamic-university.toml#Campus shuttle bus (Bus Antar Jemput Kampus)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"ID/diponegoro-university.toml#Campus Bus (Bus Kampus)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"ID/diponegoro-university.toml#Lunch food truck (Food Truck Undip)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"ID/institut-teknologi-bandung.toml#Microsoft 365 institutional licence": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"ID/institut-teknologi-bandung.toml#Multicampus Shuttle (Ganesha-Jatinangor)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"ID/institut-teknologi-bandung.toml#ScienceDirect remote access": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"ID/institut-teknologi-sepuluh-nopember.toml#Campus bicycle (Sepeda Kampus ITS)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"ID/institut-teknologi-sepuluh-nopember.toml#Electric campus shuttle (i-Car)": {
+"result": "free",
+"day": "2027-01-01"
 },
 "ID/institut-teknologi-sepuluh-nopember.toml#Microsoft 365": {
 "result": "listed",
@@ -9423,6 +9459,18 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"ID/telkom-university.toml#MATLAB Campus-Wide License": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"ID/universitas-ahmad-dahlan.toml#Turnitin similarity check (Cek Kesamaan Kata)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"ID/universitas-andalas.toml#Microsoft 365 (Email, OneDrive, Teams)": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "ID/universitas-bina-insani.toml#Campus first aid and basic medication (Ruang Kesehatan)": {
 "result": "listed",
 "day": "2026-12-31"
@@ -9430,6 +9478,26 @@
 "ID/universitas-dinamika.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
+},
+"ID/universitas-gadjah-mada.toml#Gemini (Google Education licence)": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"ID/universitas-gadjah-mada.toml#Google Workspace & 10 GB Drive": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"ID/universitas-gadjah-mada.toml#Microsoft 365 A3 Student & 50 GB OneDrive": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"ID/universitas-gadjah-mada.toml#Trans Gadjah Mada electric campus bus": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"ID/universitas-gadjah-mada.toml#Turnitin similarity check": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "ID/universitas-islam-indonesia.toml#Microsoft 365": {
 "result": "free",
@@ -9447,9 +9515,17 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"ID/universitas-jember.toml#Turnitin similarity check": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "ID/universitas-kristen-cipta-wacana.toml#Friday snacks (Camilan Jumat Gratis)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"ID/universitas-lampung.toml#Microsoft 365 Pro Plus & 1 TB OneDrive": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "ID/universitas-muhammadiyah-bengkulu.toml#Campus health clinics": {
 "result": "missing",
@@ -9463,6 +9539,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"ID/universitas-muhammadiyah-surakarta.toml#Turnitin similarity check": {
+"result": "free",
+"day": "2027-01-01"
+},
 "ID/universitas-muslim-indonesia.toml#Subscribed journal access (Portal Akses Jurnal Langganan)": {
 "result": "free",
 "day": "2026-12-31"
@@ -9471,13 +9551,33 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"ID/universitas-negeri-padang.toml#Google Workspace & Microsoft 365": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"ID/universitas-negeri-semarang.toml#Office 365, Zoom, Canva Education & Grammarly": {
+"result": "free",
+"day": "2027-01-01"
+},
+"ID/universitas-negeri-semarang.toml#ScienceDirect & international e-journals": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "ID/universitas-negeri-surabaya.toml#Exam-week breakfast (Sarapan Bergizi Gratis)": {
 "result": "free",
+"day": "2027-01-01"
+},
+"ID/universitas-negeri-surabaya.toml#Microsoft Office 365 student account": {
+"result": "listed",
 "day": "2027-01-01"
 },
 "ID/universitas-pancasakti-tegal.toml#Student health clinic": {
 "result": "missing",
 "day": "2026-12-31"
+},
+"ID/universitas-pelita-harapan.toml#UPH Karawaci Shuttle Bus": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "ID/universitas-pembangunan-nasional-veteran-yogyakarta.toml#Library e-books and e-journals (Kubuku)": {
 "result": "free",
@@ -9491,9 +9591,29 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"ID/universitas-sebelas-maret.toml#Psychological counseling (Sasmita Jiwa)": {
+"result": "free",
+"day": "2027-01-01"
+},
+"ID/universitas-sebelas-maret.toml#ScienceDirect & Springer Nature e-journals": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"ID/universitas-sebelas-maret.toml#Scopus AI": {
+"result": "listed",
+"day": "2027-01-01"
+},
+"ID/universitas-sumatera-utara.toml#ScienceDirect e-journals (Freedom Collection)": {
+"result": "listed",
+"day": "2027-01-01"
+},
 "ID/universitas-teknologi-mataram.toml#Career services (Bimbingan Karir & CV)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"ID/universitas-terbuka.toml#Subscribed e-journals and e-books": {
+"result": "listed",
+"day": "2027-01-01"
 },
 "ID/universitas-trunojoyo-madura.toml#Taylor & Francis e-journals": {
 "result": "free",

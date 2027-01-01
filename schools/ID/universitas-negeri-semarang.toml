@@ -1,0 +1,23 @@
+name = "Universitas Negeri Semarang"
+country = "ID"
+website = "https://unnes.ac.id/"
+
+[[offers]]
+name = "Office 365, Zoom, Canva Education & Grammarly"
+category = "software"
+summary = "Free licences for Office 365, Zoom Education, Canva Education and Grammarly Education."
+who = "UNNES students, lecturers, and staff"
+how = "Request or manage licences through UNNES ALT Helpdesk portal"
+source = "https://unnes.ac.id/helpdesk/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "ScienceDirect & international e-journals"
+category = "library"
+summary = "Library access to ScienceDirect and 3 other subscribed international journal publishers plus 1 tool via SSO."
+who = "UNNES students, lecturers, and staff"
+how = "Log in via UNNES SSO using @students.unnes.ac.id email"
+source = "https://unnes.ac.id/library/e-journals-access/"
+checked = 2027-01-01
+found_by = "script"

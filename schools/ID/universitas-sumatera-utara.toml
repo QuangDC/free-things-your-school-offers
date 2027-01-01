@@ -1,0 +1,14 @@
+name = "Universitas Sumatera Utara"
+country = "ID"
+website = "https://www.usu.ac.id/"
+
+[[offers]]
+name = "ScienceDirect e-journals (Freedom Collection)"
+category = "library"
+summary = "Access to 2,298 full-text ScienceDirect titles on campus or via USUProxy SSO."
+who = "USU students, lecturers, and staff"
+how = "Use campus network or log in via USUProxy with SSO credentials"
+limits = "Current year plus previous 4 years of articles only; requires USUProxy SSO off-campus."
+source = "https://library.usu.ac.id/en/e-journals"
+checked = 2027-01-01
+found_by = "script"

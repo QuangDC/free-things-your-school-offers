@@ -12,3 +12,36 @@ limits = "Operates Monday to Friday."
 source = "https://uns.ac.id/id/fasilitas-kampus/transportasi-kampus"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Psychological counseling (Sasmita Jiwa)"
+category = "health"
+summary = "Free confidential psychological counseling in person or online by video call."
+who = "Active UNS students"
+how = "Fill out the form on Sinergi UNS; admin schedules via WhatsApp"
+limits = "Mon-Fri 09:00-14:30 WIB; scheduled at least 2 days after registration"
+source = "https://sinergi.uns.ac.id/konseling/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Scopus AI"
+category = "ai"
+summary = "University subscription to Scopus AI research assistant via Scopus."
+who = "UNS students, lecturers, and staff"
+how = "Go to scopus.com via campus network or EZproxy UNS and open Scopus AI"
+limits = "Requires campus IP or EZproxy login"
+source = "https://ezproxy.uns.ac.id/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "ScienceDirect & Springer Nature e-journals"
+category = "library"
+summary = "Subscribed ScienceDirect Freedom Collection, Nature, and SpringerLink via EZproxy."
+who = "UNS students, lecturers, and staff"
+how = "Access on campus or log in via ezproxy.uns.ac.id with @student.uns.ac.id"
+limits = "ScienceDirect content available from Jan 2010 onward"
+source = "https://ezproxy.uns.ac.id/"
+checked = 2027-01-01
+found_by = "script"

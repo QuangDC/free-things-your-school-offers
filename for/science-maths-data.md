@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-553 offers · 311 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+554 offers · 312 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -340,6 +340,10 @@
 ## Hong Kong · 1 school
 
 - **Hong Kong Baptist University**: [MATLAB](https://ito.hkbu.edu.hk/services/software-licensing/matlab.html) 🤖
+
+## Indonesia · 1 school
+
+- **Telkom University**: [MATLAB Campus-Wide License](https://servicedesk.telkomuniversity.ac.id/topics/seputar-lisensi/faq-matlab/) 🤖
 
 ## Ireland · 2 schools
 

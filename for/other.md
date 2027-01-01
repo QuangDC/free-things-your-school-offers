@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-651 offers · 491 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+656 offers · 494 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -466,9 +466,12 @@
 - **Sri Chandrasekharendra Saraswathi Viswa Mahavidyalaya**: [Web hosting](https://kanchiuniv.ac.in/campus-life/facilities/campus-it-infrastructure-and-solutions/) 🤖
 - **XLRI- Xavier School of Management**: [Think-cell](https://xlri.ac.in/library/think-cell) 🤖, [QuestionPro](https://xlri.ac.in/library/question-pro) 🤖
 
-## Indonesia · 1 school
+## Indonesia · 4 schools
 
-- **Universitas Jember**: [CBEPT English test (2 free attempts)](https://bahasa.unej.ac.id/) 🤖
+- **Universitas Ahmad Dahlan**: [Turnitin similarity check (Cek Kesamaan Kata)](https://perpustakaan.uad.ac.id/cek-kesamaan-kata/) 🤖
+- **Universitas Gadjah Mada**: [Google Workspace & 10 GB Drive](https://web.ugm.ac.id/lisensi-aplikasi/) 🤖, [Turnitin similarity check](https://penelitian.ugm.ac.id/2024/05/03/similarity-check/) 🤖
+- **Universitas Jember**: [CBEPT English test (2 free attempts)](https://bahasa.unej.ac.id/) 🤖, [Turnitin similarity check](https://tik.unej.ac.id/panduan-penggunaan-platform-turnitin-di-lingkungan-universitas-jember/) 🤖
+- **Universitas Muhammadiyah Surakarta**: [Turnitin similarity check](https://library.ums.ac.id/turnitin-perpustakaan-ums/) 🤖
 
 ## Iran · 1 school
 

@@ -3,7 +3,7 @@
 
 **Good for:** Groceries and meals when money is short.
 
-492 offers · 468 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+493 offers · 469 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 347 schools
 
@@ -484,8 +484,9 @@
 - **Kalinga Institute of Social Sciences**: [Hostel meals](https://university.kiss.ac.in/campus-life/) 🤖
 - **Sri Sharada College, Basrur**: [Midday meal](https://sharadacollegebasrur.com/student-welfare/) 🤖
 
-## Indonesia · 2 schools
+## Indonesia · 3 schools
 
+- **Diponegoro University**: [Lunch food truck (Food Truck Undip)](https://undip.ac.id/food-truck) 🤖
 - **Universitas Kristen Cipta Wacana**: [Friday snacks (Camilan Jumat Gratis)](https://cwcu.ac.id/post/cj-gb-camilan-jumat-gratis-berkah-bergizi-wujud-kepedulian-kampus-terhadap-mahasiswa-cm8dr) 🤖
 - **Universitas Negeri Surabaya**: [Exam-week breakfast (Sarapan Bergizi Gratis)](https://unesa.ac.id/unesa-kembali-siapkan-puluhan-ribu-paket-sarapan-bergizi-gratis-untuk-mahasiswa-selama-uas/) 🤖
 

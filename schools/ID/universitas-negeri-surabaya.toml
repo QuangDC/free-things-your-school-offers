@@ -12,3 +12,13 @@ limits = "During final exam (UAS) periods for first-period exams across campuses
 source = "https://unesa.ac.id/unesa-kembali-siapkan-puluhan-ribu-paket-sarapan-bergizi-gratis-untuk-mahasiswa-selama-uas/"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Office 365 student account"
+category = "software"
+summary = "Online registration and activation guide for Unesa student Office 365 accounts."
+who = "Unesa students, lecturers, and staff"
+how = "Register online following the guide at unesa.me/office365regis"
+source = "https://tik.unesa.ac.id/post/penggunaan-registrasi-dan-aktivasi-akun-office-365"
+checked = 2027-01-01
+found_by = "script"

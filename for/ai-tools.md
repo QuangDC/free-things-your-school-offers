@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-138 offers · 124 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+141 offers · 127 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -137,6 +137,12 @@
 ## Hong Kong · 1 school
 
 - **Hong Kong Shue Yan University**: [Microsoft Copilot Chat](https://csc.hksyu.edu/general-it-services/copilot-chat/) 🤖
+
+## Indonesia · 3 schools
+
+- **Universitas Gadjah Mada**: [Gemini (Google Education licence)](https://web.ugm.ac.id/lisensi-aplikasi/) 🤖
+- **Universitas Negeri Semarang**: [Office 365, Zoom, Canva Education & Grammarly](https://unnes.ac.id/helpdesk/) 🤖
+- **Universitas Sebelas Maret**: [Scopus AI](https://ezproxy.uns.ac.id/) 🤖
 
 ## Iran · 2 schools
 

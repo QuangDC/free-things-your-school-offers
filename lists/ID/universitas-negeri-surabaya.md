@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Universitas Negeri Surabaya
 
-**1 offer** · [School website](https://www.unesa.ac.id/) · [All schools in Indonesia](../ID.md) · [Edit this school](../../schools/ID/universitas-negeri-surabaya.toml)
+**2 offers** · [School website](https://www.unesa.ac.id/) · [All schools in Indonesia](../ID.md) · [Edit this school](../../schools/ID/universitas-negeri-surabaya.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft Office 365 student account](https://tik.unesa.ac.id/post/penggunaan-registrasi-dan-aktivasi-akun-office-365)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft Office 365 student account](https://tik.unesa.ac.id/post/penggunaan-registrasi-dan-aktivasi-akun-office-365)**: Online registration and activation guide for Unesa student Office 365 accounts. Register online following the guide at unesa.me/office365regis. *For: Unesa students, lecturers, and staff.* Checked 2027-01-01 ❔ 🤖
 
 ## Food · 1
 

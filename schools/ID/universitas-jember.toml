@@ -12,3 +12,14 @@ limits = "First 2 attempts only; 3rd–5th retakes cost approx. Rp75,000 each."
 source = "https://bahasa.unej.ac.id/"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Turnitin similarity check"
+category = "software"
+summary = "Turnitin account to check your final thesis."
+who = "Universitas Jember final-year thesis students (Mahasiswa TA) and lecturers"
+how = "Give your NIM@mail.unej.ac.id email to your faculty Kombi to be enrolled in a thesis class, then log in via Google SSO."
+limits = "Final-year thesis (TA) students only; ~700 student licences total; 30-day window per class (re-enrollment required after)."
+source = "https://tik.unej.ac.id/panduan-penggunaan-platform-turnitin-di-lingkungan-universitas-jember/"
+checked = 2027-01-01
+found_by = "script"

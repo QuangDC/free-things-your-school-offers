@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-2598 offers · 1975 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+2600 offers · 1977 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1687,10 +1687,11 @@
 - **University of Hyderabad**: [Counselling](https://www.uohyd.ac.in:443/services/health-centre) 🤖
 - **Williams International College**: [Counselling](https://williamsinternationalcollege.com/counsellingcell.html) 🤖
 
-## Indonesia · 12 schools
+## Indonesia · 14 schools
 
 - **Abdurrab University**: [Counselling and medical support (Konseling & Kesehatan)](https://adc.univrab.ac.id/) 🤖
 - **Alma Ata University**: [Campus medical clinic (Alma Ata Medical Center)](https://kemahasiswaan.almaata.ac.id/kemahasiswaan-universitas-alma-ata/layanan-kesehatan-aamc) 🤖
+- **Binus University**: [Academic & personal counseling (SASC)](https://student.binus.ac.id/counseling/) 🤖
 - **Lamongan Islamic University**: [Campus health clinic](https://kemahasiswaan.unisla.ac.id/kesehatan) 🤖
 - **National Institute of Technology**: [Health care (Pemeriksaan Medis)](https://www.itenas.ac.id/fasilitas) 🤖
 - **Sampoerna University**: [Health clinic (Health Services)](https://www.sampoernauniversity.ac.id/student-affairs) 🤖
@@ -1699,6 +1700,7 @@
 - **Universitas Muhammadiyah Palu**: [Campus clinic (Klinik Utama PKU)](https://unismuhpalu.ac.id/fasilitas/) 🤖
 - **Universitas Negeri Gorontalo**: [Health care (layanan kesehatan)](https://ung.ac.id/pusat-informasi/layanan-kesehatan) 🤖
 - **Universitas Pancasakti Tegal**: [Student health clinic](https://upstegal.ac.id/akademik/fasilitas) 🤖
+- **Universitas Sebelas Maret**: [Psychological counseling (Sasmita Jiwa)](https://sinergi.uns.ac.id/konseling/) 🤖
 - **University of National Education**: [Student health care](https://undiknas.ac.id/poliklinik-pelayanan-kesehatan/) 🤖
 - **Widya Mandala Catholic University**: [Counselling (Unit Layanan Konseling)](https://ukwms.ac.id/unit-kerja/unit-layanan-konseling/) 🤖
 

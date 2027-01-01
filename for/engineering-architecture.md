@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-302 offers · 215 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+303 offers · 216 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -239,6 +239,10 @@
 ## Hong Kong · 1 school
 
 - **Hong Kong Baptist University**: [MATLAB](https://ito.hkbu.edu.hk/services/software-licensing/matlab.html) 🤖
+
+## Indonesia · 1 school
+
+- **Telkom University**: [MATLAB Campus-Wide License](https://servicedesk.telkomuniversity.ac.id/topics/seputar-lisensi/faq-matlab/) 🤖
 
 ## Ireland · 3 schools
 

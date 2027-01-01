@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-326 offers · 302 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+332 offers · 308 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -266,12 +266,18 @@
 - **St. Berchmans College**: [Dhwani Audio Library](https://sbcollege.ac.in/department/library-science/) 🤖
 - **Uttar Pradesh Pandit Deen Dayal Upadhyaya Pashu Chikitsa Vigyan Vishwavidyalaya Evam Go-Anusandhan Sansthan, Mathura**: [Book bank](https://upvetuniv.edu.in/library/) 🤖
 
-## Indonesia · 5 schools
+## Indonesia · 11 schools
 
+- **Binus University**: [E-journals (ScienceDirect, IEEE, EBSCO, Scopus)](https://support.binus.ac.id/605-118370) 🤖
+- **Institut Teknologi Bandung**: [ScienceDirect remote access](https://lib.itb.ac.id/2026/01/29/panduan-aktivasi-remote-access-sciencedirect-bagi-sivitas-akademika-itb/) 🤖
 - **Universitas Islam Sultan Agung**: [IEEE, ACM & Springer digital journals](https://elektro.unissula.ac.id/perpustakaan/?lang=en) 🤖
 - **Universitas Muhammadiyah Makassar**: [Digital library access (perpustakaan digital)](https://kemahasiswaan.unismuh.ac.id) 🤖
 - **Universitas Muslim Indonesia**: [Subscribed journal access (Portal Akses Jurnal Langganan)](https://umi.ac.id/lembaga/perpustakaan-utsman-bin-affan) 🤖
+- **Universitas Negeri Semarang**: [ScienceDirect & international e-journals](https://unnes.ac.id/library/e-journals-access/) 🤖
 - **Universitas Pembangunan Nasional "Veteran" Yogyakarta**: [Library e-books and e-journals (Kubuku)](http://perpus.upnyk.ac.id/menu/44/informasi-layanan) 🤖
+- **Universitas Sebelas Maret**: [ScienceDirect & Springer Nature e-journals](https://ezproxy.uns.ac.id/) 🤖
+- **Universitas Sumatera Utara**: [ScienceDirect e-journals (Freedom Collection)](https://library.usu.ac.id/en/e-journals) 🤖
+- **Universitas Terbuka**: [Subscribed e-journals and e-books](https://pustaka.ut.ac.id/lib/e-resources/) 🤖
 - **Universitas Trunojoyo Madura**: [Taylor & Francis e-journals](https://library.trunojoyo.ac.id/digilib/kabar-gembira-akses-gratis-e-journal-taylor-francis-periode-2026-2027-bagi-civitas-akademika-universitas-trunodjoyo-madura/) 🤖
 
 ## Iran · 3 schools

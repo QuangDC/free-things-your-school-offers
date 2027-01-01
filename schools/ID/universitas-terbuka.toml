@@ -1,0 +1,13 @@
+name = "Universitas Terbuka"
+country = "ID"
+website = "https://www.ut.ac.id/"
+
+[[offers]]
+name = "Subscribed e-journals and e-books"
+category = "library"
+summary = "Remote SSO access to subscribed international e-journals and e-books via UT Digital Library."
+who = "Universitas Terbuka students with @ecampus email"
+how = "Fill the E-Resources form using ecampus email, then log in via MAPMyAccess SSO"
+source = "https://pustaka.ut.ac.id/lib/e-resources/"
+checked = 2027-01-01
+found_by = "script"

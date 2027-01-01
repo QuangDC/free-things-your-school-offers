@@ -3,7 +3,7 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-292 offers · 266 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+293 offers · 267 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -295,6 +295,10 @@
 
 - **University of Pecs**: [Canva](https://it.pte.hu/index%2Ephp/hu/it/szolgaltatasok/szoftver-licencek) 🤖
 - **University of Szeged**: [Coursera for SZTE](https://u-szeged.hu/coursera) 🤖
+
+## Indonesia · 1 school
+
+- **Universitas Negeri Semarang**: [Office 365, Zoom, Canva Education & Grammarly](https://unnes.ac.id/helpdesk/) 🤖
 
 ## Ireland · 2 schools
 

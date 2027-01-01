@@ -1,0 +1,14 @@
+name = "Universitas Lampung"
+country = "ID"
+website = "https://www.unila.ac.id/"
+
+[[offers]]
+name = "Microsoft 365 Pro Plus & 1 TB OneDrive"
+category = "software"
+summary = "Microsoft Campus Agreement providing Office 365 Pro Plus (5 devices), Teams, and 1 TB OneDrive."
+who = "Unila students, lecturers, and staff"
+how = "Sign in at portal.office.com with your @students.unila.ac.id email and SSO password, then click Install Office."
+limits = "Up to 5 devices per user; Windows 11 Education is for institutional devices only."
+source = "https://tik.unila.ac.id/layanan/microsoft-campus-agreement"
+checked = 2027-01-01
+found_by = "script"

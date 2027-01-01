@@ -1,0 +1,26 @@
+name = "Diponegoro University"
+local_name = "Universitas Diponegoro"
+country = "ID"
+website = "https://undip.ac.id/"
+
+[[offers]]
+name = "Lunch food truck (Food Truck Undip)"
+category = "food"
+summary = "University food truck serving free lunches to students on campus."
+who = "Undip students"
+how = "Show your Student ID (KTM) at the campus food truck and bring your own food container and bottle."
+limits = "Tuesdays and Wednesdays only; limited daily portions; schedule, menu, and location may change."
+source = "https://undip.ac.id/food-truck"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Campus Bus (Bus Kampus)"
+category = "transport"
+summary = "Campus shuttle bus operating inside Tembalang campus and to Simpang Lima."
+who = "Diponegoro University students and lecturers"
+how = "Show your Student ID (KTM) or Lecturer ID (KTD) to the officer when boarding at designated stops."
+limits = "Monday to Friday, 07:00–17:00 WIB; 2 routes (Tembalang campus loop and Tembalang–Simpang Lima)."
+source = "https://undip.ac.id/language/en/campus-bus"
+checked = 2027-01-01
+found_by = "script"

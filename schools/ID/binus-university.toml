@@ -1,0 +1,25 @@
+name = "Binus University"
+local_name = "Universitas Bina Nusantara"
+country = "ID"
+website = "https://binus.ac.id/"
+
+[[offers]]
+name = "Academic & personal counseling (SASC)"
+category = "health"
+summary = "Free confidential academic and non-academic counseling by psychology-trained counselors."
+who = "Binus students and parents"
+how = "Register via linktr.ee/studentadvisorybinus; onsite Mon-Fri 09:00-16:00"
+limits = "Monday to Friday, 09:00–16:00"
+source = "https://student.binus.ac.id/counseling/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "E-journals (ScienceDirect, IEEE, EBSCO, Scopus)"
+category = "library"
+summary = "Access to EBSCOhost, IEEE, Gale, ScienceDirect, Scopus, and Web of Science via Binus Library."
+who = "Binus students across all campuses and study levels"
+how = "Access through Library & Knowledge Center website"
+source = "https://support.binus.ac.id/605-118370"
+checked = 2027-01-01
+found_by = "script"

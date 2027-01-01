@@ -1,0 +1,14 @@
+name = "Telkom University"
+local_name = "Universitas Telkom"
+country = "ID"
+website = "https://telkomuniversity.ac.id/"
+
+[[offers]]
+name = "MATLAB Campus-Wide License"
+category = "software"
+summary = "Full MATLAB and toolboxes available online and offline with Telkom University SSO account."
+who = "Telkom University students, lecturers, and staff"
+how = "Download from app-pack.telkomuniversity.ac.id and sign in with Microsoft 365 email"
+source = "https://servicedesk.telkomuniversity.ac.id/topics/seputar-lisensi/faq-matlab/"
+checked = 2027-01-01
+found_by = "script"

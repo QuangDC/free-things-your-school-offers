@@ -1,0 +1,34 @@
+name = "Institut Teknologi Bandung"
+country = "ID"
+website = "https://www.itb.ac.id/"
+
+[[offers]]
+name = "ScienceDirect remote access"
+category = "library"
+summary = "ITB Library remote access to subscribed ScienceDirect journals and e-books."
+who = "ITB students, lecturers, and staff"
+how = "Activate ScienceDirect remote access using your @mahasiswa.itb.ac.id email"
+source = "https://lib.itb.ac.id/2026/01/29/panduan-aktivasi-remote-access-sciencedirect-bagi-sivitas-akademika-itb/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Multicampus Shuttle (Ganesha-Jatinangor)"
+category = "transport"
+summary = "Shuttle bus linking ITB Ganesha campus in Bandung and Jatinangor campus."
+who = "ITB students"
+how = "Board at Jalan II in front of Tugu Soekarno (Ganesha) or GSG Jatinangor"
+limits = "Monday to Friday only (no service on weekends or national holidays); scheduled departures 05:45–18:30."
+source = "https://fti.itb.ac.id/layanan-itb-shuttle-bus-schedule/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365 institutional licence"
+category = "software"
+summary = "Microsoft 365 apps and Teams licensed by ITB Directorate of SPSI for academic use."
+who = "ITB students, lecturers, and staff"
+how = "Access through ITB institutional account managed by SPSI"
+source = "https://s2log.fti.itb.ac.id/fasilitas-komputasi/"
+checked = 2027-01-01
+found_by = "script"

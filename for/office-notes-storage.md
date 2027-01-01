@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1550 offers · 1307 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1557 offers · 1314 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1169,13 +1169,20 @@
 
 - **Iceland Academy of the Arts**: [Microsoft 365](https://www.lhi.is/en/about-iua/it-and-web-services/) 🤖, [OneDrive](https://www.lhi.is/en/about-iua/it-and-web-services/) 🤖
 
-## Indonesia · 5 schools
+## Indonesia · 12 schools
 
+- **Institut Teknologi Bandung**: [Microsoft 365 institutional licence](https://s2log.fti.itb.ac.id/fasilitas-komputasi/) 🤖
 - **Institut Teknologi Sepuluh Nopember**: [Microsoft 365](https://www.its.ac.id/en/current-student/office-365/) 🤖
 - **Muhammadiyah University of Magelang**: [Microsoft 365](https://ict.unimma.ac.id/layanan/layanan-office365-aktivasi-windows/) 🤖
 - **Muhammadiyah University of Palembang**: [Microsoft 365](https://www.um-palembang.ac.id/office365mahasiswa/) 🤖
+- **Universitas Andalas**: [Microsoft 365 (Email, OneDrive, Teams)](https://dti.unand.ac.id/panduan/mengaktifkan-email-institusi) 🤖
 - **Universitas Dinamika**: [Microsoft 365](https://library.dinamika.ac.id/informasi/panduan-literasi.html) 🤖
+- **Universitas Gadjah Mada**: [Microsoft 365 A3 Student & 50 GB OneDrive](https://web.ugm.ac.id/lisensi-aplikasi/) 🤖
 - **Universitas Islam Indonesia**: [Microsoft 365](https://bsi.uii.ac.id/office-365/) 🤖
+- **Universitas Lampung**: [Microsoft 365 Pro Plus & 1 TB OneDrive](https://tik.unila.ac.id/layanan/microsoft-campus-agreement) 🤖
+- **Universitas Negeri Padang**: [Google Workspace & Microsoft 365](https://email.unp.ac.id/login) 🤖
+- **Universitas Negeri Semarang**: [Office 365, Zoom, Canva Education & Grammarly](https://unnes.ac.id/helpdesk/) 🤖
+- **Universitas Negeri Surabaya**: [Microsoft Office 365 student account](https://tik.unesa.ac.id/post/penggunaan-registrasi-dan-aktivasi-akun-office-365) 🤖
 
 ## Ireland · 5 schools
 

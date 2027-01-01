@@ -1,0 +1,13 @@
+name = "Universitas Negeri Padang"
+country = "ID"
+website = "https://www.unp.ac.id/"
+
+[[offers]]
+name = "Google Workspace & Microsoft 365"
+category = "software"
+summary = "Institutional email portal to apply for and manage Google Workspace and Microsoft 365 accounts."
+who = "UNP students, lecturers, and staff"
+how = "Sign in at email.unp.ac.id using UNP Portal SSO or MYUNP QR scan"
+source = "https://email.unp.ac.id/login"
+checked = 2027-01-01
+found_by = "script"

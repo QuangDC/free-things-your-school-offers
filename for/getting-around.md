@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-504 offers · 479 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+510 offers · 484 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -445,9 +445,14 @@
 - **Padmashree College of Hospital Management**: [Campus shuttle bus](https://padmashree.org/campus-life/) 🤖
 - **Woxsen University**: [Campus shuttle bus](https://woxsen.edu.in/campus-life/lab-housing/) 🤖
 
-## Indonesia · 2 schools
+## Indonesia · 7 schools
 
 - **Darul Ulum Islamic University**: [Campus shuttle bus (Bus Antar Jemput Kampus)](https://unisda.ac.id/fasilitas/asrama/) 🤖
+- **Diponegoro University**: [Campus Bus (Bus Kampus)](https://undip.ac.id/language/en/campus-bus) 🤖
+- **Institut Teknologi Bandung**: [Multicampus Shuttle (Ganesha-Jatinangor)](https://fti.itb.ac.id/layanan-itb-shuttle-bus-schedule/) 🤖
+- **Institut Teknologi Sepuluh Nopember**: [Campus bicycle (Sepeda Kampus ITS)](https://www.its.ac.id/en/explore-its/transportation-around-its/) 🤖, [Electric campus shuttle (i-Car)](https://www.its.ac.id/en/explore-its/transportation-around-its/) 🤖
+- **Universitas Gadjah Mada**: [Trans Gadjah Mada electric campus bus](https://dppa.ugm.ac.id/bus-listrik-trans-gajah-mada-sebagai-alternatif-transportasi-masal-yang-ramah-lingkungan/) 🤖
+- **Universitas Pelita Harapan**: [UPH Karawaci Shuttle Bus](https://www.uph.edu/facility/uph-shuttle/) 🤖
 - **Universitas Sebelas Maret**: [Campus shuttle bus (Bus Kampus UNS)](https://uns.ac.id/id/fasilitas-kampus/transportasi-kampus) 🤖
 
 ## Ireland · 2 schools

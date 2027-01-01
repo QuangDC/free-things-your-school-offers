@@ -12,3 +12,24 @@ limits = "Up to 5 different devices."
 source = "https://www.its.ac.id/en/current-student/office-365/"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Campus bicycle (Sepeda Kampus ITS)"
+category = "transport"
+summary = "Free campus bicycles available at shelters around ITS dormitories and campus."
+who = "ITS students, lecturers, and staff"
+how = "Leave an ID card at the shelter when you borrow a bicycle and bring it back there."
+source = "https://www.its.ac.id/en/explore-its/transportation-around-its/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Electric campus shuttle (i-Car)"
+category = "transport"
+summary = "Free autonomous electric shuttle operating on campus routes inside ITS."
+who = "ITS students, lecturers, and staff"
+how = "Board on the two campus routes serving Main Gate, dorms, and Robotics Building"
+limits = "Two campus routes only"
+source = "https://www.its.ac.id/en/explore-its/transportation-around-its/"
+checked = 2027-01-01
+found_by = "script"

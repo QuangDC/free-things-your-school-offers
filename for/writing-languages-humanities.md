@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-412 offers · 334 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+413 offers · 335 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -317,9 +317,10 @@
 - **Budapest University of Technology and Economics**: [Language courses (Nyelvtanulás)](https://www.bme.hu/BME-s-lettem) 🤖, [Műhely free university newspaper](https://www.bme.hu/BME-s-lettem) 🤖
 - **University of Debrecen**: [EndNote Web](https://lib.unideb.hu/en/reference-manager-softwares) 🤖
 
-## Indonesia · 1 school
+## Indonesia · 2 schools
 
 - **Multimedia Nusantara University**: [Kompas Data](https://studentaffairs.umn.ac.id/organisasi-mahasiswa/) 🤖
+- **Universitas Negeri Semarang**: [Office 365, Zoom, Canva Education & Grammarly](https://unnes.ac.id/helpdesk/) 🤖
 
 ## Iran · 1 school
 

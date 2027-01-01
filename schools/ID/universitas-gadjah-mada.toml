@@ -1,0 +1,58 @@
+name = "Universitas Gadjah Mada"
+country = "ID"
+website = "https://www.ugm.ac.id/"
+
+[[offers]]
+name = "Microsoft 365 A3 Student & 50 GB OneDrive"
+category = "software"
+summary = "Office 365 A3 Student apps plus 50 GB OneDrive storage for active UGM students."
+who = "Active UGM students"
+how = "Activate via SIMASTER UGM portal"
+limits = "Not for exchange or non-degree students"
+source = "https://web.ugm.ac.id/lisensi-aplikasi/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Google Workspace & 10 GB Drive"
+category = "cloud"
+summary = "Google Workspace account with 10 GB Drive storage for active UGM students."
+who = "Active UGM students"
+how = "Activate via SIMASTER UGM portal"
+limits = "10 GB of Drive space; not for exchange or non-degree students"
+source = "https://web.ugm.ac.id/lisensi-aplikasi/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Gemini (Google Education licence)"
+category = "ai"
+summary = "Access to gemini.google.com under UGM Google Education licence using university SSO."
+who = "UGM students, lecturers, and staff"
+how = "Sign in at gemini.google.com using UGM SSO account"
+limits = "The education version, not Google AI Pro"
+source = "https://web.ugm.ac.id/lisensi-aplikasi/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Trans Gadjah Mada electric campus bus"
+category = "transport"
+summary = "Electric shuttle bus service operating inside UGM campus for students and staff."
+who = "UGM students, lecturers, and staff"
+how = "Board on the campus routes listed on the page."
+limits = "Inside campus routes only"
+source = "https://dppa.ugm.ac.id/bus-listrik-trans-gajah-mada-sebagai-alternatif-transportasi-masal-yang-ramah-lingkungan/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Turnitin similarity check"
+category = "software"
+summary = "University-subscribed Turnitin for checking student theses, coursework, and journal articles."
+who = "UGM students"
+how = "Submit through the contact person at your faculty or school"
+limits = "For diploma final projects, theses, dissertations, coursework, and student journal articles"
+source = "https://penelitian.ugm.ac.id/2024/05/03/similarity-check/"
+checked = 2027-01-01
+found_by = "script"

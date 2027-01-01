@@ -1,0 +1,14 @@
+name = "Universitas Pelita Harapan"
+country = "ID"
+website = "https://www.uph.edu/"
+
+[[offers]]
+name = "UPH Karawaci Shuttle Bus"
+category = "transport"
+summary = "Shuttle bus running every 30 minutes between UPH Main Campus and Faculty of Medicine Campus."
+who = "UPH students and lecturers"
+how = "Fill out the barcode form and show it to staff before boarding at Gate 2 or stops"
+limits = "Mon-Fri 06:30-16:00, every 30 minutes"
+source = "https://www.uph.edu/facility/uph-shuttle/"
+checked = 2027-01-01
+found_by = "script"

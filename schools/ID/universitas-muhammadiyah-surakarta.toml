@@ -1,0 +1,14 @@
+name = "Universitas Muhammadiyah Surakarta"
+country = "ID"
+website = "https://www.ums.ac.id/"
+
+[[offers]]
+name = "Turnitin similarity check"
+category = "software"
+summary = "Library-provided Turnitin plagiarism and similarity checking service for students."
+who = "UMS students, lecturers, and staff"
+how = "Self-check via Turnitin DraftCoach in Google Docs with UMS SSO/email, or email your manuscript to UMS Library staff."
+limits = "Postgraduate proposals and theses must use the Postgraduate Library; staff checks follow library hours."
+source = "https://library.ums.ac.id/turnitin-perpustakaan-ums/"
+checked = 2027-01-01
+found_by = "script"

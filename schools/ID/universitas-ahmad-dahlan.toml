@@ -1,0 +1,14 @@
+name = "Universitas Ahmad Dahlan"
+country = "ID"
+website = "https://www.uad.ac.id/"
+
+[[offers]]
+name = "Turnitin similarity check (Cek Kesamaan Kata)"
+category = "software"
+summary = "Self-check Turnitin similarity service plus official certificate by library staff."
+who = "UAD students"
+how = "Follow self-check guide or email thesis Word + PDF result to perpustakaan.similarity@uad.ac.id"
+limits = "Self-check via Turnitin; official staff certificate is for theses (skripsi) by emailing Word file and PDF result."
+source = "https://perpustakaan.uad.ac.id/cek-kesamaan-kata/"
+checked = 2027-01-01
+found_by = "script"
