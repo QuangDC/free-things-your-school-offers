@@ -1,0 +1,14 @@
+name = "Norwegian University of Science and Technology"
+country = "NO"
+website = "https://www.ntnu.no/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word processing, cloud storage, and collaboration tools across web, desktop, tablet, and smartphone."
+who = "NTNU students and employees"
+how = "Access through Innsida or the NTNU Office 365 portal."
+limits = "Uninstall NTNU software when you cease to be a student or employee."
+source = "https://i.ntnu.no/studentprogramvare"
+checked = 2027-01-01
+found_by = "script"

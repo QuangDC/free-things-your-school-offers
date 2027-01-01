@@ -1,0 +1,14 @@
+name = "Al-Ahliyya Amman University"
+country = "JO"
+website = "http://www.ammanu.edu.jo/"
+
+[[offers]]
+name = "Career training courses"
+category = "career"
+summary = "Free training courses teaching professional and personal skills for the labour market, offered with civil society partners."
+who = "Qualified Al-Ahliyya Amman University students"
+how = "Register through the Career Counselling Office at the Deanship of Student Affairs."
+limits = "For qualified university students."
+source = "https://www.ammanu.edu.jo/frequently-asked-questions/"
+checked = 2027-01-01
+found_by = "script"

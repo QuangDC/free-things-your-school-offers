@@ -1,0 +1,35 @@
+name = "University of L'Aquila"
+country = "IT"
+website = "http://www.univaq.it/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 apps and cloud services (email, calendar, docs, spreadsheets, presentations, online meetings, OneDrive) via institutional credentials."
+who = "Enrolled University of L'Aquila students, faculty, and staff"
+how = "Sign in with your University of L'Aquila institutional credentials."
+limits = "Must be used for study, teaching, and institutional purposes."
+source = "https://www.univaq.it/section.php?id=1808"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Pandoracampus textbook lending"
+category = "library"
+summary = "Digital e-learning platform letting students borrow over 500 textbooks and manuals free of charge."
+who = "University of L'Aquila students"
+how = "Access Pandoracampus via the university library services page."
+source = "https://www.univaq.it/section.php?id=1530"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling (SACS)"
+category = "health"
+summary = "Free, confidential counselling and listening service for study or psychological difficulties; in person or online, with English available."
+who = "All enrolled University of L'Aquila students"
+how = "Email servizio.sacs@univaq.it from your @student.univaq.it address or call +39 0862 433416 / 433403 (Mon–Thu, 11:00–13:00 and 15:00–17:00)."
+limits = "Must book using your @student.univaq.it email with full name and degree programme."
+source = "https://www.univaq.it/section.php?id=530"
+checked = 2027-01-01
+found_by = "script"

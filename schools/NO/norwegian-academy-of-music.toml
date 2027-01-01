@@ -1,0 +1,13 @@
+name = "Norwegian Academy of Music"
+country = "NO"
+website = "http://www.nmh.no/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free installation of Microsoft Office 365 with student email and OneDrive cloud storage."
+who = "NMH students with a university account"
+how = "Sign in to Office 365 via your NMH account to download and install."
+source = "https://student.nmh.no/praktisk/it/epost-onedrive"
+checked = 2027-01-01
+found_by = "script"

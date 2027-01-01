@@ -1,0 +1,14 @@
+name = "Boğaziçi University"
+country = "TR"
+website = "https://www.bogazici.edu.tr/"
+
+[[offers]]
+name = "Campus shuttle (Mekik Servisleri)"
+category = "transport"
+summary = "Shuttle bus service connecting Kandilli, Güney, Hisar, Kuzey, Kilyos, and Anadolu Hisarı campuses."
+who = "Boğaziçi University students, faculty, and staff"
+how = "Check schedules and stops at mekik.bogazici.edu.tr."
+limits = "Between listed university campuses."
+source = "https://bogazici.edu.tr/tr/pages/ulasim-park/138"
+checked = 2027-01-01
+found_by = "script"

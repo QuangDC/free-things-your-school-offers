@@ -1,0 +1,24 @@
+name = "Hong Kong Shue Yan University"
+country = "HK"
+website = "https://www.hksyu.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of Microsoft 365 Apps (Word, Excel, PowerPoint, Outlook, OneDrive) on up to 5 PCs/Macs, 5 tablets, and 5 phones."
+who = "Current HKSYU students and staff"
+how = "Access via your HKSYU Microsoft 365 account."
+limits = "Up to 5 PCs/Macs, 5 tablets, and 5 phones."
+source = "https://csc.hksyu.edu/general-it-services/office-365/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot Chat"
+category = "ai"
+summary = "Free educational Microsoft Copilot Chat with web search, image generation, document analysis, and enterprise data protection."
+who = "HKSYU students and staff"
+how = "Access through the HKSYU Computing Services Centre / Microsoft 365 account."
+source = "https://csc.hksyu.edu/general-it-services/copilot-chat/"
+checked = 2027-01-01
+found_by = "script"

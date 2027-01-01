@@ -1,0 +1,24 @@
+name = "Stamford International University"
+country = "TH"
+website = "https://www.stamford.edu/"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "Free shuttle bus between Huamak Station (Exit #2) and Rama9 Campus."
+who = "Stamford International University students"
+how = "Board at Huamak Station (Exit #2) or Rama9 Campus."
+source = "https://www.stamford.edu/campus-life/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Airport transfer service"
+category = "transport"
+summary = "Free airport pickup from Suvarnabhumi or Don Mueang airport to university housing during the week before the semester starts."
+who = "New international students staying in university housing"
+how = "Details are provided prior to intake by student counselors and the Student Engagement Department."
+limits = "Week before semester start only, for new international students in university housing; submit flight details at least 10 days before arrival."
+source = "https://www.stamford.edu/campus-life/international-students/accommodations-arrival/"
+checked = 2027-01-01
+found_by = "script"

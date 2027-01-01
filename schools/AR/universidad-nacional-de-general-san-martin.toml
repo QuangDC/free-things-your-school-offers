@@ -1,0 +1,13 @@
+name = "Universidad Nacional de General San Martín"
+country = "AR"
+website = "http://www.unsam.edu.ar/"
+
+[[offers]]
+name = "Sports activities (Deportes)"
+category = "other"
+summary = "Free university sports activities including chess and basketball, plus support for student-athletes via the Doble Carrera programme."
+who = "UNSAM students, researchers, faculty, and staff"
+how = "Email deportes@unsam.edu.ar or visit Punto Bienestar at Campus Miguelete."
+source = "https://www.unsam.edu.ar/estudiantes/guia/deportes.php"
+checked = 2027-01-01
+found_by = "script"

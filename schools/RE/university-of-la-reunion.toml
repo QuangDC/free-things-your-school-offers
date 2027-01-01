@@ -1,0 +1,13 @@
+name = "University of La Réunion"
+country = "RE"
+website = "http://www.univ-reunion.fr/"
+
+[[offers]]
+name = "Period products (Protections périodiques)"
+category = "health"
+summary = "Dispensers of free menstrual products installed in student common areas across campuses (45 planned)."
+who = "Female students at Université de La Réunion"
+how = "Collect directly from campus dispensers in student common areas."
+source = "https://www.univ-reunion.fr/vie-etudiante-et-de-campus/"
+checked = 2027-01-01
+found_by = "script"

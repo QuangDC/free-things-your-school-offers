@@ -1,0 +1,14 @@
+name = "Curtin University Malaysia"
+country = "MY"
+website = "http://www.curtin.edu.my/"
+
+[[offers]]
+name = "Sexual assault and harassment support"
+category = "health"
+summary = "Free and confidential counselling and support services for students affected by sexual assault or harassment."
+who = "Curtin Malaysia students"
+how = "Submit a report or contact Curtin Malaysia counsellors via the respectful relationships page."
+limits = "Also available for incidents that occurred in the past or off campus."
+source = "https://curtin.edu.my/student/health-wellbeing/respectful-relationships/"
+checked = 2027-01-01
+found_by = "script"

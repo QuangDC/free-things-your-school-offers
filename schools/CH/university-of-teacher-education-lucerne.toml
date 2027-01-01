@@ -1,0 +1,14 @@
+name = "University of Teacher Education Lucerne"
+country = "CH"
+website = "https://www.phlu.ch/"
+
+[[offers]]
+name = "Counselling (Psychologische Beratungsstelle)"
+category = "health"
+summary = "Free, confidential psychological counselling and workshops for students and staff facing stress or personal difficulties."
+who = "PH Luzern, University of Lucerne, and HSLU students and staff"
+how = "Contact the joint Psychological Counselling Centre (PBLU)."
+limits = "Confidential and open to any topic."
+source = "https://www.phlu.ch/studium/studieren-an-der-ph-luzern/studentisches-leben"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,25 @@
+name = "LCC International University"
+country = "LT"
+website = "http://www.lcc.lt/"
+
+[[offers]]
+name = "Student counseling"
+category = "health"
+summary = "Confidential on-campus counseling sessions for enrolled students."
+who = "Currently enrolled LCC International University students"
+how = "Submit the online counseling request form to book an appointment."
+limits = "Off-campus psychiatric referrals carry separate costs."
+source = "https://portal.lcc.lt/student-life/student-success-and-wellness/counseling/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loan (ILL)"
+category = "library"
+summary = "Borrow books from libraries within Lithuania and Europe and request photocopies of periodical journals."
+who = "LCC International University faculty and senior students"
+how = "Submit the book or article request form online or at the librarian desk."
+limits = "Faculty and senior students only; ILL books for in-library use only; separate form with full citation per item."
+source = "https://portal.lcc.lt/academics/library/interlibrary-loan/"
+checked = 2027-01-01
+found_by = "script"

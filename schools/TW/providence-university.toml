@@ -1,0 +1,14 @@
+name = "Providence University"
+country = "TW"
+website = "https://www.pu.edu.tw/"
+
+[[offers]]
+name = "Chemistry and math ILL (免費館際合作)"
+category = "library"
+summary = "Interlibrary loan for print/electronic journals and books in chemistry and math, subsidized by NSTC."
+who = "Providence University library users"
+how = "Apply online through the library ILL page; files are emailed via Gaixia Library."
+limits = "Chemistry and mathematics fields only."
+source = "https://library.pu.edu.tw/p/426-1054-123.php?Lang=zh-tw"
+checked = 2027-01-01
+found_by = "script"

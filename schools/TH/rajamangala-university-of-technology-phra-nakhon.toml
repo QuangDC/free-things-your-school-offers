@@ -1,0 +1,14 @@
+name = "Rajamangala University of Technology, Phra Nakhon"
+country = "TH"
+website = "https://www.rmutp.ac.th/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Free campus MATLAB licence plus free online MATLAB and Simulink courses with certificates."
+who = "RMUTP students, teachers, and staff"
+how = "Register at the MATLAB Portal with your @rmutp.ac.th email, then download and install."
+limits = "Full installation requires about 30 GB of disk space; PC username must not contain Thai characters."
+source = "https://arit.rmutp.ac.th/matlab/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Polytechnic University of Porto"
+country = "PT"
+website = "https://www.utporto.pt/"
+
+[[offers]]
+name = "Academic success programme (Sucesso Académico)"
+category = "learning"
+summary = "Eight-week group programme promoting healthy lifestyles and supporting first-year students, with a certificate."
+who = "Politécnico do Porto students"
+how = "Register via the form on the page; contact gsae@sc.ipp.pt for questions."
+limits = "Eight weekly two-hour sessions, in person or online."
+source = "https://www.utporto.pt/ensino/apoio-aos-estudantes/sucesso-academico"
+checked = 2027-01-01
+found_by = "script"

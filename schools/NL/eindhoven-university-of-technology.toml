@@ -1,0 +1,14 @@
+name = "Eindhoven University of Technology"
+country = "NL"
+website = "http://www.tue.nl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 apps (online and desktop on up to 5 devices) plus OneDrive for Business, Outlook, OneNote, Teams, and Forms."
+who = "Enrolled TU/e students with a student.tue.nl email address"
+how = "Install via the link on the TU/e education guide page or sign in at office.com with your TU/e account."
+limits = "5 licenses per student for multiple devices; some apps are online-only."
+source = "https://educationguide.tue.nl/practical-info/it-services/online-systems/office-365"
+checked = 2027-01-01
+found_by = "script"

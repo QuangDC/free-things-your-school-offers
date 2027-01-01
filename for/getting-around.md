@@ -3,9 +3,9 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-478 offers · 455 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+488 offers · 464 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 314 schools
+## United States · 315 schools
 
 - **Adirondack Community College**: [Bus, shuttle or transit rides](https://www.sunyacc.edu/campus-life/commuting-and-parking) 🤖
 - **Alamo Colleges District**: [VIA U-PASS](https://www.alamo.edu/VIA)
@@ -200,6 +200,7 @@
 - **Richland Community College**: [Bus, shuttle or transit rides](https://www.richland.edu/student-resources/transportation/) 🤖
 - **Rio Hondo College**: [Bus, shuttle or transit rides](https://www.riohondo.edu/about-us/directions-maps-transportation/) 🤖
 - **River Valley Community College**: [Bus, shuttle or transit rides](https://www.rivervalley.edu/student-support/on-campus-resources/transportation/) 🤖
+- **Riverside City College**: [Bus pass (RTA)](https://www.rcc.edu/become-a-student/student-knowledge.html) 🤖
 - **Rivier University**: [City bus (Nashua Transit)](https://www.rivier.edu/student-life/commuting/) 🤖
 - **Rowan University**: [Bus, shuttle or transit rides](https://sites.rowan.edu/shuttle-services/) 🤖
 - **Sacred Heart University**: [Bus, shuttle or transit rides](https://www.sacredheart.edu/about-shu/transportation-information/) 🤖
@@ -448,6 +449,10 @@
 - **Technological University of the Shannon**: [Bus, shuttle or transit rides](https://tus.ie/smarter-travel/moylish-coonagh-shuttle-bus/) 🤖
 - **University College Cork**: [Bus, shuttle or transit rides](https://www.ucc.ie/en/build/commuting/) 🤖
 
+## Israel · 1 school
+
+- **Hebrew University of Jerusalem**: [Campus shuttle bus (שאטלים)](https://new.huji.ac.il/%D7%97%D7%99%D7%99-%D7%94%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%9D) 🤖
+
 ## Italy · 1 school
 
 - **Humanitas University**: [E-bike charging (Bike Station)](https://www.hunimed.eu/it/servizi/bike-station/) 🤖
@@ -501,10 +506,11 @@
 
 - **Maldives National University**: [Public transport](https://mnu.edu.mv/current-students/) 🤖
 
-## Mexico · 2 schools
+## Mexico · 3 schools
 
 - **National Autonomous University of Mexico**: [Pumabús campus transport](https://gaceta.facmed.unam.mx/index.php/2025/08/12/movilidad-prevencion-y-seguridad-universitaria/)
 - **Universidad Autónoma de Ciudad Juárez**: [Campus shuttle bus (Indiobús)](https://www.uacj.mx/bienestar/index.html) 🤖
+- **Universidad Olmeca**: [Campus shuttle (Servicio de Transporte)](https://olmeca.edu.mx/servicio-transporte/) 🤖
 
 ## New Zealand · 2 schools
 
@@ -520,6 +526,10 @@
 - **Dhofar University**: [Transport for male students with disabilities](https://www.du.edu.om/campus-life-in-du/) 🤖, [Transport for female hostel students](https://www.du.edu.om/ar/campus-life-in-du/) 🤖
 - **Majan University College**: [Transport (النقل المجاني)](https://majancollege.edu.om/ar/students-ar/student-support-ar/student-services-and-guidance-department-ar) 🤖
 - **Sohar University**: [Airport & port shuttle](https://www.su.edu.om/student-services/) 🤖
+
+## Portugal · 1 school
+
+- **Instituto Piaget**: [Campus shuttle (Transporte gratuito - Gaia)](https://portaldoestudante.ipiaget.org/) 🤖
 
 ## Russia · 2 schools
 
@@ -548,21 +558,26 @@
 
 - **Mälardalen University**: [MDU bus between Eskilstuna and Västerås campuses](https://www.mdu.se/student/under-studietiden/campus-och-lokaler/mdu-bussen) 🤖
 
-## Taiwan · 1 school
+## Taiwan · 2 schools
 
 - **Chung Hua University**: [Shuttle to Hsinchu Station (免費專車)](https://www.chu.edu.tw/p/412-1000-522.php?Lang=zh-tw) 🤖
+- **National United University**: [Inter-campus shuttle bus (免費接駁專車)](https://www.nuu.edu.tw/p/412-1000-82.php?Lang=zh-tw) 🤖
 
-## Thailand · 2 schools
+## Thailand · 4 schools
 
+- **Chulalongkorn University**: [CU Shuttle Bus (CU Pop Bus)](https://www.chula.ac.th/about/green-university/cu-shuttle-bus/) 🤖
+- **Stamford International University**: [Campus shuttle bus](https://www.stamford.edu/campus-life/) 🤖, [Airport transfer service](https://www.stamford.edu/campus-life/international-students/accommodations-arrival/) 🤖
 - **Suranaree University of Technology**: [Campus shuttle bus (SUT SMART TRANSIT)](https://www.sut.ac.th/international/life-at-sut/) 🤖
 - **Thammasat University**: [NGV shuttle bus from TU-Dome](https://tu.ac.th/en/academic/campuslife/) 🤖
 
-## Türkiye · 4 schools
+## Türkiye · 6 schools
 
 - **Bilecik University**: [Campus Bikes (Bisiklet Kullanımı)](https://www.bilecik.edu.tr/main/Icerik/kampusumuz_23) 🤖
+- **Boğaziçi University**: [Campus shuttle (Mekik Servisleri)](https://bogazici.edu.tr/tr/pages/ulasim-park/138) 🤖
 - **Düzce University**: [Campus ring shuttle (Ücretsiz Ring seferleri)](https://www.duzce.edu.tr:443/sayfa/a32b/ogrencilerimize-ucretsiz-ring-seferleri) 🤖
 - **Istanbul Technical University**: [Campus ring shuttle (Ring Servisleri)](https://www.itu.edu.tr/kampuste-yasam) 🤖
 - **Izmir Institute of Technology**: [On-campus shuttle (ücretsiz dolmuş ve ringler)](https://iyte.edu.tr/ogrenci/kampus-hayati/) 🤖
+- **Mersin University**: [Inter-campus shuttle buses](https://www.mersin.edu.tr/en/university/life-on-campus/) 🤖
 
 ## United Arab Emirates · 1 school
 

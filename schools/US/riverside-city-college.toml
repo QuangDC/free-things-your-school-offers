@@ -1,0 +1,23 @@
+name = "Riverside City College"
+country = "US"
+website = "http://www.rcc.edu/"
+
+[[offers]]
+name = "Tutoring (Center for Communication Excellence)"
+category = "learning"
+summary = "Free tutoring from student tutors to help improve communication skills."
+who = "RCC students"
+how = "Visit the Center for Communication Excellence (CCE) at RCC."
+source = "https://www.rcc.edu/student-support/academic-support.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Bus pass (RTA)"
+category = "transport"
+summary = "Free RTA bus pass for commuting to campus."
+who = "RCC students"
+how = "Use the student knowledge / bus pass resources on the RCC website."
+source = "https://www.rcc.edu/become-a-student/student-knowledge.html"
+checked = 2027-01-01
+found_by = "script"

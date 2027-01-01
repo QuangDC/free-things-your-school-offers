@@ -1,0 +1,24 @@
+name = "University of Ioannina"
+country = "GR"
+website = "https://uoi.gr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 account (online apps, desktop installation, and OneDrive) created through the University of Ioannina DELOS portal."
+who = "University of Ioannina academic community with an active account"
+how = "Create your account via the DELOS portal and sign in with your @uoi.gr credentials (SSO)."
+limits = "Requires active academic account with name entered in Latin characters."
+source = "https://uoi.gr/it/diacheirisi-ypostirixi-office365-ms-teams/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Centre de Conseil - SKEPI)"
+category = "health"
+summary = "Free psychological counselling year-round with two professional psychologists for personal, relationship, academic, or mental health issues."
+who = "Undergraduate and postgraduate students at the University of Ioannina"
+how = "Contact the SKEPI Counselling Centre at the University of Ioannina."
+source = "https://uoi.gr/fr/services-de-soutien-aux-etudiants/"
+checked = 2027-01-01
+found_by = "script"

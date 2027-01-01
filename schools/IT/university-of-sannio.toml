@@ -1,0 +1,14 @@
+name = "University of Sannio"
+country = "IT"
+website = "http://www.unisannio.it/"
+
+[[offers]]
+name = "MATLAB online training courses"
+category = "learning"
+summary = "Free online MathWorks courses included in the campus licence: Fundamentals, Financial Applications, Programming Techniques, and Data Processing."
+who = "University of Sannio students and staff"
+how = "Included in the university's MathWorks Total Academic Headcount licence."
+limits = "Limited to the four listed MathWorks online courses."
+source = "https://www.unisannio.it/it/studente/studente-iscritto/servizi"
+checked = 2027-01-01
+found_by = "script"

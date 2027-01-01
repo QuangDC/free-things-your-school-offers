@@ -1,0 +1,35 @@
+name = "Instituto Piaget"
+country = "PT"
+website = "http://www.ipiaget.org/"
+
+[[offers]]
+name = "Psychological consultations (Clínica Piaget - SAPE)"
+category = "health"
+summary = "Confidential individual and group psychology consultations (offered at Algarve, Gaia, and Viseu campuses)."
+who = "Instituto Piaget students"
+how = "Book an appointment via email (e.g., clinica@viseu.ipiaget.pt) or campus SAPE office."
+source = "https://portaldoestudante.ipiaget.org/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Campus shuttle (Transporte gratuito - Gaia)"
+category = "transport"
+summary = "Shuttle bus between Francelos and the Gaia campus for classes and academic activities."
+who = "Instituto Piaget Gaia campus students"
+how = "Board at the Francelos stop at the scheduled departure times."
+limits = "Gaia campus route; Francelos→Piaget at 7h45, 8h45, 13h45; return at 13h00, 18h00, 19h00, 20h00."
+source = "https://portaldoestudante.ipiaget.org/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 applications available for download and installation."
+who = "All Instituto Piaget students"
+how = "Download and install using your institutional login credentials."
+limits = "Requires active institutional account."
+source = "https://portaldoestudante.ipiaget.org/"
+checked = 2027-01-01
+found_by = "script"

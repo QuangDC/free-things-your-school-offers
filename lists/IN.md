@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # India
 
-**132 offers · 105 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**133 offers · 106 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -103,6 +103,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[St. Wilfred's College For Girls, Jaipur](IN/st-wilfred-s-college-for-girls-jaipur.md)** · 1 offer
 - **[Swarnandhra College of Engineering and Technology, Narasapur](IN/swarnandhra-college-of-engineering-and-technology-narasapur.md)** · 1 offer
 - **[Tata Institute of Fundamental Research Hyderabad](IN/tata-institute-of-fundamental-research-hyderabad.md)** · 1 offer
+- **[Tata Institute of Social Sciences](IN/tata-institute-of-social-sciences.md)** · 1 offer
 - **[TIFR Centre for Applicable Mathematics](IN/tifr-centre-for-applicable-mathematics.md)** · 2 offers
 - **[Universal AI University](IN/universal-ai-university.md)** · 1 offer
 - **[University of Hyderabad](IN/university-of-hyderabad.md)** · 1 offer

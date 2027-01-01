@@ -1,0 +1,14 @@
+name = "Shanghai Maritime University"
+country = "CN"
+website = "http://www.shmtu.edu.cn/"
+
+[[offers]]
+name = "Dorm utility allowance"
+category = "other"
+summary = "Free monthly allowance of water (5 tons/student), electricity (70 kW/room), and gas (8 m/student) for dormitory residents."
+who = "SMU international students in Building No. 62 (Lingang Campus)"
+how = "Credited automatically at the start of each semester."
+limits = "International dorm (Building 62, Lingang) only; extra usage billed (water 3 yuan/ton, electricity 0.636 yuan/kw, gas 2.5 yuan/m)."
+source = "https://en.shmtu.edu.cn/CampusLife/list.htm"
+checked = 2027-01-01
+found_by = "script"

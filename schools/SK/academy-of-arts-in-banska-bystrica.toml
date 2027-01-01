@@ -1,0 +1,14 @@
+name = "Academy of Arts in Banská Bystrica"
+country = "SK"
+website = "http://www.aku.sk/"
+
+[[offers]]
+name = "Psychological and career counselling"
+category = "health"
+summary = "Individual psychological and career counselling sessions with the university psychologist."
+who = "Academy of Arts in Banská Bystrica students"
+how = "Book an appointment in advance via email with Mgr. Martina Kalčoková."
+limits = "Advance email appointment required."
+source = "https://aku.sk/studium/studenti/psychologicke-a-karierne-poradenstvo"
+checked = 2027-01-01
+found_by = "script"

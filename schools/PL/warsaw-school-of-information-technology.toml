@@ -1,0 +1,14 @@
+name = "Warsaw School of Information Technology"
+country = "PL"
+website = "https://www.wit.edu.pl/"
+
+[[offers]]
+name = "Banking magazines (Wiedza on-line)"
+category = "news"
+summary = "Free access to current and archived banking and finance magazines through the Polish Bank Association 'Wiedza on-line' programme."
+who = "WIT students, academic teachers, and researchers"
+how = "Register on aleBank.pl under the Polish Bank Association 'Wiedza on-line' programme."
+limits = "Five titles: Miesięcznik Finansowy BANK, Nowoczesny Bank Spółdzielczy, Kurier Finansowy, Finansowanie Nieruchomości, Europejski Doradca Samorządowy."
+source = "https://www.wit.edu.pl/studenci/biblioteka/zbiory"
+checked = 2027-01-01
+found_by = "script"

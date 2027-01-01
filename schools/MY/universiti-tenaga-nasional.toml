@@ -1,0 +1,13 @@
+name = "Universiti Tenaga Nasional"
+country = "MY"
+website = "http://www.uniten.edu.my/"
+
+[[offers]]
+name = "Sports facilities"
+category = "other"
+summary = "Booking and use of most Putrajaya Campus sports facilities, including the mini stadium, at no cost."
+who = "UNITEN students"
+how = "Book via the Putrajaya Campus Sports Facility Booking WhatsApp hotline at +6010-842 7044."
+source = "https://www.uniten.edu.my/campus-life/putrajaya-campus/facilities/"
+checked = 2027-01-01
+found_by = "script"

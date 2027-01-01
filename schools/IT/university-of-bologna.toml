@@ -1,0 +1,13 @@
+name = "University of Bologna"
+country = "IT"
+website = "http://www.unibo.it/"
+
+[[offers]]
+name = "Psychological support (SAP)"
+category = "health"
+summary = "Psychological support interventions for young adults through the university’s SAP service."
+who = "University of Bologna students"
+how = "Contact the Servizio di Aiuto Psicologico a Giovani Adulti (SAP) via Unibo’s student portal."
+source = "https://www.unibo.it/it/studiare/vivere-luniversita-e-la-citta"
+checked = 2027-01-01
+found_by = "script"

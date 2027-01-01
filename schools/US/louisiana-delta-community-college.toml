@@ -1,0 +1,23 @@
+name = "Louisiana Delta Community College"
+country = "US"
+website = "http://www.ladelta.edu/"
+
+[[offers]]
+name = "Shine Like a Knight Clothing Closet"
+category = "other"
+summary = "Professional attire for job interviews, internships, and networking events."
+who = "Louisiana Delta Community College students"
+how = "Access the closet through LDCC Student Retention and Engagement."
+source = "https://www.ladelta.edu/academics/student-resources/student-retention-and-engagement"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "LDCC Promise Pantry"
+category = "food"
+summary = "Campus food pantry providing perishable and non-perishable necessities."
+who = "LDCC students and campus community"
+how = "Visit the Promise Pantry via LDCC Student Retention and Engagement."
+source = "https://www.ladelta.edu/academics/student-resources/student-retention-and-engagement"
+checked = 2027-01-01
+found_by = "script"

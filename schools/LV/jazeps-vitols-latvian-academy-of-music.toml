@@ -1,0 +1,14 @@
+name = "Jāzeps Vītols Latvian Academy of Music"
+country = "LV"
+website = "https://www.jvlma.lv/"
+
+[[offers]]
+name = "Psychologist and legal aid (Psihologa un jurista palīdzība)"
+category = "health"
+summary = "Psychological and legal support for students who have experienced violence."
+who = "JVLMA students who have experienced violence"
+how = "Access details via the JVLMA student support page."
+limits = "For victims of violence."
+source = "https://www.jvlma.lv/studejosiem"
+checked = 2027-01-01
+found_by = "script"

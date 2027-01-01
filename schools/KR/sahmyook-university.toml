@@ -1,0 +1,14 @@
+name = "Sahmyook University"
+country = "KR"
+website = "http://www.syu.ac.kr/"
+
+[[offers]]
+name = "Assistive learning device rental (학습기기대여)"
+category = "other"
+summary = "Loan of assistive learning equipment and devices needed by students with disabilities."
+who = "Sahmyook University students with disabilities"
+how = "Request through the Disability Student Support Center."
+limits = "For students with disabilities."
+source = "https://www.syu.ac.kr/school-life/guide-to-welfare/disability-student-support-center/"
+checked = 2027-01-01
+found_by = "script"

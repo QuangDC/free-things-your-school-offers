@@ -1,0 +1,13 @@
+name = "University of Arkansas Hope-Texarkana"
+country = "US"
+website = "https://www.uaht.edu/"
+
+[[offers]]
+name = "Uwill teletherapy and wellness"
+category = "health"
+summary = "Immediate teletherapy, 24/7/365 crisis support (833.646.1526), and on-demand yoga/meditation/mindfulness."
+who = "UAHT students"
+how = "Create a profile on the Uwill online platform."
+source = "https://www.uaht.edu/student-services/counseling.php"
+checked = 2027-01-01
+found_by = "script"

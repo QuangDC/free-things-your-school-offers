@@ -1,0 +1,13 @@
+name = "Uludag University"
+country = "TR"
+website = "http://www.uludag.edu.tr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 Education suite (Word, Excel, PowerPoint, OneNote, Teams) using a school email account."
+who = "Bursa Uludağ University students and academics"
+how = "Verify your school email at https://www.microsoft.com/tr-tr/education/products/office."
+source = "https://www.uludag.edu.tr/bilgiislem/microsoft-office-365-hesabi-olusturma-7526"
+checked = 2027-01-01
+found_by = "script"

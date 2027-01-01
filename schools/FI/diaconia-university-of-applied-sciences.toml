@@ -1,0 +1,14 @@
+name = "Diaconia University of Applied Sciences"
+country = "FI"
+website = "http://www.diak.fi/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 student licence including Word, Excel, PowerPoint, Outlook, OneDrive, and Teams online or desktop apps."
+who = "All Diak students regardless of study mode"
+how = "Sign in to Microsoft 365 in a browser with your Diak username and click the Install button to download apps."
+limits = "Desktop installation is not supported on Chromebook (Chrome OS). Remains active while you are enrolled."
+source = "https://www.diak.fi/opiskelijan-opas/opiskelijan-polku/uudelle-opiskelijalle/"
+checked = 2027-01-01
+found_by = "script"

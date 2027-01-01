@@ -1,0 +1,25 @@
+name = "Washington College"
+country = "US"
+website = "http://www.washcoll.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of Microsoft Office 365 Pro on up to five personal devices."
+who = "Full-time Washington College students"
+how = "Download using your Washington College account."
+limits = "Full-time students only; up to five personal devices."
+source = "https://www.washcoll.edu/offices/oit/laptops.php"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential counselling with licensed counsellors for stress, academic pressures, relationships, and mental health concerns."
+who = "Washington College students"
+how = "Contact the Counseling Center."
+limits = "Short-term, solution-focused counseling only; psychiatric evaluation/treatment is fee-based ($101 initial visit, $51 follow-up)."
+source = "https://www.washcoll.edu/student-support/counseling/index.php"
+checked = 2027-01-01
+found_by = "script"

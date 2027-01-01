@@ -1,0 +1,14 @@
+name = "Ionian University"
+country = "GR"
+website = "https://ionio.gr/"
+
+[[offers]]
+name = "Breakfast (Δωρεάν πρωινό)"
+category = "food"
+summary = "Free breakfast at student restaurants on campus; lunch and dinner cost 2 euros per meal, with conditions for free dining."
+who = "Undergraduate, postgraduate, and PhD students"
+how = "Dine at the student restaurants at the academic department locations."
+limits = "Only breakfast is free for all; lunch and dinner cost 2 EUR per meal unless you meet conditions for free dining."
+source = "https://care.ionio.gr/"
+checked = 2027-01-01
+found_by = "script"

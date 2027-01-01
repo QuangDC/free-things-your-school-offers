@@ -1,0 +1,25 @@
+name = "TED University"
+country = "TR"
+website = "https://www.tedu.edu.tr/"
+
+[[offers]]
+name = "Interlibrary loan (ILL)"
+category = "library"
+summary = "Borrow print books not held by TEDU library from partner university and research libraries in Turkey."
+who = "TEDU Ayşe Ilıcak Library users"
+how = "Request via email at library@tedu.edu.tr or through KITS."
+limits = "Partner institutions in Turkey; standard borrowing rules apply."
+source = "https://library.tedu.edu.tr/kutuphanelerarasi-odunc-verme-ill"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Document delivery (Makale Sağlama)"
+category = "library"
+summary = "Obtain journal articles, conference papers, and theses not in TEDU’s collection via KITS and TÜBESS."
+who = "TEDUlib members"
+how = "Email library@tedu.edu.tr or contact library staff."
+limits = "Personal academic study use only due to copyright."
+source = "https://library.tedu.edu.tr/kutuphanelerarasi-odunc-verme-ill"
+checked = 2027-01-01
+found_by = "script"

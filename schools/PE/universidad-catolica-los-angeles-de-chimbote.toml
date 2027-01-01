@@ -1,0 +1,13 @@
+name = "Universidad Católica Los Ángeles de Chimbote"
+country = "PE"
+website = "http://www.uladech.edu.pe/"
+
+[[offers]]
+name = "Counselling (Servicio Psicopedagógico)"
+category = "health"
+summary = "Free in-person and virtual psychopedagogical and socio-emotional counselling sessions, talks, and workshops from a team of psychologists."
+who = "ULADECH Católica students"
+how = "Contact the Servicio Psicopedagógico under Bienestar Universitario."
+source = "https://www.uladech.edu.pe/servicios/bienestar-universitario/servicio-psicopedagogico/"
+checked = 2027-01-01
+found_by = "script"

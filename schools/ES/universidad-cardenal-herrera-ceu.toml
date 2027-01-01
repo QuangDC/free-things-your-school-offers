@@ -1,0 +1,24 @@
+name = "Universidad Cardenal Herrera-CEU"
+country = "ES"
+website = "http://www.uchceu.es/"
+
+[[offers]]
+name = "Campus gym and fitness classes (Cours dirigés)"
+category = "other"
+summary = "Free access to CEU sports spaces and guided fitness classes (Cardiobox, Pilates, strength/cardio/mobility, tatami) included with enrollment."
+who = "CEU Cardenal Herrera University students"
+how = "Check schedule and book via the Affluences app or email deportes@uchceu.es (campus-specific emails and WhatsApp numbers are listed on the page)."
+limits = "Valencia campus hours: Mon–Fri 6:45–21:30, Sat 9:00–14:00. Elche uses partner facilities."
+source = "https://www.uchceu.es/fr/campus-life/sports"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "English classes (clases de inglés)"
+category = "learning"
+summary = "Free English classes on campus to help students strengthen their international competence."
+who = "CEU Cardenal Herrera University students"
+how = "Access through your CEU UCH student enrolment."
+source = "https://www.uchceu.es/grado-medicina"
+checked = 2027-01-01
+found_by = "script"

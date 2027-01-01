@@ -1,0 +1,25 @@
+name = "ESADE Business & Law School"
+country = "ES"
+website = "https://www.esade.edu/"
+
+[[offers]]
+name = "Psychological counselling (PACS)"
+category = "health"
+summary = "Confidential individual psychological counselling sessions with PACS psychologists for personal or academic challenges."
+who = "All Esade Business School and Law School students"
+how = "Schedule an appointment with PACS via the Esade wellbeing page."
+limits = "Short-term support; specialized care is referred externally."
+source = "https://www.esade.edu/en/learning-innovation/psychological-and-counselling-service-pacs"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Wellbeing Days"
+category = "health"
+summary = "Monthly health and wellbeing activities organized by PACS throughout the academic year."
+who = "All Esade Business School and Law School students"
+how = "Sign up via the Esade Wellbeing Days page."
+limits = "One featured activity each month."
+source = "https://www.esade.edu/en/learning-innovation/psychological-and-counselling-service-pacs"
+checked = 2027-01-01
+found_by = "script"

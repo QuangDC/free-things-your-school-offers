@@ -1,0 +1,14 @@
+name = "Constantine the Philosopher University in Nitra"
+country = "SK"
+website = "http://www.ukf.sk/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 Education apps (up to 5 PCs/Macs and 5 mobile devices) plus 1 TB OneDrive cloud storage."
+who = "All UKF students and employees"
+how = "Register via jbelak@msnet.ukf.sk or kfabianova@msnet.ukf.sk and log in at https://portal.office.com."
+limits = "Up to 5 computers and 5 tablets/phones; available throughout studies."
+source = "https://www.ukf.sk/en/students-and-staffs/helpdesk/microsoft-365-education/"
+checked = 2027-01-01
+found_by = "script"

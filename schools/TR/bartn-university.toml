@@ -1,0 +1,14 @@
+name = "Bartın University"
+country = "TR"
+website = "https://www.bartin.edu.tr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 online and desktop apps (Word, Excel, etc.) plus 5 TB of cloud storage with a university email account."
+who = "Bartın University students and staff"
+how = "Request an institutional email via https://form.bartin.edu.tr/w3/eposta-istek-formu.html."
+limits = "5 TB cloud storage quota."
+source = "https://bim.bartin.edu.tr/lisans/yazilimlar.html"
+checked = 2027-01-01
+found_by = "script"

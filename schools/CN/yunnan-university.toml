@@ -1,0 +1,25 @@
+name = "Yunnan University"
+country = "CN"
+website = "http://www.ynu.edu.cn/"
+
+[[offers]]
+name = "Microsoft Office Pro Plus & Visio Pro"
+category = "software"
+summary = "Licensed Microsoft Office Professional Plus and Visio Pro via the YNU genuine software platform."
+who = "All current Yunnan University students and faculty"
+how = "Log into https://zbh.ynu.edu.cn on the campus network or off campus via school VPN (https://vpn.ynu.edu.cn)."
+limits = "Campus-exclusive resource; requires campus network/login."
+source = "http://www.itc.ynu.edu.cn/info/1066/1356.htm"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "360 endpoint antivirus (官方终端杀毒防护软件360)"
+category = "software"
+summary = "Licensed 360 endpoint antivirus protection software via the YNU genuine software platform."
+who = "All current Yunnan University students and faculty"
+how = "Log into https://zbh.ynu.edu.cn from the campus network."
+limits = "Campus-exclusive resource; not directly accessible from public internet."
+source = "http://www.itc.ynu.edu.cn/info/1068/1358.htm"
+checked = 2027-01-01
+found_by = "script"

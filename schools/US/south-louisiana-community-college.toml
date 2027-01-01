@@ -1,0 +1,24 @@
+name = "South Louisiana Community College"
+country = "US"
+website = "http://www.solacc.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free psychological counselling and support for academic and personal goals, including during breaks for continuously enrolled students."
+who = "Enrolled SoLAcc students"
+how = "Call 337-521-9092 or submit the Student Referral Care Form."
+limits = "Available during breaks only when continuously enrolled."
+source = "https://www.solacc.edu/students/services/counseling"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free in-person and online tutoring in specific subjects, writing, and technology through the Academic Success Center."
+who = "SoLAcc students"
+how = "Schedule an appointment through ConexEd or visit the Academic Success Center."
+source = "https://www.solacc.edu/students"
+checked = 2027-01-01
+found_by = "script"

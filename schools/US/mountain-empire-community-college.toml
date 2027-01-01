@@ -1,0 +1,46 @@
+name = "Mountain Empire Community College"
+country = "US"
+website = "http://www.mecc.edu/"
+
+[[offers]]
+name = "LastPass Premium"
+category = "software"
+summary = "LastPass Premium password manager vault for storing usernames and passwords securely."
+who = "Currently enrolled MECC students"
+how = "Sign up using the LastPass link on the MECC student resources page."
+limits = "Currently enrolled students only."
+source = "https://www.mecc.edu/student-resources"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "TRIO Student Support Services"
+category = "learning"
+summary = "Federally funded academic support and advising services for qualifying students."
+who = "Qualifying MECC students"
+how = "Apply through TRIO Student Support Services at MECC."
+limits = "Federal eligibility criteria apply."
+source = "https://www.mecc.edu/student-resources"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Interlibrary loans (Wampler Library)"
+category = "library"
+summary = "Books and magazine articles borrowed from other libraries with all fees covered by Wampler Library."
+who = "MECC students, faculty, and staff"
+how = "Submit an interlibrary loan request through Wampler Library."
+limits = "Request at least two weeks before assignment due date."
+source = "https://www.mecc.edu/library"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Tutoring (The Learning Center)"
+category = "learning"
+summary = "Tutoring, supplemental instruction, and academic assistance for students outside the TRIO SSS program."
+who = "MECC students not enrolled in TRIO SSS"
+how = "Visit The Learning Center on the second floor of Godwin Hall."
+source = "https://www.mecc.edu/student-support"
+checked = 2027-01-01
+found_by = "script"

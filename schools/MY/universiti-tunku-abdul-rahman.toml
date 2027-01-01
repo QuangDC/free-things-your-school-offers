@@ -1,0 +1,13 @@
+name = "Universiti Tunku Abdul Rahman"
+country = "MY"
+website = "http://www.utar.edu.my/"
+
+[[offers]]
+name = "Student counselling and support"
+category = "health"
+summary = "Confidential counselling in most major Malaysian languages by LKM-registered counsellors, plus peer support."
+who = "All UTAR students"
+how = "Make an appointment through the Centre for Healthy Minds and Wellbeing."
+source = "https://dsa.kpr.utar.edu.my/Centre-for-Healthy-Minds-and-Wellbeing.php"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Moldova State University"
+country = "MD"
+website = "https://usm.md/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 suite (Word, Excel, PowerPoint, Outlook, OneNote, Teams) and 1 TB OneDrive cloud storage."
+who = "USM (Moldova State University) community"
+how = "Sign in at microsoft365.usm.md; contact SecSGPE@usm.md for help."
+source = "https://microsoft365.usm.md/"
+checked = 2027-01-01
+found_by = "script"

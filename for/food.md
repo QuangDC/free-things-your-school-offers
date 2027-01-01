@@ -3,9 +3,9 @@
 
 **Good for:** Groceries and meals when money is short.
 
-483 offers · 461 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+489 offers · 467 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 345 schools
+## United States · 346 schools
 
 - **Abraham Baldwin Agricultural College**: [Food pantry](https://www.abac.edu/campus_life/pantry.html) 🤖
 - **Adelphi University**: [Food pantry](https://www.adelphi.edu/student-life/health-wellness-safety/) 🤖
@@ -153,6 +153,7 @@
 - **Lewis & Clark College**: [Food pantry](https://graduate.lclark.edu/student_life/resources/graduate-student-food-pantry/) 🤖
 - **Lewis-Clark State College**: [Food pantry](https://www.lcsc.edu/student-success-center/campus-food-pantry) 🤖
 - **Los Medanos College**: [Food pantry](https://www.losmedanos.edu/basicneeds/index.aspx) 🤖
+- **Louisiana Delta Community College**: [LDCC Promise Pantry](https://www.ladelta.edu/academics/student-resources/student-retention-and-engagement) 🤖
 - **Louisiana State University - Shreveport**: [Food pantry](https://www.lsus.edu/student-life/food-pantry) 🤖
 - **Louisiana State University at Alexandria**: [Food pantry](https://www.lsua.edu/student-engagement/student-support/basic-needs/) 🤖
 - **Loyola University New Orleans**: [Food pantry](https://www.loyno.edu/campus-life/student-services/graduate-student-resources) 🤖
@@ -419,11 +420,13 @@
 
 - **Universidad Mayor de San Simón**: [Meals (Beca Comedor)](https://www.umss.edu.bo/becas/) 🤖
 
-## Brazil · 5 schools
+## Brazil · 7 schools
 
 - **Universidade do Estado do Rio de Janeiro**: [University Restaurant breakfast (café da manhã)](https://www.uerj.br/noticia/restaurante-universitario-da-uerj-oferece-cafe-da-manha-gratuito-para-alunos-de-graduacao-no-campus-maracana/) 🤖
 - **Universidade Estadual do Ceará**: [University restaurant meal (Restaurante Universitário)](https://www.uece.br/espaco-do-aluno/restaurante-universitario/) 🤖
+- **Universidade Federal de Juiz de Fora**: [University restaurant meal aid (Auxílio-alimentação)](https://www2.ufjf.br/ufjf/ensino/apoio-estudantil/) 🤖
 - **Universidade Federal de Roraima**: [Meals (Restaurante Universitário)](https://ufrr.br/noticias/ufrr-amplia-o-acesso-gratuito-ao-restaurante-universitario-para-estudantes-inscritos-no-cadastro-unico/) 🤖
+- **Universidade Federal de Viçosa**: [Meals (Bolsa Alimentação)](https://www.ufv.br/assistencia-estudantil/) 🤖
 - **Universidade Federal do Rio de Janeiro**: [University restaurant meals (Auxílio Alimentação)](https://ufrj.br/ensino-e-pesquisa/assistencia-estudantil/beneficios-atuais/) 🤖
 - **University of São Paulo**: [Emergency free meals at university restaurants](https://prip.usp.br/servicos/alimentacao/)
 
@@ -461,12 +464,15 @@
 - **Fachhochschule Dortmund**: [Children's lunch (Kinderteller)](https://www.fh-dortmund.de/studieren/beratung/zentrale-beratungsstellen/Studieren-mit-Kind.php) 🤖
 - **htw saar**: [Kids' meals (KIKO-Karte)](https://www.htwsaar.de/familiengerechte-hochschule/studieren-mit-familie-an-der-htw-saar-1/studienorganisation/kostenloses-kinder-essen-in-der-mensa) 🤖
 
-## Greece · 6 schools
+## Greece · 9 schools
 
 - **Aegean University**: [Student dining hall meals (Δωρεάν σίτιση)](https://www.aegean.gr/%CF%80%CE%B1%CF%81%CE%BF%CF%87%CE%AD%CF%82-%CE%BC%CE%AD%CF%81%CE%B9%CE%BC%CE%BD%CE%B1%CF%82) 🤖
 - **Agricultural University of Athens**: [Meals (Δωρεάν σίτιση)](https://www2.aua.gr/el/info/aitiseis) 🤖
+- **Aristotle University of Thessaloniki**: [University Student Club meals (Φοιτητική Λέσχη)](https://www.auth.gr/services/) 🤖
 - **Athens School of Fine Arts**: [Student dining hall meals (Δωρεάν σίτιση)](https://www.asfa.gr/foititika-themata/foititikes-paroches/sitisi/) 🤖
+- **Ionian University**: [Breakfast (Δωρεάν πρωινό)](https://care.ionio.gr/) 🤖
 - **National Technical University of Athens**: [Meals card (campus restaurant)](https://erasmus.ntua.gr/en/) 🤖
+- **University of Patras**: [Student meals (Δωρεάν σίτιση)](https://www.upatras.gr/upatras/administrative-services/general-directorate-of-financial-and-student-care-services/diefthynsi-foititikis-merimnas/) 🤖
 - **University of Thessaly**: [Dining (Δωρεάν σίτιση)](https://www.uth.gr/zoi/foititiki-merimna/sitisi) 🤖
 - **University of West Attica**: [Meals (Food ID)](https://www.uniwa.gr/en/life-at-uniwa/student-services/restaurants/) 🤖
 

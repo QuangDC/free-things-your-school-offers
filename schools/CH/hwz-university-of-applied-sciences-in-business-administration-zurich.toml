@@ -1,0 +1,25 @@
+name = "HWZ University of Applied Sciences in Business Administration Zurich"
+country = "CH"
+website = "https://www.fh-hwz.ch/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 license for HWZ students with a valid institutional email account."
+who = "HWZ Zurich students"
+how = "Activate using your valid HWZ email account via the student benefits page."
+limits = "Requires valid HWZ email account."
+source = "https://fh-hwz.ch/de/studieren-an-der-hwz/studierendenvorteile"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Career Day (workshops, CV check, photos)"
+category = "career"
+summary = "Annual spring Career Day with workshops, CV checks, application photos, and LinkedIn workshops."
+who = "All HWZ Zurich students"
+how = "Attend the annual Career Day event announced by HWZ Career Services."
+limits = "Held once per year in spring."
+source = "https://fh-hwz.ch/de/studieren-an-der-hwz/career-services"
+checked = 2027-01-01
+found_by = "script"

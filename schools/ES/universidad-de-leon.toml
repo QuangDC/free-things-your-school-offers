@@ -1,0 +1,14 @@
+name = "Universidad de León"
+country = "ES"
+website = "http://www.unileon.es/"
+
+[[offers]]
+name = "MATLAB online training"
+category = "learning"
+summary = "Free access to all courses in MathWorks' Academic Online Training Suite, included with the campus-wide MATLAB licence."
+who = "University of León teaching staff, researchers, and students"
+how = "Create a MathWorks account with your University of León email address and log in to the portal."
+limits = "Teaching, academic research, and learning purposes only."
+source = "https://sic.unileon.es/software/software-matlab/"
+checked = 2027-01-01
+found_by = "script"

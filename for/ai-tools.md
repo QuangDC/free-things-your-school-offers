@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-133 offers · 120 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+136 offers · 122 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -132,6 +132,10 @@
 - **Ludwig-Maximilians-Universität München**: [Grammarly](https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/it-services-division/it-servicedesk/zentrale-it-angebote/grammarly/) 🤖
 - **Tierärztliche Hochschule Hannover**: [Chat AI](https://www.tiho-hannover.de/universitaet/verwaltung/it-service/academic-cloud) 🤖
 
+## Hong Kong · 1 school
+
+- **Hong Kong Shue Yan University**: [Microsoft Copilot Chat](https://csc.hksyu.edu/general-it-services/copilot-chat/) 🤖
+
 ## Iran · 2 schools
 
 - **Tarbiat Modares University**: [SCiNiTo](https://res.modares.ac.ir/res/managements/library) 🤖
@@ -190,9 +194,10 @@
 
 - **Universität Luzern**: [Microsoft 365 Copilot Chat](https://it-help.unilu.ch/de_DE/microsoft-365-copilot-chat/info-microsoft-365-copilot-chat) 🤖
 
-## Taiwan · 1 school
+## Taiwan · 2 schools
 
 - **Feng Chia University**: [Copilot Chat](https://its.fcu.edu.tw/m365o365) 🤖
+- **I-Shou University**: [Microsoft Copilot](https://www.isu.edu.tw/page/mQVguHhVcYD6) 🤖, [Adobe Firefly](https://www.isu.edu.tw/page/mQVguHhVcYD6) 🤖
 
 ## Thailand · 1 school
 

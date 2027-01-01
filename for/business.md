@@ -3,7 +3,7 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-288 offers · 262 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+290 offers · 264 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -304,6 +304,10 @@
 
 - **Al-Farabi Kazakh National University**: [Coursera for Campus](https://farabi.university/students/32) 🤖
 
+## Mexico · 1 school
+
+- **Universidad Tecnológica de México**: [Coursera certifications](https://www.unitec.mx/ingenieria-en-sistemas-de-software/) 🤖
+
 ## Philippines · 1 school
 
 - **University of San Agustin**: [Canva for Education](https://usa.edu.ph/faqs/) 🤖
@@ -312,8 +316,9 @@
 
 - **Academia de Studii Economice din Bucuresti**: [Maths and Microeconomics courses (Cursuri gratuite)](https://ase.ro/comunicare/noutati/cursuri-suplimentare-gratuite-la-matematica-si-microeconomie/) 🤖
 
-## Switzerland · 1 school
+## Switzerland · 2 schools
 
+- **University of Fribourg**: [JMP](https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html) 🤖
 - **Universität Luzern**: [Qualtrics](https://it-help.unilu.ch/de_DE/software-catalog) 🤖
 
 ## Thailand · 1 school

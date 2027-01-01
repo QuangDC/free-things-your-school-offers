@@ -1,0 +1,14 @@
+name = "Universidad Olmeca"
+country = "MX"
+website = "http://www.olmeca.edu.mx/"
+
+[[offers]]
+name = "Campus shuttle (Servicio de Transporte)"
+category = "transport"
+summary = "Shuttle bus running Monday to Saturday between Villahermosa (Col. Centro) and Universidad Olmeca campus."
+who = "All Universidad Olmeca students and community"
+how = "Board at Calle Abelardo Reyes S/N, Col. Centro, Villahermosa at scheduled times."
+limits = "Monday to Saturday at scheduled times; schedules may change without notice."
+source = "https://olmeca.edu.mx/servicio-transporte/"
+checked = 2027-01-01
+found_by = "script"

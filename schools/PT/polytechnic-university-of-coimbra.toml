@@ -1,0 +1,13 @@
+name = "Polytechnic University of Coimbra"
+country = "PT"
+website = "http://www.ipc.pt/"
+
+[[offers]]
+name = "Psychological support (USBE)"
+category = "health"
+summary = "Free psychological support through the Gabinete de Psicologia e Apoio Psicopedagógico (USBE)."
+who = "Polytechnic Institute of Coimbra students"
+how = "Schedule through the Unidade de Saúde e Bem-Estar (USBE)."
+source = "https://www.ipc.pt/estudar/novos-estudantes/"
+checked = 2027-01-01
+found_by = "script"

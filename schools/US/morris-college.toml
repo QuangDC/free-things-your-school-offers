@@ -1,0 +1,24 @@
+name = "Morris College"
+country = "US"
+website = "https://www.morris.edu/"
+
+[[offers]]
+name = "Campus gym"
+category = "other"
+summary = "Free access to the Student Health & Wellness Center with free weights, Nautilus machines, StarTrac cardio equipment, and group fitness classes."
+who = "All enrolled Morris College students, faculty, and staff"
+how = "Visit the Student Health & Wellness Center on campus."
+source = "https://www.morris.edu/campus-life/student-services/student-health-and-wellness-center/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential counselling for personal, social, academic, and career concerns."
+who = "All members of the Morris College campus community"
+how = "Visit 2nd floor of Mable K. Howard building (Mon–Fri, 9:00 a.m.–5:00 p.m.), walk-in or by appointment."
+limits = "Monday to Friday, 9:00 a.m. to 5:00 p.m."
+source = "https://www.morris.edu/campus-life/student-services/counseling-center/"
+checked = 2027-01-01
+found_by = "script"

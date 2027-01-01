@@ -3,14 +3,14 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-394 offers · 319 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+398 offers · 323 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
 - [Xojo Pro](https://education.github.com/pack): Build desktop, web and mobile apps with one language.
 - [POEditor Plus](https://education.github.com/pack): Translate your app into other languages.
 
-## United States · 174 schools
+## United States · 175 schools
 
 - **Adelphi University**: [Wall Street Journal](https://www.adelphi.edu/library-services/) 🤖
 - **Alamance Community College**: [Read&Write](https://www.alamancecc.edu/campus-it/technology-tools.php) 🤖
@@ -95,6 +95,7 @@
 - **Montana State University Billings**: [Read&Write text-to-speech toolbar](https://www.msubillings.edu/dss/current-students.htm) 🤖
 - **Mount Saint Mary College**: [The New York Times](https://www.msmc.edu/library/find-information/digital-news-subscriptions/) 🤖, [The Wall Street Journal](https://www.msmc.edu/library/find-information/digital-news-subscriptions/) 🤖
 - **Muskingum University**: [New York Times](https://libguides.muskingum.edu/az.php) 🤖
+- **Nassau Community College**: [Museum and gallery trips](https://www.ncc.edu/studentlife/clubs_and_organizations.shtml) 🤖
 - **Nazareth University**: [Read&Write app](https://www2.naz.edu/academic-success-accessibility/resources-students/tech-corner) 🤖
 - **New York Medical College**: [Wall Street Journal](https://ask.library.nymc.edu/faq/377632) 🤖
 - **New York University**: [Museum Gateway](https://meet.nyu.edu/life/city-life/discover-10-museums-you-can-visit-for-free-as-an-nyu-student/), [New York Times, WSJ and PressReader](https://library.nyu.edu/popular/)
@@ -359,9 +360,10 @@
 
 - **Universidad Iberoamericana León**: [Language advising (Asesorías personalizadas)](https://www.iberoleon.mx/idiomas) 🤖
 
-## Netherlands · 2 schools
+## Netherlands · 3 schools
 
 - **Delft University of Technology**: [EndNote](https://www.tudelft.nl/en/student/my-study-me/study-tools/software) 🤖
+- **Nyenrode Business University**: [Het Financieele Dagblad](https://www.nyenrode.nl/en/information/library/information-sources?page=2) 🤖
 - **Rotterdam University of Applied Sciences**: [PressReader](https://www.hogeschoolrotterdam.nl/voorlichting/begeleiding-en-voorzieningen/bibliotheek/info-per-opleiding/rotterdam-academy/software-development/databases/mtdb/pressreader/47984/) 🤖
 
 ## New Zealand · 4 schools
@@ -376,15 +378,20 @@
 - **NLA University College**: [EndNote](https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software) 🤖
 - **Oslo Metropolitan University**: [EndNote](https://student.oslomet.no/programvare) 🤖, [NVivo](https://student.oslomet.no/programvare) 🤖
 
-## Poland · 2 schools
+## Poland · 3 schools
 
 - **Polish-Japanese Academy of Information Technology**: [Language courses (Darmowe kursy językowe)](https://pja.edu.pl/dla-kandydata/) 🤖
 - **VIZJA University**: [CELI Italian language exam](https://vizja.pl/specjalizacja/italianistyka/) 🤖
+- **Warsaw School of Information Technology**: [Banking magazines (Wiedza on-line)](https://www.wit.edu.pl/studenci/biblioteka/zbiory) 🤖
 
 ## Portugal · 2 schools
 
 - **Universidade do Algarve**: [Portuguese language course (PLE)](https://www.ualg.pt/estudante) 🤖
 - **Universidade do Porto**: [EndNote](https://www.up.pt/portal/en/updigital/software/community/) 🤖
+
+## Qatar · 1 school
+
+- **Qatar University**: [Writing and Language Support (دعم الكتابة واللغة)](https://www.qu.edu.qa/ar/students/success-and-development/student-learning-support) 🤖
 
 ## Russia · 2 schools
 

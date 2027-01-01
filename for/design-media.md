@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-332 offers · 276 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+335 offers · 278 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -333,6 +333,14 @@
 ## Philippines · 1 school
 
 - **University of San Agustin**: [Canva for Education](https://usa.edu.ph/faqs/) 🤖
+
+## Switzerland · 1 school
+
+- **University of Fribourg**: [Adobe Express](https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html) 🤖
+
+## Taiwan · 1 school
+
+- **I-Shou University**: [Adobe Firefly](https://www.isu.edu.tw/page/mQVguHhVcYD6) 🤖, [Adobe Creative Cloud](https://www.isu.edu.tw/page/mQVguHhVcYD6) 🤖
 
 ## Thailand · 1 school
 

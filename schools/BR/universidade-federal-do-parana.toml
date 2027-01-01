@@ -1,0 +1,13 @@
+name = "Universidade Federal do Paraná"
+country = "BR"
+website = "http://www.ufpr.br/"
+
+[[offers]]
+name = "Menstrual products (Absorventes gratuitos)"
+category = "health"
+summary = "Free menstrual pads provided in UFPR library restrooms as a joint P4E and SiBi initiative."
+who = "People who menstruate at UFPR"
+how = "Available in the restrooms of UFPR libraries (including Agricultural Sciences, Litoral, and Jandaia do Sul)."
+source = "https://bibliotecas.ufpr.br/2026/08/%f0%9f%ab%b1%f0%9f%8f%bd%f0%9f%ab%b2%f0%9f%8f%bdparceria-p4e-e-sibi-absorventes-gratuitos-nos-banheiros-das-bibliotecas/"
+checked = 2027-01-01
+found_by = "script"

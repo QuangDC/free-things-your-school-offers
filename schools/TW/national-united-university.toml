@@ -1,0 +1,14 @@
+name = "National United University"
+country = "TW"
+website = "http://www.nuu.edu.tw/"
+
+[[offers]]
+name = "Inter-campus shuttle bus (免費接駁專車)"
+category = "transport"
+summary = "Scheduled weekday shuttle bus running between Erpingshan and Bajia campuses (approx. 2.6 km / 5 min)."
+who = "National United University students and faculty"
+how = "Board at fixed weekday departure times between the two campuses."
+limits = "Monday to Friday only."
+source = "https://www.nuu.edu.tw/p/412-1000-82.php?Lang=zh-tw"
+checked = 2027-01-01
+found_by = "script"

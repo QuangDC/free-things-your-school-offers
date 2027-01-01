@@ -1,0 +1,24 @@
+name = "Stockholm School of Economics in Riga"
+country = "LV"
+website = "https://www.sseriga.edu/"
+
+[[offers]]
+name = "Sports activities"
+category = "other"
+summary = "Free participation in yoga, aerobics, basketball, volleyball, floorball, table tennis, and swimming."
+who = "SSE Riga students"
+how = "Participate in campus sporting activities."
+source = "https://www.sseriga.edu/education/bachelor/campus"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, individual, and fully confidential counselling with a certified psychologist."
+who = "All SSE Riga students"
+how = "Information provided at the start of the academic year, via academic advisors, or through academic administration."
+limits = "Individual and confidential."
+source = "https://www.sseriga.edu/career-development"
+checked = 2027-01-01
+found_by = "script"

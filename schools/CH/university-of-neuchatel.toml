@@ -1,0 +1,35 @@
+name = "University of Neuchâtel"
+country = "CH"
+website = "https://www.unine.ch/"
+
+[[offers]]
+name = "Français midi French courses"
+category = "learning"
+summary = "French language courses at levels A1 to C1 for non-francophone Bachelor and Master students."
+who = "Non-francophone UniNE Bachelor and Master students"
+how = "Register through the UniNE Français midi course page."
+limits = "Levels A1–C1; Bachelor and Master students."
+source = "https://www.unine.ch/formations/programme-escabeau/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Psychological consultations (Healthy Campus)"
+category = "health"
+summary = "Psychological consultations and workshops on managing stress and emotions, plus confidential conflict support."
+who = "University of Neuchâtel community"
+how = "Access through the UniNE Healthy Campus / Aide personnelle page."
+source = "https://www.unine.ch/luniversite/healthy-campus/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "University sports SUN (Sport-études)"
+category = "other"
+summary = "Access to SUN university sports services (excluding sports camps) for elite student-athletes."
+who = "UniNE Sport-études programme students"
+how = "Enroll through the UniNE Sport-études programme."
+limits = "Sport-études students only; sports camps excluded."
+source = "https://www.unine.ch/formations/sport-etudes/"
+checked = 2027-01-01
+found_by = "script"

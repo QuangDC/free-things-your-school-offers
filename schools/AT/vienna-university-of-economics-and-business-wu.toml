@@ -1,0 +1,14 @@
+name = "Vienna University of Economics and Business (WU)"
+country = "AT"
+website = "https://www.wu.ac.at/"
+
+[[offers]]
+name = "CaseLab Vienna case-training app"
+category = "career"
+summary = "App for practicing business case interview questions in five-minute sessions, offered by the CaseLab Vienna student club."
+who = "WU Vienna students of all semesters"
+how = "Access the case-training app via the WU student clubs page."
+limits = "No prior experience or application required."
+source = "https://www.wu.ac.at/studium/student-clubs"
+checked = 2027-01-01
+found_by = "script"

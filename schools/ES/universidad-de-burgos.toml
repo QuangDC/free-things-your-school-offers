@@ -1,0 +1,14 @@
+name = "Universidad de Burgos"
+country = "ES"
+website = "https://www.ubu.es/"
+
+[[offers]]
+name = "Microsoft Azure for Education"
+category = "cloud"
+summary = "Free Microsoft software and development tools for students via Azure for Education."
+who = "University of Burgos students"
+how = "Sign in at azureforeducation.microsoft.com/es-es with a Microsoft account matching your UBU email."
+limits = "Requires university email address."
+source = "https://www.ubu.es/servicio-de-informatica-y-comunicaciones/catalogo-de-servicios/software-tu-disposicion/software-disposicion-de-la-comunidad-universitaria"
+checked = 2027-01-01
+found_by = "script"

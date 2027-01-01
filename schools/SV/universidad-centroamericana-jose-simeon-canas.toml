@@ -1,0 +1,14 @@
+name = "Universidad Centroamericana José Simeón Cañas"
+country = "SV"
+website = "http://www.uca.edu.sv/"
+
+[[offers]]
+name = "Health care (Clínica de Salud)"
+category = "health"
+summary = "Free medical consultations for common illnesses, emergency medication, and health promotion; ambulance service contracted for emergencies."
+who = "Active UCA students with a valid student card"
+how = "Visit the first floor of the Edificio Administrativo Anexo."
+limits = "Monday to Friday, 8:00 a.m. to 12:00 p.m. and 1:00 p.m. to 5:45 p.m.; valid student card required."
+source = "https://uca.edu.sv/vida-estudiantil/salud-seguro-de-accidentes/"
+checked = 2027-01-01
+found_by = "script"

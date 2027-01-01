@@ -1,0 +1,14 @@
+name = "Yaroslav Mudryi National Law University"
+country = "UA"
+website = "https://nlu.edu.ua/"
+
+[[offers]]
+name = "Counselling (Психологічна служба)"
+category = "health"
+summary = "Free, confidential, and anonymous psychological consultations with the college's practising psychologist."
+who = "Students of Poltava Vocational College (NLU)"
+how = "Contact the college Psychological Service."
+limits = "At Poltava Vocational College branch."
+source = "https://nlu.edu.ua/instytuty-fakultety/poltavskyj-fahovyj-koledzh/informacziya-dlya-studentiv/psyhologichna-sluzhba/"
+checked = 2027-01-01
+found_by = "script"

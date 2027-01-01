@@ -1,0 +1,14 @@
+name = "Zagreb University of Applied Sciences"
+country = "HR"
+website = "http://www.tvz.hr/"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "cloud"
+summary = "Free Microsoft software downloads available to TVZ students during their studies via Azure Dev Tools for Teaching."
+who = "TVZ (Zagreb University of Applied Sciences) students"
+how = "Access through the TVZ IT Support portal (cip.tvz.hr)."
+limits = "Available during your studies."
+source = "https://cip.tvz.hr/"
+checked = 2027-01-01
+found_by = "script"

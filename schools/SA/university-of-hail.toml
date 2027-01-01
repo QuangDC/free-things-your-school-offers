@@ -1,0 +1,13 @@
+name = "University of Hail"
+country = "SA"
+website = "http://www.uoh.edu.sa/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 apps and cloud services provided to University of Hail students and affiliates."
+who = "University of Hail students and staff"
+how = "Access via the University of Hail e-services portal or Microsoft Office 365 website using your university email."
+source = "https://www.uoh.edu.sa/Ar/Pages/Services-Details/office365.aspx"
+checked = 2027-01-01
+found_by = "script"

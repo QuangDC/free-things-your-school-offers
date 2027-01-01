@@ -1,0 +1,14 @@
+name = "Weatherford College"
+country = "US"
+website = "http://www.wc.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free short-term counselling and therapy for Weatherford College students."
+who = "Weatherford College students"
+how = "Call 817-598-6246, email counseling@wc.edu, or visit Coyote Care Clinic (lower level of LART)."
+limits = "Short-term counselling and therapy."
+source = "https://wc.edu/campus-life/health-wellness.php"
+checked = 2027-01-01
+found_by = "script"

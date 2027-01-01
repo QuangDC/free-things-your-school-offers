@@ -1,0 +1,14 @@
+name = "Sumy State University"
+country = "UA"
+website = "http://www.sumdu.edu.ua/"
+
+[[offers]]
+name = "Counselling (Психологічна служба)"
+category = "health"
+summary = "Free psychological counselling service staffed by qualified practising psychologists."
+who = "Students, postgraduate students, faculty, and staff of SumDU"
+how = "Contact the Psychological Service of Sumy State University."
+limits = "Max 8 individual sessions per person per academic year; free for SumDU students, postgraduates, faculty, and staff (others pay by contract)."
+source = "https://sumdu.edu.ua/info_stud/"
+checked = 2027-01-01
+found_by = "script"

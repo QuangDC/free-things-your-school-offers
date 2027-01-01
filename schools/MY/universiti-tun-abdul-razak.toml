@@ -1,0 +1,13 @@
+name = "Universiti Tun Abdul Razak"
+country = "MY"
+website = "http://www.unirazak.edu.my/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free individual consultations with clinical psychologists offered through UNIRAZAK's collaboration with Jiwa Damai."
+who = "UNIRAZAK students"
+how = "Access through the School of Happiness / Jiwa Damai collaboration (https://jiwadamai.com/)."
+source = "https://unirazak.edu.my/school-of-happiness/our-counsellors/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Macau University of Science and Technology"
+country = "MO"
+website = "http://www.must.edu.mo/"
+
+[[offers]]
+name = "Music and rehearsal rooms"
+category = "culture"
+summary = "Student center piano rooms, rehearsal rooms, and multi-functional rooms open for student use free of charge all year round."
+who = "MUST students"
+how = "Use the rooms in the student center."
+source = "https://hengqin.must.edu.mo/page/id-15318.html?locale=en_US"
+checked = 2027-01-01
+found_by = "script"

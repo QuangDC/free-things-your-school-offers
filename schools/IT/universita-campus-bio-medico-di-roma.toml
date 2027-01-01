@@ -1,0 +1,36 @@
+name = "Università Campus Bio-Medico di Roma"
+country = "IT"
+website = "http://www.unicampus.it/"
+
+[[offers]]
+name = "Counselling (Servizio di Counseling)"
+category = "health"
+summary = "Free in-person psychological counselling in Italian, English, or Spanish (up to 10 weekly sessions) to address personal or academic difficulties."
+who = "Students, residents, and PhD students of Campus Bio-Medico"
+how = "Book an appointment via \"Colloquio individuale\" in the e-learning Dashboard."
+limits = "Up to 10 individual in-person sessions; no medication prescribed."
+source = "https://www.unicampus.it/servizi/counseling/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "University choir (Coro universitario)"
+category = "culture"
+summary = "Free weekly choir rehearsals performing concerts and campus celebrations; earns 2 extracurricular CFU credits."
+who = "Campus Bio-Medico students and employees"
+how = "Attend rehearsals on Wednesdays at 18:00 in the Club House (Prabb building)."
+limits = "Usually Wednesdays at 18:00."
+source = "https://www.unicampus.it/servizi/campus-life/coro-universitario/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Theatre workshop (Laboratorio Teatrale)"
+category = "culture"
+summary = "Free weekly theatre workshop covering voice, movement, singing, dance, and improvisation; earns 2 CFU credits per semester."
+who = "Campus Bio-Medico students"
+how = "Call +39 06.22541.1630 for details."
+limits = "Meets once a week; earns 2 CFU credits per semester."
+source = "https://www.unicampus.it/servizi/campus-life/laboratorio-teatrale/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "University of Applied Sciences Wiener Neustadt"
+country = "AT"
+website = "https://www.hwn.ac.at/"
+
+[[offers]]
+name = "Counselling (Psychologische Beratung)"
+category = "health"
+summary = "Free and confidential psychological counselling service for FH Wiener Neustadt students."
+who = "FH Wiener Neustadt students"
+how = "Access through the student advising page at FH Wiener Neustadt."
+limits = "Confidential."
+source = "https://www.hwn.ac.at/beratung/fuer-studierende/"
+checked = 2027-01-01
+found_by = "script"

@@ -800,6 +800,31 @@
   ]
  },
  {
+  "file": "schools/AR/universidad-nacional-de-general-san-martin.toml",
+  "name": "Universidad Nacional de General San Martín",
+  "country": "AR",
+  "website": "http://www.unsam.edu.ar/",
+  "offers": [
+   {
+    "name": "Sports activities (Deportes)",
+    "category": "other",
+    "summary": "Free university sports activities including chess and basketball, plus support for student-athletes via the Doble Carrera programme.",
+    "who": "UNSAM students, researchers, faculty, and staff",
+    "how": "Email deportes@unsam.edu.ar or visit Punto Bienestar at Campus Miguelete.",
+    "source": "https://www.unsam.edu.ar/estudiantes/guia/deportes.php",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/AR/universidad-nacional-de-general-sarmiento.toml",
   "name": "Universidad Nacional de General Sarmiento",
   "country": "AR",
@@ -1125,6 +1150,32 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AR/universidad-nacional-de-tucuman.toml",
+  "name": "Universidad Nacional de Tucumán",
+  "country": "AR",
+  "website": "http://www.unt.edu.ar/",
+  "offers": [
+   {
+    "name": "Onboarding & levelling programme (PAI)",
+    "category": "learning",
+    "summary": "Free, virtual, asynchronous programme helping incoming students build reading, writing, and digital/AI literacy skills from day one.",
+    "who": "Incoming UNT students",
+    "how": "Access through the PAI UNT 2027 virtual classroom.",
+    "limits": "Virtual and asynchronous; designed for incoming students.",
+    "source": "https://medios.unt.edu.ar/2026/12/14/lanzamiento-oficial-del-pai-un-programa-gratuito-para-acompanar-a-los-ingresantes-desde-el-primer-dia/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -1596,6 +1647,32 @@
   ]
  },
  {
+  "file": "schools/AT/technische-universitat-graz.toml",
+  "name": "Technische Universität Graz",
+  "country": "AT",
+  "website": "http://www.tugraz.at/",
+  "offers": [
+   {
+    "name": "Prep courses (Vorbereitungskurse)",
+    "category": "learning",
+    "summary": "Free preparatory courses before starting studies, including Fit4Math online (iMooX) and in person in September.",
+    "who": "Incoming TU Graz students",
+    "how": "Complete online via iMooX.at and register for in-person courses via TUGRAZonline.",
+    "limits": "Fit4Math runs online from August and on campus in September.",
+    "source": "https://www.tugraz.at/studium/studieren-an-der-tu-graz/studienanfaengerinnen-und-studienanfaenger/informationen-zum-studienstart",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/AT/technische-universitat-wien.toml",
   "name": "Technische Universität Wien",
   "country": "AT",
@@ -1616,6 +1693,51 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AT/umit-tirol.toml",
+  "name": "UMIT TIROL",
+  "country": "AT",
+  "website": "https://www.umit-tirol.at/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word 365, Excel 365, PowerPoint 365, Outlook 365, and OneNote 365 via the Office 365 Portal.",
+    "who": "UMIT TIROL students and teachers",
+    "how": "Log into the Office 365 Portal with your UMIT TIROL account and download the apps.",
+    "limits": "SPSS is NOT free (student license costs €47.52 incl. VAT).",
+    "source": "https://www.umit-tirol.at/page.cfm?vpath=meta/servicecenter/service-fuer-studierende",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB software license available in multiple versions and operating systems.",
+    "who": "UMIT TIROL students and staff",
+    "how": "Download and install using your UMIT TIROL email address per the setup guide.",
+    "limits": "Requires UMIT TIROL email address.",
+    "source": "https://www.umit-tirol.at/page.cfm?vpath=meta/servicecenter/service-fuer-studierende",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -1736,6 +1858,32 @@
     },
     "groups": [
      "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AT/university-of-applied-sciences-wiener-neustadt.toml",
+  "name": "University of Applied Sciences Wiener Neustadt",
+  "country": "AT",
+  "website": "https://www.hwn.ac.at/",
+  "offers": [
+   {
+    "name": "Counselling (Psychologische Beratung)",
+    "category": "health",
+    "summary": "Free and confidential psychological counselling service for FH Wiener Neustadt students.",
+    "who": "FH Wiener Neustadt students",
+    "how": "Access through the student advising page at FH Wiener Neustadt.",
+    "limits": "Confidential.",
+    "source": "https://www.hwn.ac.at/beratung/fuer-studierende/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -1962,6 +2110,32 @@
     },
     "groups": [
      "ai-tools"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AT/vienna-university-of-economics-and-business-wu.toml",
+  "name": "Vienna University of Economics and Business (WU)",
+  "country": "AT",
+  "website": "https://www.wu.ac.at/",
+  "offers": [
+   {
+    "name": "CaseLab Vienna case-training app",
+    "category": "career",
+    "summary": "App for practicing business case interview questions in five-minute sessions, offered by the CaseLab Vienna student club.",
+    "who": "WU Vienna students of all semesters",
+    "how": "Access the case-training app via the WU student clubs page.",
+    "limits": "No prior experience or application required.",
+    "source": "https://www.wu.ac.at/studium/student-clubs",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "job-hunting"
     ]
    }
   ]
@@ -10018,6 +10192,32 @@
   ]
  },
  {
+  "file": "schools/BR/universidade-de-ribeirao-preto.toml",
+  "name": "Universidade de Ribeirão Preto",
+  "country": "BR",
+  "website": "http://www.unaerp.br/",
+  "offers": [
+   {
+    "name": "Academic support courses (Qualificação Curricular)",
+    "category": "learning",
+    "summary": "Free extra courses supporting academic performance in Math, Physics, Chemistry, Python, and Libras sign language.",
+    "who": "UNAERP undergraduate students",
+    "how": "Courses are planned on student demand through UNAERP student support.",
+    "limits": "Undergraduate students only.",
+    "source": "https://www.unaerp.br:443/estude-na-unaerp/outros-beneficios/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/BR/universidade-do-estado-de-santa-catarina.toml",
   "name": "Universidade do Estado de Santa Catarina",
   "country": "BR",
@@ -10163,6 +10363,32 @@
   ]
  },
  {
+  "file": "schools/BR/universidade-federal-de-juiz-de-fora.toml",
+  "name": "Universidade Federal de Juiz de Fora",
+  "country": "BR",
+  "website": "http://www.ufjf.br/",
+  "offers": [
+   {
+    "name": "University restaurant meal aid (Auxílio-alimentação)",
+    "category": "food",
+    "summary": "Free meals at the Restaurante Universitário (RU) across UFJF campuses for meal-aid recipients.",
+    "who": "On-campus UFJF undergraduates with per-capita income up to 1.5 minimum wages",
+    "how": "Apply through UFJF student assistance; present university card at the RU.",
+    "limits": "On-campus undergrads only; per-capita income <= 1.5 minimum wages (others pay R$0.50-R$1.40).",
+    "source": "https://www2.ufjf.br/ufjf/ensino/apoio-estudantil/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "food"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/BR/universidade-federal-de-roraima.toml",
   "name": "Universidade Federal de Roraima",
   "country": "BR",
@@ -10181,6 +10407,32 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "food"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/universidade-federal-de-vicosa.toml",
+  "name": "Universidade Federal de Viçosa",
+  "country": "BR",
+  "website": "http://www.ufv.br/",
+  "offers": [
+   {
+    "name": "Meals (Bolsa Alimentação)",
+    "category": "food",
+    "summary": "Free breakfast, lunch, and dinner (Mon–Sun) at university restaurants on all three campuses for low-income students.",
+    "who": "Proven low-income enrolled undergrad, CAp-Coluni, and Cedaf students",
+    "how": "Apply through the Pró-Reitoria de Assuntos Comunitários (PCD).",
+    "limits": "Requires proven socioeconomic vulnerability.",
+    "source": "https://www.ufv.br/assistencia-estudantil/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
     },
     "groups": [
      "food"
@@ -10236,6 +10488,31 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/universidade-federal-do-parana.toml",
+  "name": "Universidade Federal do Paraná",
+  "country": "BR",
+  "website": "http://www.ufpr.br/",
+  "offers": [
+   {
+    "name": "Menstrual products (Absorventes gratuitos)",
+    "category": "health",
+    "summary": "Free menstrual pads provided in UFPR library restrooms as a joint P4E and SiBi initiative.",
+    "who": "People who menstruate at UFPR",
+    "how": "Available in the restrooms of UFPR libraries (including Agricultural Sciences, Litoral, and Jandaia do Sul).",
+    "source": "https://bibliotecas.ufpr.br/2026/08/%f0%9f%ab%b1%f0%9f%8f%bd%f0%9f%ab%b2%f0%9f%8f%bdparceria-p4e-e-sibi-absorventes-gratuitos-nos-banheiros-das-bibliotecas/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -10378,6 +10655,32 @@
     "groups": [
      "engineering-architecture",
      "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/universidade-tiradentes.toml",
+  "name": "Universidade Tiradentes",
+  "country": "BR",
+  "website": "http://www.unit.br/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 Web licences (Word, Excel, PowerPoint, Teams, Outlook, OneDrive) plus Copilot AI tools.",
+    "who": "UNIT students",
+    "how": "Access using your UNIT account on computers, phones, or tablets.",
+    "limits": "Web licence (Word, Excel, PowerPoint, Teams).",
+    "source": "https://www.unit.br/microsoft",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -17478,6 +17781,50 @@
   ]
  },
  {
+  "file": "schools/CH/hwz-university-of-applied-sciences-in-business-administration-zurich.toml",
+  "name": "HWZ University of Applied Sciences in Business Administration Zurich",
+  "country": "CH",
+  "website": "https://www.fh-hwz.ch/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 license for HWZ students with a valid institutional email account.",
+    "who": "HWZ Zurich students",
+    "how": "Activate using your valid HWZ email account via the student benefits page.",
+    "limits": "Requires valid HWZ email account.",
+    "source": "https://fh-hwz.ch/de/studieren-an-der-hwz/studierendenvorteile",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Career Day (workshops, CV check, photos)",
+    "category": "career",
+    "summary": "Annual spring Career Day with workshops, CV checks, application photos, and LinkedIn workshops.",
+    "who": "All HWZ Zurich students",
+    "how": "Attend the annual Career Day event announced by HWZ Career Services.",
+    "limits": "Held once per year in spring.",
+    "source": "https://fh-hwz.ch/de/studieren-an-der-hwz/career-services",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CH/phsg-padagogische-hochschule-st-gallen.toml",
   "name": "PHSG - Pädagogische Hochschule St.Gallen",
   "country": "CH",
@@ -17861,6 +18208,204 @@
   ]
  },
  {
+  "file": "schools/CH/university-of-fribourg.toml",
+  "name": "University of Fribourg",
+  "country": "CH",
+  "website": "https://www.unifr.ch/",
+  "offers": [
+   {
+    "name": "Adobe Express",
+    "category": "software",
+    "summary": "Free access to Adobe Express (web and mobile) with templates, Adobe Stock media, PDF tools, and 1,000 monthly AI image credits.",
+    "who": "University of Fribourg students",
+    "how": "Sign in with your @unifr.ch account.",
+    "limits": "1,000 AI image generation credits per month.",
+    "source": "https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "JMP",
+    "category": "software",
+    "summary": "Free JMP Pro predictive analytics software for science and engineering students.",
+    "who": "University of Fribourg students",
+    "how": "Order via the University of Fribourg software portal.",
+    "limits": "Windows only.",
+    "source": "https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "science-maths-data",
+     "business"
+    ]
+   },
+   {
+    "name": "Mathematica",
+    "category": "software",
+    "summary": "Free Mathematica technical computing software managed via a licence server.",
+    "who": "University of Fribourg students",
+    "how": "Order via the University of Fribourg software portal.",
+    "limits": "Limited by the number of available licences; Windows and macOS.",
+    "source": "https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Free MATLAB software for data analysis, algorithm development, and numerical computing.",
+    "who": "University of Fribourg students",
+    "how": "Order via the University of Fribourg software portal.",
+    "limits": "Limited by the number of available licences; Windows and macOS.",
+    "source": "https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft Azure Dev Tools for Teaching",
+    "category": "cloud",
+    "summary": "Free access to Windows Server, Visual Studio, Machine Learning Server, Pluralsight, and WinintellectNow for research and studies.",
+    "who": "Students enrolled for the current semester at the University of Fribourg",
+    "how": "Log in to Azure Dev Tools for Teaching via the university software page.",
+    "limits": "Non-commercial research use only; current-semester enrolled students only.",
+    "source": "https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "computing",
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 (Word, Excel, PowerPoint, OneNote, Outlook, Publisher, Access) for active students.",
+    "who": "Enrolled University of Fribourg students",
+    "how": "Sign in at https://login.microsoft.com with your firstname.lastname@unifr.ch email.",
+    "limits": "Active only while enrolled at the University of Fribourg.",
+    "source": "https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Stata",
+    "category": "software",
+    "summary": "Stata statistical software with costs covered by the SES Faculty.",
+    "who": "Students and staff of SES Faculty, Master in Medicine, and Social Work",
+    "how": "Email support@unifr.ch to order Stata.",
+    "limits": "SES, Master MED, and Social Work only; valid until 31 December of the current year.",
+    "source": "https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CH/university-of-neuchatel.toml",
+  "name": "University of Neuchâtel",
+  "country": "CH",
+  "website": "https://www.unine.ch/",
+  "offers": [
+   {
+    "name": "Français midi French courses",
+    "category": "learning",
+    "summary": "French language courses at levels A1 to C1 for non-francophone Bachelor and Master students.",
+    "who": "Non-francophone UniNE Bachelor and Master students",
+    "how": "Register through the UniNE Français midi course page.",
+    "limits": "Levels A1–C1; Bachelor and Master students.",
+    "source": "https://www.unine.ch/formations/programme-escabeau/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Psychological consultations (Healthy Campus)",
+    "category": "health",
+    "summary": "Psychological consultations and workshops on managing stress and emotions, plus confidential conflict support.",
+    "who": "University of Neuchâtel community",
+    "how": "Access through the UniNE Healthy Campus / Aide personnelle page.",
+    "source": "https://www.unine.ch/luniversite/healthy-campus/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "University sports SUN (Sport-études)",
+    "category": "other",
+    "summary": "Access to SUN university sports services (excluding sports camps) for elite student-athletes.",
+    "who": "UniNE Sport-études programme students",
+    "how": "Enroll through the UniNE Sport-études programme.",
+    "limits": "Sport-études students only; sports camps excluded.",
+    "source": "https://www.unine.ch/formations/sport-etudes/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CH/university-of-teacher-education-in-special-needs-hfh.toml",
   "name": "University of Teacher Education in Special Needs (HfH)",
   "country": "CH",
@@ -17971,6 +18516,171 @@
     "groups": [
      "writing-languages-humanities",
      "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CH/university-of-teacher-education-lucerne.toml",
+  "name": "University of Teacher Education Lucerne",
+  "country": "CH",
+  "website": "https://www.phlu.ch/",
+  "offers": [
+   {
+    "name": "Counselling (Psychologische Beratungsstelle)",
+    "category": "health",
+    "summary": "Free, confidential psychological counselling and workshops for students and staff facing stress or personal difficulties.",
+    "who": "PH Luzern, University of Lucerne, and HSLU students and staff",
+    "how": "Contact the joint Psychological Counselling Centre (PBLU).",
+    "limits": "Confidential and open to any topic.",
+    "source": "https://www.phlu.ch/studium/studieren-an-der-ph-luzern/studentisches-leben",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CH/university-of-teacher-education-zug.toml",
+  "name": "University of Teacher Education Zug",
+  "country": "CH",
+  "website": "http://www.phzg.ch/",
+  "offers": [
+   {
+    "name": "Coaching",
+    "category": "other",
+    "summary": "Free personal coaching to help students navigate challenges in everyday study life.",
+    "who": "PH Zug students",
+    "how": "Information provided at study start by programme leads and lecturers.",
+    "source": "https://phzg.ch/studium/studium-an-der-ph-zug/unterstuetzungsangebote-ict-support",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Writing help (Schreibberatung)",
+    "category": "learning",
+    "summary": "Free advising from lecturers and peers on writing strategies, text structure, clarity, and style throughout your studies.",
+    "who": "PH Zug students",
+    "how": "Information provided at study start by programme leads and lecturers.",
+    "source": "https://phzg.ch/studium/studium-an-der-ph-zug/unterstuetzungsangebote-ict-support",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Voice and singing lessons (Stimmbildung und Gesang)",
+    "category": "culture",
+    "summary": "Optional free semester of voice training and singing lessons during the first year of bachelor's studies.",
+    "who": "First-year PH Zug bachelor's students",
+    "how": "Enroll as an optional course in the first year of study.",
+    "limits": "First year only for one semester; further lessons in year 2 or a second instrument cost CHF 450/semester.",
+    "source": "https://phzg.ch/studium/studium-an-der-ph-zug/unterstuetzungsangebote-ict-support",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "University sports (Hochschulsport)",
+    "category": "other",
+    "summary": "Free weekly sports programme during spring and autumn semesters, plus gym and fitness room access.",
+    "who": "PH Zug students and staff",
+    "how": "See the full sports programme in the PH Zug extranet.",
+    "limits": "Offered during spring and autumn semesters.",
+    "source": "https://phzg.ch/studium/studium-an-der-ph-zug/hochschulsport",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CH/zurich-university-of-applied-sciences-zhaw.toml",
+  "name": "Zurich University of Applied Sciences (ZHAW)",
+  "country": "CH",
+  "website": "https://www.zhaw.ch/",
+  "offers": [
+   {
+    "name": "Student advising (Beratung im Studium)",
+    "category": "other",
+    "summary": "Confidential, free general study advising and support in difficult situations.",
+    "who": "ZHAW students",
+    "how": "Contact the ZHAW advising team.",
+    "limits": "Bound by confidentiality.",
+    "source": "https://www.zhaw.ch/de/studium/waehrend-des-studiums/beratung",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "CV check (kostenloser CV-Check)",
+    "category": "career",
+    "summary": "Free CV review as part of ZHAW Career Services advising for students preparing to graduate.",
+    "who": "ZHAW students",
+    "how": "Contact ZHAW Career Services at www.zhaw.ch/careerservices.",
+    "source": "https://www.zhaw.ch/de/studium/waehrend-des-studiums/beratung",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Counselling (Psychologische Beratung)",
+    "category": "health",
+    "summary": "Confidential psychological counselling and coaching for study issues, anxiety, depression, addiction, or personal challenges; in person, phone, or video.",
+    "who": "ZHAW students",
+    "how": "Book an appointment online or call +41 58 934 83 30.",
+    "limits": "First five sessions are free.",
+    "source": "https://www.zhaw.ch/de/studium/waehrend-des-studiums/beratung/coaching-und-psychologische-beratung",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -19335,6 +20045,32 @@
   ]
  },
  {
+  "file": "schools/CN/shanghai-maritime-university.toml",
+  "name": "Shanghai Maritime University",
+  "country": "CN",
+  "website": "http://www.shmtu.edu.cn/",
+  "offers": [
+   {
+    "name": "Dorm utility allowance",
+    "category": "other",
+    "summary": "Free monthly allowance of water (5 tons/student), electricity (70 kW/room), and gas (8 m/student) for dormitory residents.",
+    "who": "SMU international students in Building No. 62 (Lingang Campus)",
+    "how": "Credited automatically at the start of each semester.",
+    "limits": "International dorm (Building 62, Lingang) only; extra usage billed (water 3 yuan/ton, electricity 0.636 yuan/kw, gas 2.5 yuan/m).",
+    "source": "https://en.shmtu.edu.cn/CampusLife/list.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CN/shanghai-normal-university.toml",
   "name": "Shanghai Normal University",
   "country": "CN",
@@ -19407,6 +20143,57 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/the-chinese-university-of-hong-kong-shenzhen.toml",
+  "name": "The Chinese University of Hong Kong, Shenzhen",
+  "country": "CN",
+  "website": "https://www.cuhk.edu.cn/",
+  "offers": [
+   {
+    "name": "Think-cell academic license",
+    "category": "software",
+    "summary": "PowerPoint charting add-in for creating and editing business and academic charts.",
+    "who": "CUHK-Shenzhen students and faculty",
+    "how": "Request an academic license via the ITSO software page using your CUHK(SZ) email.",
+    "limits": "Requires CUHK(SZ) email address.",
+    "source": "https://itso.cuhk.edu.cn/en/page/336",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/university-of-science-and-technology-beijing.toml",
+  "name": "University of Science and Technology Beijing",
+  "country": "CN",
+  "website": "http://www.ustb.edu.cn/",
+  "offers": [
+   {
+    "name": "Campus licensed software (正版软件)",
+    "category": "software",
+    "summary": "Free download and activation service for Windows, Office, Adobe, WPS 365, Foxit, EndNote, MATLAB, OriginPro, MathType, Xmind, and Kaspersky.",
+    "who": "USTB students and faculty",
+    "how": "Download and activate from https://soft.ustb.edu.cn.",
+    "source": "https://yx.ustb.edu.cn/szbk/zbrj1.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -19673,6 +20460,50 @@
     },
     "groups": [
      "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CN/yunnan-university.toml",
+  "name": "Yunnan University",
+  "country": "CN",
+  "website": "http://www.ynu.edu.cn/",
+  "offers": [
+   {
+    "name": "Microsoft Office Pro Plus & Visio Pro",
+    "category": "software",
+    "summary": "Licensed Microsoft Office Professional Plus and Visio Pro via the YNU genuine software platform.",
+    "who": "All current Yunnan University students and faculty",
+    "how": "Log into https://zbh.ynu.edu.cn on the campus network or off campus via school VPN (https://vpn.ynu.edu.cn).",
+    "limits": "Campus-exclusive resource; requires campus network/login.",
+    "source": "http://www.itc.ynu.edu.cn/info/1066/1356.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "360 endpoint antivirus (官方终端杀毒防护软件360)",
+    "category": "software",
+    "summary": "Licensed 360 endpoint antivirus protection software via the YNU genuine software platform.",
+    "who": "All current Yunnan University students and faculty",
+    "how": "Log into https://zbh.ynu.edu.cn from the campus network.",
+    "limits": "Campus-exclusive resource; not directly accessible from public internet.",
+    "source": "http://www.itc.ynu.edu.cn/info/1068/1358.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -26891,6 +27722,50 @@
   ]
  },
  {
+  "file": "schools/EC/universidad-catolica-de-cuenca.toml",
+  "name": "Universidad Católica de Cuenca",
+  "country": "EC",
+  "website": "https://www.ucacue.edu.ec/",
+  "offers": [
+   {
+    "name": "Health care (Asistencia médica)",
+    "category": "health",
+    "summary": "Free primary and preventive medical care, with referrals to specialists when needed.",
+    "who": "UCACUE university community",
+    "how": "Visit the university health services (Bienestar Universitario).",
+    "limits": "Primary and preventive medical care; referrals to second-level specialists when needed.",
+    "source": "https://www.ucacue.edu.ec/bienestar-universitario/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Counselling (Psicología clínica)",
+    "category": "health",
+    "summary": "Free preventive treatment and psychological support for anxiety, depression, grief, bullying, substance use, and relationship issues.",
+    "who": "UCACUE university community",
+    "how": "Visit the clinical psychology service under Bienestar Universitario.",
+    "limits": "Individual, couples, or group psychotherapy.",
+    "source": "https://www.ucacue.edu.ec/bienestar-universitario/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/EC/universidad-de-las-americas.toml",
   "name": "Universidad de las Américas",
   "country": "EC",
@@ -27057,6 +27932,51 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/EE/tallinn-university.toml",
+  "name": "Tallinn University",
+  "country": "EE",
+  "website": "http://www.tlu.ee/",
+  "offers": [
+   {
+    "name": "IBM SPSS Statistics",
+    "category": "software",
+    "summary": "Free SPSS v32 licence (Base, Adv, Reg, Tab, Categ, Amos modules) for doctoral students' personal computers.",
+    "who": "Tallinn University doctoral students",
+    "how": "Submit an application from your school; contact lauri jalandi at it@tlu.ee for licence and installation help.",
+    "limits": "Free only for doctoral students doing research (others pay 60 EUR/year until 30.06.2027).",
+    "source": "https://www.tlu.ee/en/spss-licence",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft Azure Dev Tools for Teaching",
+    "category": "cloud",
+    "summary": "Free Microsoft software downloads and 100 USD in Microsoft Azure cloud services.",
+    "who": "TLU students taking at least 1 ECTS in the School of Digital Technologies",
+    "how": "Email tanel.toova@tlu.ee for details on joining.",
+    "limits": "Requires taking at least 1 ECTS credit from the School of Digital Technologies; 100 USD Azure credit.",
+    "source": "https://www.tlu.ee/dt/opingudoppetoo/microsoft-azure",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "computing",
+     "office-notes-storage"
     ]
    }
   ]
@@ -27271,6 +28191,50 @@
   ]
  },
  {
+  "file": "schools/ES/esade-business-law-school.toml",
+  "name": "ESADE Business & Law School",
+  "country": "ES",
+  "website": "https://www.esade.edu/",
+  "offers": [
+   {
+    "name": "Psychological counselling (PACS)",
+    "category": "health",
+    "summary": "Confidential individual psychological counselling sessions with PACS psychologists for personal or academic challenges.",
+    "who": "All Esade Business School and Law School students",
+    "how": "Schedule an appointment with PACS via the Esade wellbeing page.",
+    "limits": "Short-term support; specialized care is referred externally.",
+    "source": "https://www.esade.edu/en/learning-innovation/psychological-and-counselling-service-pacs",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Wellbeing Days",
+    "category": "health",
+    "summary": "Monthly health and wellbeing activities organized by PACS throughout the academic year.",
+    "who": "All Esade Business School and Law School students",
+    "how": "Sign up via the Esade Wellbeing Days page.",
+    "limits": "One featured activity each month.",
+    "source": "https://www.esade.edu/en/learning-innovation/psychological-and-counselling-service-pacs",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/ES/florida-universitaria.toml",
   "name": "Florida Universitaria",
   "country": "ES",
@@ -27393,6 +28357,49 @@
   ]
  },
  {
+  "file": "schools/ES/universidad-cardenal-herrera-ceu.toml",
+  "name": "Universidad Cardenal Herrera-CEU",
+  "country": "ES",
+  "website": "http://www.uchceu.es/",
+  "offers": [
+   {
+    "name": "Campus gym and fitness classes (Cours dirigés)",
+    "category": "other",
+    "summary": "Free access to CEU sports spaces and guided fitness classes (Cardiobox, Pilates, strength/cardio/mobility, tatami) included with enrollment.",
+    "who": "CEU Cardenal Herrera University students",
+    "how": "Check schedule and book via the Affluences app or email deportes@uchceu.es (campus-specific emails and WhatsApp numbers are listed on the page).",
+    "limits": "Valencia campus hours: Mon–Fri 6:45–21:30, Sat 9:00–14:00. Elche uses partner facilities.",
+    "source": "https://www.uchceu.es/fr/campus-life/sports",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "English classes (clases de inglés)",
+    "category": "learning",
+    "summary": "Free English classes on campus to help students strengthen their international competence.",
+    "who": "CEU Cardenal Herrera University students",
+    "how": "Access through your CEU UCH student enrolment.",
+    "source": "https://www.uchceu.es/grado-medicina",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/ES/universidad-catolica-san-antonio.toml",
   "name": "Universidad Católica San Antonio",
   "country": "ES",
@@ -27446,6 +28453,33 @@
   ]
  },
  {
+  "file": "schools/ES/universidad-de-burgos.toml",
+  "name": "Universidad de Burgos",
+  "country": "ES",
+  "website": "https://www.ubu.es/",
+  "offers": [
+   {
+    "name": "Microsoft Azure for Education",
+    "category": "cloud",
+    "summary": "Free Microsoft software and development tools for students via Azure for Education.",
+    "who": "University of Burgos students",
+    "how": "Sign in at azureforeducation.microsoft.com/es-es with a Microsoft account matching your UBU email.",
+    "limits": "Requires university email address.",
+    "source": "https://www.ubu.es/servicio-de-informatica-y-comunicaciones/catalogo-de-servicios/software-tu-disposicion/software-disposicion-de-la-comunidad-universitaria",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "computing",
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/ES/universidad-de-cadiz.toml",
   "name": "Universidad de Cádiz",
   "country": "ES",
@@ -27482,6 +28516,34 @@
     },
     "groups": [
      "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/universidad-de-leon.toml",
+  "name": "Universidad de León",
+  "country": "ES",
+  "website": "http://www.unileon.es/",
+  "offers": [
+   {
+    "name": "MATLAB online training",
+    "category": "learning",
+    "summary": "Free access to all courses in MathWorks' Academic Online Training Suite, included with the campus-wide MATLAB licence.",
+    "who": "University of León teaching staff, researchers, and students",
+    "how": "Create a MathWorks account with your University of León email address and log in to the portal.",
+    "limits": "Teaching, academic research, and learning purposes only.",
+    "source": "https://sic.unileon.es/software/software-matlab/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data",
+     "help-with-classes"
     ]
    }
   ]
@@ -27936,6 +28998,32 @@
   ]
  },
  {
+  "file": "schools/FI/diaconia-university-of-applied-sciences.toml",
+  "name": "Diaconia University of Applied Sciences",
+  "country": "FI",
+  "website": "http://www.diak.fi/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Office 365 student licence including Word, Excel, PowerPoint, Outlook, OneDrive, and Teams online or desktop apps.",
+    "who": "All Diak students regardless of study mode",
+    "how": "Sign in to Microsoft 365 in a browser with your Diak username and click the Install button to download apps.",
+    "limits": "Desktop installation is not supported on Chromebook (Chrome OS). Remains active while you are enrolled.",
+    "source": "https://www.diak.fi/opiskelijan-opas/opiskelijan-polku/uudelle-opiskelijalle/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/FI/haaga-helia-university-of-applied-sciences.toml",
   "name": "Haaga-Helia University of Applied Sciences",
   "country": "FI",
@@ -28093,6 +29181,50 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FI/satakunta-university-of-applied-sciences.toml",
+  "name": "Satakunta University of Applied Sciences",
+  "country": "FI",
+  "website": "http://www.samk.fi/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 package (Outlook, Word, Excel, OneDrive) to download and install on personal computers for the duration of studies.",
+    "who": "SAMK degree students",
+    "how": "Sign in at www.samk.fi -> Oikopolut -> M365 -> Install and more using your SAMK-ID.",
+    "limits": "Valid during studies; requires MFA via Microsoft Authenticator.",
+    "source": "https://www.samk.fi/opiskelijalle/uudet-tutkinto-opiskelijat/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Required vaccinations (maksuttomia)",
+    "category": "health",
+    "summary": "Free required vaccinations for clinical/care work provided through FSHS (YTHS).",
+    "who": "SAMK social and health care students",
+    "how": "Check YTHS vaccination instructions and bring a copy of your vaccination certificate at the start of studies.",
+    "limits": "Social and health care students only; degree students must pay the mandatory semester FSHS (YTHS) student healthcare fee.",
+    "source": "https://www.samk.fi/opiskelijalle/uudet-tutkinto-opiskelijat/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -43577,6 +44709,49 @@
   ]
  },
  {
+  "file": "schools/GR/aristotle-university-of-thessaloniki.toml",
+  "name": "Aristotle University of Thessaloniki",
+  "country": "GR",
+  "website": "https://www.auth.gr/",
+  "offers": [
+   {
+    "name": "University Student Club meals (Φοιτητική Λέσχη)",
+    "category": "food",
+    "summary": "Daily meals provided by the University Student Club (over 15,000 meals served daily).",
+    "who": "Members of the Aristotle University of Thessaloniki community",
+    "how": "Use the University Student Club (Πανεπιστημιακή Φοιτητική Λέσχη) dining facilities.",
+    "source": "https://www.auth.gr/services/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "Student dormitories (Φοιτητικές Εστίες)",
+    "category": "other",
+    "summary": "Housing in AUTH Student Residences for eligible students.",
+    "who": "Eligible Aristotle University of Thessaloniki students",
+    "how": "Apply through the university student housing services.",
+    "limits": "Eligibility criteria apply.",
+    "source": "https://www.auth.gr/services/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/GR/athens-school-of-fine-arts.toml",
   "name": "Athens School of Fine Arts",
   "country": "GR",
@@ -43751,6 +44926,32 @@
   ]
  },
  {
+  "file": "schools/GR/ionian-university.toml",
+  "name": "Ionian University",
+  "country": "GR",
+  "website": "https://ionio.gr/",
+  "offers": [
+   {
+    "name": "Breakfast (Δωρεάν πρωινό)",
+    "category": "food",
+    "summary": "Free breakfast at student restaurants on campus; lunch and dinner cost 2 euros per meal, with conditions for free dining.",
+    "who": "Undergraduate, postgraduate, and PhD students",
+    "how": "Dine at the student restaurants at the academic department locations.",
+    "limits": "Only breakfast is free for all; lunch and dinner cost 2 EUR per meal unless you meet conditions for free dining.",
+    "source": "https://care.ionio.gr/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "food"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/GR/metropolitan-college.toml",
   "name": "Metropolitan College",
   "country": "GR",
@@ -43859,6 +45060,75 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/GR/university-of-ioannina.toml",
+  "name": "University of Ioannina",
+  "country": "GR",
+  "website": "https://uoi.gr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Office 365 account (online apps, desktop installation, and OneDrive) created through the University of Ioannina DELOS portal.",
+    "who": "University of Ioannina academic community with an active account",
+    "how": "Create your account via the DELOS portal and sign in with your @uoi.gr credentials (SSO).",
+    "limits": "Requires active academic account with name entered in Latin characters.",
+    "source": "https://uoi.gr/it/diacheirisi-ypostirixi-office365-ms-teams/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling (Centre de Conseil - SKEPI)",
+    "category": "health",
+    "summary": "Free psychological counselling year-round with two professional psychologists for personal, relationship, academic, or mental health issues.",
+    "who": "Undergraduate and postgraduate students at the University of Ioannina",
+    "how": "Contact the SKEPI Counselling Centre at the University of Ioannina.",
+    "source": "https://uoi.gr/fr/services-de-soutien-aux-etudiants/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/GR/university-of-patras.toml",
+  "name": "University of Patras",
+  "country": "GR",
+  "website": "https://www.upatras.gr/",
+  "offers": [
+   {
+    "name": "Student meals (Δωρεάν σίτιση)",
+    "category": "food",
+    "summary": "Free student dining programme administered by the Department of Catering and Benefits.",
+    "who": "Eligible University of Patras students",
+    "how": "Apply/check eligibility via the Student Welfare Directorate (Διεύθυνση Φοιτητικής Μέριμνας).",
+    "limits": "Subject to applicable eligibility provisions.",
+    "source": "https://www.upatras.gr/upatras/administrative-services/general-directorate-of-financial-and-student-care-services/diefthynsi-foititikis-merimnas/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "food"
     ]
    }
   ]
@@ -44065,6 +45335,50 @@
   ]
  },
  {
+  "file": "schools/HK/hong-kong-shue-yan-university.toml",
+  "name": "Hong Kong Shue Yan University",
+  "country": "HK",
+  "website": "https://www.hksyu.edu/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free download of Microsoft 365 Apps (Word, Excel, PowerPoint, Outlook, OneDrive) on up to 5 PCs/Macs, 5 tablets, and 5 phones.",
+    "who": "Current HKSYU students and staff",
+    "how": "Access via your HKSYU Microsoft 365 account.",
+    "limits": "Up to 5 PCs/Macs, 5 tablets, and 5 phones.",
+    "source": "https://csc.hksyu.edu/general-it-services/office-365/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft Copilot Chat",
+    "category": "ai",
+    "summary": "Free educational Microsoft Copilot Chat with web search, image generation, document analysis, and enterprise data protection.",
+    "who": "HKSYU students and staff",
+    "how": "Access through the HKSYU Computing Services Centre / Microsoft 365 account.",
+    "source": "https://csc.hksyu.edu/general-it-services/copilot-chat/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/HK/the-hang-seng-university-of-hong-kong.toml",
   "name": "The Hang Seng University of Hong Kong",
   "country": "HK",
@@ -44086,6 +45400,32 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/HK/the-hong-kong-university-of-science-and-technology.toml",
+  "name": "The Hong Kong University of Science and Technology",
+  "country": "HK",
+  "website": "https://hkust.edu.hk/",
+  "offers": [
+   {
+    "name": "Campus software (Application Setup Advisor)",
+    "category": "software",
+    "summary": "Campus-wide software applications provided free of charge under the Microsoft Campus Agreement and other university licences.",
+    "who": "HKUST students and staff",
+    "how": "Log in to the Application Setup Advisor (ITSO) and follow the download steps.",
+    "limits": "MSCA software is licensed for University-owned or leased computers for teaching, research, and admin use.",
+    "source": "https://itso.hkust.edu.hk/services/general-it-services/procurement-licensing/download",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -44345,6 +45685,31 @@
   ]
  },
  {
+  "file": "schools/HR/university-of-pula.toml",
+  "name": "University of Pula",
+  "country": "HR",
+  "website": "http://www.unipu.hr/",
+  "offers": [
+   {
+    "name": "Counselling (Psihološkog savjetovališta)",
+    "category": "health",
+    "summary": "Free psychological counselling services for students and staff of Juraj Dobrila University of Pula.",
+    "who": "Students and employees of the University of Pula",
+    "how": "Visit Preradovićeva 1/1 (basement, room 9) or contact Ester Jadreško (091 50 48 505) or Lara Mihovilović (0917255408).",
+    "source": "https://www.unipu.hr/studenti/psiholosko_savjetovaliste_za_studente",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/HR/university-of-rijeka.toml",
   "name": "University of Rijeka",
   "country": "HR",
@@ -44365,6 +45730,33 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/HR/zagreb-university-of-applied-sciences.toml",
+  "name": "Zagreb University of Applied Sciences",
+  "country": "HR",
+  "website": "http://www.tvz.hr/",
+  "offers": [
+   {
+    "name": "Microsoft Azure Dev Tools for Teaching",
+    "category": "cloud",
+    "summary": "Free Microsoft software downloads available to TVZ students during their studies via Azure Dev Tools for Teaching.",
+    "who": "TVZ (Zagreb University of Applied Sciences) students",
+    "how": "Access through the TVZ IT Support portal (cip.tvz.hr).",
+    "limits": "Available during your studies.",
+    "source": "https://cip.tvz.hr/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "computing",
+     "office-notes-storage"
     ]
    }
   ]
@@ -45284,6 +46676,32 @@
   ]
  },
  {
+  "file": "schools/ID/universitas-islam-indonesia.toml",
+  "name": "Universitas Islam Indonesia",
+  "country": "ID",
+  "website": "http://www.uii.ac.id/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Full access to Word, Excel, PowerPoint, and other Office 365 desktop and web apps.",
+    "who": "Universitas Islam Indonesia email account holders",
+    "how": "Log in at office.uii.ac.id with your UII email and install Microsoft 365 apps.",
+    "limits": "Requires UII email account.",
+    "source": "https://bsi.uii.ac.id/office-365/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/ID/universitas-islam-negeri-walisongo.toml",
   "name": "Universitas Islam Negeri Walisongo",
   "country": "ID",
@@ -45329,6 +46747,32 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ID/universitas-jember.toml",
+  "name": "Universitas Jember",
+  "country": "ID",
+  "website": "https://unej.ac.id/",
+  "offers": [
+   {
+    "name": "CBEPT English test (2 free attempts)",
+    "category": "other",
+    "summary": "First two attempts at the university’s CBEPT English proficiency graduation test via SISTER.",
+    "who": "Active Universitas Jember students",
+    "how": "Register online through your SISTER UNEJ account.",
+    "limits": "First 2 attempts only; 3rd–5th retakes cost approx. Rp75,000 each.",
+    "source": "https://bahasa.unej.ac.id/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -45458,6 +46902,32 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ID/universitas-negeri-gorontalo.toml",
+  "name": "Universitas Negeri Gorontalo",
+  "country": "ID",
+  "website": "http://www.ung.ac.id/",
+  "offers": [
+   {
+    "name": "Health care (layanan kesehatan)",
+    "category": "health",
+    "summary": "Free medical clinic visits up to 8 times per semester for students, with a free clinic health card.",
+    "who": "UNG students (and staff up to 6 visits/semester)",
+    "how": "Obtain a free clinic card from the UNG health clinic and bring it to each visit.",
+    "limits": "Maximum 8 free visits per semester for students (6 for faculty/staff).",
+    "source": "https://ung.ac.id/pusat-informasi/layanan-kesehatan",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -46697,6 +48167,32 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IL/hebrew-university-of-jerusalem.toml",
+  "name": "Hebrew University of Jerusalem",
+  "country": "IL",
+  "website": "http://www.huji.ac.il/",
+  "offers": [
+   {
+    "name": "Campus shuttle bus (שאטלים)",
+    "category": "transport",
+    "summary": "Free inter-campus shuttle bus service operating during the academic year.",
+    "who": "Hebrew University students and employees",
+    "how": "Use the inter-campus shuttle service listed on the student life page.",
+    "limits": "Operates during the academic year.",
+    "source": "https://new.huji.ac.il/%D7%97%D7%99%D7%99-%D7%94%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%9D",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -49706,6 +51202,32 @@
   ]
  },
  {
+  "file": "schools/IN/tata-institute-of-social-sciences.toml",
+  "name": "Tata Institute of Social Sciences",
+  "country": "IN",
+  "website": "https://www.tiss.ac.in/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free counselling sessions with Institute counsellors, currently held online.",
+    "who": "TISS students and staff",
+    "how": "Contact the Counselling Centre (Main Campus Health Centre or Naoroji Campus Hostel No. 5).",
+    "limits": "Monday to Saturday, 11:30 a.m. to 7:30 p.m.; counsellors do not prescribe medication.",
+    "source": "https://tiss.ac.in/view/6/counselling-centre/faqs-about-counselling/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IN/tifr-centre-for-applicable-mathematics.toml",
   "name": "TIFR Centre for Applicable Mathematics",
   "country": "IN",
@@ -50367,6 +51889,50 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IS/university-of-akureyri.toml",
+  "name": "University of Akureyri",
+  "country": "IS",
+  "website": "http://www.unak.is/",
+  "offers": [
+   {
+    "name": "Study and career counselling",
+    "category": "career",
+    "summary": "Personal consultations on study methods, programme and career choices, and disability or learning support.",
+    "who": "University of Akureyri students and prospective applicants",
+    "how": "Email radgjof@unak.is to arrange a consultation.",
+    "source": "https://www.unak.is/english/student/services-support/student-counselling-services",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health",
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Psychological services",
+    "category": "health",
+    "summary": "On-site and online psychological support, CBT group courses for depression/anxiety, and individual sessions.",
+    "who": "University of Akureyri students",
+    "how": "Email sali@unak.is or get a referral from a study and career counsellor.",
+    "limits": "Up to 6 sessions per semester; not for serious psychopathology.",
+    "source": "https://www.unak.is/english/student/services-support/student-counselling-services",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
     },
     "groups": [
      "health"
@@ -51065,6 +52631,31 @@
   ]
  },
  {
+  "file": "schools/IT/naba-nuova-accademia-di-belle-arti-milan.toml",
+  "name": "NABA - Nuova Accademia di Belle Arti, Milan",
+  "country": "IT",
+  "website": "http://www.naba.it/",
+  "offers": [
+   {
+    "name": "Counselling (servizio di ascolto psicologico)",
+    "category": "health",
+    "summary": "Free, confidential on-campus psychological listening and support service staffed by a team of experts.",
+    "who": "All NABA students",
+    "how": "Access the on-campus psychological listening service through NABA student services.",
+    "source": "https://www.naba.it/it/servizi-studenti",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IT/polimoda.toml",
   "name": "Polimoda",
   "country": "IT",
@@ -51434,6 +53025,68 @@
   ]
  },
  {
+  "file": "schools/IT/universita-campus-bio-medico-di-roma.toml",
+  "name": "Università Campus Bio-Medico di Roma",
+  "country": "IT",
+  "website": "http://www.unicampus.it/",
+  "offers": [
+   {
+    "name": "Counselling (Servizio di Counseling)",
+    "category": "health",
+    "summary": "Free in-person psychological counselling in Italian, English, or Spanish (up to 10 weekly sessions) to address personal or academic difficulties.",
+    "who": "Students, residents, and PhD students of Campus Bio-Medico",
+    "how": "Book an appointment via \"Colloquio individuale\" in the e-learning Dashboard.",
+    "limits": "Up to 10 individual in-person sessions; no medication prescribed.",
+    "source": "https://www.unicampus.it/servizi/counseling/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "University choir (Coro universitario)",
+    "category": "culture",
+    "summary": "Free weekly choir rehearsals performing concerts and campus celebrations; earns 2 extracurricular CFU credits.",
+    "who": "Campus Bio-Medico students and employees",
+    "how": "Attend rehearsals on Wednesdays at 18:00 in the Club House (Prabb building).",
+    "limits": "Usually Wednesdays at 18:00.",
+    "source": "https://www.unicampus.it/servizi/campus-life/coro-universitario/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Theatre workshop (Laboratorio Teatrale)",
+    "category": "culture",
+    "summary": "Free weekly theatre workshop covering voice, movement, singing, dance, and improvisation; earns 2 CFU credits per semester.",
+    "who": "Campus Bio-Medico students",
+    "how": "Call +39 06.22541.1630 for details.",
+    "limits": "Meets once a week; earns 2 CFU credits per semester.",
+    "source": "https://www.unicampus.it/servizi/campus-life/laboratorio-teatrale/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IT/universita-ecampus.toml",
   "name": "Università eCampus",
   "country": "IT",
@@ -51452,6 +53105,57 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/university-of-basilicata.toml",
+  "name": "University of Basilicata",
+  "country": "IT",
+  "website": "https://www.unibas.it/",
+  "offers": [
+   {
+    "name": "Counselling (Servizio di Counseling psicologico)",
+    "category": "health",
+    "summary": "Free, personalised psychological counselling paths with 4 to 6 sessions led by psychologists.",
+    "who": "University of Basilicata students",
+    "how": "Available at both the Matera and Potenza campuses.",
+    "limits": "4 to 6 sessions per personalised pathway.",
+    "source": "https://portale.unibas.it/site/home/servizi/servizio-di-counseling-psicologico.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/university-of-bologna.toml",
+  "name": "University of Bologna",
+  "country": "IT",
+  "website": "http://www.unibo.it/",
+  "offers": [
+   {
+    "name": "Psychological support (SAP)",
+    "category": "health",
+    "summary": "Psychological support interventions for young adults through the university’s SAP service.",
+    "who": "University of Bologna students",
+    "how": "Contact the Servizio di Aiuto Psicologico a Giovani Adulti (SAP) via Unibo’s student portal.",
+    "source": "https://www.unibo.it/it/studiare/vivere-luniversita-e-la-citta",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
     },
     "groups": [
      "health"
@@ -51685,6 +53389,52 @@
   ]
  },
  {
+  "file": "schools/IT/university-of-genoa.toml",
+  "name": "University of Genoa",
+  "country": "IT",
+  "website": "http://www.unige.it/",
+  "offers": [
+   {
+    "name": "MATLAB online training courses",
+    "category": "learning",
+    "summary": "Online MathWorks training courses with completion certificates, included with the campus MATLAB license.",
+    "who": "University of Genoa students, staff, and faculty",
+    "how": "Sign in on MathWorks with your UNIGEPASS-linked MATLAB license.",
+    "limits": "Requires annual license reactivation.",
+    "source": "https://ict.unige.it/matlab",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data",
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "UniGe Print credit and free scanning",
+    "category": "other",
+    "summary": "Annual €12 print/copy credit (300 A4 B&W pages) plus free scanning to email or Google Drive.",
+    "who": "University of Genoa students",
+    "how": "Authenticate at campus multifunction printers with UniGePASS.",
+    "limits": "€12/year credit; additional usage must be topped up via UnigeShop.",
+    "source": "https://unige.it/studenti/unigeprint",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "printing"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IT/university-of-italian-studies-for-foreigners-of-siena.toml",
   "name": "University of Italian Studies for Foreigners of Siena",
   "country": "IT",
@@ -51739,6 +53489,67 @@
     },
     "groups": [
      "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/university-of-l-aquila.toml",
+  "name": "University of L'Aquila",
+  "country": "IT",
+  "website": "http://www.univaq.it/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 apps and cloud services (email, calendar, docs, spreadsheets, presentations, online meetings, OneDrive) via institutional credentials.",
+    "who": "Enrolled University of L'Aquila students, faculty, and staff",
+    "how": "Sign in with your University of L'Aquila institutional credentials.",
+    "limits": "Must be used for study, teaching, and institutional purposes.",
+    "source": "https://www.univaq.it/section.php?id=1808",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Pandoracampus textbook lending",
+    "category": "library",
+    "summary": "Digital e-learning platform letting students borrow over 500 textbooks and manuals free of charge.",
+    "who": "University of L'Aquila students",
+    "how": "Access Pandoracampus via the university library services page.",
+    "source": "https://www.univaq.it/section.php?id=1530",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "Counselling (SACS)",
+    "category": "health",
+    "summary": "Free, confidential counselling and listening service for study or psychological difficulties; in person or online, with English available.",
+    "who": "All enrolled University of L'Aquila students",
+    "how": "Email servizio.sacs@univaq.it from your @student.univaq.it address or call +39 0862 433416 / 433403 (Mon–Thu, 11:00–13:00 and 15:00–17:00).",
+    "limits": "Must book using your @student.univaq.it email with full name and degree programme.",
+    "source": "https://www.univaq.it/section.php?id=530",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -51911,6 +53722,34 @@
   ]
  },
  {
+  "file": "schools/IT/university-of-sannio.toml",
+  "name": "University of Sannio",
+  "country": "IT",
+  "website": "http://www.unisannio.it/",
+  "offers": [
+   {
+    "name": "MATLAB online training courses",
+    "category": "learning",
+    "summary": "Free online MathWorks courses included in the campus licence: Fundamentals, Financial Applications, Programming Techniques, and Data Processing.",
+    "who": "University of Sannio students and staff",
+    "how": "Included in the university's MathWorks Total Academic Headcount licence.",
+    "limits": "Limited to the four listed MathWorks online courses.",
+    "source": "https://www.unisannio.it/it/studente/studente-iscritto/servizi",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data",
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IT/university-of-urbino.toml",
   "name": "University of Urbino",
   "country": "IT",
@@ -52044,6 +53883,32 @@
     },
     "groups": [
      "ai-tools"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JO/al-ahliyya-amman-university.toml",
+  "name": "Al-Ahliyya Amman University",
+  "country": "JO",
+  "website": "http://www.ammanu.edu.jo/",
+  "offers": [
+   {
+    "name": "Career training courses",
+    "category": "career",
+    "summary": "Free training courses teaching professional and personal skills for the labour market, offered with civil society partners.",
+    "who": "Qualified Al-Ahliyya Amman University students",
+    "how": "Register through the Career Counselling Office at the Deanship of Student Affairs.",
+    "limits": "For qualified university students.",
+    "source": "https://www.ammanu.edu.jo/frequently-asked-questions/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "job-hunting"
     ]
    }
   ]
@@ -59532,6 +61397,92 @@
   ]
  },
  {
+  "file": "schools/KR/catholic-university-of-korea.toml",
+  "name": "Catholic University of Korea",
+  "country": "KR",
+  "website": "http://www.cuk.ac.kr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office software suite for students and staff using an @catholic.ac.kr account.",
+    "who": "Catholic University of Korea students and staff",
+    "how": "Log into Trinity, click under your photo, and create your @catholic.ac.kr account.",
+    "source": "https://www.cuk.ac.kr:443/ko/campuslife/itservice.do",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Psychological counseling (학생생활상담소)",
+    "category": "health",
+    "summary": "Confidential individual and group counseling plus psychological tests with interpretation at the Student Counseling Center.",
+    "who": "Enrolled Catholic University of Korea students",
+    "how": "Contact the Student Counseling Center (Nichols Hall N121, 02-2164-4640, counsel_consent@catholic.ac.kr).",
+    "source": "https://www.cuk.ac.kr:443/ko/campuslife/counsel.do",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Campus health clinic (보건실)",
+    "category": "health",
+    "summary": "On-campus health room services, also operating during vacations (08:30–16:30 shortened hours).",
+    "who": "Students (incl. on-leave, alumni, language, lifelong ed) and visitors",
+    "how": "Visit the campus health room directly.",
+    "limits": "Shortened hours during school breaks.",
+    "source": "https://www.cuk.ac.kr:443/ko/campuslife/health.do",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/catholic-university-of-pusan.toml",
+  "name": "Catholic University of Pusan",
+  "country": "KR",
+  "website": "https://www.cup.ac.kr/",
+  "offers": [
+   {
+    "name": "Interlibrary loan & document delivery (상호대차·원문복사)",
+    "category": "library",
+    "summary": "Free cost-supported interlibrary loan and document delivery for domestic and international materials not held by the library.",
+    "who": "Catholic University of Pusan members",
+    "how": "Request through the Central Library (library.cup.ac.kr).",
+    "limits": "Covers materials not held in the library's own collection.",
+    "source": "https://library.cup.ac.kr/bbs/content/100_16988",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/KR/cha-university.toml",
   "name": "CHA University",
   "country": "KR",
@@ -59815,6 +61766,31 @@
     },
     "groups": [
      "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/ewha-womans-university.toml",
+  "name": "Ewha Womans University",
+  "country": "KR",
+  "website": "http://www.ewha.ac.kr/",
+  "offers": [
+   {
+    "name": "Legal help",
+    "category": "other",
+    "summary": "Free online and offline legal advice provided by 40 Ewha alumni working as judges, prosecutors, and lawyers.",
+    "who": "Ewha community members",
+    "how": "Contact the Office of University Relations and Development (+82-2-3277-2926).",
+    "source": "http://www.ewha.ac.kr/ewhaen/life/counseling.do",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "legal-tax-money"
     ]
    }
   ]
@@ -60202,6 +62178,32 @@
   ]
  },
  {
+  "file": "schools/KR/sahmyook-university.toml",
+  "name": "Sahmyook University",
+  "country": "KR",
+  "website": "http://www.syu.ac.kr/",
+  "offers": [
+   {
+    "name": "Assistive learning device rental (학습기기대여)",
+    "category": "other",
+    "summary": "Loan of assistive learning equipment and devices needed by students with disabilities.",
+    "who": "Sahmyook University students with disabilities",
+    "how": "Request through the Disability Student Support Center.",
+    "limits": "For students with disabilities.",
+    "source": "https://www.syu.ac.kr/school-life/guide-to-welfare/disability-student-support-center/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/KR/seojeong-university.toml",
   "name": "Seojeong University",
   "country": "KR",
@@ -60238,6 +62240,32 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/seokyeong-university.toml",
+  "name": "Seokyeong University",
+  "country": "KR",
+  "website": "http://www.skuniv.ac.kr/",
+  "offers": [
+   {
+    "name": "Counselling (학생상담센터)",
+    "category": "health",
+    "summary": "Free, confidential individual psychological counselling sessions (50 minutes once a week).",
+    "who": "Currently enrolled Seokyeong University students",
+    "how": "Book online at https://studentsecure.epipro.so/book/skunivcounsel.",
+    "limits": "50-minute individual session once per week with one counsellor.",
+    "source": "https://counsel.skuniv.ac.kr/counseling_request",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
     },
     "groups": [
      "health"
@@ -61068,6 +63096,50 @@
   ]
  },
  {
+  "file": "schools/LT/lcc-international-university.toml",
+  "name": "LCC International University",
+  "country": "LT",
+  "website": "http://www.lcc.lt/",
+  "offers": [
+   {
+    "name": "Student counseling",
+    "category": "health",
+    "summary": "Confidential on-campus counseling sessions for enrolled students.",
+    "who": "Currently enrolled LCC International University students",
+    "how": "Submit the online counseling request form to book an appointment.",
+    "limits": "Off-campus psychiatric referrals carry separate costs.",
+    "source": "https://portal.lcc.lt/student-life/student-success-and-wellness/counseling/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Interlibrary loan (ILL)",
+    "category": "library",
+    "summary": "Borrow books from libraries within Lithuania and Europe and request photocopies of periodical journals.",
+    "who": "LCC International University faculty and senior students",
+    "how": "Submit the book or article request form online or at the librarian desk.",
+    "limits": "Faculty and senior students only; ILL books for in-library use only; separate form with full citation per item.",
+    "source": "https://portal.lcc.lt/academics/library/interlibrary-loan/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/LT/mykolas-romeris-university.toml",
   "name": "Mykolas Romeris University",
   "country": "LT",
@@ -61238,6 +63310,102 @@
   ]
  },
  {
+  "file": "schools/LV/jazeps-vitols-latvian-academy-of-music.toml",
+  "name": "Jāzeps Vītols Latvian Academy of Music",
+  "country": "LV",
+  "website": "https://www.jvlma.lv/",
+  "offers": [
+   {
+    "name": "Psychologist and legal aid (Psihologa un jurista palīdzība)",
+    "category": "health",
+    "summary": "Psychological and legal support for students who have experienced violence.",
+    "who": "JVLMA students who have experienced violence",
+    "how": "Access details via the JVLMA student support page.",
+    "limits": "For victims of violence.",
+    "source": "https://www.jvlma.lv/studejosiem",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health",
+     "legal-tax-money"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/LV/stockholm-school-of-economics-in-riga.toml",
+  "name": "Stockholm School of Economics in Riga",
+  "country": "LV",
+  "website": "https://www.sseriga.edu/",
+  "offers": [
+   {
+    "name": "Sports activities",
+    "category": "other",
+    "summary": "Free participation in yoga, aerobics, basketball, volleyball, floorball, table tennis, and swimming.",
+    "who": "SSE Riga students",
+    "how": "Participate in campus sporting activities.",
+    "source": "https://www.sseriga.edu/education/bachelor/campus",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, individual, and fully confidential counselling with a certified psychologist.",
+    "who": "All SSE Riga students",
+    "how": "Information provided at the start of the academic year, via academic advisors, or through academic administration.",
+    "limits": "Individual and confidential.",
+    "source": "https://www.sseriga.edu/career-development",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MA/al-akhawayn-university.toml",
+  "name": "Al Akhawayn University",
+  "country": "MA",
+  "website": "http://www.aui.ma/",
+  "offers": [
+   {
+    "name": "Counseling services",
+    "category": "health",
+    "summary": "Confidential individual or group counseling and referral to the campus psychiatrist (Mondays), plus same-day emergency support.",
+    "who": "Al Akhawayn University students, faculty, and staff",
+    "how": "Contact the counselor (Building 26, ground floor) to schedule an initial interview.",
+    "limits": "Confidentiality exceptions apply if clear danger to self or others.",
+    "source": "https://aui.ma/counseling-services",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/MD/bogdan-petriceicu-hasdeu-state-university.toml",
   "name": "Bogdan Petriceicu Hasdeu State University",
   "country": "MD",
@@ -61258,6 +63426,31 @@
     },
     "groups": [
      "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MD/moldova-state-university.toml",
+  "name": "Moldova State University",
+  "country": "MD",
+  "website": "https://usm.md/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Office 365 suite (Word, Excel, PowerPoint, Outlook, OneNote, Teams) and 1 TB OneDrive cloud storage.",
+    "who": "USM (Moldova State University) community",
+    "how": "Sign in at microsoft365.usm.md; contact SecSGPE@usm.md for help.",
+    "source": "https://microsoft365.usm.md/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -61332,6 +63525,31 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MO/macau-university-of-science-and-technology.toml",
+  "name": "Macau University of Science and Technology",
+  "country": "MO",
+  "website": "http://www.must.edu.mo/",
+  "offers": [
+   {
+    "name": "Music and rehearsal rooms",
+    "category": "culture",
+    "summary": "Student center piano rooms, rehearsal rooms, and multi-functional rooms open for student use free of charge all year round.",
+    "who": "MUST students",
+    "how": "Use the rooms in the student center.",
+    "source": "https://hengqin.must.edu.mo/page/id-15318.html?locale=en_US",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "fun-culture"
     ]
    }
   ]
@@ -61572,6 +63790,31 @@
     },
     "groups": [
      "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MX/universidad-autonoma-de-coahuila.toml",
+  "name": "Universidad Autónoma de Coahuila",
+  "country": "MX",
+  "website": "http://www.uadec.mx/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office installation on personal devices, plus Office Online, OneDrive (1 TB), SharePoint, OneNote, Sway, and Forms.",
+    "who": "UAdeC students, teachers, and researchers",
+    "how": "Sign in with your @uadec.edu.mx institutional email account; contact soporte@uadec.edu.mx for help.",
+    "source": "http://www.uadec.mx/mail/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -61934,6 +64177,95 @@
   ]
  },
  {
+  "file": "schools/MX/universidad-olmeca.toml",
+  "name": "Universidad Olmeca",
+  "country": "MX",
+  "website": "http://www.olmeca.edu.mx/",
+  "offers": [
+   {
+    "name": "Campus shuttle (Servicio de Transporte)",
+    "category": "transport",
+    "summary": "Shuttle bus running Monday to Saturday between Villahermosa (Col. Centro) and Universidad Olmeca campus.",
+    "who": "All Universidad Olmeca students and community",
+    "how": "Board at Calle Abelardo Reyes S/N, Col. Centro, Villahermosa at scheduled times.",
+    "limits": "Monday to Saturday at scheduled times; schedules may change without notice.",
+    "source": "https://olmeca.edu.mx/servicio-transporte/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MX/universidad-tecnologica-de-mexico.toml",
+  "name": "Universidad Tecnológica de México",
+  "country": "MX",
+  "website": "http://www.unitec.mx/",
+  "offers": [
+   {
+    "name": "Coursera certifications",
+    "category": "learning",
+    "summary": "Professional Coursera certifications included in the study plan at no extra cost (up to 3 for bachelor's, 1 for master's).",
+    "who": "Enrolled UNITEC bachelor's and master's students",
+    "how": "Included as part of your study plan regardless of modality.",
+    "limits": "Up to 3 professional certifications in bachelor's and 1 in master's; restrictions apply.",
+    "source": "https://www.unitec.mx/ingenieria-en-sistemas-de-software/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "business",
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Tutoring (CADE)",
+    "category": "learning",
+    "summary": "Unlimited free academic tutoring and study-skills help from CADE teachers to clarify doubts and improve grades.",
+    "who": "UNITEC students and community",
+    "how": "Visit the CADE centre on your campus.",
+    "limits": "Does not replace regular classes; unlimited sessions.",
+    "source": "https://www.unitec.mx/comunidad/apoyo-al-desarrollo-estudiantil/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Counselling (CADE Orientación)",
+    "category": "health",
+    "summary": "Free, personalized coaching for family, relationship, or emotional issues affecting academic performance.",
+    "who": "UNITEC students and community",
+    "how": "Visit the CADE centre on your campus.",
+    "limits": "Unlimited sessions.",
+    "source": "https://www.unitec.mx/comunidad/apoyo-al-desarrollo-estudiantil/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/MX/universidad-tecnologica-emiliano-zapata.toml",
   "name": "Universidad Tecnológica Emiliano Zapata",
   "country": "MX",
@@ -62006,6 +64338,58 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MY/brickfields-asia-college.toml",
+  "name": "Brickfields Asia College",
+  "country": "MY",
+  "website": "http://www.bac.edu.my/",
+  "offers": [
+   {
+    "name": "Monster Fit gym",
+    "category": "other",
+    "summary": "Access to BAC’s Monster Fit fitness facility located near the student residences.",
+    "who": "BAC student residence tenants",
+    "how": "Access through BAC Student Residences @ Menara BAC.",
+    "limits": "Listed as a residence amenity.",
+    "source": "https://www.bac.edu.my/student-residences/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MY/curtin-university-malaysia.toml",
+  "name": "Curtin University Malaysia",
+  "country": "MY",
+  "website": "http://www.curtin.edu.my/",
+  "offers": [
+   {
+    "name": "Sexual assault and harassment support",
+    "category": "health",
+    "summary": "Free and confidential counselling and support services for students affected by sexual assault or harassment.",
+    "who": "Curtin Malaysia students",
+    "how": "Submit a report or contact Curtin Malaysia counsellors via the respectful relationships page.",
+    "limits": "Also available for incidents that occurred in the past or off campus.",
+    "source": "https://curtin.edu.my/student/health-wellbeing/respectful-relationships/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -62264,6 +64648,32 @@
   ]
  },
  {
+  "file": "schools/MY/universiti-kebangsaan-malaysia.toml",
+  "name": "Universiti Kebangsaan Malaysia",
+  "country": "MY",
+  "website": "https://www.ukm.my/",
+  "offers": [
+   {
+    "name": "Sexual and reproductive health clinic",
+    "category": "health",
+    "summary": "Comprehensive sexual and reproductive health care, consultations, gynecological services, and prenatal care at no cost.",
+    "who": "All UKM campus residents, especially students",
+    "how": "Visit the Sexual and Reproductive Health (SRH) Clinic at the University Health Centre, UKM Bangi.",
+    "limits": "Located at UKM Bangi campus.",
+    "source": "https://www.ukm.my/kelestarian/qswur2025/social-impact/health-and-wellbeing/hw2-3/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/MY/universiti-kuala-lumpur.toml",
   "name": "Universiti Kuala Lumpur",
   "country": "MY",
@@ -62310,6 +64720,81 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MY/universiti-tenaga-nasional.toml",
+  "name": "Universiti Tenaga Nasional",
+  "country": "MY",
+  "website": "http://www.uniten.edu.my/",
+  "offers": [
+   {
+    "name": "Sports facilities",
+    "category": "other",
+    "summary": "Booking and use of most Putrajaya Campus sports facilities, including the mini stadium, at no cost.",
+    "who": "UNITEN students",
+    "how": "Book via the Putrajaya Campus Sports Facility Booking WhatsApp hotline at +6010-842 7044.",
+    "source": "https://www.uniten.edu.my/campus-life/putrajaya-campus/facilities/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MY/universiti-tun-abdul-razak.toml",
+  "name": "Universiti Tun Abdul Razak",
+  "country": "MY",
+  "website": "http://www.unirazak.edu.my/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free individual consultations with clinical psychologists offered through UNIRAZAK's collaboration with Jiwa Damai.",
+    "who": "UNIRAZAK students",
+    "how": "Access through the School of Happiness / Jiwa Damai collaboration (https://jiwadamai.com/).",
+    "source": "https://unirazak.edu.my/school-of-happiness/our-counsellors/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MY/universiti-tunku-abdul-rahman.toml",
+  "name": "Universiti Tunku Abdul Rahman",
+  "country": "MY",
+  "website": "http://www.utar.edu.my/",
+  "offers": [
+   {
+    "name": "Student counselling and support",
+    "category": "health",
+    "summary": "Confidential counselling in most major Malaysian languages by LKM-registered counsellors, plus peer support.",
+    "who": "All UTAR students",
+    "how": "Make an appointment through the Centre for Healthy Minds and Wellbeing.",
+    "source": "https://dsa.kpr.utar.edu.my/Centre-for-Healthy-Minds-and-Wellbeing.php",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -62750,6 +65235,32 @@
   ]
  },
  {
+  "file": "schools/NG/lagos-city-polytechnic.toml",
+  "name": "Lagos City Polytechnic",
+  "country": "NG",
+  "website": "https://www.lagoscitypolytechnic.edu.ng/",
+  "offers": [
+   {
+    "name": "Campus medical services",
+    "category": "health",
+    "summary": "First aid, non-prescription medications for minor illnesses/injuries, health counseling, and disability support.",
+    "who": "Lagos City Polytechnic students",
+    "how": "Visit the on-campus Health Services unit (Corporate Affairs Division).",
+    "limits": "Minor illnesses/injuries only; off-campus care is student-paid.",
+    "source": "https://lagoscitypolytechnic.edu.ng/school-information/services/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/NG/nnamdi-azikiwe-university.toml",
   "name": "Nnamdi Azikiwe University",
   "country": "NG",
@@ -63158,6 +65669,101 @@
   ]
  },
  {
+  "file": "schools/NL/eindhoven-university-of-technology.toml",
+  "name": "Eindhoven University of Technology",
+  "country": "NL",
+  "website": "http://www.tue.nl/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 apps (online and desktop on up to 5 devices) plus OneDrive for Business, Outlook, OneNote, Teams, and Forms.",
+    "who": "Enrolled TU/e students with a student.tue.nl email address",
+    "how": "Install via the link on the TU/e education guide page or sign in at office.com with your TU/e account.",
+    "limits": "5 licenses per student for multiple devices; some apps are online-only.",
+    "source": "https://educationguide.tue.nl/practical-info/it-services/online-systems/office-365",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/NL/erasmus-university-rotterdam.toml",
+  "name": "Erasmus University Rotterdam",
+  "country": "NL",
+  "website": "https://www.eur.nl/",
+  "offers": [
+   {
+    "name": "ROOM student wellbeing app",
+    "category": "health",
+    "summary": "Evidence-based personal development app for stress management, emotion insight, and resilience (mindfulness, ACT, CBT).",
+    "who": "All Erasmus University Rotterdam students and employees",
+    "how": "Download ROOM from the Apple App Store or Google Play Store.",
+    "source": "https://www.eur.nl/en/education/study-rotterdam/student-wellbeing/room-grow",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/NL/han-university-of-applied-sciences.toml",
+  "name": "HAN University of Applied Sciences",
+  "country": "NL",
+  "website": "https://www.hanuniversity.com/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free download of Microsoft Office 365 along with student email, Teams, and OneDrive.",
+    "who": "HAN University of Applied Sciences students",
+    "how": "Log in at Office365.han.nl using your HANaccount and Microsoft Authenticator.",
+    "limits": "Requires a HANaccount (active enrollment).",
+    "source": "https://www.hanuniversity.com/en/study-and-living/studying-at-han/online-services/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Social Dutch course",
+    "category": "learning",
+    "summary": "Free introductory course teaching practical everyday Dutch and culture over 8 two-hour sessions.",
+    "who": "HAN students",
+    "how": "Sign up on HAN Insite once you have a HAN account; contact studentsupportcenter@han.nl with questions.",
+    "limits": "8 sessions of 2 hours each.",
+    "source": "https://www.hanuniversity.com/en/study-and-living/studying-at-han/student-services/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/NL/hanze-university-groningen.toml",
   "name": "Hanze University Groningen",
   "country": "NL",
@@ -63299,6 +65905,31 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/NL/nyenrode-business-university.toml",
+  "name": "Nyenrode Business University",
+  "country": "NL",
+  "website": "https://www.nyenrode.nl/",
+  "offers": [
+   {
+    "name": "Het Financieele Dagblad",
+    "category": "news",
+    "summary": "Free access to Het Financieele Dagblad news, analysis, and opinion on politics, economics, business, and technology.",
+    "who": "Nyenrode students and employees",
+    "how": "Access through the Nyenrode Library information sources page.",
+    "source": "https://www.nyenrode.nl/en/information/library/information-sources?page=2",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "writing-languages-humanities"
     ]
    }
   ]
@@ -63630,6 +66261,32 @@
   ]
  },
  {
+  "file": "schools/NL/wittenborg-university.toml",
+  "name": "Wittenborg University",
+  "country": "NL",
+  "website": "https://www.wittenborg.eu/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential non-medical student counselling for personal matters, motivation, loneliness, relationships, and integration.",
+    "who": "All registered Wittenborg students",
+    "how": "Email rens@platteel.nl, call 06-45268720, or attend walk-in hours.",
+    "limits": "Walk-in consultations available 3 hours per week; non-medical guidance (no clinical treatment).",
+    "source": "https://www.wittenborg.eu/mental-health-and-wellbeing.htm",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/NO/molde-university-college.toml",
   "name": "Molde University College",
   "country": "NO",
@@ -63812,6 +66469,31 @@
   ]
  },
  {
+  "file": "schools/NO/norwegian-academy-of-music.toml",
+  "name": "Norwegian Academy of Music",
+  "country": "NO",
+  "website": "http://www.nmh.no/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free installation of Microsoft Office 365 with student email and OneDrive cloud storage.",
+    "who": "NMH students with a university account",
+    "how": "Sign in to Office 365 via your NMH account to download and install.",
+    "source": "https://student.nmh.no/praktisk/it/epost-onedrive",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/NO/norwegian-defence-command-and-staff-college.toml",
   "name": "Norwegian Defence Command and Staff College",
   "country": "NO",
@@ -63873,6 +66555,32 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/NO/norwegian-university-of-science-and-technology.toml",
+  "name": "Norwegian University of Science and Technology",
+  "country": "NO",
+  "website": "https://www.ntnu.no/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word processing, cloud storage, and collaboration tools across web, desktop, tablet, and smartphone.",
+    "who": "NTNU students and employees",
+    "how": "Access through Innsida or the NTNU Office 365 portal.",
+    "limits": "Uninstall NTNU software when you cease to be a student or employee.",
+    "source": "https://i.ntnu.no/studentprogramvare",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -65302,6 +68010,31 @@
   ]
  },
  {
+  "file": "schools/PE/universidad-catolica-los-angeles-de-chimbote.toml",
+  "name": "Universidad Católica Los Ángeles de Chimbote",
+  "country": "PE",
+  "website": "http://www.uladech.edu.pe/",
+  "offers": [
+   {
+    "name": "Counselling (Servicio Psicopedagógico)",
+    "category": "health",
+    "summary": "Free in-person and virtual psychopedagogical and socio-emotional counselling sessions, talks, and workshops from a team of psychologists.",
+    "who": "ULADECH Católica students",
+    "how": "Contact the Servicio Psicopedagógico under Bienestar Universitario.",
+    "source": "https://www.uladech.edu.pe/servicios/bienestar-universitario/servicio-psicopedagogico/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PE/universidad-continental.toml",
   "name": "Universidad Continental",
   "country": "PE",
@@ -65322,6 +68055,32 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PE/universidad-de-ciencias-y-humanidades.toml",
+  "name": "Universidad de Ciencias y Humanidades",
+  "country": "PE",
+  "website": "http://www.uch.edu.pe/",
+  "offers": [
+   {
+    "name": "CV and LinkedIn photo service (fotografía para CV)",
+    "category": "career",
+    "summary": "Free professional photography service for CVs and LinkedIn profiles.",
+    "who": "Students and graduates of Electronic, Telecom, and Systems Engineering",
+    "how": "Contact the Employability and Alumni Relations Office at UCH.",
+    "limits": "Limited to Electronic, Telecom, and Systems Engineering students and alumni.",
+    "source": "https://www.uch.edu.pe/oficina-empleabilidad-vinculacion-egresado/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "job-hunting"
     ]
    }
   ]
@@ -65388,6 +68147,31 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PE/universidad-nacional-de-san-antonio-abad-del-cusco.toml",
+  "name": "Universidad Nacional de San Antonio Abad del Cusco",
+  "country": "PE",
+  "website": "http://www.unsaac.edu.pe/",
+  "offers": [
+   {
+    "name": "Pharmacy service (Servicio de Farmacia)",
+    "category": "health",
+    "summary": "Free medication dispensing and guidance on medication use provided by a licensed pharmacist.",
+    "who": "UNSAAC university community",
+    "how": "Visit the Centro Universitario de Salud (Ciudad Universitaria Perayoc) or call 224181 ext. 1440 / 989415000.",
+    "source": "https://www.unsaac.edu.pe/centro-universitario-de-salud/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
     },
     "groups": [
      "health"
@@ -66312,6 +69096,33 @@
   ]
  },
  {
+  "file": "schools/PK/iqra-university.toml",
+  "name": "Iqra University",
+  "country": "PK",
+  "website": "http://www.iqra.edu.pk/",
+  "offers": [
+   {
+    "name": "Engineering Book Bank",
+    "category": "library",
+    "summary": "Book Bank allowing Engineering students to borrow up to 3 textbooks per semester.",
+    "who": "Iqra University Engineering students",
+    "how": "Issue books through the Information Resource Center (IRC).",
+    "limits": "3 books per semester; Engineering students (Business Admin planned).",
+    "source": "https://iqra.edu.pk/information-resource-center-irc/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "engineering-architecture",
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PK/lasbela-university-of-agriculture-water-and-marine-science.toml",
   "name": "Lasbela University of Agriculture, Water and Marine Science",
   "country": "PK",
@@ -66661,6 +69472,50 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PL/cardinal-stefan-wyszynski-university-in-warsaw.toml",
+  "name": "Cardinal Stefan Wyszynski University in Warsaw",
+  "country": "PL",
+  "website": "http://www.uksw.edu.pl/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office 365 Professional Plus apps (up to 5 PCs/Macs, 5 tablets, 5 smartphones) plus 1 TB OneDrive storage.",
+    "who": "UKSW students and employees",
+    "how": "Log in at office365.uksw.edu.pl with your UKSW identifier (identifier@uksw.edu.pl) and USOSweb password.",
+    "limits": "Expires when you finish studies or employment; apps switch to read-only/print mode and OneDrive stops working.",
+    "source": "https://csi.uksw.edu.pl/en/services/office-365",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "IBM SPSS & AMOS",
+    "category": "software",
+    "summary": "Free IBM SPSS & AMOS statistical data analysis software for installation on private computers.",
+    "who": "UKSW students and employees with an active USOSweb account",
+    "how": "Download from the CSI page, sign in via USOSweb, and accept the licence agreement.",
+    "limits": "Requires an active USOSweb account.",
+    "source": "https://csi.uksw.edu.pl/en/for-employees/ibm-spss-amos-software",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "science-maths-data"
     ]
    }
   ]
@@ -67219,6 +70074,32 @@
   ]
  },
  {
+  "file": "schools/PL/warsaw-school-of-information-technology.toml",
+  "name": "Warsaw School of Information Technology",
+  "country": "PL",
+  "website": "https://www.wit.edu.pl/",
+  "offers": [
+   {
+    "name": "Banking magazines (Wiedza on-line)",
+    "category": "news",
+    "summary": "Free access to current and archived banking and finance magazines through the Polish Bank Association 'Wiedza on-line' programme.",
+    "who": "WIT students, academic teachers, and researchers",
+    "how": "Register on aleBank.pl under the Polish Bank Association 'Wiedza on-line' programme.",
+    "limits": "Five titles: Miesięcznik Finansowy BANK, Nowoczesny Bank Spółdzielczy, Kurier Finansowy, Finansowanie Nieruchomości, Europejski Doradca Samorządowy.",
+    "source": "https://www.wit.edu.pl/studenci/biblioteka/zbiory",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PL/west-pomeranian-university-of-technology-in-szczecin.toml",
   "name": "West Pomeranian University of Technology in Szczecin",
   "country": "PL",
@@ -67236,6 +70117,31 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PL/wroclaw-akademia-biznesu.toml",
+  "name": "Wroclaw Akademia Biznesu",
+  "country": "PL",
+  "website": "https://wab.edu.pl/",
+  "offers": [
+   {
+    "name": "Psychological consultations (Konsultacje psychologiczne)",
+    "category": "health",
+    "summary": "Psychological support for stress, academic issues, and everyday difficulties with the university psychologist.",
+    "who": "All WAB students",
+    "how": "Email the psychologist (Aleksandra Publicewicz) to schedule an appointment.",
+    "source": "https://wab.edu.pl/dla-studenta/wsparcie-dla-studentow/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
     },
     "groups": [
      "health"
@@ -67337,6 +70243,58 @@
   ]
  },
  {
+  "file": "schools/PS/al-quds-university-the-arab-university-in-jerusalem.toml",
+  "name": "Al-Quds University - The Arab University in Jerusalem",
+  "country": "PS",
+  "website": "http://www.alquds.edu/",
+  "offers": [
+   {
+    "name": "Health care",
+    "category": "health",
+    "summary": "Free, confidential medical clinic appointments with registered nurses and a doctor; walk-ins welcome and same-day urgent care available.",
+    "who": "Al-Quds University students and employees",
+    "how": "Visit AQU-Health Complex Building (Abu Dies Main Campus) or call 0595-318-345 for urgent/after-hours care.",
+    "limits": "Open Saturday to Wednesday, 8:00 a.m. to 4:00 p.m.; doctor available 9:00 a.m. to 4:00 p.m.",
+    "source": "https://www.alquds.edu/en/administration/medical-clinic/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PS/an-najah-national-university.toml",
+  "name": "An-Najah National University",
+  "country": "PS",
+  "website": "http://www.najah.edu/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential psychological counselling for personal and social issues, anxiety, depression, and crisis intervention.",
+    "who": "All An-Najah National University students",
+    "how": "Contact the university's psychological and counselling services.",
+    "limits": "Confidential.",
+    "source": "https://www.najah.edu/en/about/sustainability/health-wellbeing-outreach/health-care-services/psychological-and-counseling-services/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PT/escola-nautica-infante-d-henrique.toml",
   "name": "Escola Nautica Infante D. Henrique",
   "country": "PT",
@@ -67355,6 +70313,67 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PT/instituto-piaget.toml",
+  "name": "Instituto Piaget",
+  "country": "PT",
+  "website": "http://www.ipiaget.org/",
+  "offers": [
+   {
+    "name": "Psychological consultations (Clínica Piaget - SAPE)",
+    "category": "health",
+    "summary": "Confidential individual and group psychology consultations (offered at Algarve, Gaia, and Viseu campuses).",
+    "who": "Instituto Piaget students",
+    "how": "Book an appointment via email (e.g., clinica@viseu.ipiaget.pt) or campus SAPE office.",
+    "source": "https://portaldoestudante.ipiaget.org/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Campus shuttle (Transporte gratuito - Gaia)",
+    "category": "transport",
+    "summary": "Shuttle bus between Francelos and the Gaia campus for classes and academic activities.",
+    "who": "Instituto Piaget Gaia campus students",
+    "how": "Board at the Francelos stop at the scheduled departure times.",
+    "limits": "Gaia campus route; Francelos→Piaget at 7h45, 8h45, 13h45; return at 13h00, 18h00, 19h00, 20h00.",
+    "source": "https://portaldoestudante.ipiaget.org/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office 365 applications available for download and installation.",
+    "who": "All Instituto Piaget students",
+    "how": "Download and install using your institutional login credentials.",
+    "limits": "Requires active institutional account.",
+    "source": "https://portaldoestudante.ipiaget.org/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
     },
     "groups": [
      "office-notes-storage"
@@ -67434,6 +70453,107 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PT/polytechnic-institute-of-viana-do-castelo.toml",
+  "name": "Polytechnic Institute of Viana do Castelo",
+  "country": "PT",
+  "website": "http://www.ipvc.pt/",
+  "offers": [
+   {
+    "name": "Health and Wellbeing Office (Gabinete de Saúde)",
+    "category": "health",
+    "summary": "Physical, mental, and social health services for the IPVC academic community.",
+    "who": "IPVC students and staff",
+    "how": "Access services through the Gabinete de Saúde e Bem-Estar.",
+    "source": "https://www.ipvc.pt/estudar/candidato-ipvc/estatutos-especiais/estudante-com-necessidades-educativas-especificas/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PT/polytechnic-university-of-coimbra.toml",
+  "name": "Polytechnic University of Coimbra",
+  "country": "PT",
+  "website": "http://www.ipc.pt/",
+  "offers": [
+   {
+    "name": "Psychological support (USBE)",
+    "category": "health",
+    "summary": "Free psychological support through the Gabinete de Psicologia e Apoio Psicopedagógico (USBE).",
+    "who": "Polytechnic Institute of Coimbra students",
+    "how": "Schedule through the Unidade de Saúde e Bem-Estar (USBE).",
+    "source": "https://www.ipc.pt/estudar/novos-estudantes/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PT/polytechnic-university-of-porto.toml",
+  "name": "Polytechnic University of Porto",
+  "country": "PT",
+  "website": "https://www.utporto.pt/",
+  "offers": [
+   {
+    "name": "Academic success programme (Sucesso Académico)",
+    "category": "learning",
+    "summary": "Eight-week group programme promoting healthy lifestyles and supporting first-year students, with a certificate.",
+    "who": "Politécnico do Porto students",
+    "how": "Register via the form on the page; contact gsae@sc.ipp.pt for questions.",
+    "limits": "Eight weekly two-hour sessions, in person or online.",
+    "source": "https://www.utporto.pt/ensino/apoio-aos-estudantes/sucesso-academico",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PT/polytechnic-university-of-setubal.toml",
+  "name": "Polytechnic University of Setúbal",
+  "country": "PT",
+  "website": "https://www.unips.pt/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free access to all Microsoft applications including Office 365, OneDrive, Outlook, Forms, Planner, Stream, Teams, and Whiteboard.",
+    "who": "IPS (Polytechnic University of Setúbal) academic community",
+    "how": "Sign in with your IPS institutional credentials.",
+    "source": "https://www.unips.pt/conhecer/organizacao/informatica/microsoft-unips/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -67944,6 +71064,33 @@
   ]
  },
  {
+  "file": "schools/QA/qatar-university.toml",
+  "name": "Qatar University",
+  "country": "QA",
+  "website": "https://www.qu.edu.qa/",
+  "offers": [
+   {
+    "name": "Writing and Language Support (دعم الكتابة واللغة)",
+    "category": "learning",
+    "summary": "Student-centered writing and language proficiency support in both Arabic and English across all majors.",
+    "who": "All Qatar University undergraduate students",
+    "how": "Book or visit via the Student Learning Support Center page.",
+    "limits": "Undergraduate students.",
+    "source": "https://www.qu.edu.qa/ar/students/success-and-development/student-learning-support",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/QA/university-of-doha-for-science-and-technology.toml",
   "name": "University of Doha for Science and Technology",
   "country": "QA",
@@ -67964,6 +71111,31 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RE/university-of-la-reunion.toml",
+  "name": "University of La Réunion",
+  "country": "RE",
+  "website": "http://www.univ-reunion.fr/",
+  "offers": [
+   {
+    "name": "Period products (Protections périodiques)",
+    "category": "health",
+    "summary": "Dispensers of free menstrual products installed in student common areas across campuses (45 planned).",
+    "who": "Female students at Université de La Réunion",
+    "how": "Collect directly from campus dispensers in student common areas.",
+    "source": "https://www.univ-reunion.fr/vie-etudiante-et-de-campus/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -68048,6 +71220,31 @@
   ]
  },
  {
+  "file": "schools/RO/constantin-brancusi-university-of-targu-jiu.toml",
+  "name": "Constantin Brâncuși University of Târgu Jiu",
+  "country": "RO",
+  "website": "http://www.utgjiu.ro/",
+  "offers": [
+   {
+    "name": "Health care (asistenţa medicală)",
+    "category": "health",
+    "summary": "Free medical assistance provided to enrolled students of Constantin Brâncuși University of Târgu Jiu.",
+    "who": "Enrolled UCB students",
+    "how": "Access through the university campus medical services.",
+    "source": "https://www.utgjiu.ro/studenti/informatii-utile-studenti/campus-studenti/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/RO/emanuel-university.toml",
   "name": "Emanuel University",
   "country": "RO",
@@ -68120,6 +71317,31 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RO/national-school-of-political-and-administrative-studies-bucharest.toml",
+  "name": "National School of Political and Administrative Studies Bucharest",
+  "country": "RO",
+  "website": "http://www.snspa.ro/",
+  "offers": [
+   {
+    "name": "Health care and dental care (asistenţă medicală)",
+    "category": "health",
+    "summary": "Free general medicine and dentistry services at the two medical offices in Cămin Moxa.",
+    "who": "SNSPA students",
+    "how": "Visit Cămin Moxa, building D, ground floor (Str. Mihail Moxa, nr. 11), or call 021.319.19.00, ext. 541.",
+    "source": "https://snspa.ro/studenti/cabinet-medical-pentru-studentii-snspa/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -68304,6 +71526,32 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RO/spiru-haret-university.toml",
+  "name": "Spiru Haret University",
+  "country": "RO",
+  "website": "http://www.spiruharet.ro/",
+  "offers": [
+   {
+    "name": "Career counselling (CCOC)",
+    "category": "career",
+    "summary": "All counselling and career guidance services offered by the CCOC centre at Spiru Haret University are free.",
+    "who": "Spiru Haret University students",
+    "how": "Contact the C.C.O.C. team at ccoc.spiruharet.ro.",
+    "source": "https://ccoc.spiruharet.ro",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health",
+     "job-hunting"
     ]
    }
   ]
@@ -71303,6 +74551,56 @@
   ]
  },
  {
+  "file": "schools/SA/king-abdullah-university-of-science-and-technology.toml",
+  "name": "King Abdullah University of Science and Technology",
+  "country": "SA",
+  "website": "http://www.kaust.edu.sa/",
+  "offers": [
+   {
+    "name": "Student Counseling Services (SCS)",
+    "category": "health",
+    "summary": "Confidential individual and couples counseling for graduate students and their resident spouses.",
+    "who": "KAUST graduate students and resident spouses",
+    "how": "Contact Student Counseling Services (SCS) at KAUST.",
+    "source": "https://gds.kaust.edu.sa/student-support/student-counseling-services",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SA/qassim-university.toml",
+  "name": "Qassim University",
+  "country": "SA",
+  "website": "http://www.qu.edu.sa/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Office 365 Suite (Word, Excel, PowerPoint, OneNote, and Teams) for students with a university email.",
+    "who": "Qassim University students",
+    "how": "Follow the instructions on the Qassim University software portal using your university email.",
+    "source": "https://www.qu.edu.sa/en/mainservices/software/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/SA/taibah-university.toml",
   "name": "Taibah University",
   "country": "SA",
@@ -71358,6 +74656,31 @@
     },
     "groups": [
      "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SA/university-of-hail.toml",
+  "name": "University of Hail",
+  "country": "SA",
+  "website": "http://www.uoh.edu.sa/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office 365 apps and cloud services provided to University of Hail students and affiliates.",
+    "who": "University of Hail students and staff",
+    "how": "Access via the University of Hail e-services portal or Microsoft Office 365 website using your university email.",
+    "source": "https://www.uoh.edu.sa/Ar/Pages/Services-Details/office365.aspx",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -72427,6 +75750,138 @@
   ]
  },
  {
+  "file": "schools/SI/university-of-ljubljana.toml",
+  "name": "University of Ljubljana",
+  "country": "SI",
+  "website": "http://www.uni-lj.si/",
+  "offers": [
+   {
+    "name": "Microsoft Azure Dev Tools for Teaching",
+    "category": "cloud",
+    "summary": "Microsoft development tools and software for servers and personal computers.",
+    "who": "University of Ljubljana students",
+    "how": "Access through the university IT services portal.",
+    "limits": "Students only.",
+    "source": "https://www.uni-lj.si/studij/informacijske-storitve",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "computing",
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office 365 online services, 100 GB mailbox, 1 TB OneDrive, and install on up to 5 PCs/Macs and mobile devices.",
+    "who": "Full-time and part-time enrolled University of Ljubljana students",
+    "how": "Activate through the university IT services portal.",
+    "limits": "Expires when active student status ends.",
+    "source": "https://www.uni-lj.si/studij/informacijske-storitve",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Arnes Splet (WordPress website)",
+    "category": "other",
+    "summary": "Personal website hosting based on WordPress via Arnes.",
+    "who": "University of Ljubljana students",
+    "how": "Create via moj.arnes.si with your UL digital identity.",
+    "source": "https://www.uni-lj.si/studij/informacijske-storitve",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Career services (KC UL)",
+    "category": "career",
+    "summary": "Individual career counselling via POPR, employer events, and workshops across all UL faculties and academies.",
+    "who": "University of Ljubljana students",
+    "how": "Book or attend through the KC UL Career Centres.",
+    "source": "https://www.uni-lj.si/studij/karierni-centri",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SK/academy-of-arts-in-banska-bystrica.toml",
+  "name": "Academy of Arts in Banská Bystrica",
+  "country": "SK",
+  "website": "http://www.aku.sk/",
+  "offers": [
+   {
+    "name": "Psychological and career counselling",
+    "category": "health",
+    "summary": "Individual psychological and career counselling sessions with the university psychologist.",
+    "who": "Academy of Arts in Banská Bystrica students",
+    "how": "Book an appointment in advance via email with Mgr. Martina Kalčoková.",
+    "limits": "Advance email appointment required.",
+    "source": "https://aku.sk/studium/studenti/psychologicke-a-karierne-poradenstvo",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "missing",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health",
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SK/constantine-the-philosopher-university-in-nitra.toml",
+  "name": "Constantine the Philosopher University in Nitra",
+  "country": "SK",
+  "website": "http://www.ukf.sk/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office 365 Education apps (up to 5 PCs/Macs and 5 mobile devices) plus 1 TB OneDrive cloud storage.",
+    "who": "All UKF students and employees",
+    "how": "Register via jbelak@msnet.ukf.sk or kfabianova@msnet.ukf.sk and log in at https://portal.office.com.",
+    "limits": "Up to 5 computers and 5 tablets/phones; available throughout studies.",
+    "source": "https://www.ukf.sk/en/students-and-staffs/helpdesk/microsoft-365-education/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/SK/pavol-jozef-safarik-university-in-kosice.toml",
   "name": "Pavol Jozef Safarik University in Kosice",
   "country": "SK",
@@ -72811,6 +76266,31 @@
   ]
  },
  {
+  "file": "schools/SR/anton-de-kom-university-of-suriname.toml",
+  "name": "Anton de Kom University of Suriname",
+  "country": "SR",
+  "website": "http://www.uvs.edu/",
+  "offers": [
+   {
+    "name": "Volleyball court and outdoor gym (openluchtfitnessruimte)",
+    "category": "other",
+    "summary": "Free access to campus sports facilities including a volleyball court and an outdoor fitness area.",
+    "who": "Anton de Kom University of Suriname students",
+    "how": "Use the outdoor sports facilities on campus.",
+    "source": "https://www.uvs.edu/studie/studentenhuisvesting/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/SV/catholic-university-of-el-salvador.toml",
   "name": "Catholic University of El Salvador",
   "country": "SV",
@@ -72828,6 +76308,32 @@
     "link": {
      "result": "listed",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SV/universidad-centroamericana-jose-simeon-canas.toml",
+  "name": "Universidad Centroamericana José Simeón Cañas",
+  "country": "SV",
+  "website": "http://www.uca.edu.sv/",
+  "offers": [
+   {
+    "name": "Health care (Clínica de Salud)",
+    "category": "health",
+    "summary": "Free medical consultations for common illnesses, emergency medication, and health promotion; ambulance service contracted for emergencies.",
+    "who": "Active UCA students with a valid student card",
+    "how": "Visit the first floor of the Edificio Administrativo Anexo.",
+    "limits": "Monday to Friday, 8:00 a.m. to 12:00 p.m. and 1:00 p.m. to 5:45 p.m.; valid student card required.",
+    "source": "https://uca.edu.sv/vida-estudiantil/salud-seguro-de-accidentes/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
     },
     "groups": [
      "health"
@@ -73017,6 +76523,32 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TH/chulalongkorn-university.toml",
+  "name": "Chulalongkorn University",
+  "country": "TH",
+  "website": "https://www.chula.ac.th/",
+  "offers": [
+   {
+    "name": "CU Shuttle Bus (CU Pop Bus)",
+    "category": "transport",
+    "summary": "Electric shuttle buses operating around Chulalongkorn University campuses (Mon–Sat, 07:00–19:00).",
+    "who": "Chulalongkorn University students, faculty, and staff",
+    "how": "Board at campus CU Shuttle Bus stops along the listed routes.",
+    "limits": "Saturday service operates on lines 1 and 2 only.",
+    "source": "https://www.chula.ac.th/about/green-university/cu-shuttle-bus/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -73255,6 +76787,33 @@
   ]
  },
  {
+  "file": "schools/TH/rajamangala-university-of-technology-phra-nakhon.toml",
+  "name": "Rajamangala University of Technology, Phra Nakhon",
+  "country": "TH",
+  "website": "https://www.rmutp.ac.th/",
+  "offers": [
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Free campus MATLAB licence plus free online MATLAB and Simulink courses with certificates.",
+    "who": "RMUTP students, teachers, and staff",
+    "how": "Register at the MATLAB Portal with your @rmutp.ac.th email, then download and install.",
+    "limits": "Full installation requires about 30 GB of disk space; PC username must not contain Thai characters.",
+    "source": "https://arit.rmutp.ac.th/matlab/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TH/rangsit-university.toml",
   "name": "Rangsit University",
   "country": "TH",
@@ -73346,6 +76905,49 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TH/stamford-international-university.toml",
+  "name": "Stamford International University",
+  "country": "TH",
+  "website": "https://www.stamford.edu/",
+  "offers": [
+   {
+    "name": "Campus shuttle bus",
+    "category": "transport",
+    "summary": "Free shuttle bus between Huamak Station (Exit #2) and Rama9 Campus.",
+    "who": "Stamford International University students",
+    "how": "Board at Huamak Station (Exit #2) or Rama9 Campus.",
+    "source": "https://www.stamford.edu/campus-life/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   },
+   {
+    "name": "Airport transfer service",
+    "category": "transport",
+    "summary": "Free airport pickup from Suvarnabhumi or Don Mueang airport to university housing during the week before the semester starts.",
+    "who": "New international students staying in university housing",
+    "how": "Details are provided prior to intake by student counselors and the Student Engagement Department.",
+    "limits": "Week before semester start only, for new international students in university housing; submit flight details at least 10 days before arrival.",
+    "source": "https://www.stamford.edu/campus-life/international-students/accommodations-arrival/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -73630,6 +77232,32 @@
   ]
  },
  {
+  "file": "schools/TR/bartn-university.toml",
+  "name": "Bartın University",
+  "country": "TR",
+  "website": "https://www.bartin.edu.tr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Office 365 online and desktop apps (Word, Excel, etc.) plus 5 TB of cloud storage with a university email account.",
+    "who": "Bartın University students and staff",
+    "how": "Request an institutional email via https://form.bartin.edu.tr/w3/eposta-istek-formu.html.",
+    "limits": "5 TB cloud storage quota.",
+    "source": "https://bim.bartin.edu.tr/lisans/yazilimlar.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TR/beykent-university.toml",
   "name": "Beykent University",
   "country": "TR",
@@ -73695,6 +77323,58 @@
     },
     "groups": [
      "food"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TR/bilkent-university.toml",
+  "name": "Bilkent University",
+  "country": "TR",
+  "website": "http://www.bilkent.edu.tr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 Education application license managed by BCC.",
+    "who": "Bilkent University students and faculty",
+    "how": "Send a request email to hotline@bilkent.edu.tr for activation instructions.",
+    "limits": "Personal/academic use; department licenses are separate.",
+    "source": "https://bccweb.bilkent.edu.tr/?page_id=177",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TR/bogazici-university.toml",
+  "name": "Boğaziçi University",
+  "country": "TR",
+  "website": "https://www.bogazici.edu.tr/",
+  "offers": [
+   {
+    "name": "Campus shuttle (Mekik Servisleri)",
+    "category": "transport",
+    "summary": "Shuttle bus service connecting Kandilli, Güney, Hisar, Kuzey, Kilyos, and Anadolu Hisarı campuses.",
+    "who": "Boğaziçi University students, faculty, and staff",
+    "how": "Check schedules and stops at mekik.bogazici.edu.tr.",
+    "limits": "Between listed university campuses.",
+    "source": "https://bogazici.edu.tr/tr/pages/ulasim-park/138",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -73770,6 +77450,32 @@
   ]
  },
  {
+  "file": "schools/TR/fatih-sultan-mehmet-vakf-university.toml",
+  "name": "Fatih Sultan Mehmet Vakıf University",
+  "country": "TR",
+  "website": "https://www.fsm.edu.tr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office 365 A1 Education License with web versions of Word, Excel, PowerPoint, OneNote, and related apps.",
+    "who": "All FSMVU students",
+    "how": "Visit https://www.microsoft.com/tr-TR/education/products/office, click 'Get started for students', and register with your university email address.",
+    "limits": "A1 license provides web versions of the Office apps.",
+    "source": "https://www.fsm.edu.tr/en/information-technology-department/free-microsoft-office-365-a1-education-license",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TR/frat-university.toml",
   "name": "Fırat University",
   "country": "TR",
@@ -73791,6 +77497,32 @@
     },
     "groups": [
      "food"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TR/gazi-university.toml",
+  "name": "Gazi University",
+  "country": "TR",
+  "website": "http://www.gazi.edu.tr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Online Microsoft Office 365 Education apps available at no cost with a Gazi University email account.",
+    "who": "Gazi University members with a university email address",
+    "how": "Sign up at http://www.office.com/getoffice365 or sign in at http://portal.office.com using your Gazi University email address and verify via phone and email.",
+    "limits": "Requires a Gazi University email account to verify membership.",
+    "source": "https://bidb.gazi.edu.tr/view/page/296980/office-365-kurulum-kilavuzu",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -74077,6 +77809,32 @@
   ]
  },
  {
+  "file": "schools/TR/mersin-university.toml",
+  "name": "Mersin University",
+  "country": "TR",
+  "website": "http://www.mersin.edu.tr/",
+  "offers": [
+   {
+    "name": "Inter-campus shuttle buses",
+    "category": "transport",
+    "summary": "Regular shuttle bus service operating between Çiftlikköy and Yenişehir campuses and within the campus.",
+    "who": "Mersin University students and staff",
+    "how": "Board university shuttle buses running at regular intervals throughout the day.",
+    "limits": "Between Çiftlikköy and Yenişehir campuses.",
+    "source": "https://www.mersin.edu.tr/en/university/life-on-campus/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TR/mimar-sinan-fine-arts-university.toml",
   "name": "Mimar Sinan Fine Arts University",
   "country": "TR",
@@ -74216,6 +77974,50 @@
   ]
  },
  {
+  "file": "schools/TR/ted-university.toml",
+  "name": "TED University",
+  "country": "TR",
+  "website": "https://www.tedu.edu.tr/",
+  "offers": [
+   {
+    "name": "Interlibrary loan (ILL)",
+    "category": "library",
+    "summary": "Borrow print books not held by TEDU library from partner university and research libraries in Turkey.",
+    "who": "TEDU Ayşe Ilıcak Library users",
+    "how": "Request via email at library@tedu.edu.tr or through KITS.",
+    "limits": "Partner institutions in Turkey; standard borrowing rules apply.",
+    "source": "https://library.tedu.edu.tr/kutuphanelerarasi-odunc-verme-ill",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "Document delivery (Makale Sağlama)",
+    "category": "library",
+    "summary": "Obtain journal articles, conference papers, and theses not in TEDU’s collection via KITS and TÜBESS.",
+    "who": "TEDUlib members",
+    "how": "Email library@tedu.edu.tr or contact library staff.",
+    "limits": "Personal academic study use only due to copyright.",
+    "source": "https://library.tedu.edu.tr/kutuphanelerarasi-odunc-verme-ill",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TR/tobb-economics-and-technology-university.toml",
   "name": "Tobb Economics and Technology University",
   "country": "TR",
@@ -74287,6 +78089,31 @@
     },
     "groups": [
      "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TR/uludag-university.toml",
+  "name": "Uludag University",
+  "country": "TR",
+  "website": "http://www.uludag.edu.tr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office 365 Education suite (Word, Excel, PowerPoint, OneNote, Teams) using a school email account.",
+    "who": "Bursa Uludağ University students and academics",
+    "how": "Verify your school email at https://www.microsoft.com/tr-tr/education/products/office.",
+    "source": "https://www.uludag.edu.tr/bilgiislem/microsoft-office-365-hesabi-olusturma-7526",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -74490,6 +78317,67 @@
   ]
  },
  {
+  "file": "schools/TW/i-shou-university.toml",
+  "name": "I-Shou University",
+  "country": "TW",
+  "website": "http://www.isu.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft Copilot",
+    "category": "ai",
+    "summary": "Campus-licensed Microsoft 365 Copilot provided so students do not need to pay for an AI subscription.",
+    "who": "I-Shou University students",
+    "how": "Sign in with your ISU account.",
+    "source": "https://www.isu.edu.tw/page/mQVguHhVcYD6",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "Adobe Firefly",
+    "category": "ai",
+    "summary": "Campus-licensed Adobe Firefly generative AI tool provided so students do not need to pay for a subscription.",
+    "who": "I-Shou University students",
+    "how": "Sign in with your ISU account.",
+    "source": "https://www.isu.edu.tw/page/mQVguHhVcYD6",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "design-media",
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Campus-licensed Adobe Creative Cloud suite provided at no extra cost to students.",
+    "who": "I-Shou University students",
+    "how": "Sign in with your ISU account.",
+    "source": "https://www.isu.edu.tw/page/mQVguHhVcYD6",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "design-media"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TW/kaohsiung-medical-university.toml",
   "name": "Kaohsiung Medical University",
   "country": "TW",
@@ -74655,6 +78543,32 @@
   ]
  },
  {
+  "file": "schools/TW/national-united-university.toml",
+  "name": "National United University",
+  "country": "TW",
+  "website": "http://www.nuu.edu.tw/",
+  "offers": [
+   {
+    "name": "Inter-campus shuttle bus (免費接駁專車)",
+    "category": "transport",
+    "summary": "Scheduled weekday shuttle bus running between Erpingshan and Bajia campuses (approx. 2.6 km / 5 min).",
+    "who": "National United University students and faculty",
+    "how": "Board at fixed weekday departure times between the two campuses.",
+    "limits": "Monday to Friday only.",
+    "source": "https://www.nuu.edu.tw/p/412-1000-82.php?Lang=zh-tw",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TW/national-yunlin-university-of-science-and-technology.toml",
   "name": "National Yunlin University of Science and Technology",
   "country": "TW",
@@ -74694,6 +78608,32 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/providence-university.toml",
+  "name": "Providence University",
+  "country": "TW",
+  "website": "https://www.pu.edu.tw/",
+  "offers": [
+   {
+    "name": "Chemistry and math ILL (免費館際合作)",
+    "category": "library",
+    "summary": "Interlibrary loan for print/electronic journals and books in chemistry and math, subsidized by NSTC.",
+    "who": "Providence University library users",
+    "how": "Apply online through the library ILL page; files are emailed via Gaixia Library.",
+    "limits": "Chemistry and mathematics fields only.",
+    "source": "https://library.pu.edu.tw/p/426-1054-123.php?Lang=zh-tw",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -74864,6 +78804,31 @@
     },
     "groups": [
      "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/UA/kharkiv-national-automobile-and-highway-university.toml",
+  "name": "Kharkiv National Automobile and Highway University",
+  "country": "UA",
+  "website": "http://www.khadi.kharkov.ua/",
+  "offers": [
+   {
+    "name": "Counselling (консультації з психологом)",
+    "category": "health",
+    "summary": "Free, anonymous psychological consultations available offline or online.",
+    "who": "KhADI students",
+    "how": "Access through the university psychological support service.",
+    "source": "https://www.khadi.kharkov.ua/students/20-poliklinika-medichnii-centr/psikhologichnii-suprovid-studentiv-u-vnz/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -75308,6 +79273,32 @@
   ]
  },
  {
+  "file": "schools/UA/sumy-state-university.toml",
+  "name": "Sumy State University",
+  "country": "UA",
+  "website": "http://www.sumdu.edu.ua/",
+  "offers": [
+   {
+    "name": "Counselling (Психологічна служба)",
+    "category": "health",
+    "summary": "Free psychological counselling service staffed by qualified practising psychologists.",
+    "who": "Students, postgraduate students, faculty, and staff of SumDU",
+    "how": "Contact the Psychological Service of Sumy State University.",
+    "limits": "Max 8 individual sessions per person per academic year; free for SumDU students, postgraduates, faculty, and staff (others pay by contract).",
+    "source": "https://sumdu.edu.ua/info_stud/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/UA/uzhhorod-national-university.toml",
   "name": "Uzhhorod National University",
   "country": "UA",
@@ -75371,6 +79362,32 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/UA/yaroslav-mudryi-national-law-university.toml",
+  "name": "Yaroslav Mudryi National Law University",
+  "country": "UA",
+  "website": "https://nlu.edu.ua/",
+  "offers": [
+   {
+    "name": "Counselling (Психологічна служба)",
+    "category": "health",
+    "summary": "Free, confidential, and anonymous psychological consultations with the college's practising psychologist.",
+    "who": "Students of Poltava Vocational College (NLU)",
+    "how": "Contact the college Psychological Service.",
+    "limits": "At Poltava Vocational College branch.",
+    "source": "https://nlu.edu.ua/instytuty-fakultety/poltavskyj-fahovyj-koledzh/informacziya-dlya-studentiv/psyhologichna-sluzhba/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -116437,6 +120454,32 @@
   ]
  },
  {
+  "file": "schools/US/howard-college.toml",
+  "name": "Howard College",
+  "country": "US",
+  "website": "http://www.howardcollege.edu/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential short-term personal counselling for stress, anxiety, depression, and emotional challenges.",
+    "who": "Current qualified Howard College students",
+    "how": "Contact Big Spring: (432) 264-5029 or (432) 264-5646; San Angelo: (325) 481-8300 ext. 3307 (lhubbard@howardcollege.edu).",
+    "limits": "Short-term basis; students must be qualified to begin services.",
+    "source": "https://howardcollege.edu/come-to-howard-college/advising/personal-counseling.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/howard-community-college.toml",
   "name": "Howard Community College",
   "country": "US",
@@ -126909,6 +130952,48 @@
   ]
  },
  {
+  "file": "schools/US/louisiana-delta-community-college.toml",
+  "name": "Louisiana Delta Community College",
+  "country": "US",
+  "website": "http://www.ladelta.edu/",
+  "offers": [
+   {
+    "name": "Shine Like a Knight Clothing Closet",
+    "category": "other",
+    "summary": "Professional attire for job interviews, internships, and networking events.",
+    "who": "Louisiana Delta Community College students",
+    "how": "Access the closet through LDCC Student Retention and Engagement.",
+    "source": "https://www.ladelta.edu/academics/student-resources/student-retention-and-engagement",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "LDCC Promise Pantry",
+    "category": "food",
+    "summary": "Campus food pantry providing perishable and non-perishable necessities.",
+    "who": "LDCC students and campus community",
+    "how": "Visit the Promise Pantry via LDCC Student Retention and Engagement.",
+    "source": "https://www.ladelta.edu/academics/student-resources/student-retention-and-engagement",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "food"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/louisiana-state-university-at-alexandria.toml",
   "name": "Louisiana State University at Alexandria",
   "country": "US",
@@ -136769,6 +140854,48 @@
   ]
  },
  {
+  "file": "schools/US/moreno-valley-college.toml",
+  "name": "Moreno Valley College",
+  "country": "US",
+  "website": "http://www.mvc.edu/",
+  "offers": [
+   {
+    "name": "Tutoring",
+    "category": "learning",
+    "summary": "Free tutoring and study groups at the Academic Success Center.",
+    "who": "Moreno Valley College students",
+    "how": "Access the Academic Success Center through the MVC online resources page.",
+    "source": "https://www.mvc.edu/student-support/academic-support/online-resources.php",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Library workshops",
+    "category": "learning",
+    "summary": "Free workshops covering information search, library resources, and citing sources, offered in person and online.",
+    "who": "Moreno Valley College students",
+    "how": "Register via the Library workshops page.",
+    "source": "https://www.mvc.edu/student-support/library/students.php",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/morningside-university.toml",
   "name": "Morningside University",
   "country": "US",
@@ -136831,6 +140958,49 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/morris-college.toml",
+  "name": "Morris College",
+  "country": "US",
+  "website": "https://www.morris.edu/",
+  "offers": [
+   {
+    "name": "Campus gym",
+    "category": "other",
+    "summary": "Free access to the Student Health & Wellness Center with free weights, Nautilus machines, StarTrac cardio equipment, and group fitness classes.",
+    "who": "All enrolled Morris College students, faculty, and staff",
+    "how": "Visit the Student Health & Wellness Center on campus.",
+    "source": "https://www.morris.edu/campus-life/student-services/student-health-and-wellness-center/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential counselling for personal, social, academic, and career concerns.",
+    "who": "All members of the Morris College campus community",
+    "how": "Visit 2nd floor of Mable K. Howard building (Mon–Fri, 9:00 a.m.–5:00 p.m.), walk-in or by appointment.",
+    "limits": "Monday to Friday, 9:00 a.m. to 5:00 p.m.",
+    "source": "https://www.morris.edu/campus-life/student-services/counseling-center/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -137491,6 +141661,85 @@
   ]
  },
  {
+  "file": "schools/US/mountain-empire-community-college.toml",
+  "name": "Mountain Empire Community College",
+  "country": "US",
+  "website": "http://www.mecc.edu/",
+  "offers": [
+   {
+    "name": "LastPass Premium",
+    "category": "software",
+    "summary": "LastPass Premium password manager vault for storing usernames and passwords securely.",
+    "who": "Currently enrolled MECC students",
+    "how": "Sign up using the LastPass link on the MECC student resources page.",
+    "limits": "Currently enrolled students only.",
+    "source": "https://www.mecc.edu/student-resources",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "TRIO Student Support Services",
+    "category": "learning",
+    "summary": "Federally funded academic support and advising services for qualifying students.",
+    "who": "Qualifying MECC students",
+    "how": "Apply through TRIO Student Support Services at MECC.",
+    "limits": "Federal eligibility criteria apply.",
+    "source": "https://www.mecc.edu/student-resources",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Interlibrary loans (Wampler Library)",
+    "category": "library",
+    "summary": "Books and magazine articles borrowed from other libraries with all fees covered by Wampler Library.",
+    "who": "MECC students, faculty, and staff",
+    "how": "Submit an interlibrary loan request through Wampler Library.",
+    "limits": "Request at least two weeks before assignment due date.",
+    "source": "https://www.mecc.edu/library",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "books-library"
+    ]
+   },
+   {
+    "name": "Tutoring (The Learning Center)",
+    "category": "learning",
+    "summary": "Tutoring, supplemental instruction, and academic assistance for students outside the TRIO SSS program.",
+    "who": "MECC students not enrolled in TRIO SSS",
+    "how": "Visit The Learning Center on the second floor of Godwin Hall.",
+    "source": "https://www.mecc.edu/student-support",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/mountwest-community-and-technical-college.toml",
   "name": "Mountwest Community and Technical College",
   "country": "US",
@@ -138035,6 +142284,50 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/nassau-community-college.toml",
+  "name": "Nassau Community College",
+  "country": "US",
+  "website": "http://www.ncc.edu/",
+  "offers": [
+   {
+    "name": "Workshops",
+    "category": "learning",
+    "summary": "Free workshops covering health, finances, academics, careers, and other student topics.",
+    "who": "NCC students",
+    "how": "Join workshops listed on the NCC student life page.",
+    "source": "https://www.ncc.edu/studentlife/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Museum and gallery trips",
+    "category": "culture",
+    "summary": "Free bus field trips each semester to museum and gallery exhibits in NYC and Long Island, organized by the Art Club.",
+    "who": "NCC students",
+    "how": "Join via the NCC Art Club.",
+    "limits": "Offered each semester.",
+    "source": "https://www.ncc.edu/studentlife/clubs_and_organizations.shtml",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "fun-culture"
     ]
    }
   ]
@@ -145203,6 +149496,50 @@
   ]
  },
  {
+  "file": "schools/US/oklahoma-christian-university.toml",
+  "name": "Oklahoma Christian University",
+  "country": "US",
+  "website": "http://www.oc.edu/",
+  "offers": [
+   {
+    "name": "Group therapy (Counseling Center)",
+    "category": "health",
+    "summary": "Confidential therapy and psychoeducation groups (anxiety, depression, relationships, addiction, autism support, etc.).",
+    "who": "Currently enrolled Oklahoma Christian University students",
+    "how": "Book through the Counseling Center online form at the start of the semester.",
+    "limits": "Typically open to new participants at semester start; most groups are free.",
+    "source": "https://www.oc.edu/student-life/mental-health/counseling",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Relaxation Room (massage chairs)",
+    "category": "health",
+    "summary": "Private 20-minute massage chair session with ambient lighting, aromatherapy, and calming sounds (also crisis sessions free).",
+    "who": "OC students, faculty, and staff",
+    "how": "Reserve a time slot through the Counseling Center reservation form.",
+    "limits": "20-minute sessions.",
+    "source": "https://www.oc.edu/student-life/mental-health/counseling",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/oklahoma-city-community-college.toml",
   "name": "Oklahoma City Community College",
   "country": "US",
@@ -148660,6 +152997,32 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/piedmont-virginia-community-college.toml",
+  "name": "Piedmont Virginia Community College",
+  "country": "US",
+  "website": "http://www.pvcc.edu/",
+  "offers": [
+   {
+    "name": "Interlibrary loan",
+    "category": "library",
+    "summary": "Books shipped to Jessup Library and articles delivered electronically from other libraries.",
+    "who": "PVCC students (incl. dual enrollment, Workforce, TJACE), faculty, staff",
+    "how": "Submit the Interlibrary Loan Request form after checking library search.",
+    "limits": "Max 6 articles and 3 books at once; college research only (no textbooks/required course texts); Mary Baldwin/ODU students email reference@pvcc.edu.",
+    "source": "https://www.pvcc.edu/student-services/library/interlibrary-loan-request",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
     },
     "groups": [
      "books-library"
@@ -152818,6 +157181,48 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/riverside-city-college.toml",
+  "name": "Riverside City College",
+  "country": "US",
+  "website": "http://www.rcc.edu/",
+  "offers": [
+   {
+    "name": "Tutoring (Center for Communication Excellence)",
+    "category": "learning",
+    "summary": "Free tutoring from student tutors to help improve communication skills.",
+    "who": "RCC students",
+    "how": "Visit the Center for Communication Excellence (CCE) at RCC.",
+    "source": "https://www.rcc.edu/student-support/academic-support.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Bus pass (RTA)",
+    "category": "transport",
+    "summary": "Free RTA bus pass for commuting to campus.",
+    "who": "RCC students",
+    "how": "Use the student knowledge / bus pass resources on the RCC website.",
+    "source": "https://www.rcc.edu/become-a-student/student-knowledge.html",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -160478,6 +164883,49 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/south-louisiana-community-college.toml",
+  "name": "South Louisiana Community College",
+  "country": "US",
+  "website": "http://www.solacc.edu/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free psychological counselling and support for academic and personal goals, including during breaks for continuously enrolled students.",
+    "who": "Enrolled SoLAcc students",
+    "how": "Call 337-521-9092 or submit the Student Referral Care Form.",
+    "limits": "Available during breaks only when continuously enrolled.",
+    "source": "https://www.solacc.edu/students/services/counseling",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Tutoring",
+    "category": "learning",
+    "summary": "Free in-person and online tutoring in specific subjects, writing, and technology through the Academic Success Center.",
+    "who": "SoLAcc students",
+    "how": "Schedule an appointment through ConexEd or visit the Academic Success Center.",
+    "source": "https://www.solacc.edu/students",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "help-with-classes"
     ]
    }
   ]
@@ -174018,6 +178466,32 @@
   ]
  },
  {
+  "file": "schools/US/university-of-arkansas-fort-smith.toml",
+  "name": "University of Arkansas - Fort Smith",
+  "country": "US",
+  "website": "http://www.uafs.edu/",
+  "offers": [
+   {
+    "name": "Student Counseling Center",
+    "category": "health",
+    "summary": "Up to 8 individual mental health counseling sessions per year with campus professionals.",
+    "who": "Enrolled UAFS credit students (incl. UAF Engineering & ROTC)",
+    "how": "Contact the UAFS Student Counseling Center to book an appointment.",
+    "limits": "8 sessions/year; concurrent/WATC students, faculty, and staff not eligible.",
+    "source": "https://uafs.edu/student-life/health-and-wellness/counseling-center.php",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/university-of-arkansas-grantham.toml",
   "name": "University of Arkansas Grantham",
   "country": "US",
@@ -174057,6 +178531,31 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/university-of-arkansas-hope-texarkana.toml",
+  "name": "University of Arkansas Hope-Texarkana",
+  "country": "US",
+  "website": "https://www.uaht.edu/",
+  "offers": [
+   {
+    "name": "Uwill teletherapy and wellness",
+    "category": "health",
+    "summary": "Immediate teletherapy, 24/7/365 crisis support (833.646.1526), and on-demand yoga/meditation/mindfulness.",
+    "who": "UAHT students",
+    "how": "Create a profile on the Uwill online platform.",
+    "source": "https://www.uaht.edu/student-services/counseling.php",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -176776,6 +181275,32 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/university-of-holy-cross.toml",
+  "name": "University of Holy Cross",
+  "country": "US",
+  "website": "https://uhcno.edu/",
+  "offers": [
+   {
+    "name": "Campus copy credit ($10) and scanning",
+    "category": "other",
+    "summary": "$10 semester copy/print credit ($0.05 B&W, $0.15 color), free scanning, hole punching, and stapling.",
+    "who": "All University of Holy Cross students",
+    "how": "Use campus copiers with your current student ID or valid UHC email.",
+    "limits": "$10.00 credit per semester.",
+    "source": "https://uhcno.edu/it/copiers.php",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -183507,6 +188032,32 @@
   ]
  },
  {
+  "file": "schools/US/university-of-tennessee-martin.toml",
+  "name": "University of Tennessee, Martin",
+  "country": "US",
+  "website": "http://www.utm.edu/",
+  "offers": [
+   {
+    "name": "Home game tickets",
+    "category": "culture",
+    "summary": "Free student admission to regular-season Skyhawk NCAA Division I home athletic games.",
+    "who": "UT Martin students",
+    "how": "Attend regular-season home games.",
+    "limits": "Regular-season home games only.",
+    "source": "https://www.utm.edu/campus-life/",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/university-of-texas-at-el-paso.toml",
   "name": "University of Texas at El Paso",
   "country": "US",
@@ -189113,6 +193664,50 @@
   ]
  },
  {
+  "file": "schools/US/washington-college.toml",
+  "name": "Washington College",
+  "country": "US",
+  "website": "http://www.washcoll.edu/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free download of Microsoft Office 365 Pro on up to five personal devices.",
+    "who": "Full-time Washington College students",
+    "how": "Download using your Washington College account.",
+    "limits": "Full-time students only; up to five personal devices.",
+    "source": "https://www.washcoll.edu/offices/oit/laptops.php",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential counselling with licensed counsellors for stress, academic pressures, relationships, and mental health concerns.",
+    "who": "Washington College students",
+    "how": "Contact the Counseling Center.",
+    "limits": "Short-term, solution-focused counseling only; psychiatric evaluation/treatment is fee-based ($101 initial visit, $51 follow-up).",
+    "source": "https://www.washcoll.edu/student-support/counseling/index.php",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/US/washington-state-university.toml",
   "name": "Washington State University",
   "country": "US",
@@ -189826,6 +194421,32 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/US/weatherford-college.toml",
+  "name": "Weatherford College",
+  "country": "US",
+  "website": "http://www.wc.edu/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free short-term counselling and therapy for Weatherford College students.",
+    "who": "Weatherford College students",
+    "how": "Call 817-598-6246, email counseling@wc.edu, or visit Coyote Care Clinic (lower level of LART).",
+    "limits": "Short-term counselling and therapy.",
+    "source": "https://wc.edu/campus-life/health-wellness.php",
+    "checked": "2027-01-01",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-01"
     },
     "groups": [
      "health"

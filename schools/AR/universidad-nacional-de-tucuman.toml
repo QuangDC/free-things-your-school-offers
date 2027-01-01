@@ -1,0 +1,14 @@
+name = "Universidad Nacional de Tucumán"
+country = "AR"
+website = "http://www.unt.edu.ar/"
+
+[[offers]]
+name = "Onboarding & levelling programme (PAI)"
+category = "learning"
+summary = "Free, virtual, asynchronous programme helping incoming students build reading, writing, and digital/AI literacy skills from day one."
+who = "Incoming UNT students"
+how = "Access through the PAI UNT 2027 virtual classroom."
+limits = "Virtual and asynchronous; designed for incoming students."
+source = "https://medios.unt.edu.ar/2026/12/14/lanzamiento-oficial-del-pai-un-programa-gratuito-para-acompanar-a-los-ingresantes-desde-el-primer-dia/"
+checked = 2027-01-01
+found_by = "script"

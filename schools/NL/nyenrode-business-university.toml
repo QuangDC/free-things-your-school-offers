@@ -1,0 +1,13 @@
+name = "Nyenrode Business University"
+country = "NL"
+website = "https://www.nyenrode.nl/"
+
+[[offers]]
+name = "Het Financieele Dagblad"
+category = "news"
+summary = "Free access to Het Financieele Dagblad news, analysis, and opinion on politics, economics, business, and technology."
+who = "Nyenrode students and employees"
+how = "Access through the Nyenrode Library information sources page."
+source = "https://www.nyenrode.nl/en/information/library/information-sources?page=2"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "An-Najah National University"
+country = "PS"
+website = "http://www.najah.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential psychological counselling for personal and social issues, anxiety, depression, and crisis intervention."
+who = "All An-Najah National University students"
+how = "Contact the university's psychological and counselling services."
+limits = "Confidential."
+source = "https://www.najah.edu/en/about/sustainability/health-wellbeing-outreach/health-care-services/psychological-and-counseling-services/"
+checked = 2027-01-01
+found_by = "script"

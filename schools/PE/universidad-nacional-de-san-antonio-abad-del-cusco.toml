@@ -1,0 +1,13 @@
+name = "Universidad Nacional de San Antonio Abad del Cusco"
+country = "PE"
+website = "http://www.unsaac.edu.pe/"
+
+[[offers]]
+name = "Pharmacy service (Servicio de Farmacia)"
+category = "health"
+summary = "Free medication dispensing and guidance on medication use provided by a licensed pharmacist."
+who = "UNSAAC university community"
+how = "Visit the Centro Universitario de Salud (Ciudad Universitaria Perayoc) or call 224181 ext. 1440 / 989415000."
+source = "https://www.unsaac.edu.pe/centro-universitario-de-salud/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Wroclaw Akademia Biznesu"
+country = "PL"
+website = "https://wab.edu.pl/"
+
+[[offers]]
+name = "Psychological consultations (Konsultacje psychologiczne)"
+category = "health"
+summary = "Psychological support for stress, academic issues, and everyday difficulties with the university psychologist."
+who = "All WAB students"
+how = "Email the psychologist (Aleksandra Publicewicz) to schedule an appointment."
+source = "https://wab.edu.pl/dla-studenta/wsparcie-dla-studentow/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Pakistan
 
-**13 offers · 12 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**14 offers · 13 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -10,6 +10,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Forman Christian College](PK/forman-christian-college.md)** · 1 offer
 - **[Government Post Graduate College Sahiwal](PK/government-post-graduate-college-sahiwal.md)** · 1 offer
 - **[Government Sadiq College Women University](PK/government-sadiq-college-women-university.md)** · 1 offer
+- **[Iqra University](PK/iqra-university.md)** · 1 offer
 - **[Lasbela University of Agriculture, Water and Marine Science](PK/lasbela-university-of-agriculture-water-and-marine-science.md)** · 1 offer, 1 software and subscriptions
 - **[National Defence University](PK/national-defence-university.md)** · 1 offer
 - **[National University of Modern Languages](PK/national-university-of-modern-languages.md)** · 1 offer

@@ -1,0 +1,25 @@
+name = "Oklahoma Christian University"
+country = "US"
+website = "http://www.oc.edu/"
+
+[[offers]]
+name = "Group therapy (Counseling Center)"
+category = "health"
+summary = "Confidential therapy and psychoeducation groups (anxiety, depression, relationships, addiction, autism support, etc.)."
+who = "Currently enrolled Oklahoma Christian University students"
+how = "Book through the Counseling Center online form at the start of the semester."
+limits = "Typically open to new participants at semester start; most groups are free."
+source = "https://www.oc.edu/student-life/mental-health/counseling"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Relaxation Room (massage chairs)"
+category = "health"
+summary = "Private 20-minute massage chair session with ambient lighting, aromatherapy, and calming sounds (also crisis sessions free)."
+who = "OC students, faculty, and staff"
+how = "Reserve a time slot through the Counseling Center reservation form."
+limits = "20-minute sessions."
+source = "https://www.oc.edu/student-life/mental-health/counseling"
+checked = 2027-01-01
+found_by = "script"

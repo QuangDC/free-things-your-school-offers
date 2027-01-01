@@ -1,0 +1,14 @@
+name = "University of Patras"
+country = "GR"
+website = "https://www.upatras.gr/"
+
+[[offers]]
+name = "Student meals (Δωρεάν σίτιση)"
+category = "food"
+summary = "Free student dining programme administered by the Department of Catering and Benefits."
+who = "Eligible University of Patras students"
+how = "Apply/check eligibility via the Student Welfare Directorate (Διεύθυνση Φοιτητικής Μέριμνας)."
+limits = "Subject to applicable eligibility provisions."
+source = "https://www.upatras.gr/upatras/administrative-services/general-directorate-of-financial-and-student-care-services/diefthynsi-foititikis-merimnas/"
+checked = 2027-01-01
+found_by = "script"

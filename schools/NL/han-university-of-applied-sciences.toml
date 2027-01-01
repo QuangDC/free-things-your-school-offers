@@ -1,0 +1,25 @@
+name = "HAN University of Applied Sciences"
+country = "NL"
+website = "https://www.hanuniversity.com/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of Microsoft Office 365 along with student email, Teams, and OneDrive."
+who = "HAN University of Applied Sciences students"
+how = "Log in at Office365.han.nl using your HANaccount and Microsoft Authenticator."
+limits = "Requires a HANaccount (active enrollment)."
+source = "https://www.hanuniversity.com/en/study-and-living/studying-at-han/online-services/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Social Dutch course"
+category = "learning"
+summary = "Free introductory course teaching practical everyday Dutch and culture over 8 two-hour sessions."
+who = "HAN students"
+how = "Sign up on HAN Insite once you have a HAN account; contact studentsupportcenter@han.nl with questions."
+limits = "8 sessions of 2 hours each."
+source = "https://www.hanuniversity.com/en/study-and-living/studying-at-han/student-services/"
+checked = 2027-01-01
+found_by = "script"

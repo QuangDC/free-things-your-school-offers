@@ -1,10 +1,12 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Slovakia
 
-**16 offers · 7 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**18 offers · 9 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
+- **[Academy of Arts in Banská Bystrica](SK/academy-of-arts-in-banska-bystrica.md)** · 1 offer
+- **[Constantine the Philosopher University in Nitra](SK/constantine-the-philosopher-university-in-nitra.md)** · 1 offer, 1 software and subscriptions
 - **[Pavol Jozef Safarik University in Kosice](SK/pavol-jozef-safarik-university-in-kosice.md)** · 1 offer, 1 software and subscriptions
 - **[Slovak University of Technology in Bratislava](SK/slovak-university-of-technology-in-bratislava.md)** · 8 offers, 8 software and subscriptions
 - **[St. Elizabeth’s College of Health and Social Sciences in Bratislava](SK/st-elizabeths-college-of-health-and-social-sciences-in-bratislava.md)** · 1 offer

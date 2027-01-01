@@ -1,0 +1,14 @@
+name = "Universitas Islam Indonesia"
+country = "ID"
+website = "http://www.uii.ac.id/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Full access to Word, Excel, PowerPoint, and other Office 365 desktop and web apps."
+who = "Universitas Islam Indonesia email account holders"
+how = "Log in at office.uii.ac.id with your UII email and install Microsoft 365 apps."
+limits = "Requires UII email account."
+source = "https://bsi.uii.ac.id/office-365/"
+checked = 2027-01-01
+found_by = "script"

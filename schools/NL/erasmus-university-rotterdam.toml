@@ -1,0 +1,13 @@
+name = "Erasmus University Rotterdam"
+country = "NL"
+website = "https://www.eur.nl/"
+
+[[offers]]
+name = "ROOM student wellbeing app"
+category = "health"
+summary = "Evidence-based personal development app for stress management, emotion insight, and resilience (mindfulness, ACT, CBT)."
+who = "All Erasmus University Rotterdam students and employees"
+how = "Download ROOM from the Apple App Store or Google Play Store."
+source = "https://www.eur.nl/en/education/study-rotterdam/student-wellbeing/room-grow"
+checked = 2027-01-01
+found_by = "script"

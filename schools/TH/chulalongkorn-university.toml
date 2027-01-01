@@ -1,0 +1,14 @@
+name = "Chulalongkorn University"
+country = "TH"
+website = "https://www.chula.ac.th/"
+
+[[offers]]
+name = "CU Shuttle Bus (CU Pop Bus)"
+category = "transport"
+summary = "Electric shuttle buses operating around Chulalongkorn University campuses (Mon–Sat, 07:00–19:00)."
+who = "Chulalongkorn University students, faculty, and staff"
+how = "Board at campus CU Shuttle Bus stops along the listed routes."
+limits = "Saturday service operates on lines 1 and 2 only."
+source = "https://www.chula.ac.th/about/green-university/cu-shuttle-bus/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,35 @@
+name = "Zurich University of Applied Sciences (ZHAW)"
+country = "CH"
+website = "https://www.zhaw.ch/"
+
+[[offers]]
+name = "Student advising (Beratung im Studium)"
+category = "other"
+summary = "Confidential, free general study advising and support in difficult situations."
+who = "ZHAW students"
+how = "Contact the ZHAW advising team."
+limits = "Bound by confidentiality."
+source = "https://www.zhaw.ch/de/studium/waehrend-des-studiums/beratung"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "CV check (kostenloser CV-Check)"
+category = "career"
+summary = "Free CV review as part of ZHAW Career Services advising for students preparing to graduate."
+who = "ZHAW students"
+how = "Contact ZHAW Career Services at www.zhaw.ch/careerservices."
+source = "https://www.zhaw.ch/de/studium/waehrend-des-studiums/beratung"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Psychologische Beratung)"
+category = "health"
+summary = "Confidential psychological counselling and coaching for study issues, anxiety, depression, addiction, or personal challenges; in person, phone, or video."
+who = "ZHAW students"
+how = "Book an appointment online or call +41 58 934 83 30."
+limits = "First five sessions are free."
+source = "https://www.zhaw.ch/de/studium/waehrend-des-studiums/beratung/coaching-und-psychologische-beratung"
+checked = 2027-01-01
+found_by = "script"

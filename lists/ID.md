@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Indonesia
 
-**31 offers · 30 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**34 offers · 33 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -20,13 +20,16 @@ Press a school to see what it offers, sorted by field of study.
 - **[Surabaya Shipbuilding State Polytechnic](ID/surabaya-shipbuilding-state-polytechnic.md)** · 1 offer
 - **[Universitas Bina Insani](ID/universitas-bina-insani.md)** · 1 offer
 - **[Universitas Dinamika](ID/universitas-dinamika.md)** · 1 offer, 1 software and subscriptions
+- **[Universitas Islam Indonesia](ID/universitas-islam-indonesia.md)** · 1 offer, 1 software and subscriptions
 - **[Universitas Islam Negeri Walisongo](ID/universitas-islam-negeri-walisongo.md)** · 1 offer
 - **[Universitas Islam Sultan Agung](ID/universitas-islam-sultan-agung.md)** · 1 offer
+- **[Universitas Jember](ID/universitas-jember.md)** · 1 offer
 - **[Universitas Kristen Cipta Wacana](ID/universitas-kristen-cipta-wacana.md)** · 1 offer
 - **[Universitas Muhammadiyah Bengkulu](ID/universitas-muhammadiyah-bengkulu.md)** · 1 offer
 - **[Universitas Muhammadiyah Makassar](ID/universitas-muhammadiyah-makassar.md)** · 1 offer
 - **[Universitas Muhammadiyah Palu](ID/universitas-muhammadiyah-palu.md)** · 1 offer
 - **[Universitas Muslim Indonesia](ID/universitas-muslim-indonesia.md)** · 1 offer
+- **[Universitas Negeri Gorontalo](ID/universitas-negeri-gorontalo.md)** · 1 offer
 - **[Universitas Negeri Surabaya](ID/universitas-negeri-surabaya.md)** · 1 offer
 - **[Universitas Pancasakti Tegal](ID/universitas-pancasakti-tegal.md)** · 1 offer
 - **[Universitas Pembangunan Nasional "Veteran" Yogyakarta](ID/universitas-pembangunan-nasional-veteran-yogyakarta.md)** · 1 offer

@@ -1,0 +1,14 @@
+name = "The Hong Kong University of Science and Technology"
+country = "HK"
+website = "https://hkust.edu.hk/"
+
+[[offers]]
+name = "Campus software (Application Setup Advisor)"
+category = "software"
+summary = "Campus-wide software applications provided free of charge under the Microsoft Campus Agreement and other university licences."
+who = "HKUST students and staff"
+how = "Log in to the Application Setup Advisor (ITSO) and follow the download steps."
+limits = "MSCA software is licensed for University-owned or leased computers for teaching, research, and admin use."
+source = "https://itso.hkust.edu.hk/services/general-it-services/procurement-licensing/download"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "University of Tennessee, Martin"
+country = "US"
+website = "http://www.utm.edu/"
+
+[[offers]]
+name = "Home game tickets"
+category = "culture"
+summary = "Free student admission to regular-season Skyhawk NCAA Division I home athletic games."
+who = "UT Martin students"
+how = "Attend regular-season home games."
+limits = "Regular-season home games only."
+source = "https://www.utm.edu/campus-life/"
+checked = 2027-01-01
+found_by = "script"

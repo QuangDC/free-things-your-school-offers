@@ -1,0 +1,14 @@
+name = "Al Akhawayn University"
+country = "MA"
+website = "http://www.aui.ma/"
+
+[[offers]]
+name = "Counseling services"
+category = "health"
+summary = "Confidential individual or group counseling and referral to the campus psychiatrist (Mondays), plus same-day emergency support."
+who = "Al Akhawayn University students, faculty, and staff"
+how = "Contact the counselor (Building 26, ground floor) to schedule an initial interview."
+limits = "Confidentiality exceptions apply if clear danger to self or others."
+source = "https://aui.ma/counseling-services"
+checked = 2027-01-01
+found_by = "script"

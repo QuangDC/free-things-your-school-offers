@@ -1,0 +1,23 @@
+name = "Moreno Valley College"
+country = "US"
+website = "http://www.mvc.edu/"
+
+[[offers]]
+name = "Tutoring"
+category = "learning"
+summary = "Free tutoring and study groups at the Academic Success Center."
+who = "Moreno Valley College students"
+how = "Access the Academic Success Center through the MVC online resources page."
+source = "https://www.mvc.edu/student-support/academic-support/online-resources.php"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Library workshops"
+category = "learning"
+summary = "Free workshops covering information search, library resources, and citing sources, offered in person and online."
+who = "Moreno Valley College students"
+how = "Register via the Library workshops page."
+source = "https://www.mvc.edu/student-support/library/students.php"
+checked = 2027-01-01
+found_by = "script"

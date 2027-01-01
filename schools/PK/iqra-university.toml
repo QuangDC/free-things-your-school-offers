@@ -1,0 +1,14 @@
+name = "Iqra University"
+country = "PK"
+website = "http://www.iqra.edu.pk/"
+
+[[offers]]
+name = "Engineering Book Bank"
+category = "library"
+summary = "Book Bank allowing Engineering students to borrow up to 3 textbooks per semester."
+who = "Iqra University Engineering students"
+how = "Issue books through the Information Resource Center (IRC)."
+limits = "3 books per semester; Engineering students (Business Admin planned)."
+source = "https://iqra.edu.pk/information-resource-center-irc/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Anton de Kom University of Suriname"
+country = "SR"
+website = "http://www.uvs.edu/"
+
+[[offers]]
+name = "Volleyball court and outdoor gym (openluchtfitnessruimte)"
+category = "other"
+summary = "Free access to campus sports facilities including a volleyball court and an outdoor fitness area."
+who = "Anton de Kom University of Suriname students"
+how = "Use the outdoor sports facilities on campus."
+source = "https://www.uvs.edu/studie/studentenhuisvesting/"
+checked = 2027-01-01
+found_by = "script"

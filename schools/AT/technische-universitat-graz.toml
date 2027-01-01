@@ -1,0 +1,14 @@
+name = "Technische Universität Graz"
+country = "AT"
+website = "http://www.tugraz.at/"
+
+[[offers]]
+name = "Prep courses (Vorbereitungskurse)"
+category = "learning"
+summary = "Free preparatory courses before starting studies, including Fit4Math online (iMooX) and in person in September."
+who = "Incoming TU Graz students"
+how = "Complete online via iMooX.at and register for in-person courses via TUGRAZonline."
+limits = "Fit4Math runs online from August and on campus in September."
+source = "https://www.tugraz.at/studium/studieren-an-der-tu-graz/studienanfaengerinnen-und-studienanfaenger/informationen-zum-studienstart"
+checked = 2027-01-01
+found_by = "script"

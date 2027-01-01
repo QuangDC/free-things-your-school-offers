@@ -1,0 +1,14 @@
+name = "Al-Quds University - The Arab University in Jerusalem"
+country = "PS"
+website = "http://www.alquds.edu/"
+
+[[offers]]
+name = "Health care"
+category = "health"
+summary = "Free, confidential medical clinic appointments with registered nurses and a doctor; walk-ins welcome and same-day urgent care available."
+who = "Al-Quds University students and employees"
+how = "Visit AQU-Health Complex Building (Abu Dies Main Campus) or call 0595-318-345 for urgent/after-hours care."
+limits = "Open Saturday to Wednesday, 8:00 a.m. to 4:00 p.m.; doctor available 9:00 a.m. to 4:00 p.m."
+source = "https://www.alquds.edu/en/administration/medical-clinic/"
+checked = 2027-01-01
+found_by = "script"

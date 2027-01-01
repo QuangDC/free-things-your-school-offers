@@ -1,0 +1,24 @@
+name = "Nassau Community College"
+country = "US"
+website = "http://www.ncc.edu/"
+
+[[offers]]
+name = "Workshops"
+category = "learning"
+summary = "Free workshops covering health, finances, academics, careers, and other student topics."
+who = "NCC students"
+how = "Join workshops listed on the NCC student life page."
+source = "https://www.ncc.edu/studentlife/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Museum and gallery trips"
+category = "culture"
+summary = "Free bus field trips each semester to museum and gallery exhibits in NYC and Long Island, organized by the Art Club."
+who = "NCC students"
+how = "Join via the NCC Art Club."
+limits = "Offered each semester."
+source = "https://www.ncc.edu/studentlife/clubs_and_organizations.shtml"
+checked = 2027-01-01
+found_by = "script"

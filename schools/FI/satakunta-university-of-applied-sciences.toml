@@ -1,0 +1,25 @@
+name = "Satakunta University of Applied Sciences"
+country = "FI"
+website = "http://www.samk.fi/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 package (Outlook, Word, Excel, OneDrive) to download and install on personal computers for the duration of studies."
+who = "SAMK degree students"
+how = "Sign in at www.samk.fi -> Oikopolut -> M365 -> Install and more using your SAMK-ID."
+limits = "Valid during studies; requires MFA via Microsoft Authenticator."
+source = "https://www.samk.fi/opiskelijalle/uudet-tutkinto-opiskelijat/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Required vaccinations (maksuttomia)"
+category = "health"
+summary = "Free required vaccinations for clinical/care work provided through FSHS (YTHS)."
+who = "SAMK social and health care students"
+how = "Check YTHS vaccination instructions and bring a copy of your vaccination certificate at the start of studies."
+limits = "Social and health care students only; degree students must pay the mandatory semester FSHS (YTHS) student healthcare fee."
+source = "https://www.samk.fi/opiskelijalle/uudet-tutkinto-opiskelijat/"
+checked = 2027-01-01
+found_by = "script"

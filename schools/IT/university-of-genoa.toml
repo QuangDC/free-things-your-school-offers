@@ -1,0 +1,25 @@
+name = "University of Genoa"
+country = "IT"
+website = "http://www.unige.it/"
+
+[[offers]]
+name = "MATLAB online training courses"
+category = "learning"
+summary = "Online MathWorks training courses with completion certificates, included with the campus MATLAB license."
+who = "University of Genoa students, staff, and faculty"
+how = "Sign in on MathWorks with your UNIGEPASS-linked MATLAB license."
+limits = "Requires annual license reactivation."
+source = "https://ict.unige.it/matlab"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "UniGe Print credit and free scanning"
+category = "other"
+summary = "Annual €12 print/copy credit (300 A4 B&W pages) plus free scanning to email or Google Drive."
+who = "University of Genoa students"
+how = "Authenticate at campus multifunction printers with UniGePASS."
+limits = "€12/year credit; additional usage must be topped up via UnigeShop."
+source = "https://unige.it/studenti/unigeprint"
+checked = 2027-01-01
+found_by = "script"

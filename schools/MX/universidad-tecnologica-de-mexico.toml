@@ -1,0 +1,36 @@
+name = "Universidad Tecnológica de México"
+country = "MX"
+website = "http://www.unitec.mx/"
+
+[[offers]]
+name = "Coursera certifications"
+category = "learning"
+summary = "Professional Coursera certifications included in the study plan at no extra cost (up to 3 for bachelor's, 1 for master's)."
+who = "Enrolled UNITEC bachelor's and master's students"
+how = "Included as part of your study plan regardless of modality."
+limits = "Up to 3 professional certifications in bachelor's and 1 in master's; restrictions apply."
+source = "https://www.unitec.mx/ingenieria-en-sistemas-de-software/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Tutoring (CADE)"
+category = "learning"
+summary = "Unlimited free academic tutoring and study-skills help from CADE teachers to clarify doubts and improve grades."
+who = "UNITEC students and community"
+how = "Visit the CADE centre on your campus."
+limits = "Does not replace regular classes; unlimited sessions."
+source = "https://www.unitec.mx/comunidad/apoyo-al-desarrollo-estudiantil/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling (CADE Orientación)"
+category = "health"
+summary = "Free, personalized coaching for family, relationship, or emotional issues affecting academic performance."
+who = "UNITEC students and community"
+how = "Visit the CADE centre on your campus."
+limits = "Unlimited sessions."
+source = "https://www.unitec.mx/comunidad/apoyo-al-desarrollo-estudiantil/"
+checked = 2027-01-01
+found_by = "script"

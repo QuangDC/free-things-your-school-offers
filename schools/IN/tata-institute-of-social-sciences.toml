@@ -1,0 +1,14 @@
+name = "Tata Institute of Social Sciences"
+country = "IN"
+website = "https://www.tiss.ac.in/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free counselling sessions with Institute counsellors, currently held online."
+who = "TISS students and staff"
+how = "Contact the Counselling Centre (Main Campus Health Centre or Naoroji Campus Hostel No. 5)."
+limits = "Monday to Saturday, 11:30 a.m. to 7:30 p.m.; counsellors do not prescribe medication."
+source = "https://tiss.ac.in/view/6/counselling-centre/faqs-about-counselling/"
+checked = 2027-01-01
+found_by = "script"

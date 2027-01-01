@@ -1,0 +1,13 @@
+name = "Kharkiv National Automobile and Highway University"
+country = "UA"
+website = "http://www.khadi.kharkov.ua/"
+
+[[offers]]
+name = "Counselling (консультації з психологом)"
+category = "health"
+summary = "Free, anonymous psychological consultations available offline or online."
+who = "KhADI students"
+how = "Access through the university psychological support service."
+source = "https://www.khadi.kharkov.ua/students/20-poliklinika-medichnii-centr/psikhologichnii-suprovid-studentiv-u-vnz/"
+checked = 2027-01-01
+found_by = "script"

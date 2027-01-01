@@ -1,0 +1,14 @@
+name = "University of Basilicata"
+country = "IT"
+website = "https://www.unibas.it/"
+
+[[offers]]
+name = "Counselling (Servizio di Counseling psicologico)"
+category = "health"
+summary = "Free, personalised psychological counselling paths with 4 to 6 sessions led by psychologists."
+who = "University of Basilicata students"
+how = "Available at both the Matera and Potenza campuses."
+limits = "4 to 6 sessions per personalised pathway."
+source = "https://portale.unibas.it/site/home/servizi/servizio-di-counseling-psicologico.html"
+checked = 2027-01-01
+found_by = "script"

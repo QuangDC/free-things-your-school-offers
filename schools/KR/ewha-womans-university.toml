@@ -1,0 +1,13 @@
+name = "Ewha Womans University"
+country = "KR"
+website = "http://www.ewha.ac.kr/"
+
+[[offers]]
+name = "Legal help"
+category = "other"
+summary = "Free online and offline legal advice provided by 40 Ewha alumni working as judges, prosecutors, and lawyers."
+who = "Ewha community members"
+how = "Contact the Office of University Relations and Development (+82-2-3277-2926)."
+source = "http://www.ewha.ac.kr/ewhaen/life/counseling.do"
+checked = 2027-01-01
+found_by = "script"

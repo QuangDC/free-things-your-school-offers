@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-283 offers · 198 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+290 offers · 205 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -151,8 +151,9 @@
 - **University of the Highlands and Islands**: [MATLAB](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖
 - **University of Wales Trinity Saint David**: [Microsoft 365, Windows 11 and Autodesk tools](https://digitalservices.uwtsd.ac.uk/itsd/student-technology-offers/)
 
-## Austria · 1 school
+## Austria · 2 schools
 
+- **UMIT TIROL**: [MATLAB](https://www.umit-tirol.at/page.cfm?vpath=meta/servicecenter/service-fuer-studierende) 🤖
 - **University of Art and Design Linz**: [ArchiCAD](https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick) 🤖, [Vectorworks](https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick) 🤖, [Autodesk](https://www.kunstuni-linz.at/en/universitaet/organisation/zentrale-verwaltung/zentraler-informatikdienst/software-ueberblick) 🤖
 
 ## Bahrain · 1 school
@@ -241,9 +242,11 @@
 
 - **Tel Aviv University**: [MATLAB](https://www.tau.ac.il/students/free-digital-tools) 🤖
 
-## Italy · 1 school
+## Italy · 3 schools
 
+- **University of Genoa**: [MATLAB online training courses](https://ict.unige.it/matlab) 🤖
 - **University of Salerno**: [MATLAB](https://web.unisa.it/servizi-on-line/matlab-x-unisa) 🤖, [Simulink](https://web.unisa.it/servizi-on-line/matlab-x-unisa) 🤖
+- **University of Sannio**: [MATLAB online training courses](https://www.unisannio.it/it/studente/studente-iscritto/servizi) 🤖
 
 ## Japan · 9 schools
 
@@ -270,6 +273,10 @@
 
 - **Oslo Metropolitan University**: [MATLAB](https://student.oslomet.no/programvare) 🤖
 
+## Pakistan · 1 school
+
+- **Iqra University**: [Engineering Book Bank](https://iqra.edu.pk/information-resource-center-irc/) 🤖
+
 ## Poland · 1 school
 
 - **Agricultural University of Kraków**: [MATLAB](https://urk.edu.pl/student/systemy-informatyczne-dla-studentow) 🤖, [Simulink](https://urk.edu.pl/student/systemy-informatyczne-dla-studentow) 🤖
@@ -293,14 +300,23 @@
 - **Dankook University**: [MATLAB & Simulink](https://dankook.ac.kr/web/it4u/-20) 🤖
 - **Seoul National University**: [MATLAB](https://www.snu.ac.kr/campuslife/aid/it) 🤖
 
-## Spain · 1 school
+## Spain · 2 schools
 
+- **Universidad de León**: [MATLAB online training](https://sic.unileon.es/software/software-matlab/) 🤖
 - **Universidad de Navarra**: [MATLAB](https://www.unav.edu/web/it/alumnos) 🤖, [Creo Parametric](https://www.unav.edu/web/it/alumnos) 🤖
 
 ## Sweden · 2 schools
 
 - **Blekinge Institute of Technology**: [MATLAB](https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software) 🤖
 - **University of Gävle**: [MATLAB](https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students) 🤖, [Simulink](https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students) 🤖
+
+## Switzerland · 1 school
+
+- **University of Fribourg**: [MATLAB](https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html) 🤖
+
+## Thailand · 1 school
+
+- **Rajamangala University of Technology, Phra Nakhon**: [MATLAB](https://arit.rmutp.ac.th/matlab/) 🤖
 
 ## Türkiye · 2 schools
 

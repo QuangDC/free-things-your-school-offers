@@ -1,0 +1,14 @@
+name = "Hebrew University of Jerusalem"
+country = "IL"
+website = "http://www.huji.ac.il/"
+
+[[offers]]
+name = "Campus shuttle bus (שאטלים)"
+category = "transport"
+summary = "Free inter-campus shuttle bus service operating during the academic year."
+who = "Hebrew University students and employees"
+how = "Use the inter-campus shuttle service listed on the student life page."
+limits = "Operates during the academic year."
+source = "https://new.huji.ac.il/%D7%97%D7%99%D7%99-%D7%94%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98%D7%99%D7%9D"
+checked = 2027-01-01
+found_by = "script"

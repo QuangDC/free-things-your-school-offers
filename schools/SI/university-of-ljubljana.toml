@@ -1,0 +1,45 @@
+name = "University of Ljubljana"
+country = "SI"
+website = "http://www.uni-lj.si/"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "cloud"
+summary = "Microsoft development tools and software for servers and personal computers."
+who = "University of Ljubljana students"
+how = "Access through the university IT services portal."
+limits = "Students only."
+source = "https://www.uni-lj.si/studij/informacijske-storitve"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 online services, 100 GB mailbox, 1 TB OneDrive, and install on up to 5 PCs/Macs and mobile devices."
+who = "Full-time and part-time enrolled University of Ljubljana students"
+how = "Activate through the university IT services portal."
+limits = "Expires when active student status ends."
+source = "https://www.uni-lj.si/studij/informacijske-storitve"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Arnes Splet (WordPress website)"
+category = "other"
+summary = "Personal website hosting based on WordPress via Arnes."
+who = "University of Ljubljana students"
+how = "Create via moj.arnes.si with your UL digital identity."
+source = "https://www.uni-lj.si/studij/informacijske-storitve"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Career services (KC UL)"
+category = "career"
+summary = "Individual career counselling via POPR, employer events, and workshops across all UL faculties and academies."
+who = "University of Ljubljana students"
+how = "Book or attend through the KC UL Career Centres."
+source = "https://www.uni-lj.si/studij/karierni-centri"
+checked = 2027-01-01
+found_by = "script"

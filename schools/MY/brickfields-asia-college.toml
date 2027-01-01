@@ -1,0 +1,14 @@
+name = "Brickfields Asia College"
+country = "MY"
+website = "http://www.bac.edu.my/"
+
+[[offers]]
+name = "Monster Fit gym"
+category = "other"
+summary = "Access to BAC’s Monster Fit fitness facility located near the student residences."
+who = "BAC student residence tenants"
+how = "Access through BAC Student Residences @ Menara BAC."
+limits = "Listed as a residence amenity."
+source = "https://www.bac.edu.my/student-residences/"
+checked = 2027-01-01
+found_by = "script"

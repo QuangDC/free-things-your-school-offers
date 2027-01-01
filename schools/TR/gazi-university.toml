@@ -1,0 +1,14 @@
+name = "Gazi University"
+country = "TR"
+website = "http://www.gazi.edu.tr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Online Microsoft Office 365 Education apps available at no cost with a Gazi University email account."
+who = "Gazi University members with a university email address"
+how = "Sign up at http://www.office.com/getoffice365 or sign in at http://portal.office.com using your Gazi University email address and verify via phone and email."
+limits = "Requires a Gazi University email account to verify membership."
+source = "https://bidb.gazi.edu.tr/view/page/296980/office-365-kurulum-kilavuzu"
+checked = 2027-01-01
+found_by = "script"

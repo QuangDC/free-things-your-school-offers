@@ -1,0 +1,25 @@
+name = "Cardinal Stefan Wyszynski University in Warsaw"
+country = "PL"
+website = "http://www.uksw.edu.pl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 Professional Plus apps (up to 5 PCs/Macs, 5 tablets, 5 smartphones) plus 1 TB OneDrive storage."
+who = "UKSW students and employees"
+how = "Log in at office365.uksw.edu.pl with your UKSW identifier (identifier@uksw.edu.pl) and USOSweb password."
+limits = "Expires when you finish studies or employment; apps switch to read-only/print mode and OneDrive stops working."
+source = "https://csi.uksw.edu.pl/en/services/office-365"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "IBM SPSS & AMOS"
+category = "software"
+summary = "Free IBM SPSS & AMOS statistical data analysis software for installation on private computers."
+who = "UKSW students and employees with an active USOSweb account"
+how = "Download from the CSI page, sign in via USOSweb, and accept the licence agreement."
+limits = "Requires an active USOSweb account."
+source = "https://csi.uksw.edu.pl/en/for-employees/ibm-spss-amos-software"
+checked = 2027-01-01
+found_by = "script"

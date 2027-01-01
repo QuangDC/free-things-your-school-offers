@@ -1,0 +1,14 @@
+name = "Universidade Tiradentes"
+country = "BR"
+website = "http://www.unit.br/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 Web licences (Word, Excel, PowerPoint, Teams, Outlook, OneDrive) plus Copilot AI tools."
+who = "UNIT students"
+how = "Access using your UNIT account on computers, phones, or tablets."
+limits = "Web licence (Word, Excel, PowerPoint, Teams)."
+source = "https://www.unit.br/microsoft"
+checked = 2027-01-01
+found_by = "script"

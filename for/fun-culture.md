@@ -3,9 +3,9 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-218 offers · 181 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+224 offers · 186 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 92 schools
+## United States · 94 schools
 
 - **Abraham Baldwin Agricultural College**: [Home athletic events](https://catalog.abac.edu/student-services/athletic-programs) 🤖
 - **Alamo Colleges District**: [3 for Free museum admission](https://www.alamo.edu/3forfree)
@@ -54,6 +54,7 @@
 - **Missouri University of Science and Technology**: [Leach Theatre shows](https://www.mst.edu/students/) 🤖
 - **Mount Holyoke College**: [Friends of Art student membership](https://artmuseum.mtholyoke.edu/students/free-student-membership/) 🤖
 - **Mount Mercy University**: [Organ and bells music lessons](https://www.mtmercy.edu/undergraduate/campus-life/activities/music) 🤖
+- **Nassau Community College**: [Museum and gallery trips](https://www.ncc.edu/studentlife/clubs_and_organizations.shtml) 🤖
 - **New York University**: [Museum Gateway](https://meet.nyu.edu/life/city-life/discover-10-museums-you-can-visit-for-free-as-an-nyu-student/)
 - **North Greenville University**: [Fine arts and theatre tickets](https://www.ngu.edu/life-at-ngu/campus-life/arts-culture/fine-arts-tickets/) 🤖
 - **North Iowa Area Community College**: [Athletic events tickets](https://www.niacc.edu/student-life/free-resources-services/) 🤖
@@ -87,6 +88,7 @@
 - **University of Nevada, Las Vegas**: [Student sports tickets](https://www.unlv.edu/gpsa/recreational-resources)
 - **University of New England**: [Park and botanical garden passes](https://library.une.edu/) 🤖
 - **University of New Orleans**: [Athletic event tickets](https://www.lsuneworleans.edu/it/id-cards) 🤖
+- **University of Tennessee, Martin**: [Home game tickets](https://www.utm.edu/campus-life/) 🤖
 - **University of the Incarnate Word**: [McNay Museum admission](https://www.uiw.edu/studentlife/student-discounts.html) 🤖, [Witte Museum admission](https://www.uiw.edu/studentlife/student-discounts.html) 🤖
 - **University of Wisconsin-Stevens Point**: [Athletic event admission](https://www.uwsp.edu/dean-of-students/student-resources/campus-life-resources/) 🤖, [Campus event admission](https://www.uwsp.edu/dean-of-students/student-resources/campus-life-resources/) 🤖
 - **Virginia Highlands Community College**: [Movies, plays and concerts (Arts Array)](https://www.vhcc.edu/student-perks-events) 🤖
@@ -208,10 +210,11 @@
 
 - **Universitas Pradita**: [Scientia Square Park pass](https://lookaround.pradita.ac.id/) 🤖
 
-## Italy · 2 schools
+## Italy · 3 schools
 
 - **Istituto Superiore di Scienze Religiose Metropolitano "Don Tonino Bello"**: [LeccEcclesiae](https://www.issrm-dontoninobello.org/agevolazioni-e-convenzioni/) 🤖, [Museum admission (Museo Diocesano Otranto)](https://www.issrm-dontoninobello.org/agevolazioni-e-convenzioni/) 🤖
 - **University of Italian Studies for Foreigners of Siena**: [Siena FC match tickets (Ingressi gratuiti)](https://www.unistrasi.it/1/9/Avvisi.htm) 🤖
+- **Università Campus Bio-Medico di Roma**: [University choir (Coro universitario)](https://www.unicampus.it/servizi/campus-life/coro-universitario/) 🤖, [Theatre workshop (Laboratorio Teatrale)](https://www.unicampus.it/servizi/campus-life/laboratorio-teatrale/) 🤖
 
 ## Japan · 20 schools
 
@@ -236,6 +239,10 @@
 - **The University of Tokyo**: [National museums' permanent collections](https://www.u-tokyo.ac.jp/ja/students/facility/h17.html)
 - **Tokyo University of Marine Science and Technology**: [National Museum of Nature and Science](https://www.kaiyodai.ac.jp/campuslife/fee/) 🤖, [National Art Museums Campus Members](https://www.kaiyodai.ac.jp/campuslife/fee/) 🤖
 
+## Macao · 1 school
+
+- **Macau University of Science and Technology**: [Music and rehearsal rooms](https://hengqin.must.edu.mo/page/id-15318.html?locale=en_US) 🤖
+
 ## Peru · 2 schools
 
 - **ESAN University**: [Sports and art workshops (Talleres de arte y deporte)](https://www.ue.edu.pe/pregrado/vida-en-esan/oficina-de-actividades-de-deporte-y-arte) 🤖
@@ -251,11 +258,12 @@
 - **Gnesin Russian Academy of Music**: [E-MUSICA (ЭБС «E-MUSICA»)](https://gnesin-academy.ru/sveden/struct/library/services/) 🤖
 - **Yaroslavl State Technical University**: [Student theatre tickets](https://ystu.ru/information/students/sotsialnaya-pomoshch/) 🤖
 
-## Switzerland · 4 schools
+## Switzerland · 5 schools
 
 - **César Ritz Colleges**: [Organized excursions](https://www.cesarritzcolleges.edu/en/living-in-switzerland/) 🤖
 - **Haute école de musique de Genève**: [Show tickets (billets offerts)](https://www.hesge.ch/vie-etudiante/vie-culturelle-sportive-associative) 🤖
 - **University of Teacher Education in Special Needs (HfH)**: [Museum für Gestaltung (Freier Eintritt)](https://www.hfh.ch/studierendenportal/studium/a-z) 🤖
+- **University of Teacher Education Zug**: [Voice and singing lessons (Stimmbildung und Gesang)](https://phzg.ch/studium/studium-an-der-ph-zug/unterstuetzungsangebote-ict-support) 🤖
 - **Universität Bern**: [Unisport (Uni-Sport programme)](https://www.unibe.ch/studium/auf_einen_blick/index_ger.html) 🤖
 
 ## Thailand · 1 school

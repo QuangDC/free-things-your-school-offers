@@ -1,0 +1,14 @@
+name = "Universidad de Ciencias y Humanidades"
+country = "PE"
+website = "http://www.uch.edu.pe/"
+
+[[offers]]
+name = "CV and LinkedIn photo service (fotografía para CV)"
+category = "career"
+summary = "Free professional photography service for CVs and LinkedIn profiles."
+who = "Students and graduates of Electronic, Telecom, and Systems Engineering"
+how = "Contact the Employability and Alumni Relations Office at UCH."
+limits = "Limited to Electronic, Telecom, and Systems Engineering students and alumni."
+source = "https://www.uch.edu.pe/oficina-empleabilidad-vinculacion-egresado/"
+checked = 2027-01-01
+found_by = "script"

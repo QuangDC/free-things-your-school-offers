@@ -1,0 +1,13 @@
+name = "Universidad Autónoma de Coahuila"
+country = "MX"
+website = "http://www.uadec.mx/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office installation on personal devices, plus Office Online, OneDrive (1 TB), SharePoint, OneNote, Sway, and Forms."
+who = "UAdeC students, teachers, and researchers"
+how = "Sign in with your @uadec.edu.mx institutional email account; contact soporte@uadec.edu.mx for help."
+source = "http://www.uadec.mx/mail/"
+checked = 2027-01-01
+found_by = "script"

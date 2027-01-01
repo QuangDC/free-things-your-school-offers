@@ -1,0 +1,13 @@
+name = "University of Pula"
+country = "HR"
+website = "http://www.unipu.hr/"
+
+[[offers]]
+name = "Counselling (Psihološkog savjetovališta)"
+category = "health"
+summary = "Free psychological counselling services for students and staff of Juraj Dobrila University of Pula."
+who = "Students and employees of the University of Pula"
+how = "Visit Preradovićeva 1/1 (basement, room 9) or contact Ester Jadreško (091 50 48 505) or Lara Mihovilović (0917255408)."
+source = "https://www.unipu.hr/studenti/psiholosko_savjetovaliste_za_studente"
+checked = 2027-01-01
+found_by = "script"

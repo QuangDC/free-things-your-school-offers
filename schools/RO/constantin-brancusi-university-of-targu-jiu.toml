@@ -1,0 +1,13 @@
+name = "Constantin Brâncuși University of Târgu Jiu"
+country = "RO"
+website = "http://www.utgjiu.ro/"
+
+[[offers]]
+name = "Health care (asistenţa medicală)"
+category = "health"
+summary = "Free medical assistance provided to enrolled students of Constantin Brâncuși University of Târgu Jiu."
+who = "Enrolled UCB students"
+how = "Access through the university campus medical services."
+source = "https://www.utgjiu.ro/studenti/informatii-utile-studenti/campus-studenti/"
+checked = 2027-01-01
+found_by = "script"

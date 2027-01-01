@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-528 offers · 293 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+539 offers · 301 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -233,8 +233,9 @@
 - **University of Sussex**: [SPSS statistics software](https://www.sussex.ac.uk/study/student-life/studying/academic-facilities) 🤖, [MATLAB](http://www.sussex.ac.uk/its/services/software/owncomputer/matlab) 🤖
 - **University of the Highlands and Islands**: [MATLAB](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖, [NVivo](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖, [SPSS](https://www.uhi.ac.uk/en/lis/software-downloads/) 🤖
 
-## Austria · 1 school
+## Austria · 2 schools
 
+- **UMIT TIROL**: [MATLAB](https://www.umit-tirol.at/page.cfm?vpath=meta/servicecenter/service-fuer-studierende) 🤖
 - **University of Graz**: [IBM SPSS Statistics](https://it.uni-graz.at/en/it-services/working/software-for-students/) 🤖, [IBM SPSS Amos Graphics](https://it.uni-graz.at/en/it-services/working/software-for-students/) 🤖
 
 ## Bahrain · 1 school
@@ -292,6 +293,10 @@
 
 - **Alamein International University**: [MATLAB](https://aiu.edu.eg/matlab/) 🤖
 
+## Estonia · 1 school
+
+- **Tallinn University**: [IBM SPSS Statistics](https://www.tlu.ee/en/spss-licence) 🤖
+
 ## Finland · 2 schools
 
 - **Aalto University**: [MATLAB](https://www.aalto.fi/en/services/free-software-for-home-computers) 🤖
@@ -336,9 +341,11 @@
 
 - **Tel Aviv University**: [MATLAB](https://www.tau.ac.il/students/free-digital-tools) 🤖, [SAS](https://www.tau.ac.il/students/free-digital-tools) 🤖, [Maple](https://www.tau.ac.il/students/free-digital-tools) 🤖
 
-## Italy · 1 school
+## Italy · 3 schools
 
+- **University of Genoa**: [MATLAB online training courses](https://ict.unige.it/matlab) 🤖
 - **University of Salerno**: [MATLAB](https://web.unisa.it/servizi-on-line/matlab-x-unisa) 🤖
+- **University of Sannio**: [MATLAB online training courses](https://www.unisannio.it/it/studente/studente-iscritto/servizi) 🤖
 
 ## Japan · 7 schools
 
@@ -373,9 +380,10 @@
 - **NLA University College**: [SPSS Statistics](https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software) 🤖
 - **Oslo Metropolitan University**: [SPSS](https://student.oslomet.no/programvare) 🤖, [MATLAB](https://student.oslomet.no/programvare) 🤖, [NVivo](https://student.oslomet.no/programvare) 🤖, [Stata](https://student.oslomet.no/programvare) 🤖
 
-## Poland · 2 schools
+## Poland · 3 schools
 
 - **Agricultural University of Kraków**: [MATLAB](https://urk.edu.pl/student/systemy-informatyczne-dla-studentow) 🤖
+- **Cardinal Stefan Wyszynski University in Warsaw**: [IBM SPSS & AMOS](https://csi.uksw.edu.pl/en/for-employees/ibm-spss-amos-software) 🤖
 - **Physical Education Academy in Katowice**: [Statistica](https://awf.katowice.pl/uczelnia/wsparcie-it) 🤖
 
 ## Portugal · 2 schools
@@ -393,8 +401,9 @@
 - **Dankook University**: [MATLAB & Simulink](https://dankook.ac.kr/web/it4u/-20) 🤖
 - **Seoul National University**: [SPSS](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [SAS](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [Stata](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [MATLAB](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [ChemDraw](https://www.snu.ac.kr/campuslife/aid/it) 🤖
 
-## Spain · 1 school
+## Spain · 2 schools
 
+- **Universidad de León**: [MATLAB online training](https://sic.unileon.es/software/software-matlab/) 🤖
 - **Universidad de Navarra**: [MATLAB](https://www.unav.edu/web/it/alumnos) 🤖, [Maple](https://www.unav.edu/web/it/alumnos) 🤖
 
 ## Sweden · 4 schools
@@ -404,10 +413,15 @@
 - **Uppsala University**: [Stata](https://www.uu.se/en/students/it-for-students/software) 🤖
 - **Örebro University**: [SPSS](https://www.oru.se/english/study/student-services/it-services/software/) 🤖
 
-## Switzerland · 2 schools
+## Switzerland · 3 schools
 
+- **University of Fribourg**: [JMP](https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html) 🤖, [Mathematica](https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html) 🤖, [MATLAB](https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html) 🤖, [Stata](https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html) 🤖
 - **University of Teacher Education in Special Needs (HfH)**: [SPSS Statistics](https://www.hfh.ch/studierendenportal/werkzeuge/software) 🤖
 - **Universität Luzern**: [Qualtrics](https://it-help.unilu.ch/de_DE/software-catalog) 🤖
+
+## Thailand · 1 school
+
+- **Rajamangala University of Technology, Phra Nakhon**: [MATLAB](https://arit.rmutp.ac.th/matlab/) 🤖
 
 ## Türkiye · 3 schools
 

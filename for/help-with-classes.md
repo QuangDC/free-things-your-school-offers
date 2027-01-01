@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1357 offers · 1173 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1378 offers · 1191 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -20,7 +20,7 @@
 - [AlgoExpert questions](https://education.github.com/pack): Practice questions for programming job interviews.
 - [AWS Educate](https://aws.amazon.com/education/awseducate/): Free cloud and AI lessons with hands-on labs from Amazon.
 
-## United States · 883 schools
+## United States · 888 schools
 
 - **Academy of Art University**: [Amber Book ARE test prep](https://architecture.academyart.edu/portfolio-item/ipal-shorter-path-to-licensure/) 🤖
 - **Adelphi University**: [LinkedIn Learning video courses](https://www.adelphi.edu/it-services/linkedin-learning/) 🤖
@@ -486,16 +486,19 @@
 - **Montgomery County Community College**: [Tutoring](https://www.mc3.edu/resources-for/students/tips-for-students) 🤖
 - **Moraine Valley Community College**: [Tutoring](https://www.morainevalley.edu/student-resources/academic-help/tutoring-center/) 🤖
 - **Morehouse College**: [Tutoring](https://morehouse.edu/academics/centers-and-institutes/frederick-douglass-academic-success-center/tutors/) 🤖
+- **Moreno Valley College**: [Tutoring](https://www.mvc.edu/student-support/academic-support/online-resources.php) 🤖, [Library workshops](https://www.mvc.edu/student-support/library/students.php) 🤖
 - **Motlow State Community College**: [Tutoring](https://www.mscc.edu/academics/programs/tutoring/index.html) 🤖
 - **Mount Mary University**: [Tutoring](https://mtmary.edu/student-experience/student-success-center/student-success-center) 🤖
 - **Mount Saint Mary College**: [Tutoring](https://www.msmc.edu/life-at-the-mount/center-for-academic-and-career-services/tutoring-services-and-writing-center/) 🤖
 - **Mount St. Mary's University**: [Tutoring](https://msmary.edu/academics/student-success/learning-services.html) 🤖
+- **Mountain Empire Community College**: [TRIO Student Support Services](https://www.mecc.edu/student-resources) 🤖, [Tutoring (The Learning Center)](https://www.mecc.edu/student-support) 🤖
 - **Mountwest Community and Technical College**: [Brainfuse](https://www.mctc.edu/academics/online-learning/) 🤖, [E-ZStart introductory course](https://www.mctc.edu/student-services/) 🤖
 - **Muskingum University**: [Tutoring](https://www.muskingum.edu/academics/tutoring) 🤖
 - **Napa Valley College**: [Tutoring](https://www.napavalley.edu/student-services-and-resources/academic-support-programs/index.html) 🤖
 - **Nash Community College**: [Tutor.com](https://www.nashcc.edu/campus-life/student-resources/early-intervention/) 🤖
 - **Nashua Community College**: [Tutoring](https://library.nashuacc.edu/home/tutoring) 🤖
 - **Nashville State Community College**: [Tutoring](https://www.nscc.edu/academics/online-education/d2l-resources-for-students.php) 🤖
+- **Nassau Community College**: [Workshops](https://www.ncc.edu/studentlife/) 🤖
 - **National Park College**: [Tutoring](https://np.edu/student-life-services/tutoring/) 🤖
 - **Nebraska Wesleyan University**: [Tutoring](https://www.nebrwesleyan.edu/inside-nwu/cooper-center/find-tutor) 🤖
 - **New Mexico Junior College**: [Brainfuse online tutoring](https://www.nmjc.edu/community/distance_learning/student_resources.aspx) 🤖, [PrepStep (EBSCO Learning Express)](https://www.nmjc.edu/resource_service/library/test_prep_study_guides.aspx) 🤖
@@ -609,6 +612,7 @@
 - **River Parishes Community College**: [Tutoring](https://library.rpcc.edu/academic_help_and_tutoring) 🤖
 - **River Valley Community College**: [Tutoring](https://www.rivervalley.edu/student-support/esol/) 🤖
 - **Riverland Community College**: [Tutoring](https://www.riverland.edu/student-services/tutoring-services/index.html) 🤖, [Tutor.com](https://www.riverland.edu/student-services/index.html) 🤖
+- **Riverside City College**: [Tutoring (Center for Communication Excellence)](https://www.rcc.edu/student-support/academic-support.html) 🤖
 - **Robert Morris University**: [Tutoring](https://www.rmu.edu/why-rmu/campus-experience/student-life/csspd/tutoring) 🤖, [LinkedIn Learning](https://careercenter.rmu.edu/) 🤖, [Brainfuse](https://www.rmu.edu/why-rmu/campus-experience/student-life/csspd/tutoring) 🤖
 - **Robeson Community College**: [Tutoring](https://www.robeson.edu/tutoring/) 🤖
 - **Rochester Community and Technical College**: [Tutoring](https://www.rctc.edu/services/student-affairs/basic-needs/hivesupply/) 🤖
@@ -671,6 +675,7 @@
 - **South Central College**: [Tutoring](https://www.southcentral.edu/my-scc/current-students.html) 🤖
 - **South Dakota State University**: [Tutoring](https://www.sdstate.edu/wintrode-student-success-opportunity-center) 🤖, [Coursera](https://www.sdstate.edu/center-online-professional-education/continuing-education/career-academy-plus-coursera) 🤖
 - **South Florida State College**: [Tutoring](https://www.southflorida.edu/current-students/student-support-resources/tutoring-learning-center) 🤖
+- **South Louisiana Community College**: [Tutoring](https://www.solacc.edu/students) 🤖
 - **South Piedmont Community College**: [Literacy tutoring](https://spcc.edu/student-life-resources/off-campus-support-services/) 🤖, [Digital literacy classes](https://spcc.edu/programs/digital-literacy/) 🤖
 - **South Suburban College**: [Tutoring](https://www.ssc.edu/services/student-services/academic-assistance-center/tutoring/) 🤖
 - **Southeast Arkansas College**: [Tutoring](https://www.seark.edu/tutoring) 🤖, [StudentLingo](https://www.seark.edu/student-lingo) 🤖
@@ -978,11 +983,16 @@
 - **University of Warwick**: [LinkedIn Learning](https://warwick.ac.uk/services/idg/learning-resources/knowledge/student-it-induction/) 🤖, [Library online courses](https://warwick.ac.uk/services/library/?location=more_links) 🤖
 - **University of Westminster**: [LinkedIn Learning](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/linkedin-learning) 🤖, [Microsoft Office Specialist certification](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/microsoft-office-specialist-course) 🤖, [Adobe Certified Associate certification](https://www.westminster.ac.uk/current-students/studies/study-skills-and-training/digital-skills/microsoft-office-specialist-course) 🤖
 
-## Argentina · 3 schools
+## Argentina · 4 schools
 
 - **Universidad Argentina de la Empresa**: [Google Cloud Career Launchpad](https://www.uade.edu.ar/facultad-de-ingenieria-y-ciencias-exactas/tecnicatura-universitaria-en-desarrollo-de-software-costa-argentina/) 🤖
 - **Universidad Juan Agustín Maza**: [Educational advisory (Asesoría Educativa Universitaria)](http://www.umaza.edu.ar/asesoria-educativa-universitaria) 🤖
 - **Universidad Nacional de Río Negro**: [Environmental course (curso virtual autogestionable)](https://www.unrn.edu.ar/noticias/La-Sede-Alto-Valle--Valle-Medio-lanza-un-curso-virtual-autogestionable-sobre-problematicas-ambientales-5060) 🤖
+- **Universidad Nacional de Tucumán**: [Onboarding & levelling programme (PAI)](https://medios.unt.edu.ar/2026/12/14/lanzamiento-oficial-del-pai-un-programa-gratuito-para-acompanar-a-los-ingresantes-desde-el-primer-dia/) 🤖
+
+## Austria · 1 school
+
+- **Technische Universität Graz**: [Prep courses (Vorbereitungskurse)](https://www.tugraz.at/studium/studieren-an-der-tu-graz/studienanfaengerinnen-und-studienanfaenger/informationen-zum-studienstart) 🤖
 
 ## Bahrain · 2 schools
 
@@ -1009,7 +1019,7 @@
 
 - **Universidad Católica Boliviana**: [Spanish courses (cursos de español)](https://internacional.ucb.edu.bo/programa-de-movilidad-estudiantil/movilidad-estudiantil-entrante/) 🤖
 
-## Brazil · 9 schools
+## Brazil · 10 schools
 
 - **Brazilian National Telecommunications Institute**: [Extension courses (cursos de extensão)](https://inatel.br/estudante/) 🤖
 - **Centro Universitário Católica de Quixadá**: [Academic & psychopedagogical support (NAP)](https://unicatolicaquixada.edu.br/nap/) 🤖
@@ -1018,6 +1028,7 @@
 - **Centro Universitário Filadélfia**: [Red Hat Academy courses (RH124 & CL110)](https://unifil.br/presencial/engenharia-de-software-bacharelado/) 🤖
 - **Fundação Hermínio Ometto (FHO)**: [Study support (educacional)](https://www.fho.edu.br/nap) 🤖
 - **UNINOVE**: [Voxy](https://www.uninove.br/beneficios-ao-aluno) 🤖
+- **Universidade de Ribeirão Preto**: [Academic support courses (Qualificação Curricular)](https://www.unaerp.br:443/estude-na-unaerp/outros-beneficios/) 🤖
 - **Universidade Municipal de São Caetano do Sul**: [Altissia language courses](https://uscs.edu.br/vantagens-uscs/) 🤖
 - **Universidade Vale do Rio dos Sinos**: [Thesis support group (Grupo TCCendo sem Estresse)](https://www.unisinos.br/servicos/nae-nucleo-de-atencao-ao-estudante) 🤖
 
@@ -1193,7 +1204,7 @@
 - **Munster Technological University**: [Academic Learning Centre (ALC)](https://www.mtu.ie/student-services/) 🤖, [Tutoring (Academic Learning Centre)](https://www.mtu.ie/student-services/) 🤖
 - **University of Limerick**: [LinkedIn Learning](https://www.ul.ie/brightspace/articles/sharing-linkedin-learning-content-on-your-brightspace-courses) 🤖, [Regional Writing Centre tutoring](https://ul.ie/regional-writing-centre/faqs) 🤖
 
-## Italy · 10 schools
+## Italy · 12 schools
 
 - **Collegio Carlo Alberto**: [Student guidance](https://www.carloalberto.org/education/student-services/) 🤖
 - **IULM University**: [SuperReading reading course (Corso SuperReading)](https://www.iulm.it/it/vivere-in-iulm/tutorato-e-counseling/studenti-disabilita) 🤖
@@ -1204,7 +1215,9 @@
 - **Roma Tre University**: [MathWorks online courses (Corsi di formazione online)](https://www.uniroma3.it/servizi/software-in-convenzione/mathworks-campus/) 🤖
 - **University of Campania Luigi Vanvitelli**: [Rosetta Stone language courses](https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform) 🤖
 - **University of Catania**: [Communication training (Comunicazione e ascolto)](https://www.unict.it/it/servizi/counseling-psicologico) 🤖, [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
+- **University of Genoa**: [MATLAB online training courses](https://ict.unige.it/matlab) 🤖
 - **University of Perugia**: [Educational counselling (counseling pedagogico-didattico)](https://www.unipg.it/servizi/counseling-psicologico-e-pedagogico-didattico) 🤖
+- **University of Sannio**: [MATLAB online training courses](https://www.unisannio.it/it/studente/studente-iscritto/servizi) 🤖
 
 ## Japan · 22 schools
 
@@ -1244,14 +1257,16 @@
 - **HELP University**: [Masterclasses and workshops](https://university.help.edu.my/campus-life/student-activities-clubs/) 🤖
 - **Quest International University**: [Enhanced Academic Support (EASY)](https://qiu.edu.my/students/) 🤖
 
-## Mexico · 3 schools
+## Mexico · 4 schools
 
 - **Polytechnic University of Puebla**: [Cisco Networking Academy](https://www.uppuebla.edu.mx/academia-cisco-uppue/) 🤖
 - **Universidad Americana de Acapulco**: [English course & TOEFL (Certificación en Inglés)](https://uaa.edu.mx/oferta-educativa/administracion-de-tecnologias-de-la-informacion-escolarizada/) 🤖
 - **Universidad Iberoamericana León**: [Language advising (Asesorías personalizadas)](https://www.iberoleon.mx/idiomas) 🤖, [English reading circles (Círculos de lectura)](https://www.iberoleon.mx/idiomas) 🤖
+- **Universidad Tecnológica de México**: [Coursera certifications](https://www.unitec.mx/ingenieria-en-sistemas-de-software/) 🤖, [Tutoring (CADE)](https://www.unitec.mx/comunidad/apoyo-al-desarrollo-estudiantil/) 🤖
 
-## Netherlands · 2 schools
+## Netherlands · 3 schools
 
+- **HAN University of Applied Sciences**: [Social Dutch course](https://www.hanuniversity.com/en/study-and-living/studying-at-han/student-services/) 🤖
 - **Hanze University Groningen**: [Student support courses and peer groups](https://www.hanze.nl/en/studychoice/student-support/hanze-student-support) 🤖
 - **Hogeschool Inholland**: [New Heroes online training](https://www.inholland.nl/voor-studenten-en-medewerkers/je-begint-hier/) 🤖
 
@@ -1291,14 +1306,19 @@
 - **Polish-Japanese Academy of Information Technology**: [Language courses (Darmowe kursy językowe)](https://pja.edu.pl/dla-kandydata/) 🤖
 - **VIZJA University**: [CELI Italian language exam](https://vizja.pl/specjalizacja/italianistyka/) 🤖
 
-## Portugal · 2 schools
+## Portugal · 3 schools
 
+- **Polytechnic University of Porto**: [Academic success programme (Sucesso Académico)](https://www.utporto.pt/ensino/apoio-aos-estudantes/sucesso-academico) 🤖
 - **Universidade do Algarve**: [Portuguese language course (PLE)](https://www.ualg.pt/estudante) 🤖
 - **Universidade Portucalense Infante D. Henrique**: [Academic and career workshops (Workshops)](https://www.upt.pt/gabinete-de-apoio-ao-estudante/) 🤖
 
 ## Puerto Rico · 1 school
 
 - **Universidad Central de Bayamón**: [Tutoring (Tutorías, CFAEE)](https://ucb.edu.pr/centro-para-el-fortalecimiento-del-aprendizaje-y-el-exito-estudiantil/) 🤖
+
+## Qatar · 1 school
+
+- **Qatar University**: [Writing and Language Support (دعم الكتابة واللغة)](https://www.qu.edu.qa/ar/students/success-and-development/student-learning-support) 🤖
 
 ## Romania · 3 schools
 
@@ -1325,10 +1345,12 @@
 
 - **Tongwon College**: [Learning counselling (학습상담)](http://www.tw.ac.kr/contents/contents.do?ciIdx=506&menuId=1894) 🤖
 
-## Spain · 4 schools
+## Spain · 6 schools
 
 - **GBSB Global Business School**: [Business resources and workshops](https://www.global-business-school.org/entrepreneurship-center/) 🤖
+- **Universidad Cardenal Herrera-CEU**: [English classes (clases de inglés)](https://www.uchceu.es/grado-medicina) 🤖
 - **Universidad Complutense de Madrid**: [Spanish language course](https://www.ucm.es/english/free-spanish-course) 🤖
+- **Universidad de León**: [MATLAB online training](https://sic.unileon.es/software/software-matlab/) 🤖
 - **Universidad Europea de Madrid**: [AI Hub workshops (AI Hub esclusivo)](https://universidadeuropea.com/it/master-bisogni-educativi-speciali-online/) 🤖
 - **Universitat Oberta de Catalunya**: [Keys to Generative AI in ICT course](https://www.uoc.edu/en/studies/bachelors-degrees/bachelors-degree-software-development-testing) 🤖
 
@@ -1336,10 +1358,12 @@
 
 - **The Future University**: [English and math crash courses](https://fu.edu.sd/Student-Affairs) 🤖
 
-## Switzerland · 3 schools
+## Switzerland · 5 schools
 
 - **EHL Hospitality Business School**: [Writing Center](https://www.ehl.edu/en/life-at-ehl/wellbeing-and-support) 🤖
 - **University of Applied Sciences of the Grisons**: [Student workshops (Workshops)](https://www.fhgr.ch/studium/student-services/) 🤖
+- **University of Neuchâtel**: [Français midi French courses](https://www.unine.ch/formations/programme-escabeau/) 🤖
+- **University of Teacher Education Zug**: [Writing help (Schreibberatung)](https://phzg.ch/studium/studium-an-der-ph-zug/unterstuetzungsangebote-ict-support) 🤖
 - **Universität St. Gallen (HSG)**: [Free 7-day pre-semester German course](https://www.unisg.ch/de/studium/austauschprogramm/incoming-gaststudierende/) 🤖
 
 ## Tanzania · 1 school

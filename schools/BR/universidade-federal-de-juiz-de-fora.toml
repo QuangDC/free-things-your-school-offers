@@ -1,0 +1,14 @@
+name = "Universidade Federal de Juiz de Fora"
+country = "BR"
+website = "http://www.ufjf.br/"
+
+[[offers]]
+name = "University restaurant meal aid (Auxílio-alimentação)"
+category = "food"
+summary = "Free meals at the Restaurante Universitário (RU) across UFJF campuses for meal-aid recipients."
+who = "On-campus UFJF undergraduates with per-capita income up to 1.5 minimum wages"
+how = "Apply through UFJF student assistance; present university card at the RU."
+limits = "On-campus undergrads only; per-capita income <= 1.5 minimum wages (others pay R$0.50-R$1.40)."
+source = "https://www2.ufjf.br/ufjf/ensino/apoio-estudantil/"
+checked = 2027-01-01
+found_by = "script"

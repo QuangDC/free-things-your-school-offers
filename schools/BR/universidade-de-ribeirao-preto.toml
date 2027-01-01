@@ -1,0 +1,14 @@
+name = "Universidade de Ribeirão Preto"
+country = "BR"
+website = "http://www.unaerp.br/"
+
+[[offers]]
+name = "Academic support courses (Qualificação Curricular)"
+category = "learning"
+summary = "Free extra courses supporting academic performance in Math, Physics, Chemistry, Python, and Libras sign language."
+who = "UNAERP undergraduate students"
+how = "Courses are planned on student demand through UNAERP student support."
+limits = "Undergraduate students only."
+source = "https://www.unaerp.br:443/estude-na-unaerp/outros-beneficios/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Italy
 
-**75 offers · 40 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**87 offers · 47 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -23,6 +23,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Libera Accademia di Belle Arti](IT/libera-accademia-di-belle-arti.md)** · 2 offers
 - **[Link Campus University](IT/link-campus-university.md)** · 1 offer, 1 software and subscriptions
 - **[Luiss Guido Carli University](IT/luiss-guido-carli-university.md)** · 3 offers, 2 software and subscriptions
+- **[NABA - Nuova Accademia di Belle Arti, Milan](IT/naba-nuova-accademia-di-belle-arti-milan.md)** · 1 offer
 - **[Polimoda](IT/polimoda.md)** · 2 offers
 - **[Politecnico di Bari](IT/politecnico-di-bari.md)** · 4 offers
 - **[Politecnico di Milano](IT/politecnico-di-milano.md)** · 1 offer
@@ -32,16 +33,22 @@ Press a school to see what it offers, sorted by field of study.
 - **[Siena Conservatory](IT/siena-conservatory.md)** · 2 offers
 - **[Suor Orsola Benincasa University of Naples](IT/suor-orsola-benincasa-university-of-naples.md)** · 2 offers, 1 software and subscriptions
 - **[Tuscia University](IT/tuscia-university.md)** · 1 offer, 1 software and subscriptions
+- **[University of Basilicata](IT/university-of-basilicata.md)** · 1 offer
+- **[University of Bologna](IT/university-of-bologna.md)** · 1 offer
 - **[University of Calabria](IT/university-of-calabria.md)** · 3 offers
 - **[University of Camerino](IT/university-of-camerino.md)** · 1 offer
 - **[University of Campania Luigi Vanvitelli](IT/university-of-campania-luigi-vanvitelli.md)** · 1 offer, 1 software and subscriptions
 - **[University of Cassino](IT/university-of-cassino.md)** · 1 offer
 - **[University of Catania](IT/university-of-catania.md)** · 3 offers
 - **[University of Ferrara](IT/university-of-ferrara.md)** · 1 offer, 1 software and subscriptions
+- **[University of Genoa](IT/university-of-genoa.md)** · 2 offers
 - **[University of Italian Studies for Foreigners of Siena](IT/university-of-italian-studies-for-foreigners-of-siena.md)** · 3 offers
+- **[University of L'Aquila](IT/university-of-l-aquila.md)** · 3 offers, 1 software and subscriptions
 - **[University of Palermo](IT/university-of-palermo.md)** · 2 offers
 - **[University of Perugia](IT/university-of-perugia.md)** · 2 offers
 - **[University of Salerno](IT/university-of-salerno.md)** · 4 offers, 4 software and subscriptions
+- **[University of Sannio](IT/university-of-sannio.md)** · 1 offer
 - **[University of Urbino](IT/university-of-urbino.md)** · 2 offers, 1 software and subscriptions
+- **[Università Campus Bio-Medico di Roma](IT/universita-campus-bio-medico-di-roma.md)** · 3 offers
 - **[Università eCampus](IT/universita-ecampus.md)** · 1 offer
 - **[Vita-Salute San Raffaele University](IT/vita-salute-san-raffaele-university.md)** · 2 offers

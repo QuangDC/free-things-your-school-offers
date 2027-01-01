@@ -1,0 +1,14 @@
+name = "Seokyeong University"
+country = "KR"
+website = "http://www.skuniv.ac.kr/"
+
+[[offers]]
+name = "Counselling (학생상담센터)"
+category = "health"
+summary = "Free, confidential individual psychological counselling sessions (50 minutes once a week)."
+who = "Currently enrolled Seokyeong University students"
+how = "Book online at https://studentsecure.epipro.so/book/skunivcounsel."
+limits = "50-minute individual session once per week with one counsellor."
+source = "https://counsel.skuniv.ac.kr/counseling_request"
+checked = 2027-01-01
+found_by = "script"

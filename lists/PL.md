@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Poland
 
-**32 offers · 21 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**36 offers · 24 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -9,6 +9,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[AGH University of Science and Technology](PL/agh-university-of-science-and-technology.md)** · 1 offer
 - **[Agricultural University of Kraków](PL/agricultural-university-of-krakow.md)** · 3 offers, 2 software and subscriptions
 - **[Bydgoszcz University of Science and Technology](PL/bydgoszcz-university-of-science-and-technology.md)** · 2 offers
+- **[Cardinal Stefan Wyszynski University in Warsaw](PL/cardinal-stefan-wyszynski-university-in-warsaw.md)** · 2 offers, 2 software and subscriptions
 - **[Chopin University of Music](PL/chopin-university-of-music.md)** · 1 offer
 - **[Fine Arts Academy in Gdansk](PL/fine-arts-academy-in-gdansk.md)** · 1 offer
 - **[Helena Chodkowska University of Technology and Economics](PL/helena-chodkowska-university-of-technology-and-economics.md)** · 2 offers
@@ -25,4 +26,6 @@ Press a school to see what it offers, sorted by field of study.
 - **[University of Warsaw](PL/university-of-warsaw.md)** · 3 offers
 - **[Vistula University](PL/vistula-university.md)** · 1 offer
 - **[VIZJA University](PL/vizja-university.md)** · 1 offer
+- **[Warsaw School of Information Technology](PL/warsaw-school-of-information-technology.md)** · 1 offer, 1 software and subscriptions
 - **[West Pomeranian University of Technology in Szczecin](PL/west-pomeranian-university-of-technology-in-szczecin.md)** · 1 offer
+- **[Wroclaw Akademia Biznesu](PL/wroclaw-akademia-biznesu.md)** · 1 offer

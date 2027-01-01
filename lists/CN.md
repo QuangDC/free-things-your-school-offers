@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # China mainland
 
-**50 offers · 29 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**55 offers · 33 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -26,11 +26,15 @@ Press a school to see what it offers, sorted by field of study.
 - **[Shandong University of Science and Technology](CN/shandong-university-of-science-and-technology.md)** · 1 offer, 1 software and subscriptions
 - **[Shanghai International Studies University](CN/shanghai-international-studies-university.md)** · 1 offer, 1 software and subscriptions
 - **[Shanghai Jiao Tong University](CN/shanghai-jiao-tong-university.md)** · 1 offer, 1 software and subscriptions
+- **[Shanghai Maritime University](CN/shanghai-maritime-university.md)** · 1 offer
 - **[Shanghai Normal University](CN/shanghai-normal-university.md)** · 1 offer, 1 software and subscriptions
 - **[Shanghai University of Finance and Economics](CN/shanghai-university-of-finance-and-economics.md)** · 1 offer
 - **[Shengda Economics, Trade and Management College of Zhengzhou](CN/shengda-economics-trade-and-management-college-of-zhengzhou.md)** · 1 offer
+- **[The Chinese University of Hong Kong, Shenzhen](CN/the-chinese-university-of-hong-kong-shenzhen.md)** · 1 offer, 1 software and subscriptions
+- **[University of Science and Technology Beijing](CN/university-of-science-and-technology-beijing.md)** · 1 offer, 1 software and subscriptions
 - **[Wenzhou University](CN/wenzhou-university.md)** · 1 offer, 1 software and subscriptions
 - **[Wuxi Vocational College of Science and Technology](CN/wuxi-vocational-college-of-science-and-technology.md)** · 2 offers, 2 software and subscriptions
 - **[Xi'an Jiaotong University](CN/xi-an-jiaotong-university.md)** · 9 offers, 9 software and subscriptions
+- **[Yunnan University](CN/yunnan-university.md)** · 2 offers, 2 software and subscriptions
 - **[Yunnan University of Finance and Economics](CN/yunnan-university-of-finance-and-economics.md)** · 1 offer, 1 software and subscriptions
 - **[Zhejiang Chinese Medical University](CN/zhejiang-chinese-medical-university.md)** · 2 offers, 2 software and subscriptions

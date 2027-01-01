@@ -1,0 +1,80 @@
+name = "University of Fribourg"
+country = "CH"
+website = "https://www.unifr.ch/"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Free access to Adobe Express (web and mobile) with templates, Adobe Stock media, PDF tools, and 1,000 monthly AI image credits."
+who = "University of Fribourg students"
+how = "Sign in with your @unifr.ch account."
+limits = "1,000 AI image generation credits per month."
+source = "https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "JMP"
+category = "software"
+summary = "Free JMP Pro predictive analytics software for science and engineering students."
+who = "University of Fribourg students"
+how = "Order via the University of Fribourg software portal."
+limits = "Windows only."
+source = "https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Free Mathematica technical computing software managed via a licence server."
+who = "University of Fribourg students"
+how = "Order via the University of Fribourg software portal."
+limits = "Limited by the number of available licences; Windows and macOS."
+source = "https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Free MATLAB software for data analysis, algorithm development, and numerical computing."
+who = "University of Fribourg students"
+how = "Order via the University of Fribourg software portal."
+limits = "Limited by the number of available licences; Windows and macOS."
+source = "https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "cloud"
+summary = "Free access to Windows Server, Visual Studio, Machine Learning Server, Pluralsight, and WinintellectNow for research and studies."
+who = "Students enrolled for the current semester at the University of Fribourg"
+how = "Log in to Azure Dev Tools for Teaching via the university software page."
+limits = "Non-commercial research use only; current-semester enrolled students only."
+source = "https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 (Word, Excel, PowerPoint, OneNote, Outlook, Publisher, Access) for active students."
+who = "Enrolled University of Fribourg students"
+how = "Sign in at https://login.microsoft.com with your firstname.lastname@unifr.ch email."
+limits = "Active only while enrolled at the University of Fribourg."
+source = "https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Stata"
+category = "software"
+summary = "Stata statistical software with costs covered by the SES Faculty."
+who = "Students and staff of SES Faculty, Master in Medicine, and Social Work"
+how = "Email support@unifr.ch to order Stata."
+limits = "SES, Master MED, and Social Work only; valid until 31 December of the current year."
+source = "https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html"
+checked = 2027-01-01
+found_by = "script"

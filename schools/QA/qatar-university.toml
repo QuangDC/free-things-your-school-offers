@@ -1,0 +1,14 @@
+name = "Qatar University"
+country = "QA"
+website = "https://www.qu.edu.qa/"
+
+[[offers]]
+name = "Writing and Language Support (دعم الكتابة واللغة)"
+category = "learning"
+summary = "Student-centered writing and language proficiency support in both Arabic and English across all majors."
+who = "All Qatar University undergraduate students"
+how = "Book or visit via the Student Learning Support Center page."
+limits = "Undergraduate students."
+source = "https://www.qu.edu.qa/ar/students/success-and-development/student-learning-support"
+checked = 2027-01-01
+found_by = "script"

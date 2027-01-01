@@ -1,0 +1,14 @@
+name = "University of Arkansas - Fort Smith"
+country = "US"
+website = "http://www.uafs.edu/"
+
+[[offers]]
+name = "Student Counseling Center"
+category = "health"
+summary = "Up to 8 individual mental health counseling sessions per year with campus professionals."
+who = "Enrolled UAFS credit students (incl. UAF Engineering & ROTC)"
+how = "Contact the UAFS Student Counseling Center to book an appointment."
+limits = "8 sessions/year; concurrent/WATC students, faculty, and staff not eligible."
+source = "https://uafs.edu/student-life/health-and-wellness/counseling-center.php"
+checked = 2027-01-01
+found_by = "script"

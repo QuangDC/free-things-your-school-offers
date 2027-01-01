@@ -1,0 +1,25 @@
+name = "Universidad Católica de Cuenca"
+country = "EC"
+website = "https://www.ucacue.edu.ec/"
+
+[[offers]]
+name = "Health care (Asistencia médica)"
+category = "health"
+summary = "Free primary and preventive medical care, with referrals to specialists when needed."
+who = "UCACUE university community"
+how = "Visit the university health services (Bienestar Universitario)."
+limits = "Primary and preventive medical care; referrals to second-level specialists when needed."
+source = "https://www.ucacue.edu.ec/bienestar-universitario/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Counselling (Psicología clínica)"
+category = "health"
+summary = "Free preventive treatment and psychological support for anxiety, depression, grief, bullying, substance use, and relationship issues."
+who = "UCACUE university community"
+how = "Visit the clinical psychology service under Bienestar Universitario."
+limits = "Individual, couples, or group psychotherapy."
+source = "https://www.ucacue.edu.ec/bienestar-universitario/"
+checked = 2027-01-01
+found_by = "script"

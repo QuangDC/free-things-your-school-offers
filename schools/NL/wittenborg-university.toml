@@ -1,0 +1,14 @@
+name = "Wittenborg University"
+country = "NL"
+website = "https://www.wittenborg.eu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential non-medical student counselling for personal matters, motivation, loneliness, relationships, and integration."
+who = "All registered Wittenborg students"
+how = "Email rens@platteel.nl, call 06-45268720, or attend walk-in hours."
+limits = "Walk-in consultations available 3 hours per week; non-medical guidance (no clinical treatment)."
+source = "https://www.wittenborg.eu/mental-health-and-wellbeing.htm"
+checked = 2027-01-01
+found_by = "script"

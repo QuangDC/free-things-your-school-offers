@@ -3,9 +3,9 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-303 offers · 283 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+312 offers · 291 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
-## United States · 86 schools
+## United States · 88 schools
 
 - **Albert Einstein College of Medicine**: [Interlibrary loan](https://library.einsteinmed.edu/FAQs) 🤖
 - **Albright College**: [Interlibrary Loan](https://library.albright.edu/interlibraryloan) 🤖
@@ -54,6 +54,7 @@
 - **Missouri Valley University**: [Interlibrary loan](https://www.moval.edu/library/interlibrary-loans/) 🤖
 - **Morehead State University**: [University Press of Kentucky backlist e-books](https://www.moreheadstate.edu/academics/academic-affairs/instructional-design-online-learning/resources-software-research-tools) 🤖
 - **Morningside University**: [Interlibrary Loan](https://library.morningside.edu) 🤖
+- **Mountain Empire Community College**: [Interlibrary loans (Wampler Library)](https://www.mecc.edu/library) 🤖
 - **New York Medical College**: [Article Galaxy Scholar article delivery](https://guides.library.nymc.edu/blogs/fyi) 🤖
 - **North Carolina Agricultural and Technical State University**: [Interlibrary loan at Bluford Library](https://www.ncat.edu/library/services/index.php)
 - **North Central University**: [Textbook eBooks](https://libguides.northcentral.edu/c.php?g=1300106) 🤖
@@ -65,6 +66,7 @@
 - **Palmer College of Chiropractic**: [Clinical Compass Evidence Center](https://www.palmer.edu/academics/library/databases/) 🤖
 - **Patrick Henry College**: [Interlibrary loan](https://www.phc.edu/library-user-guide-draft) 🤖
 - **Piedmont University**: [Interlibrary loan](https://library.piedmont.edu/ILL) 🤖
+- **Piedmont Virginia Community College**: [Interlibrary loan](https://www.pvcc.edu/student-services/library/interlibrary-loan-request) 🤖
 - **Pitzer College**: [Student Success lending library](https://www.pitzer.edu/offices/student-success-initiatives-ssi/student-success-lending-library-lib) 🤖
 - **Rensselaer Polytechnic Institute**: [Interlibrary loan and article delivery](https://library.rpi.edu/use-libraries/interlibrary-loan) 🤖
 - **Roanoke-Chowan Community College**: [EBooks and audiobooks through Libby](https://libguides.roanokechowan.edu/home/ebooks) 🤖
@@ -282,10 +284,11 @@
 
 - **Open University of Israel**: [Home book delivery (إرسال الكتب إلى منزل الطالب)](https://www.openu.ac.il/library/arabic/pages/Circulation_Arabic.aspx) 🤖
 
-## Italy · 2 schools
+## Italy · 3 schools
 
 - **Istituto Universitario Salesiano Venezia**: [EBSCOhost](https://www.iusve.it/servizi/biblioteca/) 🤖
 - **University of Italian Studies for Foreigners of Siena**: [Interlibrary loan (Prestito interbibliotecario)](https://www.unistrasi.it/1/109/299/Biblioteca_di_Ateneo.htm) 🤖
+- **University of L'Aquila**: [Pandoracampus textbook lending](https://www.univaq.it/section.php?id=1530) 🤖
 
 ## Japan · 19 schools
 
@@ -313,9 +316,10 @@
 
 - **Universum International College**: [Campus libraries](https://www.universum-ks.org/en/student-life) 🤖
 
-## Lithuania · 2 schools
+## Lithuania · 3 schools
 
 - **ISM University of Management and Economics**: [ISM library and its resources](https://www.ism.lt/en/library/) 🤖
+- **LCC International University**: [Interlibrary loan (ILL)](https://portal.lcc.lt/academics/library/interlibrary-loan/) 🤖
 - **Mykolas Romeris University**: [Interlibrary loan from Lithuanian libraries](https://www.mruni.eu/en/library/services/) 🤖
 
 ## Malaysia · 4 schools
@@ -352,9 +356,10 @@
 - **Babcock University**: [Interlibrary loan](https://babcock.edu.ng/library) 🤖
 - **University of Nigeria**: [UNN e-library (online resources)](https://elibrary.unn.edu.ng/) 🤖
 
-## Pakistan · 1 school
+## Pakistan · 2 schools
 
 - **Air University**: [Interlibrary loan](https://webdata.au.edu.pk/Pages/Library/library-services.aspx) 🤖
+- **Iqra University**: [Engineering Book Bank](https://iqra.edu.pk/information-resource-center-irc/) 🤖
 
 ## Philippines · 2 schools
 
@@ -410,8 +415,9 @@
 
 - **The Open Window School Of Visual Communication**: [Interlibrary loan](https://www.openwindow.co.za/library/) 🤖
 
-## South Korea · 1 school
+## South Korea · 2 schools
 
+- **Catholic University of Pusan**: [Interlibrary loan & document delivery (상호대차·원문복사)](https://library.cup.ac.kr/bbs/content/100_16988) 🤖
 - **Ulsan National Institute of Science and Technology**: [Document delivery (DDS)](https://library.unist.ac.kr/libraryservice/dds/) 🤖
 
 ## Spain · 1 school
@@ -423,17 +429,19 @@
 - **PHSZ - University of Teacher Education Schwyz**: [Document delivery (Dokumentenlieferung)](https://www.phsz.ch/weiterbildung-dienstleistungen/bibliothek/dienstleistungen-angebote) 🤖
 - **Universität Luzern**: [Doctoral study desks (Arbeitsplätze für Doktorierende)](https://www.unilu.ch/campus/bibliothek/promovierende-forschende-lehrende/) 🤖, [Master's thesis desks (Arbeitsplätze für die Masterarbeit)](https://www.unilu.ch/campus/bibliothek/studierende/) 🤖
 
-## Taiwan · 3 schools
+## Taiwan · 4 schools
 
 - **Kaohsiung Medical University**: [Rapid ILL](https://olis.kmu.edu.tw/index.php/zh-tw/library-services/interlibrary-loan-service/rapid-ill) 🤖
 - **National Chiayi University**: [EBSCOhost OmniFile Full Text Select](https://website.ncyu.edu.tw/lib/) 🤖, [Nature Archive 1987-1996](https://website.ncyu.edu.tw/lib/) 🤖, [ProQuest Dissertations & Theses A&I](https://website.ncyu.edu.tw/lib/) 🤖
+- **Providence University**: [Chemistry and math ILL (免費館際合作)](https://library.pu.edu.tw/p/426-1054-123.php?Lang=zh-tw) 🤖
 - **Shih Chien University**: [Interlibrary borrowing service (跨校借書服務)](https://lib.usc.edu.tw/p/412-1075-876.php?Lang=zh-tw) 🤖
 
-## Türkiye · 3 schools
+## Türkiye · 4 schools
 
 - **Amasya University**: [Cep Kütüphanem (library app)](https://kutuphane.amasya.edu.tr/hizmetlerimiz/cep-kutuphanem-uygulamasi.aspx) 🤖
 - **Aydın Adnan Menderes University**: [Library services (Kütüphane hizmetleri)](https://kutuphane.adu.edu.tr/tr/adnan-menderes-universitesi-kutuphaneler-yonetmeligi-156) 🤖
 - **Mimar Sinan Fine Arts University**: [Electronic library resources (Elektronik Kaynaklar)](https://ekutuphane.msgsu.edu.tr/) 🤖
+- **TED University**: [Interlibrary loan (ILL)](https://library.tedu.edu.tr/kutuphanelerarasi-odunc-verme-ill) 🤖, [Document delivery (Makale Sağlama)](https://library.tedu.edu.tr/kutuphanelerarasi-odunc-verme-ill) 🤖
 
 ## Uganda · 1 school
 

@@ -1,0 +1,14 @@
+name = "Howard College"
+country = "US"
+website = "http://www.howardcollege.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential short-term personal counselling for stress, anxiety, depression, and emotional challenges."
+who = "Current qualified Howard College students"
+how = "Contact Big Spring: (432) 264-5029 or (432) 264-5646; San Angelo: (325) 481-8300 ext. 3307 (lhubbard@howardcollege.edu)."
+limits = "Short-term basis; students must be qualified to begin services."
+source = "https://howardcollege.edu/come-to-howard-college/advising/personal-counseling.html"
+checked = 2027-01-01
+found_by = "script"

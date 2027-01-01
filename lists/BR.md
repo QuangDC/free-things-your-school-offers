@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Brazil
 
-**45 offers · 34 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**50 offers · 39 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -22,19 +22,24 @@ Press a school to see what it offers, sorted by field of study.
 - **[UNINOVE](BR/uninove.md)** · 3 offers
 - **[Universidade de Fortaleza](BR/universidade-de-fortaleza.md)** · 1 offer
 - **[Universidade de Mogi das Cruzes](BR/universidade-de-mogi-das-cruzes.md)** · 1 offer
+- **[Universidade de Ribeirão Preto](BR/universidade-de-ribeirao-preto.md)** · 1 offer
 - **[Universidade do Estado de Santa Catarina](BR/universidade-do-estado-de-santa-catarina.md)** · 2 offers, 2 software and subscriptions
 - **[Universidade do Estado do Rio de Janeiro](BR/universidade-do-estado-do-rio-de-janeiro.md)** · 1 offer
 - **[Universidade do Extremo Sul Catarinense](BR/universidade-do-extremo-sul-catarinense.md)** · 1 offer
 - **[Universidade Estadual do Ceará](BR/universidade-estadual-do-ceara.md)** · 1 offer
 - **[Universidade Estadual do Oeste do Paraná](BR/universidade-estadual-do-oeste-do-parana.md)** · 1 offer, 1 software and subscriptions
+- **[Universidade Federal de Juiz de Fora](BR/universidade-federal-de-juiz-de-fora.md)** · 1 offer
 - **[Universidade Federal de Roraima](BR/universidade-federal-de-roraima.md)** · 1 offer
+- **[Universidade Federal de Viçosa](BR/universidade-federal-de-vicosa.md)** · 1 offer
 - **[Universidade Federal do Acre](BR/universidade-federal-do-acre.md)** · 1 offer
 - **[Universidade Federal do Estado do Rio de Janeiro (UNIRIO)](BR/universidade-federal-do-estado-do-rio-de-janeiro-unirio.md)** · 1 offer, 1 software and subscriptions
+- **[Universidade Federal do Paraná](BR/universidade-federal-do-parana.md)** · 1 offer
 - **[Universidade Federal do Rio de Janeiro](BR/universidade-federal-do-rio-de-janeiro.md)** · 1 offer
 - **[Universidade Federal Fluminense](BR/universidade-federal-fluminense.md)** · 1 offer
 - **[Universidade Federal Rural do Semi-Árido](BR/universidade-federal-rural-do-semi-arido.md)** · 1 offer
 - **[Universidade Municipal de São Caetano do Sul](BR/universidade-municipal-de-sao-caetano-do-sul.md)** · 2 offers, 1 software and subscriptions
 - **[Universidade Tecnológica Federal do Paraná](BR/universidade-tecnologica-federal-do-parana.md)** · 1 offer, 1 software and subscriptions
+- **[Universidade Tiradentes](BR/universidade-tiradentes.md)** · 1 offer, 1 software and subscriptions
 - **[Universidade Vale do Rio dos Sinos](BR/universidade-vale-do-rio-dos-sinos.md)** · 1 offer
 - **[University of Caxias do Sul](BR/university-of-caxias-do-sul.md)** · 1 offer
 - **[University of São Paulo](BR/university-of-sao-paulo.md)** (Universidade de São Paulo) · 2 offers

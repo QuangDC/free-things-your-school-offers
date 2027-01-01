@@ -3,7 +3,7 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-159 offers · 148 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+161 offers · 150 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -170,6 +170,10 @@
 - **Hosei University**: [Legal consultation (法律相談)](https://www.hosei.ac.jp/campuslife/support/sodanmadoguchi/gakusei-sodanshitsu/) 🤖
 - **Seijo University**: [Student legal consultation (学生法律相談)](https://www.seijo.ac.jp/students/campus-life/law-service/index.html) 🤖
 
+## Latvia · 1 school
+
+- **Jāzeps Vītols Latvian Academy of Music**: [Psychologist and legal aid (Psihologa un jurista palīdzība)](https://www.jvlma.lv/studejosiem) 🤖
+
 ## New Zealand · 1 school
 
 - **University of Auckland**: [AUSA independent student advice](https://ausa.org.nz/find-support/support-services/)
@@ -187,8 +191,9 @@
 - **Ural Federal University**: [Legal consultations (юридические консультации)](https://urfu.ru/ru/students/leisure/student-union/) 🤖
 - **Ural State University of Physical Culture**: [Legal help (Бесплатная юридическая помощь)](https://www.uralgufk.ru/sitemap/Profsoyuz-studentov) 🤖
 
-## South Korea · 1 school
+## South Korea · 2 schools
 
+- **Ewha Womans University**: [Legal help](http://www.ewha.ac.kr/ewhaen/life/counseling.do) 🤖
 - **Hanyang Cyber University**: [Legal help (재학생법률상담)](https://www.hycu.ac.kr/user/unGdLife/go/welfare/index.do) 🤖
 
 ## Switzerland · 2 schools

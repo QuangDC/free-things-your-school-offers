@@ -1,0 +1,13 @@
+name = "University of Science and Technology Beijing"
+country = "CN"
+website = "http://www.ustb.edu.cn/"
+
+[[offers]]
+name = "Campus licensed software (正版软件)"
+category = "software"
+summary = "Free download and activation service for Windows, Office, Adobe, WPS 365, Foxit, EndNote, MATLAB, OriginPro, MathType, Xmind, and Kaspersky."
+who = "USTB students and faculty"
+how = "Download and activate from https://soft.ustb.edu.cn."
+source = "https://yx.ustb.edu.cn/szbk/zbrj1.htm"
+checked = 2027-01-01
+found_by = "script"

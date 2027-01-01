@@ -1,0 +1,14 @@
+name = "Lagos City Polytechnic"
+country = "NG"
+website = "https://www.lagoscitypolytechnic.edu.ng/"
+
+[[offers]]
+name = "Campus medical services"
+category = "health"
+summary = "First aid, non-prescription medications for minor illnesses/injuries, health counseling, and disability support."
+who = "Lagos City Polytechnic students"
+how = "Visit the on-campus Health Services unit (Corporate Affairs Division)."
+limits = "Minor illnesses/injuries only; off-campus care is student-paid."
+source = "https://lagoscitypolytechnic.edu.ng/school-information/services/"
+checked = 2027-01-01
+found_by = "script"

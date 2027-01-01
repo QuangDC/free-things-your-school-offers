@@ -3,7 +3,7 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-303 offers · 300 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+304 offers · 301 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 235 schools
 
@@ -318,9 +318,10 @@
 - **University College Cork**: [Library 3D printing](https://libguides.ucc.ie/3D-printing)
 - **University of Galway**: [Makerspace and 3D printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖
 
-## Italy · 1 school
+## Italy · 2 schools
 
 - **Ghislieri College**: [Photocopying (fotocopiatrice)](https://www.ghislieri.it/la-vita-in-ghislieri/) 🤖
+- **University of Genoa**: [UniGe Print credit and free scanning](https://unige.it/studenti/unigeprint) 🤖
 
 ## Japan · 7 schools
 

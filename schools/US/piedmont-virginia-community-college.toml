@@ -1,0 +1,14 @@
+name = "Piedmont Virginia Community College"
+country = "US"
+website = "http://www.pvcc.edu/"
+
+[[offers]]
+name = "Interlibrary loan"
+category = "library"
+summary = "Books shipped to Jessup Library and articles delivered electronically from other libraries."
+who = "PVCC students (incl. dual enrollment, Workforce, TJACE), faculty, staff"
+how = "Submit the Interlibrary Loan Request form after checking library search."
+limits = "Max 6 articles and 3 books at once; college research only (no textbooks/required course texts); Mary Baldwin/ODU students email reference@pvcc.edu."
+source = "https://www.pvcc.edu/student-services/library/interlibrary-loan-request"
+checked = 2027-01-01
+found_by = "script"

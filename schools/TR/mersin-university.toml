@@ -1,0 +1,14 @@
+name = "Mersin University"
+country = "TR"
+website = "http://www.mersin.edu.tr/"
+
+[[offers]]
+name = "Inter-campus shuttle buses"
+category = "transport"
+summary = "Regular shuttle bus service operating between Çiftlikköy and Yenişehir campuses and within the campus."
+who = "Mersin University students and staff"
+how = "Board university shuttle buses running at regular intervals throughout the day."
+limits = "Between Çiftlikköy and Yenişehir campuses."
+source = "https://www.mersin.edu.tr/en/university/life-on-campus/"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "National School of Political and Administrative Studies Bucharest"
+country = "RO"
+website = "http://www.snspa.ro/"
+
+[[offers]]
+name = "Health care and dental care (asistenţă medicală)"
+category = "health"
+summary = "Free general medicine and dentistry services at the two medical offices in Cămin Moxa."
+who = "SNSPA students"
+how = "Visit Cămin Moxa, building D, ground floor (Str. Mihail Moxa, nr. 11), or call 021.319.19.00, ext. 541."
+source = "https://snspa.ro/studenti/cabinet-medical-pentru-studentii-snspa/"
+checked = 2027-01-01
+found_by = "script"

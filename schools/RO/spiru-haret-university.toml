@@ -1,0 +1,13 @@
+name = "Spiru Haret University"
+country = "RO"
+website = "http://www.spiruharet.ro/"
+
+[[offers]]
+name = "Career counselling (CCOC)"
+category = "career"
+summary = "All counselling and career guidance services offered by the CCOC centre at Spiru Haret University are free."
+who = "Spiru Haret University students"
+how = "Contact the C.C.O.C. team at ccoc.spiruharet.ro."
+source = "https://ccoc.spiruharet.ro"
+checked = 2027-01-01
+found_by = "script"

@@ -1,0 +1,33 @@
+name = "I-Shou University"
+country = "TW"
+website = "http://www.isu.edu.tw/"
+
+[[offers]]
+name = "Microsoft Copilot"
+category = "ai"
+summary = "Campus-licensed Microsoft 365 Copilot provided so students do not need to pay for an AI subscription."
+who = "I-Shou University students"
+how = "Sign in with your ISU account."
+source = "https://www.isu.edu.tw/page/mQVguHhVcYD6"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Adobe Firefly"
+category = "ai"
+summary = "Campus-licensed Adobe Firefly generative AI tool provided so students do not need to pay for a subscription."
+who = "I-Shou University students"
+how = "Sign in with your ISU account."
+source = "https://www.isu.edu.tw/page/mQVguHhVcYD6"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Campus-licensed Adobe Creative Cloud suite provided at no extra cost to students."
+who = "I-Shou University students"
+how = "Sign in with your ISU account."
+source = "https://www.isu.edu.tw/page/mQVguHhVcYD6"
+checked = 2027-01-01
+found_by = "script"

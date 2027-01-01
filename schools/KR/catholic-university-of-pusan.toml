@@ -1,0 +1,14 @@
+name = "Catholic University of Pusan"
+country = "KR"
+website = "https://www.cup.ac.kr/"
+
+[[offers]]
+name = "Interlibrary loan & document delivery (상호대차·원문복사)"
+category = "library"
+summary = "Free cost-supported interlibrary loan and document delivery for domestic and international materials not held by the library."
+who = "Catholic University of Pusan members"
+how = "Request through the Central Library (library.cup.ac.kr)."
+limits = "Covers materials not held in the library's own collection."
+source = "https://library.cup.ac.kr/bbs/content/100_16988"
+checked = 2027-01-01
+found_by = "script"

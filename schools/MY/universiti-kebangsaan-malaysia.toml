@@ -1,0 +1,14 @@
+name = "Universiti Kebangsaan Malaysia"
+country = "MY"
+website = "https://www.ukm.my/"
+
+[[offers]]
+name = "Sexual and reproductive health clinic"
+category = "health"
+summary = "Comprehensive sexual and reproductive health care, consultations, gynecological services, and prenatal care at no cost."
+who = "All UKM campus residents, especially students"
+how = "Visit the Sexual and Reproductive Health (SRH) Clinic at the University Health Centre, UKM Bangi."
+limits = "Located at UKM Bangi campus."
+source = "https://www.ukm.my/kelestarian/qswur2025/social-impact/health-and-wellbeing/hw2-3/"
+checked = 2027-01-01
+found_by = "script"

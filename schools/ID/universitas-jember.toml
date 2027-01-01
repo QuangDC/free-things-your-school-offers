@@ -1,0 +1,14 @@
+name = "Universitas Jember"
+country = "ID"
+website = "https://unej.ac.id/"
+
+[[offers]]
+name = "CBEPT English test (2 free attempts)"
+category = "other"
+summary = "First two attempts at the university’s CBEPT English proficiency graduation test via SISTER."
+who = "Active Universitas Jember students"
+how = "Register online through your SISTER UNEJ account."
+limits = "First 2 attempts only; 3rd–5th retakes cost approx. Rp75,000 each."
+source = "https://bahasa.unej.ac.id/"
+checked = 2027-01-01
+found_by = "script"

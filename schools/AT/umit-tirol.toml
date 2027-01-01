@@ -1,0 +1,25 @@
+name = "UMIT TIROL"
+country = "AT"
+website = "https://www.umit-tirol.at/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word 365, Excel 365, PowerPoint 365, Outlook 365, and OneNote 365 via the Office 365 Portal."
+who = "UMIT TIROL students and teachers"
+how = "Log into the Office 365 Portal with your UMIT TIROL account and download the apps."
+limits = "SPSS is NOT free (student license costs €47.52 incl. VAT)."
+source = "https://www.umit-tirol.at/page.cfm?vpath=meta/servicecenter/service-fuer-studierende"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB software license available in multiple versions and operating systems."
+who = "UMIT TIROL students and staff"
+how = "Download and install using your UMIT TIROL email address per the setup guide."
+limits = "Requires UMIT TIROL email address."
+source = "https://www.umit-tirol.at/page.cfm?vpath=meta/servicecenter/service-fuer-studierende"
+checked = 2027-01-01
+found_by = "script"

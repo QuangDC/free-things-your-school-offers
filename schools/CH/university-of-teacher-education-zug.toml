@@ -1,0 +1,45 @@
+name = "University of Teacher Education Zug"
+country = "CH"
+website = "http://www.phzg.ch/"
+
+[[offers]]
+name = "Coaching"
+category = "other"
+summary = "Free personal coaching to help students navigate challenges in everyday study life."
+who = "PH Zug students"
+how = "Information provided at study start by programme leads and lecturers."
+source = "https://phzg.ch/studium/studium-an-der-ph-zug/unterstuetzungsangebote-ict-support"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Writing help (Schreibberatung)"
+category = "learning"
+summary = "Free advising from lecturers and peers on writing strategies, text structure, clarity, and style throughout your studies."
+who = "PH Zug students"
+how = "Information provided at study start by programme leads and lecturers."
+source = "https://phzg.ch/studium/studium-an-der-ph-zug/unterstuetzungsangebote-ict-support"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Voice and singing lessons (Stimmbildung und Gesang)"
+category = "culture"
+summary = "Optional free semester of voice training and singing lessons during the first year of bachelor's studies."
+who = "First-year PH Zug bachelor's students"
+how = "Enroll as an optional course in the first year of study."
+limits = "First year only for one semester; further lessons in year 2 or a second instrument cost CHF 450/semester."
+source = "https://phzg.ch/studium/studium-an-der-ph-zug/unterstuetzungsangebote-ict-support"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "University sports (Hochschulsport)"
+category = "other"
+summary = "Free weekly sports programme during spring and autumn semesters, plus gym and fitness room access."
+who = "PH Zug students and staff"
+how = "See the full sports programme in the PH Zug extranet."
+limits = "Offered during spring and autumn semesters."
+source = "https://phzg.ch/studium/studium-an-der-ph-zug/hochschulsport"
+checked = 2027-01-01
+found_by = "script"

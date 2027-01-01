@@ -1,0 +1,13 @@
+name = "Qassim University"
+country = "SA"
+website = "http://www.qu.edu.sa/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 Suite (Word, Excel, PowerPoint, OneNote, and Teams) for students with a university email."
+who = "Qassim University students"
+how = "Follow the instructions on the Qassim University software portal using your university email."
+source = "https://www.qu.edu.sa/en/mainservices/software/"
+checked = 2027-01-01
+found_by = "script"

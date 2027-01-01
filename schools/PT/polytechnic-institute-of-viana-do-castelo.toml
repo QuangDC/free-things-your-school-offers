@@ -1,0 +1,13 @@
+name = "Polytechnic Institute of Viana do Castelo"
+country = "PT"
+website = "http://www.ipvc.pt/"
+
+[[offers]]
+name = "Health and Wellbeing Office (Gabinete de Saúde)"
+category = "health"
+summary = "Physical, mental, and social health services for the IPVC academic community."
+who = "IPVC students and staff"
+how = "Access services through the Gabinete de Saúde e Bem-Estar."
+source = "https://www.ipvc.pt/estudar/candidato-ipvc/estatutos-especiais/estudante-com-necessidades-educativas-especificas/"
+checked = 2027-01-01
+found_by = "script"

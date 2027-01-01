@@ -1,0 +1,13 @@
+name = "King Abdullah University of Science and Technology"
+country = "SA"
+website = "http://www.kaust.edu.sa/"
+
+[[offers]]
+name = "Student Counseling Services (SCS)"
+category = "health"
+summary = "Confidential individual and couples counseling for graduate students and their resident spouses."
+who = "KAUST graduate students and resident spouses"
+how = "Contact Student Counseling Services (SCS) at KAUST."
+source = "https://gds.kaust.edu.sa/student-support/student-counseling-services"
+checked = 2027-01-01
+found_by = "script"

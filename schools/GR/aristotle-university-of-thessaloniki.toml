@@ -1,0 +1,24 @@
+name = "Aristotle University of Thessaloniki"
+country = "GR"
+website = "https://www.auth.gr/"
+
+[[offers]]
+name = "University Student Club meals (Φοιτητική Λέσχη)"
+category = "food"
+summary = "Daily meals provided by the University Student Club (over 15,000 meals served daily)."
+who = "Members of the Aristotle University of Thessaloniki community"
+how = "Use the University Student Club (Πανεπιστημιακή Φοιτητική Λέσχη) dining facilities."
+source = "https://www.auth.gr/services/"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Student dormitories (Φοιτητικές Εστίες)"
+category = "other"
+summary = "Housing in AUTH Student Residences for eligible students."
+who = "Eligible Aristotle University of Thessaloniki students"
+how = "Apply through the university student housing services."
+limits = "Eligibility criteria apply."
+source = "https://www.auth.gr/services/"
+checked = 2027-01-01
+found_by = "script"

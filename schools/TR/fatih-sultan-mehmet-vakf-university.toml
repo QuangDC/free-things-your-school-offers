@@ -1,0 +1,14 @@
+name = "Fatih Sultan Mehmet Vakıf University"
+country = "TR"
+website = "https://www.fsm.edu.tr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 A1 Education License with web versions of Word, Excel, PowerPoint, OneNote, and related apps."
+who = "All FSMVU students"
+how = "Visit https://www.microsoft.com/tr-TR/education/products/office, click 'Get started for students', and register with your university email address."
+limits = "A1 license provides web versions of the Office apps."
+source = "https://www.fsm.edu.tr/en/information-technology-department/free-microsoft-office-365-a1-education-license"
+checked = 2027-01-01
+found_by = "script"

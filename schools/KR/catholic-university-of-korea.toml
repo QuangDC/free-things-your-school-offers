@@ -1,0 +1,34 @@
+name = "Catholic University of Korea"
+country = "KR"
+website = "http://www.cuk.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office software suite for students and staff using an @catholic.ac.kr account."
+who = "Catholic University of Korea students and staff"
+how = "Log into Trinity, click under your photo, and create your @catholic.ac.kr account."
+source = "https://www.cuk.ac.kr:443/ko/campuslife/itservice.do"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Psychological counseling (학생생활상담소)"
+category = "health"
+summary = "Confidential individual and group counseling plus psychological tests with interpretation at the Student Counseling Center."
+who = "Enrolled Catholic University of Korea students"
+how = "Contact the Student Counseling Center (Nichols Hall N121, 02-2164-4640, counsel_consent@catholic.ac.kr)."
+source = "https://www.cuk.ac.kr:443/ko/campuslife/counsel.do"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Campus health clinic (보건실)"
+category = "health"
+summary = "On-campus health room services, also operating during vacations (08:30–16:30 shortened hours)."
+who = "Students (incl. on-leave, alumni, language, lifelong ed) and visitors"
+how = "Visit the campus health room directly."
+limits = "Shortened hours during school breaks."
+source = "https://www.cuk.ac.kr:443/ko/campuslife/health.do"
+checked = 2027-01-01
+found_by = "script"

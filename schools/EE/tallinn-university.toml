@@ -1,0 +1,25 @@
+name = "Tallinn University"
+country = "EE"
+website = "http://www.tlu.ee/"
+
+[[offers]]
+name = "IBM SPSS Statistics"
+category = "software"
+summary = "Free SPSS v32 licence (Base, Adv, Reg, Tab, Categ, Amos modules) for doctoral students' personal computers."
+who = "Tallinn University doctoral students"
+how = "Submit an application from your school; contact lauri jalandi at it@tlu.ee for licence and installation help."
+limits = "Free only for doctoral students doing research (others pay 60 EUR/year until 30.06.2027)."
+source = "https://www.tlu.ee/en/spss-licence"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Azure Dev Tools for Teaching"
+category = "cloud"
+summary = "Free Microsoft software downloads and 100 USD in Microsoft Azure cloud services."
+who = "TLU students taking at least 1 ECTS in the School of Digital Technologies"
+how = "Email tanel.toova@tlu.ee for details on joining."
+limits = "Requires taking at least 1 ECTS credit from the School of Digital Technologies; 100 USD Azure credit."
+source = "https://www.tlu.ee/dt/opingudoppetoo/microsoft-azure"
+checked = 2027-01-01
+found_by = "script"

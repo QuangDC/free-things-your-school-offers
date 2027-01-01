@@ -1,0 +1,13 @@
+name = "Polytechnic University of Setúbal"
+country = "PT"
+website = "https://www.unips.pt/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to all Microsoft applications including Office 365, OneDrive, Outlook, Forms, Planner, Stream, Teams, and Whiteboard."
+who = "IPS (Polytechnic University of Setúbal) academic community"
+how = "Sign in with your IPS institutional credentials."
+source = "https://www.unips.pt/conhecer/organizacao/informatica/microsoft-unips/"
+checked = 2027-01-01
+found_by = "script"

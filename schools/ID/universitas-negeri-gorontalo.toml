@@ -1,0 +1,14 @@
+name = "Universitas Negeri Gorontalo"
+country = "ID"
+website = "http://www.ung.ac.id/"
+
+[[offers]]
+name = "Health care (layanan kesehatan)"
+category = "health"
+summary = "Free medical clinic visits up to 8 times per semester for students, with a free clinic health card."
+who = "UNG students (and staff up to 6 visits/semester)"
+how = "Obtain a free clinic card from the UNG health clinic and bring it to each visit."
+limits = "Maximum 8 free visits per semester for students (6 for faculty/staff)."
+source = "https://ung.ac.id/pusat-informasi/layanan-kesehatan"
+checked = 2027-01-01
+found_by = "script"

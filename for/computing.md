@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-154 offers · 80 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+159 offers · 85 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -144,6 +144,14 @@
 
 - **Universidad Fidélitas**: [Azure Dev Tools for Teaching](https://ufidelitas.ac.cr/carrera/ingenieria-desarrollo-software/) 🤖
 
+## Croatia · 1 school
+
+- **Zagreb University of Applied Sciences**: [Microsoft Azure Dev Tools for Teaching](https://cip.tvz.hr/) 🤖
+
+## Estonia · 1 school
+
+- **Tallinn University**: [Microsoft Azure Dev Tools for Teaching](https://www.tlu.ee/dt/opingudoppetoo/microsoft-azure) 🤖
+
 ## Finland · 1 school
 
 - **Häme University of Applied Sciences**: [HAMK Virtual Desktop](https://www.hamk.fi/opiskelijalle/palvelut-opiskelijalle/opiskelijan-it-palvelut/opiskelijan-it-ohjeet/) 🤖
@@ -206,13 +214,18 @@
 
 - **Slovak University of Technology in Bratislava**: [Azure DevOps Server](https://www.stuba.sk/sk/univerzita/organizacna-struktura/univerzitne-pracoviska/centrum-vypoctovej-techniky/navody/microsoft-365-education/azure-dev-tools-for-teaching) 🤖
 
+## Slovenia · 1 school
+
+- **University of Ljubljana**: [Microsoft Azure Dev Tools for Teaching](https://www.uni-lj.si/studij/informacijske-storitve) 🤖
+
 ## South Africa · 1 school
 
 - **North-West University**: [Citrix Virtual Desktop](https://services.nwu.ac.za/information-technology/it-student-services) 🤖
 
-## Spain · 1 school
+## Spain · 2 schools
 
 - **Florida Universitaria**: [Azure Dev Tools for Teaching](https://www.floridauniversitaria.es/conocenos/campus-y-vida-universitaria/ventajas/) 🤖
+- **Universidad de Burgos**: [Microsoft Azure for Education](https://www.ubu.es/servicio-de-informatica-y-comunicaciones/catalogo-de-servicios/software-tu-disposicion/software-disposicion-de-la-comunidad-universitaria) 🤖
 
 ## Sri Lanka · 1 school
 
@@ -223,8 +236,9 @@
 - **Blekinge Institute of Technology**: [Azure DevTools for Education](https://www.bth.se/english/student/during-your-studies/it-tools/access-to-software) 🤖
 - **University of Gävle**: [Microsoft Azure Dev Tools for Education](https://www.hig.se/engelska/university-of-gavle/student/during-your-studies/services-and-systems/snabbguider/it-guider/free-software-for-students) 🤖
 
-## Switzerland · 1 school
+## Switzerland · 2 schools
 
+- **University of Fribourg**: [Microsoft Azure Dev Tools for Teaching](https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html) 🤖
 - **Universität Bern**: [GitHub Enterprise](https://www.unibe.ch/universitaet/campus__und__infrastruktur/rund_um_computer/soft_und_hardware/software/github_enterprise/index_ger.html) 🤖
 
 ## Taiwan · 1 school

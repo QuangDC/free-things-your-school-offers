@@ -1,0 +1,24 @@
+name = "University of Akureyri"
+country = "IS"
+website = "http://www.unak.is/"
+
+[[offers]]
+name = "Study and career counselling"
+category = "career"
+summary = "Personal consultations on study methods, programme and career choices, and disability or learning support."
+who = "University of Akureyri students and prospective applicants"
+how = "Email radgjof@unak.is to arrange a consultation."
+source = "https://www.unak.is/english/student/services-support/student-counselling-services"
+checked = 2027-01-01
+found_by = "script"
+
+[[offers]]
+name = "Psychological services"
+category = "health"
+summary = "On-site and online psychological support, CBT group courses for depression/anxiety, and individual sessions."
+who = "University of Akureyri students"
+how = "Email sali@unak.is or get a referral from a study and career counsellor."
+limits = "Up to 6 sessions per semester; not for serious psychopathology."
+source = "https://www.unak.is/english/student/services-support/student-counselling-services"
+checked = 2027-01-01
+found_by = "script"

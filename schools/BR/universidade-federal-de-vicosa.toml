@@ -1,0 +1,14 @@
+name = "Universidade Federal de Viçosa"
+country = "BR"
+website = "http://www.ufv.br/"
+
+[[offers]]
+name = "Meals (Bolsa Alimentação)"
+category = "food"
+summary = "Free breakfast, lunch, and dinner (Mon–Sun) at university restaurants on all three campuses for low-income students."
+who = "Proven low-income enrolled undergrad, CAp-Coluni, and Cedaf students"
+how = "Apply through the Pró-Reitoria de Assuntos Comunitários (PCD)."
+limits = "Requires proven socioeconomic vulnerability."
+source = "https://www.ufv.br/assistencia-estudantil/"
+checked = 2027-01-01
+found_by = "script"

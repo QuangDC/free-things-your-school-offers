@@ -1,0 +1,13 @@
+name = "NABA - Nuova Accademia di Belle Arti, Milan"
+country = "IT"
+website = "http://www.naba.it/"
+
+[[offers]]
+name = "Counselling (servizio di ascolto psicologico)"
+category = "health"
+summary = "Free, confidential on-campus psychological listening and support service staffed by a team of experts."
+who = "All NABA students"
+how = "Access the on-campus psychological listening service through NABA student services."
+source = "https://www.naba.it/it/servizi-studenti"
+checked = 2027-01-01
+found_by = "script"

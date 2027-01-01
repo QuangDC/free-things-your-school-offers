@@ -1,0 +1,14 @@
+name = "University of Holy Cross"
+country = "US"
+website = "https://uhcno.edu/"
+
+[[offers]]
+name = "Campus copy credit ($10) and scanning"
+category = "other"
+summary = "$10 semester copy/print credit ($0.05 B&W, $0.15 color), free scanning, hole punching, and stapling."
+who = "All University of Holy Cross students"
+how = "Use campus copiers with your current student ID or valid UHC email."
+limits = "$10.00 credit per semester."
+source = "https://uhcno.edu/it/copiers.php"
+checked = 2027-01-01
+found_by = "script"

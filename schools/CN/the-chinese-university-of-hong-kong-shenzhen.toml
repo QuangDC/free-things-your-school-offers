@@ -1,0 +1,14 @@
+name = "The Chinese University of Hong Kong, Shenzhen"
+country = "CN"
+website = "https://www.cuhk.edu.cn/"
+
+[[offers]]
+name = "Think-cell academic license"
+category = "software"
+summary = "PowerPoint charting add-in for creating and editing business and academic charts."
+who = "CUHK-Shenzhen students and faculty"
+how = "Request an academic license via the ITSO software page using your CUHK(SZ) email."
+limits = "Requires CUHK(SZ) email address."
+source = "https://itso.cuhk.edu.cn/en/page/336"
+checked = 2027-01-01
+found_by = "script"
