@@ -1,0 +1,14 @@
+name = "Universidade Federal do Ceará"
+country = "BR"
+website = "https://www.ufc.br/"
+
+[[offers]]
+name = "Psychosocial support (Acolhimento Psicossocial)"
+category = "health"
+summary = "Individual listening sessions (in person or via Google Meet) and weekly group support for students."
+who = "UFC students in on-campus courses"
+how = "Book through SIGAA (Portal do Discente > Agendamentos); weekly slots open Fridays at 10:00."
+limits = "Short-term support, not long-term therapy."
+source = "https://prae.ufc.br/pt/dae/acolhimento/"
+checked = 2027-01-02
+found_by = "script"

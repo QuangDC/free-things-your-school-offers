@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-513 offers · 487 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+517 offers · 491 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -383,11 +383,14 @@
 
 - **International University of Business Agriculture and Technology**: [Campus shuttle bus](https://iubat.edu/student/) 🤖
 
-## Brazil · 5 schools
+## Brazil · 8 schools
 
+- **Federal University of Minas Gerais**: [Campus shuttle bus (Ônibus Interno Gratuito)](https://www.ufmg.br/pra/onibus-interno-gratuito/) 🤖
 - **Universidade do Extremo Sul Catarinense**: [Campus bikes (Bicicletas)](https://www.unesc.net/en/sou-estudante-graduacao) 🤖
+- **Universidade Federal do Rio de Janeiro**: [Campus buses (Transporte Integrado)](https://prefeitura.ufrj.br/servicos/transporte-integrado/) 🤖
 - **Universidade Federal do Rio Grande**: [Campus shuttle bus (Ônibus interno)](https://www.furg.br/estudantes/primeiros-passos) 🤖
 - **Universidade Federal Fluminense**: [Campus shuttle bus (BusUFF)](https://www.uff.br/quero-ser/estudante-de-graduacao/) 🤖
+- **Universidade Vale do Rio dos Sinos**: [Laptop and bike loans](https://www.unisinos.br/beneficios) 🤖
 - **University of Caxias do Sul**: [Campus shuttle (Transporte Gratuito)](https://www.ucs.br/site/vida-academica/transporte-gratuito/) 🤖
 - **University of São Paulo**: [BUSP bus pass to the metro](https://www.fea.usp.br/fea/bilhete-unico-e-busp)
 
@@ -572,8 +575,9 @@
 
 - **National University of Singapore**: [NUS internal shuttle bus](https://sws.comp.nus.edu.sg/Facilities.html)
 
-## South Korea · 2 schools
+## South Korea · 3 schools
 
+- **Catholic University of Pusan**: [School shuttle bus (스쿨버스)](https://scc.cup.ac.kr/dept/auto/front/conts/101003000000000.do) 🤖
 - **Dongyang University**: [Yeongju shuttle bus (영주셔틀버스)](https://www.dyu.ac.kr/college-life/bus-2/) 🤖
 - **Seojeong University**: [Campus shuttle bus (학교버스)](https://www.seojeong.ac.kr/main/campus-life/school-bus.do) 🤖
 

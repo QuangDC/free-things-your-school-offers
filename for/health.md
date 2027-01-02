@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-2646 offers · 2019 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+2662 offers · 2035 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1318,16 +1318,27 @@
 
 - **Universidad Nuestra Senora de La Paz**: [Counselling (Atención Psicológica Estudiantil)](https://unslp.edu.bo/atencion-psicologica-estudiantil/) 🤖
 
-## Brazil · 8 schools
+## Brazil · 19 schools
 
 - **Centro Universitário Octávio Bastos**: [Counselling (CAEP & NAP)](https://unifeob.edu.br/caep-nap/) 🤖
 - **Federal Institute of Mato Grosso**: [Menstrual pads (absorventes higiênicos)](https://ifmt.edu.br/diretorias-sistemicas/assistencia-estudantil-inclusao-e-diversidades/politicas/) 🤖
+- **Federal University of Alagoas**: [Psychological listening (Acolhimento Psicológico)](https://ufal.br/estudante/assistencia-estudantil/acolhimento-psicologico) 🤖
+- **Federal University of Pará**: [Psychological and psychiatric care (PEAPS)](https://icm.ufpa.br/saude-mental) 🤖
 - **Fundação Hermínio Ometto (FHO)**: [Counselling (assistência psicológica)](https://www.fho.edu.br/nap) 🤖
 - **Pontifícia Universidade Católica do Rio de Janeiro**: [Psychological guidance (PSICOM)](http://www.puc-rio.br/atendimento/) 🤖
+- **State University of Londrina**: [Psychological support (SEBEC)](https://sites.uel.br/sebec/acolhimento-individual/) 🤖
+- **State University of Maringá**: [Psychiatric outpatient clinic (HUM)](https://www.hum.uem.br/hospital/psiquiatria) 🤖
 - **State University of Minas Gerais**: [Counselling (CENPA)](https://estudante.uemg.br/) 🤖
 - **UNINOVE**: [Health clinic (Ambulatório Integrado de Saúde)](https://digital.uninove.br/ambulatorio/) 🤖, [Mental health care (Atendimento à Saúde Mental)](https://www.uninove.br/beneficios-ao-aluno) 🤖
+- **Universidade do Estado de Santa Catarina**: [Online psychological support (SAE)](https://www.udesc.br/secretaria/sae/psicologico) 🤖
+- **Universidade Federal de Santa Maria**: [Student mental health support (SATIE & CAEd)](https://www.ufsm.br/reitoria/gabinete/saude-mental) 🤖
+- **Universidade Federal do Amazonas**: [Student psychological support (PROAE)](https://www.proae.ufam.edu.br/guias-de-orientacao/66-servicos-de-psicologia.html) 🤖
+- **Universidade Federal do Ceará**: [Psychosocial support (Acolhimento Psicossocial)](https://prae.ufc.br/pt/dae/acolhimento/) 🤖
 - **Universidade Federal do Paraná**: [Menstrual products (Absorventes gratuitos)](https://bibliotecas.ufpr.br/2026/08/%f0%9f%ab%b1%f0%9f%8f%bd%f0%9f%ab%b2%f0%9f%8f%bdparceria-p4e-e-sibi-absorventes-gratuitos-nos-banheiros-das-bibliotecas/) 🤖
+- **Universidade Federal do Piauí**: [Psychological counselling (SAPSI)](https://ufpi.br/servico-de-apoio-psicologico-sapsi) 🤖
 - **Universidade Federal do Rio Grande**: [Counselling (Atendimento psicológico)](https://www.furg.br/estudantes/saude) 🤖
+- **Universidade Tecnológica Federal do Paraná**: [Psychological and social support (ASSAE)](https://www.utfpr.edu.br/alunos/assistencia-estudantil/apoio) 🤖
+- **University of Campinas**: [Psychological and psychiatric support (SAPPE)](https://deape.unicamp.br/permanencia/saude-mental/sobre/) 🤖
 
 ## Bulgaria · 1 school
 
@@ -2195,22 +2206,27 @@
 - **University of Limpopo**: [Counselling and mental health services (CSCD)](https://www.ul.ac.za/student-counselling/) 🤖
 - **University of the Witwatersrand**: [ICAS-Wits crisis texting app](https://www.wits.ac.za/ccdu/contact-us/) 🤖
 
-## South Korea · 15 schools
+## South Korea · 20 schools
 
 - **Baewha Women's University**: [Health room & free medicine (보건실)](https://www.baewha.ac.kr/contents/contents.do?ciIdx=1182&menuId=2974) 🤖, [Counselling (학생상담센터)](https://www.baewha.ac.kr/contents/contents.do?ciIdx=1169&menuId=3017) 🤖
 - **Catholic University of Korea**: [Psychological counseling (학생생활상담소)](https://www.cuk.ac.kr:443/ko/campuslife/counsel.do) 🤖, [Campus health clinic (보건실)](https://www.cuk.ac.kr:443/ko/campuslife/health.do) 🤖
 - **Chonnam National University**: [Student counselling centre (학생생활상담센터)](https://www.jnu.ac.kr/MainUniLife/StudentSupport/CounselingGC) 🤖
+- **Daegu National University of Education**: [Counselling centre (학생상담센터)](https://counsel.dnue.ac.kr/help/Main.do) 🤖
 - **Dongduk Women's University**: [Counselling (심리상담 및 검사)](https://counseling.dongduk.ac.kr/page/sub1_7) 🤖
 - **Gyeonggi University of Science and Technology**: [Counselling & psychological testing](https://www.gtec.ac.kr/cms/FrCon/index.do?MENU_ID=970) 🤖
+- **Gyeongsang National University**: [Health clinic (보건진료소)](https://www.gnu.ac.kr/main/cm/cntnts/cntntsView.do?cntntsId=1079&mi=1207) 🤖
 - **Hansei University**: [Counselling (상담센터)](https://hansei.ac.kr/view.do?no=11803) 🤖
 - **Kookje College**: [Counselling (상담)](https://www.kookje.ac.kr/kor/index.php?pCode=advice) 🤖, [Assessment (검사)](https://www.kookje.ac.kr/kor/index.php?pCode=advice) 🤖
 - **Kyung Hee University**: [Counselling (심리상담센터)](https://counsel.khu.ac.kr/counsel/user/contents/view.do?menuNo=14100005) 🤖
 - **Mokpo National University**: [Counselling (학생상담센터)](https://www.mokpo.ac.kr/www/2061/subview.do) 🤖
+- **Pohang University of Science and Technology**: [Counselling centre (상담센터)](https://www.postech.ac.kr/eng/student-life/counseling_center.do) 🤖
 - **Seojeong University**: [Counselling (학생상담센터)](https://www.seojeong.ac.kr/main/institution/counseling-center.do) 🤖
 - **Seokyeong University**: [Counselling (학생상담센터)](https://counsel.skuniv.ac.kr/counseling_request) 🤖
 - **Seoul National University**: [Student health screening](https://www.snu.ac.kr/campuslife/aid/health/hospital1) 🤖, [CPR training](https://www.snu.ac.kr/campuslife/aid/health/hospital1) 🤖
 - **Songwon University**: [Student Counselling (학생상담센터)](https://sangdam.songwon.ac.kr/sb/SE_Board.asp?action=view&SEQ=1&movePage=1&pgKey=21&boardID=H0501) 🤖
+- **Soongsil University**: [Counselling centre (상담센터)](https://counsel.ssu.ac.kr/) 🤖
 - **Sungwoon University**: [Career counselling](http://sw.ac.kr/sw/service/center.do) 🤖
+- **Suwon University**: [Counselling centre (학생생활상담연구소)](https://coun.suwon.ac.kr/?menuno=246) 🤖
 - **Tongwon College**: [Counselling (심리상담)](http://www.tw.ac.kr/contents/contents.do?ciIdx=506&menuId=1894) 🤖, [Learning counselling (학습상담)](http://www.tw.ac.kr/contents/contents.do?ciIdx=506&menuId=1894) 🤖, [Career counselling (진로상담)](http://www.tw.ac.kr/contents/contents.do?ciIdx=506&menuId=1894) 🤖
 
 ## Spain · 16 schools

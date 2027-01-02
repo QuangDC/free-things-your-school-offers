@@ -1,0 +1,15 @@
+name = "Konkuk University"
+local_name = "건국대학교"
+country = "KR"
+website = "https://www.konkuk.ac.kr"
+
+[[offers]]
+name = "Microsoft 365 and Copilot"
+category = "software"
+summary = "Downloadable latest Microsoft Office 365 apps and M365-based Copilot with a Konkuk account."
+who = "Enrolled Konkuk students and staff"
+how = "Sign in with your Konkuk University account via the campus licence software portal."
+limits = "Not for graduates."
+source = "https://www.konkuk.ac.kr/kuinc/15905/subview.do"
+checked = 2027-01-02
+found_by = "script"

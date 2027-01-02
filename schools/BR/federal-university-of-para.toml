@@ -1,0 +1,25 @@
+name = "Federal University of Pará"
+local_name = "Universidade Federal do Pará"
+country = "BR"
+website = "https://www.ufpa.br"
+
+[[offers]]
+name = "Microsoft 365 online and mobile"
+category = "software"
+summary = "Online and mobile Office 365 A1 apps for collaborative document editing and cloud storage."
+who = "UFPA students and staff"
+how = "Request an account through CTIC to access the online/mobile apps."
+limits = "Browser and phone apps only; 1 GB of storage for students."
+source = "https://servicosdetic.ufpa.br/microsoft"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Psychological and psychiatric care (PEAPS)"
+category = "health"
+summary = "Listening sessions and psychological or psychiatric care."
+who = "UFPA undergraduate and graduate students referred by SAEST"
+how = "Get a referral through the Superintendency of Student Assistance (SAEST)."
+source = "https://icm.ufpa.br/saude-mental"
+checked = 2027-01-02
+found_by = "script"

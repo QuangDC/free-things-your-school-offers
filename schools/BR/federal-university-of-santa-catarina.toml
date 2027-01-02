@@ -1,0 +1,26 @@
+name = "Federal University of Santa Catarina"
+local_name = "Universidade Federal de Santa Catarina"
+country = "BR"
+website = "https://ufsc.br"
+
+[[offers]]
+name = "Microsoft 365 online"
+category = "software"
+summary = "Online Word, Excel, PowerPoint and Teams, plus 1 TB of OneDrive storage."
+who = "Active UFSC students and staff"
+how = "Activate at idufsc.ufsc.br > Parcerias > Microsoft."
+limits = "Browser only."
+source = "https://geografia.ufsc.br/office-365-e-google-suite/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Google Workspace for Education"
+category = "cloud"
+summary = "Google Drive, Calendar, YouTube and collaboration apps via idUFSC account (Gmail and Classroom disabled)."
+who = "Active UFSC students and staff"
+how = "Turn it on through your idUFSC account."
+limits = "Gmail and Google Classroom are disabled."
+source = "https://geografia.ufsc.br/office-365-e-google-suite/"
+checked = 2027-01-02
+found_by = "script"

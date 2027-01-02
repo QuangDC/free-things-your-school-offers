@@ -1,0 +1,37 @@
+name = "Federal University of Minas Gerais"
+local_name = "Universidade Federal de Minas Gerais"
+country = "BR"
+website = "https://www.ufmg.br"
+
+[[offers]]
+name = "Microsoft 365 online"
+category = "software"
+summary = "Online Word, Excel, PowerPoint, OneNote, OneDrive, SharePoint, Teams (desktop allowed), Forms and Sway."
+who = "UFMG academic community with MinhaUFMG account"
+how = "Sign in at https://www.office.com or https://teams.microsoft.com with your UFMG institutional account."
+limits = "Online apps only; desktop installation is excluded except for Microsoft Teams."
+source = "https://www.ufmg.br/dti/faq/aplicativos-de-area-de-trabalho-do-office/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Campus shuttle bus (Ônibus Interno Gratuito)"
+category = "transport"
+summary = "Internal shuttle bus lines connecting academic units and stops on the Pampulha campus."
+who = "Entire UFMG community"
+how = "Check scheduled departures on the PRA page and board at campus stops."
+limits = "Pampulha campus only."
+source = "https://www.ufmg.br/pra/onibus-interno-gratuito/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Breakfast at the university restaurants (RU)"
+category = "food"
+summary = "Breakfast served at no charge in university restaurants at Pampulha (Setorial 2), Saúde and Montes Claros campuses."
+who = "Students classified by Fump in socioeconomic levels I, II and III"
+how = "Show your UFMG student card (or enrollment proof with photo ID for freshmen)."
+limits = "Pampulha (Setorial 2), Saúde and Montes Claros restaurants only."
+source = "https://www.ufmg.br/viverufmg/vida-academica/alimentacao-no-campus/"
+checked = 2027-01-02
+found_by = "script"

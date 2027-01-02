@@ -2029,6 +2029,54 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"BR/federal-rural-university-of-pernambuco.toml#Microsoft 365 online": {
+"result": "free",
+"day": "2027-01-02"
+},
+"BR/federal-university-of-alagoas.toml#Psychological listening (Acolhimento Psicológico)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"BR/federal-university-of-espirito-santo.toml#Microsoft 365 online": {
+"result": "free",
+"day": "2027-01-02"
+},
+"BR/federal-university-of-minas-gerais.toml#Breakfast at the university restaurants (RU)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"BR/federal-university-of-minas-gerais.toml#Campus shuttle bus (Ônibus Interno Gratuito)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"BR/federal-university-of-minas-gerais.toml#Microsoft 365 online": {
+"result": "free",
+"day": "2027-01-02"
+},
+"BR/federal-university-of-para.toml#Microsoft 365 online and mobile": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"BR/federal-university-of-para.toml#Psychological and psychiatric care (PEAPS)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"BR/federal-university-of-rio-grande-do-sul.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"BR/federal-university-of-rio-grande-do-sul.toml#Microsoft 365 online and Teams": {
+"result": "free",
+"day": "2027-01-02"
+},
+"BR/federal-university-of-santa-catarina.toml#Google Workspace for Education": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"BR/federal-university-of-santa-catarina.toml#Microsoft 365 online": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "BR/fundacao-herminio-ometto-fho.toml#Counselling (assistência psicológica)": {
 "result": "free",
 "day": "2026-12-31"
@@ -2045,9 +2093,25 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"BR/pontificia-universidade-catolica-de-sao-paulo.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
 "BR/pontificia-universidade-catolica-do-rio-de-janeiro.toml#Psychological guidance (PSICOM)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"BR/state-university-of-londrina.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"BR/state-university-of-londrina.toml#Psychological support (SEBEC)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"BR/state-university-of-maringa.toml#Psychiatric outpatient clinic (HUM)": {
+"result": "free",
+"day": "2027-01-02"
 },
 "BR/state-university-of-minas-gerais.toml#Counselling (CENPA)": {
 "result": "free",
@@ -2085,6 +2149,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"BR/universidade-do-estado-de-santa-catarina.toml#Online psychological support (SAE)": {
+"result": "free",
+"day": "2027-01-02"
+},
 "BR/universidade-do-estado-do-rio-de-janeiro.toml#University Restaurant breakfast (café da manhã)": {
 "result": "free",
 "day": "2026-12-31"
@@ -2105,9 +2173,17 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"BR/universidade-federal-de-mato-grosso-do-sul.toml#Laptop and Chromebook loan": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "BR/universidade-federal-de-roraima.toml#Meals (Restaurante Universitário)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"BR/universidade-federal-de-santa-maria.toml#Student mental health support (SATIE & CAEd)": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "BR/universidade-federal-de-vicosa.toml#Meals (Bolsa Alimentação)": {
 "result": "free",
@@ -2117,13 +2193,37 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"BR/universidade-federal-do-amazonas.toml#Student psychological support (PROAE)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"BR/universidade-federal-do-ceara.toml#Psychosocial support (Acolhimento Psicossocial)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "BR/universidade-federal-do-estado-do-rio-de-janeiro-unirio.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
 },
+"BR/universidade-federal-do-parana.toml#Laptop loan (Programa de Inclusão Digital)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "BR/universidade-federal-do-parana.toml#Menstrual products (Absorventes gratuitos)": {
 "result": "free",
 "day": "2027-01-01"
+},
+"BR/universidade-federal-do-parana.toml#Microsoft 365 online": {
+"result": "free",
+"day": "2027-01-02"
+},
+"BR/universidade-federal-do-piaui.toml#Psychological counselling (SAPSI)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"BR/universidade-federal-do-rio-de-janeiro.toml#Campus buses (Transporte Integrado)": {
+"result": "free",
+"day": "2027-01-02"
 },
 "BR/universidade-federal-do-rio-de-janeiro.toml#University restaurant meals (Auxílio Alimentação)": {
 "result": "free",
@@ -2157,13 +2257,49 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"BR/universidade-tecnologica-federal-do-parana.toml#Psychological and social support (ASSAE)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "BR/universidade-tiradentes.toml#Microsoft 365": {
 "result": "free",
 "day": "2027-01-01"
 },
+"BR/universidade-vale-do-rio-dos-sinos.toml#Laptop and bike loans": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"BR/universidade-vale-do-rio-dos-sinos.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "BR/universidade-vale-do-rio-dos-sinos.toml#Thesis support group (Grupo TCCendo sem Estresse)": {
 "result": "free",
 "day": "2027-01-01"
+},
+"BR/university-of-brasilia.toml#Meals at the university restaurants (RU)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"BR/university-of-brasilia.toml#Microsoft 365 online": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"BR/university-of-campinas.toml#Google Workspace for Education": {
+"result": "free",
+"day": "2027-01-02"
+},
+"BR/university-of-campinas.toml#MATLAB and Simulink": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"BR/university-of-campinas.toml#Microsoft 365 online": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"BR/university-of-campinas.toml#Psychological and psychiatric support (SAPPE)": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "BR/university-of-caxias-do-sul.toml#Campus shuttle (Transporte Gratuito)": {
 "result": "free",
@@ -13036,6 +13172,10 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"KR/catholic-university-of-pusan.toml#School shuttle bus (스쿨버스)": {
+"result": "free",
+"day": "2027-01-02"
+},
 "KR/cha-university.toml#Jobplanet content (잡플래닛)": {
 "result": "free",
 "day": "2026-12-31"
@@ -13051,6 +13191,10 @@
 "KR/chungbuk-national-university.toml#Microsoft 365": {
 "result": "free",
 "day": "2027-01-01"
+},
+"KR/daegu-national-university-of-education.toml#Counselling centre (학생상담센터)": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "KR/daegu-national-university-of-education.toml#Microsoft 365": {
 "result": "free",
@@ -13084,9 +13228,17 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"KR/ewha-womans-university.toml#Laptop loan (노트북 대여)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "KR/ewha-womans-university.toml#Legal help": {
 "result": "free",
 "day": "2027-01-01"
+},
+"KR/ewha-womans-university.toml#Umbrella loan (우산대여)": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "KR/gangdong-university.toml#Microsoft 365": {
 "result": "free",
@@ -13099,6 +13251,18 @@
 "KR/gyeonggi-university-of-science-and-technology.toml#Counselling & psychological testing": {
 "result": "missing",
 "day": "2026-12-31"
+},
+"KR/gyeongsang-national-university.toml#Health clinic (보건진료소)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"KR/gyeongsang-national-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"KR/hankuk-university-of-foreign-studies.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "KR/hannam-university.toml#Microsoft 365": {
 "result": "free",
@@ -13120,6 +13284,18 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"KR/inha-university.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"KR/inha-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"KR/jeonbuk-national-university.toml#Microsoft 365 and MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "KR/kangnam-university.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
@@ -13127,6 +13303,10 @@
 "KR/kangwon-national-university.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
+},
+"KR/konkuk-university.toml#Microsoft 365 and Copilot": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "KR/kookje-college.toml#Assessment (검사)": {
 "result": "missing",
@@ -13140,6 +13320,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"KR/kwangwoon-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "KR/kyung-hee-university.toml#Campus-licensed software (캠퍼스 라이센스)": {
 "result": "free",
 "day": "2026-12-31"
@@ -13151,6 +13335,18 @@
 "KR/mokpo-national-university.toml#Counselling (학생상담센터)": {
 "result": "free",
 "day": "2027-01-01"
+},
+"KR/pohang-university-of-science-and-technology.toml#Counselling centre (상담센터)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"KR/pusan-national-university.toml#MATLAB and online courses": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"KR/pusan-national-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
 },
 "KR/sahmyook-university.toml#Assistive learning device rental (학습기기대여)": {
 "result": "free",
@@ -13224,9 +13420,17 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"KR/soongsil-university.toml#Counselling centre (상담센터)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "KR/sungwoon-university.toml#Career counselling": {
 "result": "missing",
 "day": "2026-12-31"
+},
+"KR/suwon-university.toml#Counselling centre (학생생활상담연구소)": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "KR/suwon-university.toml#Microsoft 365": {
 "result": "free",
@@ -13251,6 +13455,10 @@
 "KR/ulsan-national-institute-of-science-and-technology.toml#Document delivery (DDS)": {
 "result": "listed",
 "day": "2026-12-31"
+},
+"KR/university-of-seoul.toml#Microsoft 365 and Teams": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "KW/american-university-of-kuwait.toml#Career guidance": {
 "result": "free",

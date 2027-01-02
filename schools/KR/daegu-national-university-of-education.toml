@@ -24,3 +24,13 @@ limits = "Office installs on 5 PCs and 5 phones; account and data are deleted af
 source = "http://www.dnue.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN222"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling centre (학생상담센터)"
+category = "health"
+summary = "One-to-one and group counselling."
+who = "DNUE students"
+how = "Contact via KakaoTalk channel '대구교대 학생상담센터' or visit the counseling center."
+source = "https://counsel.dnue.ac.kr/help/Main.do"
+checked = 2027-01-02
+found_by = "script"

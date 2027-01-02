@@ -11,3 +11,13 @@ how = "Apply through UFRJ student assistance (assistência estudantil)."
 source = "https://ufrj.br/ensino-e-pesquisa/assistencia-estudantil/beneficios-atuais/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus buses (Transporte Integrado)"
+category = "transport"
+summary = "Free buses inside Cidade Universitária and to the other UFRJ campuses."
+who = "UFRJ university community and campus service users"
+how = "Board at the campus stops; buses also run at weekends and on holidays."
+source = "https://prefeitura.ufrj.br/servicos/transporte-integrado/"
+checked = 2027-01-02
+found_by = "script"

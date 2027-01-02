@@ -1,0 +1,47 @@
+name = "University of Campinas"
+local_name = "Universidade Estadual de Campinas"
+country = "BR"
+website = "https://www.unicamp.br"
+
+[[offers]]
+name = "Microsoft 365 online"
+category = "software"
+summary = "Web-based Office 365 apps, 1 TB OneDrive storage, SharePoint, institutional email and calendar."
+who = "Unicamp students, including extension and technical school students, and staff"
+how = "Sign in at https://office365.unicamp.br with your Unicamp user (your RA student number)."
+limits = "Browser only; you cannot install the Office apps."
+source = "https://www.detic.unicamp.br/catalogo-servicos/eu-quero/utilizar-e-mail-e-ferramentas-da-microsoft/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "Access to MATLAB, Simulink and over 100 specialized toolboxes on personal and institutional computers."
+who = "Unicamp undergrad, grad and technical school (COTIL, COTUCA) students, faculty and staff"
+how = "Use the DETIC MATLAB Campus-Wide License portal to set up access with your Unicamp credentials."
+source = "https://www.detic.unicamp.br/licencas/matlab-campus-wide-license-cwl/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Google Workspace for Education"
+category = "cloud"
+summary = "Google collaboration suite including email, calendar, document editors, spreadsheets and video tools."
+who = "Unicamp undergrad, grad, Extecamp, COTIL and COTUCA students, faculty and staff"
+how = "Sign in with your active Unicamp @dac.unicamp.br account."
+limits = "30 GB for undergraduate and graduate students, 15 GB for technical school and extension students."
+source = "https://www.detic.unicamp.br/servicos/google-workspace/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Psychological and psychiatric support (SAPPE)"
+category = "health"
+summary = "Confidential psychological and psychiatric care for Unicamp students."
+who = "Unicamp undergraduate and graduate students"
+how = "Follow the steps on the SAPPE page."
+limits = "Not for undergraduates in Medicine and Speech Therapy."
+source = "https://deape.unicamp.br/permanencia/saude-mental/sobre/"
+checked = 2027-01-02
+found_by = "script"

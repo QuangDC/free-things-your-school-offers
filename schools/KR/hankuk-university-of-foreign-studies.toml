@@ -1,0 +1,15 @@
+name = "Hankuk University of Foreign Studies"
+local_name = "한국외국어대학교"
+country = "KR"
+website = "https://www.hufs.ac.kr"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Installable Office apps (5 PCs + 5 phones), 50 GB Exchange email and 50 GB OneDrive cloud storage."
+who = "HUFS students and full-time staff"
+how = "Apply for an account via the HUFS Office of Information Office 365 page."
+limits = "Up to 5 computers and 5 phones. Not for exchange, Korean language or TESOL students."
+source = "https://flex.hufs.ac.kr/ois/12361/subview.do"
+checked = 2027-01-02
+found_by = "script"

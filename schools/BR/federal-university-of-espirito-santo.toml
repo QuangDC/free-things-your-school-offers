@@ -1,0 +1,15 @@
+name = "Federal University of Espírito Santo"
+local_name = "Universidade Federal do Espírito Santo"
+country = "BR"
+website = "http://www.ufes.br"
+
+[[offers]]
+name = "Microsoft 365 online"
+category = "software"
+summary = "Free online Office 365 Education apps and Microsoft Teams using an active @edu.ufes.br account."
+who = "UFES students, faculty and staff with institutional email"
+how = "Register at the Microsoft Office 365 Education portal using your @edu.ufes.br email."
+limits = "Browser only."
+source = "https://npd.ufes.br/office365"
+checked = 2027-01-02
+found_by = "script"

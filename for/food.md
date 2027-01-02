@@ -3,7 +3,7 @@
 
 **Good for:** Groceries and meals when money is short.
 
-493 offers · 469 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+495 offers · 471 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 347 schools
 
@@ -421,14 +421,16 @@
 
 - **Universidad Mayor de San Simón**: [Meals (Beca Comedor)](https://www.umss.edu.bo/becas/) 🤖
 
-## Brazil · 7 schools
+## Brazil · 9 schools
 
+- **Federal University of Minas Gerais**: [Breakfast at the university restaurants (RU)](https://www.ufmg.br/viverufmg/vida-academica/alimentacao-no-campus/) 🤖
 - **Universidade do Estado do Rio de Janeiro**: [University Restaurant breakfast (café da manhã)](https://www.uerj.br/noticia/restaurante-universitario-da-uerj-oferece-cafe-da-manha-gratuito-para-alunos-de-graduacao-no-campus-maracana/) 🤖
 - **Universidade Estadual do Ceará**: [University restaurant meal (Restaurante Universitário)](https://www.uece.br/espaco-do-aluno/restaurante-universitario/) 🤖
 - **Universidade Federal de Juiz de Fora**: [University restaurant meal aid (Auxílio-alimentação)](https://www2.ufjf.br/ufjf/ensino/apoio-estudantil/) 🤖
 - **Universidade Federal de Roraima**: [Meals (Restaurante Universitário)](https://ufrr.br/noticias/ufrr-amplia-o-acesso-gratuito-ao-restaurante-universitario-para-estudantes-inscritos-no-cadastro-unico/) 🤖
 - **Universidade Federal de Viçosa**: [Meals (Bolsa Alimentação)](https://www.ufv.br/assistencia-estudantil/) 🤖
 - **Universidade Federal do Rio de Janeiro**: [University restaurant meals (Auxílio Alimentação)](https://ufrj.br/ensino-e-pesquisa/assistencia-estudantil/beneficios-atuais/) 🤖
+- **University of Brasília**: [Meals at the university restaurants (RU)](https://unb.br/servicos/restaurante-universitario/) 🤖
 - **University of São Paulo**: [Emergency free meals at university restaurants](https://prip.usp.br/servicos/alimentacao/)
 
 ## Canada · 13 schools

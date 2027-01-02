@@ -12,3 +12,24 @@ limits = "Runs once per semester; undergraduate students working on their TCC."
 source = "https://www.unisinos.br/servicos/nae-nucleo-de-atencao-ao-estudante"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 apps for everyone at Unisinos."
+who = "Entire Unisinos university community"
+how = "Check activation details on the Unisinos benefits page."
+source = "https://www.unisinos.br/beneficios"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop and bike loans"
+category = "hardware"
+summary = "Borrow laptops and bicycles at the Campus Porto Alegre service desk using your student card."
+who = "Unisinos students at Campus Porto Alegre"
+how = "Request at the Posto de Atendimento at Campus Porto Alegre with your student card."
+limits = "Campus Porto Alegre only."
+source = "https://www.unisinos.br/beneficios"
+checked = 2027-01-02
+found_by = "script"

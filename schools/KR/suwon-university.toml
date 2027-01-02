@@ -24,3 +24,13 @@ limits = "Only for faculty and students who are currently at the university."
 source = "https://ici.suwon.ac.kr/index.html?menuno=341"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling centre (학생생활상담연구소)"
+category = "health"
+summary = "One-to-one counselling, psychological tests and self-check tests."
+who = "University of Suwon students"
+how = "Apply on the website of the centre."
+source = "https://coun.suwon.ac.kr/?menuno=246"
+checked = 2027-01-02
+found_by = "script"

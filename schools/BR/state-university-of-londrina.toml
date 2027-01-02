@@ -1,0 +1,26 @@
+name = "State University of Londrina"
+local_name = "Universidade Estadual de Londrina"
+country = "BR"
+website = "https://www.uel.br"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Installable Microsoft Office 365 apps on up to five computers using an active @uel.br account."
+who = "UEL undergrad/grad students, faculty and staff with @uel.br email"
+how = "Sign in to the Student Portal > Serviços Digitais UEL > Microsoft Office 365 Education."
+limits = "Install on up to 5 computers."
+source = "https://sites.uel.br/ati/microsoft-365-para-educacao/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Psychological support (SEBEC)"
+category = "health"
+summary = "Initial individual or group psychological welcoming, guidance and follow-up referrals."
+who = "UEL students, faculty and staff"
+how = "Call (43) 3371-4452 or visit the SEBEC office with your student ID."
+limits = "Appointments for the next month open on the last day of each month."
+source = "https://sites.uel.br/sebec/acolhimento-individual/"
+checked = 2027-01-02
+found_by = "script"

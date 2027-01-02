@@ -1,0 +1,26 @@
+name = "Federal University of Rio Grande do Sul"
+local_name = "Universidade Federal do Rio Grande do Sul"
+country = "BR"
+website = "http://www.ufrgs.br/"
+
+[[offers]]
+name = "Microsoft 365 online and Teams"
+category = "software"
+summary = "Web-based Microsoft 365 A1 suite and Teams videoconferencing for classes, projects and meetings."
+who = "UFRGS students and staff"
+how = "Activate your UFRGS email and sign in at http://microsoft365.ufrgs.br/ with your 8-digit card number@ufrgs.br."
+limits = "Browser only; you cannot install the Office apps."
+source = "https://www1.ufrgs.br/CatalogoServicos/servicos/servico?servico=3319"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Software for mathematical computing and problem solving provided via the UFRGS licence server."
+who = "UFRGS students and staff"
+how = "Download from the TI catalogue and connect to the UFRGS wired network or VPN-UFRGS with proxy off."
+limits = "Needs the UFRGS network or VPN."
+source = "https://www1.ufrgs.br/CatalogoServicos/servicos/servico?servico=3429"
+checked = 2027-01-02
+found_by = "script"

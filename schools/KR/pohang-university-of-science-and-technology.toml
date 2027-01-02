@@ -1,0 +1,14 @@
+name = "Pohang University of Science and Technology"
+local_name = "포항공과대학교"
+country = "KR"
+website = "https://www.postech.ac.kr"
+
+[[offers]]
+name = "Counselling centre (상담센터)"
+category = "health"
+summary = "Confidential individual counseling services for POSTECH students."
+who = "POSTECH students"
+how = "Log in to the POSTECH Counseling Center website with your POSTECH credentials and click 'Apply for Counseling'."
+source = "https://www.postech.ac.kr/eng/student-life/counseling_center.do"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Universidade Federal do Piauí"
+country = "BR"
+website = "http://www.ufpi.br/"
+
+[[offers]]
+name = "Psychological counselling (SAPSI)"
+category = "health"
+summary = "One-to-one counselling sessions of up to 50 minutes."
+who = "Students in on-campus courses; those with low income come first"
+how = "Book on the second-to-last Thursday and Friday of each month for the next month (slots posted on PRAEC site)."
+limits = "Up to 4 sessions; not an emergency service."
+source = "https://ufpi.br/servico-de-apoio-psicologico-sapsi"
+checked = 2027-01-02
+found_by = "script"

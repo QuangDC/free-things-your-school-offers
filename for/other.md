@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-680 offers · 516 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+683 offers · 519 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -276,13 +276,15 @@
 - **École pratique des hautes études commerciales**: [Sports activities (activités sportives)](https://www.ephec.be/ephec-sport-concilie-etudes-et-passion-sportive) 🤖
 - **École Supérieure des Arts de l'Image Le 75**: [Social advice (Aide sociale individuelle)](https://www.leseptantecinq.be/vie-etudiante/aide-aux-etudiant-es/ressources-externes-2) 🤖
 
-## Brazil · 5 schools
+## Brazil · 7 schools
 
 - **Centro Universitário de Formiga**: [Campus sports club (Clube UNIFOR-MG)](http://www.uniformg.edu.br/servicos/clube-unifor-mg/) 🤖
+- **Federal University of Santa Catarina**: [Google Workspace for Education](https://geografia.ufsc.br/office-365-e-google-suite/) 🤖
 - **Fundação Hermínio Ometto (FHO)**: [Social support (social)](https://www.fho.edu.br/nap) 🤖
 - **Universidade de Fortaleza**: [Educational insurance (Seguro Educacional)](https://unifor.br/web/guest/alunos) 🤖
 - **Universidade Federal Rural do Semi-Árido**: [Sports complex (Parque Esportivo)](https://proae.ufersa.edu.br/parque-esportivo/) 🤖
 - **Universidade Municipal de São Caetano do Sul**: [Google Workspace for Education](https://uscs.edu.br/vantagens-uscs/) 🤖
+- **University of Campinas**: [Google Workspace for Education](https://www.detic.unicamp.br/servicos/google-workspace/) 🤖
 
 ## Burkina Faso · 1 school
 
@@ -632,9 +634,10 @@
 
 - **University of Ljubljana**: [Arnes Splet (WordPress website)](https://www.uni-lj.si/studij/informacijske-storitve) 🤖
 
-## South Korea · 5 schools
+## South Korea · 6 schools
 
 - **Daegu National University of Education**: [Windows](http://www.dnue.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN223) 🤖
+- **Ewha Womans University**: [Umbrella loan (우산대여)](http://cms.ewha.ac.kr/user/indexSub.action?codyMenuSeq=12661944&siteId=onestop) 🤖
 - **Korea University**: [Domestic fax service (FAX 무료 송/수신 서비스)](https://www.korea.ac.kr/ko/514/subview.do) 🤖
 - **Kyung Hee University**: [Campus-licensed software (캠퍼스 라이센스)](https://www.khu.ac.kr/kor/user/contents/view.do?menuNo=200169) 🤖
 - **Sahmyook University**: [Assistive learning device rental (학습기기대여)](https://www.syu.ac.kr/school-life/guide-to-welfare/disability-student-support-center/) 🤖

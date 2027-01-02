@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1606 offers · 1359 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1626 offers · 1379 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -924,15 +924,27 @@
 - **University of Antwerp**: [Microsoft 365](https://www.uantwerpen.be/en/life-in-antwerp/starting-uantwerp/computers-and-software/) 🤖
 - **University of Liège**: [Microsoft 365](https://www.campus.uliege.be/cms/c_14636926/fr/microsoft-office-365-education) 🤖, [OneDrive](https://www.campus.uliege.be/cms/c_14636926/fr/microsoft-office-365-education) 🤖
 
-## Brazil · 8 schools
+## Brazil · 20 schools
 
 - **Centro Universitário - Católica de Santa Catarina**: [Microsoft software (Programa Software Legal)](https://www.catolicasc.org.br/academicos/programa-software-legal/) 🤖
 - **Centro Universitário de Lins**: [Microsoft 365](https://unilins.edu.br/microsoft/) 🤖
+- **Federal Rural University of Pernambuco**: [Microsoft 365 online](https://ajuda.ufrpe.br/article/microsoft-office-365:-posso-instalar-o-pacote-office-no-meu-dispositivo-atraves-do-e-mail-institucional) 🤖
+- **Federal University of Espírito Santo**: [Microsoft 365 online](https://npd.ufes.br/office365) 🤖
+- **Federal University of Minas Gerais**: [Microsoft 365 online](https://www.ufmg.br/dti/faq/aplicativos-de-area-de-trabalho-do-office/) 🤖
+- **Federal University of Pará**: [Microsoft 365 online and mobile](https://servicosdetic.ufpa.br/microsoft) 🤖
+- **Federal University of Rio Grande do Sul**: [Microsoft 365 online and Teams](https://www1.ufrgs.br/CatalogoServicos/servicos/servico?servico=3319) 🤖
+- **Federal University of Santa Catarina**: [Microsoft 365 online](https://geografia.ufsc.br/office-365-e-google-suite/) 🤖
 - **Mato Grosso do Sul State University**: [Microsoft 365](https://www.uems.br/diretoria/dinf/Help-Desk/SERVICOS-MICROSOFT) 🤖
+- **Pontifícia Universidade Católica de São Paulo**: [Microsoft 365](https://www.fundasp.org.br/a-fundasp/administracao/setores/ti/office365/) 🤖
+- **State University of Londrina**: [Microsoft 365](https://sites.uel.br/ati/microsoft-365-para-educacao/) 🤖
 - **Universidade do Estado de Santa Catarina**: [Microsoft 365](https://www.udesc.br/sistemas/office365) 🤖, [OneDrive](https://www.udesc.br/sistemas/office365) 🤖
 - **Universidade Estadual do Oeste do Paraná**: [Microsoft 365](https://www.unioeste.br/portal/nti/normas-e-tutoriais/office-365) 🤖
 - **Universidade Federal do Estado do Rio de Janeiro (UNIRIO)**: [Microsoft 365](https://www.unirio.br/dtic/manuais/como-criar-uma-conta-no-office-365-web) 🤖
+- **Universidade Federal do Paraná**: [Microsoft 365 online](https://ufpr.br/dtic/projeto-office-365/) 🤖
 - **Universidade Tiradentes**: [Microsoft 365](https://www.unit.br/microsoft) 🤖
+- **Universidade Vale do Rio dos Sinos**: [Microsoft 365](https://www.unisinos.br/beneficios) 🤖
+- **University of Brasília**: [Microsoft 365 online](https://sti.unb.br/microsoft-office-365-na-unb/) 🤖
+- **University of Campinas**: [Microsoft 365 online](https://www.detic.unicamp.br/catalogo-servicos/eu-quero/utilizar-e-mail-e-ferramentas-da-microsoft/) 🤖
 - **University of Taquari Valley**: [Microsoft cloud services (Computação em nuvem)](https://www.univates.br/graduacao/engenharia-de-software/empresas-parceiras) 🤖, [Microsoft 365](https://www.univates.br/graduacao/engenharia-de-software/empresas-parceiras) 🤖
 
 ## Bulgaria · 2 schools
@@ -1438,7 +1450,7 @@
 - **University of Cape Town**: [Microsoft 365 on up to five devices](https://icts.uct.ac.za/services-hardware-and-software-software-microsoft-software/office-365-students), [Trellix anti-virus](https://www.news.uct.ac.za/publications/campuslife/2026/04/)
 - **University of the Witwatersrand**: [Microsoft 365](https://www.wits.ac.za/mywits/office365/) 🤖
 
-## South Korea · 13 schools
+## South Korea · 21 schools
 
 - **Catholic University of Korea**: [Microsoft 365](https://www.cuk.ac.kr:443/ko/campuslife/itservice.do) 🤖
 - **Chuncheon National University of Education**: [Microsoft 365](https://center.cnue.ac.kr/center/service/office.do) 🤖
@@ -1447,12 +1459,20 @@
 - **Daejeon Health Institute of Technology**: [Microsoft 365](https://www.hit.ac.kr/square_security_office365) 🤖
 - **Dankook University**: [Microsoft 365](https://cms.dankook.ac.kr/web/office/service) 🤖, [OneDrive (5 GB)](https://cms.dankook.ac.kr/web/office/service) 🤖
 - **Gangdong University**: [Microsoft 365](https://www.gangdong.ac.kr/itc/contents/IT0203.do) 🤖, [OneDrive](https://www.gangdong.ac.kr/itc/contents/IT0203.do) 🤖
+- **Gyeongsang National University**: [Microsoft 365](https://www.gnu.ac.kr/info/cm/cntnts/cntntsView.do?mi=8463&cntntsId=4452) 🤖
+- **Hankuk University of Foreign Studies**: [Microsoft 365](https://flex.hufs.ac.kr/ois/12361/subview.do) 🤖
 - **Hannam University**: [Microsoft 365](https://www.hannam.ac.kr/kor/life/life_09_1.html) 🤖
 - **Hoseo University**: [Microsoft 365](https://www.hoseo.ac.kr/Home/Contents.mbz?action=MAPP_1912021497) 🤖, [OneDrive (1TB)](https://www.hoseo.ac.kr/Home/Contents.mbz?action=MAPP_1912021497) 🤖
+- **Inha University**: [Microsoft 365](https://cic.inha.ac.kr/cic/11102/subview.do) 🤖
+- **Jeonbuk National University**: [Microsoft 365 and MATLAB](https://its.jbnu.ac.kr/its/9235/subview.do) 🤖
 - **Kangnam University**: [Microsoft 365](https://cominfo.kangnam.ac.kr/menu/5e5ddcedbb3658f5c1c42bd11db19b6e.do) 🤖
 - **Kangwon National University**: [Microsoft 365](https://itservice.kangwon.ac.kr/itservice/conts/620/web.do) 🤖
+- **Konkuk University**: [Microsoft 365 and Copilot](https://www.konkuk.ac.kr/kuinc/15905/subview.do) 🤖
+- **Kwangwoon University**: [Microsoft 365](https://m.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=21819&tpage=851&searchKey=1&searchVal=&srCategoryId=) 🤖
+- **Pusan National University**: [Microsoft 365](https://uitc.pusan.ac.kr/uitc/12109/subview.do) 🤖
 - **Seoul National University**: [Microsoft Office](https://www.snu.ac.kr/campuslife/aid/it) 🤖
 - **Suwon University**: [Microsoft 365](https://ici.suwon.ac.kr/index.html?menuno=341) 🤖, [OneDrive](https://ici.suwon.ac.kr/index.html?menuno=341) 🤖
+- **University of Seoul**: [Microsoft 365 and Teams](https://cis.uos.ac.kr/ithelpdesk/main.do?identified=anonymous&) 🤖
 
 ## Spain · 24 schools
 

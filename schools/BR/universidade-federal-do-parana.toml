@@ -11,3 +11,25 @@ how = "Available in the restrooms of UFPR libraries (including Agricultural Scie
 source = "https://bibliotecas.ufpr.br/2026/08/%f0%9f%ab%b1%f0%9f%8f%bd%f0%9f%ab%b2%f0%9f%8f%bdparceria-p4e-e-sibi-absorventes-gratuitos-nos-banheiros-das-bibliotecas/"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365 online"
+category = "software"
+summary = "Cloud-based Microsoft Office 365 online apps for collaboration and productivity."
+who = "All users with an @ufpr.br email account (students, faculty, staff)"
+how = "Access using your institutional @ufpr.br account."
+limits = "Browser only."
+source = "https://ufpr.br/dtic/projeto-office-365/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop loan (Programa de Inclusão Digital)"
+category = "hardware"
+summary = "Laptops lent to undergraduates who get student aid and have no computer. Applications are always open."
+who = "UFPR undergrads receiving P4E aid (PROBEM, PAE, PROMISAES, Territórios, PBP/MEC) without a computer"
+how = "Apply through the open call on the P4E Digital Inclusion page."
+limits = "Depends on stock; there may be a waiting list. You must stay enrolled and keep your P4E aid."
+source = "https://p4e.ufpr.br/programa-de-inclusao-digital-emprestimo-de-notebooks-p4e-ufpr/"
+checked = 2027-01-02
+found_by = "script"

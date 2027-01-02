@@ -1,0 +1,14 @@
+name = "University of Seoul"
+local_name = "서울시립대학교"
+country = "KR"
+website = "http://www.uos.ac.kr"
+
+[[offers]]
+name = "Microsoft 365 and Teams"
+category = "software"
+summary = "Microsoft Office 365 and Teams from the university's IT service."
+who = "Enrolled UOS students"
+how = "Ask the IT Help Center or open it from the IT portal."
+source = "https://cis.uos.ac.kr/ithelpdesk/main.do?identified=anonymous&"
+checked = 2027-01-02
+found_by = "script"

@@ -11,3 +11,14 @@ how = "Go to Ajuda UTFPR, select MatLab, click Sign in to get started, and log i
 source = "https://www.utfpr.edu.br/noticias/geral/alunos-e-servidores-podem-acessar-a-um-dos-mais-modernos-softwares-de-forma-gratuita"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Psychological and social support (ASSAE)"
+category = "health"
+summary = "Listening sessions, help with settling in, career guidance and social work on each campus."
+who = "UTFPR students"
+how = "Contact the ASSAE office for your campus (contacts listed on the UTFPR support page)."
+limits = "What is offered depends on the staff of each campus."
+source = "https://www.utfpr.edu.br/alunos/assistencia-estudantil/apoio"
+checked = 2027-01-02
+found_by = "script"

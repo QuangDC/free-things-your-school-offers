@@ -10095,6 +10095,285 @@
   ]
  },
  {
+  "file": "schools/BR/federal-rural-university-of-pernambuco.toml",
+  "name": "Federal Rural University of Pernambuco",
+  "local_name": "Universidade Federal Rural de Pernambuco",
+  "country": "BR",
+  "website": "http://www.ufrpe.br",
+  "offers": [
+   {
+    "name": "Microsoft 365 online",
+    "category": "software",
+    "summary": "Online Office 365 apps (Word, Excel, PowerPoint) and 1 TB OneDrive cloud storage.",
+    "who": "UFRPE students and staff with an @ufrpe.br account",
+    "how": "Register/sign in using your institutional @ufrpe.br email following the Portal de Ajuda guide.",
+    "limits": "Browser only; 1 TB OneDrive.",
+    "source": "https://ajuda.ufrpe.br/article/microsoft-office-365:-posso-instalar-o-pacote-office-no-meu-dispositivo-atraves-do-e-mail-institucional",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/federal-university-of-alagoas.toml",
+  "name": "Federal University of Alagoas",
+  "local_name": "Universidade Federal de Alagoas",
+  "country": "BR",
+  "website": "https://ufal.br",
+  "offers": [
+   {
+    "name": "Psychological listening (Acolhimento Psicológico)",
+    "category": "health",
+    "summary": "Psychological listening, guidance and referrals to the public psychosocial care network (RAPS).",
+    "who": "Students who get aid from Proest or are in CadÚnico",
+    "how": "Email acolhimentopsicologico.proest@gmail.com with the required details.",
+    "limits": "There is a waiting list.",
+    "source": "https://ufal.br/estudante/assistencia-estudantil/acolhimento-psicologico",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/federal-university-of-espirito-santo.toml",
+  "name": "Federal University of Espírito Santo",
+  "local_name": "Universidade Federal do Espírito Santo",
+  "country": "BR",
+  "website": "http://www.ufes.br",
+  "offers": [
+   {
+    "name": "Microsoft 365 online",
+    "category": "software",
+    "summary": "Free online Office 365 Education apps and Microsoft Teams using an active @edu.ufes.br account.",
+    "who": "UFES students, faculty and staff with institutional email",
+    "how": "Register at the Microsoft Office 365 Education portal using your @edu.ufes.br email.",
+    "limits": "Browser only.",
+    "source": "https://npd.ufes.br/office365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/federal-university-of-minas-gerais.toml",
+  "name": "Federal University of Minas Gerais",
+  "local_name": "Universidade Federal de Minas Gerais",
+  "country": "BR",
+  "website": "https://www.ufmg.br",
+  "offers": [
+   {
+    "name": "Microsoft 365 online",
+    "category": "software",
+    "summary": "Online Word, Excel, PowerPoint, OneNote, OneDrive, SharePoint, Teams (desktop allowed), Forms and Sway.",
+    "who": "UFMG academic community with MinhaUFMG account",
+    "how": "Sign in at https://www.office.com or https://teams.microsoft.com with your UFMG institutional account.",
+    "limits": "Online apps only; desktop installation is excluded except for Microsoft Teams.",
+    "source": "https://www.ufmg.br/dti/faq/aplicativos-de-area-de-trabalho-do-office/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Campus shuttle bus (Ônibus Interno Gratuito)",
+    "category": "transport",
+    "summary": "Internal shuttle bus lines connecting academic units and stops on the Pampulha campus.",
+    "who": "Entire UFMG community",
+    "how": "Check scheduled departures on the PRA page and board at campus stops.",
+    "limits": "Pampulha campus only.",
+    "source": "https://www.ufmg.br/pra/onibus-interno-gratuito/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   },
+   {
+    "name": "Breakfast at the university restaurants (RU)",
+    "category": "food",
+    "summary": "Breakfast served at no charge in university restaurants at Pampulha (Setorial 2), Saúde and Montes Claros campuses.",
+    "who": "Students classified by Fump in socioeconomic levels I, II and III",
+    "how": "Show your UFMG student card (or enrollment proof with photo ID for freshmen).",
+    "limits": "Pampulha (Setorial 2), Saúde and Montes Claros restaurants only.",
+    "source": "https://www.ufmg.br/viverufmg/vida-academica/alimentacao-no-campus/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "food"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/federal-university-of-para.toml",
+  "name": "Federal University of Pará",
+  "local_name": "Universidade Federal do Pará",
+  "country": "BR",
+  "website": "https://www.ufpa.br",
+  "offers": [
+   {
+    "name": "Microsoft 365 online and mobile",
+    "category": "software",
+    "summary": "Online and mobile Office 365 A1 apps for collaborative document editing and cloud storage.",
+    "who": "UFPA students and staff",
+    "how": "Request an account through CTIC to access the online/mobile apps.",
+    "limits": "Browser and phone apps only; 1 GB of storage for students.",
+    "source": "https://servicosdetic.ufpa.br/microsoft",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Psychological and psychiatric care (PEAPS)",
+    "category": "health",
+    "summary": "Listening sessions and psychological or psychiatric care.",
+    "who": "UFPA undergraduate and graduate students referred by SAEST",
+    "how": "Get a referral through the Superintendency of Student Assistance (SAEST).",
+    "source": "https://icm.ufpa.br/saude-mental",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/federal-university-of-rio-grande-do-sul.toml",
+  "name": "Federal University of Rio Grande do Sul",
+  "local_name": "Universidade Federal do Rio Grande do Sul",
+  "country": "BR",
+  "website": "http://www.ufrgs.br/",
+  "offers": [
+   {
+    "name": "Microsoft 365 online and Teams",
+    "category": "software",
+    "summary": "Web-based Microsoft 365 A1 suite and Teams videoconferencing for classes, projects and meetings.",
+    "who": "UFRGS students and staff",
+    "how": "Activate your UFRGS email and sign in at http://microsoft365.ufrgs.br/ with your 8-digit card number@ufrgs.br.",
+    "limits": "Browser only; you cannot install the Office apps.",
+    "source": "https://www1.ufrgs.br/CatalogoServicos/servicos/servico?servico=3319",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Software for mathematical computing and problem solving provided via the UFRGS licence server.",
+    "who": "UFRGS students and staff",
+    "how": "Download from the TI catalogue and connect to the UFRGS wired network or VPN-UFRGS with proxy off.",
+    "limits": "Needs the UFRGS network or VPN.",
+    "source": "https://www1.ufrgs.br/CatalogoServicos/servicos/servico?servico=3429",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/federal-university-of-santa-catarina.toml",
+  "name": "Federal University of Santa Catarina",
+  "local_name": "Universidade Federal de Santa Catarina",
+  "country": "BR",
+  "website": "https://ufsc.br",
+  "offers": [
+   {
+    "name": "Microsoft 365 online",
+    "category": "software",
+    "summary": "Online Word, Excel, PowerPoint and Teams, plus 1 TB of OneDrive storage.",
+    "who": "Active UFSC students and staff",
+    "how": "Activate at idufsc.ufsc.br > Parcerias > Microsoft.",
+    "limits": "Browser only.",
+    "source": "https://geografia.ufsc.br/office-365-e-google-suite/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Google Workspace for Education",
+    "category": "cloud",
+    "summary": "Google Drive, Calendar, YouTube and collaboration apps via idUFSC account (Gmail and Classroom disabled).",
+    "who": "Active UFSC students and staff",
+    "how": "Turn it on through your idUFSC account.",
+    "limits": "Gmail and Google Classroom are disabled.",
+    "source": "https://geografia.ufsc.br/office-365-e-google-suite/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/BR/fundacao-herminio-ometto-fho.toml",
   "name": "Fundação Hermínio Ometto (FHO)",
   "country": "BR",
@@ -10182,6 +10461,32 @@
   ]
  },
  {
+  "file": "schools/BR/pontificia-universidade-catolica-de-sao-paulo.toml",
+  "name": "Pontifícia Universidade Católica de São Paulo",
+  "country": "BR",
+  "website": "http://www.pucsp.br",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, PowerPoint, Excel, OneNote, Outlook, @pucsp.edu.br email and OneDrive cloud storage.",
+    "who": "PUC-SP undergraduate and graduate students and teachers",
+    "how": "Activate your @pucsp.edu.br account using your RA number through FUNDASP/PUC-SP IT.",
+    "limits": "Install on up to 5 computers, tablets and phones.",
+    "source": "https://www.fundasp.org.br/a-fundasp/administracao/setores/ti/office365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/BR/pontificia-universidade-catolica-do-rio-de-janeiro.toml",
   "name": "Pontifícia Universidade Católica do Rio de Janeiro",
   "country": "BR",
@@ -10199,6 +10504,78 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/state-university-of-londrina.toml",
+  "name": "State University of Londrina",
+  "local_name": "Universidade Estadual de Londrina",
+  "country": "BR",
+  "website": "https://www.uel.br",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Installable Microsoft Office 365 apps on up to five computers using an active @uel.br account.",
+    "who": "UEL undergrad/grad students, faculty and staff with @uel.br email",
+    "how": "Sign in to the Student Portal > Serviços Digitais UEL > Microsoft Office 365 Education.",
+    "limits": "Install on up to 5 computers.",
+    "source": "https://sites.uel.br/ati/microsoft-365-para-educacao/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Psychological support (SEBEC)",
+    "category": "health",
+    "summary": "Initial individual or group psychological welcoming, guidance and follow-up referrals.",
+    "who": "UEL students, faculty and staff",
+    "how": "Call (43) 3371-4452 or visit the SEBEC office with your student ID.",
+    "limits": "Appointments for the next month open on the last day of each month.",
+    "source": "https://sites.uel.br/sebec/acolhimento-individual/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/state-university-of-maringa.toml",
+  "name": "State University of Maringá",
+  "local_name": "Universidade Estadual de Maringá",
+  "country": "BR",
+  "website": "http://www.uem.br",
+  "offers": [
+   {
+    "name": "Psychiatric outpatient clinic (HUM)",
+    "category": "health",
+    "summary": "Free psychiatric outpatient care provided by the Psychiatry Residency Clinic for the academic community.",
+    "who": "UEM students, staff and faculty",
+    "how": "Contact hum-arp@uem.br or WhatsApp (44) 3011-5874 (Mon-Fri 07:30-12:00 and 13:00-17:30).",
+    "limits": "Mild and moderate cases only.",
+    "source": "https://www.hum.uem.br/hospital/psiquiatria",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -10409,6 +10786,24 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Online psychological support (SAE)",
+    "category": "health",
+    "summary": "Free video sessions with registered psychologists.",
+    "who": "UDESC students",
+    "how": "Contact the SAE officer of your teaching centre or fill in the centre's online form.",
+    "limits": "Video only; up to 8 sessions a year.",
+    "source": "https://www.udesc.br/secretaria/sae/psicologico",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -10540,6 +10935,32 @@
   ]
  },
  {
+  "file": "schools/BR/universidade-federal-de-mato-grosso-do-sul.toml",
+  "name": "Universidade Federal de Mato Grosso do Sul",
+  "country": "BR",
+  "website": "http://www.ufms.br",
+  "offers": [
+   {
+    "name": "Laptop and Chromebook loan",
+    "category": "hardware",
+    "summary": "Laptops and Chromebooks lent to students with low family income.",
+    "who": "On-campus undergraduate, master's and doctoral students with low income (CadÚnico)",
+    "how": "Update your profile in SisCad or SigPós, then apply at auxilios.ufms.br when a call is open.",
+    "limits": "Return it by the last day of the academic year.",
+    "source": "https://proaes.ufms.br/emprestimo-de-equipamento-tecnologico-aos-estudantes-de-graduacao-mestrado-e-doutorado-da-ufms-2026/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/BR/universidade-federal-de-roraima.toml",
   "name": "Universidade Federal de Roraima",
   "country": "BR",
@@ -10561,6 +10982,31 @@
     },
     "groups": [
      "food"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/universidade-federal-de-santa-maria.toml",
+  "name": "Universidade Federal de Santa Maria",
+  "country": "BR",
+  "website": "https://www.ufsm.br/",
+  "offers": [
+   {
+    "name": "Student mental health support (SATIE & CAEd)",
+    "category": "health",
+    "summary": "Listening sessions and mental health support through SATIE, CAEd and the student support units of each campus.",
+    "who": "UFSM students (Santa Maria and regional campuses)",
+    "how": "Follow the intake links for SATIE or CAEd on the UFSM mental health portal.",
+    "source": "https://www.ufsm.br/reitoria/gabinete/saude-mental",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -10618,6 +11064,58 @@
   ]
  },
  {
+  "file": "schools/BR/universidade-federal-do-amazonas.toml",
+  "name": "Universidade Federal do Amazonas",
+  "country": "BR",
+  "website": "http://www.ufam.edu.br",
+  "offers": [
+   {
+    "name": "Student psychological support (PROAE)",
+    "category": "health",
+    "summary": "Weekly brief individual psychological counselling for UFAM students experiencing academic distress.",
+    "who": "UFAM students",
+    "how": "Complete the Google Forms request linked on the PROAE psychology services page.",
+    "limits": "Short-term support.",
+    "source": "https://www.proae.ufam.edu.br/guias-de-orientacao/66-servicos-de-psicologia.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/universidade-federal-do-ceara.toml",
+  "name": "Universidade Federal do Ceará",
+  "country": "BR",
+  "website": "https://www.ufc.br/",
+  "offers": [
+   {
+    "name": "Psychosocial support (Acolhimento Psicossocial)",
+    "category": "health",
+    "summary": "Individual listening sessions (in person or via Google Meet) and weekly group support for students.",
+    "who": "UFC students in on-campus courses",
+    "how": "Book through SIGAA (Portal do Discente > Agendamentos); weekly slots open Fridays at 10:00.",
+    "limits": "Short-term support, not long-term therapy.",
+    "source": "https://prae.ufc.br/pt/dae/acolhimento/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/BR/universidade-federal-do-estado-do-rio-de-janeiro-unirio.toml",
   "name": "Universidade Federal do Estado do Rio de Janeiro (UNIRIO)",
   "country": "BR",
@@ -10665,6 +11163,68 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365 online",
+    "category": "software",
+    "summary": "Cloud-based Microsoft Office 365 online apps for collaboration and productivity.",
+    "who": "All users with an @ufpr.br email account (students, faculty, staff)",
+    "how": "Access using your institutional @ufpr.br account.",
+    "limits": "Browser only.",
+    "source": "https://ufpr.br/dtic/projeto-office-365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Laptop loan (Programa de Inclusão Digital)",
+    "category": "hardware",
+    "summary": "Laptops lent to undergraduates who get student aid and have no computer. Applications are always open.",
+    "who": "UFPR undergrads receiving P4E aid (PROBEM, PAE, PROMISAES, Territórios, PBP/MEC) without a computer",
+    "how": "Apply through the open call on the P4E Digital Inclusion page.",
+    "limits": "Depends on stock; there may be a waiting list. You must stay enrolled and keep your P4E aid.",
+    "source": "https://p4e.ufpr.br/programa-de-inclusao-digital-emprestimo-de-notebooks-p4e-ufpr/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/universidade-federal-do-piaui.toml",
+  "name": "Universidade Federal do Piauí",
+  "country": "BR",
+  "website": "http://www.ufpi.br/",
+  "offers": [
+   {
+    "name": "Psychological counselling (SAPSI)",
+    "category": "health",
+    "summary": "One-to-one counselling sessions of up to 50 minutes.",
+    "who": "Students in on-campus courses; those with low income come first",
+    "how": "Book on the second-to-last Thursday and Friday of each month for the next month (slots posted on PRAEC site).",
+    "limits": "Up to 4 sessions; not an emergency service.",
+    "source": "https://ufpi.br/servico-de-apoio-psicologico-sapsi",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -10689,6 +11249,23 @@
     },
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "Campus buses (Transporte Integrado)",
+    "category": "transport",
+    "summary": "Free buses inside Cidade Universitária and to the other UFRJ campuses.",
+    "who": "UFRJ university community and campus service users",
+    "how": "Board at the campus stops; buses also run at weekends and on holidays.",
+    "source": "https://prefeitura.ufrj.br/servicos/transporte-integrado/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -10850,6 +11427,24 @@
      "engineering-architecture",
      "science-maths-data"
     ]
+   },
+   {
+    "name": "Psychological and social support (ASSAE)",
+    "category": "health",
+    "summary": "Listening sessions, help with settling in, career guidance and social work on each campus.",
+    "who": "UTFPR students",
+    "how": "Contact the ASSAE office for your campus (contacts listed on the UTFPR support page).",
+    "limits": "What is offered depends on the staff of each campus.",
+    "source": "https://www.utfpr.edu.br/alunos/assistencia-estudantil/apoio",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -10901,6 +11496,168 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 apps for everyone at Unisinos.",
+    "who": "Entire Unisinos university community",
+    "how": "Check activation details on the Unisinos benefits page.",
+    "source": "https://www.unisinos.br/beneficios",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Laptop and bike loans",
+    "category": "hardware",
+    "summary": "Borrow laptops and bicycles at the Campus Porto Alegre service desk using your student card.",
+    "who": "Unisinos students at Campus Porto Alegre",
+    "how": "Request at the Posto de Atendimento at Campus Porto Alegre with your student card.",
+    "limits": "Campus Porto Alegre only.",
+    "source": "https://www.unisinos.br/beneficios",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment",
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/university-of-brasilia.toml",
+  "name": "University of Brasília",
+  "local_name": "Universidade de Brasília",
+  "country": "BR",
+  "website": "https://unb.br",
+  "offers": [
+   {
+    "name": "Microsoft 365 online",
+    "category": "software",
+    "summary": "Cloud Office 365 apps (Word, Excel, PowerPoint, Teams) and 1 TB OneDrive cloud storage.",
+    "who": "Enrolled UnB students (while registered at the university)",
+    "how": "Sign in with your UnB institutional student email and portal credentials.",
+    "limits": "Browser only; 1 TB OneDrive and 50 GB mailbox. Ends 30 days after you leave.",
+    "source": "https://sti.unb.br/microsoft-office-365-na-unb/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Meals at the university restaurants (RU)",
+    "category": "food",
+    "summary": "Breakfast, lunch and dinner at the University Restaurants across all four campuses and Fazenda Água Limpa.",
+    "who": "Student Assistance Program participants and Indigenous students",
+    "how": "Verify eligibility through the Student Assistance Program (DAC/DDS).",
+    "limits": "Other students pay a reduced price.",
+    "source": "https://unb.br/servicos/restaurante-universitario/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "food"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BR/university-of-campinas.toml",
+  "name": "University of Campinas",
+  "local_name": "Universidade Estadual de Campinas",
+  "country": "BR",
+  "website": "https://www.unicamp.br",
+  "offers": [
+   {
+    "name": "Microsoft 365 online",
+    "category": "software",
+    "summary": "Web-based Office 365 apps, 1 TB OneDrive storage, SharePoint, institutional email and calendar.",
+    "who": "Unicamp students, including extension and technical school students, and staff",
+    "how": "Sign in at https://office365.unicamp.br with your Unicamp user (your RA student number).",
+    "limits": "Browser only; you cannot install the Office apps.",
+    "source": "https://www.detic.unicamp.br/catalogo-servicos/eu-quero/utilizar-e-mail-e-ferramentas-da-microsoft/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB and Simulink",
+    "category": "software",
+    "summary": "Access to MATLAB, Simulink and over 100 specialized toolboxes on personal and institutional computers.",
+    "who": "Unicamp undergrad, grad and technical school (COTIL, COTUCA) students, faculty and staff",
+    "how": "Use the DETIC MATLAB Campus-Wide License portal to set up access with your Unicamp credentials.",
+    "source": "https://www.detic.unicamp.br/licencas/matlab-campus-wide-license-cwl/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Google Workspace for Education",
+    "category": "cloud",
+    "summary": "Google collaboration suite including email, calendar, document editors, spreadsheets and video tools.",
+    "who": "Unicamp undergrad, grad, Extecamp, COTIL and COTUCA students, faculty and staff",
+    "how": "Sign in with your active Unicamp @dac.unicamp.br account.",
+    "limits": "30 GB for undergraduate and graduate students, 15 GB for technical school and extension students.",
+    "source": "https://www.detic.unicamp.br/servicos/google-workspace/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Psychological and psychiatric support (SAPPE)",
+    "category": "health",
+    "summary": "Confidential psychological and psychiatric care for Unicamp students.",
+    "who": "Unicamp undergraduate and graduate students",
+    "how": "Follow the steps on the SAPPE page.",
+    "limits": "Not for undergraduates in Medicine and Speech Therapy.",
+    "source": "https://deape.unicamp.br/permanencia/saude-mental/sobre/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -69440,6 +70197,24 @@
     "groups": [
      "books-library"
     ]
+   },
+   {
+    "name": "School shuttle bus (스쿨버스)",
+    "category": "transport",
+    "summary": "Free school shuttle bus connecting CUP campus with Jangjeon Station, PNU Station, Nopo-dong Terminal and Ulsan/Yangsan.",
+    "who": "CUP students",
+    "how": "Board at Jangjeon Station (Line 1, Exit 4), PNU Station, or other listed stops.",
+    "limits": "Monday to Friday, not on public holidays; other times during breaks.",
+    "source": "https://scc.cup.ac.kr/dept/auto/front/conts/101003000000000.do",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "getting-around"
+    ]
    }
   ]
  },
@@ -69590,6 +70365,23 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling centre (학생상담센터)",
+    "category": "health",
+    "summary": "One-to-one and group counselling.",
+    "who": "DNUE students",
+    "how": "Contact via KakaoTalk channel '대구교대 학생상담센터' or visit the counseling center.",
+    "source": "https://counsel.dnue.ac.kr/help/Main.do",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -69760,6 +70552,42 @@
     "groups": [
      "legal-tax-money"
     ]
+   },
+   {
+    "name": "Umbrella loan (우산대여)",
+    "category": "other",
+    "summary": "Borrow an umbrella from the Student Service Center when it rains.",
+    "who": "Ewha students",
+    "how": "Visit the Student Service Center, sign the log, leave your ID, and collect it when returning the umbrella.",
+    "limits": "Up to 3 days; you leave your ID while you have it.",
+    "source": "http://cms.ewha.ac.kr/user/indexSub.action?codyMenuSeq=12661944&siteId=onestop",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Laptop loan (노트북 대여)",
+    "category": "hardware",
+    "summary": "Laptops lent to students by the IT service centre.",
+    "who": "Currently enrolled Ewha students registered for the current semester",
+    "how": "Apply via Ewha Portal > Eureka > Student Services > IT Application, then pick up at ECC B205 with student ID.",
+    "limits": "4-week loan.",
+    "source": "http://www.ewha.ac.kr/ewha/life/laptop.do",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
    }
   ]
  },
@@ -69831,6 +70659,78 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/gyeongsang-national-university.toml",
+  "name": "Gyeongsang National University",
+  "local_name": "경상국립대학교",
+  "country": "KR",
+  "website": "https://www.gnu.ac.kr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Latest genuine Microsoft Office apps installable on up to 5 personal PCs, laptops or mobile devices.",
+    "who": "Enrolled GNU students and active faculty/staff",
+    "how": "Log in to portal.gnu.ac.kr > 바로가기 > M365회원가입 / 비밀번호 찾기 > Microsoft 365 계정 생성하기.",
+    "limits": "Up to 5 devices; 5 GB OneDrive. Ends one month after you graduate or leave.",
+    "source": "https://www.gnu.ac.kr/info/cm/cntnts/cntntsView.do?mi=8463&cntntsId=4452",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Health clinic (보건진료소)",
+    "category": "health",
+    "summary": "Health advice, blood pressure and diabetes checks, body fat analysis, help to stop smoking, and first-aid kits to borrow.",
+    "who": "GNU students and faculty/staff",
+    "how": "Visit the campus Health Clinic (보건진료소).",
+    "limits": "First-aid kits are for study-related trips.",
+    "source": "https://www.gnu.ac.kr/main/cm/cntnts/cntntsView.do?cntntsId=1079&mi=1207",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/hankuk-university-of-foreign-studies.toml",
+  "name": "Hankuk University of Foreign Studies",
+  "local_name": "한국외국어대학교",
+  "country": "KR",
+  "website": "https://www.hufs.ac.kr",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Installable Office apps (5 PCs + 5 phones), 50 GB Exchange email and 50 GB OneDrive cloud storage.",
+    "who": "HUFS students and full-time staff",
+    "how": "Apply for an account via the HUFS Office of Information Office 365 page.",
+    "limits": "Up to 5 computers and 5 phones. Not for exchange, Korean language or TESOL students.",
+    "source": "https://flex.hufs.ac.kr/ois/12361/subview.do",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -69962,6 +70862,78 @@
   ]
  },
  {
+  "file": "schools/KR/inha-university.toml",
+  "name": "Inha University",
+  "local_name": "인하대학교",
+  "country": "KR",
+  "website": "https://www.inha.ac.kr",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Downloadable Microsoft Office 365 apps and OneDrive accessed via Inha Cloud.",
+    "who": "Inha students (including on leave) and staff",
+    "how": "Sign in at cloud.inha.ac.kr with portal ID/PW, click OneDrive to create @office.inha.ac.kr, then click Office download.",
+    "source": "https://cic.inha.ac.kr/cic/11102/subview.do",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB access through the Inha MathWorks TAH portal using institutional email.",
+    "who": "Inha students (@inha.edu) and staff (@inha.ac.kr)",
+    "how": "Sign up at the MathWorks Inha TAH portal using your @inha.edu email.",
+    "source": "https://cic.inha.ac.kr/cic/11079/subview.do",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/jeonbuk-national-university.toml",
+  "name": "Jeonbuk National University",
+  "local_name": "전북대학교",
+  "country": "KR",
+  "website": "http://www.jbnu.ac.kr/",
+  "offers": [
+   {
+    "name": "Microsoft 365 and MATLAB",
+    "category": "software",
+    "summary": "Microsoft 365 and MATLAB for use on and off campus.",
+    "who": "JBNU students, faculty and staff",
+    "how": "Log in to JBNU JUMP > 원스탑 > 전산자원이용 > 전산자원 사용 안내.",
+    "source": "https://its.jbnu.ac.kr/its/9235/subview.do",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data",
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/KR/kangnam-university.toml",
   "name": "Kangnam University",
   "local_name": "강남대학교",
@@ -70011,6 +70983,34 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/konkuk-university.toml",
+  "name": "Konkuk University",
+  "local_name": "건국대학교",
+  "country": "KR",
+  "website": "https://www.konkuk.ac.kr",
+  "offers": [
+   {
+    "name": "Microsoft 365 and Copilot",
+    "category": "software",
+    "summary": "Downloadable latest Microsoft Office 365 apps and M365-based Copilot with a Konkuk account.",
+    "who": "Enrolled Konkuk students and staff",
+    "how": "Sign in with your Konkuk University account via the campus licence software portal.",
+    "limits": "Not for graduates.",
+    "source": "https://www.konkuk.ac.kr/kuinc/15905/subview.do",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
     ]
    }
   ]
@@ -70087,6 +71087,33 @@
   ]
  },
  {
+  "file": "schools/KR/kwangwoon-university.toml",
+  "name": "Kwangwoon University",
+  "local_name": "광운대학교",
+  "country": "KR",
+  "website": "http://www.kw.ac.kr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Installable Microsoft Office 365 apps, 5 GB OneDrive, Exchange email and SharePoint with an @office.kw.ac.kr account.",
+    "who": "Kwangwoon undergrad, grad students and students on leave",
+    "how": "Follow the Office 365 guide on the page.",
+    "limits": "5 GB OneDrive; one account per person. Ends on 28 February after you graduate.",
+    "source": "https://m.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=21819&tpage=851&searchKey=1&searchVal=&srCategoryId=",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/KR/kyung-hee-university.toml",
   "name": "Kyung Hee University",
   "country": "KR",
@@ -70151,6 +71178,77 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/pohang-university-of-science-and-technology.toml",
+  "name": "Pohang University of Science and Technology",
+  "local_name": "포항공과대학교",
+  "country": "KR",
+  "website": "https://www.postech.ac.kr",
+  "offers": [
+   {
+    "name": "Counselling centre (상담센터)",
+    "category": "health",
+    "summary": "Confidential individual counseling services for POSTECH students.",
+    "who": "POSTECH students",
+    "how": "Log in to the POSTECH Counseling Center website with your POSTECH credentials and click 'Apply for Counseling'.",
+    "source": "https://www.postech.ac.kr/eng/student-life/counseling_center.do",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/pusan-national-university.toml",
+  "name": "Pusan National University",
+  "local_name": "부산대학교",
+  "country": "KR",
+  "website": "http://www.pusan.ac.kr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Word, Excel, PowerPoint, OneNote and other Office apps, plus 5 GB of OneDrive.",
+    "who": "Enrolled PNU students and active staff with @pusan.ac.kr webmail",
+    "how": "Log in to onestop.pusan.ac.kr > Quick Menu > Microsoft365 to create your account.",
+    "limits": "Up to 5 computers and 5 phones or tablets.",
+    "source": "https://uitc.pusan.ac.kr/uitc/12109/subview.do",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB and online courses",
+    "category": "software",
+    "summary": "Campus licence covering all 90 MathWorks products and online video training courses.",
+    "who": "Enrolled PNU students and active staff",
+    "how": "Sign up on MathWorks using your PNU institutional email.",
+    "source": "https://uitc.pusan.ac.kr/uitc/12109/subview.do",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -70512,6 +71610,32 @@
   ]
  },
  {
+  "file": "schools/KR/soongsil-university.toml",
+  "name": "Soongsil University",
+  "local_name": "숭실대학교",
+  "country": "KR",
+  "website": "https://ssu.ac.kr/",
+  "offers": [
+   {
+    "name": "Counselling centre (상담센터)",
+    "category": "health",
+    "summary": "Confidential individual psychological counselling, group counselling and psychological testing.",
+    "who": "Soongsil University students",
+    "how": "Apply through the Soongsil Counseling Center website (심리상담신청 / 집단상담신청).",
+    "source": "https://counsel.ssu.ac.kr/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/KR/sungwoon-university.toml",
   "name": "Sungwoon University",
   "local_name": "성운대학교",
@@ -70580,6 +71704,23 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling centre (학생생활상담연구소)",
+    "category": "health",
+    "summary": "One-to-one counselling, psychological tests and self-check tests.",
+    "who": "University of Suwon students",
+    "how": "Apply on the website of the centre.",
+    "source": "https://coun.suwon.ac.kr/?menuno=246",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -70669,6 +71810,32 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/university-of-seoul.toml",
+  "name": "University of Seoul",
+  "local_name": "서울시립대학교",
+  "country": "KR",
+  "website": "http://www.uos.ac.kr",
+  "offers": [
+   {
+    "name": "Microsoft 365 and Teams",
+    "category": "software",
+    "summary": "Microsoft Office 365 and Teams from the university's IT service.",
+    "who": "Enrolled UOS students",
+    "how": "Ask the IT Help Center or open it from the IT portal.",
+    "source": "https://cis.uos.ac.kr/ithelpdesk/main.do?identified=anonymous&",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]

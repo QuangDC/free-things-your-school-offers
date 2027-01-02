@@ -23,3 +23,14 @@ limits = "Students get 5 GB; staff get 25 GB."
 source = "https://www.udesc.br/sistemas/office365"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Online psychological support (SAE)"
+category = "health"
+summary = "Free video sessions with registered psychologists."
+who = "UDESC students"
+how = "Contact the SAE officer of your teaching centre or fill in the centre's online form."
+limits = "Video only; up to 8 sessions a year."
+source = "https://www.udesc.br/secretaria/sae/psicologico"
+checked = 2027-01-02
+found_by = "script"

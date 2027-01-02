@@ -12,3 +12,25 @@ how = "Contact the Office of University Relations and Development (+82-2-3277-29
 source = "http://www.ewha.ac.kr/ewhaen/life/counseling.do"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Umbrella loan (우산대여)"
+category = "other"
+summary = "Borrow an umbrella from the Student Service Center when it rains."
+who = "Ewha students"
+how = "Visit the Student Service Center, sign the log, leave your ID, and collect it when returning the umbrella."
+limits = "Up to 3 days; you leave your ID while you have it."
+source = "http://cms.ewha.ac.kr/user/indexSub.action?codyMenuSeq=12661944&siteId=onestop"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop loan (노트북 대여)"
+category = "hardware"
+summary = "Laptops lent to students by the IT service centre."
+who = "Currently enrolled Ewha students registered for the current semester"
+how = "Apply via Ewha Portal > Eureka > Student Services > IT Application, then pick up at ECC B205 with student ID."
+limits = "4-week loan."
+source = "http://www.ewha.ac.kr/ewha/life/laptop.do"
+checked = 2027-01-02
+found_by = "script"

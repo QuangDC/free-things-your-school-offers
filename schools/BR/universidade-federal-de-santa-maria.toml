@@ -1,0 +1,13 @@
+name = "Universidade Federal de Santa Maria"
+country = "BR"
+website = "https://www.ufsm.br/"
+
+[[offers]]
+name = "Student mental health support (SATIE & CAEd)"
+category = "health"
+summary = "Listening sessions and mental health support through SATIE, CAEd and the student support units of each campus."
+who = "UFSM students (Santa Maria and regional campuses)"
+how = "Follow the intake links for SATIE or CAEd on the UFSM mental health portal."
+source = "https://www.ufsm.br/reitoria/gabinete/saude-mental"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Pontifícia Universidade Católica de São Paulo"
+country = "BR"
+website = "http://www.pucsp.br"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, PowerPoint, Excel, OneNote, Outlook, @pucsp.edu.br email and OneDrive cloud storage."
+who = "PUC-SP undergraduate and graduate students and teachers"
+how = "Activate your @pucsp.edu.br account using your RA number through FUNDASP/PUC-SP IT."
+limits = "Install on up to 5 computers, tablets and phones."
+source = "https://www.fundasp.org.br/a-fundasp/administracao/setores/ti/office365/"
+checked = 2027-01-02
+found_by = "script"

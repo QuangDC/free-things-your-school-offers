@@ -1,0 +1,15 @@
+name = "Federal Rural University of Pernambuco"
+local_name = "Universidade Federal Rural de Pernambuco"
+country = "BR"
+website = "http://www.ufrpe.br"
+
+[[offers]]
+name = "Microsoft 365 online"
+category = "software"
+summary = "Online Office 365 apps (Word, Excel, PowerPoint) and 1 TB OneDrive cloud storage."
+who = "UFRPE students and staff with an @ufrpe.br account"
+how = "Register/sign in using your institutional @ufrpe.br email following the Portal de Ajuda guide."
+limits = "Browser only; 1 TB OneDrive."
+source = "https://ajuda.ufrpe.br/article/microsoft-office-365:-posso-instalar-o-pacote-office-no-meu-dispositivo-atraves-do-e-mail-institucional"
+checked = 2027-01-02
+found_by = "script"

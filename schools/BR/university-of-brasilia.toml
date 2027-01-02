@@ -1,0 +1,26 @@
+name = "University of Brasília"
+local_name = "Universidade de Brasília"
+country = "BR"
+website = "https://unb.br"
+
+[[offers]]
+name = "Microsoft 365 online"
+category = "software"
+summary = "Cloud Office 365 apps (Word, Excel, PowerPoint, Teams) and 1 TB OneDrive cloud storage."
+who = "Enrolled UnB students (while registered at the university)"
+how = "Sign in with your UnB institutional student email and portal credentials."
+limits = "Browser only; 1 TB OneDrive and 50 GB mailbox. Ends 30 days after you leave."
+source = "https://sti.unb.br/microsoft-office-365-na-unb/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Meals at the university restaurants (RU)"
+category = "food"
+summary = "Breakfast, lunch and dinner at the University Restaurants across all four campuses and Fazenda Água Limpa."
+who = "Student Assistance Program participants and Indigenous students"
+how = "Verify eligibility through the Student Assistance Program (DAC/DDS)."
+limits = "Other students pay a reduced price."
+source = "https://unb.br/servicos/restaurante-universitario/"
+checked = 2027-01-02
+found_by = "script"

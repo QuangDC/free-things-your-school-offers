@@ -1,0 +1,24 @@
+name = "Inha University"
+local_name = "인하대학교"
+country = "KR"
+website = "https://www.inha.ac.kr"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Downloadable Microsoft Office 365 apps and OneDrive accessed via Inha Cloud."
+who = "Inha students (including on leave) and staff"
+how = "Sign in at cloud.inha.ac.kr with portal ID/PW, click OneDrive to create @office.inha.ac.kr, then click Office download."
+source = "https://cic.inha.ac.kr/cic/11102/subview.do"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB access through the Inha MathWorks TAH portal using institutional email."
+who = "Inha students (@inha.edu) and staff (@inha.ac.kr)"
+how = "Sign up at the MathWorks Inha TAH portal using your @inha.edu email."
+source = "https://cic.inha.ac.kr/cic/11079/subview.do"
+checked = 2027-01-02
+found_by = "script"

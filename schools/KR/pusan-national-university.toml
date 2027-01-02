@@ -1,0 +1,25 @@
+name = "Pusan National University"
+local_name = "부산대학교"
+country = "KR"
+website = "http://www.pusan.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Word, Excel, PowerPoint, OneNote and other Office apps, plus 5 GB of OneDrive."
+who = "Enrolled PNU students and active staff with @pusan.ac.kr webmail"
+how = "Log in to onestop.pusan.ac.kr > Quick Menu > Microsoft365 to create your account."
+limits = "Up to 5 computers and 5 phones or tablets."
+source = "https://uitc.pusan.ac.kr/uitc/12109/subview.do"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB and online courses"
+category = "software"
+summary = "Campus licence covering all 90 MathWorks products and online video training courses."
+who = "Enrolled PNU students and active staff"
+how = "Sign up on MathWorks using your PNU institutional email."
+source = "https://uitc.pusan.ac.kr/uitc/12109/subview.do"
+checked = 2027-01-02
+found_by = "script"

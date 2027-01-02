@@ -1,0 +1,14 @@
+name = "Jeonbuk National University"
+local_name = "전북대학교"
+country = "KR"
+website = "http://www.jbnu.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365 and MATLAB"
+category = "software"
+summary = "Microsoft 365 and MATLAB for use on and off campus."
+who = "JBNU students, faculty and staff"
+how = "Log in to JBNU JUMP > 원스탑 > 전산자원이용 > 전산자원 사용 안내."
+source = "https://its.jbnu.ac.kr/its/9235/subview.do"
+checked = 2027-01-02
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-325 offers · 237 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+330 offers · 242 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -162,9 +162,11 @@
 
 - **University of Bahrain**: [MATLAB](https://www.uob.edu.bh/students/current-students/it-resources-ar/?lang=ar) 🤖
 
-## Brazil · 1 school
+## Brazil · 3 schools
 
+- **Federal University of Rio Grande do Sul**: [MATLAB](https://www1.ufrgs.br/CatalogoServicos/servicos/servico?servico=3429) 🤖
 - **Universidade Tecnológica Federal do Paraná**: [MATLAB](https://www.utfpr.edu.br/noticias/geral/alunos-e-servidores-podem-acessar-a-um-dos-mais-modernos-softwares-de-forma-gratuita) 🤖
+- **University of Campinas**: [MATLAB and Simulink](https://www.detic.unicamp.br/licencas/matlab-campus-wide-license-cwl/) 🤖
 
 ## Canada · 10 schools
 
@@ -334,9 +336,12 @@
 
 - **Ngee Ann Polytechnic**: [Makers' Academy makerspace](https://www.np.edu.sg/student-life/the-sandbox-technology-innovation-entrepreneurship/makers-academy) 🤖
 
-## South Korea · 2 schools
+## South Korea · 5 schools
 
 - **Dankook University**: [MATLAB & Simulink](https://dankook.ac.kr/web/it4u/-20) 🤖
+- **Inha University**: [MATLAB](https://cic.inha.ac.kr/cic/11079/subview.do) 🤖
+- **Jeonbuk National University**: [Microsoft 365 and MATLAB](https://its.jbnu.ac.kr/its/9235/subview.do) 🤖
+- **Pusan National University**: [MATLAB and online courses](https://uitc.pusan.ac.kr/uitc/12109/subview.do) 🤖
 - **Seoul National University**: [MATLAB](https://www.snu.ac.kr/campuslife/aid/it) 🤖
 
 ## Spain · 7 schools

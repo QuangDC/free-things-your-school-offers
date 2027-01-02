@@ -1,0 +1,15 @@
+name = "Federal University of Alagoas"
+local_name = "Universidade Federal de Alagoas"
+country = "BR"
+website = "https://ufal.br"
+
+[[offers]]
+name = "Psychological listening (Acolhimento Psicológico)"
+category = "health"
+summary = "Psychological listening, guidance and referrals to the public psychosocial care network (RAPS)."
+who = "Students who get aid from Proest or are in CadÚnico"
+how = "Email acolhimentopsicologico.proest@gmail.com with the required details."
+limits = "There is a waiting list."
+source = "https://ufal.br/estudante/assistencia-estudantil/acolhimento-psicologico"
+checked = 2027-01-02
+found_by = "script"

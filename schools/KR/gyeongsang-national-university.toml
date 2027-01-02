@@ -1,0 +1,26 @@
+name = "Gyeongsang National University"
+local_name = "경상국립대학교"
+country = "KR"
+website = "https://www.gnu.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest genuine Microsoft Office apps installable on up to 5 personal PCs, laptops or mobile devices."
+who = "Enrolled GNU students and active faculty/staff"
+how = "Log in to portal.gnu.ac.kr > 바로가기 > M365회원가입 / 비밀번호 찾기 > Microsoft 365 계정 생성하기."
+limits = "Up to 5 devices; 5 GB OneDrive. Ends one month after you graduate or leave."
+source = "https://www.gnu.ac.kr/info/cm/cntnts/cntntsView.do?mi=8463&cntntsId=4452"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Health clinic (보건진료소)"
+category = "health"
+summary = "Health advice, blood pressure and diabetes checks, body fat analysis, help to stop smoking, and first-aid kits to borrow."
+who = "GNU students and faculty/staff"
+how = "Visit the campus Health Clinic (보건진료소)."
+limits = "First-aid kits are for study-related trips."
+source = "https://www.gnu.ac.kr/main/cm/cntnts/cntntsView.do?cntntsId=1079&mi=1207"
+checked = 2027-01-02
+found_by = "script"

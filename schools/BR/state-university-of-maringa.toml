@@ -1,0 +1,15 @@
+name = "State University of Maringá"
+local_name = "Universidade Estadual de Maringá"
+country = "BR"
+website = "http://www.uem.br"
+
+[[offers]]
+name = "Psychiatric outpatient clinic (HUM)"
+category = "health"
+summary = "Free psychiatric outpatient care provided by the Psychiatry Residency Clinic for the academic community."
+who = "UEM students, staff and faculty"
+how = "Contact hum-arp@uem.br or WhatsApp (44) 3011-5874 (Mon-Fri 07:30-12:00 and 13:00-17:30)."
+limits = "Mild and moderate cases only."
+source = "https://www.hum.uem.br/hospital/psiquiatria"
+checked = 2027-01-02
+found_by = "script"

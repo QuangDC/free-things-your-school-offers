@@ -1,0 +1,14 @@
+name = "Soongsil University"
+local_name = "숭실대학교"
+country = "KR"
+website = "https://ssu.ac.kr/"
+
+[[offers]]
+name = "Counselling centre (상담센터)"
+category = "health"
+summary = "Confidential individual psychological counselling, group counselling and psychological testing."
+who = "Soongsil University students"
+how = "Apply through the Soongsil Counseling Center website (심리상담신청 / 집단상담신청)."
+source = "https://counsel.ssu.ac.kr/"
+checked = 2027-01-02
+found_by = "script"

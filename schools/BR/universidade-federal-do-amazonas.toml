@@ -1,0 +1,14 @@
+name = "Universidade Federal do Amazonas"
+country = "BR"
+website = "http://www.ufam.edu.br"
+
+[[offers]]
+name = "Student psychological support (PROAE)"
+category = "health"
+summary = "Weekly brief individual psychological counselling for UFAM students experiencing academic distress."
+who = "UFAM students"
+how = "Complete the Google Forms request linked on the PROAE psychology services page."
+limits = "Short-term support."
+source = "https://www.proae.ufam.edu.br/guias-de-orientacao/66-servicos-de-psicologia.html"
+checked = 2027-01-02
+found_by = "script"

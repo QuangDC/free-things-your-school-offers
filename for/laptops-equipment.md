@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-715 offers · 595 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+719 offers · 599 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 454 schools
 
@@ -536,6 +536,12 @@
 
 - **Katholieke Universiteit Leuven, Campus Kortrijk**: [Sports equipment loan (uitleendienst sportmateriaal)](https://kulak.kuleuven.be/nl/studeren/studentenvoorzieningen/Studentenleven/sportcultuur) 🤖
 
+## Brazil · 3 schools
+
+- **Universidade Federal de Mato Grosso do Sul**: [Laptop and Chromebook loan](https://proaes.ufms.br/emprestimo-de-equipamento-tecnologico-aos-estudantes-de-graduacao-mestrado-e-doutorado-da-ufms-2026/) 🤖
+- **Universidade Federal do Paraná**: [Laptop loan (Programa de Inclusão Digital)](https://p4e.ufpr.br/programa-de-inclusao-digital-emprestimo-de-notebooks-p4e-ufpr/) 🤖
+- **Universidade Vale do Rio dos Sinos**: [Laptop and bike loans](https://www.unisinos.br/beneficios) 🤖
+
 ## Canada · 21 schools
 
 - **Camosun College**: [Library laptop loans](https://www.camosun.bc.ca/services/library/borrow) 🤖
@@ -636,8 +642,9 @@
 - **Mordovian State University**: [Laptops for students (Аренда ноутбуков)](https://mrsu.ru/ru/university/library/readers/) 🤖
 - **Tomsk State University**: [Laptop loan (Выдача ноутбуков)](https://www.lib.tsu.ru/ru/servis) 🤖
 
-## South Korea · 1 school
+## South Korea · 2 schools
 
+- **Ewha Womans University**: [Laptop loan (노트북 대여)](http://www.ewha.ac.kr/ewha/life/laptop.do) 🤖
 - **Seoul National University**: [Assistive learning equipment](https://www.snu.ac.kr/campuslife/aid/disabled) 🤖
 
 ## Spain · 18 schools

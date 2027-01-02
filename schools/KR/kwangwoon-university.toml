@@ -1,0 +1,15 @@
+name = "Kwangwoon University"
+local_name = "광운대학교"
+country = "KR"
+website = "http://www.kw.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Installable Microsoft Office 365 apps, 5 GB OneDrive, Exchange email and SharePoint with an @office.kw.ac.kr account."
+who = "Kwangwoon undergrad, grad students and students on leave"
+how = "Follow the Office 365 guide on the page."
+limits = "5 GB OneDrive; one account per person. Ends on 28 February after you graduate."
+source = "https://m.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=21819&tpage=851&searchKey=1&searchVal=&srCategoryId="
+checked = 2027-01-02
+found_by = "script"

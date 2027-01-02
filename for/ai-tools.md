@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-155 offers · 140 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+156 offers · 141 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -205,6 +205,10 @@
 ## South Africa · 1 school
 
 - **University of the Free State**: [Grammarly](https://www.ufs.ac.za/centreforgraduatesupport/postgraduate-resources) 🤖
+
+## South Korea · 1 school
+
+- **Konkuk University**: [Microsoft 365 and Copilot](https://www.konkuk.ac.kr/kuinc/15905/subview.do) 🤖
 
 ## Spain · 3 schools
 

@@ -1,0 +1,14 @@
+name = "Universidade Federal de Mato Grosso do Sul"
+country = "BR"
+website = "http://www.ufms.br"
+
+[[offers]]
+name = "Laptop and Chromebook loan"
+category = "hardware"
+summary = "Laptops and Chromebooks lent to students with low family income."
+who = "On-campus undergraduate, master's and doctoral students with low income (CadÚnico)"
+how = "Update your profile in SisCad or SigPós, then apply at auxilios.ufms.br when a call is open."
+limits = "Return it by the last day of the academic year."
+source = "https://proaes.ufms.br/emprestimo-de-equipamento-tecnologico-aos-estudantes-de-graduacao-mestrado-e-doutorado-da-ufms-2026/"
+checked = 2027-01-02
+found_by = "script"

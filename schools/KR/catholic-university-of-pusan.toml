@@ -13,3 +13,14 @@ limits = "Covers materials not held in the library's own collection."
 source = "https://library.cup.ac.kr/bbs/content/100_16988"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "School shuttle bus (스쿨버스)"
+category = "transport"
+summary = "Free school shuttle bus connecting CUP campus with Jangjeon Station, PNU Station, Nopo-dong Terminal and Ulsan/Yangsan."
+who = "CUP students"
+how = "Board at Jangjeon Station (Line 1, Exit 4), PNU Station, or other listed stops."
+limits = "Monday to Friday, not on public holidays; other times during breaks."
+source = "https://scc.cup.ac.kr/dept/auto/front/conts/101003000000000.do"
+checked = 2027-01-02
+found_by = "script"
