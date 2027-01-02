@@ -1,0 +1,25 @@
+name = "University of Chemistry and Technology"
+local_name = "Vysoká škola chemicko-technologická v Praze"
+country = "CZ"
+website = "http://www.vscht.cz/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB, Simulink, toolboxes, MATLAB Online, MATLAB Academy, and MATLAB Copilot for university and personal computers."
+who = "UCT Prague students and staff"
+how = "Create or link a MathWorks account with your @vscht.cz email via the university MATLAB portal."
+source = "https://vc.vscht.cz/software/matlab"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential 50-minute psychological counselling, short-term therapy, and crisis intervention (in person or online)."
+who = "UCT Prague students"
+how = "Email the counsellor for your degree level from your school email (addresses at pkc.vscht.cz/psychologicka-poradna)."
+limits = "4-6 sessions standard (extendable); does not replace long-term therapy"
+source = "https://pkc.vscht.cz/psychologicka-poradna"
+checked = 2027-01-02
+found_by = "script"

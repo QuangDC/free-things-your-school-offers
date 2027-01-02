@@ -1,0 +1,14 @@
+name = "Prague University of Economics and Business"
+local_name = "Vysoká škola ekonomická v Praze"
+country = "CZ"
+website = "https://www.vse.cz/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free individual psychological counselling, coaching, stress and career psychodiagnostics, and workshops."
+who = "Students and staff"
+how = "Book via ac.vse.cz/nase-sluzby/psychologicka-poradna/."
+source = "https://ac.vse.cz/nase-sluzby/psychologicka-poradna/"
+checked = 2027-01-02
+found_by = "script"

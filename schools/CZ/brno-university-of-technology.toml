@@ -13,3 +13,24 @@ limits = "Sessions last about 50 minutes and are arranged individually; cancel a
 source = "https://www.cvp.vut.cz/career-counselling"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB, Simulink, toolboxes, MATLAB Online, MATLAB Drive, and MATLAB Academy courses for campus and personal devices."
+who = "All BUT students and staff"
+how = "Register via BUT Intraportal/Cloud services or the MathWorks portal using your @vut.cz or @vutbr.cz email."
+source = "https://www.vut.cz/en/but/news-f19528/learn-and-discover-with-the-new-matlab-campus-wide-license-d194080"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual psychological consultations (in person or online) and anonymous email Q&A for personal or study issues."
+who = "BUT students"
+how = "Book via the online form at cvp.vut.cz/psychologicke-poradenstvi or call +420 771 279 841."
+limits = "Not for acute crises"
+source = "https://www.cvp.vut.cz/psychologicke-poradenstvi"
+checked = 2027-01-02
+found_by = "script"

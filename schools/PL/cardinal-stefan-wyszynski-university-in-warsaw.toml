@@ -24,3 +24,13 @@ limits = "Requires an active USOSweb account."
 source = "https://csi.uksw.edu.pl/en/for-employees/ibm-spss-amos-software"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free psychological consultations for academic stress and personal or emotional difficulties at the university clinic."
+who = "UKSW students"
+how = "See schedule details at bon.uksw.edu.pl/dla-studentow/poradnictwo-psychologiczne/ or email bon@uksw.edu.pl."
+source = "https://bon.uksw.edu.pl/dla-studentow/poradnictwo-psychologiczne/"
+checked = 2027-01-02
+found_by = "script"

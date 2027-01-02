@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1750 offers · 1492 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1771 offers · 1513 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1054,15 +1054,20 @@
 
 - **Zagreb University of Applied Sciences**: [Microsoft Azure Dev Tools for Teaching](https://cip.tvz.hr/) 🤖
 
-## Czechia · 8 schools
+## Czechia · 13 schools
 
 - **Anglo-American University**: [Microsoft 365](https://www.aauni.edu/for-current-students/) 🤖
 - **Charles University**: [Microsoft 365](https://it.cuni.cz/MYLIFE-213.html) 🤖
 - **Czech Technical University in Prague**: [Microsoft 365](https://ist.cvut.cz/en/our-services/microsoft-campus-licence/) 🤖
+- **Czech University of Life Sciences Prague**: [Microsoft 365](https://jsemprvak.pef.czu.cz/online-vyuka) 🤖
+- **Jan Evangelista Purkyně University in Ústí nad Labem**: [Microsoft 365](https://kma.ujep.cz/software-pro-studenty/) 🤖
+- **Masaryk University**: [Microsoft 365](https://it.muni.cz/sluzby/microsoft-365) 🤖
 - **Technical University of Liberec**: [Microsoft 365](https://www.tul.cz/studenti/sluzby-studentum/) 🤖
 - **Tomas Bata University in Zlín**: [Microsoft 365](https://www.utb.cz/cvt/office365/) 🤖
 - **University of Hradec Králové**: [Microsoft 365](https://www.uhk.cz/cs/univerzita-hradec-kralove/uhk/celouniverzitni-pracoviste/oddeleni-informacnich-technologii/it-poradna/microsoft-365/ostatni-sluzby-office-365) 🤖
 - **University of New York in Prague**: [Microsoft 365](https://www.unyp.cz/it-services/) 🤖
+- **University of Ostrava**: [Microsoft 365](https://www.osu.cz/pruvodce-is/microsoft-365/) 🤖
+- **University of Pardubice**: [Microsoft 365](https://www.upce.cz/shared-docs/office-zdarma) 🤖
 - **University of South Bohemia**: [Microsoft 365](https://wiki.jcu.cz/Microsoft_365) 🤖
 
 ## Denmark · 2 schools
@@ -1481,14 +1486,23 @@
 - **University of San Agustin**: [Microsoft 365](https://usa.edu.ph/faqs/how-can-i-get-a-microsoft-365-account-for-education/) 🤖
 - **University of the Philippines Open University**: [Microsoft Office 365](https://ictdo.upou.edu.ph/faq_category/software-and-subscriptions/) 🤖
 
-## Poland · 6 schools
+## Poland · 15 schools
 
 - **Adam Mickiewicz University of Poznan**: [Microsoft 365](https://amu.edu.pl/intranet) 🤖
+- **AGH University of Science and Technology**: [Microsoft 365 and Copilot](https://cri.agh.edu.pl/uslugi/microsoft-365) 🤖
 - **Cardinal Stefan Wyszynski University in Warsaw**: [Microsoft 365](https://csi.uksw.edu.pl/en/services/office-365) 🤖
 - **Cracow University of Technology**: [Microsoft 365](https://cc.pk.edu.pl/m365-dla-studentow-doktorantow/) 🤖
 - **Jan Kochanowski University**: [Microsoft 365](https://ujk.edu.pl/pracownicy/uslugi-informatyczne/microsoft-365/) 🤖
+- **Krakow University of Economics**: [Microsoft 365](https://csi.uek.krakow.pl/microsoft-office-365-dla-studentow-uek/) 🤖
+- **Nicolaus Copernicus University in Toruń**: [Microsoft 365](https://elearning.umk.pl/niezbednik/narzedzia/office-365/) 🤖
 - **Physical Education Academy in Katowice**: [Microsoft 365](https://awf.katowice.pl/uczelnia/wsparcie-it) 🤖, [OneDrive](https://awf.katowice.pl/uczelnia/wsparcie-it) 🤖
 - **University of Gdańsk**: [Microsoft 365](https://en.ug.edu.pl/university/it-services/microsoft-365) 🤖
+- **University of Life Sciences in Lublin**: [Microsoft 365](https://up.lublin.pl/centrum-informatyki/) 🤖
+- **University of the National Education Commission**: [Microsoft 365](https://cos.uken.krakow.pl/dla-calkiem-nowych-studentow/) 🤖
+- **University of Warmia and Mazury in Olsztyn**: [Microsoft 365](https://pracownik.uwm.edu.pl/pomoc/60) 🤖
+- **University of Łódź**: [Microsoft 365](https://www.uni.lodz.pl/studiuje-w-unilodz/systemy-it/poczta-studencka) 🤖
+- **Warsaw University of Technology**: [Microsoft 365](https://www.meil.pw.edu.pl/MEiL/IT2/Bezplatny-Microsoft-Office-dla-wszystkich-Studentow-PW) 🤖
+- **West Pomeranian University of Technology in Szczecin**: [Microsoft 365](https://www.zut.edu.pl/EN/zut-studenci/office-365-proplus-package.html) 🤖
 
 ## Portugal · 7 schools
 
@@ -1500,11 +1514,18 @@
 - **Universidade do Porto**: [Microsoft 365](https://www.up.pt/portal/en/updigital/software/community/) 🤖, [OneDrive](https://www.up.pt/portal/en/updigital/software/community/) 🤖, [Microsoft Copilot](https://www.up.pt/portal/en/updigital/software/generative-artificial-intelligence-systems/) 🤖
 - **Universidade Lusófona**: [Microsoft 365](https://bemvindo.ulusofona.pt/pt/) 🤖, [OneDrive](https://bemvindo.ulusofona.pt/pt/) 🤖
 
-## Romania · 5 schools
+## Romania · 12 schools
 
+- **Academia de Studii Economice din Bucuresti**: [Microsoft 365](https://www.net.ase.ro/microsoft/) 🤖
+- **Babeș-Bolyai University**: [Microsoft 365](https://dtic.ubbcluj.ro/tutorial/conectare-office365-studenti/) 🤖
 - **Maritime University**: [Microsoft 365](https://cmu-edu.eu/en/microsoft-365-for-students/) 🤖
 - **Politehnica University of Bucharest**: [Microsoft Office](https://upb.ro/ghiduri-studenti/) 🤖
+- **Polytechnic University of Timisoara**: [Microsoft 365 and MATLAB](https://www.upt.ro/studenti/cont-upt) 🤖
+- **Spiru Haret University**: [Microsoft 365](https://spiruharet.ro/microsoft-office-365/) 🤖
+- **Stefan cel Mare University of Suceava**: [Microsoft 365](https://scti.usv.ro/accesare-resurse-microsoft-office-365-pentru-studenti/) 🤖
+- **Technical University of Iasi**: [Microsoft 365](https://dicd.tuiasi.ro/en/microsoft-office/) 🤖
 - **Transilvania University of Brasov**: [Microsoft 365](https://unitbv.ro/servicii-it.html) 🤖
+- **University of Galați**: [Microsoft 365 and Windows Education](https://ugal.ro/proiecte/alte-tipuri-de-proiecte?view=article&id=12748:instalare-pachet-microsoft365&catid=11) 🤖
 - **University Oil- Gas Ploiesti**: [Microsoft 365](https://dtic.upg-ploiesti.ro/index.php/office365) 🤖
 - **West University of Timisoara**: [Microsoft 365](https://uvt.ro/educatie/facilitati-pentru-studenti/facilitati-it-pentru-studenti/) 🤖, [Microsoft Azure Dev Tools for Teaching](https://uvt.ro/educatie/facilitati-pentru-studenti/facilitati-it-pentru-studenti/) 🤖
 

@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-2838 offers · 2191 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+2880 offers · 2228 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1490,11 +1490,24 @@
 - **Open University of Cyprus**: [Individual psychological counselling (Ατομική Συμβουλευτική)](https://www.ouc.ac.cy/index.php/el/students/councelling-office) 🤖
 - **University of Nicosia**: [Psychological counselling](https://www.unic.ac.cy/nicosia/life-at-unic/) 🤖
 
-## Czechia · 4 schools
+## Czechia · 17 schools
 
 - **Anglo-American University**: [Psychological counselling (AAU Counseling Center)](https://www.aauni.edu/student-life/student-services-support/psychological-counseling/) 🤖
-- **Brno University of Technology**: [Career counselling](https://www.cvp.vut.cz/career-counselling) 🤖
+- **Brno University of Technology**: [Career counselling](https://www.cvp.vut.cz/career-counselling) 🤖, [Counselling](https://www.cvp.vut.cz/psychologicke-poradenstvi) 🤖
+- **Charles University**: [Counselling](https://ukpoint.cuni.cz/IPSC-900.html) 🤖
+- **Czech Technical University in Prague**: [Counselling](https://portalpodpory.cvut.cz/portalpodpory/studujici/zdravi-a-well-being/psychologicke-poradenstvi-cips/) 🤖
+- **Jan Evangelista Purkyně University in Ústí nad Labem**: [Counselling](https://www.ujep.cz/cs/poradenske-centrum-ujep) 🤖
+- **Masaryk University**: [Counselling](https://poradenstvi.muni.cz/poradenstvi/psychologicke-poradenstvi-pro-studujici) 🤖
+- **Mendel University in Brno**: [Counselling](https://frrms.mendelu.cz/poradenske-centrum-mendelu/) 🤖
+- **Prague University of Economics and Business**: [Counselling](https://ac.vse.cz/nase-sluzby/psychologicka-poradna/) 🤖
+- **Tomas Bata University in Zlín**: [Counselling](https://poradenstvi.utb.cz/psychologicke-poradenstvi/) 🤖
+- **University of Chemistry and Technology**: [Counselling](https://pkc.vscht.cz/psychologicka-poradna) 🤖
+- **University of Hradec Králové**: [First-line student support](https://helpzone.uhk.cz/cs/pracoviste-a-kontakty/psychologicka-podpora-a-terapie) 🤖
 - **University of New York in Prague**: [Counseling Center](https://www.unyp.cz/counseling-center/) 🤖
+- **University of Pardubice**: [Counselling](https://www.upce.cz/centrum-balanc) 🤖
+- **University of South Bohemia**: [Counselling](https://www.pf.jcu.cz/cz/fakulta/ostatni-pracoviste/poradna) 🤖
+- **University of West Bohemia**: [Counselling](https://studentskeotazniky.zcu.cz/cs/nech-si-poradit/poradny/) 🤖
+- **VSB – Technical University of Ostrava**: [Counselling](https://www.vsb.cz/magazin/cs/detail-novinky/?reportId=50549) 🤖
 - **Škoda Auto University**: [Counselling (Psychologická poradna)](https://www.savs.cz/student/podpora/psychologicka-poradna) 🤖
 
 ## Denmark · 2 schools
@@ -2193,15 +2206,33 @@
 - **University of the Philippines Baguio**: [Counselling and psychological testing](https://www.upb.edu.ph/office-of-student-affairs/office-of-counseling-and-guidance/) 🤖
 - **University of the Philippines Diliman**: [Office of Counseling and Guidance](https://ovcsa.upd.edu.ph/student-services/ocg/) 🤖
 
-## Poland · 9 schools
+## Poland · 27 schools
 
+- **Adam Mickiewicz University of Poznan**: [Counselling](https://psychologia.amu.edu.pl/dla-studenta/wsparcie/pomoc-psychologiczna-na-uam) 🤖
+- **AGH University of Science and Technology**: [Counselling](https://psycholog.agh.edu.pl/) 🤖
 - **Agricultural University of Kraków**: [Counselling (Pomoc psychologiczna)](https://urk.edu.pl/student/pomoc-psychologiczna-dla-studentow) 🤖
 - **Bydgoszcz University of Science and Technology**: [Psychological counselling (pomoc psychologiczna)](https://pbs.edu.pl/pl/student/sprawy-studenckie/pomoc-psychologiczna) 🤖
+- **Cardinal Stefan Wyszynski University in Warsaw**: [Counselling](https://bon.uksw.edu.pl/dla-studentow/poradnictwo-psychologiczne/) 🤖
+- **Cracow University of Technology**: [Counselling](https://cd.pk.edu.pl/studenci/wsparcie-psychologiczne/) 🤖
+- **Częstochowa University of Technology**: [Counselling](https://bon.pcz.pl/wsparcie-psychologiczne/student-doktorant) 🤖
 - **Fine Arts Academy in Gdansk**: [Psychological Consultations (Dyżur Psychologiczny)](https://asp.gda.pl/studenci/dyzur-psychologiczny-dla-studentow-doktorantow-oraz-pracownikow-asp,547) 🤖
+- **Kazimierz Wielki University in Bydgoszcz**: [Counselling](https://pomocpsychologiczna.ukw.edu.pl/jednostka/pomoc-psychologiczna) 🤖
 - **Kielce University of Technology**: [Psychological clinic (Poradnia psychologiczna)](https://tu.kielce.pl/studenci/przychodnia-studencka/) 🤖
+- **Krakow University of Economics**: [Counselling](https://bon.uek.krakow.pl/p,10,cwp) 🤖
+- **Medical University of Lublin**: [Counselling](https://wsparciedlastudentow.umlub.edu.pl/379) 🤖
+- **Medical University of Łódź**: [Counselling](https://biochemia.umed.pl/pomoc-psychologiczna-kontakty/) 🤖
+- **Nicolaus Copernicus University in Toruń**: [Counselling](https://wsparcie.umk.pl/pages/pomoc_psychologiczna/) 🤖
 - **Physical Education Academy in Katowice**: [Strefa Komfortu PSRP online psychological help](https://awf.katowice.pl/student/wsparcie-psychologiczne) 🤖
+- **Poznań University of Technology**: [Counselling](https://put.poznan.pl/node/59129) 🤖
+- **Rzeszów University of Technology**: [Counselling](https://bon.prz.edu.pl/wsparcie) 🤖
 - **Technical University of Koszalin**: [Psychological consultations (konsultacje psychologiczne)](https://tu.koszalin.pl/bon/kat/1738/centrum-wsparcia-zdrowia-psychicznego) 🤖
+- **University of Gdańsk**: [Counselling](https://centrumwsparcia.ug.edu.pl/zasady/) 🤖
+- **University of Life Sciences in Poznań**: [Counselling](https://www.up.poznan.pl/centrum-wsparcia-i-rozwoju) 🤖
+- **University of Siedlce**: [Counselling](https://cwn.uws.edu.pl/pages/psycholog.html) 🤖
+- **University of Silesia in Katowice**: [Counselling](https://us.edu.pl/student/wsparcie-i-fundusze/pomoc-psychologiczna/kiedy-do-psychologa/) 🤖
+- **University of the National Education Commission**: [Counselling](https://www.uken.krakow.pl/uniwersytet/aktualnosci/7420-wsparcie-psychologiczne-dla-studentow-i-doktorantow-uken-2026) 🤖
 - **University of Warsaw**: [Psychiatrist consultations](https://welcome.uw.edu.pl/wp/during-your-stay/assistance-for-presons-with-disabilities-and-psychological-counselling/) 🤖, [Psychological counselling (CPP)](https://welcome.uw.edu.pl/wp/during-your-stay/assistance-for-presons-with-disabilities-and-psychological-counselling/) 🤖, [UW HELP LINE](https://cpp.uw.edu.pl/en/home-page/) 🤖
+- **University of Zielona Góra**: [Counselling](https://uz.zgora.pl/aktualnosci/pomoc-psychologiczna-i-specjalistyczna-dla-wszystkich-studentow-i-pracownikow-uz-4048.html) 🤖
 - **West Pomeranian University of Technology in Szczecin**: [Psychological support (Wsparcie psychologiczne)](https://bon.zut.edu.pl/index.php?id=24483) 🤖
 - **Wroclaw Akademia Biznesu**: [Psychological consultations (Konsultacje psychologiczne)](https://wab.edu.pl/dla-studenta/wsparcie-dla-studentow/) 🤖
 
@@ -2227,21 +2258,27 @@
 
 - **Hamad Bin Khalifa University**: [Counselling](https://www.hbku.edu.qa/en/health-counseling) 🤖
 
-## Romania · 16 schools
+## Romania · 22 schools
 
+- **Academia de Studii Economice din Bucuresti**: [Career and educational counselling](https://consiliere.ase.ro/) 🤖
 - **Art and Design University of Cluj-Napoca**: [Career counselling (CICOCA)](https://uad.ro/studenti/consiliere/centrul_informare/index.htm) 🤖
+- **Carol Davila University of Medicine and Pharmacy**: [Counselling](https://consilierea-studentului.umfcd.ro/) 🤖
 - **Constantin Brâncuși University of Târgu Jiu**: [Health care (asistenţa medicală)](https://www.utgjiu.ro/studenti/informatii-utile-studenti/campus-studenti/) 🤖
 - **Emanuel University**: [Dental clinic (Cabinet stomatologic)](https://emanuel.ro/cabinet-stomatologic/) 🤖
+- **Grigore T. Popa University of Medicine and Pharmacy**: [Counselling](https://www.umfiasi.ro/ro/academic/Pagini/Serviciul-de-Consiliere-%C8%99i-Orientare-Profesional%C4%83.aspx) 🤖
+- **Ion Mincu University of Architecture and Urban Planning**: [Counselling](https://www.uauim.ro/universitatea/ccoc/) 🤖
 - **National School of Political and Administrative Studies Bucharest**: [Health care and dental care (asistenţă medicală)](https://snspa.ro/studenti/cabinet-medical-pentru-studentii-snspa/) 🤖
-- **Politehnica University of Bucharest**: [Student medical and dental clinic](https://upb.ro/asistenta-medicala/) 🤖
+- **Politehnica University of Bucharest**: [Student medical and dental clinic](https://upb.ro/asistenta-medicala/) 🤖, [Counselling](https://ccoc.upb.ro/servicii-de-consiliere/) 🤖
+- **Polytechnic University of Timisoara**: [Counselling](https://www.upt.ro/structura/centrul-de-consiliere-si-orientare-in-cariera) 🤖
 - **Roman Catholic Theological Institute of Iași**: [Health care (asistență medicală)](https://itrc.ro/seminarul/regulament/) 🤖
 - **Sapientia University**: [Counselling](https://sapientia.ro/en/education//career-counseling-center/about-us__) 🤖
 - **Spiru Haret University**: [Career counselling (CCOC)](https://ccoc.spiruharet.ro) 🤖
-- **Technical University of Cluj-Napoca**: [Dental care (Cabinet stomatologic)](https://utcluj.ro/student/campus-si-facilitati) 🤖
-- **Technical University of Iasi**: [Sports complex (Baza sportivă)](https://campus.tuiasi.ro/16/03/2022/acces-gratuit-pentru-studenti-la-baza-sportiva-din-campusul-tudor-vladimirescu-2/) 🤖
+- **Technical University of Cluj-Napoca**: [Dental care (Cabinet stomatologic)](https://utcluj.ro/student/campus-si-facilitati) 🤖, [Counselling](https://consiliere.utcluj.ro/consilierep) 🤖
+- **Technical University of Iasi**: [Sports complex (Baza sportivă)](https://campus.tuiasi.ro/16/03/2022/acces-gratuit-pentru-studenti-la-baza-sportiva-din-campusul-tudor-vladimirescu-2/) 🤖, [Counselling](https://www.consiliere.tuiasi.ro/consiliere/consiliere-psihologica/) 🤖
 - **Tibiscus University of Timișoara**: [Medical care (Servicii Medicale)](https://tibiscus.ro/servicii-medicale/) 🤖
-- **Transilvania University of Brasov**: [Health care (Asistență medicală)](https://unitbv.ro/studenti/administrative/asistenta-medicala.html) 🤖, [Dental care (Cabinet stomatologic)](https://unitbv.ro/studenti/administrative/asistenta-medicala.html) 🤖
+- **Transilvania University of Brasov**: [Health care (Asistență medicală)](https://unitbv.ro/studenti/administrative/asistenta-medicala.html) 🤖, [Dental care (Cabinet stomatologic)](https://unitbv.ro/studenti/administrative/asistenta-medicala.html) 🤖, [Counselling](https://consiliere.unitbv.ro/) 🤖
 - **Universitatea de Vest "Vasile Goldiş"**: [Campus medical office (Cabinet Medical UVVG)](https://www.uvvg.ro/cabinet-medical/) 🤖
+- **University of Agronomic Sciences and Veterinary Medicine of Bucharest**: [Counselling](https://usamv.ro/consiliere-psihologica-gratuita-pentru-studentii-usamv-bucuresti-fii-cea-mai-buna-versiune-a-ta/) 🤖
 - **University of Bucharest**: [Medical service (Asistență Medicală Gratuită)](https://unibuc.ro/student-ub/campus/asistenta-medicala-gratuita/) 🤖, [Peer psychological support (CAIPE)](https://unibuc.ro/student-ub/servicii-de-suport-studenti/) 🤖
 - **University of Medicine and Pharmacy of Cluj-Napoca**: [Psychological counselling and career guidance](https://umfcluj.ro/en/university/didactic-prorectorate/psychological-counselling-career-guidance-centre/) 🤖
 - **University of Medicine and Pharmacy of Timisoara**: [Career counselling for foreign students (ISCO)](https://www.umft.ro/en/professional-career-counseling-and-career-guidance-for-foreign-students/) 🤖, [Psychological counselling (CCOC)](https://www.umft.ro/en/psychological-counseling/) 🤖, [Health care (Policlinica studențească)](https://www.umft.ro/ro/category/studenti-2/avizier_studenti/page/2/) 🤖

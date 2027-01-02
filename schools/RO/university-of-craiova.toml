@@ -1,0 +1,14 @@
+name = "University of Craiova"
+local_name = "Universitatea din Craiova"
+country = "RO"
+website = "https://www.ucv.ro/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB with all tools and educational resources available to download for all University of Craiova students."
+who = "All University of Craiova students"
+how = "Create a MathWorks account using your @student.ucv.ro email; license activates within 12 hours."
+source = "https://ace.ucv.ro/media/det.php?id=1958"
+checked = 2027-01-02
+found_by = "script"

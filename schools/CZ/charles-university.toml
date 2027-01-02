@@ -13,3 +13,24 @@ limits = "License tier (A1 online or A3 with desktop apps up to 5 computers) and
 source = "https://it.cuni.cz/MYLIFE-213.html"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB, Simulink, and add-on toolboxes for installation on university and personal computers."
+who = "Students, researchers, and staff"
+how = "Follow the activation and installation instructions at uvt.cuni.cz/UVT-920.html."
+source = "https://uvt.cuni.cz/UVT-920.html"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential 50-minute psychological consultations (in person or online) in Czech, English, and other languages."
+who = "Students and staff"
+how = "Book an appointment via the online booking app linked at ukpoint.cuni.cz/IPSC-900.html."
+limits = "Short-term support only; does not replace long-term therapy"
+source = "https://ukpoint.cuni.cz/IPSC-900.html"
+checked = 2027-01-02
+found_by = "script"

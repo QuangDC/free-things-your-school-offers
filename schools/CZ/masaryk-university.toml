@@ -1,0 +1,25 @@
+name = "Masaryk University"
+local_name = "Masarykova univerzita"
+country = "CZ"
+website = "https://www.muni.cz/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps (Word, Excel, PowerPoint, OneNote, Teams), OneDrive, and Microsoft Copilot for web and desktop."
+who = "Students and staff"
+how = "Sign in with your učo@muni.cz account via it.muni.cz/sluzby/microsoft-365 to use online or download desktop apps."
+source = "https://it.muni.cz/sluzby/microsoft-365"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential 50-minute psychological consultations (in person or online) in Czech, English, Ukrainian, or French."
+who = "Active Masaryk University students"
+how = "Book through the online reservation system at poradenstvi.muni.cz or email psycholog@muni.cz."
+limits = "Up to 7 sessions per academic year; not for acute crises or long-term therapy"
+source = "https://poradenstvi.muni.cz/poradenstvi/psychologicke-poradenstvi-pro-studujici"
+checked = 2027-01-02
+found_by = "script"

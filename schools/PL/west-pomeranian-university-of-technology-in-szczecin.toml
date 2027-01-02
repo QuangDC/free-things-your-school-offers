@@ -12,3 +12,14 @@ how = "Contact the Biuro Wsparcia Osób z Niepełnosprawnością or the universi
 source = "https://bon.zut.edu.pl/index.php?id=24483"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps for your own computers, tablets and phones, plus the online services, paid for by the university."
+who = "Students and staff"
+how = "Sign in at office.com with your login@zut.edu.pl account and click Install Office."
+limits = "Up to 5 devices (computers, tablets, or phones)"
+source = "https://www.zut.edu.pl/EN/zut-studenci/office-365-proplus-package.html"
+checked = 2027-01-02
+found_by = "script"

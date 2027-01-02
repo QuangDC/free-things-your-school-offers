@@ -1,0 +1,35 @@
+name = "Jan Evangelista Purkyně University in Ústí nad Labem"
+local_name = "Univerzita Jana Evangelisty Purkyně v Ústí nad Labem"
+country = "CZ"
+website = "http://www.ujep.cz"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 web apps for UJEP students."
+who = "UJEP students"
+how = "Register with your @students.ujep.cz email following the software guide."
+limits = "Web version only."
+source = "https://kma.ujep.cz/software-pro-studenty/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB, Simulink, 100+ toolboxes, MATLAB Online, 20 GB MATLAB Drive, and online courses for university and personal computers."
+who = "UJEP students and staff"
+how = "Access via ci.ujep.cz/index.php/MATLAB using your UJEP email."
+source = "https://ci.ujep.cz/index.php/MATLAB"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Psychological, career, special-needs, and pedagogical counselling at the UJEP Counselling Center."
+who = "Students, applicants, and staff"
+how = "Book via the online reservation system at poradenske-centrum.ujep.cz."
+source = "https://www.ujep.cz/cs/poradenske-centrum-ujep"
+checked = 2027-01-02
+found_by = "script"

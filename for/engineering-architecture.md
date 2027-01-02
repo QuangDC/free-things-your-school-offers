@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-367 offers · 277 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+381 offers · 291 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -208,9 +208,18 @@
 - **Universidad de San Buenaventura**: [MATLAB training](https://www.usbbog.edu.co/matlab/) 🤖
 - **Universidad Industrial de Santander**: [MATLAB and Simulink (Campus-Wide)](https://comunicaciones.uis.edu.co/uis-ofrece-acceso-gratuito-a-matlab-y-simulink-para-toda-la-comunidad-universitaria/) 🤖
 
-## Czechia · 1 school
+## Czechia · 10 schools
 
+- **Brno University of Technology**: [MATLAB](https://www.vut.cz/en/but/news-f19528/learn-and-discover-with-the-new-matlab-campus-wide-license-d194080) 🤖
+- **Charles University**: [MATLAB](https://uvt.cuni.cz/UVT-920.html) 🤖
+- **Czech Technical University in Prague**: [MATLAB](https://ist.cvut.cz/nase-sluzby/matlab/) 🤖
+- **Jan Evangelista Purkyně University in Ústí nad Labem**: [MATLAB](https://ci.ujep.cz/index.php/MATLAB) 🤖
+- **Mendel University in Brno**: [MATLAB](https://matlab.mendelu.cz/) 🤖
 - **Technical University of Liberec**: [MATLAB](https://www.tul.cz/studenti/sluzby-studentum/) 🤖, [Simulink](https://www.tul.cz/studenti/sluzby-studentum/) 🤖
+- **University of Chemistry and Technology**: [MATLAB](https://vc.vscht.cz/software/matlab) 🤖
+- **University of Hradec Králové**: [MATLAB](https://www.uhk.cz/cs/univerzita-hradec-kralove/uhk/celouniverzitni-pracoviste/oddeleni-informacnich-technologii/it-poradna/matlab) 🤖
+- **University of Pardubice**: [MATLAB](https://www.upce.cz/matlab) 🤖
+- **University of West Bohemia**: [MATLAB](https://helpdesk.zcu.cz/wiki/Matlab) 🤖
 
 ## Denmark · 1 school
 
@@ -337,19 +346,24 @@
 
 - **Iqra University**: [Engineering Book Bank](https://iqra.edu.pk/information-resource-center-irc/) 🤖
 
-## Poland · 1 school
+## Poland · 2 schools
 
 - **Agricultural University of Kraków**: [MATLAB](https://urk.edu.pl/student/systemy-informatyczne-dla-studentow) 🤖, [Simulink](https://urk.edu.pl/student/systemy-informatyczne-dla-studentow) 🤖
+- **Rzeszów University of Technology**: [MATLAB](https://matlab.prz.edu.pl/) 🤖
 
 ## Portugal · 2 schools
 
 - **Universidade do Algarve**: [MATLAB](https://www.ualg.pt/en/software-and-applications) 🤖
 - **Universidade do Porto**: [MATLAB](https://www.up.pt/portal/en/updigital/software/community/) 🤖, [ArcGIS](https://www.up.pt/portal/en/updigital/software/licensed/) 🤖
 
-## Romania · 2 schools
+## Romania · 6 schools
 
+- **Lucian Blaga University of Sibiu**: [MATLAB](https://www.ulbsibiu.ro/news/licenta-matlab-campus-la-ulbs/) 🤖
+- **Polytechnic University of Timisoara**: [Microsoft 365 and MATLAB](https://www.upt.ro/studenti/cont-upt) 🤖
+- **Technical University of Cluj-Napoca**: [MATLAB](https://exnanomat.utcluj.ro/activitati/achizitii/licente-software/) 🤖
 - **Technical University of Iasi**: [MATLAB](https://dicd.tuiasi.ro/ro/) 🤖
 - **Transilvania University of Brasov**: [MATLAB](https://unitbv.ro/servicii-it.html) 🤖
+- **University of Craiova**: [MATLAB](https://ace.ucv.ro/media/det.php?id=1958) 🤖
 
 ## Saudi Arabia · 2 schools
 

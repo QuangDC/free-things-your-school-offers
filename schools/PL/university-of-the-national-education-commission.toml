@@ -1,0 +1,25 @@
+name = "University of the National Education Commission"
+local_name = "Uniwersytet Komisji Edukacji Narodowej w Krakowie"
+country = "PL"
+website = "https://www.uken.krakow.pl/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free 60-minute short-term psychological consultations (in person in Krakow or online) for students and doctoral students."
+who = "Students and doctoral students"
+how = "First contact the Office for Persons with Disabilities (BONP) or email wsparcie@uken.krakow.pl."
+limits = "60-min sessions; max 10 (bachelor's), 6 (master's), 15 (long-cycle), 12 (PhD); not therapy"
+source = "https://www.uken.krakow.pl/uniwersytet/aktualnosci/7420-wsparcie-psychologiczne-dla-studentow-i-doktorantow-uken-2026"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps (Word, Excel, Teams, Outlook) online and downloadable for Windows, macOS, Android, and iOS."
+who = "UKEN students and doctoral students"
+how = "Sign in at office.com using your @student.uken.krakow.pl login."
+source = "https://cos.uken.krakow.pl/dla-calkiem-nowych-studentow/"
+checked = 2027-01-02
+found_by = "script"

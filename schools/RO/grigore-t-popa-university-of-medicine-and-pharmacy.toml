@@ -1,0 +1,14 @@
+name = "Grigore T. Popa University of Medicine and Pharmacy"
+local_name = "Universitatea de Medicină și Farmacie „Grigore T. Popa” din Iași"
+country = "RO"
+website = "http://www.umfiasi.ro"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential psychological counselling, individual career guidance, CAS++ psychological testing, and workshops."
+who = "UMF Iasi students"
+how = "Email a psychologist listed on the SCOP page or visit Str. Săulescu 4, 2nd floor (Mon-Fri 8:00-16:00)."
+source = "https://www.umfiasi.ro/ro/academic/Pagini/Serviciul-de-Consiliere-%C8%99i-Orientare-Profesional%C4%83.aspx"
+checked = 2027-01-02
+found_by = "script"

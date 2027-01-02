@@ -1,0 +1,14 @@
+name = "Babeș-Bolyai University"
+local_name = "Universitatea Babeș-Bolyai"
+country = "RO"
+website = "https://www.ubbcluj.ro/ro/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 and Teams with your student account."
+who = "BBU students"
+how = "Sign in at mail.ubbcluj.ro using your @stud.ubbcluj.ro email and initial password from AcademicInfo."
+source = "https://dtic.ubbcluj.ro/tutorial/conectare-office365-studenti/"
+checked = 2027-01-02
+found_by = "script"

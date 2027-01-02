@@ -1,0 +1,37 @@
+name = "Krakow University of Economics"
+local_name = "Uniwersytet Ekonomiczny w Krakowie"
+country = "PL"
+website = "http://www.uek.krakow.pl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 online apps (Word, Excel, PowerPoint, OneNote, Teams, OneDrive) and desktop installation on personal devices."
+who = "Students, doctoral students, and staff"
+how = "Sign in at office.com with your @student.uek.krakow.pl account."
+limits = "Up to 5 devices (computers, tablets, or phones)"
+source = "https://csi.uek.krakow.pl/microsoft-office-365-dla-studentow-uek/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "SPSS and AMOS"
+category = "software"
+summary = "Free IBM SPSS Statistics and AMOS for installation on university and personal home computers."
+who = "Students and staff"
+how = "Send a completed registration card to spss@uek.krakow.pl to receive installer links and codes."
+limits = "Limited number of copies; name the course, teacher or task you need it for."
+source = "https://csi.uek.krakow.pl/spss/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential short-term psychological consultations (in person or online) in Polish, English, Russian, or Polish Sign Language."
+who = "Students, doctoral students, postgraduate students, and staff"
+how = "Email cwp@uek.krakow.pl or call +48 12 293 51 18 to book."
+limits = "Up to 5 sessions per semester; no crisis intervention or long-term therapy"
+source = "https://bon.uek.krakow.pl/p,10,cwp"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,15 @@
+name = "University of Life Sciences in Lublin"
+local_name = "Uniwersytet Przyrodniczy w Lublinie"
+country = "PL"
+website = "http://www.up.lublin.pl/english/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and Teams in the browser."
+who = "Students, doctoral students, and staff"
+how = "Sign in at office.com with your @student.up.edu.pl account."
+limits = "Web browser version only"
+source = "https://up.lublin.pl/centrum-informatyki/"
+checked = 2027-01-02
+found_by = "script"

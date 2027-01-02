@@ -1,0 +1,24 @@
+name = "Rzeszów University of Technology"
+local_name = "Politechnika Rzeszowska"
+country = "PL"
+website = "https://w.prz.edu.pl/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Free MATLAB, Simulink, add-on toolboxes, and online training courses for university and personal computers."
+who = "All students and staff"
+how = "Follow the setup instructions at matlab.prz.edu.pl."
+source = "https://matlab.prz.edu.pl/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free in-person psychological consultations on campus (building J, room 0.04)."
+who = "Students and staff"
+how = "Register at the BON office (ul. Podkarpacka 1, bldg J, room 0.21/0.22), then book a psychologist."
+source = "https://bon.prz.edu.pl/wsparcie"
+checked = 2027-01-02
+found_by = "script"

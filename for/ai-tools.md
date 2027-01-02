@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-159 offers · 144 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+160 offers · 145 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -199,6 +199,10 @@
 ## Philippines · 1 school
 
 - **University of Southeastern Philippines**: [Remote e-library (Turnitin, Grammarly, MyLOFT)](https://usep.edu.ph/e-library-services/) 🤖
+
+## Poland · 1 school
+
+- **AGH University of Science and Technology**: [Microsoft 365 and Copilot](https://cri.agh.edu.pl/uslugi/microsoft-365) 🤖
 
 ## Portugal · 1 school
 

@@ -1,0 +1,14 @@
+name = "University of Warmia and Mazury in Olsztyn"
+local_name = "Uniwersytet Warmińsko-Mazurski w Olsztynie"
+country = "PL"
+website = "http://www.uwm.edu.pl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook, OneDrive and Teams with your student account."
+who = "UWM students"
+how = "Activate your student account and sign in at office.com using the UWM helpdesk guide."
+source = "https://pracownik.uwm.edu.pl/pomoc/60"
+checked = 2027-01-02
+found_by = "script"

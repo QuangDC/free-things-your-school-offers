@@ -3,7 +3,7 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-524 offers · 454 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+525 offers · 455 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -575,8 +575,9 @@
 - **Universidade do Minho**: [Skill UP programme](https://www.uminho.pt/PT/ensino/apoioaosestudantes/Skill_UP/) 🤖
 - **Universidade Portucalense Infante D. Henrique**: [Academic and career workshops (Workshops)](https://www.upt.pt/gabinete-de-apoio-ao-estudante/) 🤖, [Employability and career support](https://www.upt.pt/gabinete-de-apoio-ao-estudante/) 🤖
 
-## Romania · 9 schools
+## Romania · 10 schools
 
+- **Academia de Studii Economice din Bucuresti**: [Career and educational counselling](https://consiliere.ase.ro/) 🤖
 - **Art and Design University of Cluj-Napoca**: [Career counselling (CICOCA)](https://uad.ro/studenti/consiliere/centrul_informare/index.htm) 🤖
 - **Politehnica University of Bucharest**: [Career services (PoliJOBS)](https://upb.ro/oferte-joburi-polijobs/) 🤖
 - **Sapientia University**: [Career services (Karrierközpont)](https://sapientia.ro/hu/oktatas/tehetseggondozas/ptk/szolgaltatasok) 🤖

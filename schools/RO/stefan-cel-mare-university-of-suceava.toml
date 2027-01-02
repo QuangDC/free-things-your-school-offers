@@ -1,0 +1,15 @@
+name = "Stefan cel Mare University of Suceava"
+local_name = "Universitatea „Ștefan cel Mare” din Suceava"
+country = "RO"
+website = "https://usv.ro/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps (Word, Excel, PowerPoint, Teams, Forms) and 100 GB OneDrive for online and local installation."
+who = "All USV students"
+how = "Sign in at office.com with your prenume.nume@student.usv.ro account."
+limits = "Install on up to 5 desktop or mobile devices; 100 GB OneDrive"
+source = "https://scti.usv.ro/accesare-resurse-microsoft-office-365-pentru-studenti/"
+checked = 2027-01-02
+found_by = "script"

@@ -42,3 +42,13 @@ limits = "Exclusively for UPB students and graduates."
 source = "https://upb.ro/oferte-joburi-polijobs/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential psychological, educational, and career counselling, CV/interview prep, and computerized assessments (CAS++)."
+who = "UPB students and graduates"
+how = "Contact CCOC at centru.consiliere@upb.ro or visit Library Building A, 3rd floor, room 3.30."
+source = "https://ccoc.upb.ro/servicii-de-consiliere/"
+checked = 2027-01-02
+found_by = "script"

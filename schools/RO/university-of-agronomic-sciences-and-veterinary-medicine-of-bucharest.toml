@@ -12,3 +12,13 @@ how = "Enter your personal details in the online CV Maker tool."
 source = "https://usamv.ro/en/centrul-de-consiliere/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free psychological counselling for USAMV Bucharest students through CCOC."
+who = "USAMV Bucharest students"
+how = "Contact the USAMV Center for Counselling and Career Guidance (CCOC)."
+source = "https://usamv.ro/consiliere-psihologica-gratuita-pentru-studentii-usamv-bucuresti-fii-cea-mai-buna-versiune-a-ta/"
+checked = 2027-01-02
+found_by = "script"

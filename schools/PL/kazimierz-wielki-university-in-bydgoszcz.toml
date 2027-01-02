@@ -1,0 +1,14 @@
+name = "Kazimierz Wielki University in Bydgoszcz"
+local_name = "Uniwersytet Kazimierza Wielkiego w Bydgoszczy"
+country = "PL"
+website = "http://www.ukw.edu.pl/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential psychological consultations in person or online via Microsoft Teams."
+who = "Students, doctoral students, and staff"
+how = "Email a psychologist listed at pomocpsychologiczna.ukw.edu.pl/jednostka/pomoc-psychologiczna."
+source = "https://pomocpsychologiczna.ukw.edu.pl/jednostka/pomoc-psychologiczna"
+checked = 2027-01-02
+found_by = "script"

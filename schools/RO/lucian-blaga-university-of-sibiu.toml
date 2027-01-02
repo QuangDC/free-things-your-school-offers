@@ -11,3 +11,14 @@ how = "Use your library smart card (MyCard) to access the library services"
 source = "https://www.ulbsibiu.ro/en/students/central-library/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB, Simulink, all toolboxes, MATLAB Online (5 GB storage) and online training courses."
+who = "ULBS students and staff"
+how = "Register with your @ulbsibiu.ro email on the university MathWorks portal."
+limits = "Up to 4 of your own devices."
+source = "https://www.ulbsibiu.ro/news/licenta-matlab-campus-la-ulbs/"
+checked = 2027-01-02
+found_by = "script"

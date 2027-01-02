@@ -24468,6 +24468,42 @@
      "health",
      "job-hunting"
     ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB, Simulink, toolboxes, MATLAB Online, MATLAB Drive, and MATLAB Academy courses for campus and personal devices.",
+    "who": "All BUT students and staff",
+    "how": "Register via BUT Intraportal/Cloud services or the MathWorks portal using your @vut.cz or @vutbr.cz email.",
+    "source": "https://www.vut.cz/en/but/news-f19528/learn-and-discover-with-the-new-matlab-campus-wide-license-d194080",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Individual psychological consultations (in person or online) and anonymous email Q&A for personal or study issues.",
+    "who": "BUT students",
+    "how": "Book via the online form at cvp.vut.cz/psychologicke-poradenstvi or call +420 771 279 841.",
+    "limits": "Not for acute crises",
+    "source": "https://www.cvp.vut.cz/psychologicke-poradenstvi",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -24494,6 +24530,42 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB, Simulink, and add-on toolboxes for installation on university and personal computers.",
+    "who": "Students, researchers, and staff",
+    "how": "Follow the activation and installation instructions at uvt.cuni.cz/UVT-920.html.",
+    "source": "https://uvt.cuni.cz/UVT-920.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential 50-minute psychological consultations (in person or online) in Czech, English, and other languages.",
+    "who": "Students and staff",
+    "how": "Book an appointment via the online booking app linked at ukpoint.cuni.cz/IPSC-900.html.",
+    "limits": "Short-term support only; does not replace long-term therapy",
+    "source": "https://ukpoint.cuni.cz/IPSC-900.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -24538,6 +24610,67 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB, Simulink, toolboxes, MATLAB Online, MATLAB Drive, and MATLAB Academy for university and personal computers.",
+    "who": "CTU students and staff",
+    "how": "Create or link a MathWorks account with your cvut.cz email via the CTU MATLAB portal (ist.cvut.cz/nase-sluzby/matlab/).",
+    "source": "https://ist.cvut.cz/nase-sluzby/matlab/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free confidential psychological counselling for all CTU students at Bechyňova 3, Prague 6.",
+    "who": "All CTU students",
+    "how": "Book online through the CTU support portal.",
+    "source": "https://portalpodpory.cvut.cz/portalpodpory/studujici/zdravi-a-well-being/psychologicke-poradenstvi-cips/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CZ/czech-university-of-life-sciences-prague.toml",
+  "name": "Czech University of Life Sciences Prague",
+  "local_name": "Česká zemědělská univerzita v Praze",
+  "country": "CZ",
+  "website": "http://www.czu.cz/en/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 apps for installation, online document editing, Microsoft Teams, and OneDrive storage.",
+    "who": "Active CZU students",
+    "how": "Sign in at login.microsoftonline.com with your CZU student email account.",
+    "source": "https://jsemprvak.pef.czu.cz/online-vyuka",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -24568,6 +24701,68 @@
   ]
  },
  {
+  "file": "schools/CZ/jan-evangelista-purkyne-university-in-usti-nad-labem.toml",
+  "name": "Jan Evangelista Purkyně University in Ústí nad Labem",
+  "local_name": "Univerzita Jana Evangelisty Purkyně v Ústí nad Labem",
+  "country": "CZ",
+  "website": "http://www.ujep.cz",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 web apps for UJEP students.",
+    "who": "UJEP students",
+    "how": "Register with your @students.ujep.cz email following the software guide.",
+    "limits": "Web version only.",
+    "source": "https://kma.ujep.cz/software-pro-studenty/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB, Simulink, 100+ toolboxes, MATLAB Online, 20 GB MATLAB Drive, and online courses for university and personal computers.",
+    "who": "UJEP students and staff",
+    "how": "Access via ci.ujep.cz/index.php/MATLAB using your UJEP email.",
+    "source": "https://ci.ujep.cz/index.php/MATLAB",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Psychological, career, special-needs, and pedagogical counselling at the UJEP Counselling Center.",
+    "who": "Students, applicants, and staff",
+    "how": "Book via the online reservation system at poradenske-centrum.ujep.cz.",
+    "source": "https://www.ujep.cz/cs/poradenske-centrum-ujep",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CZ/janacek-academy-of-music-and-performing-arts.toml",
   "name": "Janáček Academy of Music and Performing Arts",
   "local_name": "Janáčkova akademie múzických umění",
@@ -24589,6 +24784,120 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CZ/masaryk-university.toml",
+  "name": "Masaryk University",
+  "local_name": "Masarykova univerzita",
+  "country": "CZ",
+  "website": "https://www.muni.cz/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps (Word, Excel, PowerPoint, OneNote, Teams), OneDrive, and Microsoft Copilot for web and desktop.",
+    "who": "Students and staff",
+    "how": "Sign in with your učo@muni.cz account via it.muni.cz/sluzby/microsoft-365 to use online or download desktop apps.",
+    "source": "https://it.muni.cz/sluzby/microsoft-365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential 50-minute psychological consultations (in person or online) in Czech, English, Ukrainian, or French.",
+    "who": "Active Masaryk University students",
+    "how": "Book through the online reservation system at poradenstvi.muni.cz or email psycholog@muni.cz.",
+    "limits": "Up to 7 sessions per academic year; not for acute crises or long-term therapy",
+    "source": "https://poradenstvi.muni.cz/poradenstvi/psychologicke-poradenstvi-pro-studujici",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CZ/mendel-university-in-brno.toml",
+  "name": "Mendel University in Brno",
+  "local_name": "Mendelova univerzita v Brně",
+  "country": "CZ",
+  "website": "https://mendelu.cz",
+  "offers": [
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB, Simulink, toolboxes, MATLAB Online, 5 GB MATLAB Drive, MATLAB Mobile, and online courses for home and campus computers.",
+    "who": "MENDELU students and staff",
+    "how": "Access via matlab.mendelu.cz.",
+    "source": "https://matlab.mendelu.cz/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free psychological, study, career, and socio-legal counselling plus personal-development workshops.",
+    "who": "MENDELU students",
+    "how": "Follow the Counselling Center link on frrms.mendelu.cz/poradenske-centrum-mendelu/.",
+    "source": "https://frrms.mendelu.cz/poradenske-centrum-mendelu/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CZ/prague-university-of-economics-and-business.toml",
+  "name": "Prague University of Economics and Business",
+  "local_name": "Vysoká škola ekonomická v Praze",
+  "country": "CZ",
+  "website": "https://www.vse.cz/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free individual psychological counselling, coaching, stress and career psychodiagnostics, and workshops.",
+    "who": "Students and staff",
+    "how": "Book via ac.vse.cz/nase-sluzby/psychologicka-poradna/.",
+    "source": "https://ac.vse.cz/nase-sluzby/psychologicka-poradna/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -24720,6 +25029,68 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential psychological consultations for study, relationship, and personal issues.",
+    "who": "UTB students and staff",
+    "how": "Book in advance via the online reservation system at poradenstvi.utb.cz/psychologicke-poradenstvi/ or email poradenstvi@utb.cz.",
+    "source": "https://poradenstvi.utb.cz/psychologicke-poradenstvi/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CZ/university-of-chemistry-and-technology.toml",
+  "name": "University of Chemistry and Technology",
+  "local_name": "Vysoká škola chemicko-technologická v Praze",
+  "country": "CZ",
+  "website": "http://www.vscht.cz/",
+  "offers": [
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB, Simulink, toolboxes, MATLAB Online, MATLAB Academy, and MATLAB Copilot for university and personal computers.",
+    "who": "UCT Prague students and staff",
+    "how": "Create or link a MathWorks account with your @vscht.cz email via the university MATLAB portal.",
+    "source": "https://vc.vscht.cz/software/matlab",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential 50-minute psychological counselling, short-term therapy, and crisis intervention (in person or online).",
+    "who": "UCT Prague students",
+    "how": "Email the counsellor for your degree level from your school email (addresses at pkc.vscht.cz/psychologicka-poradna).",
+    "limits": "4-6 sessions standard (extendable); does not replace long-term therapy",
+    "source": "https://pkc.vscht.cz/psychologicka-poradna",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -24746,6 +25117,42 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB, Simulink, 100+ toolboxes, MATLAB Online, and MATLAB Academy courses for university and personal computers.",
+    "who": "UHK students and staff",
+    "how": "Follow the IT Helpdesk guide at uhk.cz IT counselling MATLAB page using your @uhk.cz email.",
+    "source": "https://www.uhk.cz/cs/univerzita-hradec-kralove/uhk/celouniverzitni-pracoviste/oddeleni-informacnich-technologii/it-poradna/matlab",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "First-line student support",
+    "category": "health",
+    "summary": "Free initial support meetings (in person or online, Czech or English) to map difficulties and connect you with further help.",
+    "who": "Students and staff",
+    "how": "Visit Building A (UHK Point) or email poradna@uhk.cz.",
+    "limits": "Initial guidance and referrals only; does not provide psychological or therapy sessions",
+    "source": "https://helpzone.uhk.cz/cs/pracoviste-a-kontakty/psychologicka-podpora-a-terapie",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -24834,6 +25241,86 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 web apps, desktop Office (Word, Excel, PowerPoint, Access, Publisher, Outlook), and Microsoft Teams.",
+    "who": "University of Ostrava students",
+    "how": "Sign in at microsoft365.com with your automatically created university student account.",
+    "limits": "Install on up to 5 devices (Windows, macOS, iOS, Android)",
+    "source": "https://www.osu.cz/pruvodce-is/microsoft-365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CZ/university-of-pardubice.toml",
+  "name": "University of Pardubice",
+  "local_name": "Univerzita Pardubice",
+  "country": "CZ",
+  "website": "https://www.upce.cz/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 apps (Word, Excel, PowerPoint, OneNote, Outlook, Teams, Access, Publisher) and OneDrive storage.",
+    "who": "All University of Pardubice students",
+    "how": "Sign in at office365.upce.cz with your university NetID.",
+    "limits": "Install on up to 5 personal devices (PC, Mac, tablet, or phone)",
+    "source": "https://www.upce.cz/shared-docs/office-zdarma",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB, Simulink, and add-on toolboxes for installation on university and personal computers.",
+    "who": "UPCE students and staff",
+    "how": "Follow the setup guide at upce.cz/matlab.",
+    "source": "https://www.upce.cz/matlab",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, anonymous one-time or regular individual counselling and personal development support at Centrum BALANC.",
+    "who": "UPCE students",
+    "how": "See contact and booking details at upce.cz/centrum-balanc.",
+    "source": "https://www.upce.cz/centrum-balanc",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -24859,6 +25346,94 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Psychological, study, career, and special-education counselling for students and staff across all faculties.",
+    "who": "Students and staff of all JU faculties",
+    "how": "Call +420 387 773 020 or see pf.jcu.cz/cz/fakulta/ostatni-pracoviste/poradna for service details.",
+    "limits": "Not for acute crises",
+    "source": "https://www.pf.jcu.cz/cz/fakulta/ostatni-pracoviste/poradna",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CZ/university-of-west-bohemia.toml",
+  "name": "University of West Bohemia",
+  "local_name": "Západočeská univerzita v Plzni",
+  "country": "CZ",
+  "website": "https://www.zcu.cz/",
+  "offers": [
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB, Simulink, toolboxes, MATLAB Online, MATLAB Mobile, and online courses for university and personal computers.",
+    "who": "UWB students and staff",
+    "how": "Sign in with your Orion account and @zcu.cz email on the UWB MathWorks portal (helpdesk.zcu.cz/wiki/Matlab).",
+    "source": "https://helpdesk.zcu.cz/wiki/Matlab",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free psychological, study, career, legal, socioeconomic, and special-needs counselling at the UWB Counselling Center.",
+    "who": "Students, applicants, and graduates",
+    "how": "Book via the online reservation system at studentskeotazniky.zcu.cz/cs/nech-si-poradit/poradny/ or email poradenskecentrum@rek.zcu.cz.",
+    "source": "https://studentskeotazniky.zcu.cz/cs/nech-si-poradit/poradny/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CZ/vsb-technical-university-of-ostrava.toml",
+  "name": "VSB – Technical University of Ostrava",
+  "local_name": "Vysoká škola báňská – Technická univerzita Ostrava",
+  "country": "CZ",
+  "website": "http://www.vsb.cz/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential psychological support, crisis help, and career advising via the Counselling and Career Center.",
+    "who": "All VSB-TUO students",
+    "how": "Email pkc@vsb.cz or book through pkc.vsb.cz.",
+    "source": "https://www.vsb.cz/magazin/cs/detail-novinky/?reportId=50549",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -86259,6 +86834,23 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free psychological and therapeutic help at the Hanka student house, Al. Niepodległości 26.",
+    "who": "Students, doctoral students, and staff",
+    "how": "Contact the clinic at poradniariwp@amu.edu.pl or +48 61 829 24 94.",
+    "source": "https://psychologia.amu.edu.pl/dla-studenta/wsparcie/pomoc-psychologiczna-na-uam",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -86284,6 +86876,42 @@
     "groups": [
      "help-with-classes",
      "books-library"
+    ]
+   },
+   {
+    "name": "Microsoft 365 and Copilot",
+    "category": "ai",
+    "summary": "Microsoft 365 apps (Word, Excel, PowerPoint, Access), OneDrive, Teams, and Copilot AI assistant for web and offline use.",
+    "who": "Students, doctoral students, and staff",
+    "how": "Sign in at office.com with your @student.agh.edu.pl email account.",
+    "limits": "Install on up to 5 computers, 5 tablets, and 5 phones",
+    "source": "https://cri.agh.edu.pl/uslugi/microsoft-365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential psychological consultations for students, doctoral students, and staff.",
+    "who": "Students, doctoral students, and staff",
+    "how": "Book online via the HELPI system linked on psycholog.agh.edu.pl.",
+    "source": "https://psycholog.agh.edu.pl/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -86437,6 +87065,23 @@
     "groups": [
      "science-maths-data"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free psychological consultations for academic stress and personal or emotional difficulties at the university clinic.",
+    "who": "UKSW students",
+    "how": "See schedule details at bon.uksw.edu.pl/dla-studentow/poradnictwo-psychologiczne/ or email bon@uksw.edu.pl.",
+    "source": "https://bon.uksw.edu.pl/dla-studentow/poradnictwo-psychologiczne/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -86487,6 +87132,50 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free first-contact individual psychological consultations and group support sessions.",
+    "who": "Students, doctoral students, and staff",
+    "how": "Check details at cd.pk.edu.pl/studenci/wsparcie-psychologiczne/ or contact cd@pk.edu.pl.",
+    "limits": "First-contact support only; no therapy, diagnosis, or crisis intervention",
+    "source": "https://cd.pk.edu.pl/studenci/wsparcie-psychologiczne/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PL/czestochowa-university-of-technology.toml",
+  "name": "Częstochowa University of Technology",
+  "local_name": "Politechnika Częstochowska",
+  "country": "PL",
+  "website": "http://www.pcz.pl/english/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free psychological consultations in Polish and English for students and doctoral students.",
+    "who": "Students and doctoral students",
+    "how": "Email psycholog@pcz.pl to schedule a session.",
+    "source": "https://bon.pcz.pl/wsparcie-psychologiczne/student-doktorant",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -86613,6 +87302,32 @@
   ]
  },
  {
+  "file": "schools/PL/kazimierz-wielki-university-in-bydgoszcz.toml",
+  "name": "Kazimierz Wielki University in Bydgoszcz",
+  "local_name": "Uniwersytet Kazimierza Wielkiego w Bydgoszczy",
+  "country": "PL",
+  "website": "http://www.ukw.edu.pl/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential psychological consultations in person or online via Microsoft Teams.",
+    "who": "Students, doctoral students, and staff",
+    "how": "Email a psychologist listed at pomocpsychologiczna.ukw.edu.pl/jednostka/pomoc-psychologiczna.",
+    "source": "https://pomocpsychologiczna.ukw.edu.pl/jednostka/pomoc-psychologiczna",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PL/kielce-university-of-technology.toml",
   "name": "Kielce University of Technology",
   "country": "PL",
@@ -86633,6 +87348,166 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PL/krakow-university-of-economics.toml",
+  "name": "Krakow University of Economics",
+  "local_name": "Uniwersytet Ekonomiczny w Krakowie",
+  "country": "PL",
+  "website": "http://www.uek.krakow.pl/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 online apps (Word, Excel, PowerPoint, OneNote, Teams, OneDrive) and desktop installation on personal devices.",
+    "who": "Students, doctoral students, and staff",
+    "how": "Sign in at office.com with your @student.uek.krakow.pl account.",
+    "limits": "Up to 5 devices (computers, tablets, or phones)",
+    "source": "https://csi.uek.krakow.pl/microsoft-office-365-dla-studentow-uek/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "SPSS and AMOS",
+    "category": "software",
+    "summary": "Free IBM SPSS Statistics and AMOS for installation on university and personal home computers.",
+    "who": "Students and staff",
+    "how": "Send a completed registration card to spss@uek.krakow.pl to receive installer links and codes.",
+    "limits": "Limited number of copies; name the course, teacher or task you need it for.",
+    "source": "https://csi.uek.krakow.pl/spss/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential short-term psychological consultations (in person or online) in Polish, English, Russian, or Polish Sign Language.",
+    "who": "Students, doctoral students, postgraduate students, and staff",
+    "how": "Email cwp@uek.krakow.pl or call +48 12 293 51 18 to book.",
+    "limits": "Up to 5 sessions per semester; no crisis intervention or long-term therapy",
+    "source": "https://bon.uek.krakow.pl/p,10,cwp",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PL/medical-university-of-lublin.toml",
+  "name": "Medical University of Lublin",
+  "local_name": "Uniwersytet Medyczny w Lublinie",
+  "country": "PL",
+  "website": "https://www.umlub.pl/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential psychological support (in person or online) in Polish, English, and Ukrainian.",
+    "who": "Students, doctoral students, and staff",
+    "how": "Register via the Polish or English online form at appie.umlub.pl.",
+    "source": "https://wsparciedlastudentow.umlub.edu.pl/379",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PL/medical-university-of-odz.toml",
+  "name": "Medical University of Łódź",
+  "local_name": "Uniwersytet Medyczny w Łodzi",
+  "country": "PL",
+  "website": "http://umed.pl/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential individual psychological consultations with an independent psychologist for students.",
+    "who": "Medical University of Lodz students",
+    "how": "Book through the Virtual University portal (Psychological help tile) or email psycholog@umed.lodz.pl.",
+    "limits": "Virtual University booking is for Polish-speaking students",
+    "source": "https://biochemia.umed.pl/pomoc-psychologiczna-kontakty/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PL/nicolaus-copernicus-university-in-torun.toml",
+  "name": "Nicolaus Copernicus University in Toruń",
+  "local_name": "Uniwersytet Mikołaja Kopernika w Toruniu",
+  "country": "PL",
+  "website": "http://www.umk.pl/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free in-person or online psychological consultations for NCU students and doctoral students.",
+    "who": "Students and doctoral students",
+    "how": "Register by SMS with your name, student status, major, and index number (see wsparcie.umk.pl).",
+    "limits": "Up to 4 consultations and 2 learning assessments per academic year.",
+    "source": "https://wsparcie.umk.pl/pages/pomoc_psychologiczna/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Cloud Microsoft 365 apps and services including Word, Excel, PowerPoint, OneNote, Outlook, OneDrive, Teams, and Forms.",
+    "who": "Students and staff",
+    "how": "Set up your account at office365.uci.umk.pl and sign in at portal.office.com.",
+    "source": "https://elearning.umk.pl/niezbednik/narzedzia/office-365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -86808,6 +87683,68 @@
     "groups": [
      "books-library"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential individual psychological consultations (in person or online, Polish and English) at the 5P help point.",
+    "who": "Students and staff",
+    "how": "Reserve a slot at erezerwacje.put.poznan.pl/schedule.php.",
+    "limits": "3 sessions per semester (6 per year); 40-45 minutes each",
+    "source": "https://put.poznan.pl/node/59129",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PL/rzeszow-university-of-technology.toml",
+  "name": "Rzeszów University of Technology",
+  "local_name": "Politechnika Rzeszowska",
+  "country": "PL",
+  "website": "https://w.prz.edu.pl/",
+  "offers": [
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Free MATLAB, Simulink, add-on toolboxes, and online training courses for university and personal computers.",
+    "who": "All students and staff",
+    "how": "Follow the setup instructions at matlab.prz.edu.pl.",
+    "source": "https://matlab.prz.edu.pl/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free in-person psychological consultations on campus (building J, room 0.04).",
+    "who": "Students and staff",
+    "how": "Register at the BON office (ul. Podkarpacka 1, bldg J, room 0.21/0.22), then book a psychologist.",
+    "source": "https://bon.prz.edu.pl/wsparcie",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -86905,6 +87842,225 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential psychological consultations at the Academic Psychological Support Center.",
+    "who": "Students, doctoral students, and staff",
+    "how": "Fill out the online form at centrumwsparcia.ug.edu.pl/zasady/ or email cwp@ug.edu.pl.",
+    "source": "https://centrumwsparcia.ug.edu.pl/zasady/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PL/university-of-life-sciences-in-lublin.toml",
+  "name": "University of Life Sciences in Lublin",
+  "local_name": "Uniwersytet Przyrodniczy w Lublinie",
+  "country": "PL",
+  "website": "http://www.up.lublin.pl/english/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint and Teams in the browser.",
+    "who": "Students, doctoral students, and staff",
+    "how": "Sign in at office.com with your @student.up.edu.pl account.",
+    "limits": "Web browser version only",
+    "source": "https://up.lublin.pl/centrum-informatyki/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PL/university-of-life-sciences-in-poznan.toml",
+  "name": "University of Life Sciences in Poznań",
+  "local_name": "Uniwersytet Przyrodniczy w Poznaniu",
+  "country": "PL",
+  "website": "http://www.up.poznan.pl",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Psychological support, crisis intervention, and career advising (in person or online) via the Center for Support and Development.",
+    "who": "Students, applicants, graduates, and staff",
+    "how": "Email cwr@up.poznan.pl or call +48 61 846 66 91.",
+    "source": "https://www.up.poznan.pl/centrum-wsparcia-i-rozwoju",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PL/university-of-odz.toml",
+  "name": "University of Łódź",
+  "local_name": "Uniwersytet Łódzki",
+  "country": "PL",
+  "website": "https://en.uni.lodz.pl/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 desktop apps (Word, Excel, PowerPoint), Teams, and 30 GB OneDrive storage for personal devices.",
+    "who": "Active University of Lodz students",
+    "how": "Activate using the instructions sent to your private email address after enrollment.",
+    "limits": "Up to 5 computers, 5 tablets, and 5 phones; 30 GB OneDrive",
+    "source": "https://www.uni.lodz.pl/studiuje-w-unilodz/systemy-it/poczta-studencka",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PL/university-of-siedlce.toml",
+  "name": "University of Siedlce",
+  "local_name": "Uniwersytet w Siedlcach",
+  "country": "PL",
+  "website": "http://www.uws.edu.pl/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Individual psychological consultations in person (Dorm 4, room 12) or by phone.",
+    "who": "Students and staff",
+    "how": "Visit Dorm 4, room 12 (weekdays 7:30-15:30) or call +48 25 643 1530 to book.",
+    "source": "https://cwn.uws.edu.pl/pages/psycholog.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PL/university-of-silesia-in-katowice.toml",
+  "name": "University of Silesia in Katowice",
+  "local_name": "Uniwersytet Śląski w Katowicach",
+  "country": "PL",
+  "website": "https://www.us.edu.pl",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free psychological consultations with psychologists at the Student Support Center (Katowice and Cieszyn).",
+    "who": "Students and doctoral students",
+    "how": "Email psycholog@us.edu.pl (or psycholog.cieszyn@us.edu.pl for Cieszyn) to book.",
+    "source": "https://us.edu.pl/student/wsparcie-i-fundusze/pomoc-psychologiczna/kiedy-do-psychologa/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PL/university-of-the-national-education-commission.toml",
+  "name": "University of the National Education Commission",
+  "local_name": "Uniwersytet Komisji Edukacji Narodowej w Krakowie",
+  "country": "PL",
+  "website": "https://www.uken.krakow.pl/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free 60-minute short-term psychological consultations (in person in Krakow or online) for students and doctoral students.",
+    "who": "Students and doctoral students",
+    "how": "First contact the Office for Persons with Disabilities (BONP) or email wsparcie@uken.krakow.pl.",
+    "limits": "60-min sessions; max 10 (bachelor's), 6 (master's), 15 (long-cycle), 12 (PhD); not therapy",
+    "source": "https://www.uken.krakow.pl/uniwersytet/aktualnosci/7420-wsparcie-psychologiczne-dla-studentow-i-doktorantow-uken-2026",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps (Word, Excel, Teams, Outlook) online and downloadable for Windows, macOS, Android, and iOS.",
+    "who": "UKEN students and doctoral students",
+    "how": "Sign in at office.com using your @student.uken.krakow.pl login.",
+    "source": "https://cos.uken.krakow.pl/dla-calkiem-nowych-studentow/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PL/university-of-warmia-and-mazury-in-olsztyn.toml",
+  "name": "University of Warmia and Mazury in Olsztyn",
+  "local_name": "Uniwersytet Warmińsko-Mazurski w Olsztynie",
+  "country": "PL",
+  "website": "http://www.uwm.edu.pl/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Outlook, OneDrive and Teams with your student account.",
+    "who": "UWM students",
+    "how": "Activate your student account and sign in at office.com using the UWM helpdesk guide.",
+    "source": "https://pracownik.uwm.edu.pl/pomoc/60",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -86963,6 +88119,33 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PL/university-of-zielona-gora.toml",
+  "name": "University of Zielona Góra",
+  "local_name": "Uniwersytet Zielonogórski",
+  "country": "PL",
+  "website": "http://www.uz.zgora.pl",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free psychological support (up to 20 hours) from the Center for Equality, Accessibility and Support.",
+    "who": "Students and staff",
+    "how": "Email psycholog-crdw@uz.zgora.pl or call +48 797 974 050 / +48 68 352 83 75.",
+    "limits": "Up to 20 hours in total; not medical or psychiatric care.",
+    "source": "https://uz.zgora.pl/aktualnosci/pomoc-psychologiczna-i-specjalistyczna-dla-wszystkich-studentow-i-pracownikow-uz-4048.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -87048,6 +88231,33 @@
   ]
  },
  {
+  "file": "schools/PL/warsaw-university-of-technology.toml",
+  "name": "Warsaw University of Technology",
+  "local_name": "Politechnika Warszawska",
+  "country": "PL",
+  "website": "https://www.pw.edu.pl/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Latest Word, Excel, PowerPoint and OneNote, free to install on your own devices, plus 1 TB of OneDrive storage.",
+    "who": "All bachelor's, master's, postgraduate, and doctoral students",
+    "how": "Sign in to the Office 365 portal with your university email and click Install.",
+    "limits": "Up to 5 PCs/Macs, 5 tablets, and 5 phones; 1 TB OneDrive",
+    "source": "https://www.meil.pw.edu.pl/MEiL/IT2/Bezplatny-Microsoft-Office-dla-wszystkich-Studentow-PW",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PL/west-pomeranian-university-of-technology-in-szczecin.toml",
   "name": "West Pomeranian University of Technology in Szczecin",
   "local_name": "Zachodniopomorski Uniwersytet Technologiczny w Szczecinie",
@@ -87069,6 +88279,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps for your own computers, tablets and phones, plus the online services, paid for by the university.",
+    "who": "Students and staff",
+    "how": "Sign in at office.com with your login@zut.edu.pl account and click Install Office.",
+    "limits": "Up to 5 devices (computers, tablets, or phones)",
+    "source": "https://www.zut.edu.pl/EN/zut-studenci/office-365-proplus-package.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -88170,6 +89398,41 @@
      "business",
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps (Word, Excel, PowerPoint) available online and for desktop download with an ASE account.",
+    "who": "ASE students and staff",
+    "how": "Sign in at portal.office.com using your institutional email (@stud.ase.ro).",
+    "source": "https://www.net.ase.ro/microsoft/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Career and educational counselling",
+    "category": "health",
+    "summary": "Educational and career guidance, job-market preparation, and inclusion support via the CCOC center.",
+    "who": "ASE students (including mobility), graduates, and staff",
+    "how": "Contact CCOC at consiliere@ase.ro or visit consiliere.ase.ro.",
+    "source": "https://consiliere.ase.ro/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health",
+     "job-hunting"
+    ]
    }
   ]
  },
@@ -88228,6 +89491,58 @@
   ]
  },
  {
+  "file": "schools/RO/babes-bolyai-university.toml",
+  "name": "Babeș-Bolyai University",
+  "local_name": "Universitatea Babeș-Bolyai",
+  "country": "RO",
+  "website": "https://www.ubbcluj.ro/ro/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 and Teams with your student account.",
+    "who": "BBU students",
+    "how": "Sign in at mail.ubbcluj.ro using your @stud.ubbcluj.ro email and initial password from AcademicInfo.",
+    "source": "https://dtic.ubbcluj.ro/tutorial/conectare-office365-studenti/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RO/carol-davila-university-of-medicine-and-pharmacy.toml",
+  "name": "Carol Davila University of Medicine and Pharmacy",
+  "local_name": "Universitatea de Medicină și Farmacie „Carol Davila” din București",
+  "country": "RO",
+  "website": "https://umfcd.ro/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free online psychological, educational, and career counselling plus workshops and working groups.",
+    "who": "UMFCD students",
+    "how": "Email centru.consiliere@umfcd.ro or visit consilierea-studentului.umfcd.ro.",
+    "source": "https://consilierea-studentului.umfcd.ro/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/RO/constantin-brancusi-university-of-targu-jiu.toml",
   "name": "Constantin Brâncuși University of Târgu Jiu",
   "country": "RO",
@@ -88279,6 +89594,58 @@
   ]
  },
  {
+  "file": "schools/RO/grigore-t-popa-university-of-medicine-and-pharmacy.toml",
+  "name": "Grigore T. Popa University of Medicine and Pharmacy",
+  "local_name": "Universitatea de Medicină și Farmacie „Grigore T. Popa” din Iași",
+  "country": "RO",
+  "website": "http://www.umfiasi.ro",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential psychological counselling, individual career guidance, CAS++ psychological testing, and workshops.",
+    "who": "UMF Iasi students",
+    "how": "Email a psychologist listed on the SCOP page or visit Str. Săulescu 4, 2nd floor (Mon-Fri 8:00-16:00).",
+    "source": "https://www.umfiasi.ro/ro/academic/Pagini/Serviciul-de-Consiliere-%C8%99i-Orientare-Profesional%C4%83.aspx",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RO/ion-mincu-university-of-architecture-and-urban-planning.toml",
+  "name": "Ion Mincu University of Architecture and Urban Planning",
+  "local_name": "Universitatea de Arhitectură și Urbanism „Ion Mincu” din București",
+  "country": "RO",
+  "website": "https://www.uauim.ro",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free individual and group psychological, educational, and career counselling, psychological testing, and CV/portfolio feedback.",
+    "who": "UAUIM students (including mobility), graduates, and high school seniors",
+    "how": "Email alumni@uauim.ro or see uauim.ro/universitatea/ccoc/.",
+    "source": "https://www.uauim.ro/universitatea/ccoc/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/RO/lucian-blaga-university-of-sibiu.toml",
   "name": "Lucian Blaga University of Sibiu",
   "country": "RO",
@@ -88299,6 +89666,25 @@
     },
     "groups": [
      "printing"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB, Simulink, all toolboxes, MATLAB Online (5 GB storage) and online training courses.",
+    "who": "ULBS students and staff",
+    "how": "Register with your @ulbsibiu.ro email on the university MathWorks portal.",
+    "limits": "Up to 4 of your own devices.",
+    "source": "https://www.ulbsibiu.ro/news/licenta-matlab-campus-la-ulbs/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -88429,6 +89815,23 @@
     "groups": [
      "job-hunting"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential psychological, educational, and career counselling, CV/interview prep, and computerized assessments (CAS++).",
+    "who": "UPB students and graduates",
+    "how": "Contact CCOC at centru.consiliere@upb.ro or visit Library Building A, 3rd floor, room 3.30.",
+    "source": "https://ccoc.upb.ro/servicii-de-consiliere/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -88455,6 +89858,43 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "Microsoft 365 and MATLAB",
+    "category": "software",
+    "summary": "Microsoft 365, MATLAB and Simulink, all included with your student account.",
+    "who": "UPT students",
+    "how": "Sign in with your prenume.nume@student.upt.ro university account.",
+    "source": "https://www.upt.ro/studenti/cont-upt",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data",
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential psychological and vocational counselling, psychological assessments, and CV/interview prep at CCOC.",
+    "who": "UPT students and recent graduates",
+    "how": "Book online at ccoc.upt.ro, email ccoc@upt.ro, or call +40 256 404 703.",
+    "limits": "Psychological: up to 7 sessions/year (max 4 in repeat years); vocational: up to 5/year",
+    "source": "https://www.upt.ro/structura/centrul-de-consiliere-si-orientare-in-cariera",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -88593,6 +90033,51 @@
      "health",
      "job-hunting"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 desktop and web apps (Word, Teams, OneDrive, Forms, SharePoint) with your USH institutional account.",
+    "who": "Spiru Haret University students",
+    "how": "Sign in at office.com with your USH institutional email and click Install Office apps.",
+    "limits": "Install on up to 5 devices (PC, Mac, tablet, or phone)",
+    "source": "https://spiruharet.ro/microsoft-office-365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RO/stefan-cel-mare-university-of-suceava.toml",
+  "name": "Stefan cel Mare University of Suceava",
+  "local_name": "Universitatea „Ștefan cel Mare” din Suceava",
+  "country": "RO",
+  "website": "https://usv.ro/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps (Word, Excel, PowerPoint, Teams, Forms) and 100 GB OneDrive for online and local installation.",
+    "who": "All USV students",
+    "how": "Sign in at office.com with your prenume.nume@student.usv.ro account.",
+    "limits": "Install on up to 5 desktop or mobile devices; 100 GB OneDrive",
+    "source": "https://scti.usv.ro/accesare-resurse-microsoft-office-365-pentru-studenti/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -88616,6 +90101,41 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB, Simulink, toolboxes, and learning resources for installation on university and personal computers.",
+    "who": "All UTCN students and staff",
+    "how": "Sign in with your @utcluj.ro email on the UTCN MathWorks portal linked on the licenses page.",
+    "source": "https://exnanomat.utcluj.ro/activitati/achizitii/licente-software/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential 1-hour individual (weekly or biweekly) and group psychological counselling, in person or online.",
+    "who": "UTCN students",
+    "how": "Book by emailing psih.ococ@ococ.utcluj.ro, calling +40 264 401 393, or visiting str. Daicoviciu 15, rooms E21/E25.",
+    "source": "https://consiliere.utcluj.ro/consilierep",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -88675,6 +90195,41 @@
     "link": {
      "result": "free",
      "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps, free for students.",
+    "who": "TUIASI students",
+    "how": "Sign in to the Office portal with your institutional account and install Office 365 apps.",
+    "source": "https://dicd.tuiasi.ro/en/microsoft-office/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential 50-minute individual psychological counselling (in person or online) for study and personal issues.",
+    "who": "TUIASI students and graduates",
+    "how": "Book online via consiliere.tuiasi.ro/consiliere/consiliere-psihologica/ or call +40 232 702 187.",
+    "limits": "Average 3 sessions per person; not psychotherapy or clinical assessment",
+    "source": "https://www.consiliere.tuiasi.ro/consiliere/consiliere-psihologica/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -88823,6 +90378,23 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free psychological, educational, and career counselling, CV/interview prep, group sessions, and aptitude testing.",
+    "who": "UniTBV students, graduates, and high schoolers",
+    "how": "Request a session at consiliere.unitbv.ro/solicita-consiliere/ or email consiliere@unitbv.ro.",
+    "source": "https://consiliere.unitbv.ro/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -88890,6 +90462,23 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free psychological counselling for USAMV Bucharest students through CCOC.",
+    "who": "USAMV Bucharest students",
+    "how": "Contact the USAMV Center for Counselling and Career Guidance (CCOC).",
+    "source": "https://usamv.ro/consiliere-psihologica-gratuita-pentru-studentii-usamv-bucuresti-fii-cea-mai-buna-versiune-a-ta/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -88994,6 +90583,60 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RO/university-of-craiova.toml",
+  "name": "University of Craiova",
+  "local_name": "Universitatea din Craiova",
+  "country": "RO",
+  "website": "https://www.ucv.ro/",
+  "offers": [
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB with all tools and educational resources available to download for all University of Craiova students.",
+    "who": "All University of Craiova students",
+    "how": "Create a MathWorks account using your @student.ucv.ro email; license activates within 12 hours.",
+    "source": "https://ace.ucv.ro/media/det.php?id=1958",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RO/university-of-galati.toml",
+  "name": "University of Galați",
+  "local_name": "Universitatea „Dunărea de Jos” din Galați",
+  "country": "RO",
+  "website": "http://www.ugal.ro/",
+  "offers": [
+   {
+    "name": "Microsoft 365 and Windows Education",
+    "category": "software",
+    "summary": "Microsoft 365 desktop apps and Windows 10/11 Education for installation on up to 5 devices.",
+    "who": "Students with an institutional account",
+    "how": "Sign in at office.com with your institutional account to download Office (see page for Windows Education guide).",
+    "limits": "Up to 5 devices (including mobile)",
+    "source": "https://ugal.ro/proiecte/alte-tipuri-de-proiecte?view=article&id=12748:instalare-pachet-microsoft365&catid=11",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]

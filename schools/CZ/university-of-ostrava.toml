@@ -12,3 +12,14 @@ how = "Contact the Counselling and Career Centre."
 source = "https://www.osu.eu/counseling-and-career-centre/coaching/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 web apps, desktop Office (Word, Excel, PowerPoint, Access, Publisher, Outlook), and Microsoft Teams."
+who = "University of Ostrava students"
+how = "Sign in at microsoft365.com with your automatically created university student account."
+limits = "Install on up to 5 devices (Windows, macOS, iOS, Android)"
+source = "https://www.osu.cz/pruvodce-is/microsoft-365/"
+checked = 2027-01-02
+found_by = "script"

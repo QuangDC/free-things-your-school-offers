@@ -13,3 +13,13 @@ limits = "Internal systems are reachable only from the UAM network or via VPN."
 source = "https://amu.edu.pl/intranet"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free psychological and therapeutic help at the Hanka student house, Al. Niepodległości 26."
+who = "Students, doctoral students, and staff"
+how = "Contact the clinic at poradniariwp@amu.edu.pl or +48 61 829 24 94."
+source = "https://psychologia.amu.edu.pl/dla-studenta/wsparcie/pomoc-psychologiczna-na-uam"
+checked = 2027-01-02
+found_by = "script"

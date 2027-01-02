@@ -12,3 +12,14 @@ limits = "Borrowed books are for use in the university library reading room only
 source = "https://library.put.poznan.pl/library_exchange"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual psychological consultations (in person or online, Polish and English) at the 5P help point."
+who = "Students and staff"
+how = "Reserve a slot at erezerwacje.put.poznan.pl/schedule.php."
+limits = "3 sessions per semester (6 per year); 40-45 minutes each"
+source = "https://put.poznan.pl/node/59129"
+checked = 2027-01-02
+found_by = "script"

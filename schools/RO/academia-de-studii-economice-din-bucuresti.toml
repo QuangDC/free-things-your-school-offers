@@ -12,3 +12,23 @@ limits = "Courses in Romanian and English, starting Friday 6 November."
 source = "https://ase.ro/comunicare/noutati/cursuri-suplimentare-gratuite-la-matematica-si-microeconomie/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps (Word, Excel, PowerPoint) available online and for desktop download with an ASE account."
+who = "ASE students and staff"
+how = "Sign in at portal.office.com using your institutional email (@stud.ase.ro)."
+source = "https://www.net.ase.ro/microsoft/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Career and educational counselling"
+category = "health"
+summary = "Educational and career guidance, job-market preparation, and inclusion support via the CCOC center."
+who = "ASE students (including mobility), graduates, and staff"
+how = "Contact CCOC at consiliere@ase.ro or visit consiliere.ase.ro."
+source = "https://consiliere.ase.ro/"
+checked = 2027-01-02
+found_by = "script"

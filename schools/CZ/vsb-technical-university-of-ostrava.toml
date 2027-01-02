@@ -1,0 +1,14 @@
+name = "VSB – Technical University of Ostrava"
+local_name = "Vysoká škola báňská – Technická univerzita Ostrava"
+country = "CZ"
+website = "http://www.vsb.cz/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential psychological support, crisis help, and career advising via the Counselling and Career Center."
+who = "All VSB-TUO students"
+how = "Email pkc@vsb.cz or book through pkc.vsb.cz."
+source = "https://www.vsb.cz/magazin/cs/detail-novinky/?reportId=50549"
+checked = 2027-01-02
+found_by = "script"

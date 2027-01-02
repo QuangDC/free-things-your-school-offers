@@ -4706,9 +4706,33 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CZ/brno-university-of-technology.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"CZ/brno-university-of-technology.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"CZ/charles-university.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"CZ/charles-university.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "CZ/charles-university.toml#Microsoft 365": {
 "result": "listed",
 "day": "2027-01-01"
+},
+"CZ/czech-technical-university-in-prague.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"CZ/czech-technical-university-in-prague.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "CZ/czech-technical-university-in-prague.toml#Microsoft 365": {
 "result": "free",
@@ -4718,13 +4742,49 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CZ/czech-university-of-life-sciences-prague.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
 "CZ/institute-of-technology-and-business-in-ceske-budejovice.toml#Tutoring (Doučování)": {
 "result": "free",
 "day": "2027-01-01"
 },
+"CZ/jan-evangelista-purkyne-university-in-usti-nad-labem.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"CZ/jan-evangelista-purkyne-university-in-usti-nad-labem.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"CZ/jan-evangelista-purkyne-university-in-usti-nad-labem.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
 "CZ/janacek-academy-of-music-and-performing-arts.toml#Czech lessons (kurzy češtiny)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"CZ/masaryk-university.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"CZ/masaryk-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"CZ/mendel-university-in-brno.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"CZ/mendel-university-in-brno.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"CZ/prague-university-of-economics-and-business.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
 },
 "CZ/skoda-auto-university.toml#Counselling (Psychologická poradna)": {
 "result": "listed",
@@ -4746,9 +4806,29 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CZ/tomas-bata-university-in-zlin.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "CZ/tomas-bata-university-in-zlin.toml#Microsoft 365": {
 "result": "free",
 "day": "2027-01-01"
+},
+"CZ/university-of-chemistry-and-technology.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"CZ/university-of-chemistry-and-technology.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"CZ/university-of-hradec-kralove.toml#First-line student support": {
+"result": "free",
+"day": "2027-01-02"
+},
+"CZ/university-of-hradec-kralove.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "CZ/university-of-hradec-kralove.toml#Microsoft 365": {
 "result": "free",
@@ -4770,9 +4850,41 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CZ/university-of-ostrava.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"CZ/university-of-pardubice.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"CZ/university-of-pardubice.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"CZ/university-of-pardubice.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"CZ/university-of-south-bohemia.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "CZ/university-of-south-bohemia.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
+},
+"CZ/university-of-west-bohemia.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"CZ/university-of-west-bohemia.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"CZ/vsb-technical-university-of-ostrava.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
 },
 "DE/akad-university.toml#Microsoft 365": {
 "result": "free",
@@ -16068,9 +16180,21 @@
 "result": "listed",
 "day": "2027-01-02"
 },
+"PL/adam-mickiewicz-university-of-poznan.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "PL/adam-mickiewicz-university-of-poznan.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
+},
+"PL/agh-university-of-science-and-technology.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"PL/agh-university-of-science-and-technology.toml#Microsoft 365 and Copilot": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "PL/agh-university-of-science-and-technology.toml#Sylabus e-textbooks": {
 "result": "free",
@@ -16096,6 +16220,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"PL/cardinal-stefan-wyszynski-university-in-warsaw.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "PL/cardinal-stefan-wyszynski-university-in-warsaw.toml#IBM SPSS & AMOS": {
 "result": "free",
 "day": "2027-01-01"
@@ -16108,9 +16236,17 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"PL/cracow-university-of-technology.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "PL/cracow-university-of-technology.toml#Microsoft 365": {
 "result": "free",
 "day": "2027-01-01"
+},
+"PL/czestochowa-university-of-technology.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
 },
 "PL/fine-arts-academy-in-gdansk.toml#Psychological Consultations (Dyżur Psychologiczny)": {
 "result": "free",
@@ -16132,9 +16268,41 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"PL/kazimierz-wielki-university-in-bydgoszcz.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "PL/kielce-university-of-technology.toml#Psychological clinic (Poradnia psychologiczna)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"PL/krakow-university-of-economics.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"PL/krakow-university-of-economics.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"PL/krakow-university-of-economics.toml#SPSS and AMOS": {
+"result": "free",
+"day": "2027-01-02"
+},
+"PL/medical-university-of-lublin.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"PL/medical-university-of-odz.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"PL/nicolaus-copernicus-university-in-torun.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"PL/nicolaus-copernicus-university-in-torun.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "PL/pawel-wlodkowic-university-college-in-plock.toml#IBUK Libra": {
 "result": "free",
@@ -16164,9 +16332,21 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"PL/poznan-university-of-technology.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "PL/poznan-university-of-technology.toml#Interlibrary book loans": {
 "result": "listed",
 "day": "2026-12-31"
+},
+"PL/rzeszow-university-of-technology.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"PL/rzeszow-university-of-technology.toml#MATLAB": {
+"result": "free",
+"day": "2027-01-02"
 },
 "PL/technical-university-of-koszalin.toml#Psychological consultations (konsultacje psychologiczne)": {
 "result": "listed",
@@ -16180,9 +16360,45 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"PL/university-of-gdansk.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "PL/university-of-gdansk.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
+},
+"PL/university-of-life-sciences-in-lublin.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"PL/university-of-life-sciences-in-poznan.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"PL/university-of-odz.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"PL/university-of-siedlce.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"PL/university-of-silesia-in-katowice.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"PL/university-of-the-national-education-commission.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"PL/university-of-the-national-education-commission.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"PL/university-of-warmia-and-mazury-in-olsztyn.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "PL/university-of-warsaw.toml#Psychiatrist consultations": {
 "result": "free",
@@ -16196,6 +16412,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"PL/university-of-zielona-gora.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "PL/vistula-university.toml#AleBank.pl journals": {
 "result": "free",
 "day": "2026-12-31"
@@ -16207,6 +16427,14 @@
 "PL/warsaw-school-of-information-technology.toml#Banking magazines (Wiedza on-line)": {
 "result": "free",
 "day": "2027-01-01"
+},
+"PL/warsaw-university-of-technology.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"PL/west-pomeranian-university-of-technology-in-szczecin.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
 },
 "PL/west-pomeranian-university-of-technology-in-szczecin.toml#Psychological support (Wsparcie psychologiczne)": {
 "result": "free",
@@ -16404,9 +16632,17 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"RO/academia-de-studii-economice-din-bucuresti.toml#Career and educational counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "RO/academia-de-studii-economice-din-bucuresti.toml#Maths and Microeconomics courses (Cursuri gratuite)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"RO/academia-de-studii-economice-din-bucuresti.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "RO/agora-university.toml#O'Reilly library": {
 "result": "free",
@@ -16416,6 +16652,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"RO/babes-bolyai-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"RO/carol-davila-university-of-medicine-and-pharmacy.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "RO/constantin-brancusi-university-of-targu-jiu.toml#Health care (asistenţa medicală)": {
 "result": "free",
 "day": "2027-01-01"
@@ -16423,6 +16667,18 @@
 "RO/emanuel-university.toml#Dental clinic (Cabinet stomatologic)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"RO/grigore-t-popa-university-of-medicine-and-pharmacy.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"RO/ion-mincu-university-of-architecture-and-urban-planning.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"RO/lucian-blaga-university-of-sibiu.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "RO/lucian-blaga-university-of-sibiu.toml#Printing and copying in the library": {
 "result": "listed",
@@ -16440,6 +16696,10 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"RO/politehnica-university-of-bucharest.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "RO/politehnica-university-of-bucharest.toml#Microsoft Office": {
 "result": "free",
 "day": "2026-12-31"
@@ -16452,9 +16712,17 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"RO/polytechnic-university-of-timisoara.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "RO/polytechnic-university-of-timisoara.toml#Dorm housing (qualifying students)": {
 "result": "missing",
 "day": "2027-01-01"
+},
+"RO/polytechnic-university-of-timisoara.toml#Microsoft 365 and MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "RO/roman-catholic-theological-institute-of-iasi.toml#Health care (asistență medicală)": {
 "result": "free",
@@ -16480,13 +16748,37 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"RO/spiru-haret-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"RO/stefan-cel-mare-university-of-suceava.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"RO/technical-university-of-cluj-napoca.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "RO/technical-university-of-cluj-napoca.toml#Dental care (Cabinet stomatologic)": {
 "result": "free",
 "day": "2026-12-31"
 },
+"RO/technical-university-of-cluj-napoca.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"RO/technical-university-of-iasi.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "RO/technical-university-of-iasi.toml#MATLAB": {
 "result": "free",
 "day": "2026-12-31"
+},
+"RO/technical-university-of-iasi.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
 },
 "RO/technical-university-of-iasi.toml#Sports complex (Baza sportivă)": {
 "result": "free",
@@ -16503,6 +16795,10 @@
 "RO/transilvania-university-of-brasov.toml#Azure Dev Tools for Teaching": {
 "result": "free",
 "day": "2026-12-31"
+},
+"RO/transilvania-university-of-brasov.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
 },
 "RO/transilvania-university-of-brasov.toml#Dental care (Cabinet stomatologic)": {
 "result": "free",
@@ -16536,6 +16832,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"RO/university-of-agronomic-sciences-and-veterinary-medicine-of-bucharest.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "RO/university-of-bacau.toml#Student camps": {
 "result": "missing",
 "day": "2027-01-01"
@@ -16555,6 +16855,14 @@
 "RO/university-of-bucharest.toml#Peer psychological support (CAIPE)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"RO/university-of-craiova.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"RO/university-of-galati.toml#Microsoft 365 and Windows Education": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "RO/university-of-iasi.toml#Career development workshops (ateliere gratuite)": {
 "result": "free",

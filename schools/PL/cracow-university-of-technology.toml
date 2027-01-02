@@ -12,3 +12,14 @@ limits = "Up to 5 PCs/Macs, 5 tablets, 5 phones; non-commercial use; active 1 mo
 source = "https://cc.pk.edu.pl/m365-dla-studentow-doktorantow/"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free first-contact individual psychological consultations and group support sessions."
+who = "Students, doctoral students, and staff"
+how = "Check details at cd.pk.edu.pl/studenci/wsparcie-psychologiczne/ or contact cd@pk.edu.pl."
+limits = "First-contact support only; no therapy, diagnosis, or crisis intervention"
+source = "https://cd.pk.edu.pl/studenci/wsparcie-psychologiczne/"
+checked = 2027-01-02
+found_by = "script"

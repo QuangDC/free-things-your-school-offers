@@ -1,0 +1,15 @@
+name = "University of Galați"
+local_name = "Universitatea „Dunărea de Jos” din Galați"
+country = "RO"
+website = "http://www.ugal.ro/"
+
+[[offers]]
+name = "Microsoft 365 and Windows Education"
+category = "software"
+summary = "Microsoft 365 desktop apps and Windows 10/11 Education for installation on up to 5 devices."
+who = "Students with an institutional account"
+how = "Sign in at office.com with your institutional account to download Office (see page for Windows Education guide)."
+limits = "Up to 5 devices (including mobile)"
+source = "https://ugal.ro/proiecte/alte-tipuri-de-proiecte?view=article&id=12748:instalare-pachet-microsoft365&catid=11"
+checked = 2027-01-02
+found_by = "script"

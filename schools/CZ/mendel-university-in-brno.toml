@@ -1,0 +1,24 @@
+name = "Mendel University in Brno"
+local_name = "Mendelova univerzita v Brně"
+country = "CZ"
+website = "https://mendelu.cz"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB, Simulink, toolboxes, MATLAB Online, 5 GB MATLAB Drive, MATLAB Mobile, and online courses for home and campus computers."
+who = "MENDELU students and staff"
+how = "Access via matlab.mendelu.cz."
+source = "https://matlab.mendelu.cz/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free psychological, study, career, and socio-legal counselling plus personal-development workshops."
+who = "MENDELU students"
+how = "Follow the Counselling Center link on frrms.mendelu.cz/poradenske-centrum-mendelu/."
+source = "https://frrms.mendelu.cz/poradenske-centrum-mendelu/"
+checked = 2027-01-02
+found_by = "script"

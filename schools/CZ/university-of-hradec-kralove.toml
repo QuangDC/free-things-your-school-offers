@@ -13,3 +13,24 @@ limits = "Up to 5 personal devices (PC, Mac, tablets, phones); valid during stud
 source = "https://www.uhk.cz/cs/univerzita-hradec-kralove/uhk/celouniverzitni-pracoviste/oddeleni-informacnich-technologii/it-poradna/microsoft-365/ostatni-sluzby-office-365"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB, Simulink, 100+ toolboxes, MATLAB Online, and MATLAB Academy courses for university and personal computers."
+who = "UHK students and staff"
+how = "Follow the IT Helpdesk guide at uhk.cz IT counselling MATLAB page using your @uhk.cz email."
+source = "https://www.uhk.cz/cs/univerzita-hradec-kralove/uhk/celouniverzitni-pracoviste/oddeleni-informacnich-technologii/it-poradna/matlab"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "First-line student support"
+category = "health"
+summary = "Free initial support meetings (in person or online, Czech or English) to map difficulties and connect you with further help."
+who = "Students and staff"
+how = "Visit Building A (UHK Point) or email poradna@uhk.cz."
+limits = "Initial guidance and referrals only; does not provide psychological or therapy sessions"
+source = "https://helpzone.uhk.cz/cs/pracoviste-a-kontakty/psychologicka-podpora-a-terapie"
+checked = 2027-01-02
+found_by = "script"

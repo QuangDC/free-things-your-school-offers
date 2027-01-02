@@ -12,3 +12,14 @@ limits = "Office installs limited to 5 private devices"
 source = "https://wiki.jcu.cz/Microsoft_365"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Psychological, study, career, and special-education counselling for students and staff across all faculties."
+who = "Students and staff of all JU faculties"
+how = "Call +420 387 773 020 or see pf.jcu.cz/cz/fakulta/ostatni-pracoviste/poradna for service details."
+limits = "Not for acute crises"
+source = "https://www.pf.jcu.cz/cz/fakulta/ostatni-pracoviste/poradna"
+checked = 2027-01-02
+found_by = "script"

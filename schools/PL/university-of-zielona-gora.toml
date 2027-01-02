@@ -1,0 +1,15 @@
+name = "University of Zielona Góra"
+local_name = "Uniwersytet Zielonogórski"
+country = "PL"
+website = "http://www.uz.zgora.pl"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free psychological support (up to 20 hours) from the Center for Equality, Accessibility and Support."
+who = "Students and staff"
+how = "Email psycholog-crdw@uz.zgora.pl or call +48 797 974 050 / +48 68 352 83 75."
+limits = "Up to 20 hours in total; not medical or psychiatric care."
+source = "https://uz.zgora.pl/aktualnosci/pomoc-psychologiczna-i-specjalistyczna-dla-wszystkich-studentow-i-pracownikow-uz-4048.html"
+checked = 2027-01-02
+found_by = "script"

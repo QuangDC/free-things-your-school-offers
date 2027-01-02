@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Transilvania University of Brasov
 
-**6 offers** · [School website](http://www.unitbv.ro/) · [All schools in Romania](../RO.md) · [Edit this school](../../schools/RO/transilvania-university-of-brasov.toml)
+**7 offers** · [School website](http://www.unitbv.ro/) · [All schools in Romania](../RO.md) · [Edit this school](../../schools/RO/transilvania-university-of-brasov.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -27,7 +27,8 @@ Details for each one are under its field below.
 
 - **[Library card](https://unitbv.ro/en/library)**: Library card that is free for students; it is needed to use the library collections. Duplicate card 15 lei; overdue loans 0.5 lei per day per book. Show your ID and endorsed student card to the staff in the free access room (2nd floor, Aula building). *For: Students.* Checked 2026-12-31 ✅ 🤖
 
-## Health, counselling and gym · 2
+## Health, counselling and gym · 3
 
+- **[Counselling](https://consiliere.unitbv.ro/)**: Free psychological, educational, and career counselling, CV/interview prep, group sessions, and aptitude testing. Request a session at consiliere.unitbv.ro/solicita-consiliere/ or email consiliere@unitbv.ro. *For: UniTBV students, graduates, and high schoolers.* Checked 2027-01-02 ✅ 🤖
 - **[Dental care (Cabinet stomatologic)](https://unitbv.ro/studenti/administrative/asistenta-medicala.html)**: Free preventive and curative dental care: check-ups, caries prevention and treatment of simple caries. Monday to Friday, 8:00-16:00. Dental office, Memo complex, str. Memorandului 43. *For: Transilvania University of Brașov students.* Checked 2026-12-31 ✅ 🤖
 - **[Health care (Asistență medicală)](https://unitbv.ro/studenti/administrative/asistenta-medicala.html)**: Free medical care at the student dispensary on campus. Monday to Friday, 8:00-16:00. Memo complex, str. Memorandului 43; bring ID card and student card. *For: Transilvania University of Brașov students.* Checked 2026-12-31 ✅ 🤖

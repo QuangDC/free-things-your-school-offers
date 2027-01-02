@@ -1,0 +1,14 @@
+name = "Częstochowa University of Technology"
+local_name = "Politechnika Częstochowska"
+country = "PL"
+website = "http://www.pcz.pl/english/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free psychological consultations in Polish and English for students and doctoral students."
+who = "Students and doctoral students"
+how = "Email psycholog@pcz.pl to schedule a session."
+source = "https://bon.pcz.pl/wsparcie-psychologiczne/student-doktorant"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Ion Mincu University of Architecture and Urban Planning"
+local_name = "Universitatea de Arhitectură și Urbanism „Ion Mincu” din București"
+country = "RO"
+website = "https://www.uauim.ro"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free individual and group psychological, educational, and career counselling, psychological testing, and CV/portfolio feedback."
+who = "UAUIM students (including mobility), graduates, and high school seniors"
+how = "Email alumni@uauim.ro or see uauim.ro/universitatea/ccoc/."
+source = "https://www.uauim.ro/universitatea/ccoc/"
+checked = 2027-01-02
+found_by = "script"

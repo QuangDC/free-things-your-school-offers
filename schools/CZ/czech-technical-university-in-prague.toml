@@ -22,3 +22,23 @@ how = "Available via the Student use benefit (Student Education portal)."
 source = "https://ist.cvut.cz/en/our-services/microsoft-campus-licence/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB, Simulink, toolboxes, MATLAB Online, MATLAB Drive, and MATLAB Academy for university and personal computers."
+who = "CTU students and staff"
+how = "Create or link a MathWorks account with your cvut.cz email via the CTU MATLAB portal (ist.cvut.cz/nase-sluzby/matlab/)."
+source = "https://ist.cvut.cz/nase-sluzby/matlab/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free confidential psychological counselling for all CTU students at Bechyňova 3, Prague 6."
+who = "All CTU students"
+how = "Book online through the CTU support portal."
+source = "https://portalpodpory.cvut.cz/portalpodpory/studujici/zdravi-a-well-being/psychologicke-poradenstvi-cips/"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,15 @@
+name = "University of Łódź"
+local_name = "Uniwersytet Łódzki"
+country = "PL"
+website = "https://en.uni.lodz.pl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 desktop apps (Word, Excel, PowerPoint), Teams, and 30 GB OneDrive storage for personal devices."
+who = "Active University of Lodz students"
+how = "Activate using the instructions sent to your private email address after enrollment."
+limits = "Up to 5 computers, 5 tablets, and 5 phones; 30 GB OneDrive"
+source = "https://www.uni.lodz.pl/studiuje-w-unilodz/systemy-it/poczta-studencka"
+checked = 2027-01-02
+found_by = "script"

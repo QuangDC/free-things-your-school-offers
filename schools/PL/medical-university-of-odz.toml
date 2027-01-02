@@ -1,0 +1,15 @@
+name = "Medical University of Łódź"
+local_name = "Uniwersytet Medyczny w Łodzi"
+country = "PL"
+website = "http://umed.pl/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual psychological consultations with an independent psychologist for students."
+who = "Medical University of Lodz students"
+how = "Book through the Virtual University portal (Psychological help tile) or email psycholog@umed.lodz.pl."
+limits = "Virtual University booking is for Polish-speaking students"
+source = "https://biochemia.umed.pl/pomoc-psychologiczna-kontakty/"
+checked = 2027-01-02
+found_by = "script"

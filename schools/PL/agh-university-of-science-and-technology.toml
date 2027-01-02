@@ -11,3 +11,24 @@ how = "See the AGH Library website for details on access."
 source = "https://bw.imir.agh.edu.pl/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365 and Copilot"
+category = "ai"
+summary = "Microsoft 365 apps (Word, Excel, PowerPoint, Access), OneDrive, Teams, and Copilot AI assistant for web and offline use."
+who = "Students, doctoral students, and staff"
+how = "Sign in at office.com with your @student.agh.edu.pl email account."
+limits = "Install on up to 5 computers, 5 tablets, and 5 phones"
+source = "https://cri.agh.edu.pl/uslugi/microsoft-365"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential psychological consultations for students, doctoral students, and staff."
+who = "Students, doctoral students, and staff"
+how = "Book online via the HELPI system linked on psycholog.agh.edu.pl."
+source = "https://psycholog.agh.edu.pl/"
+checked = 2027-01-02
+found_by = "script"

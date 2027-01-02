@@ -1,0 +1,14 @@
+name = "University of Siedlce"
+local_name = "Uniwersytet w Siedlcach"
+country = "PL"
+website = "http://www.uws.edu.pl/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual psychological consultations in person (Dorm 4, room 12) or by phone."
+who = "Students and staff"
+how = "Visit Dorm 4, room 12 (weekdays 7:30-15:30) or call +48 25 643 1530 to book."
+source = "https://cwn.uws.edu.pl/pages/psycholog.html"
+checked = 2027-01-02
+found_by = "script"

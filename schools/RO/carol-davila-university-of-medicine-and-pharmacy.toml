@@ -1,0 +1,14 @@
+name = "Carol Davila University of Medicine and Pharmacy"
+local_name = "Universitatea de Medicină și Farmacie „Carol Davila” din București"
+country = "RO"
+website = "https://umfcd.ro/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free online psychological, educational, and career counselling plus workshops and working groups."
+who = "UMFCD students"
+how = "Email centru.consiliere@umfcd.ro or visit consilierea-studentului.umfcd.ro."
+source = "https://consilierea-studentului.umfcd.ro/"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "University of Life Sciences in Poznań"
+local_name = "Uniwersytet Przyrodniczy w Poznaniu"
+country = "PL"
+website = "http://www.up.poznan.pl"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Psychological support, crisis intervention, and career advising (in person or online) via the Center for Support and Development."
+who = "Students, applicants, graduates, and staff"
+how = "Email cwr@up.poznan.pl or call +48 61 846 66 91."
+source = "https://www.up.poznan.pl/centrum-wsparcia-i-rozwoju"
+checked = 2027-01-02
+found_by = "script"

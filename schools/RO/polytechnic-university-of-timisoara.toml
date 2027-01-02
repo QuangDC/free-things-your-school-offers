@@ -13,3 +13,24 @@ limits = "Rural high school benefit is first year only; must follow tuition-free
 source = "https://www.upt.ro/studenti/viata-in-camin"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365 and MATLAB"
+category = "software"
+summary = "Microsoft 365, MATLAB and Simulink, all included with your student account."
+who = "UPT students"
+how = "Sign in with your prenume.nume@student.upt.ro university account."
+source = "https://www.upt.ro/studenti/cont-upt"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential psychological and vocational counselling, psychological assessments, and CV/interview prep at CCOC."
+who = "UPT students and recent graduates"
+how = "Book online at ccoc.upt.ro, email ccoc@upt.ro, or call +40 256 404 703."
+limits = "Psychological: up to 7 sessions/year (max 4 in repeat years); vocational: up to 5/year"
+source = "https://www.upt.ro/structura/centrul-de-consiliere-si-orientare-in-cariera"
+checked = 2027-01-02
+found_by = "script"

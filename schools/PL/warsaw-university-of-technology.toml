@@ -1,0 +1,15 @@
+name = "Warsaw University of Technology"
+local_name = "Politechnika Warszawska"
+country = "PL"
+website = "https://www.pw.edu.pl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest Word, Excel, PowerPoint and OneNote, free to install on your own devices, plus 1 TB of OneDrive storage."
+who = "All bachelor's, master's, postgraduate, and doctoral students"
+how = "Sign in to the Office 365 portal with your university email and click Install."
+limits = "Up to 5 PCs/Macs, 5 tablets, and 5 phones; 1 TB OneDrive"
+source = "https://www.meil.pw.edu.pl/MEiL/IT2/Bezplatny-Microsoft-Office-dla-wszystkich-Studentow-PW"
+checked = 2027-01-02
+found_by = "script"

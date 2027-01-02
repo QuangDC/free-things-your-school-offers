@@ -67,3 +67,13 @@ limits = "Monday to Friday, 8:00-16:00."
 source = "https://unitbv.ro/studenti/administrative/asistenta-medicala.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free psychological, educational, and career counselling, CV/interview prep, group sessions, and aptitude testing."
+who = "UniTBV students, graduates, and high schoolers"
+how = "Request a session at consiliere.unitbv.ro/solicita-consiliere/ or email consiliere@unitbv.ro."
+source = "https://consiliere.unitbv.ro/"
+checked = 2027-01-02
+found_by = "script"

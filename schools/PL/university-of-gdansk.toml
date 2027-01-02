@@ -13,3 +13,13 @@ limits = "Free for the duration of the course. Install on 5 Windows or macOS dev
 source = "https://en.ug.edu.pl/university/it-services/microsoft-365"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential psychological consultations at the Academic Psychological Support Center."
+who = "Students, doctoral students, and staff"
+how = "Fill out the online form at centrumwsparcia.ug.edu.pl/zasady/ or email cwp@ug.edu.pl."
+source = "https://centrumwsparcia.ug.edu.pl/zasady/"
+checked = 2027-01-02
+found_by = "script"

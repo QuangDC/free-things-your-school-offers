@@ -1,0 +1,14 @@
+name = "Czech University of Life Sciences Prague"
+local_name = "Česká zemědělská univerzita v Praze"
+country = "CZ"
+website = "http://www.czu.cz/en/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 apps for installation, online document editing, Microsoft Teams, and OneDrive storage."
+who = "Active CZU students"
+how = "Sign in at login.microsoftonline.com with your CZU student email account."
+source = "https://jsemprvak.pef.czu.cz/online-vyuka"
+checked = 2027-01-02
+found_by = "script"

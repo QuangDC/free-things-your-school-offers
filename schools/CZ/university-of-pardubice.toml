@@ -1,0 +1,35 @@
+name = "University of Pardubice"
+local_name = "Univerzita Pardubice"
+country = "CZ"
+website = "https://www.upce.cz/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 apps (Word, Excel, PowerPoint, OneNote, Outlook, Teams, Access, Publisher) and OneDrive storage."
+who = "All University of Pardubice students"
+how = "Sign in at office365.upce.cz with your university NetID."
+limits = "Install on up to 5 personal devices (PC, Mac, tablet, or phone)"
+source = "https://www.upce.cz/shared-docs/office-zdarma"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB, Simulink, and add-on toolboxes for installation on university and personal computers."
+who = "UPCE students and staff"
+how = "Follow the setup guide at upce.cz/matlab."
+source = "https://www.upce.cz/matlab"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, anonymous one-time or regular individual counselling and personal development support at Centrum BALANC."
+who = "UPCE students"
+how = "See contact and booking details at upce.cz/centrum-balanc."
+source = "https://www.upce.cz/centrum-balanc"
+checked = 2027-01-02
+found_by = "script"

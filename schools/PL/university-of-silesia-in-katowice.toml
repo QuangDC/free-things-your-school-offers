@@ -1,0 +1,14 @@
+name = "University of Silesia in Katowice"
+local_name = "Uniwersytet Śląski w Katowicach"
+country = "PL"
+website = "https://www.us.edu.pl"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free psychological consultations with psychologists at the Student Support Center (Katowice and Cieszyn)."
+who = "Students and doctoral students"
+how = "Email psycholog@us.edu.pl (or psycholog.cieszyn@us.edu.pl for Cieszyn) to book."
+source = "https://us.edu.pl/student/wsparcie-i-fundusze/pomoc-psychologiczna/kiedy-do-psychologa/"
+checked = 2027-01-02
+found_by = "script"

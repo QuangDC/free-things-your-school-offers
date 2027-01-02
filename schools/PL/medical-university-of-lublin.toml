@@ -1,0 +1,14 @@
+name = "Medical University of Lublin"
+local_name = "Uniwersytet Medyczny w Lublinie"
+country = "PL"
+website = "https://www.umlub.pl/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential psychological support (in person or online) in Polish, English, and Ukrainian."
+who = "Students, doctoral students, and staff"
+how = "Register via the Polish or English online form at appie.umlub.pl."
+source = "https://wsparciedlastudentow.umlub.edu.pl/379"
+checked = 2027-01-02
+found_by = "script"

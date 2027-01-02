@@ -13,3 +13,13 @@ limits = "Online Office apps; 100 GB mailbox and 100 GB OneDrive storage."
 source = "https://www.utb.cz/cvt/office365/"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential psychological consultations for study, relationship, and personal issues."
+who = "UTB students and staff"
+how = "Book in advance via the online reservation system at poradenstvi.utb.cz/psychologicke-poradenstvi/ or email poradenstvi@utb.cz."
+source = "https://poradenstvi.utb.cz/psychologicke-poradenstvi/"
+checked = 2027-01-02
+found_by = "script"

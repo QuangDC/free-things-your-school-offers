@@ -1,0 +1,24 @@
+name = "University of West Bohemia"
+local_name = "Západočeská univerzita v Plzni"
+country = "CZ"
+website = "https://www.zcu.cz/"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB, Simulink, toolboxes, MATLAB Online, MATLAB Mobile, and online courses for university and personal computers."
+who = "UWB students and staff"
+how = "Sign in with your Orion account and @zcu.cz email on the UWB MathWorks portal (helpdesk.zcu.cz/wiki/Matlab)."
+source = "https://helpdesk.zcu.cz/wiki/Matlab"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free psychological, study, career, legal, socioeconomic, and special-needs counselling at the UWB Counselling Center."
+who = "Students, applicants, and graduates"
+how = "Book via the online reservation system at studentskeotazniky.zcu.cz/cs/nech-si-poradit/poradny/ or email poradenskecentrum@rek.zcu.cz."
+source = "https://studentskeotazniky.zcu.cz/cs/nech-si-poradit/poradny/"
+checked = 2027-01-02
+found_by = "script"

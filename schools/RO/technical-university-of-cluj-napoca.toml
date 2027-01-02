@@ -13,3 +13,23 @@ limits = "Advance booking is required for all consultations"
 source = "https://utcluj.ro/student/campus-si-facilitati"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB, Simulink, toolboxes, and learning resources for installation on university and personal computers."
+who = "All UTCN students and staff"
+how = "Sign in with your @utcluj.ro email on the UTCN MathWorks portal linked on the licenses page."
+source = "https://exnanomat.utcluj.ro/activitati/achizitii/licente-software/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential 1-hour individual (weekly or biweekly) and group psychological counselling, in person or online."
+who = "UTCN students"
+how = "Book by emailing psih.ococ@ococ.utcluj.ro, calling +40 264 401 393, or visiting str. Daicoviciu 15, rooms E21/E25."
+source = "https://consiliere.utcluj.ro/consilierep"
+checked = 2027-01-02
+found_by = "script"

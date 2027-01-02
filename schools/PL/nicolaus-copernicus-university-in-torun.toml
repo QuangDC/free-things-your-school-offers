@@ -1,0 +1,25 @@
+name = "Nicolaus Copernicus University in Toruń"
+local_name = "Uniwersytet Mikołaja Kopernika w Toruniu"
+country = "PL"
+website = "http://www.umk.pl/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free in-person or online psychological consultations for NCU students and doctoral students."
+who = "Students and doctoral students"
+how = "Register by SMS with your name, student status, major, and index number (see wsparcie.umk.pl)."
+limits = "Up to 4 consultations and 2 learning assessments per academic year."
+source = "https://wsparcie.umk.pl/pages/pomoc_psychologiczna/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Cloud Microsoft 365 apps and services including Word, Excel, PowerPoint, OneNote, Outlook, OneDrive, Teams, and Forms."
+who = "Students and staff"
+how = "Set up your account at office365.uci.umk.pl and sign in at portal.office.com."
+source = "https://elearning.umk.pl/niezbednik/narzedzia/office-365/"
+checked = 2027-01-02
+found_by = "script"
