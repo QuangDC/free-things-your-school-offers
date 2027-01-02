@@ -21,7 +21,7 @@ Details for each one are under its field below.
 
 ## Getting around · 1
 
-- **[Green Bay Metro bus rides](https://www.uwgb.edu/sustainability/initiatives/transportation/)**: Free bus travel in Green Bay, including GBM On-Demand rides in the evenings or to the airport. Get a bus pass at the University Ticketing and Information Center in the University Union. *For: Current UW-Green Bay students.* Checked 2027-01-02
+- **[Green Bay Metro bus rides](https://www.uwgb.edu/sustainability/initiatives/transportation/)**: Free bus travel in Green Bay, including GBM On-Demand rides in the evenings or to the airport. Get a bus pass at the University Ticketing and Information Center in the University Union. *For: Current UW-Green Bay students.* Checked 2027-01-02 ✅
 
 ## Health, counselling and gym · 1
 

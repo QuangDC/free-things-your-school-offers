@@ -215311,7 +215311,10 @@
     "how": "Get a bus pass at the University Ticketing and Information Center in the University Union.",
     "source": "https://www.uwgb.edu/sustainability/initiatives/transportation/",
     "checked": "2027-01-02",
-    "link": {},
+    "link": {
+     "result": "free",
+     "day": "2027-01-03"
+    },
     "groups": [
      "getting-around"
     ]
@@ -215326,7 +215329,7 @@
     "checked": "2027-01-02",
     "link": {
      "result": "free",
-     "day": "2026-12-30"
+     "day": "2027-01-03"
     },
     "groups": [
      "health"
@@ -215341,7 +215344,7 @@
     "checked": "2027-01-02",
     "link": {
      "result": "free",
-     "day": "2026-12-31"
+     "day": "2027-01-03"
     },
     "groups": [
      "engineering-architecture",
@@ -215358,7 +215361,7 @@
     "checked": "2027-01-02",
     "link": {
      "result": "free",
-     "day": "2026-12-31"
+     "day": "2027-01-03"
     },
     "groups": [
      "science-maths-data"
