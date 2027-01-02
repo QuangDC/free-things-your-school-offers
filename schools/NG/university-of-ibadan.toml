@@ -1,0 +1,14 @@
+name = "University of Ibadan"
+country = "NG"
+website = "https://www.ui.edu.ng/"
+
+[[offers]]
+name = "Research databases, also from home"
+category = "library"
+summary = "On-campus IP and off-campus login/VPN access to subscribed databases including ProQuest, Research4Life, and Emerald via Kenneth Dike Library."
+who = "UI students and staff"
+how = "Use the campus network on site, or off-campus use library login credentials or your VPN login (contact the IT desk for VPN help)."
+limits = "You must be registered with the library."
+source = "https://library.ui.edu.ng/library-guide"
+checked = 2027-01-02
+found_by = "script"

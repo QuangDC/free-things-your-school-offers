@@ -1,0 +1,14 @@
+name = "Lahore University of Management Sciences"
+country = "PK"
+website = "https://lums.edu.pk/"
+
+[[offers]]
+name = "CAPS psychological counselling"
+category = "health"
+summary = "Confidential individual therapy and academic-accommodation assessments for enrolled LUMS students."
+who = "Currently enrolled LUMS students"
+how = "Email student.counselling@lums.edu.pk for therapy or assessments.caps@lums.edu.pk for assessments; emergency +92 307 0247704."
+limits = "6 to 8 sessions of 45-50 minutes per semester."
+source = "https://caps.lums.edu.pk/about-caps"
+checked = 2027-01-02
+found_by = "script"

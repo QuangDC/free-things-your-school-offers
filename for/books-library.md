@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-341 offers · 317 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+347 offers · 322 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -377,15 +377,20 @@
 
 - **Universidad Nicaragüense de Ciencia y Tecnología**: [ELibro digital library](https://www.ucyt.edu.ni/bienestar-universitario/) 🤖
 
-## Nigeria · 2 schools
+## Nigeria · 5 schools
 
 - **Babcock University**: [Interlibrary loan](https://babcock.edu.ng/library) 🤖
+- **Federal University of Petroleum Resources, Effurun**: [Research databases (OnePetro, EBSCO)](https://fupre.edu.ng/library/) 🤖
+- **University of Ibadan**: [Research databases, also from home](https://library.ui.edu.ng/library-guide) 🤖
+- **University of Lagos**: [Medical library computers and internet](https://cmul.unilag.edu.ng/?p=4143) 🤖
 - **University of Nigeria**: [UNN e-library (online resources)](https://elibrary.unn.edu.ng/) 🤖
 
-## Pakistan · 2 schools
+## Pakistan · 4 schools
 
+- **Aga Khan University**: [E-library from home (OpenAthens)](https://www.aku.edu/library/Pages/remote-access-eresources.aspx) 🤖
 - **Air University**: [Interlibrary loan](https://webdata.au.edu.pk/Pages/Library/library-services.aspx) 🤖
-- **Iqra University**: [Engineering Book Bank](https://iqra.edu.pk/information-resource-center-irc/) 🤖
+- **Iqra University**: [Engineering Book Bank](https://iqra.edu.pk/information-resource-center-irc/) 🤖, [Digital library databases & Turnitin](https://iqra.edu.pk/information-resource-center-irc/) 🤖
+- **University of Management and Technology**: [Research databases (ACM, SpringerLink, Wiley, Emerald)](https://library.umt.edu.pk/Learning-Resources/E-Databases.aspx) 🤖
 
 ## Philippines · 3 schools
 

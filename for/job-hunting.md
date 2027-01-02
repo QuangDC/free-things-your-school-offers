@@ -3,7 +3,7 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-517 offers · 447 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+519 offers · 449 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -548,9 +548,14 @@
 - **Radboud University**: [Career officer advice](https://www.ru.nl/en/students/wellbeing/student-support/counsellors) 🤖
 - **Windesheim University of Applied Sciences**: [Career coaching for disabled students (Sterk aan het Werk)](https://www.windesheim.nl/samenwerken/samenwerken-met-studenten/sterk-aan-het-werk) 🤖
 
-## Pakistan · 1 school
+## Nigeria · 1 school
+
+- **Bayero University, Kano**: [Career Guidance and Counselling Unit](https://buk.edu.ng/gc/) 🤖
+
+## Pakistan · 2 schools
 
 - **Government Sadiq College Women University**: [Career counselling](https://www.gscwu.edu.pk/index.php?page=50) 🤖
+- **Lahore College for Women University**: [Career guidance and counselling centre](https://www.lcwu.edu.pk/ssc-counselling-centre.html) 🤖
 
 ## Peru · 2 schools
 

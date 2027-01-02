@@ -1,0 +1,13 @@
+name = "University of Engineering and Technology Taxila"
+country = "PK"
+website = "https://www.uettaxila.edu.pk/"
+
+[[offers]]
+name = "Microsoft 365 and OneDrive"
+category = "software"
+summary = "Institutional Office 365 suite with email, OneDrive cloud storage, Microsoft Teams, and online Office apps for students and faculty."
+who = "UET Taxila students and faculty"
+how = "Follow the Office 365 first-time login guide on the IT Services page."
+source = "https://web.uettaxila.edu.pk/ITservices"
+checked = 2027-01-02
+found_by = "script"

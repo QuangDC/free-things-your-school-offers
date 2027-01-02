@@ -1,0 +1,23 @@
+name = "Aga Khan University"
+country = "PK"
+website = "https://www.aku.edu/"
+
+[[offers]]
+name = "Counselling and Wellness Office"
+category = "health"
+summary = "Individual counselling, psychotherapy, wellness programs, and peer mental health support for current AKU students and medical trainees."
+who = "Current AKU students and medical trainees in Pakistan"
+how = "Book an appointment via the CWO page or email wellness.counsel@aku.edu."
+source = "https://www.aku.edu/students/wellness/pk/Pages/home.aspx"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "E-library from home (OpenAthens)"
+category = "library"
+summary = "Off-campus authenticated access to subscribed e-journals, ebooks, and databases using an AKU email and password."
+who = "Current AKU students, faculty, and staff"
+how = "Sign in through OpenAthens using AKU email and password via library links."
+source = "https://www.aku.edu/library/Pages/remote-access-eresources.aspx"
+checked = 2027-01-02
+found_by = "script"

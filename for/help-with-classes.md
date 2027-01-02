@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1401 offers · 1209 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1402 offers · 1210 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1291,9 +1291,10 @@
 
 - **University of Canterbury**: [Academic Skills Centre advice](https://canterbury.ac.nz/support/asc) 🤖
 
-## Nigeria · 2 schools
+## Nigeria · 3 schools
 
 - **Godfrey Okoye University**: [Digital literacy workshops](https://gouni.edu.ng/directorate-of-ict/) 🤖
+- **Nnamdi Azikiwe University**: [Tutoring, writing centre and maths support](https://unizik.edu.ng/student-support) 🤖
 - **University of Lagos**: [IBM SkillsBuild](https://unilag.edu.ng/ibm-digital-skills/) 🤖
 
 ## Norway · 1 school

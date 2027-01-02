@@ -3,7 +3,7 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-311 offers · 308 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+312 offers · 309 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 235 schools
 
@@ -373,6 +373,10 @@
 ## Oman · 1 school
 
 - **Sohar University**: [Printing](https://www.su.edu.om/information-technology-services/) 🤖
+
+## Pakistan · 1 school
+
+- **National Textile University**: [Printing, scanning and internet in the library](https://ntu.edu.pk/library/library-services.php) 🤖
 
 ## Philippines · 3 schools
 

@@ -1,0 +1,13 @@
+name = "Bayero University, Kano"
+country = "NG"
+website = "https://www.buk.edu.ng/"
+
+[[offers]]
+name = "Career Guidance and Counselling Unit"
+category = "health"
+summary = "Psychological, personal, social, educational, and vocational guidance and counselling services for BUK students and staff."
+who = "BUK students and staff"
+how = "Visit the unit's counselling offices or the counselling offices at the students' halls of residence across two campuses."
+source = "https://buk.edu.ng/gc/"
+checked = 2027-01-02
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1605 offers · 1358 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1606 offers · 1359 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1363,9 +1363,10 @@
 
 - **Sohar University**: [Microsoft 365](https://www.su.edu.om/support-its/) 🤖, [OneDrive](https://www.su.edu.om/information-technology-services/) 🤖
 
-## Pakistan · 2 schools
+## Pakistan · 3 schools
 
 - **Lasbela University of Agriculture, Water and Marine Science**: [Microsoft OneDrive](https://www.luawms.edu.pk/Academics/Microsoft365) 🤖
+- **University of Engineering and Technology Taxila**: [Microsoft 365 and OneDrive](https://web.uettaxila.edu.pk/ITservices) 🤖
 - **University of Engineering and Technology, Peshawar**: [Microsoft licensed software](https://www.uetpeshawar.edu.pk/information-technology-centre-it-center/) 🤖
 
 ## Peru · 1 school

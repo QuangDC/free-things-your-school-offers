@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-422 offers · 342 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+424 offers · 344 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -394,10 +394,18 @@
 - **University of Canterbury**: [Read & Write support software](https://www.canterbury.ac.nz/study/study-support-info/study-support/assistive-technology/assistive-technologies)
 - **University of Otago**: [EndNote and Microsoft 365](https://ask.otago.ac.nz/knowledgebase/article/KA-10001984/en-us)
 
+## Nigeria · 1 school
+
+- **Nnamdi Azikiwe University**: [Tutoring, writing centre and maths support](https://unizik.edu.ng/student-support) 🤖
+
 ## Norway · 2 schools
 
 - **NLA University College**: [EndNote](https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software) 🤖
 - **Oslo Metropolitan University**: [EndNote](https://student.oslomet.no/programvare) 🤖, [NVivo](https://student.oslomet.no/programvare) 🤖
+
+## Pakistan · 1 school
+
+- **National Defence University**: [AI research tools (ChatGPT, Grammarly, NVivo 15)](https://syklibrary.ndu.edu.pk/) 🤖
 
 ## Philippines · 2 schools
 

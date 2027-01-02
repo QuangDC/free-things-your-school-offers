@@ -12,3 +12,13 @@ limits = "Up to one session per week; off-campus referrals are at the student's 
 source = "https://www.bnu.edu.pk/counseling-center"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "BNU Health Center"
+category = "health"
+summary = "On-campus primary care clinic supported by Chughtai Homecare offering checkups, basic screenings (diabetes, hypertension), and 24/7 ambulance free of cost."
+who = "BNU students, faculty, and staff"
+how = "Visit the on-campus Health Center."
+source = "https://www.bnu.edu.pk/health-center"
+checked = 2027-01-02
+found_by = "script"

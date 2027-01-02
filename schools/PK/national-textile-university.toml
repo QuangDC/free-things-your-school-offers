@@ -1,0 +1,13 @@
+name = "National Textile University"
+country = "PK"
+website = "https://ntu.edu.pk/"
+
+[[offers]]
+name = "Printing, scanning and internet in the library"
+category = "printing"
+summary = "NTU Library provides internet, web searching, printing, and scanning services to students free of charge."
+who = "NTU students"
+how = "Use the facilities inside the NTU Library."
+source = "https://ntu.edu.pk/library/library-services.php"
+checked = 2027-01-02
+found_by = "script"

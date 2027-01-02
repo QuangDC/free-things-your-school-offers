@@ -11,3 +11,13 @@ how = "Contact PRSA&IT."
 source = "https://www.ndu.edu.pk/prsait.php"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "AI research tools (ChatGPT, Grammarly, NVivo 15)"
+category = "ai"
+summary = "Sahabzada Yaqub Khan Library gives free access to AI research tools including ChatGPT 4.0, Grammarly, and NVivo 15."
+who = "NDU faculty, researchers, and students"
+how = "Ask at the Sahabzada Yaqub Khan Library."
+source = "https://syklibrary.ndu.edu.pk/"
+checked = 2027-01-02
+found_by = "script"

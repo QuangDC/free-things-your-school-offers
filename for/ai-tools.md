@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-154 offers · 139 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+155 offers · 140 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -189,6 +189,10 @@
 ## Norway · 1 school
 
 - **NLA University College**: [Microsoft Copilot](https://www.nla.no/en/for-students/it-services-and-tools/tools-in-student-life) 🤖, [Sikt KI](https://www.nla.no/en/for-students/it-services-and-tools/tools-in-student-life) 🤖
+
+## Pakistan · 1 school
+
+- **National Defence University**: [AI research tools (ChatGPT, Grammarly, NVivo 15)](https://syklibrary.ndu.edu.pk/) 🤖
 
 ## Philippines · 1 school
 

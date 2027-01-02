@@ -1,0 +1,14 @@
+name = "Federal University of Petroleum Resources, Effurun"
+country = "NG"
+website = "https://fupre.edu.ng/"
+
+[[offers]]
+name = "Research databases (OnePetro, EBSCO)"
+category = "library"
+summary = "Library subscriptions to OnePetro, Research4Life, and EBSCO databases, accessible in the e-library or remotely with user credentials."
+who = "FUPRE students and staff"
+how = "Use them in the e-library, or from home with a library username and password."
+limits = "You must be registered with the library."
+source = "https://fupre.edu.ng/library/"
+checked = 2027-01-02
+found_by = "script"

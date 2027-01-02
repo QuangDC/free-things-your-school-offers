@@ -1,0 +1,14 @@
+name = "University of Management and Technology"
+country = "PK"
+website = "https://www.umt.edu.pk/"
+
+[[offers]]
+name = "Research databases (ACM, SpringerLink, Wiley, Emerald)"
+category = "library"
+summary = "Campus-wide access to subscribed academic databases including ACM Digital Library, Emerald (via HEC), SpringerLink, and Wiley Online Library."
+who = "UMT students and researchers"
+how = "Open them from the E-Databases page of the UMT library."
+limits = "On campus only; some databases only inside the library."
+source = "https://library.umt.edu.pk/Learning-Resources/E-Databases.aspx"
+checked = 2027-01-02
+found_by = "script"

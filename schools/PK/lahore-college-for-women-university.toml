@@ -1,0 +1,24 @@
+name = "Lahore College for Women University"
+country = "PK"
+website = "https://www.lcwu.edu.pk/"
+
+[[offers]]
+name = "Career guidance and counselling centre"
+category = "health"
+summary = "Free confidential individual and group counselling for personal, educational, and family issues, plus psychological assessments."
+who = "LCWU students and staff"
+how = "Visit or contact the Career Guidance and Counseling Centre."
+source = "https://www.lcwu.edu.pk/ssc-counselling-centre.html"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Campus health care centre and ambulance"
+category = "health"
+summary = "Dispensary near the halls of residence providing first aid, selective oral medications, injections for hostel students, and a 24-hour ambulance."
+who = "LCWU students and staff"
+how = "Visit the dispensary near the halls of residence; serious cases are forwarded to Services Hospital."
+limits = "Injections are for students who live in the hostels."
+source = "https://www.lcwu.edu.pk/component/content/article/172-lcwu-campus-life/2135-lc-health-care.html"
+checked = 2027-01-02
+found_by = "script"

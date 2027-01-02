@@ -1,0 +1,13 @@
+name = "University of Ilorin"
+country = "NG"
+website = "https://www.unilorin.edu.ng/"
+
+[[offers]]
+name = "Counselling and Human Development Centre"
+category = "health"
+summary = "Educational, career, personal-social, and family guidance and counselling programmes for students."
+who = "University of Ilorin students"
+how = "Access programmes through the Unilorin Counselling and Human Development Centre."
+source = "https://chdc.unilorin.edu.ng/programmes-2/"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Bahauddin Zakariya University"
+country = "PK"
+website = "https://www.bzu.edu.pk/"
+
+[[offers]]
+name = "Campus dispensary and medical care"
+category = "health"
+summary = "Campus dispensary with two senior doctors: consultation, first aid, pharmacy and ambulance."
+who = "BZU students"
+how = "Visit the campus dispensary; complicated cases are referred to Nishtar Hospital."
+source = "https://bzu.edu.pk/campus-facilities.php"
+checked = 2027-01-02
+found_by = "script"

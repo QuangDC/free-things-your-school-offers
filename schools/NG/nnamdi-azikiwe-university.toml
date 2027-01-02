@@ -11,3 +11,13 @@ limits = "Crisis support needs no appointment"
 source = "https://unizik.edu.ng/student-support"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Tutoring, writing centre and maths support"
+category = "learning"
+summary = "Academic support including tutorial services, a writing centre, maths support, and peer mentoring programmes for all students."
+who = "All UNIZIK students"
+how = "Access via UNIZIK Student Support."
+source = "https://unizik.edu.ng/student-support"
+checked = 2027-01-02
+found_by = "script"

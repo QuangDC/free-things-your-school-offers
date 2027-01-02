@@ -73916,6 +73916,83 @@
   ]
  },
  {
+  "file": "schools/NG/bayero-university-kano.toml",
+  "name": "Bayero University, Kano",
+  "country": "NG",
+  "website": "https://www.buk.edu.ng/",
+  "offers": [
+   {
+    "name": "Career Guidance and Counselling Unit",
+    "category": "health",
+    "summary": "Psychological, personal, social, educational, and vocational guidance and counselling services for BUK students and staff.",
+    "who": "BUK students and staff",
+    "how": "Visit the unit's counselling offices or the counselling offices at the students' halls of residence across two campuses.",
+    "source": "https://buk.edu.ng/gc/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health",
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/NG/federal-university-of-agriculture-abeokuta.toml",
+  "name": "Federal University of Agriculture, Abeokuta",
+  "country": "NG",
+  "website": "https://funaab.edu.ng/",
+  "offers": [
+   {
+    "name": "Counselling Unit",
+    "category": "health",
+    "summary": "One-on-one confidential psychological counselling for academic, personal, and social challenges for FUNAAB students and staff.",
+    "who": "FUNAAB students and staff",
+    "how": "Visit the Counseling Unit.",
+    "source": "https://funaab.edu.ng/counselling-unit/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/NG/federal-university-of-petroleum-resources-effurun.toml",
+  "name": "Federal University of Petroleum Resources, Effurun",
+  "country": "NG",
+  "website": "https://fupre.edu.ng/",
+  "offers": [
+   {
+    "name": "Research databases (OnePetro, EBSCO)",
+    "category": "library",
+    "summary": "Library subscriptions to OnePetro, Research4Life, and EBSCO databases, accessible in the e-library or remotely with user credentials.",
+    "who": "FUPRE students and staff",
+    "how": "Use them in the e-library, or from home with a library username and password.",
+    "limits": "You must be registered with the library.",
+    "source": "https://fupre.edu.ng/library/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/NG/godfrey-okoye-university.toml",
   "name": "Godfrey Okoye University",
   "country": "NG",
@@ -73989,6 +74066,24 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Tutoring, writing centre and maths support",
+    "category": "learning",
+    "summary": "Academic support including tutorial services, a writing centre, maths support, and peer mentoring programmes for all students.",
+    "who": "All UNIZIK students",
+    "how": "Access via UNIZIK Student Support.",
+    "source": "https://unizik.edu.ng/student-support",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -74044,6 +74139,57 @@
   ]
  },
  {
+  "file": "schools/NG/university-of-ibadan.toml",
+  "name": "University of Ibadan",
+  "country": "NG",
+  "website": "https://www.ui.edu.ng/",
+  "offers": [
+   {
+    "name": "Research databases, also from home",
+    "category": "library",
+    "summary": "On-campus IP and off-campus login/VPN access to subscribed databases including ProQuest, Research4Life, and Emerald via Kenneth Dike Library.",
+    "who": "UI students and staff",
+    "how": "Use the campus network on site, or off-campus use library login credentials or your VPN login (contact the IT desk for VPN help).",
+    "limits": "You must be registered with the library.",
+    "source": "https://library.ui.edu.ng/library-guide",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/NG/university-of-ilorin.toml",
+  "name": "University of Ilorin",
+  "country": "NG",
+  "website": "https://www.unilorin.edu.ng/",
+  "offers": [
+   {
+    "name": "Counselling and Human Development Centre",
+    "category": "health",
+    "summary": "Educational, career, personal-social, and family guidance and counselling programmes for students.",
+    "who": "University of Ilorin students",
+    "how": "Access programmes through the Unilorin Counselling and Human Development Centre.",
+    "source": "https://chdc.unilorin.edu.ng/programmes-2/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/NG/university-of-lagos.toml",
   "name": "University of Lagos",
   "country": "NG",
@@ -74064,6 +74210,42 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Counselling for distance learners (DLI)",
+    "category": "health",
+    "summary": "24/7 crisis support, professional counselling, and mental health resources for UNILAG Distance Learning Institute students.",
+    "who": "UNILAG Distance Learning Institute students",
+    "how": "Access via the DLI Support Center counselling portal.",
+    "limits": "Distance Learning Institute students only.",
+    "source": "https://dlisupport.unilag.edu.ng/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Medical library computers and internet",
+    "category": "library",
+    "summary": "College of Medicine library provides free internet, computers, virtual/remote e-resource access, and database search training.",
+    "who": "College of Medicine students, residents, and researchers",
+    "how": "Visit the Medical Library in the old Administrative Block (1st–3rd floors).",
+    "limits": "College of Medicine only. Open Mon-Fri 8:00-22:00, Sat 10:00-20:00.",
+    "source": "https://cmul.unilag.edu.ng/?p=4143",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]
@@ -78099,6 +78281,48 @@
   ]
  },
  {
+  "file": "schools/PK/aga-khan-university.toml",
+  "name": "Aga Khan University",
+  "country": "PK",
+  "website": "https://www.aku.edu/",
+  "offers": [
+   {
+    "name": "Counselling and Wellness Office",
+    "category": "health",
+    "summary": "Individual counselling, psychotherapy, wellness programs, and peer mental health support for current AKU students and medical trainees.",
+    "who": "Current AKU students and medical trainees in Pakistan",
+    "how": "Book an appointment via the CWO page or email wellness.counsel@aku.edu.",
+    "source": "https://www.aku.edu/students/wellness/pk/Pages/home.aspx",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "E-library from home (OpenAthens)",
+    "category": "library",
+    "summary": "Off-campus authenticated access to subscribed e-journals, ebooks, and databases using an AKU email and password.",
+    "who": "Current AKU students, faculty, and staff",
+    "how": "Sign in through OpenAthens using AKU email and password via library links.",
+    "source": "https://www.aku.edu/library/Pages/remote-access-eresources.aspx",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PK/air-university.toml",
   "name": "Air University",
   "country": "PK",
@@ -78125,6 +78349,31 @@
   ]
  },
  {
+  "file": "schools/PK/bahauddin-zakariya-university.toml",
+  "name": "Bahauddin Zakariya University",
+  "country": "PK",
+  "website": "https://www.bzu.edu.pk/",
+  "offers": [
+   {
+    "name": "Campus dispensary and medical care",
+    "category": "health",
+    "summary": "Campus dispensary with two senior doctors: consultation, first aid, pharmacy and ambulance.",
+    "who": "BZU students",
+    "how": "Visit the campus dispensary; complicated cases are referred to Nishtar Hospital.",
+    "source": "https://bzu.edu.pk/campus-facilities.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PK/beaconhouse-national-university.toml",
   "name": "Beaconhouse National University",
   "country": "PK",
@@ -78143,6 +78392,23 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "BNU Health Center",
+    "category": "health",
+    "summary": "On-campus primary care clinic supported by Chughtai Homecare offering checkups, basic screenings (diabetes, hypertension), and 24/7 ambulance free of cost.",
+    "who": "BNU students, faculty, and staff",
+    "how": "Visit the on-campus Health Center.",
+    "source": "https://www.bnu.edu.pk/health-center",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -78252,6 +78518,94 @@
      "engineering-architecture",
      "books-library"
     ]
+   },
+   {
+    "name": "Digital library databases & Turnitin",
+    "category": "library",
+    "summary": "Campus IP access to Emerald, JSTOR, SpringerLink, INFORMS, ACM, Taylor & Francis, Wiley-Blackwell, and Turnitin through the IRC.",
+    "who": "Iqra University students, faculty, and staff",
+    "how": "Open the digital library on the university network.",
+    "limits": "On campus only.",
+    "source": "https://iqra.edu.pk/information-resource-center-irc/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PK/lahore-college-for-women-university.toml",
+  "name": "Lahore College for Women University",
+  "country": "PK",
+  "website": "https://www.lcwu.edu.pk/",
+  "offers": [
+   {
+    "name": "Career guidance and counselling centre",
+    "category": "health",
+    "summary": "Free confidential individual and group counselling for personal, educational, and family issues, plus psychological assessments.",
+    "who": "LCWU students and staff",
+    "how": "Visit or contact the Career Guidance and Counseling Centre.",
+    "source": "https://www.lcwu.edu.pk/ssc-counselling-centre.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health",
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Campus health care centre and ambulance",
+    "category": "health",
+    "summary": "Dispensary near the halls of residence providing first aid, selective oral medications, injections for hostel students, and a 24-hour ambulance.",
+    "who": "LCWU students and staff",
+    "how": "Visit the dispensary near the halls of residence; serious cases are forwarded to Services Hospital.",
+    "limits": "Injections are for students who live in the hostels.",
+    "source": "https://www.lcwu.edu.pk/component/content/article/172-lcwu-campus-life/2135-lc-health-care.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PK/lahore-university-of-management-sciences.toml",
+  "name": "Lahore University of Management Sciences",
+  "country": "PK",
+  "website": "https://lums.edu.pk/",
+  "offers": [
+   {
+    "name": "CAPS psychological counselling",
+    "category": "health",
+    "summary": "Confidential individual therapy and academic-accommodation assessments for enrolled LUMS students.",
+    "who": "Currently enrolled LUMS students",
+    "how": "Email student.counselling@lums.edu.pk for therapy or assessments.caps@lums.edu.pk for assessments; emergency +92 307 0247704.",
+    "limits": "6 to 8 sessions of 45-50 minutes per semester.",
+    "source": "https://caps.lums.edu.pk/about-caps",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -78302,6 +78656,50 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "AI research tools (ChatGPT, Grammarly, NVivo 15)",
+    "category": "ai",
+    "summary": "Sahabzada Yaqub Khan Library gives free access to AI research tools including ChatGPT 4.0, Grammarly, and NVivo 15.",
+    "who": "NDU faculty, researchers, and students",
+    "how": "Ask at the Sahabzada Yaqub Khan Library.",
+    "source": "https://syklibrary.ndu.edu.pk/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "science-maths-data",
+     "writing-languages-humanities",
+     "ai-tools"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PK/national-textile-university.toml",
+  "name": "National Textile University",
+  "country": "PK",
+  "website": "https://ntu.edu.pk/",
+  "offers": [
+   {
+    "name": "Printing, scanning and internet in the library",
+    "category": "printing",
+    "summary": "NTU Library provides internet, web searching, printing, and scanning services to students free of charge.",
+    "who": "NTU students",
+    "how": "Use the facilities inside the NTU Library.",
+    "source": "https://ntu.edu.pk/library/library-services.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "printing"
     ]
    }
   ]
@@ -78447,6 +78845,57 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PK/university-of-engineering-and-technology-taxila.toml",
+  "name": "University of Engineering and Technology Taxila",
+  "country": "PK",
+  "website": "https://www.uettaxila.edu.pk/",
+  "offers": [
+   {
+    "name": "Microsoft 365 and OneDrive",
+    "category": "software",
+    "summary": "Institutional Office 365 suite with email, OneDrive cloud storage, Microsoft Teams, and online Office apps for students and faculty.",
+    "who": "UET Taxila students and faculty",
+    "how": "Follow the Office 365 first-time login guide on the IT Services page.",
+    "source": "https://web.uettaxila.edu.pk/ITservices",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PK/university-of-management-and-technology.toml",
+  "name": "University of Management and Technology",
+  "country": "PK",
+  "website": "https://www.umt.edu.pk/",
+  "offers": [
+   {
+    "name": "Research databases (ACM, SpringerLink, Wiley, Emerald)",
+    "category": "library",
+    "summary": "Campus-wide access to subscribed academic databases including ACM Digital Library, Emerald (via HEC), SpringerLink, and Wiley Online Library.",
+    "who": "UMT students and researchers",
+    "how": "Open them from the E-Databases page of the UMT library.",
+    "limits": "On campus only; some databases only inside the library.",
+    "source": "https://library.umt.edu.pk/Learning-Resources/E-Databases.aspx",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]

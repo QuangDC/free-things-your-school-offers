@@ -11,3 +11,25 @@ how = "Access through the UNILAG student portal's Free Online Digital Skills Tra
 source = "https://unilag.edu.ng/ibm-digital-skills/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling for distance learners (DLI)"
+category = "health"
+summary = "24/7 crisis support, professional counselling, and mental health resources for UNILAG Distance Learning Institute students."
+who = "UNILAG Distance Learning Institute students"
+how = "Access via the DLI Support Center counselling portal."
+limits = "Distance Learning Institute students only."
+source = "https://dlisupport.unilag.edu.ng/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Medical library computers and internet"
+category = "library"
+summary = "College of Medicine library provides free internet, computers, virtual/remote e-resource access, and database search training."
+who = "College of Medicine students, residents, and researchers"
+how = "Visit the Medical Library in the old Administrative Block (1st–3rd floors)."
+limits = "College of Medicine only. Open Mon-Fri 8:00-22:00, Sat 10:00-20:00."
+source = "https://cmul.unilag.edu.ng/?p=4143"
+checked = 2027-01-02
+found_by = "script"

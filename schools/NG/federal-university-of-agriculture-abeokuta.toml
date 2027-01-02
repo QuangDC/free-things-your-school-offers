@@ -1,0 +1,13 @@
+name = "Federal University of Agriculture, Abeokuta"
+country = "NG"
+website = "https://funaab.edu.ng/"
+
+[[offers]]
+name = "Counselling Unit"
+category = "health"
+summary = "One-on-one confidential psychological counselling for academic, personal, and social challenges for FUNAAB students and staff."
+who = "FUNAAB students and staff"
+how = "Visit the Counseling Unit."
+source = "https://funaab.edu.ng/counselling-unit/"
+checked = 2027-01-02
+found_by = "script"

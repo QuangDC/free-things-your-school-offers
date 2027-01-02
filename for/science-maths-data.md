@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-580 offers · 337 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+581 offers · 338 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -413,6 +413,10 @@
 
 - **NLA University College**: [SPSS Statistics](https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software) 🤖
 - **Oslo Metropolitan University**: [SPSS](https://student.oslomet.no/programvare) 🤖, [MATLAB](https://student.oslomet.no/programvare) 🤖, [NVivo](https://student.oslomet.no/programvare) 🤖, [Stata](https://student.oslomet.no/programvare) 🤖
+
+## Pakistan · 1 school
+
+- **National Defence University**: [AI research tools (ChatGPT, Grammarly, NVivo 15)](https://syklibrary.ndu.edu.pk/) 🤖
 
 ## Poland · 3 schools
 

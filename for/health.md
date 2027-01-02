@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-2636 offers · 2011 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+2646 offers · 2019 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1974,12 +1974,16 @@
 - **University of Otago**: [Puawaitanga phone and online counselling](https://ask.otago.ac.nz/knowledgebase/article/KA-10003659)
 - **University of Waikato**: [Mental health and counselling support](https://www.waikato.ac.nz/students/health-wellbeing/student-health/mental-health/), [Student Health Service (free nurse & sexual health)](https://www.waikato.ac.nz/students/health-wellbeing/student-health/general-practice-clinic/student-health-service-fees/) 🤖, [Māori and Pacific cultural support (Rongoā Māori)](https://www.waikato.ac.nz/students/health-wellbeing/student-health/) 🤖
 
-## Nigeria · 5 schools
+## Nigeria · 9 schools
 
 - **Adamawa State University**: [Clinic prescribed medications](https://adsu.edu.ng/university-clinic/) 🤖, [Routine immunizations and vaccinations](https://adsu.edu.ng/university-clinic/) 🤖
+- **Bayero University, Kano**: [Career Guidance and Counselling Unit](https://buk.edu.ng/gc/) 🤖
+- **Federal University of Agriculture, Abeokuta**: [Counselling Unit](https://funaab.edu.ng/counselling-unit/) 🤖
 - **Lagos City Polytechnic**: [Campus medical services](https://lagoscitypolytechnic.edu.ng/school-information/services/) 🤖
 - **Nnamdi Azikiwe University**: [Counselling](https://unizik.edu.ng/student-support) 🤖
 - **Obafemi Awolowo University**: [Health care (Health Centre)](https://oauife.edu.ng/student-affairs/) 🤖
+- **University of Ilorin**: [Counselling and Human Development Centre](https://chdc.unilorin.edu.ng/programmes-2/) 🤖
+- **University of Lagos**: [Counselling for distance learners (DLI)](https://dlisupport.unilag.edu.ng/) 🤖
 - **University of Maiduguri**: [Student counselling](http://www.unimaid.edu.ng/Counselling_Human_Development_Centre.php) 🤖
 
 ## North Macedonia · 1 school
@@ -1998,12 +2002,16 @@
 - **National University of Science and Technology**: [Counselling](https://nu.edu.om/campus-life/) 🤖
 - **Sohar University**: [Medical consultation (Medical Services)](https://www.su.edu.om/student-services/) 🤖
 
-## Pakistan · 9 schools
+## Pakistan · 13 schools
 
-- **Beaconhouse National University**: [Counselling](https://www.bnu.edu.pk/counseling-center) 🤖
+- **Aga Khan University**: [Counselling and Wellness Office](https://www.aku.edu/students/wellness/pk/Pages/home.aspx) 🤖
+- **Bahauddin Zakariya University**: [Campus dispensary and medical care](https://bzu.edu.pk/campus-facilities.php) 🤖
+- **Beaconhouse National University**: [Counselling](https://www.bnu.edu.pk/counseling-center) 🤖, [BNU Health Center](https://www.bnu.edu.pk/health-center) 🤖
 - **Forman Christian College**: [Counselling](https://www.fccollege.edu.pk/campus-counseling-center/) 🤖
 - **Government Post Graduate College Sahiwal**: [Dispensary medicines](https://sites.google.com/gpgcs.edu.pk/home/facilities) 🤖
 - **Government Sadiq College Women University**: [Career counselling](https://www.gscwu.edu.pk/index.php?page=50) 🤖
+- **Lahore College for Women University**: [Career guidance and counselling centre](https://www.lcwu.edu.pk/ssc-counselling-centre.html) 🤖, [Campus health care centre and ambulance](https://www.lcwu.edu.pk/component/content/article/172-lcwu-campus-life/2135-lc-health-care.html) 🤖
+- **Lahore University of Management Sciences**: [CAPS psychological counselling](https://caps.lums.edu.pk/about-caps) 🤖
 - **National Defence University**: [Counselling](https://www.ndu.edu.pk/prsait.php) 🤖
 - **National University of Modern Languages**: [Psychological Counseling Center](https://www.numl.edu.pk/pcc) 🤖
 - **Quaid-i-Azam University**: [On-site medical laboratory](https://qau.edu.pk/medical-services/) 🤖

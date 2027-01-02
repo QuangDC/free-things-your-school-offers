@@ -13836,6 +13836,18 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"NG/bayero-university-kano.toml#Career Guidance and Counselling Unit": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"NG/federal-university-of-agriculture-abeokuta.toml#Counselling Unit": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"NG/federal-university-of-petroleum-resources-effurun.toml#Research databases (OnePetro, EBSCO)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "NG/godfrey-okoye-university.toml#Digital literacy workshops": {
 "result": "free",
 "day": "2026-12-31"
@@ -13848,6 +13860,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"NG/nnamdi-azikiwe-university.toml#Tutoring, writing centre and maths support": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "NG/obafemi-awolowo-university.toml#Health care (Health Centre)": {
 "result": "free",
 "day": "2027-01-01"
@@ -13856,9 +13872,25 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"NG/university-of-ibadan.toml#Research databases, also from home": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"NG/university-of-ilorin.toml#Counselling and Human Development Centre": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"NG/university-of-lagos.toml#Counselling for distance learners (DLI)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "NG/university-of-lagos.toml#IBM SkillsBuild": {
 "result": "free",
 "day": "2026-12-31"
+},
+"NG/university-of-lagos.toml#Medical library computers and internet": {
+"result": "free",
+"day": "2027-01-02"
 },
 "NG/university-of-maiduguri.toml#Student counselling": {
 "result": "free",
@@ -14612,9 +14644,25 @@
 "result": "free",
 "day": "2027-01-02"
 },
+"PK/aga-khan-university.toml#Counselling and Wellness Office": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"PK/aga-khan-university.toml#E-library from home (OpenAthens)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "PK/air-university.toml#Interlibrary loan": {
 "result": "free",
 "day": "2026-12-31"
+},
+"PK/bahauddin-zakariya-university.toml#Campus dispensary and medical care": {
+"result": "free",
+"day": "2027-01-02"
+},
+"PK/beaconhouse-national-university.toml#BNU Health Center": {
+"result": "free",
+"day": "2027-01-02"
 },
 "PK/beaconhouse-national-university.toml#Counselling": {
 "result": "free",
@@ -14632,17 +14680,41 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"PK/iqra-university.toml#Digital library databases & Turnitin": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "PK/iqra-university.toml#Engineering Book Bank": {
 "result": "free",
 "day": "2027-01-01"
+},
+"PK/lahore-college-for-women-university.toml#Campus health care centre and ambulance": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"PK/lahore-college-for-women-university.toml#Career guidance and counselling centre": {
+"result": "free",
+"day": "2027-01-02"
+},
+"PK/lahore-university-of-management-sciences.toml#CAPS psychological counselling": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "PK/lasbela-university-of-agriculture-water-and-marine-science.toml#Microsoft OneDrive": {
 "result": "free",
 "day": "2026-12-31"
 },
+"PK/national-defence-university.toml#AI research tools (ChatGPT, Grammarly, NVivo 15)": {
+"result": "free",
+"day": "2027-01-02"
+},
 "PK/national-defence-university.toml#Counselling": {
 "result": "free",
 "day": "2026-12-31"
+},
+"PK/national-textile-university.toml#Printing, scanning and internet in the library": {
+"result": "free",
+"day": "2027-01-02"
 },
 "PK/national-university-of-modern-languages.toml#Psychological Counseling Center": {
 "result": "free",
@@ -14667,6 +14739,14 @@
 "PK/university-of-engineering-and-technology-peshawar.toml#Microsoft licensed software": {
 "result": "free",
 "day": "2026-12-31"
+},
+"PK/university-of-engineering-and-technology-taxila.toml#Microsoft 365 and OneDrive": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"PK/university-of-management-and-technology.toml#Research databases (ACM, SpringerLink, Wiley, Emerald)": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "PL/adam-mickiewicz-university-of-poznan.toml#Microsoft 365": {
 "result": "free",

@@ -12,3 +12,14 @@ limits = "3 books per semester; Engineering students (Business Admin planned)."
 source = "https://iqra.edu.pk/information-resource-center-irc/"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Digital library databases & Turnitin"
+category = "library"
+summary = "Campus IP access to Emerald, JSTOR, SpringerLink, INFORMS, ACM, Taylor & Francis, Wiley-Blackwell, and Turnitin through the IRC."
+who = "Iqra University students, faculty, and staff"
+how = "Open the digital library on the university network."
+limits = "On campus only."
+source = "https://iqra.edu.pk/information-resource-center-irc/"
+checked = 2027-01-02
+found_by = "script"
