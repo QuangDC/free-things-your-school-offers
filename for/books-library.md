@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-338 offers · 314 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+340 offers · 316 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -387,10 +387,11 @@
 - **Air University**: [Interlibrary loan](https://webdata.au.edu.pk/Pages/Library/library-services.aspx) 🤖
 - **Iqra University**: [Engineering Book Bank](https://iqra.edu.pk/information-resource-center-irc/) 🤖
 
-## Philippines · 2 schools
+## Philippines · 3 schools
 
 - **Centro Escolar University**: [Cybrary free internet hours](https://www.ceu.edu.ph/static/campus-life/10.html) 🤖
 - **Cor Jesu College**: [Partner library access (DPSLA)](https://www.cjc.edu.ph/about/offices/learning-and-information-resource-center/) 🤖
+- **University of Southeastern Philippines**: [Remote e-library (Turnitin, Grammarly, MyLOFT)](https://usep.edu.ph/e-library-services/) 🤖
 
 ## Poland · 5 schools
 
@@ -461,6 +462,10 @@
 - **National Chiayi University**: [EBSCOhost OmniFile Full Text Select](https://website.ncyu.edu.tw/lib/) 🤖, [Nature Archive 1987-1996](https://website.ncyu.edu.tw/lib/) 🤖, [ProQuest Dissertations & Theses A&I](https://website.ncyu.edu.tw/lib/) 🤖
 - **Providence University**: [Chemistry and math ILL (免費館際合作)](https://library.pu.edu.tw/p/426-1054-123.php?Lang=zh-tw) 🤖
 - **Shih Chien University**: [Interlibrary borrowing service (跨校借書服務)](https://lib.usc.edu.tw/p/412-1075-876.php?Lang=zh-tw) 🤖
+
+## Thailand · 1 school
+
+- **Vidyasirimedhi Institute of Science and Technology**: [Research databases (Scopus, SciFinder-n, CSD)](https://www.vistec.ac.th/academic-resources) 🤖
 
 ## Türkiye · 4 schools
 

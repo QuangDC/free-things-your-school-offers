@@ -1,0 +1,13 @@
+name = "Ateneo de Naga University"
+country = "PH"
+website = "https://www.adnu.edu.ph/"
+
+[[offers]]
+name = "Higher Education Health Services"
+category = "health"
+summary = "Medical consultations and treatment, dental consultations and tooth extraction, and primary nursing and emergency care."
+who = "Ateneo de Naga students and employees"
+how = "Visit the Ateneo Higher Education Health Services Office on campus."
+source = "https://www.adnu.edu.ph/health-services/"
+checked = 2027-01-02
+found_by = "script"

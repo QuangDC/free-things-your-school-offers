@@ -1,0 +1,25 @@
+name = "University of Barcelona"
+local_name = "Universitat de Barcelona"
+country = "ES"
+website = "https://www.ub.edu"
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "Campus-Wide license giving UB students no-cost access to MATLAB, Simulink and 90+ toolboxes."
+who = "UB students"
+how = "Access through the UB Software / MathWorks Campus-Wide license portal."
+source = "https://www.ub.edu/informaticapersonal/programari/matlab-per-estudiants/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "IBM SPSS Statistics Premium"
+category = "software"
+summary = "Student license and annual renewal codes for IBM SPSS Statistics Premium."
+who = "UB students"
+how = "Check the Access section on the UB Informàtica software page for installation and renewal codes."
+limits = "A new renewal code is needed each year."
+source = "https://www.ub.edu/informaticapersonal/programari/ibm-spss-statistics-premium-per-estudiants/"
+checked = 2027-01-02
+found_by = "script"

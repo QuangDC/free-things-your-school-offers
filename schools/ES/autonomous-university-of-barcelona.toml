@@ -1,0 +1,35 @@
+name = "Autonomous University of Barcelona"
+local_name = "Universitat Autònoma de Barcelona"
+country = "ES"
+website = "https://www.uab.cat"
+
+[[offers]]
+name = "Microsoft 365 collaboration suite"
+category = "software"
+summary = "Free Teams, desktop Office apps, cloud storage, email, contacts and calendar."
+who = "UAB students, teaching and admin staff"
+how = "Sign in at correu.uab.cat using NIU@uab.cat."
+source = "https://www.uab.cat/web/serveis-dtic/correu-i-eines-de-col-laboracio-1345826750494.html?cid=1345826750494&d=Touch&detid=1345844944092&pagename=w-DTIC%2FPage%2FTemplatePageServeiDTICDetalle_WAI"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Almost the entire MATLAB suite (100+ tools) for desktop, mobile and browser with no usage limit."
+who = "UAB students, teaching and admin staff"
+how = "Access through the UAB DTIC MATLAB service page."
+source = "https://www.uab.cat/web/serveis-dtic/matlab-1345826750494.html?cid=1345826750494&d=Touch&detid=1345838118031&pagename=w-DTIC%2FPage%2FTemplatePageServeiDTICDetalle_WAI"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop loan (Préstec d'ordinadors portàtils)"
+category = "hardware"
+summary = "Full-day laptop loans from UAB libraries."
+who = "Members of the UAB university community"
+how = "Sign the usage rules form the first time, then borrow from the library loan desk."
+limits = "All-day loan; return to the same library desk before closing."
+source = "https://www.uab.cat/ca/biblioteques/prestec-portatils"
+checked = 2027-01-02
+found_by = "script"

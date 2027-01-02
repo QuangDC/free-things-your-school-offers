@@ -1,0 +1,26 @@
+name = "University of Zaragoza"
+local_name = "Universidad de Zaragoza"
+country = "ES"
+website = "https://www.unizar.es"
+
+[[offers]]
+name = "Microsoft 365 Education"
+category = "software"
+summary = "Online and local desktop/mobile/tablet Office apps plus cloud storage."
+who = "Unizar students, teaching and admin staff"
+how = "Follow SICUZ instructions for corporate student software licenses."
+limits = "Personal computers and non-commercial use only."
+source = "https://sicuz.unizar.es/soporte-equipamiento-puesto-de-trabajo/gestion-de-software-corporativo/software-para-estudiantes"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop loan (Préstamo de portátiles)"
+category = "hardware"
+summary = "190 HP EliteBook 650 laptops (plus 87 earlier units) available across BUZ libraries for up to 10 days."
+who = "Unizar students, teaching and admin staff"
+how = "Borrow at any BUZ university library."
+limits = "Long loan duration: 10 days."
+source = "https://biblioteca.unizar.es/servicios/prestamo-de-portatiles"
+checked = 2027-01-02
+found_by = "script"

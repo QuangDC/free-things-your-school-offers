@@ -93,3 +93,45 @@ limits = "5 GB of storage. Suspended on 12 December of the year you stop being a
 source = "https://icit.kmutnb.ac.th/kmutnb-cloud-service/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Canva License for KMUTNB"
+category = "software"
+summary = "Free Canva license for students and staff under the @kmutnb.ac.th university email domain."
+who = "KMUTNB students and staff with @kmutnb.ac.th email"
+how = "Sign in with KMUTNB SSO on software.kmutnb.ac.th/canva-kmutnb/ to request access, then log in at Canva.com."
+source = "https://software.kmutnb.ac.th/canva-kmutnb/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB Campus Wide License"
+category = "software"
+summary = "MATLAB numerical computing software (offline and online) plus MATLAB Academic Online Training Suite."
+who = "KMUTNB students and staff"
+how = "Register and download from Mathworks.com following the KMUTNB manual on software.kmutnb.ac.th/matlab/."
+source = "https://software.kmutnb.ac.th/matlab/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Licensed Adobe Creative Cloud apps for Windows/macOS automatically, plus loan-based tablet/phone access."
+who = "KMUTNB students and staff"
+how = "Install on Windows/macOS using the university installer; reserve a loan license for smartphones or tablets."
+limits = "Desktop access until graduation; mobile/tablet loans end June 30 for students and depend on availability."
+source = "https://software.kmutnb.ac.th/adobe-kmutnb/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Mental health counseling (KMUTNB Support Center)"
+category = "health"
+summary = "Mental health screening, psychological counseling, psychiatrist referrals, and a relaxation corner."
+who = "KMUTNB students and staff"
+how = "Check in or book at ksc.kmutnb.ac.th/web/. A psychiatrist sees patients on Fridays, 12:30-15:30."
+limits = "Psychiatrist consultations require prior psychological counseling."
+source = "https://ksc.kmutnb.ac.th/web/"
+checked = 2027-01-02
+found_by = "script"

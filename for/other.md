@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-670 offers · 508 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+679 offers · 515 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -583,9 +583,10 @@
 - **Cayetano Heredia University**: [University ombuds service](https://defensoria.cayetano.edu.pe/) 🤖
 - **National University of Music**: [Ombudsman office (Defensoría Universitaria)](https://www.unm.edu.pe/unm-pone-a-disposicion-de-su-comunidad-institucional-la-defensoria-universitaria/) 🤖
 
-## Philippines · 1 school
+## Philippines · 2 schools
 
 - **University of Perpetual Help System JONELTA - GMA Campus**: [Seed Library Program](https://uphsl.edu.ph/university-library/) 🤖
+- **University of the Philippines Diliman**: [Turnitin Draft Coach](https://mainlib.upd.edu.ph/plagiarism-checker/) 🤖
 
 ## Portugal · 2 schools
 
@@ -667,10 +668,16 @@
 - **Feng Chia University**: [Dorm for low-income students (免費住宿)](http://www.fcu.edu.tw/finance/) 🤖
 - **National Chiayi University**: [Kaspersky](https://website.ncyu.edu.tw/lib/Contents?nodeId=63064) 🤖
 
-## Thailand · 2 schools
+## Thailand · 8 schools
 
+- **Burapha University**: [Google Workspace for Education Plus](https://ict.buu.ac.th/index.php?r=service%2Fgoogle-student) 🤖
+- **Chulalongkorn University**: [Turnitin plagiarism checker](https://www.car.chula.ac.th/turnitin_th.php) 🤖
+- **Kasetsart University**: [Turnitin plagiarism checker](https://lib.csc.ku.ac.th/turnitin/) 🤖
+- **Khon Kaen University**: [Turnitin plagiarism checker](https://kkudatabase.kku.ac.th/?p=507) 🤖
 - **King Mongkut's University of Technology North Bangkok**: [Windows](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/) 🤖, [Visio Professional](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/) 🤖, [Visual Studio](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/) 🤖, [SQL Server 2019](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/) 🤖, [Project Professional](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/) 🤖, [Google Workspace](https://icit.kmutnb.ac.th/kmutnb-cloud-service/) 🤖
 - **Siam University**: [Foxit PDF Editor](https://it.siam.edu/foxit-pdf-editor-education-bundle/) 🤖
+- **Suranaree University of Technology**: [Google Workspace for Education](https://ccs.sut.ac.th/index.php/services/cloud-services/google-workspace-for-education) 🤖
+- **Vidyasirimedhi Institute of Science and Technology**: [OriginPro](https://www.vistec.ac.th/academic-resources) 🤖, [Turnitin](https://www.vistec.ac.th/academic-resources) 🤖, [Gaussian and GaussView](https://www.vistec.ac.th/academic-resources) 🤖
 
 ## Türkiye · 2 schools
 

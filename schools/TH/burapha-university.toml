@@ -1,0 +1,14 @@
+name = "Burapha University"
+local_name = "มหาวิทยาลัยบูรพา"
+country = "TH"
+website = "http://www.buu.ac.th/"
+
+[[offers]]
+name = "Google Workspace for Education Plus"
+category = "cloud"
+summary = "Official Google Workspace for Education Plus account under @go.buu.ac.th with Gmail, Drive, Docs, Sheets, and Slides."
+who = "Burapha University students and staff"
+how = "Log in at google.com using username@go.buu.ac.th and your Computer Center email password."
+source = "https://ict.buu.ac.th/index.php?r=service%2Fgoogle-student"
+checked = 2027-01-02
+found_by = "script"

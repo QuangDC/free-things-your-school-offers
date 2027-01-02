@@ -1,0 +1,26 @@
+name = "Polytechnic University of Madrid"
+local_name = "Universidad Politécnica de Madrid"
+country = "ES"
+website = "https://www.upm.es"
+
+[[offers]]
+name = "Microsoft 365 with Copilot"
+category = "software"
+summary = "Teams, Word, Excel, PowerPoint, Outlook, OneDrive cloud storage and Copilot AI features for PC, Mac, tablet and phone."
+who = "UPM institutional account holders"
+how = "Sign in with your UPM institutional account."
+limits = "OneDrive storage depends on your user profile."
+source = "https://www.upm.es/serviciosdigitales/microsoft-365"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop self-loan (Autopréstamo de portátiles)"
+category = "hardware"
+summary = "Self-service machine lending laptops with charger and mouse at Campus Sur Library."
+who = "UPM students with university card and PIN"
+how = "Scan your physical or virtual UPM card and enter your PIN at the ground-floor self-loan kiosk."
+limits = "Campus Sur Library only; 8-hour loan (9:00-20:00); laptops cannot be taken outside the library."
+source = "https://www.upm.es/UPM/Bibliotecauniversitaria/bucs/portatiles/"
+checked = 2027-01-02
+found_by = "script"

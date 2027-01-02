@@ -1,0 +1,13 @@
+name = "University of Southeastern Philippines"
+country = "PH"
+website = "https://www.usep.edu.ph/"
+
+[[offers]]
+name = "Remote e-library (Turnitin, Grammarly, MyLOFT)"
+category = "library"
+summary = "Remote access to digital library services including Turnitin, Grammarly, and MyLOFT."
+who = "USeP students"
+how = "Access through the USeP e-library services page."
+source = "https://usep.edu.ph/e-library-services/"
+checked = 2027-01-02
+found_by = "script"

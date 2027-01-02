@@ -3,7 +3,7 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-310 offers · 307 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+311 offers · 308 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 235 schools
 
@@ -374,10 +374,11 @@
 
 - **Sohar University**: [Printing](https://www.su.edu.om/information-technology-services/) 🤖
 
-## Philippines · 2 schools
+## Philippines · 3 schools
 
 - **Central Philippines State University**: [Printing](https://cpsu.edu.ph/facilities) 🤖
 - **Holy Angel University**: [Printing](https://www.hau.edu.ph/universitylibrary/facilities) 🤖
+- **Xavier University – Ateneo de Cagayan**: [Printing, scanning, and photocopying](https://sites.google.com/xu.edu.ph/library/resources-services/free-printing-scanning-photocopying) 🤖
 
 ## Poland · 2 schools
 

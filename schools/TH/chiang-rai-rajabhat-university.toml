@@ -1,0 +1,14 @@
+name = "Chiang Rai Rajabhat University"
+local_name = "มหาวิทยาลัยราชภัฏเชียงราย"
+country = "TH"
+website = "http://www.crru.ac.th/"
+
+[[offers]]
+name = "Mental health counseling (CRRU Care)"
+category = "health"
+summary = "Mental health self-assessment (burnout, stress, resilience) and counseling appointment portal."
+who = "Chiang Rai Rajabhat University students"
+how = "Visit care.crru.ac.th/crru_care/ to take a self-assessment or book a counseling appointment."
+source = "https://care.crru.ac.th/crru_care/"
+checked = 2027-01-02
+found_by = "script"

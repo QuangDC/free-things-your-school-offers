@@ -1,0 +1,24 @@
+name = "University of the Philippines Diliman"
+country = "PH"
+website = "https://upd.edu.ph/"
+
+[[offers]]
+name = "Turnitin Draft Coach"
+category = "software"
+summary = "UP System subscription to Turnitin Draft Coach for MS Word and Google Docs, plus Turnitin via UVLe."
+who = "UP Diliman students with a UP Mail account"
+how = "Access via UP Mail in MS Word or Google Docs, or through UVLe course submissions."
+source = "https://mainlib.upd.edu.ph/plagiarism-checker/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Office of Counseling and Guidance"
+category = "health"
+summary = "Free counseling and psychological assessment services provided by licensed guidance counselors and registered psychologists."
+who = "Officially enrolled UP Diliman students"
+how = "Contact or visit the Office of Counseling and Guidance under OVCSA."
+limits = "Psychological testing given as deemed appropriate by the Guidance Services Specialist."
+source = "https://ovcsa.upd.edu.ph/student-services/ocg/"
+checked = 2027-01-02
+found_by = "script"

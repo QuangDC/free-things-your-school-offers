@@ -1,0 +1,24 @@
+name = "Autonomous University of Madrid"
+local_name = "Universidad Autónoma de Madrid"
+country = "ES"
+website = "https://www.uam.es"
+
+[[offers]]
+name = "Microsoft 365 (Office 365)"
+category = "software"
+summary = "Word, Excel, PowerPoint, OneNote, Outlook and online collaboration tools under UAM's Microsoft EES agreement."
+who = "UAM students, teaching and admin staff"
+how = "Access with your UAM institutional account via UAM IT Services."
+source = "https://www.uam.es/uam/tecnologias-informacion/servicios/office-365"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB Campus license & online training"
+category = "software"
+summary = "MATLAB for Windows, macOS and GNU/Linux plus MathWorks online training courses."
+who = "All members of the UAM university community"
+how = "Use the installation manual on UAM IT Services' MATLAB page."
+source = "https://www.uam.es/uam/tecnologias-informacion/servicios/licencia-matlab"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "University of the Philippines Open University"
+country = "PH"
+website = "https://www.upou.edu.ph/"
+
+[[offers]]
+name = "Microsoft Office 365"
+category = "software"
+summary = "Access to Microsoft Office 365 online and downloadable desktop apps including Word, Excel, PowerPoint, Teams, and OneDrive."
+who = "All presently enrolled UPOU students"
+how = "Request a personal Microsoft Office 365 account via the ICTDO request form link."
+source = "https://ictdo.upou.edu.ph/faq_category/software-and-subscriptions/"
+checked = 2027-01-02
+found_by = "script"

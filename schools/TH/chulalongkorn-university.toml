@@ -13,3 +13,13 @@ limits = "Saturday service operates on lines 1 and 2 only."
 source = "https://www.chula.ac.th/about/green-university/cu-shuttle-bus/"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Turnitin plagiarism checker"
+category = "software"
+summary = "Online plagiarism checking tool that highlights matching text and shows a similarity index for academic writing."
+who = "Students and instructors with a Chula email"
+how = "Create a Student account with @student.chula.ac.th using the Class ID and enrollment password from the instructor."
+source = "https://www.car.chula.ac.th/turnitin_th.php"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "University of Santo Tomas"
+country = "PH"
+website = "https://www.ust.edu.ph/"
+
+[[offers]]
+name = "UST Museum free entrance"
+category = "culture"
+summary = "Free admission to the UST Museum for Thomasian students presenting their valid ID."
+who = "Thomasian students, faculty, support staff, and alumni with ID"
+how = "Present a valid UST ID at the museum entrance during visiting hours."
+limits = "Mon 9:00 a.m.-3:00 p.m., Tue-Fri 8:30 a.m.-4:30 p.m.; closed weekends, breaks, and holidays."
+source = "https://ustmuseum.ust.edu.ph/visitor-info"
+checked = 2027-01-02
+found_by = "script"

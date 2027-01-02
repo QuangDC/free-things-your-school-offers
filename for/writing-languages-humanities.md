@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-418 offers · 339 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+422 offers · 342 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -399,6 +399,11 @@
 - **NLA University College**: [EndNote](https://www.nla.no/en/for-students/it-services-and-tools/networking-and-software) 🤖
 - **Oslo Metropolitan University**: [EndNote](https://student.oslomet.no/programvare) 🤖, [NVivo](https://student.oslomet.no/programvare) 🤖
 
+## Philippines · 2 schools
+
+- **University of Santo Tomas**: [UST Museum free entrance](https://ustmuseum.ust.edu.ph/visitor-info) 🤖
+- **University of Southeastern Philippines**: [Remote e-library (Turnitin, Grammarly, MyLOFT)](https://usep.edu.ph/e-library-services/) 🤖
+
 ## Poland · 3 schools
 
 - **Polish-Japanese Academy of Information Technology**: [Language courses (Darmowe kursy językowe)](https://pja.edu.pl/dla-kandydata/) 🤖
@@ -447,6 +452,10 @@
 
 - **Meiho University**: [The New York Times](https://library.meiho.edu.tw/p/406-1014-67093,r11.php?Lang=zh-tw) 🤖
 - **National Chiayi University**: [The New York Times](https://website.ncyu.edu.tw/lib/) 🤖
+
+## Thailand · 1 school
+
+- **Vidyasirimedhi Institute of Science and Technology**: [EndNote](https://www.vistec.ac.th/academic-resources) 🤖, [Grammarly Business](https://www.vistec.ac.th/academic-resources) 🤖
 
 ## Uzbekistan · 2 schools
 

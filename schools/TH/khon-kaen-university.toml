@@ -1,0 +1,76 @@
+name = "Khon Kaen University"
+local_name = "มหาวิทยาลัยขอนแก่น"
+country = "TH"
+website = "https://www.kku.ac.th/"
+
+[[offers]]
+name = "Adobe Creative Cloud for Education"
+category = "software"
+summary = "Free Adobe Creative Cloud apps for graphic design, video editing, and digital media projects."
+who = "Current Khon Kaen University students"
+how = "Reserve a license through the KKU software reservation system using your KKU Account."
+limits = "Software license reservation is required."
+source = "https://digital.kku.ac.th/en/licensed-software-en/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365 & Windows Education"
+category = "software"
+summary = "Free Microsoft Office Online, Office Professional Desktop, Teams, OneDrive, and Windows Education."
+who = "Current Khon Kaen University students"
+how = "Sign in with your KKU Account via the Office of Digital Technology portal."
+source = "https://digital.kku.ac.th/en/licensed-software-en/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Canva Pro"
+category = "software"
+summary = "Free Canva Pro graphic design platform for presentations, posters, and digital content."
+who = "Current Khon Kaen University students"
+how = "Sign in to Canva using your KKU Account and join the Khon Kaen University team."
+source = "https://digital.kku.ac.th/en/licensed-software-en/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "KKU AI Sphere"
+category = "ai"
+summary = "Free AI services to support learning, research, and productivity."
+who = "Current Khon Kaen University students and staff"
+how = "Access via the Office of Digital Technology portal using your KKU Account."
+source = "https://digital.kku.ac.th/en/licensed-software-en/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Zoom Pro License"
+category = "software"
+summary = "Free Zoom Pro online meeting licenses via reservation, plus Google Meet and Microsoft Teams."
+who = "Current Khon Kaen University students"
+how = "Reserve a Zoom Pro license through the Office of Digital Technology portal."
+limits = "Reservation required."
+source = "https://digital.kku.ac.th/en/licensed-software-en/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Cloud Storage (Google Drive & OneDrive)"
+category = "storage"
+summary = "Free online storage allocation: 100 GB on Google Drive and 5 GB on Microsoft OneDrive."
+who = "Current Khon Kaen University students"
+how = "Sign in with your KKU Account."
+source = "https://digital.kku.ac.th/en/licensed-software-en/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Turnitin plagiarism checker"
+category = "software"
+summary = "Anti-plagiarism software subscribed by KKU to check academic writing."
+who = "Khon Kaen University students and instructors"
+how = "Students submit the Enrollment key request form linked on the library database page."
+source = "https://kkudatabase.kku.ac.th/?p=507"
+checked = 2027-01-02
+found_by = "script"

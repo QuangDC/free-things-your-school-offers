@@ -12,3 +12,24 @@ how = "Download the SUT SMART TRANSIT application to use the service."
 source = "https://www.sut.ac.th/international/life-at-sut/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud All Apps"
+category = "software"
+summary = "Free Adobe Creative Cloud All Apps license (Photoshop, Illustrator, Acrobat Pro, and more), renewed for 1 year."
+who = "SUT students, faculty, and staff with @sut.ac.th email"
+how = "Register via the Microsoft Form linked on the announcement using your @sut.ac.th email. Existing users renew automatically."
+limits = "Renewed one year at a time."
+source = "https://ccs.sut.ac.th/index.php?view=article&id=198:adobe-creative-cloud-all-apps-1y-expaug2570&catid=8"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Google Workspace for Education"
+category = "cloud"
+summary = "Cloud collaboration suite under @g.sut.ac.th including Gmail, Google Sites, and Google Drive."
+who = "SUT students, faculty, and staff"
+how = "Access via @g.sut.ac.th account."
+source = "https://ccs.sut.ac.th/index.php/services/cloud-services/google-workspace-for-education"
+checked = 2027-01-02
+found_by = "script"

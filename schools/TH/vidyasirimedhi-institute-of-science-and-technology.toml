@@ -1,0 +1,84 @@
+name = "Vidyasirimedhi Institute of Science and Technology"
+local_name = "สถาบันวิทยสิริเมธี"
+country = "TH"
+website = "https://www.vistec.ac.th/"
+
+[[offers]]
+name = "OriginPro"
+category = "software"
+summary = "Data analysis and graphing software network license for scientists and engineers."
+who = "VISTEC students and researchers"
+how = "Submit the VISTEC OriginPro network license request form on academic-resources."
+source = "https://www.vistec.ac.th/academic-resources"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "ChemDraw"
+category = "software"
+summary = "Chemical structure drawing software compatible with Word, PowerPoint, and Illustrator."
+who = "VISTEC students and researchers"
+how = "Submit the VISTEC ChemDraw Software Request Form on academic-resources."
+source = "https://www.vistec.ac.th/academic-resources"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference management software for organizing citations in essays and research articles."
+who = "VISTEC students and researchers"
+how = "Submit the EndNote Software Request Form on academic-resources."
+source = "https://www.vistec.ac.th/academic-resources"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Turnitin"
+category = "software"
+summary = "Internet-based plagiarism-prevention service to check similarity and improve academic writing."
+who = "VISTEC students and researchers"
+how = "Submit the VISTEC Turnitin Request Form on academic-resources."
+source = "https://www.vistec.ac.th/academic-resources"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Gaussian and GaussView"
+category = "software"
+summary = "Electronic structure and molecular modeling software for Windows and Linux."
+who = "VISTEC students and researchers"
+how = "Submit the Gaussian for Windows or Linux Software Request Form on academic-resources."
+source = "https://www.vistec.ac.th/academic-resources"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Grammarly Business"
+category = "ai"
+summary = "Real-time writing assistant checking spelling, grammar, punctuation, clarity, and tone."
+who = "VISTEC students and staff"
+how = "Submit your information via the Grammarly Request Link for the team admin to provision your account."
+source = "https://www.vistec.ac.th/academic-resources"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "EdX online learning subscription"
+category = "learning"
+summary = "Institutional subscription to edX online courses for skill training and professional development."
+who = "VISTEC students and community members"
+how = "Used in Leadership & Professional Development courses; other students can email learningcenter@vistec.ac.th."
+source = "https://www.vistec.ac.th/academic-resources"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Research databases (Scopus, SciFinder-n, CSD)"
+category = "library"
+summary = "Access to Scopus, SciFinder-n with MethodsNow, Cambridge Structural Database, Nature, and RSC journals."
+who = "VISTEC students and researchers"
+how = "Use the SciFinder-n and CSD request forms listed on academic-resources."
+source = "https://www.vistec.ac.th/academic-resources"
+checked = 2027-01-02
+found_by = "script"

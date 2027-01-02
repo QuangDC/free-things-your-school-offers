@@ -1,0 +1,47 @@
+name = "Kasetsart University"
+local_name = "มหาวิทยาลัยเกษตรศาสตร์"
+country = "TH"
+website = "https://www.ku.ac.th/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Campus-licensed Microsoft 365 ProPlus for current students across all campuses."
+who = "Current Kasetsart University students and staff across all campuses"
+how = "Sign up at https://www.office.com using your @live.ku.th account."
+limits = "For educational use at Kasetsart University only."
+source = "https://download.ku.ac.th/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Campus-licensed Adobe Creative Cloud suite available in Shared Device mode."
+who = "Current Kasetsart University students and staff"
+how = "Access using your KU Office365 (@live.ku.th) account."
+limits = "Shared Device licence."
+source = "https://download.ku.ac.th/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Turnitin plagiarism checker"
+category = "software"
+summary = "Library plagiarism-checking service for research articles, theses, and academic papers."
+who = "Kasetsart University students, faculty, and staff"
+how = "Submit the form of the Sakon Nakhon campus library; login details arrive at your @ku.th email within 3 business days."
+source = "https://lib.csc.ku.ac.th/turnitin/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Student Welfare Fund (accident medical aid)"
+category = "health"
+summary = "Medical expense assistance fund for students who suffer accidents."
+who = "Current Kasetsart University students"
+how = "Submit receipt, medical certificate, student ID copy, and latest KU2 at Student Affairs."
+limits = "Reimbursed according to fund regulation rates."
+source = "https://www.ku.ac.th/th/student-welfare-fund/"
+checked = 2027-01-02
+found_by = "script"

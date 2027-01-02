@@ -1,0 +1,24 @@
+name = "University of Granada"
+local_name = "Universidad de Granada"
+country = "ES"
+website = "https://www.ugr.es"
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "Free access to MATLAB, Simulink and self-paced MathWorks online training on and off campus."
+who = "UGR students, teaching and admin staff"
+how = "Create a MathWorks account with your corporate UGR email."
+source = "https://deiit.ugr.es/informacion/noticias/matlab-gratis"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Office 365"
+category = "software"
+summary = "Microsoft Office 365 and associated services for academic activity at UGR."
+who = "UGR students, teaching and admin staff"
+how = "Request access through CSIRC / UGR's virtual office."
+source = "https://csirc.ugr.es/informacion/servicios/office365"
+checked = 2027-01-02
+found_by = "script"

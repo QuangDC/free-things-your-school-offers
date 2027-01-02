@@ -1,0 +1,24 @@
+name = "University of the East"
+country = "PH"
+website = "https://www.ue.edu.ph/"
+
+[[offers]]
+name = "Medical and dental clinics"
+category = "health"
+summary = "Free consultations and free starter doses of medicine at Manila and Caloocan clinics, plus referrals to UERMMMC."
+who = "UE Manila and Caloocan students"
+how = "Visit the Medical and Dental Clinics under the Student Affairs Office."
+source = "https://www.ue.edu.ph/mla/student-affairs-office/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "UERMMMC hospital confinement"
+category = "health"
+summary = "Free treatment and up to 7 days of confinement including medicines and necessary lab tests when referred to UERMMMC."
+who = "UE student-patients referred by the campus clinic"
+how = "Obtain a referral from the UE Medical and Dental Clinics to UERMMMC."
+limits = "Up to seven (7) days of confinement inclusive of medicines and necessary laboratory tests."
+source = "https://www.ue.edu.ph/mla/student-affairs-office/"
+checked = 2027-01-02
+found_by = "script"

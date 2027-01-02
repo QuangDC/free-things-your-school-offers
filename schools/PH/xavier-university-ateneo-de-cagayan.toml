@@ -1,0 +1,14 @@
+name = "Xavier University – Ateneo de Cagayan"
+country = "PH"
+website = "http://xu.edu.ph"
+
+[[offers]]
+name = "Printing, scanning, and photocopying"
+category = "printing"
+summary = "Free printing, scanning, and photocopying stations at XU Libraries for academic use."
+who = "Currently enrolled Xavier University students"
+how = "Visit the library Free Print/Scan/Photocopy Stations; bring your own paper."
+limits = "Maximum 20 pages per day per student; academic use only; students must bring their own paper."
+source = "https://sites.google.com/xu.edu.ph/library/resources-services/free-printing-scanning-photocopying"
+checked = 2027-01-02
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1400 offers · 1208 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1401 offers · 1209 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1387,6 +1387,10 @@
 ## Tanzania · 1 school
 
 - **University of Dar Es Salaam**: [Information Literacy training](http://www.udsm.ac.tz/udsm-library) 🤖
+
+## Thailand · 1 school
+
+- **Vidyasirimedhi Institute of Science and Technology**: [EdX online learning subscription](https://www.vistec.ac.th/academic-resources) 🤖
 
 ## Trinidad & Tobago · 1 school
 

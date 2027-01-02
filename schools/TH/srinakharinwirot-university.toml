@@ -1,0 +1,14 @@
+name = "Srinakharinwirot University"
+local_name = "มหาวิทยาลัยศรีนครินทรวิโรฒ"
+country = "TH"
+website = "http://www.swu.ac.th/"
+
+[[offers]]
+name = "Mental health counseling (SWU SMILE)"
+category = "health"
+summary = "Psychological counseling appointment system run by SWU Mental Health Center."
+who = "Srinakharinwirot University students"
+how = "Sign in and book a session with a psychologist at swusmile.swu.ac.th."
+source = "https://swusmile.swu.ac.th/"
+checked = 2027-01-02
+found_by = "script"

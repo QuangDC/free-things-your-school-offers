@@ -31110,6 +31110,112 @@
   ]
  },
  {
+  "file": "schools/ES/autonomous-university-of-barcelona.toml",
+  "name": "Autonomous University of Barcelona",
+  "local_name": "Universitat Autònoma de Barcelona",
+  "country": "ES",
+  "website": "https://www.uab.cat",
+  "offers": [
+   {
+    "name": "Microsoft 365 collaboration suite",
+    "category": "software",
+    "summary": "Free Teams, desktop Office apps, cloud storage, email, contacts and calendar.",
+    "who": "UAB students, teaching and admin staff",
+    "how": "Sign in at correu.uab.cat using NIU@uab.cat.",
+    "source": "https://www.uab.cat/web/serveis-dtic/correu-i-eines-de-col-laboracio-1345826750494.html?cid=1345826750494&d=Touch&detid=1345844944092&pagename=w-DTIC%2FPage%2FTemplatePageServeiDTICDetalle_WAI",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Almost the entire MATLAB suite (100+ tools) for desktop, mobile and browser with no usage limit.",
+    "who": "UAB students, teaching and admin staff",
+    "how": "Access through the UAB DTIC MATLAB service page.",
+    "source": "https://www.uab.cat/web/serveis-dtic/matlab-1345826750494.html?cid=1345826750494&d=Touch&detid=1345838118031&pagename=w-DTIC%2FPage%2FTemplatePageServeiDTICDetalle_WAI",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Laptop loan (Préstec d'ordinadors portàtils)",
+    "category": "hardware",
+    "summary": "Full-day laptop loans from UAB libraries.",
+    "who": "Members of the UAB university community",
+    "how": "Sign the usage rules form the first time, then borrow from the library loan desk.",
+    "limits": "All-day loan; return to the same library desk before closing.",
+    "source": "https://www.uab.cat/ca/biblioteques/prestec-portatils",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/autonomous-university-of-madrid.toml",
+  "name": "Autonomous University of Madrid",
+  "local_name": "Universidad Autónoma de Madrid",
+  "country": "ES",
+  "website": "https://www.uam.es",
+  "offers": [
+   {
+    "name": "Microsoft 365 (Office 365)",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, OneNote, Outlook and online collaboration tools under UAM's Microsoft EES agreement.",
+    "who": "UAM students, teaching and admin staff",
+    "how": "Access with your UAM institutional account via UAM IT Services.",
+    "source": "https://www.uam.es/uam/tecnologias-informacion/servicios/office-365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB Campus license & online training",
+    "category": "software",
+    "summary": "MATLAB for Windows, macOS and GNU/Linux plus MathWorks online training courses.",
+    "who": "All members of the UAM university community",
+    "how": "Use the installation manual on UAM IT Services' MATLAB page.",
+    "source": "https://www.uam.es/uam/tecnologias-informacion/servicios/licencia-matlab",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/ES/ceu-san-pablo-university.toml",
   "name": "CEU San Pablo University",
   "local_name": "Universidad CEU San Pablo",
@@ -31326,6 +31432,141 @@
   ]
  },
  {
+  "file": "schools/ES/polytechnic-university-of-catalonia.toml",
+  "name": "Polytechnic University of Catalonia",
+  "local_name": "Universitat Politècnica de Catalunya",
+  "country": "ES",
+  "website": "https://www.upc.edu",
+  "offers": [
+   {
+    "name": "Hourly laptop loan (Préstec de portàtils per hores)",
+    "category": "hardware",
+    "summary": "Borrow laptops at UPC libraries to work inside the library.",
+    "who": "UPC undergraduate, master's and doctoral students",
+    "how": "Request at the lending desk of participating UPC libraries.",
+    "limits": "Up to 4 renewals if there is no waiting list and within the loan term.",
+    "source": "https://bibliotecnica.upc.edu/en/estudiants/servei-prestec-portatils-hores",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/polytechnic-university-of-madrid.toml",
+  "name": "Polytechnic University of Madrid",
+  "local_name": "Universidad Politécnica de Madrid",
+  "country": "ES",
+  "website": "https://www.upm.es",
+  "offers": [
+   {
+    "name": "Microsoft 365 with Copilot",
+    "category": "software",
+    "summary": "Teams, Word, Excel, PowerPoint, Outlook, OneDrive cloud storage and Copilot AI features for PC, Mac, tablet and phone.",
+    "who": "UPM institutional account holders",
+    "how": "Sign in with your UPM institutional account.",
+    "limits": "OneDrive storage depends on your user profile.",
+    "source": "https://www.upm.es/serviciosdigitales/microsoft-365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "Laptop self-loan (Autopréstamo de portátiles)",
+    "category": "hardware",
+    "summary": "Self-service machine lending laptops with charger and mouse at Campus Sur Library.",
+    "who": "UPM students with university card and PIN",
+    "how": "Scan your physical or virtual UPM card and enter your PIN at the ground-floor self-loan kiosk.",
+    "limits": "Campus Sur Library only; 8-hour loan (9:00-20:00); laptops cannot be taken outside the library.",
+    "source": "https://www.upm.es/UPM/Bibliotecauniversitaria/bucs/portatiles/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/polytechnic-university-of-valencia.toml",
+  "name": "Polytechnic University of Valencia",
+  "local_name": "Universitat Politècnica de València",
+  "country": "ES",
+  "website": "https://www.upv.es",
+  "offers": [
+   {
+    "name": "Microsoft 365 Education",
+    "category": "software",
+    "summary": "Microsoft 365 Education license for the UPV university community.",
+    "who": "UPV students and staff",
+    "how": "Access via ASIC's Microsoft 365 services portal.",
+    "source": "https://www.upv.es/entidades/asic/servicios-basados-office365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Laptop loan (Préstamo de ordenadores portátiles)",
+    "category": "hardware",
+    "summary": "Library laptop loans exclusively for UPV degree students.",
+    "who": "UPV undergraduate, master's and doctoral students",
+    "how": "Fill out the terms form once per academic year, then reserve a model in PoliBuscador.",
+    "limits": "7-day loan, auto-renews up to 1 month max; collect within 2 days in person at Central, Alcoy or Gandia library.",
+    "source": "https://www.upv.es/entidades/abdc/prestamo-de-portatiles/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Campus sports (Deporte en la UPV)",
+    "category": "health",
+    "summary": "Automatic free sports membership with access to facilities, booking 8 days ahead, activities and sports schools.",
+    "who": "UPV students and staff",
+    "how": "Automatic with no extra sign-up; check enrollment deadlines for each program.",
+    "limits": "Facility booking up to 8 days in advance; some paid activities have reduced fees.",
+    "source": "https://www.upv.es/entidades/ad/deporte-en-la-upv-2/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/ES/universidad-cardenal-herrera-ceu.toml",
   "name": "Universidad Cardenal Herrera-CEU",
   "country": "ES",
@@ -31418,6 +31659,41 @@
     "groups": [
      "writing-languages-humanities",
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Laptop and accessory loan (Préstamo de portátiles)",
+    "category": "hardware",
+    "summary": "The Faculty of Medicine Library lends laptops, mice and chargers for study, research and academic work.",
+    "who": "UCM students with valid accreditation",
+    "how": "Request at the Faculty of Medicine Library; no sanctions or overdue loans allowed.",
+    "limits": "In-room loan: max 12 hours (return 30 min before closing). Home loan: max 7 days.",
+    "source": "https://biblioteca.ucm.es/med/portatiles",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Psychological phone support (PsiCall UCM)",
+    "category": "health",
+    "summary": "Remote psychological support service by phone and email for UCM students and residents of affiliated halls.",
+    "who": "UCM students and affiliated hall residents",
+    "how": "Call 91 394 5200 or email psicall@ucm.es.",
+    "source": "https://psicall.ucm.es/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -31807,6 +32083,203 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/university-of-barcelona.toml",
+  "name": "University of Barcelona",
+  "local_name": "Universitat de Barcelona",
+  "country": "ES",
+  "website": "https://www.ub.edu",
+  "offers": [
+   {
+    "name": "MATLAB and Simulink",
+    "category": "software",
+    "summary": "Campus-Wide license giving UB students no-cost access to MATLAB, Simulink and 90+ toolboxes.",
+    "who": "UB students",
+    "how": "Access through the UB Software / MathWorks Campus-Wide license portal.",
+    "source": "https://www.ub.edu/informaticapersonal/programari/matlab-per-estudiants/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "IBM SPSS Statistics Premium",
+    "category": "software",
+    "summary": "Student license and annual renewal codes for IBM SPSS Statistics Premium.",
+    "who": "UB students",
+    "how": "Check the Access section on the UB Informàtica software page for installation and renewal codes.",
+    "limits": "A new renewal code is needed each year.",
+    "source": "https://www.ub.edu/informaticapersonal/programari/ibm-spss-statistics-premium-per-estudiants/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/university-of-granada.toml",
+  "name": "University of Granada",
+  "local_name": "Universidad de Granada",
+  "country": "ES",
+  "website": "https://www.ugr.es",
+  "offers": [
+   {
+    "name": "MATLAB and Simulink",
+    "category": "software",
+    "summary": "Free access to MATLAB, Simulink and self-paced MathWorks online training on and off campus.",
+    "who": "UGR students, teaching and admin staff",
+    "how": "Create a MathWorks account with your corporate UGR email.",
+    "source": "https://deiit.ugr.es/informacion/noticias/matlab-gratis",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Microsoft Office 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 and associated services for academic activity at UGR.",
+    "who": "UGR students, teaching and admin staff",
+    "how": "Request access through CSIRC / UGR's virtual office.",
+    "source": "https://csirc.ugr.es/informacion/servicios/office365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/university-of-valencia.toml",
+  "name": "University of Valencia",
+  "local_name": "Universitat de València",
+  "country": "ES",
+  "website": "https://www.uv.es",
+  "offers": [
+   {
+    "name": "Microsoft Office 365",
+    "category": "software",
+    "summary": "Install Microsoft Office 365 apps on personal devices for free under UV's agreement with Microsoft.",
+    "who": "UV students and staff",
+    "how": "Register on the Microsoft Office 365 portal with your official UV email and set a separate password.",
+    "source": "https://www.uv.es/uvweb/servicio-informatica/es/lista-videos/office-365-uv-1285901954410/Recurs.html?id=1286047709177",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Laptop loan (Préstamo de portátiles)",
+    "category": "hardware",
+    "summary": "Borrow laptops from UV libraries for 15 days, renewable up to 6 times.",
+    "who": "UV university card holders",
+    "how": "Request at library desks with ID or reserve in the Trobes catalog.",
+    "limits": "15 days, up to 6 renewals; must be collected in person with ID.",
+    "source": "https://www.uv.es/uvweb/servicio-bibliotecas-documentacion/es/servicios/prestamo/prestamo-portatiles-1285869739744.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Psychological & legal advice (Asesorías UV)",
+    "category": "health",
+    "summary": "Free psychological counselling (2 initial + 4 follow-up sessions) and legal advice run by Sedi and UV's Psychology Clinic.",
+    "who": "UV students",
+    "how": "Request through the Servei d'Informació i Dinamització (Sedi).",
+    "limits": "Up to 6 subsidized psychological sessions (2 initial + 4 assistance).",
+    "source": "https://www.uv.es/uvweb/estudiants-uv/es/vivir-universidad/asesorias-estudiantes/asesoria-psicologica-1285852858523.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health",
+     "legal-tax-money"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/university-of-zaragoza.toml",
+  "name": "University of Zaragoza",
+  "local_name": "Universidad de Zaragoza",
+  "country": "ES",
+  "website": "https://www.unizar.es",
+  "offers": [
+   {
+    "name": "Microsoft 365 Education",
+    "category": "software",
+    "summary": "Online and local desktop/mobile/tablet Office apps plus cloud storage.",
+    "who": "Unizar students, teaching and admin staff",
+    "how": "Follow SICUZ instructions for corporate student software licenses.",
+    "limits": "Personal computers and non-commercial use only.",
+    "source": "https://sicuz.unizar.es/soporte-equipamiento-puesto-de-trabajo/gestion-de-software-corporativo/software-para-estudiantes",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Laptop loan (Préstamo de portátiles)",
+    "category": "hardware",
+    "summary": "190 HP EliteBook 650 laptops (plus 87 earlier units) available across BUZ libraries for up to 10 days.",
+    "who": "Unizar students, teaching and admin staff",
+    "how": "Borrow at any BUZ university library.",
+    "limits": "Long loan duration: 10 days.",
+    "source": "https://biblioteca.unizar.es/servicios/prestamo-de-portatiles",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
     ]
    }
   ]
@@ -75616,6 +76089,56 @@
   ]
  },
  {
+  "file": "schools/PH/ateneo-de-davao-university.toml",
+  "name": "Ateneo de Davao University",
+  "country": "PH",
+  "website": "http://www.addu.edu.ph/",
+  "offers": [
+   {
+    "name": "College Wellness and Testing Center",
+    "category": "health",
+    "summary": "Individual counseling, group sessions, psychological testing, career assessments, and wellness programs.",
+    "who": "Ateneo de Davao college students",
+    "how": "Visit or schedule an appointment with the College Wellness and Testing Center (CWTC).",
+    "source": "https://www.addu.edu.ph/guidance-and-counseling/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PH/ateneo-de-naga-university.toml",
+  "name": "Ateneo de Naga University",
+  "country": "PH",
+  "website": "https://www.adnu.edu.ph/",
+  "offers": [
+   {
+    "name": "Higher Education Health Services",
+    "category": "health",
+    "summary": "Medical consultations and treatment, dental consultations and tooth extraction, and primary nursing and emergency care.",
+    "who": "Ateneo de Naga students and employees",
+    "how": "Visit the Ateneo Higher Education Health Services Office on campus.",
+    "source": "https://www.adnu.edu.ph/health-services/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PH/benguet-state-university.toml",
   "name": "Benguet State University",
   "country": "PH",
@@ -75803,6 +76326,49 @@
   ]
  },
  {
+  "file": "schools/PH/de-la-salle-college-of-saint-benilde.toml",
+  "name": "De La Salle-College of Saint Benilde",
+  "country": "PH",
+  "website": "https://www.benilde.edu.ph/",
+  "offers": [
+   {
+    "name": "Adobe Express Premium",
+    "category": "software",
+    "summary": "Full access to Adobe Express Premium for posters, presentations, social media assets, and generative AI designs.",
+    "who": "All Benilde students and faculty",
+    "how": "Provided under Benilde's Adobe Creative Campus network using institutional access.",
+    "source": "https://www.benilde.edu.ph/first-in-the-philippines-benilde-joins-global-network-of-adobe-creative-campuses/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Direct access to full Adobe Creative Cloud applications plus Adobe-certified digital badges and training webinars.",
+    "who": "Students in SACP, SED, SNMA, BS-GDD, and BAPDST programs",
+    "how": "Provided directly through Benilde's Adobe Creative Campus designation.",
+    "limits": "Limited to SACP, SED, SNMA, BS-GDD, and BAPDST students.",
+    "source": "https://www.benilde.edu.ph/first-in-the-philippines-benilde-joins-global-network-of-adobe-creative-campuses/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "design-media"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PH/de-la-salle-university-dasmarinas.toml",
   "name": "De La Salle University – Dasmariñas",
   "country": "PH",
@@ -75875,6 +76441,23 @@
     "groups": [
      "printing"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Institutional Microsoft 365 account for university email, document creation, and collaboration tools.",
+    "who": "Holy Angel University students",
+    "how": "Retrieve Microsoft 365 username and password from the Campus++ Student Portal.",
+    "source": "https://www.hau.edu.ph/services/newstudent-guide",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -75926,6 +76509,74 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Medical and dental health services",
+    "category": "health",
+    "summary": "Free access to campus medical and dental health services through the Health Services Department.",
+    "who": "Mapúa students and employees",
+    "how": "Visit the Health Services Department on campus.",
+    "source": "https://sustainability.mapua.edu.ph/SDG3_CampusHealth.aspx",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PH/mariano-marcos-state-university.toml",
+  "name": "Mariano Marcos State University",
+  "country": "PH",
+  "website": "https://www.mmsu.edu.ph/",
+  "offers": [
+   {
+    "name": "University Clinic free medicines",
+    "category": "health",
+    "summary": "Free medicines provided after consultation at the University Clinic, depending on supply on hand.",
+    "who": "MMSU students, faculty, and staff",
+    "how": "Visit the University Clinic Mon-Fri, 7:30 am to 5:00 pm, for a consultation.",
+    "limits": "Given only after consultation, depending on supply on hand. Medical certificate costs PHP 20.",
+    "source": "https://sas.mmsu.edu.ph/services/university-clinic",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PH/saint-louis-university.toml",
+  "name": "Saint Louis University",
+  "country": "PH",
+  "website": "https://www.slu.edu.ph/",
+  "offers": [
+   {
+    "name": "Center for Counseling and Wellness",
+    "category": "health",
+    "summary": "In-person and secure online counseling, psychological first aid, crisis intervention, and psychological testing.",
+    "who": "SLU (Louisian) students",
+    "how": "Schedule an appointment through the CCW online form or via referral.",
+    "source": "https://www.slu.edu.ph/guidance-counseling/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -76119,6 +76770,60 @@
   ]
  },
  {
+  "file": "schools/PH/university-of-santo-tomas.toml",
+  "name": "University of Santo Tomas",
+  "country": "PH",
+  "website": "https://www.ust.edu.ph/",
+  "offers": [
+   {
+    "name": "UST Museum free entrance",
+    "category": "culture",
+    "summary": "Free admission to the UST Museum for Thomasian students presenting their valid ID.",
+    "who": "Thomasian students, faculty, support staff, and alumni with ID",
+    "how": "Present a valid UST ID at the museum entrance during visiting hours.",
+    "limits": "Mon 9:00 a.m.-3:00 p.m., Tue-Fri 8:30 a.m.-4:30 p.m.; closed weekends, breaks, and holidays.",
+    "source": "https://ustmuseum.ust.edu.ph/visitor-info",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PH/university-of-southeastern-philippines.toml",
+  "name": "University of Southeastern Philippines",
+  "country": "PH",
+  "website": "https://www.usep.edu.ph/",
+  "offers": [
+   {
+    "name": "Remote e-library (Turnitin, Grammarly, MyLOFT)",
+    "category": "library",
+    "summary": "Remote access to digital library services including Turnitin, Grammarly, and MyLOFT.",
+    "who": "USeP students",
+    "how": "Access through the USeP e-library services page.",
+    "source": "https://usep.edu.ph/e-library-services/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "ai-tools",
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PH/university-of-southern-mindanao.toml",
   "name": "University of Southern Mindanao",
   "country": "PH",
@@ -76139,6 +76844,49 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PH/university-of-the-east.toml",
+  "name": "University of the East",
+  "country": "PH",
+  "website": "https://www.ue.edu.ph/",
+  "offers": [
+   {
+    "name": "Medical and dental clinics",
+    "category": "health",
+    "summary": "Free consultations and free starter doses of medicine at Manila and Caloocan clinics, plus referrals to UERMMMC.",
+    "who": "UE Manila and Caloocan students",
+    "how": "Visit the Medical and Dental Clinics under the Student Affairs Office.",
+    "source": "https://www.ue.edu.ph/mla/student-affairs-office/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "UERMMMC hospital confinement",
+    "category": "health",
+    "summary": "Free treatment and up to 7 days of confinement including medicines and necessary lab tests when referred to UERMMMC.",
+    "who": "UE student-patients referred by the campus clinic",
+    "how": "Obtain a referral from the UE Medical and Dental Clinics to UERMMMC.",
+    "limits": "Up to seven (7) days of confinement inclusive of medicines and necessary laboratory tests.",
+    "source": "https://www.ue.edu.ph/mla/student-affairs-office/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -76165,6 +76913,100 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PH/university-of-the-philippines-diliman.toml",
+  "name": "University of the Philippines Diliman",
+  "country": "PH",
+  "website": "https://upd.edu.ph/",
+  "offers": [
+   {
+    "name": "Turnitin Draft Coach",
+    "category": "software",
+    "summary": "UP System subscription to Turnitin Draft Coach for MS Word and Google Docs, plus Turnitin via UVLe.",
+    "who": "UP Diliman students with a UP Mail account",
+    "how": "Access via UP Mail in MS Word or Google Docs, or through UVLe course submissions.",
+    "source": "https://mainlib.upd.edu.ph/plagiarism-checker/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Office of Counseling and Guidance",
+    "category": "health",
+    "summary": "Free counseling and psychological assessment services provided by licensed guidance counselors and registered psychologists.",
+    "who": "Officially enrolled UP Diliman students",
+    "how": "Contact or visit the Office of Counseling and Guidance under OVCSA.",
+    "limits": "Psychological testing given as deemed appropriate by the Guidance Services Specialist.",
+    "source": "https://ovcsa.upd.edu.ph/student-services/ocg/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PH/university-of-the-philippines-open-university.toml",
+  "name": "University of the Philippines Open University",
+  "country": "PH",
+  "website": "https://www.upou.edu.ph/",
+  "offers": [
+   {
+    "name": "Microsoft Office 365",
+    "category": "software",
+    "summary": "Access to Microsoft Office 365 online and downloadable desktop apps including Word, Excel, PowerPoint, Teams, and OneDrive.",
+    "who": "All presently enrolled UPOU students",
+    "how": "Request a personal Microsoft Office 365 account via the ICTDO request form link.",
+    "source": "https://ictdo.upou.edu.ph/faq_category/software-and-subscriptions/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PH/xavier-university-ateneo-de-cagayan.toml",
+  "name": "Xavier University – Ateneo de Cagayan",
+  "country": "PH",
+  "website": "http://xu.edu.ph",
+  "offers": [
+   {
+    "name": "Printing, scanning, and photocopying",
+    "category": "printing",
+    "summary": "Free printing, scanning, and photocopying stations at XU Libraries for academic use.",
+    "who": "Currently enrolled Xavier University students",
+    "how": "Visit the library Free Print/Scan/Photocopy Stations; bring your own paper.",
+    "limits": "Maximum 20 pages per day per student; academic use only; students must bring their own paper.",
+    "source": "https://sites.google.com/xu.edu.ph/library/resources-services/free-printing-scanning-photocopying",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "printing"
     ]
    }
   ]
@@ -84115,6 +84957,102 @@
   ]
  },
  {
+  "file": "schools/TH/burapha-university.toml",
+  "name": "Burapha University",
+  "local_name": "มหาวิทยาลัยบูรพา",
+  "country": "TH",
+  "website": "http://www.buu.ac.th/",
+  "offers": [
+   {
+    "name": "Google Workspace for Education Plus",
+    "category": "cloud",
+    "summary": "Official Google Workspace for Education Plus account under @go.buu.ac.th with Gmail, Drive, Docs, Sheets, and Slides.",
+    "who": "Burapha University students and staff",
+    "how": "Log in at google.com using username@go.buu.ac.th and your Computer Center email password.",
+    "source": "https://ict.buu.ac.th/index.php?r=service%2Fgoogle-student",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TH/chiang-mai-university.toml",
+  "name": "Chiang Mai University",
+  "local_name": "มหาวิทยาลัยเชียงใหม่",
+  "country": "TH",
+  "website": "https://www.cmu.ac.th/",
+  "offers": [
+   {
+    "name": "Microsoft 365 Education A3",
+    "category": "software",
+    "summary": "Microsoft 365 Education A3 including Word, Excel, PowerPoint, Outlook, and Teams on web, mobile, and desktop.",
+    "who": "Chiang Mai University students and staff",
+    "how": "Use your CMU account to access Microsoft 365 web, mobile, and desktop apps.",
+    "source": "https://www.itsc.cmu.ac.th/th/serviceview/84d480d6-fdfd-403a-bd58-3941f00464a2",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "CMU EV shuttle bus (รถม่วง)",
+    "category": "transport",
+    "summary": "Free 100% electric campus shuttle buses connecting dorms, faculties, Suan Dok, and Mae Hia campuses.",
+    "who": "Chiang Mai University students and staff",
+    "how": "Board at purple bus stops and track buses live via CMU Mobile app or transit.scmc.cmu.ac.th.",
+    "limits": "Daily: campus 07:00-21:35, Suan Dok 07:00-21:00, Mae Hia 07:00-20:30.",
+    "source": "https://www.cmu.ac.th/th/article/e847872d-7e64-4e62-adcd-480b43e0a9ea",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TH/chiang-rai-rajabhat-university.toml",
+  "name": "Chiang Rai Rajabhat University",
+  "local_name": "มหาวิทยาลัยราชภัฏเชียงราย",
+  "country": "TH",
+  "website": "http://www.crru.ac.th/",
+  "offers": [
+   {
+    "name": "Mental health counseling (CRRU Care)",
+    "category": "health",
+    "summary": "Mental health self-assessment (burnout, stress, resilience) and counseling appointment portal.",
+    "who": "Chiang Rai Rajabhat University students",
+    "how": "Visit care.crru.ac.th/crru_care/ to take a self-assessment or book a counseling appointment.",
+    "source": "https://care.crru.ac.th/crru_care/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TH/chulalongkorn-university.toml",
   "name": "Chulalongkorn University",
   "local_name": "จุฬาลงกรณ์มหาวิทยาลัย",
@@ -84137,6 +85075,234 @@
     },
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "Turnitin plagiarism checker",
+    "category": "software",
+    "summary": "Online plagiarism checking tool that highlights matching text and shows a similarity index for academic writing.",
+    "who": "Students and instructors with a Chula email",
+    "how": "Create a Student account with @student.chula.ac.th using the Class ID and enrollment password from the instructor.",
+    "source": "https://www.car.chula.ac.th/turnitin_th.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TH/kasetsart-university.toml",
+  "name": "Kasetsart University",
+  "local_name": "มหาวิทยาลัยเกษตรศาสตร์",
+  "country": "TH",
+  "website": "https://www.ku.ac.th/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Campus-licensed Microsoft 365 ProPlus for current students across all campuses.",
+    "who": "Current Kasetsart University students and staff across all campuses",
+    "how": "Sign up at https://www.office.com using your @live.ku.th account.",
+    "limits": "For educational use at Kasetsart University only.",
+    "source": "https://download.ku.ac.th/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Campus-licensed Adobe Creative Cloud suite available in Shared Device mode.",
+    "who": "Current Kasetsart University students and staff",
+    "how": "Access using your KU Office365 (@live.ku.th) account.",
+    "limits": "Shared Device licence.",
+    "source": "https://download.ku.ac.th/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "Turnitin plagiarism checker",
+    "category": "software",
+    "summary": "Library plagiarism-checking service for research articles, theses, and academic papers.",
+    "who": "Kasetsart University students, faculty, and staff",
+    "how": "Submit the form of the Sakon Nakhon campus library; login details arrive at your @ku.th email within 3 business days.",
+    "source": "https://lib.csc.ku.ac.th/turnitin/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Student Welfare Fund (accident medical aid)",
+    "category": "health",
+    "summary": "Medical expense assistance fund for students who suffer accidents.",
+    "who": "Current Kasetsart University students",
+    "how": "Submit receipt, medical certificate, student ID copy, and latest KU2 at Student Affairs.",
+    "limits": "Reimbursed according to fund regulation rates.",
+    "source": "https://www.ku.ac.th/th/student-welfare-fund/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TH/khon-kaen-university.toml",
+  "name": "Khon Kaen University",
+  "local_name": "มหาวิทยาลัยขอนแก่น",
+  "country": "TH",
+  "website": "https://www.kku.ac.th/",
+  "offers": [
+   {
+    "name": "Adobe Creative Cloud for Education",
+    "category": "software",
+    "summary": "Free Adobe Creative Cloud apps for graphic design, video editing, and digital media projects.",
+    "who": "Current Khon Kaen University students",
+    "how": "Reserve a license through the KKU software reservation system using your KKU Account.",
+    "limits": "Software license reservation is required.",
+    "source": "https://digital.kku.ac.th/en/licensed-software-en/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "Microsoft 365 & Windows Education",
+    "category": "software",
+    "summary": "Free Microsoft Office Online, Office Professional Desktop, Teams, OneDrive, and Windows Education.",
+    "who": "Current Khon Kaen University students",
+    "how": "Sign in with your KKU Account via the Office of Digital Technology portal.",
+    "source": "https://digital.kku.ac.th/en/licensed-software-en/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Canva Pro",
+    "category": "software",
+    "summary": "Free Canva Pro graphic design platform for presentations, posters, and digital content.",
+    "who": "Current Khon Kaen University students",
+    "how": "Sign in to Canva using your KKU Account and join the Khon Kaen University team.",
+    "source": "https://digital.kku.ac.th/en/licensed-software-en/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "design-media",
+     "business"
+    ]
+   },
+   {
+    "name": "KKU AI Sphere",
+    "category": "ai",
+    "summary": "Free AI services to support learning, research, and productivity.",
+    "who": "Current Khon Kaen University students and staff",
+    "how": "Access via the Office of Digital Technology portal using your KKU Account.",
+    "source": "https://digital.kku.ac.th/en/licensed-software-en/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "Zoom Pro License",
+    "category": "software",
+    "summary": "Free Zoom Pro online meeting licenses via reservation, plus Google Meet and Microsoft Teams.",
+    "who": "Current Khon Kaen University students",
+    "how": "Reserve a Zoom Pro license through the Office of Digital Technology portal.",
+    "limits": "Reservation required.",
+    "source": "https://digital.kku.ac.th/en/licensed-software-en/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Cloud Storage (Google Drive & OneDrive)",
+    "category": "storage",
+    "summary": "Free online storage allocation: 100 GB on Google Drive and 5 GB on Microsoft OneDrive.",
+    "who": "Current Khon Kaen University students",
+    "how": "Sign in with your KKU Account.",
+    "source": "https://digital.kku.ac.th/en/licensed-software-en/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Turnitin plagiarism checker",
+    "category": "software",
+    "summary": "Anti-plagiarism software subscribed by KKU to check academic writing.",
+    "who": "Khon Kaen University students and instructors",
+    "how": "Students submit the Enrollment key request form linked on the library database page.",
+    "source": "https://kkudatabase.kku.ac.th/?p=507",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -84302,6 +85468,78 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Canva License for KMUTNB",
+    "category": "software",
+    "summary": "Free Canva license for students and staff under the @kmutnb.ac.th university email domain.",
+    "who": "KMUTNB students and staff with @kmutnb.ac.th email",
+    "how": "Sign in with KMUTNB SSO on software.kmutnb.ac.th/canva-kmutnb/ to request access, then log in at Canva.com.",
+    "source": "https://software.kmutnb.ac.th/canva-kmutnb/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "design-media",
+     "business"
+    ]
+   },
+   {
+    "name": "MATLAB Campus Wide License",
+    "category": "software",
+    "summary": "MATLAB numerical computing software (offline and online) plus MATLAB Academic Online Training Suite.",
+    "who": "KMUTNB students and staff",
+    "how": "Register and download from Mathworks.com following the KMUTNB manual on software.kmutnb.ac.th/matlab/.",
+    "source": "https://software.kmutnb.ac.th/matlab/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Adobe Creative Cloud",
+    "category": "software",
+    "summary": "Licensed Adobe Creative Cloud apps for Windows/macOS automatically, plus loan-based tablet/phone access.",
+    "who": "KMUTNB students and staff",
+    "how": "Install on Windows/macOS using the university installer; reserve a loan license for smartphones or tablets.",
+    "limits": "Desktop access until graduation; mobile/tablet loans end June 30 for students and depend on availability.",
+    "source": "https://software.kmutnb.ac.th/adobe-kmutnb/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "Mental health counseling (KMUTNB Support Center)",
+    "category": "health",
+    "summary": "Mental health screening, psychological counseling, psychiatrist referrals, and a relaxation corner.",
+    "who": "KMUTNB students and staff",
+    "how": "Check in or book at ksc.kmutnb.ac.th/web/. A psychiatrist sees patients on Fridays, 12:30-15:30.",
+    "limits": "Psychiatrist consultations require prior psychological counseling.",
+    "source": "https://ksc.kmutnb.ac.th/web/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -84378,6 +85616,33 @@
   ]
  },
  {
+  "file": "schools/TH/naresuan-university.toml",
+  "name": "Naresuan University",
+  "local_name": "มหาวิทยาลัยนเรศวร",
+  "country": "TH",
+  "website": "http://www.nu.ac.th",
+  "offers": [
+   {
+    "name": "Canva for Campus",
+    "category": "software",
+    "summary": "Campus-wide Canva for Campus access provided by NU CITCOMS.",
+    "who": "Naresuan University students and staff",
+    "how": "Sign in at https://canva.com following the guide at https://nu.ac.th/canva.",
+    "source": "https://citcoms.office.nu.ac.th/canva-for-campus/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "design-media",
+     "business"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TH/rajamangala-university-of-technology-phra-nakhon.toml",
   "name": "Rajamangala University of Technology, Phra Nakhon",
   "local_name": "มหาวิทยาลัยเทคโนโลยีราชมงคลพระนคร",
@@ -84430,6 +85695,24 @@
      "computing",
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Microsoft Office 365 for Education",
+    "category": "software",
+    "summary": "Cloud-based Microsoft Office 365 for Education account under id_number@rsu.ac.th.",
+    "who": "Rangsit University students and instructors",
+    "how": "Use your id_number@rsu.ac.th account on office.com.",
+    "limits": "Graduating students should back up data to another account.",
+    "source": "https://itsc.rsu.ac.th/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -84456,6 +85739,32 @@
     },
     "groups": [
      "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TH/srinakharinwirot-university.toml",
+  "name": "Srinakharinwirot University",
+  "local_name": "มหาวิทยาลัยศรีนครินทรวิโรฒ",
+  "country": "TH",
+  "website": "http://www.swu.ac.th/",
+  "offers": [
+   {
+    "name": "Mental health counseling (SWU SMILE)",
+    "category": "health",
+    "summary": "Psychological counseling appointment system run by SWU Mental Health Center.",
+    "who": "Srinakharinwirot University students",
+    "how": "Sign in and book a session with a psychologist at swusmile.swu.ac.th.",
+    "source": "https://swusmile.swu.ac.th/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -84632,6 +85941,41 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "Adobe Creative Cloud All Apps",
+    "category": "software",
+    "summary": "Free Adobe Creative Cloud All Apps license (Photoshop, Illustrator, Acrobat Pro, and more), renewed for 1 year.",
+    "who": "SUT students, faculty, and staff with @sut.ac.th email",
+    "how": "Register via the Microsoft Form linked on the announcement using your @sut.ac.th email. Existing users renew automatically.",
+    "limits": "Renewed one year at a time.",
+    "source": "https://ccs.sut.ac.th/index.php?view=article&id=198:adobe-creative-cloud-all-apps-1y-expaug2570&catid=8",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "Google Workspace for Education",
+    "category": "cloud",
+    "summary": "Cloud collaboration suite under @g.sut.ac.th including Gmail, Google Sites, and Google Drive.",
+    "who": "SUT students, faculty, and staff",
+    "how": "Access via @g.sut.ac.th account.",
+    "source": "https://ccs.sut.ac.th/index.php/services/cloud-services/google-workspace-for-education",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -84696,6 +86040,32 @@
   ]
  },
  {
+  "file": "schools/TH/university-of-phayao.toml",
+  "name": "University of Phayao",
+  "local_name": "มหาวิทยาลัยพะเยา",
+  "country": "TH",
+  "website": "http://www.up.ac.th",
+  "offers": [
+   {
+    "name": "Microsoft Office 365",
+    "category": "software",
+    "summary": "University-provided Microsoft Office 365 and Enterprise desktop apps for Mac and Windows.",
+    "who": "University of Phayao students and staff",
+    "how": "Access Office 365 and installation guides via noc.citcoms.up.ac.th/office365/.",
+    "source": "http://noc.citcoms.up.ac.th/office365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TH/university-of-the-thai-chamber-of-commerce.toml",
   "name": "University of the Thai Chamber of Commerce",
   "local_name": "มหาวิทยาลัยหอการค้าไทย",
@@ -84734,6 +86104,152 @@
     },
     "groups": [
      "ai-tools"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TH/vidyasirimedhi-institute-of-science-and-technology.toml",
+  "name": "Vidyasirimedhi Institute of Science and Technology",
+  "local_name": "สถาบันวิทยสิริเมธี",
+  "country": "TH",
+  "website": "https://www.vistec.ac.th/",
+  "offers": [
+   {
+    "name": "OriginPro",
+    "category": "software",
+    "summary": "Data analysis and graphing software network license for scientists and engineers.",
+    "who": "VISTEC students and researchers",
+    "how": "Submit the VISTEC OriginPro network license request form on academic-resources.",
+    "source": "https://www.vistec.ac.th/academic-resources",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "ChemDraw",
+    "category": "software",
+    "summary": "Chemical structure drawing software compatible with Word, PowerPoint, and Illustrator.",
+    "who": "VISTEC students and researchers",
+    "how": "Submit the VISTEC ChemDraw Software Request Form on academic-resources.",
+    "source": "https://www.vistec.ac.th/academic-resources",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "EndNote",
+    "category": "software",
+    "summary": "Reference management software for organizing citations in essays and research articles.",
+    "who": "VISTEC students and researchers",
+    "how": "Submit the EndNote Software Request Form on academic-resources.",
+    "source": "https://www.vistec.ac.th/academic-resources",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "Turnitin",
+    "category": "software",
+    "summary": "Internet-based plagiarism-prevention service to check similarity and improve academic writing.",
+    "who": "VISTEC students and researchers",
+    "how": "Submit the VISTEC Turnitin Request Form on academic-resources.",
+    "source": "https://www.vistec.ac.th/academic-resources",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Gaussian and GaussView",
+    "category": "software",
+    "summary": "Electronic structure and molecular modeling software for Windows and Linux.",
+    "who": "VISTEC students and researchers",
+    "how": "Submit the Gaussian for Windows or Linux Software Request Form on academic-resources.",
+    "source": "https://www.vistec.ac.th/academic-resources",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Grammarly Business",
+    "category": "ai",
+    "summary": "Real-time writing assistant checking spelling, grammar, punctuation, clarity, and tone.",
+    "who": "VISTEC students and staff",
+    "how": "Submit your information via the Grammarly Request Link for the team admin to provision your account.",
+    "source": "https://www.vistec.ac.th/academic-resources",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "ai-tools"
+    ]
+   },
+   {
+    "name": "EdX online learning subscription",
+    "category": "learning",
+    "summary": "Institutional subscription to edX online courses for skill training and professional development.",
+    "who": "VISTEC students and community members",
+    "how": "Used in Leadership & Professional Development courses; other students can email learningcenter@vistec.ac.th.",
+    "source": "https://www.vistec.ac.th/academic-resources",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Research databases (Scopus, SciFinder-n, CSD)",
+    "category": "library",
+    "summary": "Access to Scopus, SciFinder-n with MethodsNow, Cambridge Structural Database, Nature, and RSC journals.",
+    "who": "VISTEC students and researchers",
+    "how": "Use the SciFinder-n and CSD request forms listed on academic-resources.",
+    "source": "https://www.vistec.ac.th/academic-resources",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "books-library"
     ]
    }
   ]

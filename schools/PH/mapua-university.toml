@@ -12,3 +12,13 @@ limits = "Run by a student club, not by the university itself"
 source = "https://www.mapua.edu.ph/zh/student-life/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Medical and dental health services"
+category = "health"
+summary = "Free access to campus medical and dental health services through the Health Services Department."
+who = "Mapúa students and employees"
+how = "Visit the Health Services Department on campus."
+source = "https://sustainability.mapua.edu.ph/SDG3_CampusHealth.aspx"
+checked = 2027-01-02
+found_by = "script"

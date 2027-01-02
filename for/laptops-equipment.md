@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-693 offers · 573 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+700 offers · 580 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 454 schools
 
@@ -632,6 +632,16 @@
 ## South Korea · 1 school
 
 - **Seoul National University**: [Assistive learning equipment](https://www.snu.ac.kr/campuslife/aid/disabled) 🤖
+
+## Spain · 7 schools
+
+- **Autonomous University of Barcelona**: [Laptop loan (Préstec d'ordinadors portàtils)](https://www.uab.cat/ca/biblioteques/prestec-portatils) 🤖
+- **Polytechnic University of Catalonia**: [Hourly laptop loan (Préstec de portàtils per hores)](https://bibliotecnica.upc.edu/en/estudiants/servei-prestec-portatils-hores) 🤖
+- **Polytechnic University of Madrid**: [Laptop self-loan (Autopréstamo de portátiles)](https://www.upm.es/UPM/Bibliotecauniversitaria/bucs/portatiles/) 🤖
+- **Polytechnic University of Valencia**: [Laptop loan (Préstamo de ordenadores portátiles)](https://www.upv.es/entidades/abdc/prestamo-de-portatiles/) 🤖
+- **Universidad Complutense de Madrid**: [Laptop and accessory loan (Préstamo de portátiles)](https://biblioteca.ucm.es/med/portatiles) 🤖
+- **University of Valencia**: [Laptop loan (Préstamo de portátiles)](https://www.uv.es/uvweb/servicio-bibliotecas-documentacion/es/servicios/prestamo/prestamo-portatiles-1285869739744.html) 🤖
+- **University of Zaragoza**: [Laptop loan (Préstamo de portátiles)](https://biblioteca.unizar.es/servicios/prestamo-de-portatiles) 🤖
 
 ## Switzerland · 1 school
 

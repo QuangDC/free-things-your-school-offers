@@ -5970,6 +5970,26 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"ES/autonomous-university-of-barcelona.toml#Laptop loan (Préstec d'ordinadors portàtils)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/autonomous-university-of-barcelona.toml#MATLAB": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ES/autonomous-university-of-barcelona.toml#Microsoft 365 collaboration suite": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ES/autonomous-university-of-madrid.toml#MATLAB Campus license & online training": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/autonomous-university-of-madrid.toml#Microsoft 365 (Office 365)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "ES/ceu-san-pablo-university.toml#Counselling (Gabinete Psicológico)": {
 "result": "free",
 "day": "2026-12-31"
@@ -6010,6 +6030,30 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"ES/polytechnic-university-of-catalonia.toml#Hourly laptop loan (Préstec de portàtils per hores)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/polytechnic-university-of-madrid.toml#Laptop self-loan (Autopréstamo de portátiles)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/polytechnic-university-of-madrid.toml#Microsoft 365 with Copilot": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/polytechnic-university-of-valencia.toml#Campus sports (Deporte en la UPV)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ES/polytechnic-university-of-valencia.toml#Laptop loan (Préstamo de ordenadores portátiles)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/polytechnic-university-of-valencia.toml#Microsoft 365 Education": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "ES/universidad-cardenal-herrera-ceu.toml#Campus gym and fitness classes (Cours dirigés)": {
 "result": "free",
 "day": "2027-01-01"
@@ -6021,6 +6065,14 @@
 "ES/universidad-catolica-san-antonio.toml#UCAM Apps (Google Workspace)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"ES/universidad-complutense-de-madrid.toml#Laptop and accessory loan (Préstamo de portátiles)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/universidad-complutense-de-madrid.toml#Psychological phone support (PsiCall UCM)": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "ES/universidad-complutense-de-madrid.toml#Spanish language course": {
 "result": "free",
@@ -6093,6 +6145,42 @@
 "ES/universitat-oberta-de-catalunya.toml#Keys to Generative AI in ICT course": {
 "result": "free",
 "day": "2026-12-31"
+},
+"ES/university-of-barcelona.toml#IBM SPSS Statistics Premium": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/university-of-barcelona.toml#MATLAB and Simulink": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ES/university-of-granada.toml#MATLAB and Simulink": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ES/university-of-granada.toml#Microsoft Office 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/university-of-valencia.toml#Laptop loan (Préstamo de portátiles)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/university-of-valencia.toml#Microsoft Office 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ES/university-of-valencia.toml#Psychological & legal advice (Asesorías UV)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ES/university-of-zaragoza.toml#Laptop loan (Préstamo de portátiles)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/university-of-zaragoza.toml#Microsoft 365 Education": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "ET/ethiopian-catholic-university-of-saint-thomas-aquinas.toml#Counselling": {
 "result": "listed",
@@ -14180,6 +14268,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"PH/ateneo-de-davao-university.toml#College Wellness and Testing Center": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"PH/ateneo-de-naga-university.toml#Higher Education Health Services": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "PH/benguet-state-university.toml#Clinic starter medicines": {
 "result": "free",
 "day": "2026-12-31"
@@ -14212,6 +14308,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"PH/de-la-salle-college-of-saint-benilde.toml#Adobe Creative Cloud": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"PH/de-la-salle-college-of-saint-benilde.toml#Adobe Express Premium": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "PH/de-la-salle-university-dasmarinas.toml#Campus health care": {
 "result": "free",
 "day": "2026-12-31"
@@ -14219,6 +14323,10 @@
 "PH/general-de-jesus-college.toml#Counselling": {
 "result": "free",
 "day": "2026-12-31"
+},
+"PH/holy-angel-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "PH/holy-angel-university.toml#Printing": {
 "result": "free",
@@ -14228,9 +14336,21 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"PH/mapua-university.toml#Medical and dental health services": {
+"result": "free",
+"day": "2027-01-02"
+},
 "PH/mapua-university.toml#Peer tutoring in graphics (Graphics Club)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"PH/mariano-marcos-state-university.toml#University Clinic free medicines": {
+"result": "free",
+"day": "2027-01-02"
+},
+"PH/saint-louis-university.toml#Center for Counseling and Wellness": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "PH/silliman-university.toml#Hospital Plan health care": {
 "result": "free",
@@ -14264,13 +14384,45 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"PH/university-of-santo-tomas.toml#UST Museum free entrance": {
+"result": "free",
+"day": "2027-01-02"
+},
+"PH/university-of-southeastern-philippines.toml#Remote e-library (Turnitin, Grammarly, MyLOFT)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "PH/university-of-southern-mindanao.toml#Academic tutoring": {
 "result": "listed",
 "day": "2026-12-31"
 },
+"PH/university-of-the-east.toml#Medical and dental clinics": {
+"result": "free",
+"day": "2027-01-02"
+},
+"PH/university-of-the-east.toml#UERMMMC hospital confinement": {
+"result": "free",
+"day": "2027-01-02"
+},
 "PH/university-of-the-philippines-baguio.toml#Counselling and psychological testing": {
 "result": "free",
 "day": "2027-01-01"
+},
+"PH/university-of-the-philippines-diliman.toml#Office of Counseling and Guidance": {
+"result": "free",
+"day": "2027-01-02"
+},
+"PH/university-of-the-philippines-diliman.toml#Turnitin Draft Coach": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"PH/university-of-the-philippines-open-university.toml#Microsoft Office 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"PH/xavier-university-ateneo-de-cagayan.toml#Printing, scanning, and photocopying": {
+"result": "free",
+"day": "2027-01-02"
 },
 "PK/air-university.toml#Interlibrary loan": {
 "result": "free",
@@ -15664,13 +15816,93 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"TH/burapha-university.toml#Google Workspace for Education Plus": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TH/chiang-mai-university.toml#CMU EV shuttle bus (รถม่วง)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"TH/chiang-mai-university.toml#Microsoft 365 Education A3": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TH/chiang-rai-rajabhat-university.toml#Mental health counseling (CRRU Care)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "TH/chulalongkorn-university.toml#CU Shuttle Bus (CU Pop Bus)": {
 "result": "free",
 "day": "2027-01-01"
 },
+"TH/chulalongkorn-university.toml#Turnitin plagiarism checker": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TH/kasetsart-university.toml#Adobe Creative Cloud": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TH/kasetsart-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TH/kasetsart-university.toml#Student Welfare Fund (accident medical aid)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TH/kasetsart-university.toml#Turnitin plagiarism checker": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TH/khon-kaen-university.toml#Adobe Creative Cloud for Education": {
+"result": "free",
+"day": "2027-01-02"
+},
+"TH/khon-kaen-university.toml#Canva Pro": {
+"result": "free",
+"day": "2027-01-02"
+},
+"TH/khon-kaen-university.toml#Cloud Storage (Google Drive & OneDrive)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"TH/khon-kaen-university.toml#KKU AI Sphere": {
+"result": "free",
+"day": "2027-01-02"
+},
+"TH/khon-kaen-university.toml#Microsoft 365 & Windows Education": {
+"result": "free",
+"day": "2027-01-02"
+},
+"TH/khon-kaen-university.toml#Turnitin plagiarism checker": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TH/khon-kaen-university.toml#Zoom Pro License": {
+"result": "free",
+"day": "2027-01-02"
+},
+"TH/king-mongkut-s-university-of-technology-north-bangkok.toml#Adobe Creative Cloud": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TH/king-mongkut-s-university-of-technology-north-bangkok.toml#Canva License for KMUTNB": {
+"result": "free",
+"day": "2027-01-02"
+},
 "TH/king-mongkut-s-university-of-technology-north-bangkok.toml#Google Workspace": {
 "result": "listed",
 "day": "2026-12-31"
+},
+"TH/king-mongkut-s-university-of-technology-north-bangkok.toml#MATLAB Campus Wide License": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TH/king-mongkut-s-university-of-technology-north-bangkok.toml#Mental health counseling (KMUTNB Support Center)": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "TH/king-mongkut-s-university-of-technology-north-bangkok.toml#Microsoft 365": {
 "result": "listed",
@@ -15716,6 +15948,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"TH/naresuan-university.toml#Canva for Campus": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "TH/rajamangala-university-of-technology-phra-nakhon.toml#MATLAB": {
 "result": "free",
 "day": "2027-01-01"
@@ -15724,9 +15960,17 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"TH/rangsit-university.toml#Microsoft Office 365 for Education": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "TH/siam-university.toml#Foxit PDF Editor": {
 "result": "free",
 "day": "2026-12-31"
+},
+"TH/srinakharinwirot-university.toml#Mental health counseling (SWU SMILE)": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "TH/sripatum-university.toml#Psychologist consultation (Counseling Center)": {
 "result": "free",
@@ -15756,9 +16000,17 @@
 "result": "missing",
 "day": "2026-12-31"
 },
+"TH/suranaree-university-of-technology.toml#Adobe Creative Cloud All Apps": {
+"result": "free",
+"day": "2027-01-02"
+},
 "TH/suranaree-university-of-technology.toml#Campus shuttle bus (SUT SMART TRANSIT)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"TH/suranaree-university-of-technology.toml#Google Workspace for Education": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "TH/thammasat-university.toml#Football match tickets (ดูฟรีทุกนัดการแข่งขัน)": {
 "result": "free",
@@ -15772,6 +16024,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"TH/university-of-phayao.toml#Microsoft Office 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "TH/university-of-the-thai-chamber-of-commerce.toml#Canva Pro": {
 "result": "free",
 "day": "2026-12-31"
@@ -15779,6 +16035,38 @@
 "TH/university-of-the-thai-chamber-of-commerce.toml#Copilot": {
 "result": "free",
 "day": "2026-12-31"
+},
+"TH/vidyasirimedhi-institute-of-science-and-technology.toml#ChemDraw": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TH/vidyasirimedhi-institute-of-science-and-technology.toml#EdX online learning subscription": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TH/vidyasirimedhi-institute-of-science-and-technology.toml#EndNote": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TH/vidyasirimedhi-institute-of-science-and-technology.toml#Gaussian and GaussView": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TH/vidyasirimedhi-institute-of-science-and-technology.toml#Grammarly Business": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TH/vidyasirimedhi-institute-of-science-and-technology.toml#OriginPro": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TH/vidyasirimedhi-institute-of-science-and-technology.toml#Research databases (Scopus, SciFinder-n, CSD)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TH/vidyasirimedhi-institute-of-science-and-technology.toml#Turnitin": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "TN/upsat.toml#Counselling (Cellule d’Ecoute et d’Aide Psychologique)": {
 "result": "free",

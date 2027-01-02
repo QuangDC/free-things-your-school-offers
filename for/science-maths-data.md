@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-571 offers · 329 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+578 offers · 335 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -438,10 +438,14 @@
 - **Dankook University**: [MATLAB & Simulink](https://dankook.ac.kr/web/it4u/-20) 🤖
 - **Seoul National University**: [SPSS](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [SAS](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [Stata](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [MATLAB](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [ChemDraw](https://www.snu.ac.kr/campuslife/aid/it) 🤖
 
-## Spain · 2 schools
+## Spain · 6 schools
 
+- **Autonomous University of Barcelona**: [MATLAB](https://www.uab.cat/web/serveis-dtic/matlab-1345826750494.html?cid=1345826750494&d=Touch&detid=1345838118031&pagename=w-DTIC%2FPage%2FTemplatePageServeiDTICDetalle_WAI) 🤖
+- **Autonomous University of Madrid**: [MATLAB Campus license & online training](https://www.uam.es/uam/tecnologias-informacion/servicios/licencia-matlab) 🤖
 - **Universidad de León**: [MATLAB online training](https://sic.unileon.es/software/software-matlab/) 🤖
 - **Universidad de Navarra**: [MATLAB](https://www.unav.edu/web/it/alumnos) 🤖, [Maple](https://www.unav.edu/web/it/alumnos) 🤖
+- **University of Barcelona**: [MATLAB and Simulink](https://www.ub.edu/informaticapersonal/programari/matlab-per-estudiants/) 🤖, [IBM SPSS Statistics Premium](https://www.ub.edu/informaticapersonal/programari/ibm-spss-statistics-premium-per-estudiants/) 🤖
+- **University of Granada**: [MATLAB and Simulink](https://deiit.ugr.es/informacion/noticias/matlab-gratis) 🤖
 
 ## Sweden · 4 schools
 
@@ -456,9 +460,11 @@
 - **University of Teacher Education in Special Needs (HfH)**: [SPSS Statistics](https://www.hfh.ch/studierendenportal/werkzeuge/software) 🤖
 - **Universität Luzern**: [Qualtrics](https://it-help.unilu.ch/de_DE/software-catalog) 🤖
 
-## Thailand · 1 school
+## Thailand · 3 schools
 
+- **King Mongkut's University of Technology North Bangkok**: [MATLAB Campus Wide License](https://software.kmutnb.ac.th/matlab/) 🤖
 - **Rajamangala University of Technology, Phra Nakhon**: [MATLAB](https://arit.rmutp.ac.th/matlab/) 🤖
+- **Vidyasirimedhi Institute of Science and Technology**: [ChemDraw](https://www.vistec.ac.th/academic-resources) 🤖
 
 ## Türkiye · 3 schools
 

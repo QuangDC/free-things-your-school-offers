@@ -1,0 +1,36 @@
+name = "Polytechnic University of Valencia"
+local_name = "Universitat Politècnica de València"
+country = "ES"
+website = "https://www.upv.es"
+
+[[offers]]
+name = "Microsoft 365 Education"
+category = "software"
+summary = "Microsoft 365 Education license for the UPV university community."
+who = "UPV students and staff"
+how = "Access via ASIC's Microsoft 365 services portal."
+source = "https://www.upv.es/entidades/asic/servicios-basados-office365/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop loan (Préstamo de ordenadores portátiles)"
+category = "hardware"
+summary = "Library laptop loans exclusively for UPV degree students."
+who = "UPV undergraduate, master's and doctoral students"
+how = "Fill out the terms form once per academic year, then reserve a model in PoliBuscador."
+limits = "7-day loan, auto-renews up to 1 month max; collect within 2 days in person at Central, Alcoy or Gandia library."
+source = "https://www.upv.es/entidades/abdc/prestamo-de-portatiles/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Campus sports (Deporte en la UPV)"
+category = "health"
+summary = "Automatic free sports membership with access to facilities, booking 8 days ahead, activities and sports schools."
+who = "UPV students and staff"
+how = "Automatic with no extra sign-up; check enrollment deadlines for each program."
+limits = "Facility booking up to 8 days in advance; some paid activities have reduced fees."
+source = "https://www.upv.es/entidades/ad/deporte-en-la-upv-2/"
+checked = 2027-01-02
+found_by = "script"

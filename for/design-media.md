@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-350 offers · 291 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+359 offers · 297 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -351,8 +351,9 @@
 - **ESAN University**: [Sports and art workshops (Talleres de arte y deporte)](https://www.ue.edu.pe/pregrado/vida-en-esan/oficina-de-actividades-de-deporte-y-arte) 🤖
 - **Universidad de Lima**: [Art workshops (Talleres Artísticos)](https://www.ulima.edu.pe/internacional/para-alumnos-extranjeros) 🤖
 
-## Philippines · 1 school
+## Philippines · 2 schools
 
+- **De La Salle-College of Saint Benilde**: [Adobe Express Premium](https://www.benilde.edu.ph/first-in-the-philippines-benilde-joins-global-network-of-adobe-creative-campuses/) 🤖, [Adobe Creative Cloud](https://www.benilde.edu.ph/first-in-the-philippines-benilde-joins-global-network-of-adobe-creative-campuses/) 🤖
 - **University of San Agustin**: [Canva for Education](https://usa.edu.ph/faqs/) 🤖
 
 ## Switzerland · 1 school
@@ -363,8 +364,13 @@
 
 - **I-Shou University**: [Adobe Firefly](https://www.isu.edu.tw/page/mQVguHhVcYD6) 🤖, [Adobe Creative Cloud](https://www.isu.edu.tw/page/mQVguHhVcYD6) 🤖
 
-## Thailand · 1 school
+## Thailand · 6 schools
 
+- **Kasetsart University**: [Adobe Creative Cloud](https://download.ku.ac.th/) 🤖
+- **Khon Kaen University**: [Adobe Creative Cloud for Education](https://digital.kku.ac.th/en/licensed-software-en/) 🤖, [Canva Pro](https://digital.kku.ac.th/en/licensed-software-en/) 🤖
+- **King Mongkut's University of Technology North Bangkok**: [Canva License for KMUTNB](https://software.kmutnb.ac.th/canva-kmutnb/) 🤖, [Adobe Creative Cloud](https://software.kmutnb.ac.th/adobe-kmutnb/) 🤖
+- **Naresuan University**: [Canva for Campus](https://citcoms.office.nu.ac.th/canva-for-campus/) 🤖
+- **Suranaree University of Technology**: [Adobe Creative Cloud All Apps](https://ccs.sut.ac.th/index.php?view=article&id=198:adobe-creative-cloud-all-apps-1y-expaug2570&catid=8) 🤖
 - **University of the Thai Chamber of Commerce**: [Canva Pro](https://www.utcc.ac.th/get-canva-pro-ai-copilot-utcc/) 🤖
 
 ## Vietnam · 2 schools

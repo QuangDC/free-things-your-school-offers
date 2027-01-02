@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-512 offers · 486 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+513 offers · 487 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -592,8 +592,9 @@
 - **Chung Hua University**: [Shuttle to Hsinchu Station (免費專車)](https://www.chu.edu.tw/p/412-1000-522.php?Lang=zh-tw) 🤖
 - **National United University**: [Inter-campus shuttle bus (免費接駁專車)](https://www.nuu.edu.tw/p/412-1000-82.php?Lang=zh-tw) 🤖
 
-## Thailand · 4 schools
+## Thailand · 5 schools
 
+- **Chiang Mai University**: [CMU EV shuttle bus (รถม่วง)](https://www.cmu.ac.th/th/article/e847872d-7e64-4e62-adcd-480b43e0a9ea) 🤖
 - **Chulalongkorn University**: [CU Shuttle Bus (CU Pop Bus)](https://www.chula.ac.th/about/green-university/cu-shuttle-bus/) 🤖
 - **Stamford International University**: [Campus shuttle bus](https://www.stamford.edu/campus-life/) 🤖, [Airport transfer service](https://www.stamford.edu/campus-life/international-students/accommodations-arrival/) 🤖
 - **Suranaree University of Technology**: [Campus shuttle bus (SUT SMART TRANSIT)](https://www.sut.ac.th/international/life-at-sut/) 🤖

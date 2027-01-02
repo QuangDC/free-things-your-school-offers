@@ -1,0 +1,25 @@
+name = "Chiang Mai University"
+local_name = "มหาวิทยาลัยเชียงใหม่"
+country = "TH"
+website = "https://www.cmu.ac.th/"
+
+[[offers]]
+name = "Microsoft 365 Education A3"
+category = "software"
+summary = "Microsoft 365 Education A3 including Word, Excel, PowerPoint, Outlook, and Teams on web, mobile, and desktop."
+who = "Chiang Mai University students and staff"
+how = "Use your CMU account to access Microsoft 365 web, mobile, and desktop apps."
+source = "https://www.itsc.cmu.ac.th/th/serviceview/84d480d6-fdfd-403a-bd58-3941f00464a2"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "CMU EV shuttle bus (รถม่วง)"
+category = "transport"
+summary = "Free 100% electric campus shuttle buses connecting dorms, faculties, Suan Dok, and Mae Hia campuses."
+who = "Chiang Mai University students and staff"
+how = "Board at purple bus stops and track buses live via CMU Mobile app or transit.scmc.cmu.ac.th."
+limits = "Daily: campus 07:00-21:35, Suan Dok 07:00-21:00, Mae Hia 07:00-20:30."
+source = "https://www.cmu.ac.th/th/article/e847872d-7e64-4e62-adcd-480b43e0a9ea"
+checked = 2027-01-02
+found_by = "script"

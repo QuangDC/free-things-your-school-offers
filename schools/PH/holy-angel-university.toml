@@ -12,3 +12,13 @@ limits = "Dot matrix printers only; users must provide their own paper."
 source = "https://www.hau.edu.ph/universitylibrary/facilities"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Institutional Microsoft 365 account for university email, document creation, and collaboration tools."
+who = "Holy Angel University students"
+how = "Retrieve Microsoft 365 username and password from the Campus++ Student Portal."
+source = "https://www.hau.edu.ph/services/newstudent-guide"
+checked = 2027-01-02
+found_by = "script"

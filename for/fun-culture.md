@@ -3,7 +3,7 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-238 offers · 196 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+239 offers · 197 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -264,9 +264,10 @@
 - **ESAN University**: [Sports and art workshops (Talleres de arte y deporte)](https://www.ue.edu.pe/pregrado/vida-en-esan/oficina-de-actividades-de-deporte-y-arte) 🤖
 - **Universidad de Lima**: [Art workshops (Talleres Artísticos)](https://www.ulima.edu.pe/internacional/para-alumnos-extranjeros) 🤖
 
-## Philippines · 1 school
+## Philippines · 2 schools
 
 - **Central Luzon State University**: [Tennis court](https://clsu.edu.ph/about-us/campus-life) 🤖
+- **University of Santo Tomas**: [UST Museum free entrance](https://ustmuseum.ust.edu.ph/visitor-info) 🤖
 
 ## Russia · 3 schools
 

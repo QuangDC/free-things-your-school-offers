@@ -3,7 +3,7 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-166 offers · 155 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+167 offers · 156 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -203,6 +203,10 @@
 
 - **Ewha Womans University**: [Legal help](http://www.ewha.ac.kr/ewhaen/life/counseling.do) 🤖
 - **Hanyang Cyber University**: [Legal help (재학생법률상담)](https://www.hycu.ac.kr/user/unGdLife/go/welfare/index.do) 🤖
+
+## Spain · 1 school
+
+- **University of Valencia**: [Psychological & legal advice (Asesorías UV)](https://www.uv.es/uvweb/estudiants-uv/es/vivir-universidad/asesorias-estudiantes/asesoria-psicologica-1285852858523.html) 🤖
 
 ## Switzerland · 2 schools
 

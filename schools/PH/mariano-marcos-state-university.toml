@@ -1,0 +1,14 @@
+name = "Mariano Marcos State University"
+country = "PH"
+website = "https://www.mmsu.edu.ph/"
+
+[[offers]]
+name = "University Clinic free medicines"
+category = "health"
+summary = "Free medicines provided after consultation at the University Clinic, depending on supply on hand."
+who = "MMSU students, faculty, and staff"
+how = "Visit the University Clinic Mon-Fri, 7:30 am to 5:00 pm, for a consultation."
+limits = "Given only after consultation, depending on supply on hand. Medical certificate costs PHP 20."
+source = "https://sas.mmsu.edu.ph/services/university-clinic"
+checked = 2027-01-02
+found_by = "script"

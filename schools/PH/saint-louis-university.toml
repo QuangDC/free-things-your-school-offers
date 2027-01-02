@@ -1,0 +1,13 @@
+name = "Saint Louis University"
+country = "PH"
+website = "https://www.slu.edu.ph/"
+
+[[offers]]
+name = "Center for Counseling and Wellness"
+category = "health"
+summary = "In-person and secure online counseling, psychological first aid, crisis intervention, and psychological testing."
+who = "SLU (Louisian) students"
+how = "Schedule an appointment through the CCW online form or via referral."
+source = "https://www.slu.edu.ph/guidance-counseling/"
+checked = 2027-01-02
+found_by = "script"

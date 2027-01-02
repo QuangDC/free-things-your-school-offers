@@ -1,0 +1,14 @@
+name = "Naresuan University"
+local_name = "มหาวิทยาลัยนเรศวร"
+country = "TH"
+website = "http://www.nu.ac.th"
+
+[[offers]]
+name = "Canva for Campus"
+category = "software"
+summary = "Campus-wide Canva for Campus access provided by NU CITCOMS."
+who = "Naresuan University students and staff"
+how = "Sign in at https://canva.com following the guide at https://nu.ac.th/canva."
+source = "https://citcoms.office.nu.ac.th/canva-for-campus/"
+checked = 2027-01-02
+found_by = "script"

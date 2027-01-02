@@ -1,0 +1,14 @@
+name = "University of Phayao"
+local_name = "มหาวิทยาลัยพะเยา"
+country = "TH"
+website = "http://www.up.ac.th"
+
+[[offers]]
+name = "Microsoft Office 365"
+category = "software"
+summary = "University-provided Microsoft Office 365 and Enterprise desktop apps for Mac and Windows."
+who = "University of Phayao students and staff"
+how = "Access Office 365 and installation guides via noc.citcoms.up.ac.th/office365/."
+source = "http://noc.citcoms.up.ac.th/office365/"
+checked = 2027-01-02
+found_by = "script"

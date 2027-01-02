@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-2609 offers · 1985 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+2624 offers · 1999 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -2029,18 +2029,25 @@
 - **Universidad Ricardo Palma**: [Medical centre care (Centro Médico URP)](https://www.urp.edu.pe/oficinas/oficina-de-bienestar-universitario/) 🤖
 - **Universidad Señor de Sipán**: [Accident insurance (Seguro de Accidentes Personales)](https://www.uss.edu.pe/acompanamiento-estudiante) 🤖
 
-## Philippines · 10 schools
+## Philippines · 17 schools
 
+- **Ateneo de Davao University**: [College Wellness and Testing Center](https://www.addu.edu.ph/guidance-and-counseling/) 🤖
+- **Ateneo de Naga University**: [Higher Education Health Services](https://www.adnu.edu.ph/health-services/) 🤖
 - **Benguet State University**: [Clinic starter medicines](https://bsu.edu.ph/university-health-services/) 🤖
 - **Central Philippines State University**: [Health consultation](https://cpsu.edu.ph/facilities) 🤖, [Clinic medicines](https://cpsu.edu.ph/facilities) 🤖
 - **Chinese General Hospital Colleges**: [Medical and dental consultations](https://www.cghc.edu.ph/student-affairs) 🤖
 - **De La Salle University – Dasmariñas**: [Campus health care](https://www.dlsud.edu.ph/student-life/student-support/health-wellness) 🤖
 - **General de Jesus College**: [Counselling](https://gendejesus.edu.ph/guidance-office/) 🤖
 - **La Salle University**: [Counselling](https://lsu.edu.ph/ccc) 🤖
+- **Mapúa University**: [Medical and dental health services](https://sustainability.mapua.edu.ph/SDG3_CampusHealth.aspx) 🤖
+- **Mariano Marcos State University**: [University Clinic free medicines](https://sas.mmsu.edu.ph/services/university-clinic) 🤖
+- **Saint Louis University**: [Center for Counseling and Wellness](https://www.slu.edu.ph/guidance-counseling/) 🤖
 - **Silliman University**: [Hospital Plan health care](https://su.edu.ph/student-manual/student-services/) 🤖
 - **University of Batangas**: [Counseling and Psychological Wellness Center (CoPWell)](https://ub.edu.ph/counseling-and-psychological-wellness-center-department/) 🤖
 - **University of Northern Philippines**: [Medical and dental services](https://unp.edu.ph/medical-services/) 🤖
+- **University of the East**: [Medical and dental clinics](https://www.ue.edu.ph/mla/student-affairs-office/) 🤖, [UERMMMC hospital confinement](https://www.ue.edu.ph/mla/student-affairs-office/) 🤖
 - **University of the Philippines Baguio**: [Counselling and psychological testing](https://www.upb.edu.ph/office-of-student-affairs/office-of-counseling-and-guidance/) 🤖
+- **University of the Philippines Diliman**: [Office of Counseling and Guidance](https://ovcsa.upd.edu.ph/student-services/ocg/) 🤖
 
 ## Poland · 9 schools
 
@@ -2192,15 +2199,18 @@
 - **Sungwoon University**: [Career counselling](http://sw.ac.kr/sw/service/center.do) 🤖
 - **Tongwon College**: [Counselling (심리상담)](http://www.tw.ac.kr/contents/contents.do?ciIdx=506&menuId=1894) 🤖, [Learning counselling (학습상담)](http://www.tw.ac.kr/contents/contents.do?ciIdx=506&menuId=1894) 🤖, [Career counselling (진로상담)](http://www.tw.ac.kr/contents/contents.do?ciIdx=506&menuId=1894) 🤖
 
-## Spain · 7 schools
+## Spain · 10 schools
 
 - **CEU San Pablo University**: [Counselling (Gabinete Psicológico)](https://www.uspceu.com/conocenos/campus-e-instalaciones) 🤖
 - **Cinema and Audiovisual School of Catalonia**: [Counselling](https://escac.com/en/community/student-services-and-support/) 🤖
 - **ESADE Business & Law School**: [Psychological counselling (PACS)](https://www.esade.edu/en/learning-innovation/psychological-and-counselling-service-pacs) 🤖, [Wellbeing Days](https://www.esade.edu/en/learning-innovation/psychological-and-counselling-service-pacs) 🤖
 - **GBSB Global Business School**: [Entrepreneurship counselling sessions](https://www.global-business-school.org/entrepreneurship-center/) 🤖
+- **Polytechnic University of Valencia**: [Campus sports (Deporte en la UPV)](https://www.upv.es/entidades/ad/deporte-en-la-upv-2/) 🤖
 - **Universidad Cardenal Herrera-CEU**: [Campus gym and fitness classes (Cours dirigés)](https://www.uchceu.es/fr/campus-life/sports) 🤖
+- **Universidad Complutense de Madrid**: [Psychological phone support (PsiCall UCM)](https://psicall.ucm.es/) 🤖
 - **Universidad de Cádiz**: [Psychological support (Servicio de Atención Psicológica)](https://sap.uca.es/) 🤖
 - **Universidad San Jorge**: [Psychoeducational counselling (SOAP)](https://www.usj.es/vive-campus/atencion-personalizada/servicio-de-orientacion-y-atencion-psicoeducativa) 🤖
+- **University of Valencia**: [Psychological & legal advice (Asesorías UV)](https://www.uv.es/uvweb/estudiants-uv/es/vivir-universidad/asesorias-estudiantes/asesoria-psicologica-1285852858523.html) 🤖
 
 ## Sri Lanka · 2 schools
 
@@ -2244,8 +2254,12 @@
 - **Kampala International University in Tanzania**: [Counselling](https://kiut.ac.tz/students/students_life/counseling_and_guidance_services) 🤖
 - **University of Dar Es Salaam**: [Counselling Unit](http://www.udsm.ac.tz/counselling-unit) 🤖
 
-## Thailand · 1 school
+## Thailand · 5 schools
 
+- **Chiang Rai Rajabhat University**: [Mental health counseling (CRRU Care)](https://care.crru.ac.th/crru_care/) 🤖
+- **Kasetsart University**: [Student Welfare Fund (accident medical aid)](https://www.ku.ac.th/th/student-welfare-fund/) 🤖
+- **King Mongkut's University of Technology North Bangkok**: [Mental health counseling (KMUTNB Support Center)](https://ksc.kmutnb.ac.th/web/) 🤖
+- **Srinakharinwirot University**: [Mental health counseling (SWU SMILE)](https://swusmile.swu.ac.th/) 🤖
 - **Sripatum University**: [University Infirmary (SPU Health Centre)](https://spuic.spu.ac.th/community/student-services/) 🤖, [Psychologist consultation (Counseling Center)](https://spuic.spu.ac.th/community/student-services/) 🤖
 
 ## Tunisia · 1 school

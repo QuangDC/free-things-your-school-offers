@@ -12,3 +12,24 @@ limits = "One of two free courses at semester start, levels A1–B2. No ECTS cre
 source = "https://www.ucm.es/english/free-spanish-course"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Laptop and accessory loan (Préstamo de portátiles)"
+category = "hardware"
+summary = "The Faculty of Medicine Library lends laptops, mice and chargers for study, research and academic work."
+who = "UCM students with valid accreditation"
+how = "Request at the Faculty of Medicine Library; no sanctions or overdue loans allowed."
+limits = "In-room loan: max 12 hours (return 30 min before closing). Home loan: max 7 days."
+source = "https://biblioteca.ucm.es/med/portatiles"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Psychological phone support (PsiCall UCM)"
+category = "health"
+summary = "Remote psychological support service by phone and email for UCM students and residents of affiliated halls."
+who = "UCM students and affiliated hall residents"
+how = "Call 91 394 5200 or email psicall@ucm.es."
+source = "https://psicall.ucm.es/"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,36 @@
+name = "University of Valencia"
+local_name = "Universitat de València"
+country = "ES"
+website = "https://www.uv.es"
+
+[[offers]]
+name = "Microsoft Office 365"
+category = "software"
+summary = "Install Microsoft Office 365 apps on personal devices for free under UV's agreement with Microsoft."
+who = "UV students and staff"
+how = "Register on the Microsoft Office 365 portal with your official UV email and set a separate password."
+source = "https://www.uv.es/uvweb/servicio-informatica/es/lista-videos/office-365-uv-1285901954410/Recurs.html?id=1286047709177"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop loan (Préstamo de portátiles)"
+category = "hardware"
+summary = "Borrow laptops from UV libraries for 15 days, renewable up to 6 times."
+who = "UV university card holders"
+how = "Request at library desks with ID or reserve in the Trobes catalog."
+limits = "15 days, up to 6 renewals; must be collected in person with ID."
+source = "https://www.uv.es/uvweb/servicio-bibliotecas-documentacion/es/servicios/prestamo/prestamo-portatiles-1285869739744.html"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Psychological & legal advice (Asesorías UV)"
+category = "health"
+summary = "Free psychological counselling (2 initial + 4 follow-up sessions) and legal advice run by Sedi and UV's Psychology Clinic."
+who = "UV students"
+how = "Request through the Servei d'Informació i Dinamització (Sedi)."
+limits = "Up to 6 subsidized psychological sessions (2 initial + 4 assistance)."
+source = "https://www.uv.es/uvweb/estudiants-uv/es/vivir-universidad/asesorias-estudiantes/asesoria-psicologica-1285852858523.html"
+checked = 2027-01-02
+found_by = "script"

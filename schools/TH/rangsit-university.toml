@@ -13,3 +13,14 @@ limits = "For educational use."
 source = "https://itsc.rsu.ac.th/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Office 365 for Education"
+category = "software"
+summary = "Cloud-based Microsoft Office 365 for Education account under id_number@rsu.ac.th."
+who = "Rangsit University students and instructors"
+how = "Use your id_number@rsu.ac.th account on office.com."
+limits = "Graduating students should back up data to another account."
+source = "https://itsc.rsu.ac.th/"
+checked = 2027-01-02
+found_by = "script"

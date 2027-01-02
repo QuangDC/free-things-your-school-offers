@@ -3,7 +3,7 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-293 offers · 267 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+296 offers · 270 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -330,8 +330,11 @@
 - **University of Fribourg**: [JMP](https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html) 🤖
 - **Universität Luzern**: [Qualtrics](https://it-help.unilu.ch/de_DE/software-catalog) 🤖
 
-## Thailand · 1 school
+## Thailand · 4 schools
 
+- **Khon Kaen University**: [Canva Pro](https://digital.kku.ac.th/en/licensed-software-en/) 🤖
+- **King Mongkut's University of Technology North Bangkok**: [Canva License for KMUTNB](https://software.kmutnb.ac.th/canva-kmutnb/) 🤖
+- **Naresuan University**: [Canva for Campus](https://citcoms.office.nu.ac.th/canva-for-campus/) 🤖
 - **University of the Thai Chamber of Commerce**: [Canva Pro](https://www.utcc.ac.th/get-canva-pro-ai-copilot-utcc/) 🤖
 
 ## Ukraine · 1 school

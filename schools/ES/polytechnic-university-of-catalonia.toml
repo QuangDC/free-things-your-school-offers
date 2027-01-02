@@ -1,0 +1,15 @@
+name = "Polytechnic University of Catalonia"
+local_name = "Universitat Politècnica de Catalunya"
+country = "ES"
+website = "https://www.upc.edu"
+
+[[offers]]
+name = "Hourly laptop loan (Préstec de portàtils per hores)"
+category = "hardware"
+summary = "Borrow laptops at UPC libraries to work inside the library."
+who = "UPC undergraduate, master's and doctoral students"
+how = "Request at the lending desk of participating UPC libraries."
+limits = "Up to 4 renewals if there is no waiting list and within the loan term."
+source = "https://bibliotecnica.upc.edu/en/estudiants/servei-prestec-portatils-hores"
+checked = 2027-01-02
+found_by = "script"

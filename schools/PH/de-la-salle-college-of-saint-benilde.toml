@@ -1,0 +1,24 @@
+name = "De La Salle-College of Saint Benilde"
+country = "PH"
+website = "https://www.benilde.edu.ph/"
+
+[[offers]]
+name = "Adobe Express Premium"
+category = "software"
+summary = "Full access to Adobe Express Premium for posters, presentations, social media assets, and generative AI designs."
+who = "All Benilde students and faculty"
+how = "Provided under Benilde's Adobe Creative Campus network using institutional access."
+source = "https://www.benilde.edu.ph/first-in-the-philippines-benilde-joins-global-network-of-adobe-creative-campuses/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Direct access to full Adobe Creative Cloud applications plus Adobe-certified digital badges and training webinars."
+who = "Students in SACP, SED, SNMA, BS-GDD, and BAPDST programs"
+how = "Provided directly through Benilde's Adobe Creative Campus designation."
+limits = "Limited to SACP, SED, SNMA, BS-GDD, and BAPDST students."
+source = "https://www.benilde.edu.ph/first-in-the-philippines-benilde-joins-global-network-of-adobe-creative-campuses/"
+checked = 2027-01-02
+found_by = "script"

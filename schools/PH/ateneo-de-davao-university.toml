@@ -1,0 +1,13 @@
+name = "Ateneo de Davao University"
+country = "PH"
+website = "http://www.addu.edu.ph/"
+
+[[offers]]
+name = "College Wellness and Testing Center"
+category = "health"
+summary = "Individual counseling, group sessions, psychological testing, career assessments, and wellness programs."
+who = "Ateneo de Davao college students"
+how = "Visit or schedule an appointment with the College Wellness and Testing Center (CWTC)."
+source = "https://www.addu.edu.ph/guidance-and-counseling/"
+checked = 2027-01-02
+found_by = "script"

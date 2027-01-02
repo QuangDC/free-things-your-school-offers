@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-149 offers · 134 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+153 offers · 138 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -190,6 +190,10 @@
 
 - **NLA University College**: [Microsoft Copilot](https://www.nla.no/en/for-students/it-services-and-tools/tools-in-student-life) 🤖, [Sikt KI](https://www.nla.no/en/for-students/it-services-and-tools/tools-in-student-life) 🤖
 
+## Philippines · 1 school
+
+- **University of Southeastern Philippines**: [Remote e-library (Turnitin, Grammarly, MyLOFT)](https://usep.edu.ph/e-library-services/) 🤖
+
 ## Portugal · 1 school
 
 - **Universidade do Porto**: [Google Gemini for Education](https://www.up.pt/portal/pt/updigital/software/sistemas-inteligencia-artificial-generativa/) 🤖, [Microsoft Copilot](https://www.up.pt/portal/en/updigital/software/generative-artificial-intelligence-systems/) 🤖, [IAedu](https://www.up.pt/portal/en/updigital/software/generative-artificial-intelligence-systems/) 🤖
@@ -198,8 +202,9 @@
 
 - **University of the Free State**: [Grammarly](https://www.ufs.ac.za/centreforgraduatesupport/postgraduate-resources) 🤖
 
-## Spain · 1 school
+## Spain · 2 schools
 
+- **Polytechnic University of Madrid**: [Microsoft 365 with Copilot](https://www.upm.es/serviciosdigitales/microsoft-365) 🤖
 - **Universitat Oberta de Catalunya**: [Gemini](https://www.uoc.edu/en/studies/bachelors-degrees/bachelors-degree-software-development-testing) 🤖
 
 ## Sweden · 3 schools
@@ -217,9 +222,11 @@
 - **Feng Chia University**: [Copilot Chat](https://its.fcu.edu.tw/m365o365) 🤖
 - **I-Shou University**: [Microsoft Copilot](https://www.isu.edu.tw/page/mQVguHhVcYD6) 🤖, [Adobe Firefly](https://www.isu.edu.tw/page/mQVguHhVcYD6) 🤖
 
-## Thailand · 1 school
+## Thailand · 3 schools
 
+- **Khon Kaen University**: [KKU AI Sphere](https://digital.kku.ac.th/en/licensed-software-en/) 🤖
 - **University of the Thai Chamber of Commerce**: [Copilot](https://www.utcc.ac.th/get-canva-pro-ai-copilot-utcc/) 🤖
+- **Vidyasirimedhi Institute of Science and Technology**: [Grammarly Business](https://www.vistec.ac.th/academic-resources) 🤖
 
 ## Vietnam · 1 school
 

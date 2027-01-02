@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1573 offers · 1330 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1589 offers · 1343 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1367,9 +1367,11 @@
 
 - **Private University of the North**: [Microsoft 365](https://www.upn.edu.pe/plataformas-digitales) 🤖
 
-## Philippines · 1 school
+## Philippines · 3 schools
 
+- **Holy Angel University**: [Microsoft 365](https://www.hau.edu.ph/services/newstudent-guide) 🤖
 - **University of San Agustin**: [Microsoft 365](https://usa.edu.ph/faqs/how-can-i-get-a-microsoft-365-account-for-education/) 🤖
+- **University of the Philippines Open University**: [Microsoft Office 365](https://ictdo.upou.edu.ph/faq_category/software-and-subscriptions/) 🤖
 
 ## Poland · 6 schools
 
@@ -1446,12 +1448,19 @@
 - **Seoul National University**: [Microsoft Office](https://www.snu.ac.kr/campuslife/aid/it) 🤖
 - **Suwon University**: [Microsoft 365](https://ici.suwon.ac.kr/index.html?menuno=341) 🤖, [OneDrive](https://ici.suwon.ac.kr/index.html?menuno=341) 🤖
 
-## Spain · 4 schools
+## Spain · 11 schools
 
+- **Autonomous University of Barcelona**: [Microsoft 365 collaboration suite](https://www.uab.cat/web/serveis-dtic/correu-i-eines-de-col-laboracio-1345826750494.html?cid=1345826750494&d=Touch&detid=1345844944092&pagename=w-DTIC%2FPage%2FTemplatePageServeiDTICDetalle_WAI) 🤖
+- **Autonomous University of Madrid**: [Microsoft 365 (Office 365)](https://www.uam.es/uam/tecnologias-informacion/servicios/office-365) 🤖
 - **Florida Universitaria**: [Microsoft 365](https://www.floridauniversitaria.es/conocenos/campus-y-vida-universitaria/ventajas/) 🤖
+- **Polytechnic University of Madrid**: [Microsoft 365 with Copilot](https://www.upm.es/serviciosdigitales/microsoft-365) 🤖
+- **Polytechnic University of Valencia**: [Microsoft 365 Education](https://www.upv.es/entidades/asic/servicios-basados-office365/) 🤖
 - **Universidad de Burgos**: [Microsoft Azure for Education](https://www.ubu.es/servicio-de-informatica-y-comunicaciones/catalogo-de-servicios/software-tu-disposicion/software-disposicion-de-la-comunidad-universitaria) 🤖
 - **Universidad de Navarra**: [Microsoft 365](https://www.unav.edu/web/it/alumnos) 🤖
 - **Universitat Internacional de Catalunya**: [Microsoft 365](https://www.uic.es/en/university/services/advantages-and-discounts/microsoft-office-365) 🤖
+- **University of Granada**: [Microsoft Office 365](https://csirc.ugr.es/informacion/servicios/office365) 🤖
+- **University of Valencia**: [Microsoft Office 365](https://www.uv.es/uvweb/servicio-informatica/es/lista-videos/office-365-uv-1285901954410/Recurs.html?id=1286047709177) 🤖
+- **University of Zaragoza**: [Microsoft 365 Education](https://sicuz.unizar.es/soporte-equipamiento-puesto-de-trabajo/gestion-de-software-corporativo/software-para-estudiantes) 🤖
 
 ## Sri Lanka · 1 school
 
@@ -1489,13 +1498,17 @@
 - **National Yunlin University of Science and Technology**: [Microsoft Azure Dev Tools for Teaching](https://tcx.yuntech.edu.tw/index.php/school-software/item/153-microsoft-azure-dev-tools-for-teaching) 🤖, [Microsoft 365](https://tcx.yuntech.edu.tw/index.php/school-software/item/152-office-365) 🤖
 - **Yuan Ze University**: [Office and antivirus software](https://www.yzu.edu.tw/fresh/) 🤖
 
-## Thailand · 5 schools
+## Thailand · 9 schools
 
+- **Chiang Mai University**: [Microsoft 365 Education A3](https://www.itsc.cmu.ac.th/th/serviceview/84d480d6-fdfd-403a-bd58-3941f00464a2) 🤖
+- **Kasetsart University**: [Microsoft 365](https://download.ku.ac.th/) 🤖
+- **Khon Kaen University**: [Microsoft 365 & Windows Education](https://digital.kku.ac.th/en/licensed-software-en/) 🤖, [Zoom Pro License](https://digital.kku.ac.th/en/licensed-software-en/) 🤖, [Cloud Storage (Google Drive & OneDrive)](https://digital.kku.ac.th/en/licensed-software-en/) 🤖
 - **King Mongkut's University of Technology North Bangkok**: [Microsoft Azure Dev Tools for Teaching](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/) 🤖, [Microsoft Access](https://icit.kmutnb.ac.th/microsoft-azure-dev-tools-for-teaching/) 🤖, [Microsoft 365](https://icit.kmutnb.ac.th/kmutnb-cloud-service/) 🤖
 - **Maejo University**: [Microsoft 365](https://maejonet.mju.ac.th/wtms_newsDetail.aspx?nID=20583&lang=th-TH) 🤖, [Microsoft Azure Dev Tools for Teaching](https://maejonet.mju.ac.th/wtms_newsDetail.aspx?nID=20852&lang=th-TH) 🤖
 - **Mahamakut Buddhist University**: [Microsoft 365](https://it.mbu.ac.th/) 🤖
-- **Rangsit University**: [Microsoft Azure Dev Tools for Teaching](https://itsc.rsu.ac.th/) 🤖
+- **Rangsit University**: [Microsoft Azure Dev Tools for Teaching](https://itsc.rsu.ac.th/) 🤖, [Microsoft Office 365 for Education](https://itsc.rsu.ac.th/) 🤖
 - **Suan Dusit Rajabhat University**: [Microsoft Azure Dev Tools for Teaching](https://arit.dusit.ac.th/azuredev.html) 🤖, [Microsoft 365](https://www.dusit.ac.th/home/student) 🤖, [OneDrive](https://arit.dusit.ac.th/it.html) 🤖
+- **University of Phayao**: [Microsoft Office 365](http://noc.citcoms.up.ac.th/office365/) 🤖
 
 ## Türkiye · 9 schools
 
