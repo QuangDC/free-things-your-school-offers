@@ -1,0 +1,13 @@
+name = "University of the Visual & Performing Arts"
+country = "LK"
+website = "https://www.vpa.ac.lk/"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "Primary and preventive health care at Albert Crescent and Horton Place premises on working days."
+who = "UVPA undergraduates and staff"
+how = "Visit the Medical Centre on working days, 08:00-16:00."
+source = "https://vpa.ac.lk/medical-center/"
+checked = 2027-01-02
+found_by = "script"

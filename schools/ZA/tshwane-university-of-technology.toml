@@ -1,0 +1,23 @@
+name = "Tshwane University of Technology"
+country = "ZA"
+website = "http://www.tut.ac.za/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps including email, Microsoft Teams, and OneDrive accessible with TUT4life student credentials."
+who = "TUT students with a TUT4life account"
+how = "Sign in with your TUT4life credentials."
+source = "https://www.tut.ac.za/mytutor-home/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "First-year peer mentoring"
+category = "health"
+summary = "Free academic and emotional support for first-year students from trained senior student mentors."
+who = "TUT first-year students"
+how = "Email sds@tut.ac.za to connect with Student Development and Support."
+source = "https://www.tut.ac.za/i-am-a-student/-student-development-and-support-/"
+checked = 2027-01-02
+found_by = "script"

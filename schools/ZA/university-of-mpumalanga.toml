@@ -1,0 +1,13 @@
+name = "University of Mpumalanga"
+country = "ZA"
+website = "http://www.ump.ac.za/"
+
+[[offers]]
+name = "Student Counselling Centre"
+category = "health"
+summary = "Private and confidential counselling consultations at the Student Health and Wellness Centre."
+who = "All registered UMP students"
+how = "Email studentcounselling@ump.ac.za or call 013 002 0179 to book online or in person (Mbombela Campus, Bldg 7, 2nd floor)."
+source = "https://www.ump.ac.za/Student-Life/Health-and-Well-being/Counselling-Services.aspx"
+checked = 2027-01-02
+found_by = "script"

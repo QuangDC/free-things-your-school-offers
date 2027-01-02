@@ -1,0 +1,23 @@
+name = "Rhodes University"
+country = "ZA"
+website = "https://www.ru.ac.za/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 account registered for all Rhodes University students and staff."
+who = "All Rhodes University students and staff"
+how = "Log in using your Rhodes University account address."
+source = "https://www.ict.ru.ac.za/software.html"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Google Workspace online apps registered for all Rhodes University students and staff."
+who = "All Rhodes University students and staff"
+how = "Log in with your @campus.ru.ac.za account."
+source = "https://www.ict.ru.ac.za/software.html"
+checked = 2027-01-02
+found_by = "script"

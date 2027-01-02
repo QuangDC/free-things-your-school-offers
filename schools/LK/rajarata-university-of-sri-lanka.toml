@@ -1,0 +1,13 @@
+name = "Rajarata University of Sri Lanka"
+country = "LK"
+website = "http://www.rjt.ac.lk/"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "Campus medical facilities operated by a permanent medical officer and paramedical staff for students, employees, and their families."
+who = "Students, employees, and their family members"
+how = "Visit the Medical Centre on weekdays, 08:00-12:00 and 13:00-16:00."
+source = "https://www.rjt.ac.lk/medical-center/"
+checked = 2027-01-02
+found_by = "script"

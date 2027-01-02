@@ -1,0 +1,13 @@
+name = "Universidad Estatal Península de Santa Elena"
+country = "EC"
+website = "http://www.upse.edu.ec/"
+
+[[offers]]
+name = "Dental care"
+category = "health"
+summary = "Dental care including prophylaxis and fluoride treatment at UPSE Bienestar Universitario."
+who = "UPSE students"
+how = "Visit the Dental area of Bienestar Universitario, Mon-Fri 08:00-17:00."
+source = "https://www.upse.edu.ec/bienestaruniversitario/index.php?option=com_sppagebuilder&view=page&id=7&Itemid=174"
+checked = 2027-01-02
+found_by = "script"

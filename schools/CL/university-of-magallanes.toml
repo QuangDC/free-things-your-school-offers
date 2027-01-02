@@ -1,0 +1,15 @@
+name = "University of Magallanes"
+local_name = "Universidad de Magallanes"
+country = "CL"
+website = "http://www.umag.cl"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free psychological assistance provided by UMAG to support student wellbeing and academic progress."
+who = "UMAG students"
+how = "Email horassaludestudiantil@umag.cl or visit the Office of Student Wellbeing and Development."
+limits = "Up to 8 sessions and 2 follow-up checks."
+source = "https://umag.cl/2026/10/20/umag-refuerza-el-acompanamiento-en-salud-mental-y-anuncia-nueva-feria-de-bienestar-estudiantil/"
+checked = 2027-01-02
+found_by = "script"

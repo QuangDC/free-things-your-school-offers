@@ -33,3 +33,13 @@ how = "Ask through the library's open science pages"
 source = "https://www.uandes.cl/biblioteca/cienciaabierta/rdm/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "Shuttle bus route between Metro Hernando de Magallanes and the Av. San Carlos de Apoquindo campus."
+who = "UANDES students with a university ID card"
+how = "Present your UANDES credential when boarding; check posted schedules."
+source = "https://www.uandes.cl/estudiantes/servicios-y-beneficios/"
+checked = 2027-01-02
+found_by = "script"

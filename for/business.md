@@ -3,7 +3,7 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-297 offers · 271 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+298 offers · 272 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -313,9 +313,10 @@
 
 - **Saga University**: [JMP](https://www.cc.saga-u.ac.jp/software-download) 🤖
 
-## Kazakhstan · 1 school
+## Kazakhstan · 2 schools
 
 - **Al-Farabi Kazakh National University**: [Coursera for Campus](https://farabi.university/students/32) 🤖
+- **Almaty Technological University**: [Coursera](https://skills.atu.kz/mod/book/view.php?id=297) 🤖
 
 ## Mexico · 1 school
 

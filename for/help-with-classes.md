@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1404 offers · 1212 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1407 offers · 1215 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1263,9 +1263,10 @@
 - **Tokyo Management University**: [Ohara online qualification courses (資格の大原)](https://tokyomanagement-u.ac.jp/about/o-shikaku/) 🤖
 - **Toyohashi University of Technology**: [Japanese language courses](https://www.tut.ac.jp/english/student/studentlife/language.html) 🤖
 
-## Kazakhstan · 1 school
+## Kazakhstan · 2 schools
 
 - **Al-Farabi Kazakh National University**: [Coursera for Campus](https://farabi.university/students/32) 🤖
+- **Almaty Technological University**: [Coursera](https://skills.atu.kz/mod/book/view.php?id=297) 🤖
 
 ## Kuwait · 1 school
 
@@ -1360,6 +1361,11 @@
 ## Sierra Leone · 1 school
 
 - **University of Sierra Leone**: [Tutoring](https://usl.edu.sl/acacsc) 🤖
+
+## South Africa · 2 schools
+
+- **Central University of Technology, Free State**: [Writing Centre](https://www.cut.ac.za/writing-centre) 🤖
+- **University of the Witwatersrand**: [Wits Writing Centre](https://www.wits.ac.za/students/wits-writing-centre/) 🤖
 
 ## South Korea · 1 school
 

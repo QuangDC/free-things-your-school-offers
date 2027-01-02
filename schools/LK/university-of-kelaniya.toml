@@ -1,0 +1,13 @@
+name = "University of Kelaniya"
+country = "LK"
+website = "http://www.kln.ac.lk/"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "OPD consultations, emergency management, vaccinations, wound dressing, medical examinations, and counselling."
+who = "University of Kelaniya students, staff, and close relatives"
+how = "Visit Block G4 or call +94 112 917707."
+source = "https://services.kln.ac.lk/divisionsoffices/medical-center"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Central University of Ecuador"
+local_name = "Universidad Central del Ecuador"
+country = "EC"
+website = "https://www.uce.edu.ec/"
+
+[[offers]]
+name = "Counselling and learning support"
+category = "health"
+summary = "Clinical psychology and psychopedagogical support provided by the Office of University Wellbeing (DBU)."
+who = "UCE students"
+how = "Check the Office of University Wellbeing (DBU) website at www.uce.edu.ec/web/dbu."
+source = "https://www.uce.edu.ec/web/dbu/archive_noticias?artID=4473313"
+checked = 2027-01-02
+found_by = "script"

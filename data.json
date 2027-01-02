@@ -20059,6 +20059,130 @@
   ]
  },
  {
+  "file": "schools/CL/austral-university-of-chile.toml",
+  "name": "Austral University of Chile",
+  "local_name": "Universidad Austral de Chile",
+  "country": "CL",
+  "website": "http://www.uach.cl/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free latest Microsoft Office (Word, Excel, PowerPoint, OneNote) and OneDrive for active UACh students.",
+    "who": "UACh students with an active @alumnos.uach.cl email",
+    "how": "Download via the Office in Education portal using your nombre@alumnos.uach.cl account.",
+    "limits": "Up to 5 PCs or Macs, plus tablets and phones.",
+    "source": "https://www.uach.cl/direccion-de-tecnologias-de-informacion/licencias/microsoft-office-para-alumnos",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Psychological care, mental health nursing, and psychiatric referrals for students.",
+    "who": "UACh Puerto Montt campus students",
+    "how": "Complete the online registration form on daepm.uach.cl/area-de-salud-mental/ to book an intake interview.",
+    "limits": "Puerto Montt campus only; up to 10 sessions, subject to availability.",
+    "source": "https://daepm.uach.cl/area-de-salud-mental/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CL/bernardo-o-higgins-university.toml",
+  "name": "Bernardo O'Higgins University",
+  "local_name": "Universidad Bernardo O'Higgins",
+  "country": "CL",
+  "website": "http://www.ubo.cl/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free online Microsoft Office 365 apps (Word, Excel, PowerPoint, OneNote, Teams, OneDrive) for UBO students.",
+    "who": "UBO students",
+    "how": "Sign in from your browser with your institutional credentials.",
+    "limits": "Works online in the browser.",
+    "source": "https://dae.ubo.cl/office_365_ubo/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CL/catholic-university-of-the-north.toml",
+  "name": "Catholic University of the North",
+  "local_name": "Universidad Católica del Norte",
+  "country": "CL",
+  "website": "http://www.ucn.cl/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 Education suite including Word, Excel, OneNote, and PowerPoint for UCN users.",
+    "who": "UCN students",
+    "how": "Access via DIS Coquimbo Office 365 service using your institutional account.",
+    "source": "https://dis.ucn.cl/servicios-ucn/office-365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CL/metropolitan-university-of-educational-sciences.toml",
+  "name": "Metropolitan University of Educational Sciences",
+  "local_name": "Universidad Metropolitana de Ciencias de la Educación",
+  "country": "CL",
+  "website": "http://www.umce.cl",
+  "offers": [
+   {
+    "name": "Campus clinic",
+    "category": "health",
+    "summary": "Outpatient primary health care including general medicine, dentistry, midwifery, and psychology.",
+    "who": "UMCE students",
+    "how": "Contact consultassalud@umce.cl or visit Campus Macul.",
+    "source": "https://www.umce.cl/universidad/gobierno-central/dae-centro-de-salud-estudiantil/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CL/universidad-academia-de-humanismo-cristiano.toml",
   "name": "Universidad Academia de Humanismo Cristiano",
   "country": "CL",
@@ -20142,6 +20266,23 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Prevention, early detection, and psychological guidance service run by DAVE for UCentral students.",
+    "who": "UCentral students",
+    "how": "Request support through the DAVE Psychological and Emotional Support Unit.",
+    "source": "https://www.ucentral.cl/estudiantes/dave/area-de-beneficios-y-servicios-estudiantiles/unidad-de-apoyo-psicologico-y-emocional/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -20166,6 +20307,23 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office 365 platform including Microsoft Teams for students with an institutional email account.",
+    "who": "Universidad de Antofagasta students and staff with institutional email",
+    "how": "Sign in through the Office 365 institutional platform with your UA email.",
+    "source": "http://plataformas.uantof.cl/index.php/recursos-digitales-institucionales/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -20246,6 +20404,23 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Individual brief therapy, group psychotherapy, counselling, workshops, and mental health medical care (by internal referral).",
+    "who": "Enrolled Universidad de Chile students",
+    "how": "Contact your faculty support team or complete the online intake questionnaire on concienciasaludable.uchile.cl.",
+    "source": "https://concienciasaludable.uchile.cl/canales-de-ayuda/salud-mental-uchile/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -20306,6 +20481,23 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Campus shuttle bus",
+    "category": "transport",
+    "summary": "Shuttle bus route between Metro Hernando de Magallanes and the Av. San Carlos de Apoquindo campus.",
+    "who": "UANDES students with a university ID card",
+    "how": "Present your UANDES credential when boarding; check posted schedules.",
+    "source": "https://www.uandes.cl/estudiantes/servicios-y-beneficios/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -20375,6 +20567,49 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "Campus clinic",
+    "category": "health",
+    "summary": "Basic student health care covering physical health, dental, sexual and reproductive health, nutrition, and preventive care.",
+    "who": "UTA students with enrolled courses",
+    "how": "Book on webdae.uta.cl, email saludsec@gestion.uta.cl, or visit the campus medical office.",
+    "source": "https://webdae.uta.cl/index.php/servicio-medico/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CL/universidad-del-desarrollo.toml",
+  "name": "Universidad del Desarrollo",
+  "country": "CL",
+  "website": "https://www.udd.cl",
+  "offers": [
+   {
+    "name": "Campus shuttle bus",
+    "category": "transport",
+    "summary": "Campus shuttle buses linking Los Dominicos, Baquedano, and Mapocho/Las Condes with the Rector Ernesto Silva Bafalluy campus.",
+    "who": "UDD Santiago students",
+    "how": "Check the weekday AM and PM schedules on the Alumnos Santiago shuttle page.",
+    "limits": "Monday to Saturday; Santiago campus only.",
+    "source": "https://alumnos-scl.udd.cl/buses-de-acercamiento/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "getting-around"
+    ]
    }
   ]
  },
@@ -20418,6 +20653,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 account (online initially, then desktop download) for Finis Terrae students with an active @uft.edu email.",
+    "who": "Finis Terrae students with an active @uft.edu email",
+    "how": "Activate at microsoft.com/es-es/education/products/office using your @uft.edu email.",
+    "limits": "Desktop download for 1 device (activates a few days after online signup).",
+    "source": "https://finis.cl/estudiantes/recursos-estudiantiles/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -20555,6 +20808,33 @@
     },
     "groups": [
      "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CL/university-of-magallanes.toml",
+  "name": "University of Magallanes",
+  "local_name": "Universidad de Magallanes",
+  "country": "CL",
+  "website": "http://www.umag.cl",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free psychological assistance provided by UMAG to support student wellbeing and academic progress.",
+    "who": "UMAG students",
+    "how": "Email horassaludestudiantil@umag.cl or visit the Office of Student Wellbeing and Development.",
+    "limits": "Up to 8 sessions and 2 follow-up checks.",
+    "source": "https://umag.cl/2026/10/20/umag-refuerza-el-acompanamiento-en-salud-mental-y-anuncia-nueva-feria-de-bienestar-estudiantil/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -32055,6 +32335,57 @@
   ]
  },
  {
+  "file": "schools/EC/central-university-of-ecuador.toml",
+  "name": "Central University of Ecuador",
+  "local_name": "Universidad Central del Ecuador",
+  "country": "EC",
+  "website": "https://www.uce.edu.ec/",
+  "offers": [
+   {
+    "name": "Counselling and learning support",
+    "category": "health",
+    "summary": "Clinical psychology and psychopedagogical support provided by the Office of University Wellbeing (DBU).",
+    "who": "UCE students",
+    "how": "Check the Office of University Wellbeing (DBU) website at www.uce.edu.ec/web/dbu.",
+    "source": "https://www.uce.edu.ec/web/dbu/archive_noticias?artID=4473313",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/EC/pontificia-universidad-catolica-del-ecuador.toml",
+  "name": "Pontificia Universidad Católica del Ecuador",
+  "country": "EC",
+  "website": "http://www.puce.edu.ec",
+  "offers": [
+   {
+    "name": "Crisis counselling",
+    "category": "health",
+    "summary": "Free immediate psychological crisis containment and support from a psychologist on duty.",
+    "who": "PUCE community",
+    "how": "Walk in immediately to the CPsA, Mon-Fri 08:00-18:00, or call (02) 2991641.",
+    "source": "https://www.puce.edu.ec/servicios/centro-de-psicologia-aplicada/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/EC/universidad-catolica-de-cuenca.toml",
   "name": "Universidad Católica de Cuenca",
   "country": "EC",
@@ -32150,6 +32481,56 @@
   ]
  },
  {
+  "file": "schools/EC/universidad-estatal-peninsula-de-santa-elena.toml",
+  "name": "Universidad Estatal Península de Santa Elena",
+  "country": "EC",
+  "website": "http://www.upse.edu.ec/",
+  "offers": [
+   {
+    "name": "Dental care",
+    "category": "health",
+    "summary": "Dental care including prophylaxis and fluoride treatment at UPSE Bienestar Universitario.",
+    "who": "UPSE students",
+    "how": "Visit the Dental area of Bienestar Universitario, Mon-Fri 08:00-17:00.",
+    "source": "https://www.upse.edu.ec/bienestaruniversitario/index.php?option=com_sppagebuilder&view=page&id=7&Itemid=174",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/EC/universidad-nacional-de-chimborazo.toml",
+  "name": "Universidad Nacional de Chimborazo",
+  "country": "EC",
+  "website": "http://www.unach.edu.ec/",
+  "offers": [
+   {
+    "name": "Campus clinic",
+    "category": "health",
+    "summary": "University health service offering general medicine, dentistry, clinical psychology, clinical lab, and nursing.",
+    "who": "UNACH university community",
+    "how": "Request an appointment through the SISU Statistics desk.",
+    "source": "https://www.unach.edu.ec/s-i-s-u/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/EC/universidad-san-francisco-de-quito.toml",
   "name": "Universidad San Francisco de Quito",
   "country": "EC",
@@ -32213,6 +32594,57 @@
     },
     "groups": [
      "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/EC/universidad-tecnica-particular-de-loja.toml",
+  "name": "Universidad Técnica Particular de Loja",
+  "country": "EC",
+  "website": "https://www.utpl.edu.ec/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free download of Office 365 ProPlus apps for personal devices through your UTPL institutional email.",
+    "who": "UTPL students, faculty, and staff",
+    "how": "Sign in with your UTPL institutional email account to download Office 365 ProPlus.",
+    "source": "https://servicios.utpl.edu.ec/office-365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/EC/yachay-university-for-experimental-technology-and-research.toml",
+  "name": "Yachay University for Experimental Technology and Research",
+  "local_name": "Universidad de Investigación de Tecnología Experimental Yachay",
+  "country": "EC",
+  "website": "http://www.yachaytech.edu.ec",
+  "offers": [
+   {
+    "name": "Campus clinic and counselling",
+    "category": "health",
+    "summary": "24/7 campus medical care (diagnosis, treatment, emergencies, nursing) plus psychological counselling and vocational guidance.",
+    "who": "Yachay Tech students",
+    "how": "Book medical care via centromedico@yachaytech.edu.ec or (06) 2 999 500 ext. 2505; email psicologia@yachaytech.edu.ec for counselling.",
+    "source": "https://yachaytech.edu.ec/en/bienestar-universitario/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -74676,6 +75108,51 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Corporate Office 365 account including email, Microsoft Teams, cloud storage, and Office tools during your studies.",
+    "who": "All KazNU students",
+    "how": "Get your login and password in the Univer system, then sign in at account.microsoft.com.",
+    "source": "https://farabi.university/students/32?lang=en",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KZ/almaty-technological-university.toml",
+  "name": "Almaty Technological University",
+  "local_name": "Алматы технологиялық университеті",
+  "country": "KZ",
+  "website": "http://atu.edu.kz/",
+  "offers": [
+   {
+    "name": "Coursera",
+    "category": "learning",
+    "summary": "Free Coursera courses and certificates (required and elective) through ATU SkillsHub while your university account is active.",
+    "who": "ATU students",
+    "how": "Follow the login instructions on ATU SkillsHub (skills.atu.kz) without changing your assigned login or password.",
+    "limits": "One licence per student for the entire degree, for a limited time.",
+    "source": "https://skills.atu.kz/mod/book/view.php?id=297",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "business",
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -74720,6 +75197,102 @@
   ]
  },
  {
+  "file": "schools/KZ/east-kazakhstan-technical-university.toml",
+  "name": "East Kazakhstan Technical University",
+  "local_name": "Шығыс Қазақстан техникалық университеті",
+  "country": "KZ",
+  "website": "http://www.ektu.kz/",
+  "offers": [
+   {
+    "name": "Campus clinic",
+    "category": "health",
+    "summary": "On-campus medical centre providing outpatient medical care and preventive health services.",
+    "who": "EKTU students",
+    "how": "Visit the Medical Centre in the main building (19 Serikbaev St), daily 09:00-18:00.",
+    "source": "https://www.ektu.kz/divisions/public/mediccenter/organizmedcen.aspx?lang=ru",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KZ/energo-university.toml",
+  "name": "Energo University",
+  "local_name": "Ғұмарбек Дәукеев атындағы Алматы энергетика және байланыс университеті",
+  "country": "KZ",
+  "website": "http://www.aipet.kz/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential professional psychological support and counselling service for students.",
+    "who": "Energo University students",
+    "how": "Book a consultation through the Energo University psychological service page.",
+    "source": "https://energo.university/ru/psychological-service/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KZ/kazakh-national-women-s-teacher-training-university.toml",
+  "name": "Kazakh National Women's Teacher Training University",
+  "local_name": "Қазақ ұлттық қыздар педагогикалық университеті",
+  "country": "KZ",
+  "website": "https://qyzpu.edu.kz/kz/",
+  "offers": [
+   {
+    "name": "Campus clinic and free polyclinic care",
+    "category": "health",
+    "summary": "Free care at attached Polyclinic No. 30, university-paid incoming checkup, and on-campus therapy, dental, and gynecology clinic.",
+    "who": "All QyzPU students",
+    "how": "Visit the campus clinic at Gogol 114 (near Dorm 4, +7 727 279-96-19) or Polyclinic No. 30 (Zhibek Zholy 128).",
+    "limits": "Campus clinic open Mon-Fri 09:00-18:30 (break 13:00-14:00).",
+    "source": "https://qyzpu.edu.kz/ru/medpunkt",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential individual and group psychological counselling, psychotherapy support, crisis help, and dietitian consultations.",
+    "who": "QyzPU students",
+    "how": "Call the psychological helpline at +7 707 900 5671 or contact the Mental Health Centre.",
+    "source": "https://qyzpu.edu.kz/ru/tsentr-psihologicheskogo-konsultirovaniya",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/KZ/l-n-gumilyov-eurasian-national-university.toml",
   "name": "L.N. Gumilyov Eurasian National University",
   "local_name": "Еуразия ұлттық университеті",
@@ -74738,6 +75311,59 @@
     "link": {
      "result": "free",
      "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KZ/maqsut-narikbayev-university.toml",
+  "name": "Maqsut Narikbayev University",
+  "country": "KZ",
+  "website": "https://mnu.kz/",
+  "offers": [
+   {
+    "name": "Campus clinic",
+    "category": "health",
+    "summary": "Free medical checks, general practitioner, nursing care, injections, and first aid at the MNU medical point for registered clinic patients.",
+    "who": "MNU students and staff registered with CITY Polyclinic",
+    "how": "Attach to CITY Polyclinic via egov.kz, then visit Room 143 (Korgalzhyn Hwy 8) or the dormitory paramedic.",
+    "limits": "Free only if attached to CITY Polyclinic via egov.kz; clinic open Mon-Fri 08:00-17:00.",
+    "source": "https://mnu.kz/ru/health-services/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KZ/nazarbayev-university.toml",
+  "name": "Nazarbayev University",
+  "local_name": "Назарбаев Университет",
+  "country": "KZ",
+  "website": "http://nu.edu.kz",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Individual, group, family, triage, and crisis psychological counseling for NU students.",
+    "who": "NU students",
+    "how": "Contact the on-duty consultant via Telegram (t.me/pcs_nu or +7 775 75 938 44) for triage, then complete the three online intake forms.",
+    "limits": "Up to 10 sessions per academic year (max 60 minutes, once per week).",
+    "source": "https://hwd.nu.edu.kz/consultation",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -74849,6 +75475,98 @@
   ]
  },
  {
+  "file": "schools/LK/open-university-of-sri-lanka.toml",
+  "name": "Open University of Sri Lanka",
+  "country": "LK",
+  "website": "https://www.ou.ac.lk/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 license provided to every student in degree and advanced certificate programs.",
+    "who": "OUSL students in degree and advanced certificate programs",
+    "how": "Activate following the Office 365 Guide on the IT Division student services page.",
+    "source": "https://ou.ac.lk/itd-student-services/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential, professional counselling help for enrolled students and staff.",
+    "who": "All enrolled OUSL students and staff",
+    "how": "Contact the Counselling Unit administered by the Department of Psychology & Counselling.",
+    "source": "https://ou.ac.lk/facility/counselling-unit/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/LK/rajarata-university-of-sri-lanka.toml",
+  "name": "Rajarata University of Sri Lanka",
+  "country": "LK",
+  "website": "http://www.rjt.ac.lk/",
+  "offers": [
+   {
+    "name": "Campus clinic",
+    "category": "health",
+    "summary": "Campus medical facilities operated by a permanent medical officer and paramedical staff for students, employees, and their families.",
+    "who": "Students, employees, and their family members",
+    "how": "Visit the Medical Centre on weekdays, 08:00-12:00 and 13:00-16:00.",
+    "source": "https://www.rjt.ac.lk/medical-center/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/LK/south-eastern-university-of-sri-lanka.toml",
+  "name": "South Eastern University of Sri Lanka",
+  "country": "LK",
+  "website": "http://www.seu.ac.lk/",
+  "offers": [
+   {
+    "name": "Campus clinic",
+    "category": "health",
+    "summary": "OPD channelling, wound care, injections, nebulisation, suture removal, and warding facilities during operational hours.",
+    "who": "SEUSL students",
+    "how": "Register at the Health Centre reception desk (Oluvil campus).",
+    "source": "https://www.seu.ac.lk/universitylife/healthcentre/services.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/LK/sri-lanka-institute-of-information-technology-sliit.toml",
   "name": "Sri Lanka Institute of Information Technology (SLIIT)",
   "country": "LK",
@@ -74930,6 +75648,174 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/LK/university-of-kelaniya.toml",
+  "name": "University of Kelaniya",
+  "country": "LK",
+  "website": "http://www.kln.ac.lk/",
+  "offers": [
+   {
+    "name": "Campus clinic",
+    "category": "health",
+    "summary": "OPD consultations, emergency management, vaccinations, wound dressing, medical examinations, and counselling.",
+    "who": "University of Kelaniya students, staff, and close relatives",
+    "how": "Visit Block G4 or call +94 112 917707.",
+    "source": "https://services.kln.ac.lk/divisionsoffices/medical-center",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/LK/university-of-peradeniya.toml",
+  "name": "University of Peradeniya",
+  "country": "LK",
+  "website": "https://www.pdn.ac.lk/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office 365 subscription available to all University of Peradeniya students and employees via self-enrollment.",
+    "who": "All students and employees",
+    "how": "Self-enroll for an Office 365 license via ncsu.pdn.ac.lk/services/office365.php.",
+    "source": "https://ncsu.pdn.ac.lk/services/office365.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/LK/university-of-sri-jayewardenepura.toml",
+  "name": "University of Sri Jayewardenepura",
+  "country": "LK",
+  "website": "http://www.sjp.ac.lk/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 (Word, Excel, PowerPoint, OneNote, Publisher, Outlook) for Management Studies and Commerce students and staff.",
+    "who": "USJ Faculty of Management Studies and Commerce undergraduates and staff",
+    "how": "Sign in at portal.office.com with <mc_number>@mgt.sjp.ac.lk and your ITRC lab password.",
+    "limits": "Faculty of Management Studies and Commerce only; up to 5 devices.",
+    "source": "https://itrc.sjp.ac.lk/office365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Campus clinic",
+    "category": "health",
+    "summary": "Free first-contact and continuing medical care for students, staff, and their families, with secondary care referrals to Colombo South Teaching Hospital.",
+    "who": "USJ students, staff, and their families",
+    "how": "Visit the Medical Centre on campus or call 011-3413488.",
+    "source": "https://www.sjp.ac.lk/students/medical-centre/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/LK/university-of-the-visual-performing-arts.toml",
+  "name": "University of the Visual & Performing Arts",
+  "country": "LK",
+  "website": "https://www.vpa.ac.lk/",
+  "offers": [
+   {
+    "name": "Campus clinic",
+    "category": "health",
+    "summary": "Primary and preventive health care at Albert Crescent and Horton Place premises on working days.",
+    "who": "UVPA undergraduates and staff",
+    "how": "Visit the Medical Centre on working days, 08:00-16:00.",
+    "source": "https://vpa.ac.lk/medical-center/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/LK/university-of-vavuniya.toml",
+  "name": "University of Vavuniya",
+  "country": "LK",
+  "website": "https://vau.ac.lk/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential mental, emotional, and academic counselling support for all students.",
+    "who": "All University of Vavuniya students",
+    "how": "Contact the Student Counselling Service or email ssc@vau.ac.lk.",
+    "source": "https://www.vau.ac.lk/student_counselling/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/LK/uva-wellassa-university.toml",
+  "name": "Uva Wellassa University",
+  "country": "LK",
+  "website": "http://www.uwu.ac.lk",
+  "offers": [
+   {
+    "name": "Campus clinic",
+    "category": "health",
+    "summary": "Free medical consultations, treatment, counselling, and health advice under the University Medical Officer.",
+    "who": "All UWU students",
+    "how": "Visit the University Medical Center on working days, 08:30-16:45.",
+    "source": "https://www.uwu.ac.lk/academic/units/university-medical-center/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -218309,6 +219195,49 @@
   ]
  },
  {
+  "file": "schools/ZA/central-university-of-technology-free-state.toml",
+  "name": "Central University of Technology, Free State",
+  "country": "ZA",
+  "website": "http://www.cut.ac.za/",
+  "offers": [
+   {
+    "name": "Campus clinic and counselling",
+    "category": "health",
+    "summary": "Free confidential medical care (screenings, minor ailments, STI/TB care), psychological counselling, social work, and reading support.",
+    "who": "All enrolled CUT students",
+    "how": "Book an appointment via wellness@cut.ac.za or the CUT StuComm App (Bloemfontein and Welkom campuses).",
+    "source": "https://www.cut.ac.za/student-life-wellness",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Writing Centre",
+    "category": "learning",
+    "summary": "In-person or virtual one-on-one and group consultations and workshops to improve academic writing.",
+    "who": "CUT students",
+    "how": "Book an in-person or virtual consultation or workshop through the Writing Centre.",
+    "source": "https://www.cut.ac.za/writing-centre",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/ZA/iie-vega-school.toml",
   "name": "IIE Vega School",
   "country": "ZA",
@@ -218329,6 +219258,31 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ZA/mangosuthu-university-of-technology.toml",
+  "name": "Mangosuthu University of Technology",
+  "country": "ZA",
+  "website": "http://www.mut.ac.za/",
+  "offers": [
+   {
+    "name": "Student Counselling Unit",
+    "category": "health",
+    "summary": "Confidential student counselling services and peer-helper support.",
+    "who": "MUT students",
+    "how": "Visit the Student Counselling Unit.",
+    "source": "https://www.mut.ac.za/student-counselling/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -218410,6 +219364,236 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Free MATLAB license, tools, and training resources for NWU students and staff.",
+    "who": "NWU students and staff",
+    "how": "Follow the setup steps in the NWU IT Service Catalogue for MATLAB.",
+    "source": "https://services.nwu.ac.za/it-service-catalogue/matlab",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Sanitary pad tokens",
+    "category": "health",
+    "summary": "Free tokens for sanitary pad vending machines placed on all three NWU campuses.",
+    "who": "NWU students",
+    "how": "Collect free tokens from the Student Counselling and Development offices on each campus.",
+    "source": "https://news.nwu.ac.za/menstruation-foundation-and-students-go-programme-break-barriers",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ZA/rhodes-university.toml",
+  "name": "Rhodes University",
+  "country": "ZA",
+  "website": "https://www.ru.ac.za/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 account registered for all Rhodes University students and staff.",
+    "who": "All Rhodes University students and staff",
+    "how": "Log in using your Rhodes University account address.",
+    "source": "https://www.ict.ru.ac.za/software.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Google Workspace",
+    "category": "cloud",
+    "summary": "Google Workspace online apps registered for all Rhodes University students and staff.",
+    "who": "All Rhodes University students and staff",
+    "how": "Log in with your @campus.ru.ac.za account.",
+    "source": "https://www.ict.ru.ac.za/software.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ZA/sefako-makgatho-health-sciences-university.toml",
+  "name": "Sefako Makgatho Health Sciences University",
+  "country": "ZA",
+  "website": "http://www.smu.ac.za/",
+  "offers": [
+   {
+    "name": "Student support and life coaching",
+    "category": "health",
+    "summary": "Free basic life coaching, problem identification, and referrals to internal support services for students facing academic or personal challenges.",
+    "who": "All registered SMU students",
+    "how": "Visit or contact the Student Support Referral Unit at SMU.",
+    "source": "https://www.smu.ac.za/students/campus-affairs/student-life-smu/student-support-referral-unit/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ZA/stellenbosch-university.toml",
+  "name": "Stellenbosch University",
+  "country": "ZA",
+  "website": "https://www.su.ac.za",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps available to download from the SU Software Hub.",
+    "who": "Registered Stellenbosch University students",
+    "how": "Download via the Stellenbosch University Software Hub.",
+    "source": "https://libanswers.sun.ac.za/faq/366446",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB software available to download from the SU Software Hub.",
+    "who": "Registered Stellenbosch University students",
+    "how": "Download via the Stellenbosch University Software Hub.",
+    "source": "https://libanswers.sun.ac.za/faq/366446",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SPSS",
+    "category": "software",
+    "summary": "SPSS statistical software available to download from the SU Software Hub.",
+    "who": "Registered Stellenbosch University students",
+    "how": "Download via the Stellenbosch University Software Hub.",
+    "source": "https://libanswers.sun.ac.za/faq/366446",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "EndNote",
+    "category": "software",
+    "summary": "EndNote reference manager available to download from the SU Software Hub.",
+    "who": "Registered Stellenbosch University students",
+    "how": "Download via the Stellenbosch University Software Hub.",
+    "source": "https://libanswers.sun.ac.za/faq/366446",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "ATLAS.ti",
+    "category": "software",
+    "summary": "ATLAS.ti qualitative data analysis software available to download from the SU Software Hub.",
+    "who": "Registered Stellenbosch University students",
+    "how": "Download via the Stellenbosch University Software Hub.",
+    "source": "https://libanswers.sun.ac.za/faq/366446",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Mathematica",
+    "category": "software",
+    "summary": "Mathematica software available to download from the SU Software Hub.",
+    "who": "Registered Stellenbosch University students",
+    "how": "Download via the Stellenbosch University Software Hub.",
+    "source": "https://libanswers.sun.ac.za/faq/366446",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Stata",
+    "category": "software",
+    "summary": "Stata statistical software available to download from the SU Software Hub.",
+    "who": "Registered Stellenbosch University students",
+    "how": "Download via the Stellenbosch University Software Hub.",
+    "source": "https://libanswers.sun.ac.za/faq/366446",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -218435,6 +219619,48 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ZA/tshwane-university-of-technology.toml",
+  "name": "Tshwane University of Technology",
+  "country": "ZA",
+  "website": "http://www.tut.ac.za/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps including email, Microsoft Teams, and OneDrive accessible with TUT4life student credentials.",
+    "who": "TUT students with a TUT4life account",
+    "how": "Sign in with your TUT4life credentials.",
+    "source": "https://www.tut.ac.za/mytutor-home/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "First-year peer mentoring",
+    "category": "health",
+    "summary": "Free academic and emotional support for first-year students from trained senior student mentors.",
+    "who": "TUT first-year students",
+    "how": "Email sds@tut.ac.za to connect with Student Development and Support.",
+    "source": "https://www.tut.ac.za/i-am-a-student/-student-development-and-support-/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -218478,6 +219704,129 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "EndNote",
+    "category": "software",
+    "summary": "Reference management software paid for by UCT for registered students to install on their own computers.",
+    "who": "Registered UCT students",
+    "how": "Download from the ICTS Downloads page, select your operating system and software type, and install it.",
+    "source": "https://icts.uct.ac.za/services-student-computing/software-students",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "NVivo",
+    "category": "software",
+    "summary": "Qualitative research analysis software paid for by UCT for registered students to install on their own computers.",
+    "who": "Registered UCT students",
+    "how": "Download from the ICTS Downloads page, select your operating system and software type, and install it.",
+    "source": "https://icts.uct.ac.za/services-student-computing/software-students",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "science-maths-data",
+     "writing-languages-humanities"
+    ]
+   },
+   {
+    "name": "SPSS",
+    "category": "software",
+    "summary": "Statistical analysis software paid for by UCT for registered students to install on their own computers.",
+    "who": "Registered UCT students",
+    "how": "Download from the ICTS Downloads page, select your operating system and software type, and install it.",
+    "source": "https://icts.uct.ac.za/services-student-computing/software-students",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Statistica",
+    "category": "software",
+    "summary": "Statistical and data analysis software paid for by UCT for registered students to install on their own Windows computers.",
+    "who": "Registered UCT students",
+    "how": "Download from the ICTS Downloads page, select your operating system and software type, and install it.",
+    "limits": "Windows only.",
+    "source": "https://icts.uct.ac.za/services-student-computing/software-students",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Read&Write",
+    "category": "software",
+    "summary": "Accessibility and literacy support software paid for by UCT for registered students to install on their own Windows computers.",
+    "who": "Registered UCT students",
+    "how": "Download from the ICTS Downloads page, select your operating system and software type, and install it.",
+    "limits": "Windows only.",
+    "source": "https://icts.uct.ac.za/services-student-computing/software-students",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "UCT Shuttle",
+    "category": "transport",
+    "summary": "Free shuttle bus connecting UCT campuses and other parts of Cape Town seven days a week.",
+    "who": "Registered UCT students",
+    "how": "Check routes and timetables on the UCT Shuttle web page or download the UCT Shuttle App after registering.",
+    "source": "https://uct.ac.za/campus-life/transport",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   },
+   {
+    "name": "Food Sovereignty Programme",
+    "category": "food",
+    "summary": "Monthly grocery packs of non-perishable food and periodic toiletries for students experiencing food insecurity.",
+    "who": "Registered unfunded, under-funded, or food-insecure students in self-catering or off-campus housing",
+    "how": "Administered by the Department of Student Affairs.",
+    "source": "https://uct.ac.za/research-innovation-uct-and-un-sdgs/goal-2-zero-hunger/2-3-1",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "food"
+    ]
    }
   ]
  },
@@ -218508,6 +219857,91 @@
   ]
  },
  {
+  "file": "schools/ZA/university-of-johannesburg.toml",
+  "name": "University of Johannesburg",
+  "country": "ZA",
+  "website": "https://www.uj.ac.za/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 apps including Word, Excel, PowerPoint, Outlook, OneDrive, and Teams for all UJ students.",
+    "who": "All UJ students",
+    "how": "Visit microsoft.com/365, click Get Started, and sign up using your UJ student email.",
+    "source": "https://ulink.uj.ac.za/FAQ.aspx",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Campus bus",
+    "category": "transport",
+    "summary": "Free inter-campus bus service connecting UJ campuses.",
+    "who": "UJ students",
+    "how": "Present your UJ student card to board; campus security or marshalls direct you to the terminals.",
+    "source": "https://ulink.uj.ac.za/FAQ.aspx",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ZA/university-of-kwazulu-natal.toml",
+  "name": "University of KwaZulu-Natal",
+  "country": "ZA",
+  "website": "https://www.ukzn.ac.za/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Office 365 suite (Word, PowerPoint, Excel, OneNote), 1 TB OneDrive storage, and SharePoint.",
+    "who": "UKZN students and staff",
+    "how": "Log on to your UKZN web email to install the apps.",
+    "limits": "1 TB of OneDrive storage.",
+    "source": "https://ics.ukzn.ac.za/office-365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling and free phone line",
+    "category": "health",
+    "summary": "Toll-free counselling line for students, alongside one-on-one counselling with trained psychologists.",
+    "who": "UKZN students",
+    "how": "Call 0800 800 017 and follow the prompts.",
+    "source": "https://aessupport.ukzn.ac.za/student-support/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/ZA/university-of-limpopo.toml",
   "name": "University of Limpopo",
   "country": "ZA",
@@ -218526,6 +219960,48 @@
     "link": {
      "result": "listed",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps including Outlook, OneDrive, and Office apps accessible with your student account.",
+    "who": "UL students with a @myturf.ul.ac.za account",
+    "how": "Log in with your myturf.ul.ac.za credentials.",
+    "source": "https://www.ul.ac.za/important-notice-student-accounts-on-the-myturf-ul-ac-za-domain/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ZA/university-of-mpumalanga.toml",
+  "name": "University of Mpumalanga",
+  "country": "ZA",
+  "website": "http://www.ump.ac.za/",
+  "offers": [
+   {
+    "name": "Student Counselling Centre",
+    "category": "health",
+    "summary": "Private and confidential counselling consultations at the Student Health and Wellness Centre.",
+    "who": "All registered UMP students",
+    "how": "Email studentcounselling@ump.ac.za or call 013 002 0179 to book online or in person (Mbombela Campus, Bldg 7, 2nd floor).",
+    "source": "https://www.ump.ac.za/Student-Life/Health-and-Well-being/Counselling-Services.aspx",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -218555,6 +220031,77 @@
     "groups": [
      "writing-languages-humanities",
      "ai-tools"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free online and desktop Microsoft 365 apps (Word, Excel, PowerPoint, OneNote), 1 TB OneDrive storage, and free training.",
+    "who": "Enrolled UFS students",
+    "how": "Sign in at portal.office.com with your <student number>@ufs.ac.za email and UFS password to install.",
+    "limits": "Up to 3 devices; 1 TB OneDrive storage.",
+    "source": "https://www.ufs.ac.za/ict/ict-services-home/adhoc-pages/office-365/microsoft-office-365-for-students",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "24/7 student careline",
+    "category": "health",
+    "summary": "24/7 toll-free crisis counselling line with no call costs for UFS students across all campuses.",
+    "who": "UFS students on Bloemfontein, Qwaqwa, and South campuses",
+    "how": "Call 0800 00 6363 anytime.",
+    "source": "https://www.ufs.ac.za/supportservices/departments/student-counselling-development-home",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Food parcels",
+    "category": "food",
+    "summary": "Monthly food parcels with basic food, toiletries, and seasonal vegetables from campus gardens for students in need.",
+    "who": "UFS students who need basic food and toiletries",
+    "how": "Apply online through the UFS Division of Student Affairs portal (dsa.ufs.ac.za).",
+    "limits": "Monthly parcels; selection process applies.",
+    "source": "https://dsa.ufs.ac.za/Home/Welcome",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "3D printers, scanners and media equipment",
+    "category": "hardware",
+    "summary": "Access to 3D scanners, 3D printers, book scanners, wide-format scanners, media production equipment, and iMacs.",
+    "who": "UFS students",
+    "how": "Email dsc@ufs.ac.za to book equipment.",
+    "source": "https://www.ufs.ac.za/dsc/digital-scholarship-centre-home/unlisted-pages/services/digital-technology-and-software",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "laptops-equipment"
     ]
    }
   ]
@@ -218599,6 +220146,42 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Wits Writing Centre",
+    "category": "learning",
+    "summary": "Free and confidential consultations to help students improve their writing, including academic and non-academic drafts.",
+    "who": "Any Wits student or staff member",
+    "how": "Bring any draft for a consultation at the Wits Writing Centre.",
+    "limits": "Consultants do not edit or write papers for you.",
+    "source": "https://www.wits.ac.za/students/wits-writing-centre/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Campus bus",
+    "category": "transport",
+    "summary": "University bus service linking Wits Main Campus, Education Campus, Health Sciences sites, and the Rosebank Shuttle.",
+    "who": "Registered Wits students and residence students",
+    "how": "Present your valid Wits student card when boarding.",
+    "source": "https://www.wits.ac.za/students/wits-bus-service/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]

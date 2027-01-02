@@ -1,0 +1,25 @@
+name = "Kazakh National Women's Teacher Training University"
+local_name = "Қазақ ұлттық қыздар педагогикалық университеті"
+country = "KZ"
+website = "https://qyzpu.edu.kz/kz/"
+
+[[offers]]
+name = "Campus clinic and free polyclinic care"
+category = "health"
+summary = "Free care at attached Polyclinic No. 30, university-paid incoming checkup, and on-campus therapy, dental, and gynecology clinic."
+who = "All QyzPU students"
+how = "Visit the campus clinic at Gogol 114 (near Dorm 4, +7 727 279-96-19) or Polyclinic No. 30 (Zhibek Zholy 128)."
+limits = "Campus clinic open Mon-Fri 09:00-18:30 (break 13:00-14:00)."
+source = "https://qyzpu.edu.kz/ru/medpunkt"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual and group psychological counselling, psychotherapy support, crisis help, and dietitian consultations."
+who = "QyzPU students"
+how = "Call the psychological helpline at +7 707 900 5671 or contact the Mental Health Centre."
+source = "https://qyzpu.edu.kz/ru/tsentr-psihologicheskogo-konsultirovaniya"
+checked = 2027-01-02
+found_by = "script"

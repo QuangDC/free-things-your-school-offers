@@ -1,0 +1,13 @@
+name = "University of Vavuniya"
+country = "LK"
+website = "https://vau.ac.lk/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential mental, emotional, and academic counselling support for all students."
+who = "All University of Vavuniya students"
+how = "Contact the Student Counselling Service or email ssc@vau.ac.lk."
+source = "https://www.vau.ac.lk/student_counselling/"
+checked = 2027-01-02
+found_by = "script"

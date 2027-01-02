@@ -1,0 +1,23 @@
+name = "Central University of Technology, Free State"
+country = "ZA"
+website = "http://www.cut.ac.za/"
+
+[[offers]]
+name = "Campus clinic and counselling"
+category = "health"
+summary = "Free confidential medical care (screenings, minor ailments, STI/TB care), psychological counselling, social work, and reading support."
+who = "All enrolled CUT students"
+how = "Book an appointment via wellness@cut.ac.za or the CUT StuComm App (Bloemfontein and Welkom campuses)."
+source = "https://www.cut.ac.za/student-life-wellness"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Writing Centre"
+category = "learning"
+summary = "In-person or virtual one-on-one and group consultations and workshops to improve academic writing."
+who = "CUT students"
+how = "Book an in-person or virtual consultation or workshop through the Writing Centre."
+source = "https://www.cut.ac.za/writing-centre"
+checked = 2027-01-02
+found_by = "script"

@@ -23,3 +23,13 @@ limits = "Valid Apr 1, 2026–Mar 31, 2027; max 4 visits at Centro Médico Recol
 source = "https://www.ucentral.cl/estudiantes/dave/convenio-de-accidentes-traumaticos-de-la-ucentral/"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Prevention, early detection, and psychological guidance service run by DAVE for UCentral students."
+who = "UCentral students"
+how = "Request support through the DAVE Psychological and Emotional Support Unit."
+source = "https://www.ucentral.cl/estudiantes/dave/area-de-beneficios-y-servicios-estudiantiles/unidad-de-apoyo-psicologico-y-emocional/"
+checked = 2027-01-02
+found_by = "script"

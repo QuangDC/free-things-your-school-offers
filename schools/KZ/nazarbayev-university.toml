@@ -1,0 +1,15 @@
+name = "Nazarbayev University"
+local_name = "Назарбаев Университет"
+country = "KZ"
+website = "http://nu.edu.kz"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual, group, family, triage, and crisis psychological counseling for NU students."
+who = "NU students"
+how = "Contact the on-duty consultant via Telegram (t.me/pcs_nu or +7 775 75 938 44) for triage, then complete the three online intake forms."
+limits = "Up to 10 sessions per academic year (max 60 minutes, once per week)."
+source = "https://hwd.nu.edu.kz/consultation"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Universidad del Desarrollo"
+country = "CL"
+website = "https://www.udd.cl"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "Campus shuttle buses linking Los Dominicos, Baquedano, and Mapocho/Las Condes with the Rector Ernesto Silva Bafalluy campus."
+who = "UDD Santiago students"
+how = "Check the weekday AM and PM schedules on the Alumnos Santiago shuttle page."
+limits = "Monday to Saturday; Santiago campus only."
+source = "https://alumnos-scl.udd.cl/buses-de-acercamiento/"
+checked = 2027-01-02
+found_by = "script"

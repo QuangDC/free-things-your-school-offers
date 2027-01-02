@@ -43,3 +43,13 @@ how = "Log in with your Cuenta Uchile"
 source = "https://vti.uchile.cl/software-y-aplicaciones/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual brief therapy, group psychotherapy, counselling, workshops, and mental health medical care (by internal referral)."
+who = "Enrolled Universidad de Chile students"
+how = "Contact your faculty support team or complete the online intake questionnaire on concienciasaludable.uchile.cl."
+source = "https://concienciasaludable.uchile.cl/canales-de-ayuda/salud-mental-uchile/"
+checked = 2027-01-02
+found_by = "script"

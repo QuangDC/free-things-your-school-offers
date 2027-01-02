@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-520 offers · 494 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+525 offers · 499 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -413,9 +413,11 @@
 - **University of the Fraser Valley**: [Campus shuttlebus](https://www.ufv.ca/current-students/campus-services/) 🤖
 - **University of Toronto**: [Free UTM shuttle for UTM students](https://www.utm.utoronto.ca/shuttle/) 🤖
 
-## Chile · 2 schools
+## Chile · 4 schools
 
+- **Universidad de los Andes, Chile**: [Campus shuttle bus](https://www.uandes.cl/estudiantes/servicios-y-beneficios/) 🤖
 - **Universidad de Tarapacá**: [Campus shuttle buses (Buses de Acercamiento)](https://webdae.uta.cl) 🤖
+- **Universidad del Desarrollo**: [Campus shuttle bus](https://alumnos-scl.udd.cl/buses-de-acercamiento/) 🤖
 - **Universidad Mayor**: [Campus shuttle bus (Campus Huechuraba)](https://www.umayor.cl/um/servicios-estudiantiles/Buses) 🤖
 
 ## China mainland · 2 schools
@@ -579,6 +581,12 @@
 ## Singapore · 1 school
 
 - **National University of Singapore**: [NUS internal shuttle bus](https://sws.comp.nus.edu.sg/Facilities.html)
+
+## South Africa · 3 schools
+
+- **University of Cape Town**: [UCT Shuttle](https://uct.ac.za/campus-life/transport) 🤖
+- **University of Johannesburg**: [Campus bus](https://ulink.uj.ac.za/FAQ.aspx) 🤖
+- **University of the Witwatersrand**: [Campus bus](https://www.wits.ac.za/students/wits-bus-service/) 🤖
 
 ## South Korea · 3 schools
 

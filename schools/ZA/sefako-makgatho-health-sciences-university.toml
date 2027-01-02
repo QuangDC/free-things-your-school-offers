@@ -1,0 +1,13 @@
+name = "Sefako Makgatho Health Sciences University"
+country = "ZA"
+website = "http://www.smu.ac.za/"
+
+[[offers]]
+name = "Student support and life coaching"
+category = "health"
+summary = "Free basic life coaching, problem identification, and referrals to internal support services for students facing academic or personal challenges."
+who = "All registered SMU students"
+how = "Visit or contact the Student Support Referral Unit at SMU."
+source = "https://www.smu.ac.za/students/campus-affairs/student-life-smu/student-support-referral-unit/"
+checked = 2027-01-02
+found_by = "script"

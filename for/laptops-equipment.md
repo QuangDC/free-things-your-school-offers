@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-732 offers · 612 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+733 offers · 613 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 454 schools
 
@@ -653,6 +653,10 @@
 
 - **Mordovian State University**: [Laptops for students (Аренда ноутбуков)](https://mrsu.ru/ru/university/library/readers/) 🤖
 - **Tomsk State University**: [Laptop loan (Выдача ноутбуков)](https://www.lib.tsu.ru/ru/servis) 🤖
+
+## South Africa · 1 school
+
+- **University of the Free State**: [3D printers, scanners and media equipment](https://www.ufs.ac.za/dsc/digital-scholarship-centre-home/unlisted-pages/services/digital-technology-and-software) 🤖
 
 ## South Korea · 2 schools
 

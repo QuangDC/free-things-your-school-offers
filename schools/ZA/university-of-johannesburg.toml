@@ -1,0 +1,23 @@
+name = "University of Johannesburg"
+country = "ZA"
+website = "https://www.uj.ac.za/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 apps including Word, Excel, PowerPoint, Outlook, OneDrive, and Teams for all UJ students."
+who = "All UJ students"
+how = "Visit microsoft.com/365, click Get Started, and sign up using your UJ student email."
+source = "https://ulink.uj.ac.za/FAQ.aspx"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Campus bus"
+category = "transport"
+summary = "Free inter-campus bus service connecting UJ campuses."
+who = "UJ students"
+how = "Present your UJ student card to board; campus security or marshalls direct you to the terminals."
+source = "https://ulink.uj.ac.za/FAQ.aspx"
+checked = 2027-01-02
+found_by = "script"

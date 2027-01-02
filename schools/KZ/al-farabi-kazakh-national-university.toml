@@ -21,3 +21,13 @@ how = "Visit the Psychological Support Office on campus."
 source = "https://farabi.university/students/kampus/46?lang=ru"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Corporate Office 365 account including email, Microsoft Teams, cloud storage, and Office tools during your studies."
+who = "All KazNU students"
+how = "Get your login and password in the Univer system, then sign in at account.microsoft.com."
+source = "https://farabi.university/students/32?lang=en"
+checked = 2027-01-02
+found_by = "script"

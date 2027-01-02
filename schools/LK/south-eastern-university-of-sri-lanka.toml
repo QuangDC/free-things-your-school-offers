@@ -1,0 +1,13 @@
+name = "South Eastern University of Sri Lanka"
+country = "LK"
+website = "http://www.seu.ac.lk/"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "OPD channelling, wound care, injections, nebulisation, suture removal, and warding facilities during operational hours."
+who = "SEUSL students"
+how = "Register at the Health Centre reception desk (Oluvil campus)."
+source = "https://www.seu.ac.lk/universitylife/healthcentre/services.php"
+checked = 2027-01-02
+found_by = "script"

@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Universidad Finis Terrae
 
-**2 offers** · [School website](https://finis.cl/) · [All schools in Chile](../CL.md) · [Edit this school](../../schools/CL/universidad-finis-terrae.toml)
+**3 offers** · [School website](https://finis.cl/) · [All schools in Chile](../CL.md) · [Edit this school](../../schools/CL/universidad-finis-terrae.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://finis.cl/estudiantes/recursos-estudiantiles/)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://finis.cl/estudiantes/recursos-estudiantiles/)**: Microsoft 365 account (online initially, then desktop download) for Finis Terrae students with an active @uft.edu email. Desktop download for 1 device (activates a few days after online signup). Activate at microsoft.com/es-es/education/products/office using your @uft.edu email. *For: Finis Terrae students with an active @uft.edu email.* Checked 2027-01-02 ❔ 🤖
 
 ## Printing · 1
 

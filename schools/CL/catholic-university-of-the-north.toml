@@ -1,0 +1,14 @@
+name = "Catholic University of the North"
+local_name = "Universidad Católica del Norte"
+country = "CL"
+website = "http://www.ucn.cl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Education suite including Word, Excel, OneNote, and PowerPoint for UCN users."
+who = "UCN students"
+how = "Access via DIS Coquimbo Office 365 service using your institutional account."
+source = "https://dis.ucn.cl/servicios-ucn/office-365"
+checked = 2027-01-02
+found_by = "script"

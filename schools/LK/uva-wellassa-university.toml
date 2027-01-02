@@ -1,0 +1,13 @@
+name = "Uva Wellassa University"
+country = "LK"
+website = "http://www.uwu.ac.lk"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "Free medical consultations, treatment, counselling, and health advice under the University Medical Officer."
+who = "All UWU students"
+how = "Visit the University Medical Center on working days, 08:30-16:45."
+source = "https://www.uwu.ac.lk/academic/units/university-medical-center/"
+checked = 2027-01-02
+found_by = "script"

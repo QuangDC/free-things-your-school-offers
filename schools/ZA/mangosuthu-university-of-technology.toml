@@ -1,0 +1,13 @@
+name = "Mangosuthu University of Technology"
+country = "ZA"
+website = "http://www.mut.ac.za/"
+
+[[offers]]
+name = "Student Counselling Unit"
+category = "health"
+summary = "Confidential student counselling services and peer-helper support."
+who = "MUT students"
+how = "Visit the Student Counselling Unit."
+source = "https://www.mut.ac.za/student-counselling/"
+checked = 2027-01-02
+found_by = "script"

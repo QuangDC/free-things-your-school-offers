@@ -1,0 +1,14 @@
+name = "Maqsut Narikbayev University"
+country = "KZ"
+website = "https://mnu.kz/"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "Free medical checks, general practitioner, nursing care, injections, and first aid at the MNU medical point for registered clinic patients."
+who = "MNU students and staff registered with CITY Polyclinic"
+how = "Attach to CITY Polyclinic via egov.kz, then visit Room 143 (Korgalzhyn Hwy 8) or the dormitory paramedic."
+limits = "Free only if attached to CITY Polyclinic via egov.kz; clinic open Mon-Fri 08:00-17:00."
+source = "https://mnu.kz/ru/health-services/"
+checked = 2027-01-02
+found_by = "script"

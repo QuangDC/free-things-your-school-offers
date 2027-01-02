@@ -1,0 +1,13 @@
+name = "University of Peradeniya"
+country = "LK"
+website = "https://www.pdn.ac.lk/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 subscription available to all University of Peradeniya students and employees via self-enrollment."
+who = "All students and employees"
+how = "Self-enroll for an Office 365 license via ncsu.pdn.ac.lk/services/office365.php."
+source = "https://ncsu.pdn.ac.lk/services/office365.php"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Yachay University for Experimental Technology and Research"
+local_name = "Universidad de Investigación de Tecnología Experimental Yachay"
+country = "EC"
+website = "http://www.yachaytech.edu.ec"
+
+[[offers]]
+name = "Campus clinic and counselling"
+category = "health"
+summary = "24/7 campus medical care (diagnosis, treatment, emergencies, nursing) plus psychological counselling and vocational guidance."
+who = "Yachay Tech students"
+how = "Book medical care via centromedico@yachaytech.edu.ec or (06) 2 999 500 ext. 2505; email psicologia@yachaytech.edu.ec for counselling."
+source = "https://yachaytech.edu.ec/en/bienestar-universitario/"
+checked = 2027-01-02
+found_by = "script"

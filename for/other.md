@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-688 offers · 524 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+690 offers · 526 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -637,6 +637,11 @@
 ## Slovenia · 1 school
 
 - **University of Ljubljana**: [Arnes Splet (WordPress website)](https://www.uni-lj.si/studij/informacijske-storitve) 🤖
+
+## South Africa · 2 schools
+
+- **Rhodes University**: [Google Workspace](https://www.ict.ru.ac.za/software.html) 🤖
+- **Stellenbosch University**: [ATLAS.ti](https://libanswers.sun.ac.za/faq/366446) 🤖
 
 ## South Korea · 6 schools
 

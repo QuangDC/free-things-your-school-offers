@@ -23,3 +23,24 @@ limits = "Needs network coverage. Available in South Africa."
 source = "https://www.wits.ac.za/ccdu/contact-us/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Wits Writing Centre"
+category = "learning"
+summary = "Free and confidential consultations to help students improve their writing, including academic and non-academic drafts."
+who = "Any Wits student or staff member"
+how = "Bring any draft for a consultation at the Wits Writing Centre."
+limits = "Consultants do not edit or write papers for you."
+source = "https://www.wits.ac.za/students/wits-writing-centre/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Campus bus"
+category = "transport"
+summary = "University bus service linking Wits Main Campus, Education Campus, Health Sciences sites, and the Rosebank Shuttle."
+who = "Registered Wits students and residence students"
+how = "Present your valid Wits student card when boarding."
+source = "https://www.wits.ac.za/students/wits-bus-service/"
+checked = 2027-01-02
+found_by = "script"

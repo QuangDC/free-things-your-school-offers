@@ -1,0 +1,15 @@
+name = "Almaty Technological University"
+local_name = "Алматы технологиялық университеті"
+country = "KZ"
+website = "http://atu.edu.kz/"
+
+[[offers]]
+name = "Coursera"
+category = "learning"
+summary = "Free Coursera courses and certificates (required and elective) through ATU SkillsHub while your university account is active."
+who = "ATU students"
+how = "Follow the login instructions on ATU SkillsHub (skills.atu.kz) without changing your assigned login or password."
+limits = "One licence per student for the entire degree, for a limited time."
+source = "https://skills.atu.kz/mod/book/view.php?id=297"
+checked = 2027-01-02
+found_by = "script"

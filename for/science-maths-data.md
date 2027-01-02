@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-614 offers · 367 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+622 offers · 370 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -451,6 +451,12 @@
 ## Saudi Arabia · 1 school
 
 - **Umm Al-Qura University**: [MATLAB software](https://uqu.edu.sa/en/it/MATLAB) 🤖
+
+## South Africa · 3 schools
+
+- **North-West University**: [MATLAB](https://services.nwu.ac.za/it-service-catalogue/matlab) 🤖
+- **Stellenbosch University**: [MATLAB](https://libanswers.sun.ac.za/faq/366446) 🤖, [SPSS](https://libanswers.sun.ac.za/faq/366446) 🤖, [Mathematica](https://libanswers.sun.ac.za/faq/366446) 🤖, [Stata](https://libanswers.sun.ac.za/faq/366446) 🤖
+- **University of Cape Town**: [NVivo](https://icts.uct.ac.za/services-student-computing/software-students) 🤖, [SPSS](https://icts.uct.ac.za/services-student-computing/software-students) 🤖, [Statistica](https://icts.uct.ac.za/services-student-computing/software-students) 🤖
 
 ## South Korea · 5 schools
 

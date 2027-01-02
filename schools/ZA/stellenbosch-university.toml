@@ -1,0 +1,73 @@
+name = "Stellenbosch University"
+country = "ZA"
+website = "https://www.su.ac.za"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps available to download from the SU Software Hub."
+who = "Registered Stellenbosch University students"
+how = "Download via the Stellenbosch University Software Hub."
+source = "https://libanswers.sun.ac.za/faq/366446"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB software available to download from the SU Software Hub."
+who = "Registered Stellenbosch University students"
+how = "Download via the Stellenbosch University Software Hub."
+source = "https://libanswers.sun.ac.za/faq/366446"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "SPSS statistical software available to download from the SU Software Hub."
+who = "Registered Stellenbosch University students"
+how = "Download via the Stellenbosch University Software Hub."
+source = "https://libanswers.sun.ac.za/faq/366446"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "EndNote reference manager available to download from the SU Software Hub."
+who = "Registered Stellenbosch University students"
+how = "Download via the Stellenbosch University Software Hub."
+source = "https://libanswers.sun.ac.za/faq/366446"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "ATLAS.ti"
+category = "software"
+summary = "ATLAS.ti qualitative data analysis software available to download from the SU Software Hub."
+who = "Registered Stellenbosch University students"
+how = "Download via the Stellenbosch University Software Hub."
+source = "https://libanswers.sun.ac.za/faq/366446"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Mathematica software available to download from the SU Software Hub."
+who = "Registered Stellenbosch University students"
+how = "Download via the Stellenbosch University Software Hub."
+source = "https://libanswers.sun.ac.za/faq/366446"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Stata"
+category = "software"
+summary = "Stata statistical software available to download from the SU Software Hub."
+who = "Registered Stellenbosch University students"
+how = "Download via the Stellenbosch University Software Hub."
+source = "https://libanswers.sun.ac.za/faq/366446"
+checked = 2027-01-02
+found_by = "script"

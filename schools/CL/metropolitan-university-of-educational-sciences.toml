@@ -1,0 +1,14 @@
+name = "Metropolitan University of Educational Sciences"
+local_name = "Universidad Metropolitana de Ciencias de la Educación"
+country = "CL"
+website = "http://www.umce.cl"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "Outpatient primary health care including general medicine, dentistry, midwifery, and psychology."
+who = "UMCE students"
+how = "Contact consultassalud@umce.cl or visit Campus Macul."
+source = "https://www.umce.cl/universidad/gobierno-central/dae-centro-de-salud-estudiantil/"
+checked = 2027-01-02
+found_by = "script"

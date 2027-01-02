@@ -12,3 +12,13 @@ limits = "Consulting hours 07h30-16h00, Monday to Friday."
 source = "https://www.ul.ac.za/student-counselling/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps including Outlook, OneDrive, and Office apps accessible with your student account."
+who = "UL students with a @myturf.ul.ac.za account"
+how = "Log in with your myturf.ul.ac.za credentials."
+source = "https://www.ul.ac.za/important-notice-student-accounts-on-the-myturf-ul-ac-za-domain/"
+checked = 2027-01-02
+found_by = "script"

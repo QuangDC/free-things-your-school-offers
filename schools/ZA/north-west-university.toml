@@ -45,3 +45,23 @@ limits = "Up to 5 PCs or Macs, 5 tablets and 5 phones per user; must go online e
 source = "https://services.nwu.ac.za/information-technology/microsoft-365"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Free MATLAB license, tools, and training resources for NWU students and staff."
+who = "NWU students and staff"
+how = "Follow the setup steps in the NWU IT Service Catalogue for MATLAB."
+source = "https://services.nwu.ac.za/it-service-catalogue/matlab"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Sanitary pad tokens"
+category = "health"
+summary = "Free tokens for sanitary pad vending machines placed on all three NWU campuses."
+who = "NWU students"
+how = "Collect free tokens from the Student Counselling and Development offices on each campus."
+source = "https://news.nwu.ac.za/menstruation-foundation-and-students-go-programme-break-barriers"
+checked = 2027-01-02
+found_by = "script"

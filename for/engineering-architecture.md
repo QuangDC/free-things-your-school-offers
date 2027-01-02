@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-354 offers · 264 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+357 offers · 267 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -347,6 +347,12 @@
 ## Singapore · 1 school
 
 - **Ngee Ann Polytechnic**: [Makers' Academy makerspace](https://www.np.edu.sg/student-life/the-sandbox-technology-innovation-entrepreneurship/makers-academy) 🤖
+
+## South Africa · 3 schools
+
+- **North-West University**: [MATLAB](https://services.nwu.ac.za/it-service-catalogue/matlab) 🤖
+- **Stellenbosch University**: [MATLAB](https://libanswers.sun.ac.za/faq/366446) 🤖
+- **University of the Free State**: [3D printers, scanners and media equipment](https://www.ufs.ac.za/dsc/digital-scholarship-centre-home/unlisted-pages/services/digital-technology-and-software) 🤖
 
 ## South Korea · 5 schools
 

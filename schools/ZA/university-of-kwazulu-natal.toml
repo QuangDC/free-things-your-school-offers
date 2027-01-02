@@ -1,0 +1,24 @@
+name = "University of KwaZulu-Natal"
+country = "ZA"
+website = "https://www.ukzn.ac.za/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 suite (Word, PowerPoint, Excel, OneNote), 1 TB OneDrive storage, and SharePoint."
+who = "UKZN students and staff"
+how = "Log on to your UKZN web email to install the apps."
+limits = "1 TB of OneDrive storage."
+source = "https://ics.ukzn.ac.za/office-365/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling and free phone line"
+category = "health"
+summary = "Toll-free counselling line for students, alongside one-on-one counselling with trained psychologists."
+who = "UKZN students"
+how = "Call 0800 800 017 and follow the prompts."
+source = "https://aessupport.ukzn.ac.za/student-support/"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Energo University"
+local_name = "Ғұмарбек Дәукеев атындағы Алматы энергетика және байланыс университеті"
+country = "KZ"
+website = "http://www.aipet.kz/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential professional psychological support and counselling service for students."
+who = "Energo University students"
+how = "Book a consultation through the Energo University psychological service page."
+source = "https://energo.university/ru/psychological-service/"
+checked = 2027-01-02
+found_by = "script"

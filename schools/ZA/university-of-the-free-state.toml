@@ -11,3 +11,45 @@ how = "Email GrammarlyLicence@ufs.ac.za for registration details."
 source = "https://www.ufs.ac.za/centreforgraduatesupport/postgraduate-resources"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free online and desktop Microsoft 365 apps (Word, Excel, PowerPoint, OneNote), 1 TB OneDrive storage, and free training."
+who = "Enrolled UFS students"
+how = "Sign in at portal.office.com with your <student number>@ufs.ac.za email and UFS password to install."
+limits = "Up to 3 devices; 1 TB OneDrive storage."
+source = "https://www.ufs.ac.za/ict/ict-services-home/adhoc-pages/office-365/microsoft-office-365-for-students"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "24/7 student careline"
+category = "health"
+summary = "24/7 toll-free crisis counselling line with no call costs for UFS students across all campuses."
+who = "UFS students on Bloemfontein, Qwaqwa, and South campuses"
+how = "Call 0800 00 6363 anytime."
+source = "https://www.ufs.ac.za/supportservices/departments/student-counselling-development-home"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Food parcels"
+category = "food"
+summary = "Monthly food parcels with basic food, toiletries, and seasonal vegetables from campus gardens for students in need."
+who = "UFS students who need basic food and toiletries"
+how = "Apply online through the UFS Division of Student Affairs portal (dsa.ufs.ac.za)."
+limits = "Monthly parcels; selection process applies."
+source = "https://dsa.ufs.ac.za/Home/Welcome"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "3D printers, scanners and media equipment"
+category = "hardware"
+summary = "Access to 3D scanners, 3D printers, book scanners, wide-format scanners, media production equipment, and iMacs."
+who = "UFS students"
+how = "Email dsc@ufs.ac.za to book equipment."
+source = "https://www.ufs.ac.za/dsc/digital-scholarship-centre-home/unlisted-pages/services/digital-technology-and-software"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,26 @@
+name = "Austral University of Chile"
+local_name = "Universidad Austral de Chile"
+country = "CL"
+website = "http://www.uach.cl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free latest Microsoft Office (Word, Excel, PowerPoint, OneNote) and OneDrive for active UACh students."
+who = "UACh students with an active @alumnos.uach.cl email"
+how = "Download via the Office in Education portal using your nombre@alumnos.uach.cl account."
+limits = "Up to 5 PCs or Macs, plus tablets and phones."
+source = "https://www.uach.cl/direccion-de-tecnologias-de-informacion/licencias/microsoft-office-para-alumnos"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Psychological care, mental health nursing, and psychiatric referrals for students."
+who = "UACh Puerto Montt campus students"
+how = "Complete the online registration form on daepm.uach.cl/area-de-salud-mental/ to book an intake interview."
+limits = "Puerto Montt campus only; up to 10 sessions, subject to availability."
+source = "https://daepm.uach.cl/area-de-salud-mental/"
+checked = 2027-01-02
+found_by = "script"

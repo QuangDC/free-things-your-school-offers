@@ -1,0 +1,14 @@
+name = "East Kazakhstan Technical University"
+local_name = "Шығыс Қазақстан техникалық университеті"
+country = "KZ"
+website = "http://www.ektu.kz/"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "On-campus medical centre providing outpatient medical care and preventive health services."
+who = "EKTU students"
+how = "Visit the Medical Centre in the main building (19 Serikbaev St), daily 09:00-18:00."
+source = "https://www.ektu.kz/divisions/public/mediccenter/organizmedcen.aspx?lang=ru"
+checked = 2027-01-02
+found_by = "script"

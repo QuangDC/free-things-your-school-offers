@@ -1,0 +1,23 @@
+name = "Open University of Sri Lanka"
+country = "LK"
+website = "https://www.ou.ac.lk/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 license provided to every student in degree and advanced certificate programs."
+who = "OUSL students in degree and advanced certificate programs"
+how = "Activate following the Office 365 Guide on the IT Division student services page."
+source = "https://ou.ac.lk/itd-student-services/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential, professional counselling help for enrolled students and staff."
+who = "All enrolled OUSL students and staff"
+how = "Contact the Counselling Unit administered by the Department of Psychology & Counselling."
+source = "https://ou.ac.lk/facility/counselling-unit/"
+checked = 2027-01-02
+found_by = "script"

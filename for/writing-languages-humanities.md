@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-428 offers · 346 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+434 offers · 350 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -439,9 +439,13 @@
 - **Dar Al-Hekma University**: [Speech, language and hearing clinic](https://www.dah.edu.sa/en/student-life/Pages/Academic-Support-and-Wellness.aspx) 🤖
 - **Taibah University**: [EndNote](https://www.taibahu.edu.sa/campus-life/libraries) 🤖
 
-## South Africa · 1 school
+## South Africa · 5 schools
 
+- **Central University of Technology, Free State**: [Writing Centre](https://www.cut.ac.za/writing-centre) 🤖
+- **Stellenbosch University**: [EndNote](https://libanswers.sun.ac.za/faq/366446) 🤖
+- **University of Cape Town**: [EndNote](https://icts.uct.ac.za/services-student-computing/software-students) 🤖, [NVivo](https://icts.uct.ac.za/services-student-computing/software-students) 🤖, [Read&Write](https://icts.uct.ac.za/services-student-computing/software-students) 🤖
 - **University of the Free State**: [Grammarly](https://www.ufs.ac.za/centreforgraduatesupport/postgraduate-resources) 🤖
+- **University of the Witwatersrand**: [Wits Writing Centre](https://www.wits.ac.za/students/wits-writing-centre/) 🤖
 
 ## Spain · 1 school
 

@@ -1,0 +1,13 @@
+name = "Universidad Nacional de Chimborazo"
+country = "EC"
+website = "http://www.unach.edu.ec/"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "University health service offering general medicine, dentistry, clinical psychology, clinical lab, and nursing."
+who = "UNACH university community"
+how = "Request an appointment through the SISU Statistics desk."
+source = "https://www.unach.edu.ec/s-i-s-u/"
+checked = 2027-01-02
+found_by = "script"

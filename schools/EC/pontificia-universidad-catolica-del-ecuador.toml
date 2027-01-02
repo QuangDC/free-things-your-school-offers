@@ -1,0 +1,13 @@
+name = "Pontificia Universidad Católica del Ecuador"
+country = "EC"
+website = "http://www.puce.edu.ec"
+
+[[offers]]
+name = "Crisis counselling"
+category = "health"
+summary = "Free immediate psychological crisis containment and support from a psychologist on duty."
+who = "PUCE community"
+how = "Walk in immediately to the CPsA, Mon-Fri 08:00-18:00, or call (02) 2991641."
+source = "https://www.puce.edu.ec/servicios/centro-de-psicologia-aplicada/"
+checked = 2027-01-02
+found_by = "script"

@@ -21,3 +21,75 @@ how = "Download it from the UCT ICTS website."
 limits = "For computers; UCT tells students to find a separate product for phones."
 source = "https://www.news.uct.ac.za/publications/campuslife/2026/04/"
 checked = 2026-12-30
+
+[[offers]]
+name = "EndNote"
+category = "software"
+summary = "Reference management software paid for by UCT for registered students to install on their own computers."
+who = "Registered UCT students"
+how = "Download from the ICTS Downloads page, select your operating system and software type, and install it."
+source = "https://icts.uct.ac.za/services-student-computing/software-students"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "NVivo"
+category = "software"
+summary = "Qualitative research analysis software paid for by UCT for registered students to install on their own computers."
+who = "Registered UCT students"
+how = "Download from the ICTS Downloads page, select your operating system and software type, and install it."
+source = "https://icts.uct.ac.za/services-student-computing/software-students"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "Statistical analysis software paid for by UCT for registered students to install on their own computers."
+who = "Registered UCT students"
+how = "Download from the ICTS Downloads page, select your operating system and software type, and install it."
+source = "https://icts.uct.ac.za/services-student-computing/software-students"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Statistica"
+category = "software"
+summary = "Statistical and data analysis software paid for by UCT for registered students to install on their own Windows computers."
+who = "Registered UCT students"
+how = "Download from the ICTS Downloads page, select your operating system and software type, and install it."
+limits = "Windows only."
+source = "https://icts.uct.ac.za/services-student-computing/software-students"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Read&Write"
+category = "software"
+summary = "Accessibility and literacy support software paid for by UCT for registered students to install on their own Windows computers."
+who = "Registered UCT students"
+how = "Download from the ICTS Downloads page, select your operating system and software type, and install it."
+limits = "Windows only."
+source = "https://icts.uct.ac.za/services-student-computing/software-students"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "UCT Shuttle"
+category = "transport"
+summary = "Free shuttle bus connecting UCT campuses and other parts of Cape Town seven days a week."
+who = "Registered UCT students"
+how = "Check routes and timetables on the UCT Shuttle web page or download the UCT Shuttle App after registering."
+source = "https://uct.ac.za/campus-life/transport"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Food Sovereignty Programme"
+category = "food"
+summary = "Monthly grocery packs of non-perishable food and periodic toiletries for students experiencing food insecurity."
+who = "Registered unfunded, under-funded, or food-insecure students in self-catering or off-campus housing"
+how = "Administered by the Department of Student Affairs."
+source = "https://uct.ac.za/research-innovation-uct-and-un-sdgs/goal-2-zero-hunger/2-3-1"
+checked = 2027-01-02
+found_by = "script"

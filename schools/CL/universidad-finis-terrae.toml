@@ -23,3 +23,14 @@ limits = "Up to 4 sessions; external referral offered if continued treatment is 
 source = "https://finis.cl/vida-estudiantil/bienestar-estudiantil/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 account (online initially, then desktop download) for Finis Terrae students with an active @uft.edu email."
+who = "Finis Terrae students with an active @uft.edu email"
+how = "Activate at microsoft.com/es-es/education/products/office using your @uft.edu email."
+limits = "Desktop download for 1 device (activates a few days after online signup)."
+source = "https://finis.cl/estudiantes/recursos-estudiantiles/"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "Universidad Técnica Particular de Loja"
+country = "EC"
+website = "https://www.utpl.edu.ec/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free download of Office 365 ProPlus apps for personal devices through your UTPL institutional email."
+who = "UTPL students, faculty, and staff"
+how = "Sign in with your UTPL institutional email account to download Office 365 ProPlus."
+source = "https://servicios.utpl.edu.ec/office-365"
+checked = 2027-01-02
+found_by = "script"

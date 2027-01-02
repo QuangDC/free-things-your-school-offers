@@ -3934,6 +3934,26 @@
 "result": "missing",
 "day": "2027-01-01"
 },
+"CL/austral-university-of-chile.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"CL/austral-university-of-chile.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"CL/bernardo-o-higgins-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"CL/catholic-university-of-the-north.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"CL/metropolitan-university-of-educational-sciences.toml#Campus clinic": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "CL/universidad-academia-de-humanismo-cristiano.toml#Health insurance (seguro de salud estudiantil gratuito)": {
 "result": "free",
 "day": "2027-01-01"
@@ -3941,6 +3961,10 @@
 "CL/universidad-academia-de-humanismo-cristiano.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
+},
+"CL/universidad-central.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "CL/universidad-central.toml#Specialty medical visits (consultas médicas de especialidad)": {
 "result": "free",
@@ -3950,9 +3974,17 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"CL/universidad-de-antofagasta.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "CL/universidad-de-antofagasta.toml#PACE UA tutoring (Acompañamiento PACE)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"CL/universidad-de-chile.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "CL/universidad-de-chile.toml#Google Workspace for Education": {
 "result": "free",
@@ -3970,6 +4002,10 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"CL/universidad-de-los-andes-chile.toml#Campus shuttle bus": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "CL/universidad-de-los-andes-chile.toml#Psychological counselling (Orientaciones Psicológicas)": {
 "result": "free",
 "day": "2026-12-31"
@@ -3986,6 +4022,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CL/universidad-de-tarapaca.toml#Campus clinic": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "CL/universidad-de-tarapaca.toml#Campus shuttle buses (Buses de Acercamiento)": {
 "result": "free",
 "day": "2026-12-31"
@@ -3994,9 +4034,17 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CL/universidad-del-desarrollo.toml#Campus shuttle bus": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "CL/universidad-finis-terrae.toml#Counselling (Consejerías en Salud Mental)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"CL/universidad-finis-terrae.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "CL/universidad-finis-terrae.toml#Printing": {
 "result": "missing",
@@ -4029,6 +4077,10 @@
 "CL/universidad-tecnologica-metropolitana.toml#Student health service (Servicio de Salud Estudiantil)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"CL/university-of-magallanes.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
 },
 "CL/university-of-o-higgins.toml#Counselling (Atención en Salud Mental)": {
 "result": "free",
@@ -6138,6 +6190,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"EC/central-university-of-ecuador.toml#Counselling and learning support": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"EC/pontificia-universidad-catolica-del-ecuador.toml#Crisis counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "EC/universidad-catolica-de-cuenca.toml#Counselling (Psicología clínica)": {
 "result": "free",
 "day": "2027-01-01"
@@ -6154,6 +6214,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"EC/universidad-estatal-peninsula-de-santa-elena.toml#Dental care": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"EC/universidad-nacional-de-chimborazo.toml#Campus clinic": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "EC/universidad-san-francisco-de-quito.toml#Academic tutoring (Learning Center)": {
 "result": "free",
 "day": "2026-12-31"
@@ -6165,6 +6233,14 @@
 "EC/universidad-tecnica-de-babahoyo.toml#Student welfare services (Bienestar Universitario)": {
 "result": "listed",
 "day": "2026-12-31"
+},
+"EC/universidad-tecnica-particular-de-loja.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"EC/yachay-university-for-experimental-technology-and-research.toml#Campus clinic and counselling": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "EE/estonian-business-school.toml#Black-and-white printing": {
 "result": "free",
@@ -13992,9 +14068,17 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"KZ/al-farabi-kazakh-national-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "KZ/al-farabi-kazakh-national-university.toml#Psychological support (Кабинет психологической поддержки)": {
 "result": "listed",
 "day": "2026-12-31"
+},
+"KZ/almaty-technological-university.toml#Coursera": {
+"result": "free",
+"day": "2027-01-02"
 },
 "KZ/bolashaq-academy.toml#Campus gym (фитнес-зал)": {
 "result": "free",
@@ -14004,9 +14088,33 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"KZ/east-kazakhstan-technical-university.toml#Campus clinic": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"KZ/energo-university.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"KZ/kazakh-national-women-s-teacher-training-university.toml#Campus clinic and free polyclinic care": {
+"result": "free",
+"day": "2027-01-02"
+},
+"KZ/kazakh-national-women-s-teacher-training-university.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "KZ/l-n-gumilyov-eurasian-national-university.toml#Counselling (Психологиялық қолдау орталығы)": {
 "result": "free",
 "day": "2027-01-01"
+},
+"KZ/maqsut-narikbayev-university.toml#Campus clinic": {
+"result": "free",
+"day": "2027-01-02"
+},
+"KZ/nazarbayev-university.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "LB/american-university-of-beirut.toml#Printing": {
 "result": "free",
@@ -14024,6 +14132,22 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"LK/open-university-of-sri-lanka.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"LK/open-university-of-sri-lanka.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"LK/rajarata-university-of-sri-lanka.toml#Campus clinic": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"LK/south-eastern-university-of-sri-lanka.toml#Campus clinic": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "LK/sri-lanka-institute-of-information-technology-sliit.toml#Counselling and psychotherapy": {
 "result": "free",
 "day": "2026-12-31"
@@ -14039,6 +14163,34 @@
 "LK/university-of-colombo.toml#Microsoft Azure for Education software downloads": {
 "result": "free",
 "day": "2026-12-31"
+},
+"LK/university-of-kelaniya.toml#Campus clinic": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"LK/university-of-peradeniya.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"LK/university-of-sri-jayewardenepura.toml#Campus clinic": {
+"result": "free",
+"day": "2027-01-02"
+},
+"LK/university-of-sri-jayewardenepura.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"LK/university-of-the-visual-performing-arts.toml#Campus clinic": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"LK/university-of-vavuniya.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"LK/uva-wellassa-university.toml#Campus clinic": {
+"result": "free",
+"day": "2027-01-02"
 },
 "LR/starz-university.toml#Campus health clinic": {
 "result": "free",
@@ -42570,9 +42722,21 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"ZA/central-university-of-technology-free-state.toml#Campus clinic and counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ZA/central-university-of-technology-free-state.toml#Writing Centre": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "ZA/iie-vega-school.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
+},
+"ZA/mangosuthu-university-of-technology.toml#Student Counselling Unit": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "ZA/north-west-university.toml#Citrix Virtual Desktop": {
 "result": "listed",
@@ -42582,37 +42746,165 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"ZA/north-west-university.toml#MATLAB": {
+"result": "free",
+"day": "2027-01-02"
+},
 "ZA/north-west-university.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
+},
+"ZA/north-west-university.toml#Sanitary pad tokens": {
+"result": "free",
+"day": "2027-01-02"
 },
 "ZA/north-west-university.toml#Thuso1777 psychological services": {
 "result": "free",
 "day": "2026-12-31"
 },
+"ZA/rhodes-university.toml#Google Workspace": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ZA/rhodes-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ZA/sefako-makgatho-health-sciences-university.toml#Student support and life coaching": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ZA/stellenbosch-university.toml#ATLAS.ti": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ZA/stellenbosch-university.toml#EndNote": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ZA/stellenbosch-university.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ZA/stellenbosch-university.toml#Mathematica": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ZA/stellenbosch-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ZA/stellenbosch-university.toml#SPSS": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ZA/stellenbosch-university.toml#Stata": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "ZA/the-open-window-school-of-visual-communication.toml#Interlibrary loan": {
 "result": "free",
 "day": "2026-12-31"
+},
+"ZA/tshwane-university-of-technology.toml#First-year peer mentoring": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ZA/tshwane-university-of-technology.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ZA/university-of-cape-town.toml#EndNote": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ZA/university-of-cape-town.toml#Food Sovereignty Programme": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "ZA/university-of-cape-town.toml#Microsoft 365 on up to five devices": {
 "result": "free",
 "day": "2026-12-30"
 },
+"ZA/university-of-cape-town.toml#NVivo": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ZA/university-of-cape-town.toml#Read&Write": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ZA/university-of-cape-town.toml#SPSS": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ZA/university-of-cape-town.toml#Statistica": {
+"result": "free",
+"day": "2027-01-02"
+},
 "ZA/university-of-cape-town.toml#Trellix anti-virus": {
 "result": "free",
 "day": "2026-12-30"
+},
+"ZA/university-of-cape-town.toml#UCT Shuttle": {
+"result": "free",
+"day": "2027-01-02"
 },
 "ZA/university-of-fort-hare.toml#Student counselling service": {
 "result": "free",
 "day": "2026-12-31"
 },
+"ZA/university-of-johannesburg.toml#Campus bus": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ZA/university-of-johannesburg.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ZA/university-of-kwazulu-natal.toml#Counselling and free phone line": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ZA/university-of-kwazulu-natal.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
 "ZA/university-of-limpopo.toml#Counselling and mental health services (CSCD)": {
 "result": "listed",
 "day": "2026-12-31"
 },
+"ZA/university-of-limpopo.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ZA/university-of-mpumalanga.toml#Student Counselling Centre": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ZA/university-of-the-free-state.toml#24/7 student careline": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ZA/university-of-the-free-state.toml#3D printers, scanners and media equipment": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ZA/university-of-the-free-state.toml#Food parcels": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "ZA/university-of-the-free-state.toml#Grammarly": {
 "result": "free",
 "day": "2026-12-31"
+},
+"ZA/university-of-the-free-state.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ZA/university-of-the-witwatersrand.toml#Campus bus": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "ZA/university-of-the-witwatersrand.toml#ICAS-Wits crisis texting app": {
 "result": "free",
@@ -42621,6 +42913,10 @@
 "ZA/university-of-the-witwatersrand.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
+},
+"ZA/university-of-the-witwatersrand.toml#Wits Writing Centre": {
+"result": "free",
+"day": "2027-01-02"
 },
 "ZM/texila-american-university-zambia.toml#Complimentary student accommodation": {
 "result": "free",

@@ -21,3 +21,13 @@ limits = "Runs according to the academic calendar."
 source = "https://webdae.uta.cl"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "Basic student health care covering physical health, dental, sexual and reproductive health, nutrition, and preventive care."
+who = "UTA students with enrolled courses"
+how = "Book on webdae.uta.cl, email saludsec@gestion.uta.cl, or visit the campus medical office."
+source = "https://webdae.uta.cl/index.php/servicio-medico/"
+checked = 2027-01-02
+found_by = "script"

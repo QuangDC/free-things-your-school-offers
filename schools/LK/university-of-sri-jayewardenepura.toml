@@ -1,0 +1,24 @@
+name = "University of Sri Jayewardenepura"
+country = "LK"
+website = "http://www.sjp.ac.lk/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 (Word, Excel, PowerPoint, OneNote, Publisher, Outlook) for Management Studies and Commerce students and staff."
+who = "USJ Faculty of Management Studies and Commerce undergraduates and staff"
+how = "Sign in at portal.office.com with <mc_number>@mgt.sjp.ac.lk and your ITRC lab password."
+limits = "Faculty of Management Studies and Commerce only; up to 5 devices."
+source = "https://itrc.sjp.ac.lk/office365/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "Free first-contact and continuing medical care for students, staff, and their families, with secondary care referrals to Colombo South Teaching Hospital."
+who = "USJ students, staff, and their families"
+how = "Visit the Medical Centre on campus or call 011-3413488."
+source = "https://www.sjp.ac.lk/students/medical-centre/"
+checked = 2027-01-02
+found_by = "script"

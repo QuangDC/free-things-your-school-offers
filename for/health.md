@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-2751 offers · 2114 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+2784 offers · 2144 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1424,15 +1424,20 @@
 - **Yorkville University**: [Counselling (Homewood Health)](https://www.yorkvilleu.ca/resources/) 🤖
 - **Yukon University**: [Campus gym](https://www.yukonu.ca/current-students/health-wellness/athletics-recreation) 🤖, [Counselling](https://www.yukonu.ca/current-students/health-wellness/counselling-services) 🤖, [Noon-hour fitness programs](https://www.yukonu.ca/current-students/health-wellness) 🤖
 
-## Chile · 8 schools
+## Chile · 13 schools
 
+- **Austral University of Chile**: [Counselling](https://daepm.uach.cl/area-de-salud-mental/) 🤖
+- **Metropolitan University of Educational Sciences**: [Campus clinic](https://www.umce.cl/universidad/gobierno-central/dae-centro-de-salud-estudiantil/) 🤖
 - **Universidad Academia de Humanismo Cristiano**: [Health insurance (seguro de salud estudiantil gratuito)](https://www.academia.cl/programa/direccion-de-asuntos-estudiantiles/) 🤖
-- **Universidad Central**: [Traumatic accident care (Servicio de Urgencia)](https://www.ucentral.cl/estudiantes/dave/convenio-de-accidentes-traumaticos-de-la-ucentral/) 🤖, [Specialty medical visits (consultas médicas de especialidad)](https://www.ucentral.cl/estudiantes/dave/convenio-de-accidentes-traumaticos-de-la-ucentral/) 🤖
+- **Universidad Central**: [Traumatic accident care (Servicio de Urgencia)](https://www.ucentral.cl/estudiantes/dave/convenio-de-accidentes-traumaticos-de-la-ucentral/) 🤖, [Specialty medical visits (consultas médicas de especialidad)](https://www.ucentral.cl/estudiantes/dave/convenio-de-accidentes-traumaticos-de-la-ucentral/) 🤖, [Counselling](https://www.ucentral.cl/estudiantes/dave/area-de-beneficios-y-servicios-estudiantiles/unidad-de-apoyo-psicologico-y-emocional/) 🤖
+- **Universidad de Chile**: [Counselling](https://concienciasaludable.uchile.cl/canales-de-ayuda/salud-mental-uchile/) 🤖
 - **Universidad de los Andes, Chile**: [Student accident insurance (Seguro de Accidente Escolar)](https://www.uandes.cl/informacion-general/accidentes/estudiantes/) 🤖, [Psychological counselling (Orientaciones Psicológicas)](https://www.uandes.cl/universidad/campus/campus-saludable/orientaciones-psicologicas/) 🤖
 - **Universidad de Talca**: [Nursing and psychology care (Salud Estudiantil)](https://www.utalca.cl/it/experiencia-utalca/salud-estudiantil/) 🤖
+- **Universidad de Tarapacá**: [Campus clinic](https://webdae.uta.cl/index.php/servicio-medico/) 🤖
 - **Universidad Finis Terrae**: [Counselling (Consejerías en Salud Mental)](https://finis.cl/vida-estudiantil/bienestar-estudiantil/) 🤖
 - **Universidad Mayor**: [Counselling (Atención psicológica individual)](https://www.umayor.cl/dae-umayor/apoyo-psicologico.php) 🤖
 - **Universidad Tecnológica Metropolitana**: [Student health service (Servicio de Salud Estudiantil)](https://www.utem.cl/oferta-academica/pregrado/centro-de-orientacion-y-becas/beneficios-y-servicios-para-estudiantes-utem/) 🤖
+- **University of Magallanes**: [Counselling](https://umag.cl/2026/10/20/umag-refuerza-el-acompanamiento-en-salud-mental-y-anuncia-nueva-feria-de-bienestar-estudiantil/) 🤖
 - **University of O'Higgins**: [Counselling (Atención en Salud Mental)](https://www.uoh.cl/universidad/vicerrectoria-academica/servicios-estudiantiles/) 🤖
 
 ## China mainland · 4 schools
@@ -1497,12 +1502,17 @@
 
 - **Universidad APEC**: [University medical clinic (Dispensario médico)](https://vidaestudiantil.unapec.edu.do/bienestar_universitario.html) 🤖
 
-## Ecuador · 4 schools
+## Ecuador · 9 schools
 
+- **Central University of Ecuador**: [Counselling and learning support](https://www.uce.edu.ec/web/dbu/archive_noticias?artID=4473313) 🤖
+- **Pontificia Universidad Católica del Ecuador**: [Crisis counselling](https://www.puce.edu.ec/servicios/centro-de-psicologia-aplicada/) 🤖
 - **Universidad Católica de Cuenca**: [Health care (Asistencia médica)](https://www.ucacue.edu.ec/bienestar-universitario/) 🤖, [Counselling (Psicología clínica)](https://www.ucacue.edu.ec/bienestar-universitario/) 🤖
 - **Universidad de las Américas**: [Dental prophylaxis and X-rays](https://www.udla.edu.ec/vida-universitaria/) 🤖
 - **Universidad Estatal de Milagro**: [Counselling (Asesoría Psicológica Gratuita)](https://vinculacion.unemi.edu.ec/sites?sistema=saludDH) 🤖
+- **Universidad Estatal Península de Santa Elena**: [Dental care](https://www.upse.edu.ec/bienestaruniversitario/index.php?option=com_sppagebuilder&view=page&id=7&Itemid=174) 🤖
+- **Universidad Nacional de Chimborazo**: [Campus clinic](https://www.unach.edu.ec/s-i-s-u/) 🤖
 - **Universidad San Francisco de Quito**: [Psychological counselling (Consejería Psicológica)](https://www.usfq.edu.ec/es/campus-life/bienestar-estudiantil/acompanamiento-psicologico) 🤖
+- **Yachay University for Experimental Technology and Research**: [Campus clinic and counselling](https://yachaytech.edu.ec/en/bienestar-universitario/) 🤖
 
 ## Egypt · 9 schools
 
@@ -1943,11 +1953,16 @@
 
 - **Applied Science University**: [Psychological and social counseling](https://www.asu.edu.jo/en/psychological-and-social-counseling-department/) 🤖
 
-## Kazakhstan · 3 schools
+## Kazakhstan · 8 schools
 
 - **Al-Farabi Kazakh National University**: [Psychological support (Кабинет психологической поддержки)](https://farabi.university/students/kampus/46?lang=ru) 🤖
 - **Bolashaq Academy**: [Campus gym (фитнес-зал)](https://bolashaq.edu.kz/struktura-chu-akademija-bolashak/studencheskij-sovet-respublika-bolashaq/) 🤖
+- **East Kazakhstan Technical University**: [Campus clinic](https://www.ektu.kz/divisions/public/mediccenter/organizmedcen.aspx?lang=ru) 🤖
+- **Energo University**: [Counselling](https://energo.university/ru/psychological-service/) 🤖
+- **Kazakh National Women's Teacher Training University**: [Campus clinic and free polyclinic care](https://qyzpu.edu.kz/ru/medpunkt) 🤖, [Counselling](https://qyzpu.edu.kz/ru/tsentr-psihologicheskogo-konsultirovaniya) 🤖
 - **L.N. Gumilyov Eurasian National University**: [Counselling (Психологиялық қолдау орталығы)](https://www.enu.kz/kz/page/student-life/psychological-support-center) 🤖
+- **Maqsut Narikbayev University**: [Campus clinic](https://mnu.kz/ru/health-services/) 🤖
+- **Nazarbayev University**: [Counselling](https://hwd.nu.edu.kz/consultation) 🤖
 
 ## Kenya · 6 schools
 
@@ -2261,11 +2276,18 @@
 - **University of Alexandra Dubček in Trenčín**: [Psychological support (Psychologická podpora)](https://cp.tnuni.sk/) 🤖, [Career Counselling (Študijné a kariérne poradenstvo)](https://cp.tnuni.sk/) 🤖
 - **University of Zilinska**: [Counselling & Career (Poradenské a kariérne centrum)](https://www.uniza.sk/index.php/studenti/prakticke-informacie/poradenske-a-karierne-centrum-uniza) 🤖
 
-## South Africa · 4 schools
+## South Africa · 11 schools
 
-- **North-West University**: [Thuso1777 psychological services](https://services.nwu.ac.za/student-counselling-and-development/psychological-services) 🤖
+- **Central University of Technology, Free State**: [Campus clinic and counselling](https://www.cut.ac.za/student-life-wellness) 🤖
+- **Mangosuthu University of Technology**: [Student Counselling Unit](https://www.mut.ac.za/student-counselling/) 🤖
+- **North-West University**: [Thuso1777 psychological services](https://services.nwu.ac.za/student-counselling-and-development/psychological-services) 🤖, [Sanitary pad tokens](https://news.nwu.ac.za/menstruation-foundation-and-students-go-programme-break-barriers) 🤖
+- **Sefako Makgatho Health Sciences University**: [Student support and life coaching](https://www.smu.ac.za/students/campus-affairs/student-life-smu/student-support-referral-unit/) 🤖
+- **Tshwane University of Technology**: [First-year peer mentoring](https://www.tut.ac.za/i-am-a-student/-student-development-and-support-/) 🤖
 - **University of Fort Hare**: [Student counselling service](https://www.ufh.ac.za/student/counselling-wellbeing) 🤖
+- **University of KwaZulu-Natal**: [Counselling and free phone line](https://aessupport.ukzn.ac.za/student-support/) 🤖
 - **University of Limpopo**: [Counselling and mental health services (CSCD)](https://www.ul.ac.za/student-counselling/) 🤖
+- **University of Mpumalanga**: [Student Counselling Centre](https://www.ump.ac.za/Student-Life/Health-and-Well-being/Counselling-Services.aspx) 🤖
+- **University of the Free State**: [24/7 student careline](https://www.ufs.ac.za/supportservices/departments/student-counselling-development-home) 🤖
 - **University of the Witwatersrand**: [ICAS-Wits crisis texting app](https://www.wits.ac.za/ccdu/contact-us/) 🤖
 
 ## South Korea · 20 schools
@@ -2310,10 +2332,18 @@
 - **University of A Coruña**: [Psychological support (Afrontemos)](https://www.udc.gal/es/afrontemos/) 🤖
 - **University of Valencia**: [Psychological & legal advice (Asesorías UV)](https://www.uv.es/uvweb/estudiants-uv/es/vivir-universidad/asesorias-estudiantes/asesoria-psicologica-1285852858523.html) 🤖
 
-## Sri Lanka · 2 schools
+## Sri Lanka · 10 schools
 
+- **Open University of Sri Lanka**: [Counselling](https://ou.ac.lk/facility/counselling-unit/) 🤖
+- **Rajarata University of Sri Lanka**: [Campus clinic](https://www.rjt.ac.lk/medical-center/) 🤖
+- **South Eastern University of Sri Lanka**: [Campus clinic](https://www.seu.ac.lk/universitylife/healthcentre/services.php) 🤖
 - **Sri Lanka Institute of Information Technology (SLIIT)**: [Counselling and psychotherapy](https://www.sliit.lk/life-at-sliit/support-services/health-and-wellbeing) 🤖
 - **University of Colombo**: [Counselling](https://ucsc.cmb.ac.lk/student-counselling/) 🤖
+- **University of Kelaniya**: [Campus clinic](https://services.kln.ac.lk/divisionsoffices/medical-center) 🤖
+- **University of Sri Jayewardenepura**: [Campus clinic](https://www.sjp.ac.lk/students/medical-centre/) 🤖
+- **University of the Visual & Performing Arts**: [Campus clinic](https://vpa.ac.lk/medical-center/) 🤖
+- **University of Vavuniya**: [Counselling](https://www.vau.ac.lk/student_counselling/) 🤖
+- **Uva Wellassa University**: [Campus clinic](https://www.uwu.ac.lk/academic/units/university-medical-center/) 🤖
 
 ## Sudan · 1 school
 

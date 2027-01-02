@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1690 offers · 1438 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1708 offers · 1455 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1008,10 +1008,15 @@
 - **York University**: [Microsoft Copilot](https://www.yorku.ca/uit/student-services/ai/) 🤖, [Antivirus software](https://www.yorku.ca/uit/student-services/internet-access/) 🤖
 - **Yorkville University**: [Microsoft 365](https://www.yorkvilleu.ca/resources/) 🤖
 
-## Chile · 2 schools
+## Chile · 7 schools
 
+- **Austral University of Chile**: [Microsoft 365](https://www.uach.cl/direccion-de-tecnologias-de-informacion/licencias/microsoft-office-para-alumnos) 🤖
+- **Bernardo O'Higgins University**: [Microsoft 365](https://dae.ubo.cl/office_365_ubo/) 🤖
+- **Catholic University of the North**: [Microsoft 365](https://dis.ucn.cl/servicios-ucn/office-365) 🤖
 - **Universidad Academia de Humanismo Cristiano**: [Microsoft 365](https://www.academia.cl/servicios-al-estudiante/correo-electronico-institucional-y-uso-de-teams/) 🤖
+- **Universidad de Antofagasta**: [Microsoft 365](http://plataformas.uantof.cl/index.php/recursos-digitales-institucionales/) 🤖
 - **Universidad de Chile**: [Microsoft 365](https://vti.uchile.cl/software-y-aplicaciones/) 🤖
+- **Universidad Finis Terrae**: [Microsoft 365](https://finis.cl/estudiantes/recursos-estudiantiles/) 🤖
 
 ## China mainland · 20 schools
 
@@ -1069,6 +1074,10 @@
 
 - **Pontificia Universidad Católica Madre y Maestra**: [Microsoft 365](https://bienestar-estudiantil.pucmm.edu.do/servicios/beneficios-estudiantiles/) 🤖
 - **Universidad Iberoamericana**: [Microsoft 365](https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/) 🤖, [OneDrive](https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/) 🤖
+
+## Ecuador · 1 school
+
+- **Universidad Técnica Particular de Loja**: [Microsoft 365](https://servicios.utpl.edu.ec/office-365) 🤖
 
 ## Egypt · 1 school
 
@@ -1344,6 +1353,10 @@
 - **Yamanashi University**: [Microsoft 365](https://sojo.yamanashi.ac.jp/en/services-en/software-en/microsoft-365-education-license-a3/) 🤖
 - **Yokohama National University**: [Microsoft 365](https://itsc.ynu.ac.jp/service/microsoft-office365.html) 🤖
 
+## Kazakhstan · 1 school
+
+- **Al-Farabi Kazakh National University**: [Microsoft 365](https://farabi.university/students/32?lang=en) 🤖
+
 ## Kenya · 2 schools
 
 - **Kenyatta University**: [Microsoft 365](https://www.ku.ac.ke/directorates/dir-ict) 🤖
@@ -1485,11 +1498,18 @@
 
 - **University of Ljubljana**: [Microsoft Azure Dev Tools for Teaching](https://www.uni-lj.si/studij/informacijske-storitve) 🤖, [Microsoft 365](https://www.uni-lj.si/studij/informacijske-storitve) 🤖
 
-## South Africa · 4 schools
+## South Africa · 11 schools
 
 - **IIE Vega School**: [Microsoft 365](https://www.emeris.ac.za/qualifications/online/master-of-strategic-information-and-communication-technology-management) 🤖
 - **North-West University**: [Microsoft 365](https://services.nwu.ac.za/information-technology/microsoft-365) 🤖
-- **University of Cape Town**: [Microsoft 365 on up to five devices](https://icts.uct.ac.za/services-hardware-and-software-software-microsoft-software/office-365-students), [Trellix anti-virus](https://www.news.uct.ac.za/publications/campuslife/2026/04/)
+- **Rhodes University**: [Microsoft 365](https://www.ict.ru.ac.za/software.html) 🤖
+- **Stellenbosch University**: [Microsoft 365](https://libanswers.sun.ac.za/faq/366446) 🤖
+- **Tshwane University of Technology**: [Microsoft 365](https://www.tut.ac.za/mytutor-home/) 🤖
+- **University of Cape Town**: [Microsoft 365 on up to five devices](https://icts.uct.ac.za/services-hardware-and-software-software-microsoft-software/office-365-students), [Trellix anti-virus](https://www.news.uct.ac.za/publications/campuslife/2026/04/), [Read&Write](https://icts.uct.ac.za/services-student-computing/software-students) 🤖
+- **University of Johannesburg**: [Microsoft 365](https://ulink.uj.ac.za/FAQ.aspx) 🤖
+- **University of KwaZulu-Natal**: [Microsoft 365](https://ics.ukzn.ac.za/office-365/) 🤖
+- **University of Limpopo**: [Microsoft 365](https://www.ul.ac.za/important-notice-student-accounts-on-the-myturf-ul-ac-za-domain/) 🤖
+- **University of the Free State**: [Microsoft 365](https://www.ufs.ac.za/ict/ict-services-home/adhoc-pages/office-365/microsoft-office-365-for-students) 🤖
 - **University of the Witwatersrand**: [Microsoft 365](https://www.wits.ac.za/mywits/office365/) 🤖
 
 ## South Korea · 21 schools
@@ -1543,9 +1563,12 @@
 - **University of Vigo**: [Microsoft 365](https://secretaria.uvigo.gal/uv/web/axuda/faq/19?_locale=es) 🤖
 - **University of Zaragoza**: [Microsoft 365 Education](https://sicuz.unizar.es/soporte-equipamiento-puesto-de-trabajo/gestion-de-software-corporativo/software-para-estudiantes) 🤖
 
-## Sri Lanka · 1 school
+## Sri Lanka · 4 schools
 
+- **Open University of Sri Lanka**: [Microsoft 365](https://ou.ac.lk/itd-student-services/) 🤖
 - **University of Colombo**: [Microsoft Azure for Education software downloads](https://cmb.ac.lk/noc/microsoft-for-education/) 🤖, [Microsoft 365](https://cmb.ac.lk/noc/microsoft-office/) 🤖
+- **University of Peradeniya**: [Microsoft 365](https://ncsu.pdn.ac.lk/services/office365.php) 🤖
+- **University of Sri Jayewardenepura**: [Microsoft 365](https://itrc.sjp.ac.lk/office365/) 🤖
 
 ## Sweden · 10 schools
 

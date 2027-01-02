@@ -1,0 +1,15 @@
+name = "Bernardo O'Higgins University"
+local_name = "Universidad Bernardo O'Higgins"
+country = "CL"
+website = "http://www.ubo.cl/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free online Microsoft Office 365 apps (Word, Excel, PowerPoint, OneNote, Teams, OneDrive) for UBO students."
+who = "UBO students"
+how = "Sign in from your browser with your institutional credentials."
+limits = "Works online in the browser."
+source = "https://dae.ubo.cl/office_365_ubo/"
+checked = 2027-01-02
+found_by = "script"

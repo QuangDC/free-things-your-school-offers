@@ -11,3 +11,13 @@ how = "Join through the PACE UA programme at the university."
 source = "https://www.uantof.cl/prensa/pace-ua-cerro-el-ano-con-estudiantes-de-las-cohortes-2025-y-2026-en-un-encuentro-de-acompanamiento-universitario/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 platform including Microsoft Teams for students with an institutional email account."
+who = "Universidad de Antofagasta students and staff with institutional email"
+how = "Sign in through the Office 365 institutional platform with your UA email."
+source = "http://plataformas.uantof.cl/index.php/recursos-digitales-institucionales/"
+checked = 2027-01-02
+found_by = "script"

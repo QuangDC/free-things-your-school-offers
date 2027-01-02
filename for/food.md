@@ -3,7 +3,7 @@
 
 **Good for:** Groceries and meals when money is short.
 
-497 offers · 473 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+499 offers · 475 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 347 schools
 
@@ -543,6 +543,11 @@
 - **Moscow State Technical University of Civil Aviation**: [Meals for students (бесплатное питание)](https://www.mstuca.ru/students/Nutrition/) 🤖
 - **Samara State Technical University**: [Meals (Талоны на питание)](https://samgtu.ru/social/social-politics) 🤖
 - **Ulyanovsk Institute of Civil Aviation**: [Meals for orphan cadets (бесплатным питанием)](https://uvauga.ru/2137-lgotysirotam) 🤖
+
+## South Africa · 2 schools
+
+- **University of Cape Town**: [Food Sovereignty Programme](https://uct.ac.za/research-innovation-uct-and-un-sdgs/goal-2-zero-hunger/2-3-1) 🤖
+- **University of the Free State**: [Food parcels](https://dsa.ufs.ac.za/Home/Welcome) 🤖
 
 ## Switzerland · 1 school
 
