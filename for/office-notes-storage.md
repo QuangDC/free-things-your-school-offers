@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1708 offers · 1455 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1715 offers · 1462 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1255,10 +1255,12 @@
 - **University of Galway**: [Microsoft 365 Copilot](https://www.universityofgalway.ie/copilot/)
 - **University of Limerick**: [Microsoft 365](https://www.ul.ie/itd/student-it-services/software-for-students) 🤖
 
-## Israel · 2 schools
+## Israel · 4 schools
 
 - **Bezalel Academy of Art and Design**: [Microsoft 365](https://www.bezalel.ac.il/en/services/computer-labs-and-print-center/software) 🤖
+- **Holon Institute of Technology**: [Microsoft 365](https://www.hit.ac.il/computer-center/free-software/) 🤖
 - **Tel Aviv University**: [Microsoft 365](https://www.tau.ac.il/students/free-digital-tools) 🤖
+- **University of Haifa**: [Microsoft 365](https://igeret2026.haifa.ac.il/%D7%97%D7%A9%D7%91%D7%95%D7%A0%D7%95%D7%AA-%D7%9E%D7%97%D7%A9%D7%91/) 🤖
 
 ## Italy · 17 schools
 
@@ -1477,15 +1479,23 @@
 
 - **Yaroslav-the-Wise Novgorod State University**: [Microsoft 365](https://portal.novsu.ru/office365/) 🤖
 
-## Saudi Arabia · 3 schools
+## Saudi Arabia · 6 schools
 
 - **King Abdulaziz University**: [Microsoft 365](https://kau.edu.sa/en/page/current-students) 🤖
+- **King Saud University**: [Microsoft 365](https://etc.ksu.edu.sa/node/3225) 🤖
+- **Northern Borders University**: [Microsoft 365 and Visio](https://www.nbu.edu.sa/service-catalog/office) 🤖
 - **Qassim University**: [Microsoft 365](https://www.qu.edu.sa/en/mainservices/software/) 🤖
+- **Taibah University**: [Microsoft 365](https://www.taibahu.edu.sa/e-service/office-365-students) 🤖
 - **University of Hail**: [Microsoft 365](https://www.uoh.edu.sa/Ar/Pages/Services-Details/office365.aspx) 🤖
 
-## Singapore · 1 school
+## Serbia · 1 school
+
+- **University of Belgrade**: [Microsoft 365 for veterinary students](https://vet.bg.ac.rs/microsoft-365) 🤖
+
+## Singapore · 2 schools
 
 - **Curtin Singapore**: [Microsoft 365](https://www.curtin.edu.sg/about/campus-facilities/) 🤖
+- **Temasek Polytechnic**: [Microsoft 365](https://www.tp.edu.sg/life-at-tp/tp-students-digital-access-it-matters/students-it-needs.html) 🤖
 
 ## Slovakia · 4 schools
 

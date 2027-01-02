@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-357 offers · 267 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+360 offers · 270 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -271,8 +271,9 @@
 - **University of Galway**: [Makerspace and 3D printing](https://library.universityofgalway.ie/studying/makerspace/) 🤖
 - **University of Limerick**: [MATLAB](https://www.ul.ie/itd/student-it-services/software-for-students) 🤖
 
-## Israel · 1 school
+## Israel · 2 schools
 
+- **Holon Institute of Technology**: [MATLAB and Simulink](https://www.hit.ac.il/computer-center/free-software/) 🤖
 - **Tel Aviv University**: [MATLAB](https://www.tau.ac.il/students/free-digital-tools) 🤖
 
 ## Italy · 14 schools
@@ -340,12 +341,14 @@
 - **Technical University of Iasi**: [MATLAB](https://dicd.tuiasi.ro/ro/) 🤖
 - **Transilvania University of Brasov**: [MATLAB](https://unitbv.ro/servicii-it.html) 🤖
 
-## Saudi Arabia · 1 school
+## Saudi Arabia · 2 schools
 
+- **Prince Sattam bin Abdulaziz University**: [MATLAB and licensed software](https://uilib.psau.edu.sa/xpsau/programs/pages/programs.html) 🤖
 - **Umm Al-Qura University**: [MATLAB software](https://uqu.edu.sa/en/it/MATLAB) 🤖
 
-## Singapore · 1 school
+## Singapore · 2 schools
 
+- **Nanyang Polytechnic**: [Makerspace and recording studios](https://www.nyp.edu.sg/student/life/facilities) 🤖
 - **Ngee Ann Polytechnic**: [Makers' Academy makerspace](https://www.np.edu.sg/student-life/the-sandbox-technology-innovation-entrepreneurship/makers-academy) 🤖
 
 ## South Africa · 3 schools

@@ -1,0 +1,14 @@
+name = "Northern Borders University"
+local_name = "جامعة الحدود الشمالية"
+country = "SA"
+website = "http://nbu.sa/"
+
+[[offers]]
+name = "Microsoft 365 and Visio"
+category = "software"
+summary = "Free Microsoft Office 365 suite (Word, Excel, PowerPoint, Access, cloud storage) plus Visio for students, staff and collaborators."
+who = "NBU students, staff and collaborators"
+how = "Sign in at portal.office.com using your NBU student email and password."
+source = "https://www.nbu.edu.sa/service-catalog/office"
+checked = 2027-01-02
+found_by = "script"

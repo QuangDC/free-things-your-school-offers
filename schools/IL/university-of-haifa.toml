@@ -1,0 +1,15 @@
+name = "University of Haifa"
+local_name = "אוניברסיטת חיפה"
+country = "IL"
+website = "https://haifa.ac.il"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365 Online, desktop Office apps installable on up to 5 devices, and 1TB of OneDrive for Business cloud storage."
+who = "Active University of Haifa students"
+how = "Sign in with your Campus Microsoft account credentials from the student portal (Information > Account and email details)."
+limits = "Up to 5 devices."
+source = "https://igeret2026.haifa.ac.il/%D7%97%D7%A9%D7%91%D7%95%D7%A0%D7%95%D7%AA-%D7%9E%D7%97%D7%A9%D7%91/"
+checked = 2027-01-02
+found_by = "script"

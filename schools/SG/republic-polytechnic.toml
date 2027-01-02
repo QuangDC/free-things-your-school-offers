@@ -1,0 +1,13 @@
+name = "Republic Polytechnic"
+country = "SG"
+website = "https://www.rp.edu.sg/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Private and confidential counselling with trained counsellors at the Student Care Centre (Block W1, Level 1) for personal, emotional and interpersonal issues."
+who = "RP students"
+how = "Book an online or face-to-face session via RP's eBooking system, or call/text 9770 4357 during office hours."
+source = "https://www.rp.edu.sg/student/support/student-care/counselling/"
+checked = 2027-01-02
+found_by = "script"

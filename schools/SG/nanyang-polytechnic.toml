@@ -1,0 +1,24 @@
+name = "Nanyang Polytechnic"
+country = "SG"
+website = "https://www.nyp.edu.sg/"
+
+[[offers]]
+name = "Campus gym and game rooms"
+category = "health"
+summary = "Exclusive student clubhouse featuring Bodywatch Gym (with a ladies-only zone), console gaming room, jamming room, pool tables and air hockey."
+who = "NYP students only"
+how = "Access on campus at T-Junction."
+source = "https://www.nyp.edu.sg/student/life/facilities"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Makerspace and recording studios"
+category = "other"
+summary = "Maker space with workstations, 3D and t-shirt printing, sewing, jewellery making, letter pressing, plus photography, videography and audio studios."
+who = "NYP students"
+how = "Visit MakerSpaceNYP on campus during opening hours."
+limits = "Instruction week: 11am-9pm; term and semester break: 10am-6pm."
+source = "https://www.nyp.edu.sg/student/life/facilities"
+checked = 2027-01-02
+found_by = "script"

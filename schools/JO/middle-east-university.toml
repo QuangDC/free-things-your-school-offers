@@ -1,0 +1,14 @@
+name = "Middle East University"
+local_name = "جامعة الشرق الأوسط"
+country = "JO"
+website = "http://www.meu.edu.jo"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual and group counseling for anxiety, depression, stress and confidence, plus life-skills workshops on emotional intelligence and stress management."
+who = "MEU students"
+how = "Contact the Counseling and Psychological Services department under the Deanship of Student Affairs."
+source = "https://meu.edu.jo/ar/student-affairs/sa-dept-counseling"
+checked = 2027-01-02
+found_by = "script"

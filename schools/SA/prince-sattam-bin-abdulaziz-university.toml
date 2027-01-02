@@ -1,0 +1,14 @@
+name = "Prince Sattam bin Abdulaziz University"
+local_name = "جامعة الأمير سطام بن عبدالعزيز"
+country = "SA"
+website = "http://www.psau.edu.sa/"
+
+[[offers]]
+name = "MATLAB and licensed software"
+category = "software"
+summary = "MATLAB and Simulink for your own computer, MATLAB Online, Microsoft 365 and 1 TB of OneDrive storage."
+who = "PSAU students and affiliates"
+how = "Sign in to the Baramiji software portal with your university email and unified password."
+source = "https://uilib.psau.edu.sa/xpsau/programs/pages/programs.html"
+checked = 2027-01-02
+found_by = "script"

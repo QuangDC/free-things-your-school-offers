@@ -1,0 +1,35 @@
+name = "Holon Institute of Technology"
+local_name = "מכון טכנולוגי חולון"
+country = "IL"
+website = "https://www.hit.ac.il/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free online and downloadable desktop Microsoft 365 apps, email and Microsoft Teams."
+who = "HIT students and staff"
+how = "Sign in to the HIT portal, select Office 365 in the toolbar, then click Install and more > Install Microsoft 365 apps."
+source = "https://www.hit.ac.il/computer-center/free-software/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "MATLAB, Simulink and add-on toolboxes, which you can also install on your own computer."
+who = "HIT students, researchers and staff"
+how = "Sign in with your HIT username and password at mathlab.hit.ac.il."
+source = "https://www.hit.ac.il/computer-center/free-software/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "SPSS"
+category = "software"
+summary = "Free SPSS statistical software for Windows and macOS for six months."
+who = "HIT students"
+how = "Download the installer from the HIT free software page and request the installation code from the computing center."
+limits = "Works for 6 months."
+source = "https://www.hit.ac.il/computer-center/free-software/"
+checked = 2027-01-02
+found_by = "script"

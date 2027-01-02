@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1407 offers · 1215 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1412 offers · 1218 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1216,6 +1216,10 @@
 - **Munster Technological University**: [Academic Learning Centre (ALC)](https://www.mtu.ie/student-services/) 🤖, [Tutoring (Academic Learning Centre)](https://www.mtu.ie/student-services/) 🤖
 - **University of Limerick**: [LinkedIn Learning](https://www.ul.ie/brightspace/articles/sharing-linkedin-learning-content-on-your-brightspace-courses) 🤖, [Regional Writing Centre tutoring](https://ul.ie/regional-writing-centre/faqs) 🤖
 
+## Israel · 1 school
+
+- **Schechter Institute of Jewish Studies**: [Academic writing center](https://schechter.ac.il/research-center/library/) 🤖
+
 ## Italy · 16 schools
 
 - **Collegio Carlo Alberto**: [Student guidance](https://www.carloalberto.org/education/student-services/) 🤖
@@ -1361,6 +1365,11 @@
 ## Sierra Leone · 1 school
 
 - **University of Sierra Leone**: [Tutoring](https://usl.edu.sl/acacsc) 🤖
+
+## Singapore · 2 schools
+
+- **Nanyang Technological University**: [LinkedIn Learning](https://libfaq.ntu.edu.sg/faq/263148) 🤖, [Coursera for NTU](https://www.ntu.edu.sg/admissions/matriculation/mooc) 🤖
+- **Ngee Ann Polytechnic**: [LinkedIn Learning](https://www.np.edu.sg/library/digital/learning-platforms) 🤖, [DataCamp](https://www.np.edu.sg/library/digital/learning-platforms) 🤖
 
 ## South Africa · 2 schools
 

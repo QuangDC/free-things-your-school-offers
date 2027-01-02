@@ -1,0 +1,14 @@
+name = "Schechter Institute of Jewish Studies"
+local_name = "מכון שכטר למדעי היהדות"
+country = "IL"
+website = "https://schechter.ac.il/"
+
+[[offers]]
+name = "Academic writing center"
+category = "learning"
+summary = "Free help with course papers and seminar papers, including topic selection, structure, online bibliography searches and writing plans."
+who = "Schechter Institute students"
+how = "Contact the writing center by email or WhatsApp/SMS via the library page."
+source = "https://schechter.ac.il/research-center/library/"
+checked = 2027-01-02
+found_by = "script"

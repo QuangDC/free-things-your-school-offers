@@ -1,0 +1,14 @@
+name = "Management Development Institute of Singapore"
+country = "SG"
+website = "https://www.mdis.edu.sg/"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "Shuttle bus running between MDIS Campus (501 Stirling Road) and Exit D of Queenstown MRT Station at roughly 10-minute intervals."
+who = "MDIS students and campus visitors"
+how = "Board at MDIS Campus or Exit D, Queenstown MRT Station."
+limits = "Mon-Fri at set times between 7:30am and 10:30pm; no weekends or public holidays."
+source = "https://www.mdis.edu.sg/locate-us"
+checked = 2027-01-02
+found_by = "script"

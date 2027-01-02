@@ -3,7 +3,7 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-298 offers · 272 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+301 offers · 274 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -329,6 +329,11 @@
 ## Romania · 1 school
 
 - **Academia de Studii Economice din Bucuresti**: [Maths and Microeconomics courses (Cursuri gratuite)](https://ase.ro/comunicare/noutati/cursuri-suplimentare-gratuite-la-matematica-si-microeconomie/) 🤖
+
+## Singapore · 2 schools
+
+- **Nanyang Technological University**: [LinkedIn Learning](https://libfaq.ntu.edu.sg/faq/263148) 🤖, [Coursera for NTU](https://www.ntu.edu.sg/admissions/matriculation/mooc) 🤖
+- **Ngee Ann Polytechnic**: [LinkedIn Learning](https://www.np.edu.sg/library/digital/learning-platforms) 🤖
 
 ## Switzerland · 2 schools
 

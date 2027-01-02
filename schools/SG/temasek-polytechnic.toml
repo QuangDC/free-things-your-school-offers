@@ -1,0 +1,14 @@
+name = "Temasek Polytechnic"
+country = "SG"
+website = "https://www.tp.edu.sg/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and the other Microsoft 365 apps for Windows, Mac, iOS and Android, free while you study."
+who = "All TP full-time and part-time students"
+how = "Install from the TP Software Portal using your TP student account."
+limits = "Up to 5 computers and 5 mobile devices; connect to the internet every 30 days to verify eligibility."
+source = "https://www.tp.edu.sg/life-at-tp/tp-students-digital-access-it-matters/students-it-needs.html"
+checked = 2027-01-02
+found_by = "script"

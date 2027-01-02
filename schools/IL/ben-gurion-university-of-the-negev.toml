@@ -1,0 +1,14 @@
+name = "Ben-Gurion University of the Negev"
+local_name = "אוניברסיטת בן-גוריון בנגב"
+country = "IL"
+website = "http://www.bgu.ac.il"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential professional mental health and emotional support services for students through the Dean of Students office."
+who = "BGU students"
+how = "Contact the Psychological Services unit via the Dean of Students emotional support page."
+source = "https://www.bgu.ac.il/u/academic-affairs/dekanat/emotional-support/"
+checked = 2027-01-02
+found_by = "script"

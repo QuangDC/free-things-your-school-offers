@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-434 offers · 350 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+435 offers · 351 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -338,6 +338,10 @@
 - **Dublin City University**: [Writing Centre & Learning Skills](https://www.dcu.ie/studentsupport/build-your-learning-confidence) 🤖
 - **University of Galway**: [NVivo](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖, [EndNote](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖
 - **University of Limerick**: [EndNote](https://www.ul.ie/itd/student-it-services/software-for-students) 🤖, [Regional Writing Centre tutoring](https://ul.ie/regional-writing-centre/faqs) 🤖
+
+## Israel · 1 school
+
+- **Schechter Institute of Jewish Studies**: [Academic writing center](https://schechter.ac.il/research-center/library/) 🤖
 
 ## Italy · 7 schools
 

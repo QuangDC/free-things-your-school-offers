@@ -1,0 +1,15 @@
+name = "Philadelphia University"
+local_name = "جامعة فيلادلفيا"
+country = "JO"
+website = "http://www.philadelphia.edu.jo"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual and group psychological and educational counseling for behavioral, emotional, social, family and adjustment issues."
+who = "All Philadelphia University students"
+how = "Visit the office to schedule an appointment that does not conflict with your class schedule."
+limits = "Daily, 8:00am-4:00pm."
+source = "https://www.philadelphia.edu.jo/component/content/article/874-behavioral-counseling-office?catid=164&Itemid=535"
+checked = 2027-01-02
+found_by = "script"

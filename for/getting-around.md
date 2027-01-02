@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-525 offers · 499 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+527 offers · 501 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -578,8 +578,10 @@
 
 - **Taibah University**: [University student bus service (خدمة نقل الطلاب)](https://www.taibahu.edu.sa/campus-life/university-transportation) 🤖
 
-## Singapore · 1 school
+## Singapore · 3 schools
 
+- **Management Development Institute of Singapore**: [Campus shuttle bus](https://www.mdis.edu.sg/locate-us) 🤖
+- **Nanyang Technological University**: [Campus shuttle bus](https://www.ntu.edu.sg/about-us/visiting-ntu/internal-campus-shuttle) 🤖
 - **National University of Singapore**: [NUS internal shuttle bus](https://sws.comp.nus.edu.sg/Facilities.html)
 
 ## South Africa · 3 schools

@@ -11,3 +11,14 @@ how = "Sign in at office.com using your student email."
 source = "https://www.curtin.edu.sg/about/campus-facilities/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Voluntary, confidential counselling for personal, study and stress concerns, plus Curtin Access Plans for students with disabilities or medical conditions."
+who = "All Curtin Singapore students"
+how = "Book a session online, email counselling@curtin.edu.sg, or visit Student Connect (Mon-Fri, 8:30am-6:00pm)."
+limits = "Appointments Mon & Wed 9am-12pm, Tue & Thu 1pm-4pm; excludes term breaks and public holidays."
+source = "https://students.curtin.edu.sg/personal-support/counselling-guidance/"
+checked = 2027-01-02
+found_by = "script"

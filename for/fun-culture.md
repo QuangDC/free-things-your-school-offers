@@ -3,7 +3,7 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-242 offers · 199 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+243 offers · 200 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -276,6 +276,10 @@
 - **Adyghe State University**: [Museum and KVN tickets (профсоюз студентов)](https://www.adygnet.ru/zhizn-v-agu/studencheskie-obedineniya-i-podrazdeleniya/profsoyuznaya-organizatsiya-studentov/) 🤖
 - **Gnesin Russian Academy of Music**: [E-MUSICA (ЭБС «E-MUSICA»)](https://gnesin-academy.ru/sveden/struct/library/services/) 🤖
 - **Yaroslavl State Technical University**: [Student theatre tickets](https://ystu.ru/information/students/sotsialnaya-pomoshch/) 🤖
+
+## Singapore · 1 school
+
+- **Nanyang Polytechnic**: [Campus gym and game rooms](https://www.nyp.edu.sg/student/life/facilities) 🤖
 
 ## Switzerland · 6 schools
 

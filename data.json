@@ -56571,6 +56571,32 @@
   ]
  },
  {
+  "file": "schools/IL/ben-gurion-university-of-the-negev.toml",
+  "name": "Ben-Gurion University of the Negev",
+  "local_name": "אוניברסיטת בן-גוריון בנגב",
+  "country": "IL",
+  "website": "http://www.bgu.ac.il",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential professional mental health and emotional support services for students through the Dean of Students office.",
+    "who": "BGU students",
+    "how": "Contact the Psychological Services unit via the Dean of Students emotional support page.",
+    "source": "https://www.bgu.ac.il/u/academic-affairs/dekanat/emotional-support/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IL/bezalel-academy-of-art-and-design.toml",
   "name": "Bezalel Academy of Art and Design",
   "country": "IL",
@@ -56624,6 +56650,68 @@
   ]
  },
  {
+  "file": "schools/IL/holon-institute-of-technology.toml",
+  "name": "Holon Institute of Technology",
+  "local_name": "מכון טכנולוגי חולון",
+  "country": "IL",
+  "website": "https://www.hit.ac.il/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free online and downloadable desktop Microsoft 365 apps, email and Microsoft Teams.",
+    "who": "HIT students and staff",
+    "how": "Sign in to the HIT portal, select Office 365 in the toolbar, then click Install and more > Install Microsoft 365 apps.",
+    "source": "https://www.hit.ac.il/computer-center/free-software/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB and Simulink",
+    "category": "software",
+    "summary": "MATLAB, Simulink and add-on toolboxes, which you can also install on your own computer.",
+    "who": "HIT students, researchers and staff",
+    "how": "Sign in with your HIT username and password at mathlab.hit.ac.il.",
+    "source": "https://www.hit.ac.il/computer-center/free-software/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SPSS",
+    "category": "software",
+    "summary": "Free SPSS statistical software for Windows and macOS for six months.",
+    "who": "HIT students",
+    "how": "Download the installer from the HIT free software page and request the installation code from the computing center.",
+    "limits": "Works for 6 months.",
+    "source": "https://www.hit.ac.il/computer-center/free-software/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IL/open-university-of-israel.toml",
   "name": "Open University of Israel",
   "local_name": "האוניברסיטה הפתוחה",
@@ -56646,6 +56734,33 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IL/schechter-institute-of-jewish-studies.toml",
+  "name": "Schechter Institute of Jewish Studies",
+  "local_name": "מכון שכטר למדעי היהדות",
+  "country": "IL",
+  "website": "https://schechter.ac.il/",
+  "offers": [
+   {
+    "name": "Academic writing center",
+    "category": "learning",
+    "summary": "Free help with course papers and seminar papers, including topic selection, structure, online bibliography searches and writing plans.",
+    "who": "Schechter Institute students",
+    "how": "Contact the writing center by email or WhatsApp/SMS via the library page.",
+    "source": "https://schechter.ac.il/research-center/library/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "help-with-classes"
     ]
    }
   ]
@@ -56743,6 +56858,33 @@
     },
     "groups": [
      "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IL/university-of-haifa.toml",
+  "name": "University of Haifa",
+  "local_name": "אוניברסיטת חיפה",
+  "country": "IL",
+  "website": "https://haifa.ac.il",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office 365 Online, desktop Office apps installable on up to 5 devices, and 1TB of OneDrive for Business cloud storage.",
+    "who": "Active University of Haifa students",
+    "how": "Sign in with your Campus Microsoft account credentials from the student portal (Information > Account and email details).",
+    "limits": "Up to 5 devices.",
+    "source": "https://igeret2026.haifa.ac.il/%D7%97%D7%A9%D7%91%D7%95%D7%A0%D7%95%D7%AA-%D7%9E%D7%97%D7%A9%D7%91/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -63755,6 +63897,85 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JO/middle-east-university.toml",
+  "name": "Middle East University",
+  "local_name": "جامعة الشرق الأوسط",
+  "country": "JO",
+  "website": "http://www.meu.edu.jo",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Individual and group counseling for anxiety, depression, stress and confidence, plus life-skills workshops on emotional intelligence and stress management.",
+    "who": "MEU students",
+    "how": "Contact the Counseling and Psychological Services department under the Deanship of Student Affairs.",
+    "source": "https://meu.edu.jo/ar/student-affairs/sa-dept-counseling",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JO/philadelphia-university.toml",
+  "name": "Philadelphia University",
+  "local_name": "جامعة فيلادلفيا",
+  "country": "JO",
+  "website": "http://www.philadelphia.edu.jo",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential individual and group psychological and educational counseling for behavioral, emotional, social, family and adjustment issues.",
+    "who": "All Philadelphia University students",
+    "how": "Visit the office to schedule an appointment that does not conflict with your class schedule.",
+    "limits": "Daily, 8:00am-4:00pm.",
+    "source": "https://www.philadelphia.edu.jo/component/content/article/874-behavioral-counseling-office?catid=164&Itemid=535",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JO/princess-sumaya-university-for-technology.toml",
+  "name": "Princess Sumaya University for Technology",
+  "local_name": "جامعة الأميرة سمية للتكنولوجيا",
+  "country": "JO",
+  "website": "http://www.psut.edu.jo",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Individual and group psychological and behavioral counseling for anxiety, stress, exam anxiety, focus, social adjustment and special needs support.",
+    "who": "PSUT students",
+    "how": "Book an appointment online via the Calendly link on the Social Counseling Office page.",
+    "source": "https://psut.edu.jo/en/social-guidance-office",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -87066,6 +87287,69 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Career counselling",
+    "category": "career",
+    "summary": "Free career guidance, individual counseling, workshops, CV support and internship placement services for all students.",
+    "who": "All Singidunum University students",
+    "how": "Contact the Career Development Center via careers.singidunum.ac.rs or register for workshops online.",
+    "source": "https://careers.singidunum.ac.rs/faq/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health",
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/RS/university-of-belgrade.toml",
+  "name": "University of Belgrade",
+  "local_name": "Универзитет у Београду",
+  "country": "RS",
+  "website": "https://www.bg.ac.rs/",
+  "offers": [
+   {
+    "name": "Career counselling",
+    "category": "career",
+    "summary": "Free and confidential individual, online and drop-in career counseling for students, including CV review, interview preparation and career planning.",
+    "who": "University of Belgrade students",
+    "how": "Book an appointment online at razvojkarijere.bg.ac.rs/zakazite-savetovanje or visit drop-in hours at the Rectorate building.",
+    "source": "https://www.razvojkarijere.bg.ac.rs/zakazite-savetovanje",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health",
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Microsoft 365 for veterinary students",
+    "category": "software",
+    "summary": "Free Microsoft 365 for Education accounts with online Word, Excel, PowerPoint and Outlook, plus desktop OneDrive and Microsoft Teams.",
+    "who": "Students and staff of the Faculty of Veterinary Medicine",
+    "how": "Sign in at login.microsoft.com or portal.office.com with your @stud.vet.bg.ac.rs account.",
+    "limits": "Only for the Faculty of Veterinary Medicine.",
+    "source": "https://vet.bg.ac.rs/microsoft-365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -89494,6 +89778,102 @@
   ]
  },
  {
+  "file": "schools/SA/king-saud-university.toml",
+  "name": "King Saud University",
+  "local_name": "جامعة الملك سعود",
+  "country": "SA",
+  "website": "https://ksu.edu.sa",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps to download and install free as a student.",
+    "who": "KSU students",
+    "how": "Download and install via the link on the Deanship of Electronic Transactions and Communications page using your university account.",
+    "source": "https://etc.ksu.edu.sa/node/3225",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Psychological and social support services to help students maintain mental wellbeing, build social skills and cope with university challenges.",
+    "who": "KSU students",
+    "how": "Visit or contact the Counseling and Guidance Center under the Deanship of Student Affairs.",
+    "source": "https://sa.ksu.edu.sa/sa-ccg/4110",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SA/northern-borders-university.toml",
+  "name": "Northern Borders University",
+  "local_name": "جامعة الحدود الشمالية",
+  "country": "SA",
+  "website": "http://nbu.sa/",
+  "offers": [
+   {
+    "name": "Microsoft 365 and Visio",
+    "category": "software",
+    "summary": "Free Microsoft Office 365 suite (Word, Excel, PowerPoint, Access, cloud storage) plus Visio for students, staff and collaborators.",
+    "who": "NBU students, staff and collaborators",
+    "how": "Sign in at portal.office.com using your NBU student email and password.",
+    "source": "https://www.nbu.edu.sa/service-catalog/office",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SA/prince-sattam-bin-abdulaziz-university.toml",
+  "name": "Prince Sattam bin Abdulaziz University",
+  "local_name": "جامعة الأمير سطام بن عبدالعزيز",
+  "country": "SA",
+  "website": "http://www.psau.edu.sa/",
+  "offers": [
+   {
+    "name": "MATLAB and licensed software",
+    "category": "software",
+    "summary": "MATLAB and Simulink for your own computer, MATLAB Online, Microsoft 365 and 1 TB of OneDrive storage.",
+    "who": "PSAU students and affiliates",
+    "how": "Sign in to the Baramiji software portal with your university email and unified password.",
+    "source": "https://uilib.psau.edu.sa/xpsau/programs/pages/programs.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/SA/qassim-university.toml",
   "name": "Qassim University",
   "local_name": "جامعة القصيم",
@@ -89576,6 +89956,41 @@
     },
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free latest version of Microsoft Office apps plus 1TB of OneDrive cloud storage per user.",
+    "who": "Taibah University students with a university account",
+    "how": "Log in to Microsoft Office 365 with your Taibah University account via the e-service page.",
+    "limits": "1 TB of OneDrive storage.",
+    "source": "https://www.taibahu.edu.sa/e-service/office-365-students",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling and student support",
+    "category": "health",
+    "summary": "Academic, social and psychological guidance and support services to help students adapt to university life.",
+    "who": "Taibah University students",
+    "how": "Contact the Student Care Center through the university portal.",
+    "source": "https://www.taibahu.edu.sa/center-for-student-care/the-center/about",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -90582,6 +90997,175 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Voluntary, confidential counselling for personal, study and stress concerns, plus Curtin Access Plans for students with disabilities or medical conditions.",
+    "who": "All Curtin Singapore students",
+    "how": "Book a session online, email counselling@curtin.edu.sg, or visit Student Connect (Mon-Fri, 8:30am-6:00pm).",
+    "limits": "Appointments Mon & Wed 9am-12pm, Tue & Thu 1pm-4pm; excludes term breaks and public holidays.",
+    "source": "https://students.curtin.edu.sg/personal-support/counselling-guidance/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SG/management-development-institute-of-singapore.toml",
+  "name": "Management Development Institute of Singapore",
+  "country": "SG",
+  "website": "https://www.mdis.edu.sg/",
+  "offers": [
+   {
+    "name": "Campus shuttle bus",
+    "category": "transport",
+    "summary": "Shuttle bus running between MDIS Campus (501 Stirling Road) and Exit D of Queenstown MRT Station at roughly 10-minute intervals.",
+    "who": "MDIS students and campus visitors",
+    "how": "Board at MDIS Campus or Exit D, Queenstown MRT Station.",
+    "limits": "Mon-Fri at set times between 7:30am and 10:30pm; no weekends or public holidays.",
+    "source": "https://www.mdis.edu.sg/locate-us",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SG/nanyang-polytechnic.toml",
+  "name": "Nanyang Polytechnic",
+  "country": "SG",
+  "website": "https://www.nyp.edu.sg/",
+  "offers": [
+   {
+    "name": "Campus gym and game rooms",
+    "category": "health",
+    "summary": "Exclusive student clubhouse featuring Bodywatch Gym (with a ladies-only zone), console gaming room, jamming room, pool tables and air hockey.",
+    "who": "NYP students only",
+    "how": "Access on campus at T-Junction.",
+    "source": "https://www.nyp.edu.sg/student/life/facilities",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health",
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Makerspace and recording studios",
+    "category": "other",
+    "summary": "Maker space with workstations, 3D and t-shirt printing, sewing, jewellery making, letter pressing, plus photography, videography and audio studios.",
+    "who": "NYP students",
+    "how": "Visit MakerSpaceNYP on campus during opening hours.",
+    "limits": "Instruction week: 11am-9pm; term and semester break: 10am-6pm.",
+    "source": "https://www.nyp.edu.sg/student/life/facilities",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SG/nanyang-technological-university.toml",
+  "name": "Nanyang Technological University",
+  "country": "SG",
+  "website": "https://ntu.edu.sg",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Professional counselling and psychological support from the University Counselling Centre (UCC) at Level 2, University Health Service Building.",
+    "who": "NTU students",
+    "how": "Register for an appointment via the online form on the Student Wellbeing Services page.",
+    "source": "https://www.ntu.edu.sg/life-at-ntu/student-life/student-services/ntu-wellbeing/student-wellbeing-services",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Online video courses on software, business and creative skills through NTU's institutional subscription.",
+    "who": "NTU and NIE students and staff",
+    "how": "Log in with your NTU or NIE network credentials via the link in the NTU Library FAQ.",
+    "source": "https://libfaq.ntu.edu.sg/faq/263148",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "Coursera for NTU",
+    "category": "learning",
+    "summary": "Campus Coursera account offering free certificates for selected online courses, with optional credit transfer toward NTU degrees.",
+    "who": "NTU students",
+    "how": "Sign in with your NTU network account or email via the Coursera for NTU portal.",
+    "limits": "Not every course; the free certificate applies to selected courses.",
+    "source": "https://www.ntu.edu.sg/admissions/matriculation/mooc",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "business",
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "Campus shuttle bus",
+    "category": "transport",
+    "summary": "Electric shuttle buses looping around campus (Red and Blue) and running between Pioneer MRT Station Exit B and campus (Campus Rider).",
+    "who": "NTU students, staff and visitors",
+    "how": "Board from the front door; track live arrival times with the NTU Omnibus app.",
+    "limits": "From 07:30 on weekdays, 08:00 on weekends and public holidays.",
+    "source": "https://www.ntu.edu.sg/about-us/visiting-ntu/internal-campus-shuttle",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "getting-around"
+    ]
    }
   ]
  },
@@ -90633,6 +91217,104 @@
     "groups": [
      "engineering-architecture"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential counselling from qualified mental health professionals for academic and personal concerns, plus a 24-hour crisis helpline (6460 6777).",
+    "who": "All full-time NP students",
+    "how": "Book an appointment online through the Student Care Centre page.",
+    "source": "https://www.np.edu.sg/student-services/student-care-centre/pastoral-care-support",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Campus gym and swimming pool",
+    "category": "health",
+    "summary": "Campus gym (GymWerkz at Block 16 Level 2), Olympic-sized swimming pool, artificial turf sports field and courts.",
+    "who": "NP students",
+    "how": "Access at the Block 16 sports complex.",
+    "source": "https://www.np.edu.sg/about-np/facilities/play",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "LinkedIn Learning",
+    "category": "learning",
+    "summary": "Video courses across creative, business, software and management skills via NP Library.",
+    "who": "NP students, staff and CET@NP students",
+    "how": "Log in with your school email and password from the NP Library Learning Platforms page.",
+    "limits": "Accounts unused for 90 days are removed.",
+    "source": "https://www.np.edu.sg/library/digital/learning-platforms",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "business",
+     "help-with-classes",
+     "job-hunting"
+    ]
+   },
+   {
+    "name": "DataCamp",
+    "category": "learning",
+    "summary": "Interactive courses, projects and certifications in Python, ChatGPT, Power BI and data skills.",
+    "who": "NP students and staff",
+    "how": "Sign up via the NP Library invite link and log in using SSO (Microsoft).",
+    "limits": "Sign up only through the library invite link, or DataCamp asks you to pay.",
+    "source": "https://www.np.edu.sg/library/digital/learning-platforms",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "science-maths-data",
+     "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SG/republic-polytechnic.toml",
+  "name": "Republic Polytechnic",
+  "country": "SG",
+  "website": "https://www.rp.edu.sg/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Private and confidential counselling with trained counsellors at the Student Care Centre (Block W1, Level 1) for personal, emotional and interpersonal issues.",
+    "who": "RP students",
+    "how": "Book an online or face-to-face session via RP's eBooking system, or call/text 9770 4357 during office hours.",
+    "source": "https://www.rp.edu.sg/student/support/student-care/counselling/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -90676,6 +91358,32 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/SG/temasek-polytechnic.toml",
+  "name": "Temasek Polytechnic",
+  "country": "SG",
+  "website": "https://www.tp.edu.sg/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint and the other Microsoft 365 apps for Windows, Mac, iOS and Android, free while you study.",
+    "who": "All TP full-time and part-time students",
+    "how": "Install from the TP Software Portal using your TP student account.",
+    "limits": "Up to 5 computers and 5 mobile devices; connect to the internet every 30 days to verify eligibility.",
+    "source": "https://www.tp.edu.sg/life-at-tp/tp-students-digital-access-it-matters/students-it-needs.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]

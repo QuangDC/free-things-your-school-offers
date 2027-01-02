@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-622 offers · 370 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+626 offers · 373 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -374,8 +374,9 @@
 - **University of Galway**: [SPSS Statistics](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖, [NVivo](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖, [Minitab](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖
 - **University of Limerick**: [MATLAB](https://www.ul.ie/itd/student-it-services/software-for-students) 🤖, [SPSS Statistics](https://www.ul.ie/itd/student-it-services/software-for-students) 🤖
 
-## Israel · 1 school
+## Israel · 2 schools
 
+- **Holon Institute of Technology**: [MATLAB and Simulink](https://www.hit.ac.il/computer-center/free-software/) 🤖, [SPSS](https://www.hit.ac.il/computer-center/free-software/) 🤖
 - **Tel Aviv University**: [MATLAB](https://www.tau.ac.il/students/free-digital-tools) 🤖, [SAS](https://www.tau.ac.il/students/free-digital-tools) 🤖, [Maple](https://www.tau.ac.il/students/free-digital-tools) 🤖
 
 ## Italy · 14 schools
@@ -448,9 +449,14 @@
 - **Technical University of Iasi**: [MATLAB](https://dicd.tuiasi.ro/ro/) 🤖
 - **Transilvania University of Brasov**: [MATLAB](https://unitbv.ro/servicii-it.html) 🤖
 
-## Saudi Arabia · 1 school
+## Saudi Arabia · 2 schools
 
+- **Prince Sattam bin Abdulaziz University**: [MATLAB and licensed software](https://uilib.psau.edu.sa/xpsau/programs/pages/programs.html) 🤖
 - **Umm Al-Qura University**: [MATLAB software](https://uqu.edu.sa/en/it/MATLAB) 🤖
+
+## Singapore · 1 school
+
+- **Ngee Ann Polytechnic**: [DataCamp](https://www.np.edu.sg/library/digital/learning-platforms) 🤖
 
 ## South Africa · 3 schools
 

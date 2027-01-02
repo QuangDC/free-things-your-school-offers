@@ -13,3 +13,13 @@ limits = "Educational use only; not for commercial use under the free student li
 source = "https://singidunum.ac.rs/page/circuitlab-licence-za-studente"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Career counselling"
+category = "career"
+summary = "Free career guidance, individual counseling, workshops, CV support and internship placement services for all students."
+who = "All Singidunum University students"
+how = "Contact the Career Development Center via careers.singidunum.ac.rs or register for workshops online."
+source = "https://careers.singidunum.ac.rs/faq/"
+checked = 2027-01-02
+found_by = "script"

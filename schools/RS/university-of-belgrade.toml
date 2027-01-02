@@ -1,0 +1,25 @@
+name = "University of Belgrade"
+local_name = "Универзитет у Београду"
+country = "RS"
+website = "https://www.bg.ac.rs/"
+
+[[offers]]
+name = "Career counselling"
+category = "career"
+summary = "Free and confidential individual, online and drop-in career counseling for students, including CV review, interview preparation and career planning."
+who = "University of Belgrade students"
+how = "Book an appointment online at razvojkarijere.bg.ac.rs/zakazite-savetovanje or visit drop-in hours at the Rectorate building."
+source = "https://www.razvojkarijere.bg.ac.rs/zakazite-savetovanje"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365 for veterinary students"
+category = "software"
+summary = "Free Microsoft 365 for Education accounts with online Word, Excel, PowerPoint and Outlook, plus desktop OneDrive and Microsoft Teams."
+who = "Students and staff of the Faculty of Veterinary Medicine"
+how = "Sign in at login.microsoft.com or portal.office.com with your @stud.vet.bg.ac.rs account."
+limits = "Only for the Faculty of Veterinary Medicine."
+source = "https://vet.bg.ac.rs/microsoft-365"
+checked = 2027-01-02
+found_by = "script"

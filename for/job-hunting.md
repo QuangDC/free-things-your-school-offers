@@ -3,7 +3,7 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-519 offers · 449 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+523 offers · 453 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -593,10 +593,17 @@
 
 - **Alfaisal University**: [CareerExplorer assessment](https://admissions.alfaisal.edu/en/counseling-and-skills-development-unit-csdu) 🤖
 
-## Serbia · 2 schools
+## Serbia · 4 schools
 
 - **College of Professional Studies for Information Technologies Belgrade**: [Career seminars](https://eng.its.edu.rs/center-for-career-development/) 🤖
+- **Singidunum University**: [Career counselling](https://careers.singidunum.ac.rs/faq/) 🤖
+- **University of Belgrade**: [Career counselling](https://www.razvojkarijere.bg.ac.rs/zakazite-savetovanje) 🤖
 - **University of Priština**: [Career services (Центар за развој каријере)](https://pr.ac.rs/univerzitet/organizacione-jedinice/centar-za-razvoj-karijere/) 🤖
+
+## Singapore · 2 schools
+
+- **Nanyang Technological University**: [LinkedIn Learning](https://libfaq.ntu.edu.sg/faq/263148) 🤖
+- **Ngee Ann Polytechnic**: [LinkedIn Learning](https://www.np.edu.sg/library/digital/learning-platforms) 🤖
 
 ## Slovakia · 4 schools
 

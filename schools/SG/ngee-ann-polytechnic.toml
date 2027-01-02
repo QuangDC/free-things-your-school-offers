@@ -12,3 +12,45 @@ limits = "3D printing up to basketball size."
 source = "https://www.np.edu.sg/student-life/the-sandbox-technology-innovation-entrepreneurship/makers-academy"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling from qualified mental health professionals for academic and personal concerns, plus a 24-hour crisis helpline (6460 6777)."
+who = "All full-time NP students"
+how = "Book an appointment online through the Student Care Centre page."
+source = "https://www.np.edu.sg/student-services/student-care-centre/pastoral-care-support"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Campus gym and swimming pool"
+category = "health"
+summary = "Campus gym (GymWerkz at Block 16 Level 2), Olympic-sized swimming pool, artificial turf sports field and courts."
+who = "NP students"
+how = "Access at the Block 16 sports complex."
+source = "https://www.np.edu.sg/about-np/facilities/play"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Video courses across creative, business, software and management skills via NP Library."
+who = "NP students, staff and CET@NP students"
+how = "Log in with your school email and password from the NP Library Learning Platforms page."
+limits = "Accounts unused for 90 days are removed."
+source = "https://www.np.edu.sg/library/digital/learning-platforms"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "DataCamp"
+category = "learning"
+summary = "Interactive courses, projects and certifications in Python, ChatGPT, Power BI and data skills."
+who = "NP students and staff"
+how = "Sign up via the NP Library invite link and log in using SSO (Microsoft)."
+limits = "Sign up only through the library invite link, or DataCamp asks you to pay."
+source = "https://www.np.edu.sg/library/digital/learning-platforms"
+checked = 2027-01-02
+found_by = "script"

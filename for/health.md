@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-2784 offers · 2144 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+2798 offers · 2156 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1806,6 +1806,10 @@
 - **University of Galway**: [Student Health Unit visits](https://www.universityofgalway.ie/health_unit/servicesfees/), [Counselling](https://www.universityofgalway.ie/counsellors/) 🤖
 - **University of Limerick**: [Counselling](https://www.ul.ie/student-affairs/counselling-service) 🤖
 
+## Israel · 1 school
+
+- **Ben-Gurion University of the Negev**: [Counselling](https://www.bgu.ac.il/u/academic-affairs/dekanat/emotional-support/) 🤖
+
 ## Italy · 39 schools
 
 - **Accademia di Belle Arti di Venezia**: [Student Health Service](https://www.accademiavenezia.it/relazioni-internazionali/erasmus-studenti-incoming-281.html) 🤖
@@ -1949,9 +1953,12 @@
 - **Yamanashi Eiwa College**: [Counselling (学生相談室)](https://www.yamanashi-eiwa.ac.jp/guide/campus/counsel/) 🤖
 - **Yokohama City University**: [On-campus counselling (各種相談窓口)](https://www.yokohama-cu.ac.jp/students/counseling/index.html) 🤖
 
-## Jordan · 1 school
+## Jordan · 4 schools
 
 - **Applied Science University**: [Psychological and social counseling](https://www.asu.edu.jo/en/psychological-and-social-counseling-department/) 🤖
+- **Middle East University**: [Counselling](https://meu.edu.jo/ar/student-affairs/sa-dept-counseling) 🤖
+- **Philadelphia University**: [Counselling](https://www.philadelphia.edu.jo/component/content/article/874-behavioral-counseling-office?catid=164&Itemid=535) 🤖
+- **Princess Sumaya University for Technology**: [Counselling](https://psut.edu.jo/en/social-guidance-office) 🤖
 
 ## Kazakhstan · 8 schools
 
@@ -2246,15 +2253,18 @@
 
 - **University of La Réunion**: [Period products (Protections périodiques)](https://www.univ-reunion.fr/vie-etudiante-et-de-campus/) 🤖
 
-## Saudi Arabia · 4 schools
+## Saudi Arabia · 5 schools
 
 - **Alfaisal University**: [Counselling and mental health support](https://admissions.alfaisal.edu/en/counseling-and-skills-development-unit-csdu) 🤖, [Sexual and reproductive health services](https://auwho.alfaisal.edu/health-counseling-support) 🤖
 - **Dar Al-Hekma University**: [Speech, language and hearing clinic](https://www.dah.edu.sa/en/student-life/Pages/Academic-Support-and-Wellness.aspx) 🤖
 - **King Abdullah University of Science and Technology**: [Student Counseling Services (SCS)](https://gds.kaust.edu.sa/student-support/student-counseling-services) 🤖
-- **Taibah University**: [University Medical Center (المركز الطبي الجامعي)](https://www.taibahu.edu.sa/campus-life/health-care) 🤖
+- **King Saud University**: [Counselling](https://sa.ksu.edu.sa/sa-ccg/4110) 🤖
+- **Taibah University**: [University Medical Center (المركز الطبي الجامعي)](https://www.taibahu.edu.sa/campus-life/health-care) 🤖, [Counselling and student support](https://www.taibahu.edu.sa/center-for-student-care/the-center/about) 🤖
 
-## Serbia · 1 school
+## Serbia · 3 schools
 
+- **Singidunum University**: [Career counselling](https://careers.singidunum.ac.rs/faq/) 🤖
+- **University of Belgrade**: [Career counselling](https://www.razvojkarijere.bg.ac.rs/zakazite-savetovanje) 🤖
 - **University of Novi Sad**: [Student Health and Dental Care (Здравствена заштита)](https://www.uns.ac.rs/index.php/studije/stud-servisi/zastita-zdravlja) 🤖
 
 ## Seychelles · 1 school
@@ -2265,8 +2275,13 @@
 
 - **University of Sierra Leone**: [Annual health consultations and tests](https://usl.edu.sl/acacsc) 🤖
 
-## Singapore · 1 school
+## Singapore · 6 schools
 
+- **Curtin Singapore**: [Counselling](https://students.curtin.edu.sg/personal-support/counselling-guidance/) 🤖
+- **Nanyang Polytechnic**: [Campus gym and game rooms](https://www.nyp.edu.sg/student/life/facilities) 🤖
+- **Nanyang Technological University**: [Counselling](https://www.ntu.edu.sg/life-at-ntu/student-life/student-services/ntu-wellbeing/student-wellbeing-services) 🤖
+- **Ngee Ann Polytechnic**: [Counselling](https://www.np.edu.sg/student-services/student-care-centre/pastoral-care-support) 🤖, [Campus gym and swimming pool](https://www.np.edu.sg/about-np/facilities/play) 🤖
+- **Republic Polytechnic**: [Counselling](https://www.rp.edu.sg/student/support/student-care/counselling/) 🤖
 - **Singapore Polytechnic**: [Counselling](https://www.sp.edu.sg/student-services/pastoral-care/counselling) 🤖
 
 ## Slovakia · 4 schools

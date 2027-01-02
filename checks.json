@@ -10855,6 +10855,10 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"IL/ben-gurion-university-of-the-negev.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "IL/bezalel-academy-of-art-and-design.toml#Microsoft 365": {
 "result": "listed",
 "day": "2026-12-31"
@@ -10863,9 +10867,25 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"IL/holon-institute-of-technology.toml#MATLAB and Simulink": {
+"result": "free",
+"day": "2027-01-02"
+},
+"IL/holon-institute-of-technology.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"IL/holon-institute-of-technology.toml#SPSS": {
+"result": "free",
+"day": "2027-01-02"
+},
 "IL/open-university-of-israel.toml#Home book delivery (إرسال الكتب إلى منزل الطالب)": {
 "result": "free",
 "day": "2027-01-01"
+},
+"IL/schechter-institute-of-jewish-studies.toml#Academic writing center": {
+"result": "free",
+"day": "2027-01-02"
 },
 "IL/tel-aviv-university.toml#MATLAB": {
 "result": "free",
@@ -10886,6 +10906,10 @@
 "IL/tel-aviv-university.toml#Vgate": {
 "result": "free",
 "day": "2026-12-31"
+},
+"IL/university-of-haifa.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "IN/ahmedabad-institute-of-medical-sciences.toml#Accident insurance (Student Accident Policy)": {
 "result": "free",
@@ -12126,6 +12150,18 @@
 "JO/applied-science-university.toml#Psychological and social counseling": {
 "result": "free",
 "day": "2026-12-31"
+},
+"JO/middle-east-university.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"JO/philadelphia-university.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"JO/princess-sumaya-university-for-technology.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "JP/aichi-bunkyo-university.toml#School bus from stations (無料スクールバス)": {
 "result": "free",
@@ -16216,9 +16252,21 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"RS/singidunum-university.toml#Career counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "RS/singidunum-university.toml#CircuitLab": {
 "result": "free",
 "day": "2026-12-31"
+},
+"RS/university-of-belgrade.toml#Career counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"RS/university-of-belgrade.toml#Microsoft 365 for veterinary students": {
+"result": "free",
+"day": "2027-01-02"
 },
 "RS/university-of-novi-sad.toml#Central Library Membership (Централна библиотека)": {
 "result": "listed",
@@ -16632,13 +16680,37 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"SA/king-saud-university.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"SA/king-saud-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"SA/northern-borders-university.toml#Microsoft 365 and Visio": {
+"result": "free",
+"day": "2027-01-02"
+},
+"SA/prince-sattam-bin-abdulaziz-university.toml#MATLAB and licensed software": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "SA/qassim-university.toml#Microsoft 365": {
 "result": "free",
 "day": "2027-01-01"
 },
+"SA/taibah-university.toml#Counselling and student support": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "SA/taibah-university.toml#EndNote": {
 "result": "free",
 "day": "2026-12-31"
+},
+"SA/taibah-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
 },
 "SA/taibah-university.toml#University Medical Center (المركز الطبي الجامعي)": {
 "result": "free",
@@ -16832,17 +16904,69 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"SG/curtin-singapore.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "SG/curtin-singapore.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
+},
+"SG/management-development-institute-of-singapore.toml#Campus shuttle bus": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"SG/nanyang-polytechnic.toml#Campus gym and game rooms": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"SG/nanyang-polytechnic.toml#Makerspace and recording studios": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"SG/nanyang-technological-university.toml#Campus shuttle bus": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"SG/nanyang-technological-university.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"SG/nanyang-technological-university.toml#Coursera for NTU": {
+"result": "free",
+"day": "2027-01-02"
+},
+"SG/nanyang-technological-university.toml#LinkedIn Learning": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "SG/national-university-of-singapore.toml#NUS internal shuttle bus": {
 "result": "blocked",
 "day": "2026-12-30"
 },
+"SG/ngee-ann-polytechnic.toml#Campus gym and swimming pool": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"SG/ngee-ann-polytechnic.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"SG/ngee-ann-polytechnic.toml#DataCamp": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"SG/ngee-ann-polytechnic.toml#LinkedIn Learning": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "SG/ngee-ann-polytechnic.toml#Makers' Academy makerspace": {
 "result": "free",
 "day": "2026-12-31"
+},
+"SG/republic-polytechnic.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "SG/singapore-polytechnic.toml#Counselling": {
 "result": "free",
@@ -16851,6 +16975,10 @@
 "SG/singapore-polytechnic.toml#Software (SP software list)": {
 "result": "listed",
 "day": "2026-12-31"
+},
+"SG/temasek-polytechnic.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
 },
 "SI/international-school-for-business-and-social-studies.toml#Central Library of Celje membership": {
 "result": "free",

@@ -1,0 +1,45 @@
+name = "Nanyang Technological University"
+country = "SG"
+website = "https://ntu.edu.sg"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Professional counselling and psychological support from the University Counselling Centre (UCC) at Level 2, University Health Service Building."
+who = "NTU students"
+how = "Register for an appointment via the online form on the Student Wellbeing Services page."
+source = "https://www.ntu.edu.sg/life-at-ntu/student-life/student-services/ntu-wellbeing/student-wellbeing-services"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "LinkedIn Learning"
+category = "learning"
+summary = "Online video courses on software, business and creative skills through NTU's institutional subscription."
+who = "NTU and NIE students and staff"
+how = "Log in with your NTU or NIE network credentials via the link in the NTU Library FAQ."
+source = "https://libfaq.ntu.edu.sg/faq/263148"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Coursera for NTU"
+category = "learning"
+summary = "Campus Coursera account offering free certificates for selected online courses, with optional credit transfer toward NTU degrees."
+who = "NTU students"
+how = "Sign in with your NTU network account or email via the Coursera for NTU portal."
+limits = "Not every course; the free certificate applies to selected courses."
+source = "https://www.ntu.edu.sg/admissions/matriculation/mooc"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "Electric shuttle buses looping around campus (Red and Blue) and running between Pioneer MRT Station Exit B and campus (Campus Rider)."
+who = "NTU students, staff and visitors"
+how = "Board from the front door; track live arrival times with the NTU Omnibus app."
+limits = "From 07:30 on weekdays, 08:00 on weekends and public holidays."
+source = "https://www.ntu.edu.sg/about-us/visiting-ntu/internal-campus-shuttle"
+checked = 2027-01-02
+found_by = "script"

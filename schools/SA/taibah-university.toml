@@ -33,3 +33,24 @@ limits = "Only for female students and scholarship students; follows a set timet
 source = "https://www.taibahu.edu.sa/campus-life/university-transportation"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free latest version of Microsoft Office apps plus 1TB of OneDrive cloud storage per user."
+who = "Taibah University students with a university account"
+how = "Log in to Microsoft Office 365 with your Taibah University account via the e-service page."
+limits = "1 TB of OneDrive storage."
+source = "https://www.taibahu.edu.sa/e-service/office-365-students"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling and student support"
+category = "health"
+summary = "Academic, social and psychological guidance and support services to help students adapt to university life."
+who = "Taibah University students"
+how = "Contact the Student Care Center through the university portal."
+source = "https://www.taibahu.edu.sa/center-for-student-care/the-center/about"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Princess Sumaya University for Technology"
+local_name = "جامعة الأميرة سمية للتكنولوجيا"
+country = "JO"
+website = "http://www.psut.edu.jo"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual and group psychological and behavioral counseling for anxiety, stress, exam anxiety, focus, social adjustment and special needs support."
+who = "PSUT students"
+how = "Book an appointment online via the Calendly link on the Social Counseling Office page."
+source = "https://psut.edu.jo/en/social-guidance-office"
+checked = 2027-01-02
+found_by = "script"
