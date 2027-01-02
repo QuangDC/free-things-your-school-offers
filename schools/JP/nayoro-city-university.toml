@@ -1,0 +1,14 @@
+name = "Nayoro City University"
+local_name = "名寄市立大学"
+country = "JP"
+website = "https://www.nayoro.ac.jp/"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "Nurse-staffed physical and mental health consultations, hospital referrals, and a relaxation corner."
+who = "Nayoro City University students and staff"
+how = "Visit the Health Support Center on weekdays 9:00-17:00."
+source = "https://www.nayoro.ac.jp/organization/health_center/index.html"
+checked = 2027-01-02
+found_by = "script"

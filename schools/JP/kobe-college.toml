@@ -1,0 +1,14 @@
+name = "Kobe College"
+local_name = "神戸女学院大学"
+country = "JP"
+website = "https://www.kobe-c.ac.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Counselling with clinical psychologists, plus personality and vocational interest assessments."
+who = "Kobe College students"
+how = "Book via the online form on Moodle."
+source = "https://www.kobe-c.ac.jp/gakuso/"
+checked = 2027-01-02
+found_by = "script"

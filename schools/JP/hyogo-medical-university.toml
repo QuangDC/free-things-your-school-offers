@@ -1,0 +1,14 @@
+name = "Hyogo Medical University"
+local_name = "兵庫医科大学"
+country = "JP"
+website = "https://www.hyo-med.ac.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling with clinical psychologists on Nishinomiya (Education Research Bldg 6F) and Kobe campuses."
+who = "Hyogo Medical University students"
+how = "Apply by phone during open hours, visit directly, or email with your year, name, and preferred date/time (do not include details in email)."
+source = "https://www.hyo-med.ac.jp/campus_life/support/students_clinic/"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "National Open University"
+local_name = "國立空中大學"
+country = "TW"
+website = "http://www.nou.edu.tw/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential in-person counselling with specialist counsellors at local learning guidance centers."
+who = "National Open University students"
+how = "Apply online through the Student Affairs counselling form or contact your local learning center."
+source = "https://www2.nou.edu.tw/coach/Document/Detail?uid=4493&pid=4430&docid=15127"
+checked = 2027-01-02
+found_by = "script"

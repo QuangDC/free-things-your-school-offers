@@ -1,0 +1,14 @@
+name = "Kainan University"
+local_name = "開南大學"
+country = "TW"
+website = "http://www.knu.edu.tw/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual psychological counselling and career counselling at the Counseling and Career Guidance Center."
+who = "Kainan University students"
+how = "Contact the Counseling and Career Guidance Center (Administration Building S108)."
+source = "https://sa.knu.edu.tw/p/412-1005-3149.php?Lang=zh-tw"
+checked = 2027-01-02
+found_by = "script"

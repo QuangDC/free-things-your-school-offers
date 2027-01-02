@@ -1,0 +1,15 @@
+name = "Chugye University for the Arts"
+local_name = "추계예술대학교"
+country = "KR"
+website = "http://www.chugye.ac.kr/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual counselling (50 min weekly), group counselling, and psychological tests at Creation Hall Room 104-1."
+who = "Chugye University for the Arts students (including on-leave) and staff"
+how = "Visit Creation Hall Room 104-1 or call 02-365-6986."
+limits = "50 minutes once a week (adjustable as needed)."
+source = "https://www.chugye.ac.kr/mbs/university/subview.jsp?id=university_130103000000"
+checked = 2027-01-02
+found_by = "script"

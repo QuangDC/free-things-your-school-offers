@@ -1,0 +1,15 @@
+name = "Tsuru University"
+local_name = "都留文科大学"
+country = "JP"
+website = "https://www.tsuru.ac.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling with certified psychologists and monthly psychiatrist consultations at the Health Center (Building 4, 1F)."
+who = "Tsuru University students"
+how = "Book in advance in person, via the online form, by phone, or by email."
+limits = "Psychiatrist once a month."
+source = "https://www.tsuru.ac.jp/campus-life/health-center/student-counseling/"
+checked = 2027-01-02
+found_by = "script"

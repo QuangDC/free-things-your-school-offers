@@ -1,0 +1,14 @@
+name = "Lunghwa University of Science and Technology"
+local_name = "龍華科技大學"
+country = "TW"
+website = "http://www.lhu.edu.tw/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Desktop and web Word, Excel, PowerPoint, OneNote, Outlook, OneDrive, and Teams for enrolled students."
+who = "Lunghwa University of Science and Technology students and staff"
+how = "Sign in to Microsoft 365 with your studentID@o365.lhu.edu.tw account and campus portal password."
+source = "https://il.lhu.edu.tw/p/412-1014-1420.php?Lang=zh-tw"
+checked = 2027-01-02
+found_by = "script"

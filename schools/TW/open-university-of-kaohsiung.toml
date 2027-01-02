@@ -1,0 +1,15 @@
+name = "Open University of Kaohsiung"
+local_name = "高雄市立空中大學"
+country = "TW"
+website = "http://www.ouk.edu.tw/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "On-site psychologist individual counselling during major in-person session periods."
+who = "Open University of Kaohsiung students"
+how = "Book in advance using the Guidance Office individual counselling appointment form."
+limits = "During the main class days each semester."
+source = "https://www.ouk.edu.tw/counselors/businessservicescounselors/b04.htm"
+checked = 2027-01-02
+found_by = "script"

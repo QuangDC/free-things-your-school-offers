@@ -1,0 +1,15 @@
+name = "Kyoto University of Education"
+local_name = "京都教育大学"
+country = "JP"
+website = "https://www.kyokyo-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 web services and desktop Office apps on up to 5 personal PCs."
+who = "Students and staff with a @kyokyo-u.ac.jp email address"
+how = "Self-sign up at microsoft.com/ja-jp/education/products/office with your @kyokyo-u.ac.jp email, set up 2FA, then download from office.com/login."
+limits = "Up to 5 computers."
+source = "https://www.kyokyo-u.ac.jp/c_ipc/services/microsoft365/about-microsoft365.html"
+checked = 2027-01-02
+found_by = "script"

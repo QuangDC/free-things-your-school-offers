@@ -1,0 +1,14 @@
+name = "Okinawa Prefectural University of Arts"
+local_name = "沖縄県立芸術大学"
+country = "JP"
+website = "https://www.okigei.ac.jp/"
+
+[[offers]]
+name = "Campus clinic and counselling"
+category = "health"
+summary = "First aid, health consultations, and specialist counselling on both Shuri Tonokura and Shuri Sakiyama campuses."
+who = "Okinawa Prefectural University of Arts students"
+how = "Visit the Health Room or check UNIPA for counselling schedules."
+source = "https://www.okigei.ac.jp/investigate/students/campuslife/health.html"
+checked = 2027-01-02
+found_by = "script"

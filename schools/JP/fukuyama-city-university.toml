@@ -1,0 +1,14 @@
+name = "Fukuyama City University"
+local_name = "福山市立大学"
+country = "JP"
+website = "https://www.fcu.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office for students' personal laptops."
+who = "Fukuyama City University students"
+how = "Install Microsoft Office after enrollment using the university's student access."
+source = "https://www.fcu.ac.jp/forexam/info.html"
+checked = 2027-01-02
+found_by = "script"

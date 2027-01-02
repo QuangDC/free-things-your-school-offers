@@ -1,0 +1,15 @@
+name = "Akita International University"
+local_name = "国際教養大学"
+country = "JP"
+website = "https://web.aiu.ac.jp/"
+
+[[offers]]
+name = "Campus clinic and counselling"
+category = "health"
+summary = "Nurse-staffed health room and full-time counselling room for student health, mental health, and adaptation concerns."
+who = "Akita International University students"
+how = "Visit the Health Room or book counselling by email or in person at the Counselling Room (Mon-Fri 9:00-12:00, 13:00-17:00)."
+limits = "Weekdays; no doctor on campus."
+source = "https://web.aiu.ac.jp/campuslife/health/"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,15 @@
+name = "Nagoya Gakuin University"
+local_name = "名古屋学院大学"
+country = "JP"
+website = "https://www.ngu.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential 50-minute counselling sessions with clinical psychologists on Nagoya and Seto campuses."
+who = "Nagoya Gakuin University students"
+how = "Apply through the Nagoya or Seto campus booking form/desk."
+limits = "About 50 minutes per session."
+source = "https://www.ngu.jp/campuslife/counseling/"
+checked = 2027-01-02
+found_by = "script"

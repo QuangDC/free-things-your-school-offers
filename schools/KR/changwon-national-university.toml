@@ -1,0 +1,14 @@
+name = "Changwon National University"
+local_name = "창원대학교"
+country = "KR"
+website = "http://www.changwon.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 cloud collaboration and Office apps for students and staff."
+who = "Changwon National University students and staff"
+how = "Log in to the Waggle portal, click Office 365 to register, then use office.com with your @student.changwon.ac.kr account."
+source = "https://www.changwon.ac.kr/ccenter/cm/cntnts/cntntsView.do?mi=18291&cntntsId=6615"
+checked = 2027-01-02
+found_by = "script"

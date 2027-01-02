@@ -1,0 +1,14 @@
+name = "Yamanashi Prefectural University"
+local_name = "山梨県立大学"
+country = "JP"
+website = "https://www.yamanashi-ken.ac.jp/"
+
+[[offers]]
+name = "Counselling and campus clinic"
+category = "health"
+summary = "Physical and mental health consultations, first aid, psychological counselling and tests, and annual health checks at the Health Center."
+who = "Yamanashi Prefectural University students"
+how = "Contact the Health Center (hoken-c@yamanashi-ken.ac.jp) on weekdays 8:30-17:15."
+source = "https://www.yamanashi-ken.ac.jp/exclusive/healthcenter/"
+checked = 2027-01-02
+found_by = "script"

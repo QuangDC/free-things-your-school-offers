@@ -1,0 +1,15 @@
+name = "Hallym University"
+local_name = "한림대학교"
+country = "KR"
+website = "http://www.hallym.ac.kr"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 cloud account via microsoft365.com with 5 GB storage for students."
+who = "Hallym University enrolled and on-leave students and staff"
+how = "Register for a student account at cloudservice.hallym.ac.kr, then sign in at microsoft365.com."
+limits = "5 GB of storage for students."
+source = "https://cloudservice.hallym.ac.kr/bbs/cloudservice/319/326446/artclView.do"
+checked = 2027-01-02
+found_by = "script"

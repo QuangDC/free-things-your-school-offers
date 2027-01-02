@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-651 offers · 397 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+653 offers · 399 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -418,7 +418,7 @@
 - **University of Sannio**: [MATLAB online training courses](https://www.unisannio.it/it/studente/studente-iscritto/servizi) 🤖
 - **University of Urbino**: [MATLAB and Simulink](https://www.uniurb.it/ateneo/servizi-ict/utilita/matlab) 🤖
 
-## Japan · 9 schools
+## Japan · 10 schools
 
 - **Kagoshima University**: [Mathematica, ChemDraw, ArcGIS Pro and MATLAB](https://www.cc.kagoshima-u.ac.jp/service/sw/sws/) 🤖
 - **Kitami Institute of Technology**: [MATLAB](https://www.kitami-it.ac.jp/campuslife/kyouikukatei/byod/) 🤖
@@ -428,6 +428,7 @@
 - **Reitaku University**: [Stata](https://www.reitaku-u.ac.jp/campuslife/leader-seminar/?grid=sp_mn) 🤖, [MATLAB](https://www.reitaku-u.ac.jp/campuslife/leader-seminar/?grid=sp_mn) 🤖
 - **Ritsumeikan Asia Pacific University**: [MATLAB](https://www.apu.ac.jp/academic/system/basic_support/) 🤖
 - **Saga University**: [JMP](https://www.cc.saga-u.ac.jp/software-download) 🤖, [MATLAB](https://www.cc.saga-u.ac.jp/software-download) 🤖
+- **Sanyo-Onoda City University**: [Mathematica](https://www.ed.socu.ac.jp/software/soft-student/) 🤖
 - **The University of Tokyo**: [MATLAB campus-wide licence](https://utelecon.adm.u-tokyo.ac.jp/en/matlab/), [Stata/SE via Remote Windows Environment](https://utelecon.adm.u-tokyo.ac.jp/en/eccs/vdi-windows/) 🤖
 
 ## Malaysia · 1 school
@@ -494,13 +495,14 @@
 - **Stellenbosch University**: [MATLAB](https://libanswers.sun.ac.za/faq/366446) 🤖, [SPSS](https://libanswers.sun.ac.za/faq/366446) 🤖, [Mathematica](https://libanswers.sun.ac.za/faq/366446) 🤖, [Stata](https://libanswers.sun.ac.za/faq/366446) 🤖
 - **University of Cape Town**: [NVivo](https://icts.uct.ac.za/services-student-computing/software-students) 🤖, [SPSS](https://icts.uct.ac.za/services-student-computing/software-students) 🤖, [Statistica](https://icts.uct.ac.za/services-student-computing/software-students) 🤖
 
-## South Korea · 5 schools
+## South Korea · 6 schools
 
 - **Dankook University**: [MATLAB & Simulink](https://dankook.ac.kr/web/it4u/-20) 🤖
 - **Inha University**: [MATLAB](https://cic.inha.ac.kr/cic/11079/subview.do) 🤖
 - **Jeonbuk National University**: [Microsoft 365 and MATLAB](https://its.jbnu.ac.kr/its/9235/subview.do) 🤖
 - **Pusan National University**: [MATLAB and online courses](https://uitc.pusan.ac.kr/uitc/12109/subview.do) 🤖
 - **Seoul National University**: [SPSS](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [SAS](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [Stata](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [MATLAB](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [ChemDraw](https://www.snu.ac.kr/campuslife/aid/it) 🤖
+- **Tech University of Korea**: [MATLAB](https://www.tukorea.ac.kr/ICT/7402/subview.do) 🤖
 
 ## Spain · 7 schools
 

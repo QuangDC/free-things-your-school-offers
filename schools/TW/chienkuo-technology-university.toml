@@ -1,0 +1,14 @@
+name = "Chienkuo Technology University"
+local_name = "建國科技大學"
+country = "TW"
+website = "https://www.ctu.edu.tw/index.php?Lang=en"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office 365, Teams, and OneDrive cloud storage for students and staff."
+who = "Chienkuo Technology University students and staff"
+how = "Sign in at office.com with your studentID@stu365.ctu.edu.tw account."
+source = "https://ecc.ctu.edu.tw/p/404-1011-11043.php"
+checked = 2027-01-02
+found_by = "script"

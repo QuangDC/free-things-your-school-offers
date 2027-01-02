@@ -1,0 +1,14 @@
+name = "National Quemoy University"
+local_name = "國立金門大學"
+country = "TW"
+website = "http://www.nqu.edu.tw/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps and Office web/desktop services automatically provisioned for enrolled students."
+who = "National Quemoy University students and staff"
+how = "Students need no application; sign in with your university Microsoft 365 account (contact the IT center if locked out)."
+source = "https://cc.nqu.edu.tw/p/405-1009-973,c296.php?Lang=zh-tw"
+checked = 2027-01-02
+found_by = "script"

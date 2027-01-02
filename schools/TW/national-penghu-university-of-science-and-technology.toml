@@ -1,0 +1,24 @@
+name = "National Penghu University of Science and Technology"
+local_name = "國立澎湖科技大學"
+country = "TW"
+website = "http://www.npu.edu.tw/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 account and OneDrive cloud storage for students and staff."
+who = "National Penghu University of Science and Technology students and staff"
+how = "Log in to the single sign-on portal and apply under Microsoft 365 service account application."
+source = "https://www.npu.edu.tw/sub/form/Details.aspx?Parser=2,32,477,,,,5153"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "One-on-one counselling, group counselling, and psychological assessments."
+who = "National Penghu University of Science and Technology students"
+how = "Book an individual session through the online reservation link."
+source = "https://www.npu.edu.tw/sub/form/index.aspx?Parser=2,22,505,487"
+checked = 2027-01-02
+found_by = "script"

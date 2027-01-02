@@ -1,0 +1,14 @@
+name = "Kumamoto Gakuen University"
+local_name = "熊本学園大学"
+country = "JP"
+website = "https://www.kumagaku.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps for Windows, Mac, iPhone and Android, plus OneDrive and Teams."
+who = "Kumamoto Gakuen University students"
+how = "Sign in to the Microsoft account page with your university email and Extic SSO account, then download and install Office."
+source = "https://www.ecc.kumagaku.ac.jp/technology_information/office365"
+checked = 2027-01-02
+found_by = "script"

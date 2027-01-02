@@ -1,0 +1,25 @@
+name = "Bucheon University"
+local_name = "부천대학교"
+country = "KR"
+website = "http://www.bc.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 and Google Workspace provided through the university cloud management system."
+who = "Bucheon University students and staff"
+how = "Log in to portal.bc.ac.kr and click Office365/Google to create your @365.bc.ac.kr account."
+source = "https://bc.ac.kr/bcu/pr/notice01.do?mode=view&articleNo=46208"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "Shuttle bus running between the Main Campus and Sosa Campus 3 round-trips daily during semesters."
+who = "Bucheon University students"
+how = "Board according to the posted timetable."
+limits = "3 round-trips daily during semesters; excludes weekends, holidays, and breaks."
+source = "https://dept.bc.ac.kr/bcu/service/shuttle-bus.do"
+checked = 2027-01-02
+found_by = "script"

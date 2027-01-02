@@ -1,0 +1,36 @@
+name = "Hiroshima City University"
+local_name = "広島市立大学"
+country = "JP"
+website = "https://www.hiroshima-cu.ac.jp/"
+
+[[offers]]
+name = "Free museum entry"
+category = "culture"
+summary = "Free entry to permanent and special exhibitions at Hiroshima Prefectural Art Museum and Hiroshima Museum of Art."
+who = "Hiroshima City University students"
+how = "Show your student ID card at the museum entrance."
+limits = "Not for the Hiroshima Prefectural Art Exhibition."
+source = "https://www.hiroshima-cu.ac.jp/campuslife/c00048783/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop loan"
+category = "hardware"
+summary = "Borrow a Windows 11 laptop with camera and microphone (50 units) for campus use."
+who = "Hiroshima City University students"
+how = "Bring your student ID to the IT Management Center office to borrow."
+limits = "For use on campus; return it the same day."
+source = "https://itm.hiroshima-cu.ac.jp/lent-pc/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "Health consultations, first aid, and referrals for counselling or psychiatrist consultations."
+who = "Hiroshima City University students"
+how = "Walk in without reservation, or call/email; advance contact recommended for longer consultations."
+source = "https://www.hiroshima-cu.ac.jp/campuslife/category0006/c00025558/"
+checked = 2027-01-02
+found_by = "script"

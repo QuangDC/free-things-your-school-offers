@@ -1,0 +1,15 @@
+name = "Osaka Kyoiku University"
+local_name = "大阪教育大学"
+country = "JP"
+website = "https://osaka-kyoiku.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 (Word, Excel, PowerPoint, and 100 GB OneDrive for students)."
+who = "Osaka Kyoiku University students"
+how = "Sign in to Microsoft 365 with the user ID and password issued by the ICT Center."
+limits = "No Outlook or Teams for students."
+source = "https://www.osaka-kyoiku.ac.jp/~ipc/ms365"
+checked = 2027-01-02
+found_by = "script"

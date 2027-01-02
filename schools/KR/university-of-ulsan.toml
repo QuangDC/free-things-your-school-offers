@@ -1,0 +1,15 @@
+name = "University of Ulsan"
+local_name = "울산대학교"
+country = "KR"
+website = "http://www.ulsan.ac.kr"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest Office apps on up to 5 devices, 50 GB email (@mail.ulsan.ac.kr), and 1 TB OneDrive storage."
+who = "University of Ulsan students and staff"
+how = "Follow the Office 365 guide on info.ulsan.ac.kr/info/4170."
+limits = "Up to 5 devices; 50 GB mailbox; 1 TB OneDrive."
+source = "https://grad.ulsan.ac.kr/grad/4950?action=view&no=279886"
+checked = 2027-01-02
+found_by = "script"

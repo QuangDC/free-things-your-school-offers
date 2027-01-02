@@ -1,0 +1,25 @@
+name = "Huafan University"
+local_name = "華梵大學"
+country = "TW"
+website = "https://www.hfu.edu.tw/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook (50 GB mailbox), and 1 TB OneDrive storage on personal devices."
+who = "Huafan University students and staff"
+how = "Sign in using your studentID@cloud.hfu.edu.tw account (lowercase letters)."
+limits = "Up to 5 computers, 5 tablets, and 5 phones; 50 GB Outlook; 1 TB OneDrive. Latest version only."
+source = "https://o365.hfu.edu.tw/main.html"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "One-on-one counselling with psychologists, group workshops, psychological tests, and book lending at the Counselling Center (Minxian Hall 2F)."
+who = "Huafan University students"
+how = "Book online via the counselling reservation system (ccrr.hfu.edu.tw)."
+source = "https://sa.hfu.edu.tw/p/406-1008-1524,r157.php"
+checked = 2027-01-02
+found_by = "script"

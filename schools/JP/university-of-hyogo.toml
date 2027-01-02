@@ -1,0 +1,14 @@
+name = "University of Hyogo"
+local_name = "兵庫県立大学"
+country = "JP"
+website = "https://www.u-hyogo.ac.jp/"
+
+[[offers]]
+name = "Campus clinic and counselling"
+category = "health"
+summary = "Free campus health room for first aid, health checks (height, weight, body fat, blood pressure), and specialist counselling."
+who = "University of Hyogo students"
+how = "Visit your campus health room (9:00-17:00); reservation is required for specialist psychological counselling."
+source = "https://www.u-hyogo.ac.jp/campuslife/healthcare/"
+checked = 2027-01-02
+found_by = "script"

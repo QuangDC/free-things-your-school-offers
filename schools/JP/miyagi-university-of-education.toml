@@ -1,0 +1,15 @@
+name = "Miyagi University of Education"
+local_name = "宮城教育大学"
+country = "JP"
+website = "https://www.miyakyo-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Desktop and online Microsoft Office apps for personal computers, tablets, and smartphones."
+who = "Miyagi University of Education students and staff"
+how = "Log in to login.microsoftonline.com with your university email address and password to download and use Office."
+limits = "Up to 5 personal devices (PCs, tablets, or smartphones)."
+source = "https://it-kiko.staff.miyakyo-u.ac.jp/home/tebiki"
+checked = 2027-01-02
+found_by = "script"

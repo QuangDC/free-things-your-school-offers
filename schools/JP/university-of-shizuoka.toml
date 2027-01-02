@@ -1,0 +1,14 @@
+name = "University of Shizuoka"
+local_name = "静岡県立大学"
+country = "JP"
+website = "https://www.u-shizuoka-ken.ac.jp/"
+
+[[offers]]
+name = "Counselling, nurse and legal advice"
+category = "health"
+summary = "Psychological counselling, nurse health consultations, legal advice with a lawyer, and harassment consultations at Kusanagi and Oshika campuses."
+who = "University of Shizuoka students"
+how = "Book counsellor and lawyer appointments in advance; contact the health rooms for the nurse."
+source = "https://www.u-shizuoka-ken.ac.jp/campuslife/support/consultation/"
+checked = 2027-01-02
+found_by = "script"

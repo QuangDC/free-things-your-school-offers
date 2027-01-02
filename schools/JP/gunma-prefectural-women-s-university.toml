@@ -1,0 +1,14 @@
+name = "Gunma Prefectural Women's University"
+local_name = "群馬県立女子大学"
+country = "JP"
+website = "https://www.gpwu.ac.jp/"
+
+[[offers]]
+name = "Counselling and campus clinic"
+category = "health"
+summary = "Consultations with clinical psychologists and public health nurses for academic, financial, personal, and health concerns."
+who = "Gunma Prefectural Women's University students"
+how = "Visit the Health Room or book counselling via the campus portal."
+source = "https://www.gpwu.ac.jp/life/handbook/support/health/"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,15 @@
+name = "Cheng Shiu University"
+local_name = "正修科技大學"
+country = "TW"
+website = "http://www.csu.edu.tw/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook, OneNote, and 1 TB OneDrive storage on up to 5 devices."
+who = "Cheng Shiu University students and staff"
+how = "Sign in at office365.csu.edu.tw with your studentID@office.csu.edu.tw account."
+limits = "Up to 5 devices; 1 TB OneDrive."
+source = "https://office365.csu.edu.tw/"
+checked = 2027-01-02
+found_by = "script"

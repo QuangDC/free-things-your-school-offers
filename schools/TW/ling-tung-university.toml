@@ -1,0 +1,14 @@
+name = "Ling Tung University"
+local_name = "嶺東科技大學"
+country = "TW"
+website = "http://www.ltu.edu.tw/bin/home.php"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free individual psychological counselling and themed group counselling each semester."
+who = "Ling Tung University students"
+how = "Apply online through the Counseling Center website or visit Yaping Hall 1F in person."
+source = "https://ltu1740.video.ltu.edu.tw/p/doc3"
+checked = 2027-01-02
+found_by = "script"

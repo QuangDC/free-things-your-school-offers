@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-529 offers · 503 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+531 offers · 505 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -590,10 +590,12 @@
 - **University of Johannesburg**: [Campus bus](https://ulink.uj.ac.za/FAQ.aspx) 🤖
 - **University of the Witwatersrand**: [Campus bus](https://www.wits.ac.za/students/wits-bus-service/) 🤖
 
-## South Korea · 3 schools
+## South Korea · 5 schools
 
+- **Bucheon University**: [Campus shuttle bus](https://dept.bc.ac.kr/bcu/service/shuttle-bus.do) 🤖
 - **Catholic University of Pusan**: [School shuttle bus (스쿨버스)](https://scc.cup.ac.kr/dept/auto/front/conts/101003000000000.do) 🤖
 - **Dongyang University**: [Yeongju shuttle bus (영주셔틀버스)](https://www.dyu.ac.kr/college-life/bus-2/) 🤖
+- **Kunsan National University**: [Free commuter bus](https://www.kunsan.ac.kr/index.kunsan?menuCd=DOM_000000105006002000&sso=ok) 🤖
 - **Seojeong University**: [Campus shuttle bus (학교버스)](https://www.seojeong.ac.kr/main/campus-life/school-bus.do) 🤖
 
 ## Spain · 2 schools

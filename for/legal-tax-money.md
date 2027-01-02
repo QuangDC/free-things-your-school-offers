@@ -3,7 +3,7 @@
 
 **Good for:** Trouble with a landlord, a contract, a tax form or a bill.
 
-167 offers · 156 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+168 offers · 157 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -167,11 +167,12 @@
 
 - **Miranda House**: [Legal help](https://www.mirandahouse.ac.in/studentlife/legalcounselling.php) 🤖
 
-## Japan · 3 schools
+## Japan · 4 schools
 
 - **Hosei University**: [Legal consultation (法律相談)](https://www.hosei.ac.jp/campuslife/support/sodanmadoguchi/gakusei-sodanshitsu/) 🤖
 - **Seijo University**: [Student legal consultation (学生法律相談)](https://www.seijo.ac.jp/students/campus-life/law-service/index.html) 🤖
 - **Tama Art University**: [Legal help (弁護士による法律相談)](https://www.tamabi.ac.jp/for-students/legal/) 🤖
+- **University of Shizuoka**: [Counselling, nurse and legal advice](https://www.u-shizuoka-ken.ac.jp/campuslife/support/consultation/) 🤖
 
 ## Latvia · 1 school
 

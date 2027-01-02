@@ -1,0 +1,26 @@
+name = "Sunchon National University"
+local_name = "순천대학교"
+country = "KR"
+website = "http://www.sunchon.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Desktop and web Microsoft Office apps (up to 5 devices) plus 1 TB OneDrive storage."
+who = "Sunchon National University students and staff"
+how = "Log in to cloud.scnu.ac.kr, click Microsoft 365, agree to terms, and create your @s.scnu.ac.kr account."
+limits = "Up to 5 devices; 1 TB OneDrive."
+source = "https://www.scnu.ac.kr/icc/cm/cntnts/cntntsView.do?mi=4823&cntntsId=2688"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop and tablet loan"
+category = "hardware"
+summary = "Borrow a laptop or tablet for software education activities through the SW-Centered University Center."
+who = "SW host department and SW double-major students"
+how = "Apply using the notice form and visit Industry-Academia Cooperation Building Room 704 (Mon-Fri 10:00-18:00, closed 11:30-13:00)."
+limits = "Closed in January, February, July and August."
+source = "https://www.scnu.ac.kr/scnusw/na/ntt/selectNttInfo.do?nttSn=281303612"
+checked = 2027-01-02
+found_by = "script"

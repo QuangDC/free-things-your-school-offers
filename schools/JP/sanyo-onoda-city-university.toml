@@ -1,0 +1,46 @@
+name = "Sanyo-Onoda City University"
+local_name = "山陽小野田市立山口東京理科大学"
+country = "JP"
+website = "https://www.socu.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office apps for personal computers, tablets, and smartphones."
+who = "All Sanyo-Onoda City University students and staff"
+how = "Follow the installation instructions on the SOCU computer guide."
+limits = "Up to 5 PCs/Macs, 5 tablets, and 5 smartphones per person. Personal devices only."
+source = "https://www.ed.socu.ac.jp/software/soft-student/office/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Mathematica"
+category = "software"
+summary = "Mathematica software for maths and science, free for students."
+who = "Sanyo-Onoda City University students"
+how = "Access details through the SOCU student software guide."
+source = "https://www.ed.socu.ac.jp/software/soft-student/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free confidential counselling and listening space for student life concerns."
+who = "Sanyo-Onoda City University students, staff, and student families"
+how = "Contact or visit the Student Counselling Room."
+source = "https://gakuseisoudan.rs.socu.ac.jp/guidance/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop loan"
+category = "hardware"
+summary = "Free replacement laptop loan (same-day or up to 1 month) when a student's own laptop is broken or lost (trial operation)."
+who = "Sanyo-Onoda City University students"
+how = "Submit the loan application form in person with your student ID at the Information Systems Division (Building 3, 1F)."
+limits = "One per student. Long loans last up to 1 month; the service is on trial."
+source = "https://www.ed.socu.ac.jp/services/student/rentalpc/"
+checked = 2027-01-02
+found_by = "script"

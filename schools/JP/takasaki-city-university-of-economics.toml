@@ -1,0 +1,25 @@
+name = "Takasaki City University of Economics"
+local_name = "高崎経済大学"
+country = "JP"
+website = "https://www.tcue.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office apps (Word, Excel, PowerPoint, and related apps) to install on personal devices."
+who = "Undergraduate and graduate students of Takasaki City University of Economics"
+how = "Follow the installation instructions from the Information Infrastructure Center."
+limits = "Up to 5 computers, 5 tablets and 5 phones; no OneDrive."
+source = "https://www2.tcue.ac.jp/jouhou/leafpage/546.html"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "Health consultations, first aid, hospital referrals, annual health checks, and on-demand measurements (blood pressure, vision, hearing, urine, and more)."
+who = "Takasaki City University of Economics students"
+how = "Walk in without reservation (advance notice recommended for smoother service)."
+source = "https://www.tcue.ac.jp/leafpage/131.html"
+checked = 2027-01-02
+found_by = "script"

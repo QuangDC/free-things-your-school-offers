@@ -1,0 +1,24 @@
+name = "Prefectural University of Kumamoto"
+local_name = "熊本県立大学"
+country = "JP"
+website = "https://www.pu-kumamoto.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office applications and Microsoft cloud apps for enrolled students."
+who = "Prefectural University of Kumamoto students"
+how = "Use the university IT support desk or student portal for setup."
+source = "https://www.pu-kumamoto.ac.jp/institution/cdi/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling and campus clinic"
+category = "health"
+summary = "Public health nurse and clinical psychologist consultations for health, academic, career, and personal concerns, in person or by email."
+who = "Prefectural University of Kumamoto students"
+how = "Visit the Health Center (Mon-Fri 9:30-16:00), call, or email hoken@pu-kumamoto.ac.jp."
+source = "https://www.pu-kumamoto.ac.jp/campuslife/counseling/"
+checked = 2027-01-02
+found_by = "script"

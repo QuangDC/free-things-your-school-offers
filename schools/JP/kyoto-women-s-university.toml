@@ -1,0 +1,14 @@
+name = "Kyoto Women's University"
+local_name = "京都女子大学"
+country = "JP"
+website = "https://www.kyoto-wu.ac.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential individual counselling and a quiet rest space for academic, career, relationship, and personal concerns (Building L, 4F)."
+who = "Kyoto Women's University students"
+how = "Apply in person at the Student Counselling Room counter (Building L, 4F), by phone, or via the online form."
+source = "https://www.kyoto-wu.ac.jp/student/support/consultation/soudan/index.html"
+checked = 2027-01-02
+found_by = "script"

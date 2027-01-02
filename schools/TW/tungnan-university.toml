@@ -1,0 +1,14 @@
+name = "Tungnan University"
+local_name = "東南科技大學"
+country = "TW"
+website = "http://www.tnu.edu.tw/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 cloud and Office apps for students and staff."
+who = "Tungnan University students and staff"
+how = "Sign in at o365.tnu.edu.tw with your university email address (@mail2u.tnu.edu.tw for day students, @mail4u.tnu.edu.tw for evening students)."
+source = "https://oli.tnu.edu.tw/zh_tw/a3/o365"
+checked = 2027-01-02
+found_by = "script"

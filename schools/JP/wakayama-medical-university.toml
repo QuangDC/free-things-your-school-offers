@@ -1,0 +1,15 @@
+name = "Wakayama Medical University"
+local_name = "和歌山県立医科大学"
+country = "JP"
+website = "https://www.wakayama-med.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook, OneNote, Access, and Publisher for personal computers, tablets, and phones."
+who = "Students who use a university email account"
+how = "Sign in with your @wakayama-med.ac.jp email address."
+limits = "Only for devices that you alone use."
+source = "https://www.wakayama-med.ac.jp/gakunai/MS365_gakusei.html"
+checked = 2027-01-02
+found_by = "script"

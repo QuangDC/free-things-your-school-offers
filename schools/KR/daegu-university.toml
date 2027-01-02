@@ -1,0 +1,15 @@
+name = "Daegu University"
+local_name = "대구대학교"
+country = "KR"
+website = "http://daegu.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office on up to 5 personal devices, plus 50 GB email and 1 TB OneDrive storage."
+who = "undergraduate and graduate students and staff (excludes on-leave/graduated)"
+how = "Sign up at office.daegu.ac.kr using your university account."
+limits = "Up to 5 personal devices; 50 GB email; 1 TB OneDrive."
+source = "https://www.daegu.ac.kr/page/154"
+checked = 2027-01-02
+found_by = "script"

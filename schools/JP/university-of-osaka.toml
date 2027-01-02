@@ -1,0 +1,15 @@
+name = "University of Osaka"
+local_name = "大阪大学"
+country = "JP"
+website = "https://www.osaka-u.ac.jp/ja"
+
+[[offers]]
+name = "Campus clinic and counselling"
+category = "health"
+summary = "Free medical consultations and counselling at the Health and Counseling Center without a health insurance card."
+who = "University of Osaka students"
+how = "Visit or contact the Health and Counseling Center."
+limits = "Outside hospitals cost money."
+source = "https://hacc.osaka-u.ac.jp/ja/ufaq/aboutfee/"
+checked = 2027-01-02
+found_by = "script"

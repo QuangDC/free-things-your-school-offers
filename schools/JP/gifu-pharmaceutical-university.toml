@@ -1,0 +1,24 @@
+name = "Gifu Pharmaceutical University"
+local_name = "岐阜薬科大学"
+country = "JP"
+website = "https://www.gifu-pu.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 (Word, Excel, PowerPoint, etc.) for students' personal devices."
+who = "Gifu Pharmaceutical University students"
+how = "Follow instructions provided after enrollment; use is optional."
+source = "https://www.gifu-pu.ac.jp/admissions/undergrad/byod.html"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Regular confidential mental health counselling sessions with specialist counsellors."
+who = "Gifu Pharmaceutical University students"
+how = "Apply through the Health Management Center."
+source = "https://www.gifu-pu.ac.jp/campuslife/consultation/care.html"
+checked = 2027-01-02
+found_by = "script"

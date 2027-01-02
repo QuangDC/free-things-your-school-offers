@@ -1,0 +1,15 @@
+name = "Baekseok University"
+local_name = "백석대학교"
+country = "KR"
+website = "http://www.bu.ac.kr/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free individual counselling (10 sessions per semester, 50 min weekly) at the Seoul Baekseok Counseling Center."
+who = "Baekseok University students and staff"
+how = "Apply via Google Form (recommended) or email bscc@bu.ac.kr; intake interview (10-30 min) is scheduled first."
+limits = "Up to 10 weekly sessions of 50 minutes per semester; 1 to 2 weeks wait."
+source = "https://community.bu.ac.kr/bscckorea/7010/subview.do"
+checked = 2027-01-02
+found_by = "script"

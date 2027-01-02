@@ -1,0 +1,14 @@
+name = "University of Teacher Education Fukuoka"
+local_name = "福岡教育大学"
+country = "JP"
+website = "https://www.fukuoka-edu.ac.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Specialist counselling by clinical psychologists for any worries or student life issues."
+who = "University of Teacher Education Fukuoka students"
+how = "Submit an application form at the Health Science Center counter, email the first-time booking address, or call for urgent cases."
+source = "https://hokenctr.fukuoka-edu.ac.jp/counseling/"
+checked = 2027-01-02
+found_by = "script"

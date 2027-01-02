@@ -66578,6 +66578,32 @@
   ]
  },
  {
+  "file": "schools/JP/aichi-prefectural-university-of-fine-arts-and-music.toml",
+  "name": "Aichi Prefectural University of Fine Arts and Music",
+  "local_name": "愛知県立芸術大学",
+  "country": "JP",
+  "website": "https://www.aichi-fam-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential consultations with faculty advisers and clinical psychologists at the Student Counselling Room.",
+    "who": "Aichi Prefectural University of Fine Arts and Music students",
+    "how": "Apply through the Health Room (reservation required).",
+    "source": "https://www.aichi-fam-u.ac.jp/guide/support/08.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/aichi-prefectural-university.toml",
   "name": "Aichi Prefectural University",
   "local_name": "愛知県立大学",
@@ -66755,6 +66781,33 @@
   ]
  },
  {
+  "file": "schools/JP/akita-international-university.toml",
+  "name": "Akita International University",
+  "local_name": "国際教養大学",
+  "country": "JP",
+  "website": "https://web.aiu.ac.jp/",
+  "offers": [
+   {
+    "name": "Campus clinic and counselling",
+    "category": "health",
+    "summary": "Nurse-staffed health room and full-time counselling room for student health, mental health, and adaptation concerns.",
+    "who": "Akita International University students",
+    "how": "Visit the Health Room or book counselling by email or in person at the Counselling Room (Mon-Fri 9:00-12:00, 13:00-17:00).",
+    "limits": "Weekdays; no doctor on campus.",
+    "source": "https://web.aiu.ac.jp/campuslife/health/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/akita-university.toml",
   "name": "Akita University",
   "local_name": "秋田大学",
@@ -66773,6 +66826,32 @@
     "found_by": "script",
     "link": {
      "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/aomori-public-university.toml",
+  "name": "Aomori Public University",
+  "local_name": "青森公立大学",
+  "country": "JP",
+  "website": "https://www.nebuta.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling and campus clinic",
+    "category": "health",
+    "summary": "Health consultations, first aid, and mental health counselling by specialist counsellors and psychiatrists.",
+    "who": "Aomori Public University students",
+    "how": "Book psychiatrist counselling through the Health Room or visit the Mental Health Counselling Room (Education Research Bldg 611).",
+    "source": "https://www.nebuta.ac.jp/university-information/jouhoukouhyou/syuugaku-kenkou-shien",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
      "day": "2027-01-02"
     },
     "groups": [
@@ -67048,6 +67127,32 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/chiba-university-of-commerce.toml",
+  "name": "Chiba University of Commerce",
+  "local_name": "千葉商科大学",
+  "country": "JP",
+  "website": "https://www.cuc.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Latest Word, Excel and PowerPoint plus Teams and OneDrive, free for students.",
+    "who": "All Chiba University of Commerce students and staff",
+    "how": "Access through the IT Infrastructure Center Microsoft 365 page.",
+    "source": "https://www.itc.cuc.ac.jp/notepc/microsoft/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -67665,6 +67770,32 @@
   ]
  },
  {
+  "file": "schools/JP/fukui-prefectural-university.toml",
+  "name": "Fukui Prefectural University",
+  "local_name": "福井県立大学",
+  "country": "JP",
+  "website": "https://www.fpu.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling and campus clinic",
+    "category": "health",
+    "summary": "Free counselling by certified psychologists and psychiatrist consultations, plus health advice and rest beds.",
+    "who": "Fukui Prefectural University students",
+    "how": "Visit the Health Management Room (Eiheiji: Student Hall 2F; also Obama and Awara campuses), or call/email.",
+    "source": "https://www.fpu.ac.jp/institutes_centers/health_management/hoken_center_info.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/fukui-university-of-technology.toml",
   "name": "Fukui University of Technology",
   "local_name": "福井工業大学",
@@ -67825,6 +67956,76 @@
   ]
  },
  {
+  "file": "schools/JP/fukushima-university.toml",
+  "name": "Fukushima University",
+  "local_name": "福島大学",
+  "country": "JP",
+  "website": "https://www.fukushima-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 (Word, Excel, PowerPoint, and Office apps) for students' personal laptops.",
+    "who": "Fukushima University students",
+    "how": "Install using the IT Infrastructure Center account distributed at freshman guidance.",
+    "source": "https://kyoumu.adb.fukushima-u.ac.jp/y_byod.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Campus clinic and counselling",
+    "category": "health",
+    "summary": "Free physical/mental health consultations, psychiatrist counselling, first aid, and rest room.",
+    "who": "Fukushima University students",
+    "how": "Visit, call, email, or use the web form (Mon-Fri 9:00-16:30, closed 12:30-13:30); reservation required for psychiatrist or fever symptoms.",
+    "limits": "Outside hospitals cost money.",
+    "source": "https://www.hcc.fukushima-u.ac.jp/guide/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/fukuyama-city-university.toml",
+  "name": "Fukuyama City University",
+  "local_name": "福山市立大学",
+  "country": "JP",
+  "website": "https://www.fcu.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office for students' personal laptops.",
+    "who": "Fukuyama City University students",
+    "how": "Install Microsoft Office after enrollment using the university's student access.",
+    "source": "https://www.fcu.ac.jp/forexam/info.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/fukuyama-heisei-university.toml",
   "name": "Fukuyama Heisei University",
   "local_name": "福山平成大学",
@@ -67961,6 +68162,49 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/gifu-pharmaceutical-university.toml",
+  "name": "Gifu Pharmaceutical University",
+  "local_name": "岐阜薬科大学",
+  "country": "JP",
+  "website": "https://www.gifu-pu.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 (Word, Excel, PowerPoint, etc.) for students' personal devices.",
+    "who": "Gifu Pharmaceutical University students",
+    "how": "Follow instructions provided after enrollment; use is optional.",
+    "source": "https://www.gifu-pu.ac.jp/admissions/undergrad/byod.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Regular confidential mental health counselling sessions with specialist counsellors.",
+    "who": "Gifu Pharmaceutical University students",
+    "how": "Apply through the Health Management Center.",
+    "source": "https://www.gifu-pu.ac.jp/campuslife/consultation/care.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -68129,6 +68373,32 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/gunma-prefectural-women-s-university.toml",
+  "name": "Gunma Prefectural Women's University",
+  "local_name": "群馬県立女子大学",
+  "country": "JP",
+  "website": "https://www.gpwu.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling and campus clinic",
+    "category": "health",
+    "summary": "Consultations with clinical psychologists and public health nurses for academic, financial, personal, and health concerns.",
+    "who": "Gunma Prefectural Women's University students",
+    "how": "Visit the Health Room or book counselling via the campus portal.",
+    "source": "https://www.gpwu.ac.jp/life/handbook/support/health/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -68388,6 +68658,69 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/hiroshima-city-university.toml",
+  "name": "Hiroshima City University",
+  "local_name": "広島市立大学",
+  "country": "JP",
+  "website": "https://www.hiroshima-cu.ac.jp/",
+  "offers": [
+   {
+    "name": "Free museum entry",
+    "category": "culture",
+    "summary": "Free entry to permanent and special exhibitions at Hiroshima Prefectural Art Museum and Hiroshima Museum of Art.",
+    "who": "Hiroshima City University students",
+    "how": "Show your student ID card at the museum entrance.",
+    "limits": "Not for the Hiroshima Prefectural Art Exhibition.",
+    "source": "https://www.hiroshima-cu.ac.jp/campuslife/c00048783/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Laptop loan",
+    "category": "hardware",
+    "summary": "Borrow a Windows 11 laptop with camera and microphone (50 units) for campus use.",
+    "who": "Hiroshima City University students",
+    "how": "Bring your student ID to the IT Management Center office to borrow.",
+    "limits": "For use on campus; return it the same day.",
+    "source": "https://itm.hiroshima-cu.ac.jp/lent-pc/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Campus clinic",
+    "category": "health",
+    "summary": "Health consultations, first aid, and referrals for counselling or psychiatrist consultations.",
+    "who": "Hiroshima City University students",
+    "how": "Walk in without reservation, or call/email; advance contact recommended for longer consultations.",
+    "source": "https://www.hiroshima-cu.ac.jp/campuslife/category0006/c00025558/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -68685,6 +69018,32 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/hyogo-medical-university.toml",
+  "name": "Hyogo Medical University",
+  "local_name": "兵庫医科大学",
+  "country": "JP",
+  "website": "https://www.hyo-med.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential counselling with clinical psychologists on Nishinomiya (Education Research Bldg 6F) and Kobe campuses.",
+    "who": "Hyogo Medical University students",
+    "how": "Apply by phone during open hours, visit directly, or email with your year, name, and preferred date/time (do not include details in email).",
+    "source": "https://www.hyo-med.ac.jp/campus_life/support/students_clinic/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -69289,6 +69648,32 @@
     },
     "groups": [
      "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/joetsu-university-of-education.toml",
+  "name": "Joetsu University of Education",
+  "local_name": "上越教育大学",
+  "country": "JP",
+  "website": "https://www.juen.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential counselling by certified psychologists for academic, career, relationship, and mental health concerns.",
+    "who": "Joetsu University of Education students and staff",
+    "how": "Book in advance via the Health Management Center.",
+    "source": "https://www.hokenc.juen.ac.jp/%E5%BF%83%E3%81%AE%E7%9B%B8%E8%AB%87%E3%82%AB%E3%82%A6%E3%83%B3%E3%82%BB%E3%83%AA%E3%83%B3%E3%82%B0",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -69938,6 +70323,32 @@
   ]
  },
  {
+  "file": "schools/JP/kobe-college.toml",
+  "name": "Kobe College",
+  "local_name": "神戸女学院大学",
+  "country": "JP",
+  "website": "https://www.kobe-c.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Counselling with clinical psychologists, plus personality and vocational interest assessments.",
+    "who": "Kobe College students",
+    "how": "Book via the online form on Moodle.",
+    "source": "https://www.kobe-c.ac.jp/gakuso/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/kobe-design-university.toml",
   "name": "Kobe Design University",
   "local_name": "神戸芸術工科大学",
@@ -70358,6 +70769,32 @@
   ]
  },
  {
+  "file": "schools/JP/kumamoto-gakuen-university.toml",
+  "name": "Kumamoto Gakuen University",
+  "local_name": "熊本学園大学",
+  "country": "JP",
+  "website": "https://www.kumagaku.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps for Windows, Mac, iPhone and Android, plus OneDrive and Teams.",
+    "who": "Kumamoto Gakuen University students",
+    "how": "Sign in to the Microsoft account page with your university email and Extic SSO account, then download and install Office.",
+    "source": "https://www.ecc.kumagaku.ac.jp/technology_information/office365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/kumamoto-university.toml",
   "name": "Kumamoto University",
   "local_name": "熊本大学",
@@ -70449,6 +70886,32 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kushiro-public-university-of-economics.toml",
+  "name": "Kushiro Public University of Economics",
+  "local_name": "釧路公立大学",
+  "country": "JP",
+  "website": "https://www.kushiro-pu.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling and campus clinic",
+    "category": "health",
+    "summary": "Daily health consultations, annual health checks, school doctor internal medicine checkups, and clinical psychologist counselling at the Health Room.",
+    "who": "Kushiro Public University of Economics students",
+    "how": "Visit the Health Room; advance reservation is required for clinical psychologist counselling.",
+    "source": "https://www.kushiro-pu.ac.jp/7point/point_4.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -71215,6 +71678,33 @@
   ]
  },
  {
+  "file": "schools/JP/kyoto-university-of-education.toml",
+  "name": "Kyoto University of Education",
+  "local_name": "京都教育大学",
+  "country": "JP",
+  "website": "https://www.kyokyo-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 web services and desktop Office apps on up to 5 personal PCs.",
+    "who": "Students and staff with a @kyokyo-u.ac.jp email address",
+    "how": "Self-sign up at microsoft.com/ja-jp/education/products/office with your @kyokyo-u.ac.jp email, set up 2FA, then download from office.com/login.",
+    "limits": "Up to 5 computers.",
+    "source": "https://www.kyokyo-u.ac.jp/c_ipc/services/microsoft365/about-microsoft365.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/kyoto-university-of-foreign-studies.toml",
   "name": "Kyoto University of Foreign Studies",
   "local_name": "京都外国語大学",
@@ -71259,6 +71749,33 @@
   ]
  },
  {
+  "file": "schools/JP/kyoto-university-of-the-arts.toml",
+  "name": "Kyoto University of the Arts",
+  "local_name": "京都芸術大学",
+  "country": "JP",
+  "website": "https://www.kyoto-art.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling and campus clinic",
+    "category": "health",
+    "summary": "Confidential physical and mental health support from nurses, public health nurses, and clinical psychologists at RAPPORT.",
+    "who": "Kyoto University of the Arts on-campus students, parents, and staff",
+    "how": "Visit the Student Support Center RAPPORT (Ningenkan NA B1F).",
+    "limits": "Book counselling in advance; the nurse takes walk-ins.",
+    "source": "https://www.kyoto-art.ac.jp/info/institution/rapport/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/kyoto-university.toml",
   "name": "Kyoto University",
   "local_name": "京都大学",
@@ -71278,6 +71795,32 @@
     "link": {
      "result": "missing",
      "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/kyoto-women-s-university.toml",
+  "name": "Kyoto Women's University",
+  "local_name": "京都女子大学",
+  "country": "JP",
+  "website": "https://www.kyoto-wu.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential individual counselling and a quiet rest space for academic, career, relationship, and personal concerns (Building L, 4F).",
+    "who": "Kyoto Women's University students",
+    "how": "Apply in person at the Student Counselling Room counter (Building L, 4F), by phone, or via the online form.",
+    "source": "https://www.kyoto-wu.ac.jp/student/support/consultation/soudan/index.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -71866,6 +72409,59 @@
   ]
  },
  {
+  "file": "schools/JP/miyagi-university-of-education.toml",
+  "name": "Miyagi University of Education",
+  "local_name": "宮城教育大学",
+  "country": "JP",
+  "website": "https://www.miyakyo-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Desktop and online Microsoft Office apps for personal computers, tablets, and smartphones.",
+    "who": "Miyagi University of Education students and staff",
+    "how": "Log in to login.microsoftonline.com with your university email address and password to download and use Office.",
+    "limits": "Up to 5 personal devices (PCs, tablets, or smartphones).",
+    "source": "https://it-kiko.staff.miyakyo-u.ac.jp/home/tebiki",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/miyazaki-municipal-university.toml",
+  "name": "Miyazaki Municipal University",
+  "local_name": "宮崎公立大学",
+  "country": "JP",
+  "website": "https://www.miyazaki-mu.ac.jp/",
+  "offers": [
+   {
+    "name": "Campus clinic",
+    "category": "health",
+    "summary": "Health consultations, health guidance, and first aid with no reservation or health insurance card needed.",
+    "who": "Miyazaki Municipal University students",
+    "how": "Walk into the Health Room without an appointment.",
+    "source": "https://www.miyazaki-mu.ac.jp/student/student-support.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/morinomiya-university-of-medical-sciences.toml",
   "name": "Morinomiya University of Medical Sciences",
   "local_name": "森ノ宮医療大学",
@@ -72136,6 +72732,33 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/nagoya-gakuin-university.toml",
+  "name": "Nagoya Gakuin University",
+  "local_name": "名古屋学院大学",
+  "country": "JP",
+  "website": "https://www.ngu.jp/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential 50-minute counselling sessions with clinical psychologists on Nagoya and Seto campuses.",
+    "who": "Nagoya Gakuin University students",
+    "how": "Apply through the Nagoya or Seto campus booking form/desk.",
+    "limits": "About 50 minutes per session.",
+    "source": "https://www.ngu.jp/campuslife/counseling/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -72551,6 +73174,33 @@
   ]
  },
  {
+  "file": "schools/JP/nara-prefectural-university.toml",
+  "name": "Nara Prefectural University",
+  "local_name": "奈良県立大学",
+  "country": "JP",
+  "website": "https://www.narapu.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Psychological counselling with a clinical psychologist at the Student Counselling Room (Main Building 1F).",
+    "who": "Nara Prefectural University students",
+    "how": "Advance reservation required; check the campus website for booking details.",
+    "limits": "About once a week.",
+    "source": "https://www.narapu.ac.jp/school-life/support/mental/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/naragakuen-university.toml",
   "name": "Naragakuen University",
   "country": "JP",
@@ -72572,6 +73222,51 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/naruto-university-of-education.toml",
+  "name": "Naruto University of Education",
+  "local_name": "鳴門教育大学",
+  "country": "JP",
+  "website": "https://www.naruto-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps for personal devices with no application required.",
+    "who": "Naruto University of Education students and staff",
+    "how": "Sign in to Microsoft 365 with your @naruto-u.ac.jp account and download Microsoft 365 Apps.",
+    "limits": "Up to 5 computers, 5 tablets and 5 phones.",
+    "source": "https://www.naruto-u.ac.jp/center/it/services/software/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft Defender antivirus",
+    "category": "software",
+    "summary": "Antivirus software for your own Windows or Mac computer.",
+    "who": "Naruto University of Education students and staff",
+    "how": "Submit the software use application on the IT Infrastructure Center page; installation instructions are emailed after approval.",
+    "limits": "The IT center can see threat alerts from your device.",
+    "source": "https://www.naruto-u.ac.jp/center/it/services/software/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -72702,6 +73397,32 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/nayoro-city-university.toml",
+  "name": "Nayoro City University",
+  "local_name": "名寄市立大学",
+  "country": "JP",
+  "website": "https://www.nayoro.ac.jp/",
+  "offers": [
+   {
+    "name": "Campus clinic",
+    "category": "health",
+    "summary": "Nurse-staffed physical and mental health consultations, hospital referrals, and a relaxation corner.",
+    "who": "Nayoro City University students and staff",
+    "how": "Visit the Health Support Center on weekdays 9:00-17:00.",
+    "source": "https://www.nayoro.ac.jp/organization/health_center/index.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -73126,6 +73847,76 @@
   ]
  },
  {
+  "file": "schools/JP/okayama-prefectural-university.toml",
+  "name": "Okayama Prefectural University",
+  "local_name": "岡山県立大学",
+  "country": "JP",
+  "website": "https://www.oka-pu.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 (Word, Excel, PowerPoint) installation for students' personal computers.",
+    "who": "Okayama Prefectural University students",
+    "how": "Install after enrollment using the university Microsoft agreement.",
+    "source": "https://www.oka-pu.ac.jp/life/page-68234/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "In-campus and external psychological counselling at the Hot Room (Main Building 1F).",
+    "who": "Okayama Prefectural University students",
+    "how": "Book external counsellor sessions via the campus portal (Hattorin) by the day before; book in-campus sessions via the health room.",
+    "source": "https://www.oka-pu.ac.jp/life/page-917/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/okayama-university-of-science.toml",
+  "name": "Okayama University of Science",
+  "local_name": "岡山理科大学",
+  "country": "JP",
+  "website": "https://www.ous.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Word, Excel, PowerPoint, and Office 365 apps for students' personal computers.",
+    "who": "Okayama University of Science undergraduate and graduate students with an OUS email",
+    "how": "Follow the sign-in and installation guide PDF on the student Office 365 page.",
+    "limits": "Up to 5 devices per student.",
+    "source": "https://www.das.ous.ac.jp/student/office365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/okayama-university.toml",
   "name": "Okayama University",
   "local_name": "岡山大学",
@@ -73215,6 +74006,75 @@
   ]
  },
  {
+  "file": "schools/JP/okinawa-prefectural-university-of-arts.toml",
+  "name": "Okinawa Prefectural University of Arts",
+  "local_name": "沖縄県立芸術大学",
+  "country": "JP",
+  "website": "https://www.okigei.ac.jp/",
+  "offers": [
+   {
+    "name": "Campus clinic and counselling",
+    "category": "health",
+    "summary": "First aid, health consultations, and specialist counselling on both Shuri Tonokura and Shuri Sakiyama campuses.",
+    "who": "Okinawa Prefectural University of Arts students",
+    "how": "Visit the Health Room or check UNIPA for counselling schedules.",
+    "source": "https://www.okigei.ac.jp/investigate/students/campuslife/health.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/onomichi-city-university.toml",
+  "name": "Onomichi City University",
+  "local_name": "尾道市立大学",
+  "country": "JP",
+  "website": "https://www.onomichi-u.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel and PowerPoint for your own laptop, free while you study.",
+    "who": "Onomichi City University students",
+    "how": "Install using the instructions given at post-enrollment guidance.",
+    "source": "https://www.onomichi-u.ac.jp/campus_life/pc/n_index.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Laptop loan",
+    "category": "hardware",
+    "summary": "Free laptop loan for students who cannot afford to buy one.",
+    "who": "Onomichi City University students in financial need",
+    "how": "Ask the university after you enrol.",
+    "source": "https://www.onomichi-u.ac.jp/campus_life/pc/n_index.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/osaka-college-of-music.toml",
   "name": "Osaka College of Music",
   "local_name": "大阪音楽大学",
@@ -73289,6 +74149,33 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/osaka-kyoiku-university.toml",
+  "name": "Osaka Kyoiku University",
+  "local_name": "大阪教育大学",
+  "country": "JP",
+  "website": "https://osaka-kyoiku.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 (Word, Excel, PowerPoint, and 100 GB OneDrive for students).",
+    "who": "Osaka Kyoiku University students",
+    "how": "Sign in to Microsoft 365 with the user ID and password issued by the ICT Center.",
+    "limits": "No Outlook or Teams for students.",
+    "source": "https://www.osaka-kyoiku.ac.jp/~ipc/ms365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -73556,6 +74443,75 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/prefectural-university-of-hiroshima.toml",
+  "name": "Prefectural University of Hiroshima",
+  "local_name": "県立広島大学",
+  "country": "JP",
+  "website": "https://www.pu-hiroshima.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 (Word, Excel, PowerPoint, and Office apps) for students' personal laptops.",
+    "who": "Prefectural University of Hiroshima students",
+    "how": "Use the university-provided licence after enrollment; details are announced by the university.",
+    "source": "https://www.pu-hiroshima.ac.jp/soshiki/general-education/r03-pc.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/prefectural-university-of-kumamoto.toml",
+  "name": "Prefectural University of Kumamoto",
+  "local_name": "熊本県立大学",
+  "country": "JP",
+  "website": "https://www.pu-kumamoto.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Office applications and Microsoft cloud apps for enrolled students.",
+    "who": "Prefectural University of Kumamoto students",
+    "how": "Use the university IT support desk or student portal for setup.",
+    "source": "https://www.pu-kumamoto.ac.jp/institution/cdi/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling and campus clinic",
+    "category": "health",
+    "summary": "Public health nurse and clinical psychologist consultations for health, academic, career, and personal concerns, in person or by email.",
+    "who": "Prefectural University of Kumamoto students",
+    "how": "Visit the Health Center (Mon-Fri 9:30-16:00), call, or email hoken@pu-kumamoto.ac.jp.",
+    "source": "https://www.pu-kumamoto.ac.jp/campuslife/counseling/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -74036,6 +74992,85 @@
     "groups": [
      "writing-languages-humanities",
      "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/sanyo-onoda-city-university.toml",
+  "name": "Sanyo-Onoda City University",
+  "local_name": "山陽小野田市立山口東京理科大学",
+  "country": "JP",
+  "website": "https://www.socu.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office apps for personal computers, tablets, and smartphones.",
+    "who": "All Sanyo-Onoda City University students and staff",
+    "how": "Follow the installation instructions on the SOCU computer guide.",
+    "limits": "Up to 5 PCs/Macs, 5 tablets, and 5 smartphones per person. Personal devices only.",
+    "source": "https://www.ed.socu.ac.jp/software/soft-student/office/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Mathematica",
+    "category": "software",
+    "summary": "Mathematica software for maths and science, free for students.",
+    "who": "Sanyo-Onoda City University students",
+    "how": "Access details through the SOCU student software guide.",
+    "source": "https://www.ed.socu.ac.jp/software/soft-student/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free confidential counselling and listening space for student life concerns.",
+    "who": "Sanyo-Onoda City University students, staff, and student families",
+    "how": "Contact or visit the Student Counselling Room.",
+    "source": "https://gakuseisoudan.rs.socu.ac.jp/guidance/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Laptop loan",
+    "category": "hardware",
+    "summary": "Free replacement laptop loan (same-day or up to 1 month) when a student's own laptop is broken or lost (trial operation).",
+    "who": "Sanyo-Onoda City University students",
+    "how": "Submit the loan application form in person with your student ID at the Information Systems Division (Building 3, 1F).",
+    "limits": "One per student. Long loans last up to 1 month; the service is on trial.",
+    "source": "https://www.ed.socu.ac.jp/services/student/rentalpc/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
     ]
    }
   ]
@@ -75231,6 +76266,50 @@
   ]
  },
  {
+  "file": "schools/JP/takasaki-city-university-of-economics.toml",
+  "name": "Takasaki City University of Economics",
+  "local_name": "高崎経済大学",
+  "country": "JP",
+  "website": "https://www.tcue.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Office apps (Word, Excel, PowerPoint, and related apps) to install on personal devices.",
+    "who": "Undergraduate and graduate students of Takasaki City University of Economics",
+    "how": "Follow the installation instructions from the Information Infrastructure Center.",
+    "limits": "Up to 5 computers, 5 tablets and 5 phones; no OneDrive.",
+    "source": "https://www2.tcue.ac.jp/jouhou/leafpage/546.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Campus clinic",
+    "category": "health",
+    "summary": "Health consultations, first aid, hospital referrals, annual health checks, and on-demand measurements (blood pressure, vision, hearing, urine, and more).",
+    "who": "Takasaki City University of Economics students",
+    "how": "Walk in without reservation (advance notice recommended for smoother service).",
+    "source": "https://www.tcue.ac.jp/leafpage/131.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/takushoku-university.toml",
   "name": "Takushoku University",
   "country": "JP",
@@ -76202,6 +77281,33 @@
   ]
  },
  {
+  "file": "schools/JP/toyama-prefectural-university.toml",
+  "name": "Toyama Prefectural University",
+  "local_name": "富山県立大学",
+  "country": "JP",
+  "website": "https://www.pu-toyama.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential counselling at the Imizu and Toyama campuses.",
+    "who": "Toyama Prefectural University students",
+    "how": "Walk in or book in advance; phone and email consultations are also accepted.",
+    "limits": "About 60 minutes per session.",
+    "source": "https://www.pu-toyama.ac.jp/campus_life/support/counseling/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/toyama-university-of-international-studies.toml",
   "name": "Toyama University of International Studies",
   "local_name": "富山国際大学",
@@ -76344,6 +77450,33 @@
   ]
  },
  {
+  "file": "schools/JP/tsuru-university.toml",
+  "name": "Tsuru University",
+  "local_name": "都留文科大学",
+  "country": "JP",
+  "website": "https://www.tsuru.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential counselling with certified psychologists and monthly psychiatrist consultations at the Health Center (Building 4, 1F).",
+    "who": "Tsuru University students",
+    "how": "Book in advance in person, via the online form, by phone, or by email.",
+    "limits": "Psychiatrist once a month.",
+    "source": "https://www.tsuru.ac.jp/campus-life/health-center/student-counseling/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/university-of-aizu.toml",
   "name": "University of Aizu",
   "local_name": "会津大学",
@@ -76393,6 +77526,59 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/university-of-hyogo.toml",
+  "name": "University of Hyogo",
+  "local_name": "兵庫県立大学",
+  "country": "JP",
+  "website": "https://www.u-hyogo.ac.jp/",
+  "offers": [
+   {
+    "name": "Campus clinic and counselling",
+    "category": "health",
+    "summary": "Free campus health room for first aid, health checks (height, weight, body fat, blood pressure), and specialist counselling.",
+    "who": "University of Hyogo students",
+    "how": "Visit your campus health room (9:00-17:00); reservation is required for specialist psychological counselling.",
+    "source": "https://www.u-hyogo.ac.jp/campuslife/healthcare/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/university-of-kochi.toml",
+  "name": "University of Kochi",
+  "local_name": "高知県立大学",
+  "country": "JP",
+  "website": "https://www.u-kochi.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Psychiatrist mental health consultations (monthly) and clinical psychologist counselling (weekly) at the Health Management Center.",
+    "who": "University of Kochi students",
+    "how": "Contact the Health Management Center on Ike or Eikokuji campus to reserve.",
+    "limits": "Psychiatrist once a month, psychologist once a week.",
+    "source": "https://www.u-kochi.ac.jp/site/kenkou/kenkou-consultl.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -76463,6 +77649,112 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/university-of-osaka.toml",
+  "name": "University of Osaka",
+  "local_name": "大阪大学",
+  "country": "JP",
+  "website": "https://www.osaka-u.ac.jp/ja",
+  "offers": [
+   {
+    "name": "Campus clinic and counselling",
+    "category": "health",
+    "summary": "Free medical consultations and counselling at the Health and Counseling Center without a health insurance card.",
+    "who": "University of Osaka students",
+    "how": "Visit or contact the Health and Counseling Center.",
+    "limits": "Outside hospitals cost money.",
+    "source": "https://hacc.osaka-u.ac.jp/ja/ufaq/aboutfee/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/university-of-shiga-prefecture.toml",
+  "name": "University of Shiga Prefecture",
+  "local_name": "滋賀県立大学",
+  "country": "JP",
+  "website": "https://www.usp.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential counselling by a clinical psychologist at the Student Counselling Room (Administration Building 1F).",
+    "who": "University of Shiga Prefecture students",
+    "how": "Reserve in advance through the Student Counselling Room.",
+    "source": "https://www.usp.ac.jp/life/sodan/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/university-of-shizuoka.toml",
+  "name": "University of Shizuoka",
+  "local_name": "静岡県立大学",
+  "country": "JP",
+  "website": "https://www.u-shizuoka-ken.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling, nurse and legal advice",
+    "category": "health",
+    "summary": "Psychological counselling, nurse health consultations, legal advice with a lawyer, and harassment consultations at Kusanagi and Oshika campuses.",
+    "who": "University of Shizuoka students",
+    "how": "Book counsellor and lawyer appointments in advance; contact the health rooms for the nurse.",
+    "source": "https://www.u-shizuoka-ken.ac.jp/campuslife/support/consultation/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health",
+     "legal-tax-money"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/university-of-teacher-education-fukuoka.toml",
+  "name": "University of Teacher Education Fukuoka",
+  "local_name": "福岡教育大学",
+  "country": "JP",
+  "website": "https://www.fukuoka-edu.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Specialist counselling by clinical psychologists for any worries or student life issues.",
+    "who": "University of Teacher Education Fukuoka students",
+    "how": "Submit an application form at the Health Science Center counter, email the first-time booking address, or call for urgent cases.",
+    "source": "https://hokenctr.fukuoka-edu.ac.jp/counseling/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -76615,6 +77907,33 @@
     },
     "groups": [
      "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/wakayama-medical-university.toml",
+  "name": "Wakayama Medical University",
+  "local_name": "和歌山県立医科大学",
+  "country": "JP",
+  "website": "https://www.wakayama-med.ac.jp/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Outlook, OneNote, Access, and Publisher for personal computers, tablets, and phones.",
+    "who": "Students who use a university email account",
+    "how": "Sign in with your @wakayama-med.ac.jp email address.",
+    "limits": "Only for devices that you alone use.",
+    "source": "https://www.wakayama-med.ac.jp/gakunai/MS365_gakusei.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -76779,6 +78098,32 @@
   ]
  },
  {
+  "file": "schools/JP/yamaguchi-prefectural-university.toml",
+  "name": "Yamaguchi Prefectural University",
+  "local_name": "山口県立大学",
+  "country": "JP",
+  "website": "https://www.yamaguchi-pu.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential psychological counselling for anxiety, relationships, and student life concerns.",
+    "who": "Yamaguchi Prefectural University students",
+    "how": "Visit the counselling room directly (walk-in possible if no reservation) or contact the Student Support Division.",
+    "source": "https://www.yamaguchi-pu.ac.jp/st/campuslife/counselingroom/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/JP/yamanashi-eiwa-college.toml",
   "name": "Yamanashi Eiwa College",
   "local_name": "山梨英和大学",
@@ -76843,6 +78188,32 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/JP/yamanashi-prefectural-university.toml",
+  "name": "Yamanashi Prefectural University",
+  "local_name": "山梨県立大学",
+  "country": "JP",
+  "website": "https://www.yamanashi-ken.ac.jp/",
+  "offers": [
+   {
+    "name": "Counselling and campus clinic",
+    "category": "health",
+    "summary": "Physical and mental health consultations, first aid, psychological counselling and tests, and annual health checks at the Health Center.",
+    "who": "Yamanashi Prefectural University students",
+    "how": "Contact the Health Center (hoken-c@yamanashi-ken.ac.jp) on weekdays 8:30-17:15.",
+    "source": "https://www.yamanashi-ken.ac.jp/exclusive/healthcenter/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -77349,6 +78720,33 @@
   ]
  },
  {
+  "file": "schools/KR/baekseok-university.toml",
+  "name": "Baekseok University",
+  "local_name": "백석대학교",
+  "country": "KR",
+  "website": "http://www.bu.ac.kr/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free individual counselling (10 sessions per semester, 50 min weekly) at the Seoul Baekseok Counseling Center.",
+    "who": "Baekseok University students and staff",
+    "how": "Apply via Google Form (recommended) or email bscc@bu.ac.kr; intake interview (10-30 min) is scheduled first.",
+    "limits": "Up to 10 weekly sessions of 50 minutes per semester; 1 to 2 weeks wait.",
+    "source": "https://community.bu.ac.kr/bscckorea/7010/subview.do",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/KR/baewha-women-s-university.toml",
   "name": "Baewha Women's University",
   "local_name": "배화여자대학교",
@@ -77389,6 +78787,50 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/bucheon-university.toml",
+  "name": "Bucheon University",
+  "local_name": "부천대학교",
+  "country": "KR",
+  "website": "http://www.bc.ac.kr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 and Google Workspace provided through the university cloud management system.",
+    "who": "Bucheon University students and staff",
+    "how": "Log in to portal.bc.ac.kr and click Office365/Google to create your @365.bc.ac.kr account.",
+    "source": "https://bc.ac.kr/bcu/pr/notice01.do?mode=view&articleNo=46208",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Campus shuttle bus",
+    "category": "transport",
+    "summary": "Shuttle bus running between the Main Campus and Sosa Campus 3 round-trips daily during semesters.",
+    "who": "Bucheon University students",
+    "how": "Board according to the posted timetable.",
+    "limits": "3 round-trips daily during semesters; excludes weekends, holidays, and breaks.",
+    "source": "https://dept.bc.ac.kr/bcu/service/shuttle-bus.do",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -77526,6 +78968,32 @@
   ]
  },
  {
+  "file": "schools/KR/changwon-national-university.toml",
+  "name": "Changwon National University",
+  "local_name": "창원대학교",
+  "country": "KR",
+  "website": "http://www.changwon.ac.kr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 cloud collaboration and Office apps for students and staff.",
+    "who": "Changwon National University students and staff",
+    "how": "Log in to the Waggle portal, click Office 365 to register, then use office.com with your @student.changwon.ac.kr account.",
+    "source": "https://www.changwon.ac.kr/ccenter/cm/cntnts/cntntsView.do?mi=18291&cntntsId=6615",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/KR/chonnam-national-university.toml",
   "name": "Chonnam National University",
   "country": "KR",
@@ -77544,6 +79012,33 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/chugye-university-for-the-arts.toml",
+  "name": "Chugye University for the Arts",
+  "local_name": "추계예술대학교",
+  "country": "KR",
+  "website": "http://www.chugye.ac.kr/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Individual counselling (50 min weekly), group counselling, and psychological tests at Creation Hall Room 104-1.",
+    "who": "Chugye University for the Arts students (including on-leave) and staff",
+    "how": "Visit Creation Hall Room 104-1 or call 02-365-6986.",
+    "limits": "50 minutes once a week (adjustable as needed).",
+    "source": "https://www.chugye.ac.kr/mbs/university/subview.jsp?id=university_130103000000",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -77663,6 +79158,33 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/daegu-university.toml",
+  "name": "Daegu University",
+  "local_name": "대구대학교",
+  "country": "KR",
+  "website": "http://daegu.ac.kr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office on up to 5 personal devices, plus 50 GB email and 1 TB OneDrive storage.",
+    "who": "undergraduate and graduate students and staff (excludes on-leave/graduated)",
+    "how": "Sign up at office.daegu.ac.kr using your university account.",
+    "limits": "Up to 5 personal devices; 50 GB email; 1 TB OneDrive.",
+    "source": "https://www.daegu.ac.kr/page/154",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -77990,6 +79512,33 @@
   ]
  },
  {
+  "file": "schools/KR/hallym-university.toml",
+  "name": "Hallym University",
+  "local_name": "한림대학교",
+  "country": "KR",
+  "website": "http://www.hallym.ac.kr",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 cloud account via microsoft365.com with 5 GB storage for students.",
+    "who": "Hallym University enrolled and on-leave students and staff",
+    "how": "Register for a student account at cloudservice.hallym.ac.kr, then sign in at microsoft365.com.",
+    "limits": "5 GB of storage for students.",
+    "source": "https://cloudservice.hallym.ac.kr/bbs/cloudservice/319/326446/artclView.do",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/KR/hankuk-university-of-foreign-studies.toml",
   "name": "Hankuk University of Foreign Studies",
   "local_name": "한국외국어대학교",
@@ -78066,6 +79615,60 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/hanseo-university.toml",
+  "name": "Hanseo University",
+  "local_name": "한서대학교",
+  "country": "KR",
+  "website": "http://www.hanseo.ac.kr",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps for PC and mobile devices, online Office, @office.hanseo.ac.kr email, and 100 GB OneDrive.",
+    "who": "Hanseo University students and staff",
+    "how": "Log in to the Hanseo portal and select Office 365 on the left banner to register.",
+    "limits": "100 GB OneDrive storage.",
+    "source": "https://www.hanseo.ac.kr/sub/info.do?page=050404&m=0512&s=hs",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/hanshin-university.toml",
+  "name": "Hanshin University",
+  "local_name": "한신대학교",
+  "country": "KR",
+  "website": "http://www.hs.ac.kr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free desktop and online Microsoft Office apps (5 PCs and 5 smartphones), OneDrive, Teams, and 50 GB email.",
+    "who": "Hanshin University students",
+    "how": "Sign in via teams.hs.ac.kr or portal.office.com using your @hanshin.ac.kr account.",
+    "limits": "Up to 5 Windows/Mac PCs and 5 smartphones.",
+    "source": "https://teams.hs.ac.kr/Pages/ServiceInfo.aspx",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -78368,6 +79971,33 @@
   ]
  },
  {
+  "file": "schools/KR/kunsan-national-university.toml",
+  "name": "Kunsan National University",
+  "local_name": "군산대학교",
+  "country": "KR",
+  "website": "http://www.kunsan.ac.kr/",
+  "offers": [
+   {
+    "name": "Free commuter bus",
+    "category": "transport",
+    "summary": "Free commuter buses running between Kunsan campus and Jeonju, Iksan, Gimje, and Seocheon/Janghang.",
+    "who": "Kunsan National University undergraduate students, graduate students, and staff",
+    "how": "Apply during the regular registration period, reserve via the app, and scan the QR code when boarding.",
+    "limits": "Reserve your seat; repeated no-shows can lead to a ban.",
+    "source": "https://www.kunsan.ac.kr/index.kunsan?menuCd=DOM_000000105006002000&sso=ok",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/KR/kwangwoon-university.toml",
   "name": "Kwangwoon University",
   "local_name": "광운대학교",
@@ -78433,6 +80063,33 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/mokpo-national-maritime-university.toml",
+  "name": "Mokpo National Maritime University",
+  "local_name": "목포해양대학교",
+  "country": "KR",
+  "website": "http://www.mmu.ac.kr/g1/Default.aspx",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free desktop and web Microsoft Office apps (5 PCs and 5 phones) plus 1 TB OneDrive storage.",
+    "who": "and on-leave Mokpo National Maritime University students",
+    "how": "Apply via the Webmail / Student Mail menu on the university website, then sign in at portal.office.com.",
+    "limits": "Up to 5 Windows/Mac PCs and 5 smartphones; 1 TB OneDrive.",
+    "source": "https://www.mmu.ac.kr/main/none/webmailInfo",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -78628,6 +80285,33 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/seoul-national-university-of-science-and-technology.toml",
+  "name": "Seoul National University of Science and Technology",
+  "local_name": "서울과학기술대학교",
+  "country": "KR",
+  "website": "http://www.seoultech.ac.kr/",
+  "offers": [
+   {
+    "name": "Laptop and equipment loan",
+    "category": "hardware",
+    "summary": "Free loans of laptops (some with Hancom and Microsoft Office) and learning equipment from the Center for Teaching and Learning.",
+    "who": "SeoulTech students, faculty, and staff",
+    "how": "Apply online at least 2 days before pickup; collect and return at CTL (100th Anniversary Hall 4F), Mon-Fri 10:00-11:00 and 13:30-17:00.",
+    "limits": "7 days per loan, can be extended up to 119 days; you pay for damage or loss.",
+    "source": "https://ctl.seoultech.ac.kr/rental/intro",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
     ]
    }
   ]
@@ -78917,6 +80601,51 @@
   ]
  },
  {
+  "file": "schools/KR/sunchon-national-university.toml",
+  "name": "Sunchon National University",
+  "local_name": "순천대학교",
+  "country": "KR",
+  "website": "http://www.sunchon.ac.kr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Desktop and web Microsoft Office apps (up to 5 devices) plus 1 TB OneDrive storage.",
+    "who": "Sunchon National University students and staff",
+    "how": "Log in to cloud.scnu.ac.kr, click Microsoft 365, agree to terms, and create your @s.scnu.ac.kr account.",
+    "limits": "Up to 5 devices; 1 TB OneDrive.",
+    "source": "https://www.scnu.ac.kr/icc/cm/cntnts/cntntsView.do?mi=4823&cntntsId=2688",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Laptop and tablet loan",
+    "category": "hardware",
+    "summary": "Borrow a laptop or tablet for software education activities through the SW-Centered University Center.",
+    "who": "SW host department and SW double-major students",
+    "how": "Apply using the notice form and visit Industry-Academia Cooperation Building Room 704 (Mon-Fri 10:00-18:00, closed 11:30-13:00).",
+    "limits": "Closed in January, February, July and August.",
+    "source": "https://www.scnu.ac.kr/scnusw/na/ntt/selectNttInfo.do?nttSn=281303612",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/KR/sungwoon-university.toml",
   "name": "Sungwoon University",
   "local_name": "성운대학교",
@@ -79002,6 +80731,51 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/tech-university-of-korea.toml",
+  "name": "Tech University of Korea",
+  "local_name": "한국공학대학교",
+  "country": "KR",
+  "website": "https://www.tukorea.ac.kr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office on up to 5 personal PCs/laptops and 5 mobile devices, plus web Office.",
+    "who": "Tech University of Korea students and staff",
+    "how": "Register using the university IT portal and sign in to Office 365.",
+    "limits": "Up to 5 personal PCs/laptops and 5 mobile devices.",
+    "source": "https://tukorea.ac.kr/tukorea/3274/subview.do",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB, MATLAB Toolboxes, and Simulink for on- and off-campus use on students' computers.",
+    "who": "Tech University of Korea students and staff",
+    "how": "Sign up using your university portal ID and install via the IT software page.",
+    "source": "https://www.tukorea.ac.kr/ICT/7402/subview.do",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -79109,6 +80883,33 @@
     "who": "Enrolled UOS students",
     "how": "Ask the IT Help Center or open it from the IT portal.",
     "source": "https://cis.uos.ac.kr/ithelpdesk/main.do?identified=anonymous&",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KR/university-of-ulsan.toml",
+  "name": "University of Ulsan",
+  "local_name": "울산대학교",
+  "country": "KR",
+  "website": "http://www.ulsan.ac.kr",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Latest Office apps on up to 5 devices, 50 GB email (@mail.ulsan.ac.kr), and 1 TB OneDrive storage.",
+    "who": "University of Ulsan students and staff",
+    "how": "Follow the Office 365 guide on info.ulsan.ac.kr/info/4170.",
+    "limits": "Up to 5 devices; 50 GB mailbox; 1 TB OneDrive.",
+    "source": "https://grad.ulsan.ac.kr/grad/4950?action=view&no=279886",
     "checked": "2027-01-02",
     "found_by": "script",
     "link": {
@@ -99846,6 +101647,59 @@
   ]
  },
  {
+  "file": "schools/TW/cheng-shiu-university.toml",
+  "name": "Cheng Shiu University",
+  "local_name": "正修科技大學",
+  "country": "TW",
+  "website": "http://www.csu.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Outlook, OneNote, and 1 TB OneDrive storage on up to 5 devices.",
+    "who": "Cheng Shiu University students and staff",
+    "how": "Sign in at office365.csu.edu.tw with your studentID@office.csu.edu.tw account.",
+    "limits": "Up to 5 devices; 1 TB OneDrive.",
+    "source": "https://office365.csu.edu.tw/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/chienkuo-technology-university.toml",
+  "name": "Chienkuo Technology University",
+  "local_name": "建國科技大學",
+  "country": "TW",
+  "website": "https://www.ctu.edu.tw/index.php?Lang=en",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office 365, Teams, and OneDrive cloud storage for students and staff.",
+    "who": "Chienkuo Technology University students and staff",
+    "how": "Sign in at office.com with your studentID@stu365.ctu.edu.tw account.",
+    "source": "https://ecc.ctu.edu.tw/p/404-1011-11043.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TW/chung-hua-university.toml",
   "name": "Chung Hua University",
   "local_name": "中華大學",
@@ -99978,6 +101832,33 @@
   ]
  },
  {
+  "file": "schools/TW/dayeh-university.toml",
+  "name": "Dayeh University",
+  "local_name": "大葉大學",
+  "country": "TW",
+  "website": "http://www.dyu.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Latest desktop Microsoft Office apps installed online via the Dayeh Cloud Service Portal.",
+    "who": "Dayeh University students and staff",
+    "how": "Sign in to the Dayeh Cloud Service Portal and click Install Apps > Microsoft 365 Apps.",
+    "limits": "Up to 5 computers per account. Latest Office version only.",
+    "source": "https://office365.dyu.edu.tw/office365_soft.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TW/feng-chia-university.toml",
   "name": "Feng Chia University",
   "country": "TW",
@@ -100091,6 +101972,50 @@
   ]
  },
  {
+  "file": "schools/TW/huafan-university.toml",
+  "name": "Huafan University",
+  "local_name": "華梵大學",
+  "country": "TW",
+  "website": "https://www.hfu.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Outlook (50 GB mailbox), and 1 TB OneDrive storage on personal devices.",
+    "who": "Huafan University students and staff",
+    "how": "Sign in using your studentID@cloud.hfu.edu.tw account (lowercase letters).",
+    "limits": "Up to 5 computers, 5 tablets, and 5 phones; 50 GB Outlook; 1 TB OneDrive. Latest version only.",
+    "source": "https://o365.hfu.edu.tw/main.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "One-on-one counselling with psychologists, group workshops, psychological tests, and book lending at the Counselling Center (Minxian Hall 2F).",
+    "who": "Huafan University students",
+    "how": "Book online via the counselling reservation system (ccrr.hfu.edu.tw).",
+    "source": "https://sa.hfu.edu.tw/p/406-1008-1524,r157.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TW/hungkuang-university.toml",
   "name": "Hungkuang University",
   "local_name": "弘光科技大學",
@@ -100197,6 +102122,59 @@
   ]
  },
  {
+  "file": "schools/TW/jinwen-university-of-science-and-technology.toml",
+  "name": "Jinwen University of Science and Technology",
+  "local_name": "景文科技大學",
+  "country": "TW",
+  "website": "http://www.just.edu.tw",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Web-based Microsoft Office apps and Microsoft Teams for students.",
+    "who": "Jinwen University of Science and Technology students",
+    "how": "Apply online for a student account at o365apply.just.edu.tw/o365std.",
+    "limits": "Web version only.",
+    "source": "https://lis.just.edu.tw/p/412-1017-2920.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/kainan-university.toml",
+  "name": "Kainan University",
+  "local_name": "開南大學",
+  "country": "TW",
+  "website": "http://www.knu.edu.tw/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Individual psychological counselling and career counselling at the Counseling and Career Guidance Center.",
+    "who": "Kainan University students",
+    "how": "Contact the Counseling and Career Guidance Center (Administration Building S108).",
+    "source": "https://sa.knu.edu.tw/p/412-1005-3149.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TW/kaohsiung-medical-university.toml",
   "name": "Kaohsiung Medical University",
   "local_name": "高雄醫學大學",
@@ -100219,6 +102197,58 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/ling-tung-university.toml",
+  "name": "Ling Tung University",
+  "local_name": "嶺東科技大學",
+  "country": "TW",
+  "website": "http://www.ltu.edu.tw/bin/home.php",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free individual psychological counselling and themed group counselling each semester.",
+    "who": "Ling Tung University students",
+    "how": "Apply online through the Counseling Center website or visit Yaping Hall 1F in person.",
+    "source": "https://ltu1740.video.ltu.edu.tw/p/doc3",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/lunghwa-university-of-science-and-technology.toml",
+  "name": "Lunghwa University of Science and Technology",
+  "local_name": "龍華科技大學",
+  "country": "TW",
+  "website": "http://www.lhu.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Desktop and web Word, Excel, PowerPoint, OneNote, Outlook, OneDrive, and Teams for enrolled students.",
+    "who": "Lunghwa University of Science and Technology students and staff",
+    "how": "Sign in to Microsoft 365 with your studentID@o365.lhu.edu.tw account and campus portal password.",
+    "source": "https://il.lhu.edu.tw/p/412-1014-1420.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -100654,6 +102684,75 @@
   ]
  },
  {
+  "file": "schools/TW/national-open-university.toml",
+  "name": "National Open University",
+  "local_name": "國立空中大學",
+  "country": "TW",
+  "website": "http://www.nou.edu.tw/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential in-person counselling with specialist counsellors at local learning guidance centers.",
+    "who": "National Open University students",
+    "how": "Apply online through the Student Affairs counselling form or contact your local learning center.",
+    "source": "https://www2.nou.edu.tw/coach/Document/Detail?uid=4493&pid=4430&docid=15127",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-penghu-university-of-science-and-technology.toml",
+  "name": "National Penghu University of Science and Technology",
+  "local_name": "國立澎湖科技大學",
+  "country": "TW",
+  "website": "http://www.npu.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 account and OneDrive cloud storage for students and staff.",
+    "who": "National Penghu University of Science and Technology students and staff",
+    "how": "Log in to the single sign-on portal and apply under Microsoft 365 service account application.",
+    "source": "https://www.npu.edu.tw/sub/form/Details.aspx?Parser=2,32,477,,,,5153",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "One-on-one counselling, group counselling, and psychological assessments.",
+    "who": "National Penghu University of Science and Technology students",
+    "how": "Book an individual session through the online reservation link.",
+    "source": "https://www.npu.edu.tw/sub/form/index.aspx?Parser=2,22,505,487",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TW/national-pingtung-university-of-science-and-technology.toml",
   "name": "National Pingtung University of Science and Technology",
   "local_name": "國立屏東科技大學",
@@ -100705,6 +102804,32 @@
     "groups": [
      "engineering-architecture",
      "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-quemoy-university.toml",
+  "name": "National Quemoy University",
+  "local_name": "國立金門大學",
+  "country": "TW",
+  "website": "http://www.nqu.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps and Office web/desktop services automatically provisioned for enrolled students.",
+    "who": "National Quemoy University students and staff",
+    "how": "Students need no application; sign in with your university Microsoft 365 account (contact the IT center if locked out).",
+    "source": "https://cc.nqu.edu.tw/p/405-1009-973,c296.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -101177,6 +103302,33 @@
   ]
  },
  {
+  "file": "schools/TW/open-university-of-kaohsiung.toml",
+  "name": "Open University of Kaohsiung",
+  "local_name": "高雄市立空中大學",
+  "country": "TW",
+  "website": "http://www.ouk.edu.tw/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "On-site psychologist individual counselling during major in-person session periods.",
+    "who": "Open University of Kaohsiung students",
+    "how": "Book in advance using the Guidance Office individual counselling appointment form.",
+    "limits": "During the main class days each semester.",
+    "source": "https://www.ouk.edu.tw/counselors/businessservicescounselors/b04.htm",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TW/providence-university.toml",
   "name": "Providence University",
   "local_name": "靜宜大學",
@@ -101295,6 +103447,60 @@
   ]
  },
  {
+  "file": "schools/TW/tainan-national-university-of-the-arts.toml",
+  "name": "Tainan National University of the Arts",
+  "local_name": "國立臺南藝術大學",
+  "country": "TW",
+  "website": "https://www.tnnua.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, OneNote, Outlook, Visio, Access, Publisher, and Teams on up to 5 personal devices.",
+    "who": "Tainan National University of the Arts students and staff",
+    "how": "Sign in at portal.office.com with your @office365.tnnua.edu.tw account and use Forgot Password for initial setup.",
+    "limits": "Up to 5 computers, tablets, or phones. Access and Publisher are Windows only.",
+    "source": "https://ic.tnnua.edu.tw/p/412-1021-2216.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/tainan-university-of-technology.toml",
+  "name": "Tainan University of Technology",
+  "local_name": "台南應用科技大學",
+  "country": "TW",
+  "website": "http://www.tut.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free latest desktop and web Office apps on up to 5 PC/Mac/mobile devices, plus 5 TB OneDrive storage.",
+    "who": "Tainan University of Technology students and staff",
+    "how": "Sign in at office.com with your studentID@m365.tut.edu.tw account and portal password.",
+    "limits": "Up to 5 devices.",
+    "source": "https://nic.tut.edu.tw/p/16-1012-19904.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TW/taipei-national-university-of-the-arts.toml",
   "name": "Taipei National University of the Arts",
   "local_name": "國立臺北藝術大學",
@@ -101362,6 +103568,32 @@
     "groups": [
      "engineering-architecture",
      "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/tungnan-university.toml",
+  "name": "Tungnan University",
+  "local_name": "東南科技大學",
+  "country": "TW",
+  "website": "http://www.tnu.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 cloud and Office apps for students and staff.",
+    "who": "Tungnan University students and staff",
+    "how": "Sign in at o365.tnu.edu.tw with your university email address (@mail2u.tnu.edu.tw for day students, @mail4u.tnu.edu.tw for evening students).",
+    "source": "https://oli.tnu.edu.tw/zh_tw/a3/o365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -101446,6 +103678,50 @@
     "found_by": "script",
     "link": {
      "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/yuanpei-university-of-medical-technology.toml",
+  "name": "Yuanpei University of Medical Technology",
+  "local_name": "元培醫事科技大學",
+  "country": "TW",
+  "website": "https://eng.ypu.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free online Office, Teams, Outlook, SharePoint, and 1 TB OneDrive storage.",
+    "who": "Yuanpei University of Medical Technology students and staff",
+    "how": "Sign in at office.com with your @mail.ypu.edu.tw university email address.",
+    "limits": "1 TB OneDrive storage.",
+    "source": "https://cc.ypu.edu.tw/p/406-1022-74772,r108.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Counselling and psychological testing at the Counselling and Career Development Center (Kuang-En Bldg 1F).",
+    "who": "Yuanpei University of Medical Technology students",
+    "how": "Visit the center at Kuang-En Building 1F.",
+    "source": "https://safe.ypu.edu.tw/p/412-1012-3455.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
      "day": "2027-01-02"
     },
     "groups": [

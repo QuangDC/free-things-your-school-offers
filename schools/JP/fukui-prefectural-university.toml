@@ -1,0 +1,14 @@
+name = "Fukui Prefectural University"
+local_name = "福井県立大学"
+country = "JP"
+website = "https://www.fpu.ac.jp/"
+
+[[offers]]
+name = "Counselling and campus clinic"
+category = "health"
+summary = "Free counselling by certified psychologists and psychiatrist consultations, plus health advice and rest beds."
+who = "Fukui Prefectural University students"
+how = "Visit the Health Management Room (Eiheiji: Student Hall 2F; also Obama and Awara campuses), or call/email."
+source = "https://www.fpu.ac.jp/institutes_centers/health_management/hoken_center_info.html"
+checked = 2027-01-02
+found_by = "script"

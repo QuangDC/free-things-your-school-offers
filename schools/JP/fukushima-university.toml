@@ -1,0 +1,25 @@
+name = "Fukushima University"
+local_name = "福島大学"
+country = "JP"
+website = "https://www.fukushima-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 (Word, Excel, PowerPoint, and Office apps) for students' personal laptops."
+who = "Fukushima University students"
+how = "Install using the IT Infrastructure Center account distributed at freshman guidance."
+source = "https://kyoumu.adb.fukushima-u.ac.jp/y_byod.html"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Campus clinic and counselling"
+category = "health"
+summary = "Free physical/mental health consultations, psychiatrist counselling, first aid, and rest room."
+who = "Fukushima University students"
+how = "Visit, call, email, or use the web form (Mon-Fri 9:00-16:30, closed 12:30-13:30); reservation required for psychiatrist or fever symptoms."
+limits = "Outside hospitals cost money."
+source = "https://www.hcc.fukushima-u.ac.jp/guide/"
+checked = 2027-01-02
+found_by = "script"

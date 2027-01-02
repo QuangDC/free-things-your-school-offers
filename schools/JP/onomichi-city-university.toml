@@ -1,0 +1,24 @@
+name = "Onomichi City University"
+local_name = "尾道市立大学"
+country = "JP"
+website = "https://www.onomichi-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel and PowerPoint for your own laptop, free while you study."
+who = "Onomichi City University students"
+how = "Install using the instructions given at post-enrollment guidance."
+source = "https://www.onomichi-u.ac.jp/campus_life/pc/n_index.html"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop loan"
+category = "hardware"
+summary = "Free laptop loan for students who cannot afford to buy one."
+who = "Onomichi City University students in financial need"
+how = "Ask the university after you enrol."
+source = "https://www.onomichi-u.ac.jp/campus_life/pc/n_index.html"
+checked = 2027-01-02
+found_by = "script"

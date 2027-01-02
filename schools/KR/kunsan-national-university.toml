@@ -1,0 +1,15 @@
+name = "Kunsan National University"
+local_name = "군산대학교"
+country = "KR"
+website = "http://www.kunsan.ac.kr/"
+
+[[offers]]
+name = "Free commuter bus"
+category = "transport"
+summary = "Free commuter buses running between Kunsan campus and Jeonju, Iksan, Gimje, and Seocheon/Janghang."
+who = "Kunsan National University undergraduate students, graduate students, and staff"
+how = "Apply during the regular registration period, reserve via the app, and scan the QR code when boarding."
+limits = "Reserve your seat; repeated no-shows can lead to a ban."
+source = "https://www.kunsan.ac.kr/index.kunsan?menuCd=DOM_000000105006002000&sso=ok"
+checked = 2027-01-02
+found_by = "script"

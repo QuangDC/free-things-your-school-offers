@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-748 offers · 628 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+753 offers · 633 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 454 schools
 
@@ -632,10 +632,11 @@
 
 - **Academy of Fine Arts, Florence**: [C-Pen Exam Reader](https://www.accademia.firenze.it/it/studenti-2/studenti-dsa) 🤖
 
-## Japan · 19 schools
+## Japan · 22 schools
 
 - **Daito Bunka University**: [Laptop loan](https://www.daito.ac.jp/itc/support/details_00052.html) 🤖
 - **Edogawa University**: [Laptops for students (ノートパソコンの無償貸与)](https://www.edogawa-u.ac.jp/zaigakusei/network/pc/) 🤖
+- **Hiroshima City University**: [Laptop loan](https://itm.hiroshima-cu.ac.jp/lent-pc/) 🤖
 - **Institute of Advanced Media Arts and Sciences**: [Laptops for students (ノートPC)](https://www.iamas.ac.jp/facility/) 🤖
 - **Japan Women's University**: [Laptop and device loan](https://www5.jwu.ac.jp/institution/mediac/04rental_service.html) 🤖
 - **Kagoshima University**: [Laptop and projector loan](https://www.lib.kagoshima-u.ac.jp/ja/service/facility-computer) 🤖
@@ -649,7 +650,9 @@
 - **Nagoya University of Commerce and Business**: [MacBook Neo](https://www.nucba.ac.jp/it/it.html) 🤖
 - **Niigata University of International and Information Studies**: [Laptop for freshmen (ノートパソコン無償配布)](https://www.nuis.ac.jp/student-support/) 🤖
 - **Ochanomizu Women's University**: [Long-term Windows laptop loan](https://www.cc.ocha.ac.jp/index.html) 🤖
+- **Onomichi City University**: [Laptop loan](https://www.onomichi-u.ac.jp/campus_life/pc/n_index.html) 🤖
 - **Ritsumeikan Asia Pacific University**: [Laptop loan](https://www.apu.ac.jp/academic/system/basic_support/) 🤖
+- **Sanyo-Onoda City University**: [Laptop loan](https://www.ed.socu.ac.jp/services/student/rentalpc/) 🤖
 - **Tottori University of Environmental Studies**: [Replacement laptop loan (学生用代替パソコン)](http://www.kankyo-u.ac.jp/about/media/) 🤖
 - **Tsuda University**: [Laptop loan](https://c-center.tsuda.ac.jp/user-guide/rental) 🤖
 - **Yamanashi Eiwa College**: [Laptops for students (無償貸与)](https://www.yamanashi-eiwa.ac.jp/u_graduate/support/) 🤖
@@ -675,10 +678,12 @@
 
 - **University of the Free State**: [3D printers, scanners and media equipment](https://www.ufs.ac.za/dsc/digital-scholarship-centre-home/unlisted-pages/services/digital-technology-and-software) 🤖
 
-## South Korea · 2 schools
+## South Korea · 4 schools
 
 - **Ewha Womans University**: [Laptop loan (노트북 대여)](http://www.ewha.ac.kr/ewha/life/laptop.do) 🤖
 - **Seoul National University**: [Assistive learning equipment](https://www.snu.ac.kr/campuslife/aid/disabled) 🤖
+- **Seoul National University of Science and Technology**: [Laptop and equipment loan](https://ctl.seoultech.ac.kr/rental/intro) 🤖
+- **Sunchon National University**: [Laptop and tablet loan](https://www.scnu.ac.kr/scnusw/na/ntt/selectNttInfo.do?nttSn=281303612) 🤖
 
 ## Spain · 18 schools
 

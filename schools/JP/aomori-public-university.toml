@@ -1,0 +1,14 @@
+name = "Aomori Public University"
+local_name = "青森公立大学"
+country = "JP"
+website = "https://www.nebuta.ac.jp/"
+
+[[offers]]
+name = "Counselling and campus clinic"
+category = "health"
+summary = "Health consultations, first aid, and mental health counselling by specialist counsellors and psychiatrists."
+who = "Aomori Public University students"
+how = "Book psychiatrist counselling through the Health Room or visit the Mental Health Counselling Room (Education Research Bldg 611)."
+source = "https://www.nebuta.ac.jp/university-information/jouhoukouhyou/syuugaku-kenkou-shien"
+checked = 2027-01-02
+found_by = "script"

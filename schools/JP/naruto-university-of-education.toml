@@ -1,0 +1,26 @@
+name = "Naruto University of Education"
+local_name = "鳴門教育大学"
+country = "JP"
+website = "https://www.naruto-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps for personal devices with no application required."
+who = "Naruto University of Education students and staff"
+how = "Sign in to Microsoft 365 with your @naruto-u.ac.jp account and download Microsoft 365 Apps."
+limits = "Up to 5 computers, 5 tablets and 5 phones."
+source = "https://www.naruto-u.ac.jp/center/it/services/software/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Defender antivirus"
+category = "software"
+summary = "Antivirus software for your own Windows or Mac computer."
+who = "Naruto University of Education students and staff"
+how = "Submit the software use application on the IT Infrastructure Center page; installation instructions are emailed after approval."
+limits = "The IT center can see threat alerts from your device."
+source = "https://www.naruto-u.ac.jp/center/it/services/software/"
+checked = 2027-01-02
+found_by = "script"

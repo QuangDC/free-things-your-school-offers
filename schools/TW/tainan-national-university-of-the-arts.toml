@@ -1,0 +1,15 @@
+name = "Tainan National University of the Arts"
+local_name = "國立臺南藝術大學"
+country = "TW"
+website = "https://www.tnnua.edu.tw/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, OneNote, Outlook, Visio, Access, Publisher, and Teams on up to 5 personal devices."
+who = "Tainan National University of the Arts students and staff"
+how = "Sign in at portal.office.com with your @office365.tnnua.edu.tw account and use Forgot Password for initial setup."
+limits = "Up to 5 computers, tablets, or phones. Access and Publisher are Windows only."
+source = "https://ic.tnnua.edu.tw/p/412-1021-2216.php"
+checked = 2027-01-02
+found_by = "script"

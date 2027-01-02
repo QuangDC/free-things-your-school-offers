@@ -1,0 +1,25 @@
+name = "Yuanpei University of Medical Technology"
+local_name = "元培醫事科技大學"
+country = "TW"
+website = "https://eng.ypu.edu.tw/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free online Office, Teams, Outlook, SharePoint, and 1 TB OneDrive storage."
+who = "Yuanpei University of Medical Technology students and staff"
+how = "Sign in at office.com with your @mail.ypu.edu.tw university email address."
+limits = "1 TB OneDrive storage."
+source = "https://cc.ypu.edu.tw/p/406-1022-74772,r108.php"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Counselling and psychological testing at the Counselling and Career Development Center (Kuang-En Bldg 1F)."
+who = "Yuanpei University of Medical Technology students"
+how = "Visit the center at Kuang-En Building 1F."
+source = "https://safe.ypu.edu.tw/p/412-1012-3455.php"
+checked = 2027-01-02
+found_by = "script"

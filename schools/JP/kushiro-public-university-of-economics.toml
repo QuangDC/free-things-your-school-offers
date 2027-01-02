@@ -1,0 +1,14 @@
+name = "Kushiro Public University of Economics"
+local_name = "釧路公立大学"
+country = "JP"
+website = "https://www.kushiro-pu.ac.jp/"
+
+[[offers]]
+name = "Counselling and campus clinic"
+category = "health"
+summary = "Daily health consultations, annual health checks, school doctor internal medicine checkups, and clinical psychologist counselling at the Health Room."
+who = "Kushiro Public University of Economics students"
+how = "Visit the Health Room; advance reservation is required for clinical psychologist counselling."
+source = "https://www.kushiro-pu.ac.jp/7point/point_4.html"
+checked = 2027-01-02
+found_by = "script"

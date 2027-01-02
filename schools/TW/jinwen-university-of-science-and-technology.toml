@@ -1,0 +1,15 @@
+name = "Jinwen University of Science and Technology"
+local_name = "景文科技大學"
+country = "TW"
+website = "http://www.just.edu.tw"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Web-based Microsoft Office apps and Microsoft Teams for students."
+who = "Jinwen University of Science and Technology students"
+how = "Apply online for a student account at o365apply.just.edu.tw/o365std."
+limits = "Web version only."
+source = "https://lis.just.edu.tw/p/412-1017-2920.php"
+checked = 2027-01-02
+found_by = "script"

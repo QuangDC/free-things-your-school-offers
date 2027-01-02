@@ -1,0 +1,14 @@
+name = "Joetsu University of Education"
+local_name = "上越教育大学"
+country = "JP"
+website = "https://www.juen.ac.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling by certified psychologists for academic, career, relationship, and mental health concerns."
+who = "Joetsu University of Education students and staff"
+how = "Book in advance via the Health Management Center."
+source = "https://www.hokenc.juen.ac.jp/%E5%BF%83%E3%81%AE%E7%9B%B8%E8%AB%87%E3%82%AB%E3%82%A6%E3%83%B3%E3%82%BB%E3%83%AA%E3%83%B3%E3%82%B0"
+checked = 2027-01-02
+found_by = "script"

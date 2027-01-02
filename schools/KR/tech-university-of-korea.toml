@@ -1,0 +1,25 @@
+name = "Tech University of Korea"
+local_name = "한국공학대학교"
+country = "KR"
+website = "https://www.tukorea.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office on up to 5 personal PCs/laptops and 5 mobile devices, plus web Office."
+who = "Tech University of Korea students and staff"
+how = "Register using the university IT portal and sign in to Office 365."
+limits = "Up to 5 personal PCs/laptops and 5 mobile devices."
+source = "https://tukorea.ac.kr/tukorea/3274/subview.do"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB, MATLAB Toolboxes, and Simulink for on- and off-campus use on students' computers."
+who = "Tech University of Korea students and staff"
+how = "Sign up using your university portal ID and install via the IT software page."
+source = "https://www.tukorea.ac.kr/ICT/7402/subview.do"
+checked = 2027-01-02
+found_by = "script"

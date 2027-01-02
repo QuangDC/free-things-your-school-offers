@@ -1,0 +1,15 @@
+name = "Hanshin University"
+local_name = "한신대학교"
+country = "KR"
+website = "http://www.hs.ac.kr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free desktop and online Microsoft Office apps (5 PCs and 5 smartphones), OneDrive, Teams, and 50 GB email."
+who = "Hanshin University students"
+how = "Sign in via teams.hs.ac.kr or portal.office.com using your @hanshin.ac.kr account."
+limits = "Up to 5 Windows/Mac PCs and 5 smartphones."
+source = "https://teams.hs.ac.kr/Pages/ServiceInfo.aspx"
+checked = 2027-01-02
+found_by = "script"

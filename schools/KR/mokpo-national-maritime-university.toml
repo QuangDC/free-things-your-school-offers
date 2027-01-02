@@ -1,0 +1,15 @@
+name = "Mokpo National Maritime University"
+local_name = "목포해양대학교"
+country = "KR"
+website = "http://www.mmu.ac.kr/g1/Default.aspx"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free desktop and web Microsoft Office apps (5 PCs and 5 phones) plus 1 TB OneDrive storage."
+who = "and on-leave Mokpo National Maritime University students"
+how = "Apply via the Webmail / Student Mail menu on the university website, then sign in at portal.office.com."
+limits = "Up to 5 Windows/Mac PCs and 5 smartphones; 1 TB OneDrive."
+source = "https://www.mmu.ac.kr/main/none/webmailInfo"
+checked = 2027-01-02
+found_by = "script"

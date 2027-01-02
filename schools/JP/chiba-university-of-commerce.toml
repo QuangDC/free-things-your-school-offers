@@ -1,0 +1,14 @@
+name = "Chiba University of Commerce"
+local_name = "千葉商科大学"
+country = "JP"
+website = "https://www.cuc.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest Word, Excel and PowerPoint plus Teams and OneDrive, free for students."
+who = "All Chiba University of Commerce students and staff"
+how = "Access through the IT Infrastructure Center Microsoft 365 page."
+source = "https://www.itc.cuc.ac.jp/notepc/microsoft/"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Aichi Prefectural University of Fine Arts and Music"
+local_name = "愛知県立芸術大学"
+country = "JP"
+website = "https://www.aichi-fam-u.ac.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential consultations with faculty advisers and clinical psychologists at the Student Counselling Room."
+who = "Aichi Prefectural University of Fine Arts and Music students"
+how = "Apply through the Health Room (reservation required)."
+source = "https://www.aichi-fam-u.ac.jp/guide/support/08.html"
+checked = 2027-01-02
+found_by = "script"

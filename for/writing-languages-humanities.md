@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-435 offers · 351 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+436 offers · 352 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -353,12 +353,13 @@
 - **University of Campania Luigi Vanvitelli**: [Rosetta Stone language courses](https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform) 🤖
 - **University of Catania**: [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
 
-## Japan · 27 schools
+## Japan · 28 schools
 
 - **Aichi University of Education**: [Museum entry (徳川美術館・名古屋市美術館・愛知県陶磁美術館)](https://www.aichi-edu.ac.jp/campus/student/free.html) 🤖
 - **Bunka Gakuen University**: [Bunka Gakuen Costume Museum (文化学園服飾博物館)](https://bwu.bunka.ac.jp/campus-life/facility.php) 🤖
 - **Chubu University**: [Museum entry (徳川美術館・提携施設)](https://www.chubu.ac.jp/student-life/support/affiliated-museum/) 🤖
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖, [Nagoya City Museum (名古屋市博物館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
+- **Hiroshima City University**: [Free museum entry](https://www.hiroshima-cu.ac.jp/campuslife/c00048783/) 🤖
 - **Hiroshima International University**: [Yamato Museum (大和ミュージアム)](https://www.hirokoku-u.ac.jp:443/student/support/museum.html) 🤖
 - **J. F. Oberlin University**: [Tokyo National Museum (東京国立博物館)](https://www.obirin.ac.jp/campus_life/free_entrance_in_museum.html) 🤖, [National Museum of Nature and Science (国立科学博物館)](https://www.obirin.ac.jp/campus_life/free_entrance_in_museum.html) 🤖
 - **Japan Institute of the Moving Image**: [Language tutoring](https://www.eiga.ac.jp/en) 🤖

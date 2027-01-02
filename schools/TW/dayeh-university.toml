@@ -1,0 +1,15 @@
+name = "Dayeh University"
+local_name = "大葉大學"
+country = "TW"
+website = "http://www.dyu.edu.tw/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest desktop Microsoft Office apps installed online via the Dayeh Cloud Service Portal."
+who = "Dayeh University students and staff"
+how = "Sign in to the Dayeh Cloud Service Portal and click Install Apps > Microsoft 365 Apps."
+limits = "Up to 5 computers per account. Latest Office version only."
+source = "https://office365.dyu.edu.tw/office365_soft.html"
+checked = 2027-01-02
+found_by = "script"

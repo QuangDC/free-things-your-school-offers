@@ -3,7 +3,7 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-243 offers · 200 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+244 offers · 201 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -228,7 +228,7 @@
 - **University of Italian Studies for Foreigners of Siena**: [Siena FC match tickets (Ingressi gratuiti)](https://www.unistrasi.it/1/9/Avvisi.htm) 🤖
 - **Università Campus Bio-Medico di Roma**: [University choir (Coro universitario)](https://www.unicampus.it/servizi/campus-life/coro-universitario/) 🤖, [Theatre workshop (Laboratorio Teatrale)](https://www.unicampus.it/servizi/campus-life/laboratorio-teatrale/) 🤖
 
-## Japan · 26 schools
+## Japan · 27 schools
 
 - **Aichi University of Education**: [Museum entry (徳川美術館・名古屋市美術館・愛知県陶磁美術館)](https://www.aichi-edu.ac.jp/campus/student/free.html) 🤖
 - **Bunka Gakuen University**: [Bunka Gakuen Costume Museum (文化学園服飾博物館)](https://bwu.bunka.ac.jp/campus-life/facility.php) 🤖
@@ -236,6 +236,7 @@
 - **Chukyo University**: [Tokugawa Art Museum (徳川美術館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖, [Nagoya City Museum (名古屋市博物館)](https://www.chukyo-u.ac.jp/support/studentlife/a12.html) 🤖
 - **Fuji University**: [Hanamaki cultural facilities pass (花巻フリーパス)](http://www.fuji-u.ac.jp/life/support.html) 🤖
 - **Fukuyama Heisei University**: [Fukuyama City Campus Members (福山市キャンパスメンバーズ制度)](https://www.heisei-u.ac.jp/campuslife/campusmembers/) 🤖
+- **Hiroshima City University**: [Free museum entry](https://www.hiroshima-cu.ac.jp/campuslife/c00048783/) 🤖
 - **Hiroshima International University**: [Yamato Museum (大和ミュージアム)](https://www.hirokoku-u.ac.jp:443/student/support/museum.html) 🤖
 - **J. F. Oberlin University**: [Tokyo National Museum (東京国立博物館)](https://www.obirin.ac.jp/campus_life/free_entrance_in_museum.html) 🤖, [National Museum of Nature and Science (国立科学博物館)](https://www.obirin.ac.jp/campus_life/free_entrance_in_museum.html) 🤖
 - **Kobe Design University**: [National art museums entry (国立近代美術館・国立国際美術館)](https://www.kobe-du.ac.jp/support/campuslife/discount/) 🤖, [Hyogo Prefectural Museum entry (兵庫県立美術館)](https://www.kobe-du.ac.jp/support/campuslife/discount/) 🤖

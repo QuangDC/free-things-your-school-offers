@@ -1,0 +1,14 @@
+name = "Miyazaki Municipal University"
+local_name = "宮崎公立大学"
+country = "JP"
+website = "https://www.miyazaki-mu.ac.jp/"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "Health consultations, health guidance, and first aid with no reservation or health insurance card needed."
+who = "Miyazaki Municipal University students"
+how = "Walk into the Health Room without an appointment."
+source = "https://www.miyazaki-mu.ac.jp/student/student-support.html"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "University of Shiga Prefecture"
+local_name = "滋賀県立大学"
+country = "JP"
+website = "https://www.usp.ac.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling by a clinical psychologist at the Student Counselling Room (Administration Building 1F)."
+who = "University of Shiga Prefecture students"
+how = "Reserve in advance through the Student Counselling Room."
+source = "https://www.usp.ac.jp/life/sodan/"
+checked = 2027-01-02
+found_by = "script"

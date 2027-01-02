@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-383 offers · 293 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+384 offers · 294 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -386,13 +386,14 @@
 - **Stellenbosch University**: [MATLAB](https://libanswers.sun.ac.za/faq/366446) 🤖
 - **University of the Free State**: [3D printers, scanners and media equipment](https://www.ufs.ac.za/dsc/digital-scholarship-centre-home/unlisted-pages/services/digital-technology-and-software) 🤖
 
-## South Korea · 5 schools
+## South Korea · 6 schools
 
 - **Dankook University**: [MATLAB & Simulink](https://dankook.ac.kr/web/it4u/-20) 🤖
 - **Inha University**: [MATLAB](https://cic.inha.ac.kr/cic/11079/subview.do) 🤖
 - **Jeonbuk National University**: [Microsoft 365 and MATLAB](https://its.jbnu.ac.kr/its/9235/subview.do) 🤖
 - **Pusan National University**: [MATLAB and online courses](https://uitc.pusan.ac.kr/uitc/12109/subview.do) 🤖
 - **Seoul National University**: [MATLAB](https://www.snu.ac.kr/campuslife/aid/it) 🤖
+- **Tech University of Korea**: [MATLAB](https://www.tukorea.ac.kr/ICT/7402/subview.do) 🤖
 
 ## Spain · 7 schools
 

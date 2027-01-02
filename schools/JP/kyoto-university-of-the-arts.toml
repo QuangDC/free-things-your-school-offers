@@ -1,0 +1,15 @@
+name = "Kyoto University of the Arts"
+local_name = "京都芸術大学"
+country = "JP"
+website = "https://www.kyoto-art.ac.jp/"
+
+[[offers]]
+name = "Counselling and campus clinic"
+category = "health"
+summary = "Confidential physical and mental health support from nurses, public health nurses, and clinical psychologists at RAPPORT."
+who = "Kyoto University of the Arts on-campus students, parents, and staff"
+how = "Visit the Student Support Center RAPPORT (Ningenkan NA B1F)."
+limits = "Book counselling in advance; the nurse takes walk-ins."
+source = "https://www.kyoto-art.ac.jp/info/institution/rapport/"
+checked = 2027-01-02
+found_by = "script"

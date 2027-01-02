@@ -1,0 +1,14 @@
+name = "Yamaguchi Prefectural University"
+local_name = "山口県立大学"
+country = "JP"
+website = "https://www.yamaguchi-pu.ac.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential psychological counselling for anxiety, relationships, and student life concerns."
+who = "Yamaguchi Prefectural University students"
+how = "Visit the counselling room directly (walk-in possible if no reservation) or contact the Student Support Division."
+source = "https://www.yamaguchi-pu.ac.jp/st/campuslife/counselingroom/"
+checked = 2027-01-02
+found_by = "script"

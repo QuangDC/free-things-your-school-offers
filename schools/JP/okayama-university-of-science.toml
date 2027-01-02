@@ -1,0 +1,15 @@
+name = "Okayama University of Science"
+local_name = "岡山理科大学"
+country = "JP"
+website = "https://www.ous.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Word, Excel, PowerPoint, and Office 365 apps for students' personal computers."
+who = "Okayama University of Science undergraduate and graduate students with an OUS email"
+how = "Follow the sign-in and installation guide PDF on the student Office 365 page."
+limits = "Up to 5 devices per student."
+source = "https://www.das.ous.ac.jp/student/office365"
+checked = 2027-01-02
+found_by = "script"

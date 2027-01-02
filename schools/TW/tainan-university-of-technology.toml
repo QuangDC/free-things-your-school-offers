@@ -1,0 +1,15 @@
+name = "Tainan University of Technology"
+local_name = "台南應用科技大學"
+country = "TW"
+website = "http://www.tut.edu.tw/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free latest desktop and web Office apps on up to 5 PC/Mac/mobile devices, plus 5 TB OneDrive storage."
+who = "Tainan University of Technology students and staff"
+how = "Sign in at office.com with your studentID@m365.tut.edu.tw account and portal password."
+limits = "Up to 5 devices."
+source = "https://nic.tut.edu.tw/p/16-1012-19904.php?Lang=zh-tw"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Prefectural University of Hiroshima"
+local_name = "県立広島大学"
+country = "JP"
+website = "https://www.pu-hiroshima.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 (Word, Excel, PowerPoint, and Office apps) for students' personal laptops."
+who = "Prefectural University of Hiroshima students"
+how = "Use the university-provided licence after enrollment; details are announced by the university."
+source = "https://www.pu-hiroshima.ac.jp/soshiki/general-education/r03-pc.html"
+checked = 2027-01-02
+found_by = "script"

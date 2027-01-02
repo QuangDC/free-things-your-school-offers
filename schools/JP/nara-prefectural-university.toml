@@ -1,0 +1,15 @@
+name = "Nara Prefectural University"
+local_name = "奈良県立大学"
+country = "JP"
+website = "https://www.narapu.ac.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Psychological counselling with a clinical psychologist at the Student Counselling Room (Main Building 1F)."
+who = "Nara Prefectural University students"
+how = "Advance reservation required; check the campus website for booking details."
+limits = "About once a week."
+source = "https://www.narapu.ac.jp/school-life/support/mental/"
+checked = 2027-01-02
+found_by = "script"

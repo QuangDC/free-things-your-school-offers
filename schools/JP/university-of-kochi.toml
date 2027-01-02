@@ -1,0 +1,15 @@
+name = "University of Kochi"
+local_name = "高知県立大学"
+country = "JP"
+website = "https://www.u-kochi.ac.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Psychiatrist mental health consultations (monthly) and clinical psychologist counselling (weekly) at the Health Management Center."
+who = "University of Kochi students"
+how = "Contact the Health Management Center on Ike or Eikokuji campus to reserve."
+limits = "Psychiatrist once a month, psychologist once a week."
+source = "https://www.u-kochi.ac.jp/site/kenkou/kenkou-consultl.html"
+checked = 2027-01-02
+found_by = "script"

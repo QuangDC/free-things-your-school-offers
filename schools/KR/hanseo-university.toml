@@ -1,0 +1,15 @@
+name = "Hanseo University"
+local_name = "한서대학교"
+country = "KR"
+website = "http://www.hanseo.ac.kr"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps for PC and mobile devices, online Office, @office.hanseo.ac.kr email, and 100 GB OneDrive."
+who = "Hanseo University students and staff"
+how = "Log in to the Hanseo portal and select Office 365 on the left banner to register."
+limits = "100 GB OneDrive storage."
+source = "https://www.hanseo.ac.kr/sub/info.do?page=050404&m=0512&s=hs"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,24 @@
+name = "Okayama Prefectural University"
+local_name = "岡山県立大学"
+country = "JP"
+website = "https://www.oka-pu.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 (Word, Excel, PowerPoint) installation for students' personal computers."
+who = "Okayama Prefectural University students"
+how = "Install after enrollment using the university Microsoft agreement."
+source = "https://www.oka-pu.ac.jp/life/page-68234/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "In-campus and external psychological counselling at the Hot Room (Main Building 1F)."
+who = "Okayama Prefectural University students"
+how = "Book external counsellor sessions via the campus portal (Hattorin) by the day before; book in-campus sessions via the health room."
+source = "https://www.oka-pu.ac.jp/life/page-917/"
+checked = 2027-01-02
+found_by = "script"

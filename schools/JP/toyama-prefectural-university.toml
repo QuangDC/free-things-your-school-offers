@@ -1,0 +1,15 @@
+name = "Toyama Prefectural University"
+local_name = "富山県立大学"
+country = "JP"
+website = "https://www.pu-toyama.ac.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling at the Imizu and Toyama campuses."
+who = "Toyama Prefectural University students"
+how = "Walk in or book in advance; phone and email consultations are also accepted."
+limits = "About 60 minutes per session."
+source = "https://www.pu-toyama.ac.jp/campus_life/support/counseling/"
+checked = 2027-01-02
+found_by = "script"
