@@ -3,23 +3,22 @@ country = "US"
 website = "https://www.uwgb.edu/"
 
 [[offers]]
-name = "Bus, shuttle or transit rides"
+name = "Green Bay Metro bus rides"
 category = "transport"
-summary = "Rides on a campus shuttle or local public transport."
-who = "Students."
+summary = "Free bus travel in Green Bay, including GBM On-Demand rides in the evenings or to the airport."
+who = "Current UW-Green Bay students."
 how = "Get a bus pass at the University Ticketing and Information Center in the University Union."
 source = "https://www.uwgb.edu/sustainability/initiatives/transportation/"
-checked = 2026-12-30
-found_by = "script"
+checked = 2027-01-02
 
 [[offers]]
 name = "Campus gym"
 category = "health"
-summary = "Use of the campus fitness or recreation center."
-who = "Students."
+summary = "Free access to the Kress Events Center gym, including cardio equipment, weights and an indoor track."
+who = "UW-Green Bay students."
+limits = "Personal training costs extra."
 source = "https://www.uwgb.edu/urec/fitness/"
-checked = 2026-12-30
-found_by = "script"
+checked = 2027-01-02
 
 [[offers]]
 name = "MATLAB for personal computers"
@@ -27,8 +26,7 @@ category = "software"
 summary = "MATLAB numerical computing software, installed on your own Windows, Mac or Linux computer."
 who = "UW-Green Bay students (also faculty and staff)"
 source = "https://www.uwgb.edu/it/student-resources/discounts/"
-checked = 2026-12-31
-found_by = "script"
+checked = 2027-01-02
 
 [[offers]]
 name = "SPSS Statistics"
@@ -37,5 +35,4 @@ summary = "Advanced statistical analysis and machine learning software."
 who = "UW-Green Bay students"
 how = "Use the SPSS Download link on the page."
 source = "https://www.uwgb.edu/it/student-resources/discounts/"
-checked = 2026-12-31
-found_by = "script"
+checked = 2027-01-02
