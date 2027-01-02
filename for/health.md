@@ -1010,7 +1010,7 @@
 - **University of West Georgia**: [Campus Center membership](https://www.westga.edu/student-services/bursar/mandatory-fees.php) 🤖
 - **University of Western States**: [WellConnect](https://www.uws.edu/student-life/campus-and-student-safety/) 🤖, [Connected Whole Health Clinic](https://www.uws.edu/student-life/campus-and-student-safety/) 🤖
 - **University of Wisconsin - Eau Claire**: [Counselling](https://www.uwec.edu/offices-services/counseling-services) 🤖
-- **University of Wisconsin - Green Bay**: [Campus gym](https://www.uwgb.edu/urec/fitness/) 🤖
+- **University of Wisconsin - Green Bay**: [Campus gym](https://www.uwgb.edu/urec/fitness/)
 - **University of Wisconsin - Stout**: [Mantra Health](https://www.uwstout.edu/life-stout/student-life-services/student-counseling-center) 🤖, [Substance use counselling](https://www.uwstout.edu/life-stout/student-life-services/student-counseling-center/alcohol-other-drug-education) 🤖
 - **University of Wisconsin-River Falls**: [Campus gym](https://students.uwrf.edu/recreation) 🤖, [Counselling](https://students.uwrf.edu/student-counseling-services/counseling-appointments) 🤖, [Mantra Health](https://students.uwrf.edu/student-counseling-services/mantra) 🤖
 - **University of Wisconsin-Stevens Point**: [Campus gym](https://spin.uwsp.edu/dawgfit/home/) 🤖

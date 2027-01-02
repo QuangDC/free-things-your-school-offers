@@ -13,16 +13,16 @@ Details for each one are under its field below.
 
 ## Engineering and architecture · 1
 
-- **[MATLAB for personal computers](https://www.uwgb.edu/it/student-resources/discounts/)**: MATLAB numerical computing software, installed on your own Windows, Mac or Linux computer. *For: UW-Green Bay students (also faculty and staff).* Also for: Science, maths and data. Checked 2026-12-31 ✅ 🤖
+- **[MATLAB for personal computers](https://www.uwgb.edu/it/student-resources/discounts/)**: MATLAB numerical computing software, installed on your own Windows, Mac or Linux computer. *For: UW-Green Bay students (also faculty and staff).* Also for: Science, maths and data. Checked 2027-01-02 ✅
 
 ## Science, maths and data · 1
 
-- **[SPSS Statistics](https://www.uwgb.edu/it/student-resources/discounts/)**: Advanced statistical analysis and machine learning software. Use the SPSS Download link on the page. *For: UW-Green Bay students.* Checked 2026-12-31 ✅ 🤖
+- **[SPSS Statistics](https://www.uwgb.edu/it/student-resources/discounts/)**: Advanced statistical analysis and machine learning software. Use the SPSS Download link on the page. *For: UW-Green Bay students.* Checked 2027-01-02 ✅
 
 ## Getting around · 1
 
-- **[Bus, shuttle or transit rides](https://www.uwgb.edu/sustainability/initiatives/transportation/)**: Rides on a campus shuttle or local public transport. Get a bus pass at the University Ticketing and Information Center in the University Union. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Green Bay Metro bus rides](https://www.uwgb.edu/sustainability/initiatives/transportation/)**: Free bus travel in Green Bay, including GBM On-Demand rides in the evenings or to the airport. Get a bus pass at the University Ticketing and Information Center in the University Union. *For: Current UW-Green Bay students.* Checked 2027-01-02
 
 ## Health, counselling and gym · 1
 
-- **[Campus gym](https://www.uwgb.edu/urec/fitness/)**: Use of the campus fitness or recreation center. *For: Students.* Checked 2026-12-30 ✅ 🤖
+- **[Campus gym](https://www.uwgb.edu/urec/fitness/)**: Free access to the Kress Events Center gym, including cardio equipment, weights and an indoor track. Personal training costs extra. *For: UW-Green Bay students.* Checked 2027-01-02 ✅

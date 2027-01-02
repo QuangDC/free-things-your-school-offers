@@ -297,7 +297,7 @@
 - **University of the Ozarks**: [Bus, shuttle or transit rides](https://ozarks.edu/life-at-ozarks/shuttle-services/) 🤖
 - **University of Vermont**: [Green Mountain Transit fare-free pass](https://www.uvm.edu/transportation/green-mountain-transit)
 - **University of Washington**: [NightRide Shuttle and Husky SafeTrip](https://www.washington.edu/studentlife/2026/11/17/pawket-guide-autumn-2026-volume-4/) 🤖
-- **University of Wisconsin - Green Bay**: [Bus, shuttle or transit rides](https://www.uwgb.edu/sustainability/initiatives/transportation/) 🤖
+- **University of Wisconsin - Green Bay**: [Green Bay Metro bus rides](https://www.uwgb.edu/sustainability/initiatives/transportation/)
 - **University of Wisconsin - LaCrosse**: [Bus, shuttle or transit rides](https://www.uwlax.edu/info/campus-life/) 🤖
 - **University of Wisconsin - Stout**: [Bus, shuttle or transit rides](https://www.uwstout.edu/life-stout/sustainability-stout/transportation/bus) 🤖
 - **University of Wisconsin-Madison**: [ASM student bus pass](https://transportation.wisc.edu/commuter-solutions/bus/student-bus-pass-program/)

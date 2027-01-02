@@ -11,9 +11,9 @@ Type your school, pick what you study, and see what is free for you. It works on
 
 **11233 offers · 4224 schools · 138 countries**
 
-825 offers were read and confirmed on the official page. 10408 are marked 🤖: a script found them and they still need a reader.
+829 offers were read and confirmed on the official page. 10404 are marked 🤖: a script found them and they still need a reader.
 
-Every link was last opened by a script on **2026-12-30**: 8703 pages say in so many words that the offer is free.
+Every link was last opened by a script on **2026-12-30**: 8702 pages say in so many words that the offer is free.
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 

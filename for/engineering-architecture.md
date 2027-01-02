@@ -108,7 +108,7 @@
 - **University of Rochester**: [ArcGIS](https://tech.rochester.edu/software/arcgis/) 🤖, [MATLAB](https://tech.rochester.edu/software/matlab/) 🤖
 - **University of Southern California**: [MATLAB](https://software.usc.edu/free-to-campus/) 🤖
 - **University of Texas at El Paso**: [AutoCAD](https://www.utep.edu/technologysupport/learningremotely.html) 🤖, [SOLIDWORKS](https://www.utep.edu/technologysupport/learningremotely.html) 🤖, [ANSYS](https://www.utep.edu/technologysupport/learningremotely.html) 🤖
-- **University of Wisconsin - Green Bay**: [MATLAB for personal computers](https://www.uwgb.edu/it/student-resources/discounts/) 🤖
+- **University of Wisconsin - Green Bay**: [MATLAB for personal computers](https://www.uwgb.edu/it/student-resources/discounts/)
 - **University of Wisconsin-Madison**: [Specialized software in InfoLabs](https://it.wisc.edu/user-services/departmental-support/free-access-to-computers-printing-equipment-on-campus-infolabs-explained/)
 - **University of Wisconsin-Milwaukee**: [Student software for personal devices](https://uwm.edu/information-technology/software/student/), [Autodesk software](https://uwm.edu/information-technology/software/student/) 🤖
 - **University of Wyoming**: [ChemOffice Professional and Autodesk](https://www.uwyo.edu/software/), [MATLAB](https://www.uwyo.edu/software/) 🤖

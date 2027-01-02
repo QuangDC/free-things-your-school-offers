@@ -175,7 +175,7 @@
 - **University of Tampa**: [Calculator, media and podcast equipment loans](https://utopia.ut.edu/about/checkout) 🤖
 - **University of Tennessee at Chattanooga**: [ChemDraw Prime](https://www.utc.edu/arts-and-sciences/departments-and-programs/chemistry/software) 🤖
 - **University of Vermont**: [Qualtrics](https://www.uvm.edu/it/recommended-software) 🤖
-- **University of Wisconsin - Green Bay**: [MATLAB for personal computers](https://www.uwgb.edu/it/student-resources/discounts/) 🤖, [SPSS Statistics](https://www.uwgb.edu/it/student-resources/discounts/) 🤖
+- **University of Wisconsin - Green Bay**: [MATLAB for personal computers](https://www.uwgb.edu/it/student-resources/discounts/), [SPSS Statistics](https://www.uwgb.edu/it/student-resources/discounts/)
 - **University of Wisconsin-Madison**: [Specialized software in InfoLabs](https://it.wisc.edu/user-services/departmental-support/free-access-to-computers-printing-equipment-on-campus-infolabs-explained/)
 - **University of Wisconsin-Milwaukee**: [Student software for personal devices](https://uwm.edu/information-technology/software/student/), [JMP](https://uwm.edu/information-technology/software/student/) 🤖, [SPSS Statistics](https://uwm.edu/information-technology/software/student/) 🤖
 - **University of Wyoming**: [ChemOffice Professional and Autodesk](https://www.uwyo.edu/software/), [Mathematica](https://www.uwyo.edu/software/students/) 🤖, [MATLAB](https://www.uwyo.edu/software/) 🤖, [SAS](https://www.uwyo.edu/software/) 🤖
