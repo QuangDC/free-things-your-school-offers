@@ -1,0 +1,15 @@
+name = "National Taipei University of Technology"
+local_name = "國立臺北科技大學"
+country = "TW"
+website = "http://www.ntut.edu.tw/"
+
+[[offers]]
+name = "Microsoft 365 online and mobile"
+category = "software"
+summary = "Web and mobile Word, Excel, PowerPoint and Teams via an automatically created Microsoft 365 Education account."
+who = "All NTUT students and staff with a campus portal account"
+how = "Sign in to Microsoft 365 with your campus-issued account (syncs with campus portal)."
+limits = "Browser and phone apps only. Ends when you leave."
+source = "https://cnc.ntut.edu.tw/p/406-1004-99923,r1211.php?Lang=zh-tw"
+checked = 2027-01-02
+found_by = "script"

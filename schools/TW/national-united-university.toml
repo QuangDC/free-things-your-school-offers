@@ -13,3 +13,13 @@ limits = "Monday to Friday only."
 source = "https://www.nuu.edu.tw/p/412-1000-82.php?Lang=zh-tw"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "MATLAB and Simulink through the university's campus licence."
+who = "Enrolled NUU students and staff"
+how = "Sign in to the NUU campus software download page with your M365 account."
+source = "https://ccenter.nuu.edu.tw/p/412-1007-404.php"
+checked = 2027-01-02
+found_by = "script"

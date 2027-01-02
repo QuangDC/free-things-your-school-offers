@@ -1,0 +1,15 @@
+name = "Nile University"
+local_name = "جامعة النيل"
+country = "EG"
+website = "https://www.nu.edu.eg/index.php"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "First-aid, emergency treatment of accidental injuries, basic medicines and hospital transfer by qualified doctors and nurses."
+who = "All Nile University community members"
+how = "Visit the clinic on the ground floor of the UB2 Building."
+limits = "Open daily 9:00–22:00, except Fridays 9:00–16:00."
+source = "https://nu.edu.eg/students/services-facilities/health-service"
+checked = 2027-01-02
+found_by = "script"

@@ -12,3 +12,14 @@ limits = "Only during the set opening hours"
 source = "https://www.urp.edu.pe/oficinas/oficina-de-bienestar-universitario/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Psychological counselling (Servicio de Psicología)"
+category = "health"
+summary = "Free psychological counselling service run by the Office of University Wellbeing medical center."
+who = "URP students and staff"
+how = "Visit the Medical Department on campus (in front of the Faculty of Human Medicine)."
+limits = "Psychology hours: Mon 8:00–12:00, Tue & Thu 16:00–19:00."
+source = "https://www.urp.edu.pe/oficinas/oficina-de-bienestar-universitario/"
+checked = 2027-01-02
+found_by = "script"

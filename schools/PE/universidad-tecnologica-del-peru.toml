@@ -33,3 +33,13 @@ how = "Check the available courses and sessions on the UTP workshops and tutorin
 source = "https://www.utp.edu.pe/web/talleresytutorias"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Psychological counselling (Citas Psicológicas)"
+category = "health"
+summary = "One-on-one psycho-emotional counselling and guidance for emotional, vocational, social, academic and family topics."
+who = "UTP students"
+how = "Book through the UTP Consejería Estudiantil portal."
+source = "https://www.utp.edu.pe/consejeria-estudiantil"
+checked = 2027-01-02
+found_by = "script"

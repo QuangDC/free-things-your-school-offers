@@ -1,0 +1,15 @@
+name = "National Taiwan Ocean University"
+local_name = "國立臺灣海洋大學"
+country = "TW"
+website = "http://www.ntou.edu.tw/"
+
+[[offers]]
+name = "Psychological counselling (個別諮商)"
+category = "health"
+summary = "Confidential weekly 50-minute individual counselling sessions with a campus psychologist."
+who = "NTOU students"
+how = "Book through the Office of Student Affairs Counseling & Guidance Division."
+limits = "Once a week, 50 minutes."
+source = "https://r022.ntou.edu.tw/p/404-1023-43913.php?Lang=zh-tw"
+checked = 2027-01-02
+found_by = "script"

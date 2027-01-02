@@ -1,0 +1,14 @@
+name = "Egypt University of Informatics"
+local_name = "جامعة مصر للمعلوماتية"
+country = "EG"
+website = "https://eui.edu.eg"
+
+[[offers]]
+name = "Counselling and psychological support"
+category = "health"
+summary = "Confidential one-to-one support sessions with a trained professional."
+who = "EUI students"
+how = "Contact the EUI Department of Student Life (hotline 15702)."
+source = "https://eui.edu.eg/wellbeing"
+checked = 2027-01-02
+found_by = "script"

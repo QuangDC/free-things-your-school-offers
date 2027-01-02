@@ -1,0 +1,13 @@
+name = "Universidad Femenina del Sagrado Corazón"
+country = "PE"
+website = "http://www.unife.edu.pe/"
+
+[[offers]]
+name = "Psychological counselling (Consejería Psicológica)"
+category = "health"
+summary = "Confidential emotional support and counselling for crisis moments, family or academic difficulties."
+who = "UNIFÉ students"
+how = "Request an appointment through the UNIFÉ Guidance Center (COE)."
+source = "https://unife.edu.pe/vida-universitaria/centro-de-orientacion/"
+checked = 2027-01-02
+found_by = "script"

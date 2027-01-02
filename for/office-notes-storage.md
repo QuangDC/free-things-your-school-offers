@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1626 offers · 1379 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1653 offers · 1402 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1067,7 +1067,7 @@
 
 ## Egypt · 1 school
 
-- **American University in Cairo**: [Microsoft Copilot Chat](https://www.aucegypt.edu/digital-transformation/software-catalog/AI-tools) 🤖
+- **American University in Cairo**: [Microsoft Copilot Chat](https://www.aucegypt.edu/digital-transformation/software-catalog/AI-tools) 🤖, [Microsoft 365 and Windows](https://www.aucegypt.edu/digital-transformation/software-solutions) 🤖, [SentinelOne antivirus](https://www.aucegypt.edu/digital-transformation/software-solutions) 🤖
 
 ## El Salvador · 1 school
 
@@ -1528,13 +1528,36 @@
 - **Universität Bern**: [Microsoft 365](https://www.unibe.ch/university/campus_and_infrastructure/rund_um_computer/soft_und_hardware/software/microsoft_office/index_eng.html) 🤖
 - **Universität Luzern**: [Microsoft 365](https://it-help.unilu.ch/de_DE/m365/license-terms) 🤖, [SWITCHfilesender](https://it-help.unilu.ch/de_DE/software-catalog) 🤖, [Microsoft 365 Copilot Chat](https://it-help.unilu.ch/de_DE/microsoft-365-copilot-chat/info-microsoft-365-copilot-chat) 🤖
 
-## Taiwan · 6 schools
+## Taiwan · 29 schools
 
+- **Chang Jung Christian University**: [Microsoft 365 online](https://dweb.cjcu.edu.tw/center/article/3703) 🤖
+- **Chung Hua University**: [Microsoft Office and Windows](https://lis.chu.edu.tw/p/404-1052-9211.php?Lang=zh-tw) 🤖
+- **Chung Shan Medical University**: [Microsoft 365](https://cc.csmu.edu.tw/p/412-1028-4227.php) 🤖
+- **Chung Yuan Christian University**: [Microsoft 365 online](https://it.cycu.edu.tw/%E6%9C%8D%E5%8B%99%E9%A0%85%E7%9B%AE/%E8%B3%87%E8%A8%8A%E6%9C%8D%E5%8B%99/%E5%BE%AE%E8%BB%9Foffice365/) 🤖
 - **Feng Chia University**: [Microsoft 365](https://its.fcu.edu.tw/m365o365) 🤖, [OneDrive](https://its.fcu.edu.tw/m365o365) 🤖
-- **I-Shou University**: [Microsoft Copilot](https://www.isu.edu.tw/page/mQVguHhVcYD6) 🤖
+- **Hungkuang University**: [Microsoft 365](https://www.hk.edu.tw/%E5%BC%98%E5%85%89microsoft365/) 🤖
+- **I-Shou University**: [Microsoft Copilot](https://www.isu.edu.tw/page/mQVguHhVcYD6) 🤖, [Microsoft 365](https://olis.isu.edu.tw/page/%E8%B3%87%E8%A8%8A%E8%BB%9F%E9%AB%94-eeknS6lknBJI) 🤖
+- **Ming Chi University of Technology**: [Microsoft 365](https://lis.mcut.edu.tw/p/412-1013-7420.php?Lang=zh-tw) 🤖
+- **National Changhua University of Education**: [Microsoft 365](https://www.ncue.edu.tw/p/404-1000-23509.php?Lang=zh-tw) 🤖
+- **National Chi Nan University**: [Microsoft 365](https://cc.ncnu.edu.tw/p/406-1001-20519,r44.php?Lang=zh-tw) 🤖
 - **National Chiayi University**: [Microsoft 365](https://website.ncyu.edu.tw/lib/Contents?nodeId=63064) 🤖
+- **National Dong Hwa University**: [Windows, Office and Microsoft 365](https://inc.ndhu.edu.tw/p/412-1009-14823.php?Lang=zh-tw) 🤖
+- **National Formosa University**: [Microsoft 365](https://cc.nfu.edu.tw/zh_tw/services/systemdev/%E8%99%8E%E5%B0%BE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8Microsoft-365-Education-A3%E6%9C%8D%E5%8B%99%E8%AA%AA%E6%98%8E-6809124) 🤖
+- **National Kaohsiung University of Science and Technology**: [Microsoft 365](https://cc.nkust.edu.tw/p/412-1025-4107.php) 🤖
+- **National Pingtung University of Science and Technology**: [Office, MATLAB, SAS and antivirus](https://cc.npust.edu.tw/software/) 🤖
+- **National Taichung University of Science and Technology**: [Microsoft 365 and MATLAB](https://cc.nutc.edu.tw/p/405-1025-80893,c11954.php) 🤖
+- **National Taipei University**: [Microsoft 365](https://m365.ntpu.edu.tw/zh-tw/guide) 🤖
+- **National Taipei University of Business**: [Microsoft Office and Windows upgrade](https://inc.ntub.edu.tw/p/404-1011-61736.php?Lang=zh-tw) 🤖, [Apex One antivirus](https://inc.ntub.edu.tw/p/405-1011-66887.php?Lang=zh-tw) 🤖
+- **National Taipei University of Education**: [Microsoft 365 with Copilot](https://cc.ntue.edu.tw/p/412-1005-5008.php?Lang=zh-tw) 🤖
+- **National Taipei University of Technology**: [Microsoft 365 online and mobile](https://cnc.ntut.edu.tw/p/406-1004-99923,r1211.php?Lang=zh-tw) 🤖
+- **National Taitung University**: [Microsoft 365](https://nlib.nttu.edu.tw/p/404-1006-154066.php?Lang=zh-tw) 🤖
 - **National Yang Ming Chiao Tung University**: [Microsoft 365](https://it.nycu.edu.tw/it/ch/app/artwebsite/view?module=artwebsite&id=220&serno=40e18628-1dab-411b-8dc0-aab0905d38b2) 🤖, [Google Workspace storage](https://it.nycu.edu.tw/it/ch/app/artwebsite/view?module=artwebsite&id=153&serno=cc697f15-2df5-4603-9450-2415e0b52e7f) 🤖
 - **National Yunlin University of Science and Technology**: [Microsoft Azure Dev Tools for Teaching](https://tcx.yuntech.edu.tw/index.php/school-software/item/153-microsoft-azure-dev-tools-for-teaching) 🤖, [Microsoft 365](https://tcx.yuntech.edu.tw/index.php/school-software/item/152-office-365) 🤖
+- **Providence University**: [Microsoft 365](https://oits.pu.edu.tw/p/406-1002-2625,r52.php?Lang=zh-tw) 🤖
+- **Shih Chien University**: [Software cloud with SPSS and Microsoft apps (軟體雲)](https://lis.usc.edu.tw/p/405-1004-1309,c93.php?Lang=zh-tw) 🤖
+- **Southern Taiwan University of Science and Technology**: [Microsoft 365](https://net.lis.stust.edu.tw/office365/) 🤖
+- **Tatung University**: [Microsoft 365](https://cc.ttu.edu.tw/p/405-1016-20430,c675.php) 🤖
+- **Wenzao Ursuline University of Languages**: [Microsoft 365 online](https://c013.wzu.edu.tw/article/513307) 🤖
 - **Yuan Ze University**: [Office and antivirus software](https://www.yzu.edu.tw/fresh/) 🤖
 
 ## Thailand · 9 schools

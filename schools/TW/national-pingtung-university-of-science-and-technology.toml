@@ -1,0 +1,15 @@
+name = "National Pingtung University of Science and Technology"
+local_name = "國立屏東科技大學"
+country = "TW"
+website = "http://www.npust.edu.tw/"
+
+[[offers]]
+name = "Office, MATLAB, SAS and antivirus"
+category = "software"
+summary = "Microsoft Office, Microsoft 365, MATLAB, SAS, Statistica, Evercam, Windows 11 and Symantec antivirus."
+who = "NPUST students and staff"
+how = "Download from the Computer Center software page; Microsoft 365 needs a form and proof of enrolment."
+limits = "Statistica works on campus only."
+source = "https://cc.npust.edu.tw/software/"
+checked = 2027-01-02
+found_by = "script"

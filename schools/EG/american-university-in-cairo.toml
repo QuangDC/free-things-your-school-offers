@@ -23,3 +23,55 @@ limits = "Coursework use only as allowed by instructor; do not enter Restricted/
 source = "https://www.aucegypt.edu/digital-transformation/software-catalog/AI-tools"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365 and Windows"
+category = "software"
+summary = "Free Microsoft 365 (full Word, Excel, PowerPoint, Teams, OneDrive), Windows 10 Education and Azure Dev Tools for Teaching."
+who = "AUC students and staff"
+how = "Sign in to the Microsoft 365 portal using your AUC email credentials."
+source = "https://www.aucegypt.edu/digital-transformation/software-solutions"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "Free campus-wide MATLAB, Simulink and 88 toolboxes for installation on university and personal computers."
+who = "AUC students and staff"
+how = "Sign in at MathWorks.com with your AUC account to download."
+source = "https://www.aucegypt.edu/digital-transformation/software-solutions"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "SentinelOne antivirus"
+category = "software"
+summary = "Free SentinelOne antivirus software to protect personal PCs and laptops against viruses and malware."
+who = "Enrolled AUC students and staff"
+how = "Submit an installation request ticket on the AUC IT Self-Service portal."
+source = "https://www.aucegypt.edu/digital-transformation/software-solutions"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Adobe Creative Cloud by remote access"
+category = "software"
+summary = "Use Adobe Creative Cloud on AUC lab computers from your own computer."
+who = "AUC students"
+how = "Connect remotely to AUC lab machines via the IT software solutions page."
+limits = "Remote access only."
+source = "https://www.aucegypt.edu/digital-transformation/software-solutions"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling (SCS)"
+category = "health"
+summary = "Strictly confidential weekly individual and group counselling for academic, emotional, relationship and cultural adjustment concerns."
+who = "AUC students"
+how = "Walk in, email studentwellbeing@aucegypt.edu, or book via the link on the SCS page."
+limits = "Cancel if you cannot come: from the second missed appointment you pay EGP 500 to 5,000."
+source = "https://www.aucegypt.edu/student-life/well-being/counseling-center"
+checked = 2027-01-02
+found_by = "script"

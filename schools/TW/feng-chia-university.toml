@@ -43,3 +43,24 @@ how = "Log in with the school o365 account and NID password"
 source = "https://its.fcu.edu.tw/m365o365"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Psychological counselling (諮商輔導中心)"
+category = "health"
+summary = "Confidential one-on-one psychological counselling for personal, academic, family and relationship concerns."
+who = "All FCU students"
+how = "Book an initial 15–20 minute intake online via MyFCU -> Campus Life -> Counselling Application."
+source = "https://student.fcu.edu.tw/counseling-intro/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop loan (筆記型電腦借用)"
+category = "hardware"
+summary = "Laptop loans for personal study under the Student Study Support program; remaining units open to other students."
+who = "Students who get study support first; other students if laptops are left"
+how = "Apply via MyFCU -> Campus Resources -> Learning Spaces -> Equipment Loan Application."
+limits = "For your own study only; you pay for loss or damage."
+source = "https://student.fcu.edu.tw/assistance/%E5%AE%89%E5%AE%9A%E5%B0%B1%E5%AD%B8%E7%AD%86%E8%A8%98%E5%9E%8B%E9%9B%BB%E8%85%A6%E5%80%9F%E7%94%A8%E7%94%B3%E8%AB%8B/"
+checked = 2027-01-02
+found_by = "script"

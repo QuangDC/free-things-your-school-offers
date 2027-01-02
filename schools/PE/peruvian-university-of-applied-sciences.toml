@@ -1,0 +1,14 @@
+name = "Peruvian University of Applied Sciences"
+local_name = "Universidad Peruana de Ciencias Aplicadas"
+country = "PE"
+website = "https://www.upc.edu.pe/"
+
+[[offers]]
+name = "Psychopedagogical guidance (Orientación Psicopedagógica)"
+category = "health"
+summary = "Free individual and group psychopedagogical guidance, vocational orientation, mental health guides and well-being workshops, in person and online."
+who = "UPC students"
+how = "Access through UPC student wellbeing and institutional channels."
+source = "https://noticias.upc.edu.pe/2026/02/09/upc-fortalece-el-bienestar-estudiantil-a-traves-de-servicios-integrales-de-orientacion-psicopedagogica/"
+checked = 2027-01-02
+found_by = "script"

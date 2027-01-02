@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-330 offers · 242 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+341 offers · 253 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -216,9 +216,10 @@
 
 - **Aarhus University**: [MATLAB](https://studerende.au.dk/it-support/software) 🤖
 
-## Egypt · 1 school
+## Egypt · 2 schools
 
 - **Alamein International University**: [MATLAB](https://aiu.edu.eg/matlab/) 🤖, [Simulink](https://aiu.edu.eg/matlab/) 🤖
+- **American University in Cairo**: [MATLAB and Simulink](https://www.aucegypt.edu/digital-transformation/software-solutions) 🤖
 
 ## Finland · 2 schools
 
@@ -362,6 +363,19 @@
 ## Switzerland · 1 school
 
 - **University of Fribourg**: [MATLAB](https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html) 🤖
+
+## Taiwan · 10 schools
+
+- **Chung Shan Medical University**: [MATLAB](https://cc.csmu.edu.tw/p/412-1028-4227.php) 🤖
+- **National Changhua University of Education**: [MATLAB, SPSS and Adobe in the cloud](https://olis.ncue.edu.tw/ct.asp?xItem=7817&ctNode=1234&mp=1) 🤖
+- **National Kaohsiung University of Science and Technology**: [MATLAB](https://cc.nkust.edu.tw/p/412-1025-3917.php) 🤖
+- **National Pingtung University**: [MATLAB and Simulink](https://cnc.nptu.edu.tw/p/412-1007-13446.php?Lang=zh-tw) 🤖
+- **National Pingtung University of Science and Technology**: [Office, MATLAB, SAS and antivirus](https://cc.npust.edu.tw/software/) 🤖
+- **National Taichung University of Science and Technology**: [Microsoft 365 and MATLAB](https://cc.nutc.edu.tw/p/405-1025-80893,c11954.php) 🤖
+- **National United University**: [MATLAB and Simulink](https://ccenter.nuu.edu.tw/p/412-1007-404.php) 🤖
+- **National Yang Ming Chiao Tung University**: [MATLAB](https://it.nycu.edu.tw/it/ch/app/artwebsite/view?module=artwebsite&id=74&serno=1bb7421d-8196-4091-b8cf-80985a9ea785) 🤖
+- **Tatung University**: [MATLAB and Simulink](https://cc.ttu.edu.tw/p/405-1016-1647,c675.php) 🤖
+- **Yuan Ze University**: [MATLAB](https://www.yzu.edu.tw/admin/is/index.php/tw/support/softwares) 🤖
 
 ## Thailand · 2 schools
 

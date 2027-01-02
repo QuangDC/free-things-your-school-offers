@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Feng Chia University
 
-**4 offers** · [School website](http://www.fcu.edu.tw/) · [All schools in Taiwan](../TW.md) · [Edit this school](../../schools/TW/feng-chia-university.toml)
+**6 offers** · [School website](http://www.fcu.edu.tw/) · [All schools in Taiwan](../TW.md) · [Edit this school](../../schools/TW/feng-chia-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -19,6 +19,14 @@ Details for each one are under its field below.
 ## AI tools · 1
 
 - **[Copilot Chat](https://its.fcu.edu.tw/m365o365)**: AI chat assistant for writing, translating, summarizing and analysing uploaded files. Sign in with the school account. *For: Students and staff.* Checked 2026-12-31 ✅ 🤖
+
+## Laptops and equipment to borrow · 1
+
+- **[Laptop loan (筆記型電腦借用)](https://student.fcu.edu.tw/assistance/%E5%AE%89%E5%AE%9A%E5%B0%B1%E5%AD%B8%E7%AD%86%E8%A8%98%E5%9E%8B%E9%9B%BB%E8%85%A6%E5%80%9F%E7%94%A8%E7%94%B3%E8%AB%8B/)**: Laptop loans for personal study under the Student Study Support program; remaining units open to other students. For your own study only; you pay for loss or damage. Apply via MyFCU -\> Campus Resources -\> Learning Spaces -\> Equipment Loan Application. *For: Students who get study support first; other students if laptops are left.* Checked 2027-01-02 ❔ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Psychological counselling (諮商輔導中心)](https://student.fcu.edu.tw/counseling-intro/)**: Confidential one-on-one psychological counselling for personal, academic, family and relationship concerns. Book an initial 15–20 minute intake online via MyFCU -\> Campus Life -\> Counselling Application. *For: All FCU students.* Checked 2027-01-02 ❔ 🤖
 
 ## Everything else · 1
 

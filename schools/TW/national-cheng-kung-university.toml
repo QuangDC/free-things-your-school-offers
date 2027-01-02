@@ -1,0 +1,15 @@
+name = "National Cheng Kung University"
+local_name = "國立成功大學"
+country = "TW"
+website = "https://www.ncku.edu.tw/"
+
+[[offers]]
+name = "Psychological counselling (心理健康與諮商輔導)"
+category = "health"
+summary = "Individual counselling and psychological consultation services at the Kuang-Fu campus."
+who = "NCKU students"
+how = "Apply through the Office of Student Affairs counselling service system after reading the service guidelines."
+limits = "Usually 6 weekly sessions of 50 minutes, once per semester."
+source = "https://counseling-osa.ncku.edu.tw/p/412-1050-25525.php?Lang=zh-tw"
+checked = 2027-01-02
+found_by = "script"

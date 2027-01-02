@@ -1,0 +1,14 @@
+name = "Pedro Ruiz Gallo National University"
+local_name = "Universidad Nacional Pedro Ruiz Gallo"
+country = "PE"
+website = "http://www.unprg.edu.pe/"
+
+[[offers]]
+name = "Dining hall (Comedor Universitario)"
+category = "food"
+summary = "Free breakfast, lunch and dinner for selected students."
+who = "Students chosen because they need it most"
+limits = "During term only; about 756 places."
+source = "https://www.unprg.edu.pe/univ/portal/noticia_2150"
+checked = 2027-01-02
+found_by = "script"

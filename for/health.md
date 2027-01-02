@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-2662 offers · 2035 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+2690 offers · 2060 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1495,6 +1495,18 @@
 - **Universidad Estatal de Milagro**: [Counselling (Asesoría Psicológica Gratuita)](https://vinculacion.unemi.edu.ec/sites?sistema=saludDH) 🤖
 - **Universidad San Francisco de Quito**: [Psychological counselling (Consejería Psicológica)](https://www.usfq.edu.ec/es/campus-life/bienestar-estudiantil/acompanamiento-psicologico) 🤖
 
+## Egypt · 9 schools
+
+- **American University in Cairo**: [Counselling (SCS)](https://www.aucegypt.edu/student-life/well-being/counseling-center) 🤖
+- **Delta University for Science and Technology**: [Counselling and psychological support unit](https://new.deltauniv.edu.eg/EN/Page/counselling-and-psychological-support-unit/index) 🤖
+- **Egypt University of Informatics**: [Counselling and psychological support](https://eui.edu.eg/wellbeing) 🤖
+- **Future University in Egypt**: [Psychological counselling & therapy](https://www.fue.edu.eg/facilities/psychological_center) 🤖, [University clinic](https://www.fue.edu.eg/facilities/medical_care_and_clinic) 🤖
+- **German University in Cairo**: [Campus health clinic](https://www.guc.edu.eg/en/facilities_services/health_clinic.aspx) 🤖
+- **Misr University for Science and Technology**: [Psychological support centre](https://must.edu.eg/students-zone/) 🤖, [Sexual and reproductive health service](https://must.edu.eg/students-zone/) 🤖
+- **New Giza University**: [Counselling (Office of Student Support)](https://ngu.edu.eg/ng-students/office-of-student-support/) 🤖
+- **Nile University**: [Campus clinic](https://nu.edu.eg/students/services-facilities/health-service) 🤖
+- **Zewail City of Science, Technology and Innovation**: [Mental health & wellness counselling](https://www.zewailcity.edu.eg/mental-health-and-wellness) 🤖
+
 ## El Salvador · 5 schools
 
 - **Catholic University of El Salvador**: [Counselling and advising (Asesoría psicopedagógica)](https://catolica.edu.sv/direccion-de-servicios-estudiantiles-e-internacionalizacion-unicaes/) 🤖
@@ -2043,16 +2055,23 @@
 - **Innovative University of Enga**: [Wellness Days health checks](https://www.iue.ac.pg/health-and-recreation/) 🤖
 - **University of Papua New Guinea**: [University Clinic health care](https://www.upng.ac.pg/about-upng/facilities-services/health-services) 🤖
 
-## Peru · 8 schools
+## Peru · 15 schools
 
+- **National University of Callao**: [Psychology and study support (Psicología)](https://dbu.unac.edu.pe/srvicio-de-spicologia-y-psicopedadogia/) 🤖
+- **Peruvian University of Applied Sciences**: [Psychopedagogical guidance (Orientación Psicopedagógica)](https://noticias.upc.edu.pe/2026/02/09/upc-fortalece-el-bienestar-estudiantil-a-traves-de-servicios-integrales-de-orientacion-psicopedagogica/) 🤖
+- **Universidad Antonio Ruiz de Montoya**: [Psychological & psychopedagogical support (SAPP)](https://www.uarm.edu.pe/estudiantes/servicio-de-apoyo-psicologico-y-psicopedagogico-sapp/) 🤖
 - **Universidad Católica Los Ángeles de Chimbote**: [Counselling (Servicio Psicopedagógico)](https://www.uladech.edu.pe/servicios/bienestar-universitario/servicio-psicopedagogico/) 🤖
 - **Universidad Continental**: [Psychological counselling](https://estudiantes.ucontinental.edu.pe/oficinas/bienestar-estudiantil/centro-de-atencion-psicologica/) 🤖
+- **Universidad Femenina del Sagrado Corazón**: [Psychological counselling (Consejería Psicológica)](https://unife.edu.pe/vida-universitaria/centro-de-orientacion/) 🤖
 - **Universidad María Auxiliadora**: [Counselling (Consejería Psicológica)](https://uma.edu.pe/bienestar-universitario/) 🤖
 - **Universidad Nacional de San Antonio Abad del Cusco**: [Pharmacy service (Servicio de Farmacia)](https://www.unsaac.edu.pe/centro-universitario-de-salud/) 🤖
+- **Universidad Nacional de Tumbes**: [Psychology and study support (Psicopedagogía)](https://untumbes.edu.pe/bienestaruniversitario/view_content.php?l=17&m=253&c=846) 🤖
 - **Universidad Privada Antenor Orrego**: [Lab tests for new students (Análisis gratuitos)](https://upao.edu.pe/pregrado/bienestar-universitario/servicios-de-salud/) 🤖, [Medicines (Botiquín Universitario)](https://upao.edu.pe/pregrado/bienestar-universitario/servicios-de-salud/) 🤖
 - **Universidad Privada San Juan Bautista**: [Psychological counselling (Psiconet)](https://www.upsjb.edu.pe/vida-universitaria/direccion-acompanamiento-bienestar-estudiante/) 🤖
-- **Universidad Ricardo Palma**: [Medical centre care (Centro Médico URP)](https://www.urp.edu.pe/oficinas/oficina-de-bienestar-universitario/) 🤖
+- **Universidad Ricardo Palma**: [Medical centre care (Centro Médico URP)](https://www.urp.edu.pe/oficinas/oficina-de-bienestar-universitario/) 🤖, [Psychological counselling (Servicio de Psicología)](https://www.urp.edu.pe/oficinas/oficina-de-bienestar-universitario/) 🤖
 - **Universidad Señor de Sipán**: [Accident insurance (Seguro de Accidentes Personales)](https://www.uss.edu.pe/acompanamiento-estudiante) 🤖
+- **Universidad Tecnológica del Peru**: [Psychological counselling (Citas Psicológicas)](https://www.utp.edu.pe/consejeria-estudiantil) 🤖
+- **University of Engineering and Technology**: [Psychological counselling (Programa Salud Integral)](https://bienestarestudiantil.utec.edu.pe/programa-salud-mental) 🤖
 
 ## Philippines · 17 schools
 
@@ -2283,6 +2302,18 @@
 ## Syria · 1 school
 
 - **Ittihad Private University**: [On-campus medical clinic (العيادة الطبية)](https://www.ipu.edu.sy/?page=category&category_id=29&lang=ar) 🤖
+
+## Taiwan · 9 schools
+
+- **Feng Chia University**: [Psychological counselling (諮商輔導中心)](https://student.fcu.edu.tw/counseling-intro/) 🤖
+- **National Cheng Kung University**: [Psychological counselling (心理健康與諮商輔導)](https://counseling-osa.ncku.edu.tw/p/412-1050-25525.php?Lang=zh-tw) 🤖
+- **National Chengchi University**: [Psychological counselling (身心健康中心)](https://oic.nccu.edu.tw/Post/905) 🤖
+- **National Kaohsiung University of Science and Technology**: [Psychological counselling (個別心理諮商)](https://osa.nkust.edu.tw/p/412-1154-10561.php?Lang=zh-tw) 🤖
+- **National Taiwan Ocean University**: [Psychological counselling (個別諮商)](https://r022.ntou.edu.tw/p/404-1023-43913.php?Lang=zh-tw) 🤖
+- **National Taiwan University**: [Counselling and psychological tests](https://scc_osa.ntu.edu.tw/Services) 🤖
+- **National Taiwan University of Arts**: [Counselling and psychological tests](https://osa.ntua.edu.tw/article.aspx?category=207) 🤖
+- **Taipei National University of the Arts**: [Psychological counselling (個別心理諮商)](https://consultant.tnua.edu.tw/individual-consultation-appointment-method/) 🤖
+- **Yuan Ze University**: [Counselling and psychological tests](https://www.yzu.edu.tw/admin/st/index.php/tw/component/content/article/540-2016-05-20-06-42-36?Itemid=661&catid=70) 🤖
 
 ## Tanzania · 3 schools
 

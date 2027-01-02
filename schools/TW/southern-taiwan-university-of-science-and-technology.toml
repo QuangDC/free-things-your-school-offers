@@ -1,0 +1,15 @@
+name = "Southern Taiwan University of Science and Technology"
+local_name = "南臺科技大學"
+country = "TW"
+website = "https://www.stust.edu.tw/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 cloud collaboration suite with Office apps and SharePoint."
+who = "STUST students and staff"
+how = "Sign in via the Library & Information Services Microsoft 365 link using student_id@office.stust.edu.tw."
+limits = "The desktop apps stop when you graduate."
+source = "https://net.lis.stust.edu.tw/office365/"
+checked = 2027-01-02
+found_by = "script"

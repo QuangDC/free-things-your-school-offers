@@ -1,0 +1,13 @@
+name = "Delta University for Science and Technology"
+local_name = "جامعة الدلتا للعلوم والتكنولوجيا"
+country = "EG"
+website = "https://www.deltauniv.edu.eg"
+
+[[offers]]
+name = "Counselling and psychological support unit"
+category = "health"
+summary = "Confidential individual and group psychological counselling and support sessions for students."
+who = "Delta University students"
+source = "https://new.deltauniv.edu.eg/EN/Page/counselling-and-psychological-support-unit/index"
+checked = 2027-01-02
+found_by = "script"

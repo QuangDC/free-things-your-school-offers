@@ -1,0 +1,15 @@
+name = "National Formosa University"
+local_name = "國立虎尾科技大學"
+country = "TW"
+website = "http://www.nfu.edu.tw/main.php"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 desktop and mobile Office apps installable on up to 5 devices (PC, laptop, Mac, iPad, phone)."
+who = "NFU students and staff"
+how = "Sign in with your university Microsoft account."
+limits = "Up to 5 devices."
+source = "https://cc.nfu.edu.tw/zh_tw/services/systemdev/%E8%99%8E%E5%B0%BE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8Microsoft-365-Education-A3%E6%9C%8D%E5%8B%99%E8%AA%AA%E6%98%8E-6809124"
+checked = 2027-01-02
+found_by = "script"

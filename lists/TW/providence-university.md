@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Providence University (靜宜大學)
 
-**1 offer** · [School website](https://www.pu.edu.tw/) · [All schools in Taiwan](../TW.md) · [Edit this school](../../schools/TW/providence-university.toml)
+**2 offers** · [School website](https://www.pu.edu.tw/) · [All schools in Taiwan](../TW.md) · [Edit this school](../../schools/TW/providence-university.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://oits.pu.edu.tw/p/406-1002-2625,r52.php?Lang=zh-tw)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://oits.pu.edu.tw/p/406-1002-2625,r52.php?Lang=zh-tw)**: Cross-platform Microsoft 365 including offline Office apps on up to 5 devices (Windows, Mac, iOS, Android). Up to 5 devices; sign in again every 6 months. Sign in to Microsoft 365 with your campus Microsoft account and password. *For: PU students and staff.* Checked 2027-01-02 ❔ 🤖
 
 ## Books and library · 1
 

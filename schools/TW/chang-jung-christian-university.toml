@@ -1,0 +1,15 @@
+name = "Chang Jung Christian University"
+local_name = "長榮大學"
+country = "TW"
+website = "http://www.cjcu.edu.tw"
+
+[[offers]]
+name = "Microsoft 365 online"
+category = "software"
+summary = "Free web-based Microsoft 365 including Office Online, Outlook Web App, SharePoint Online and Teams."
+who = "Enrolled CJCU students and staff"
+how = "Sign in at https://www.office.com/ using student_id@o365.cjcu.edu.tw and your student system password."
+limits = "Browser only."
+source = "https://dweb.cjcu.edu.tw/center/article/3703"
+checked = 2027-01-02
+found_by = "script"

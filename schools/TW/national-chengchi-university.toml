@@ -1,0 +1,15 @@
+name = "National Chengchi University"
+local_name = "國立政治大學"
+country = "TW"
+website = "https://www.nccu.edu.tw/index.php?Lang=en"
+
+[[offers]]
+name = "Psychological counselling (身心健康中心)"
+category = "health"
+summary = "Free 50-minute individual psychological counselling sessions at the Health and Wellness Center."
+who = "Enrolled NCCU students and staff"
+how = "Book an intake online or visit the Health and Wellness Center counter (3F, No. 117, Sec. 2, Zhinan Rd.)."
+limits = "50 minutes per session."
+source = "https://oic.nccu.edu.tw/Post/905"
+checked = 2027-01-02
+found_by = "script"

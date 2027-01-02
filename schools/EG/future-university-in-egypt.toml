@@ -1,0 +1,26 @@
+name = "Future University in Egypt"
+local_name = "جامعة المستقبل في مصر"
+country = "EG"
+website = "http://www.fue.edu.eg/"
+
+[[offers]]
+name = "Psychological counselling & therapy"
+category = "health"
+summary = "Confidential individual and group therapy (4–10 students, ~90 min/week), crisis support and psychological evaluations."
+who = "FUE students"
+how = "Contact the Psychological Health & Human Development Center at 16383 (ext. 1160 or 1161)."
+limits = "Group therapy: about 90 minutes once a week."
+source = "https://www.fue.edu.eg/facilities/psychological_center"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "University clinic"
+category = "health"
+summary = "Checkups, emergency treatment, prescriptions, ideal weight counselling, hospital referrals and daily emergency ambulance."
+who = "FUE students and university members"
+how = "Visit the clinic on the 1st floor of the Services Building."
+limits = "Open 9:30–16:30 daily, except Fridays and Saturdays; ambulance available daily."
+source = "https://www.fue.edu.eg/facilities/medical_care_and_clinic"
+checked = 2027-01-02
+found_by = "script"

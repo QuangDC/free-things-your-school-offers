@@ -1,0 +1,14 @@
+name = "National Pingtung University"
+local_name = "國立屏東大學"
+country = "TW"
+website = "http://www.nptu.edu.tw/"
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "MATLAB and Simulink with MATLAB Online, the phone app, 5 GB of MATLAB Drive and online courses."
+who = "NPTU students and staff"
+how = "Register on MathWorks with your NPTU email and follow the Computer Center MATLAB guide."
+source = "https://cnc.nptu.edu.tw/p/412-1007-13446.php?Lang=zh-tw"
+checked = 2027-01-02
+found_by = "script"

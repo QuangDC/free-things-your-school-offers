@@ -1,0 +1,37 @@
+name = "National Changhua University of Education"
+local_name = "國立彰化師範大學"
+country = "TW"
+website = "https://www.ncue.edu.tw/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps for browser, computer, tablet and phone."
+who = "Enrolled NCUE students and staff"
+how = "Sign in with your assigned student_id@mail.ncue.edu.tw account (no separate application)."
+limits = "The account is deleted when you leave."
+source = "https://www.ncue.edu.tw/p/404-1000-23509.php?Lang=zh-tw"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "SAS 9.4 statistics software for your own computer."
+who = "NCUE students and staff"
+how = "Sign in with your school Microsoft account to download it, then get the licence file from the software portal."
+limits = "The licence file needs the campus network or the VPN."
+source = "https://olis.ncue.edu.tw/ct.asp?xItem=7817&ctNode=1234&mp=1"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB, SPSS and Adobe in the cloud"
+category = "software"
+summary = "Use MATLAB, SPSS 20 and older Adobe programs in your browser on the university's cloud platform."
+who = "NCUE students and staff"
+how = "Log in at https://citrix.ncue.edu.tw/ using your student ID and course-selection password."
+limits = "No download; a limited number of people at the same time. Save files to your own computer."
+source = "https://olis.ncue.edu.tw/ct.asp?xItem=7817&ctNode=1234&mp=1"
+checked = 2027-01-02
+found_by = "script"

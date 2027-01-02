@@ -1,0 +1,15 @@
+name = "New Giza University"
+local_name = "جامعة نيو جيزة"
+country = "EG"
+website = "https://ngu.edu.eg/"
+
+[[offers]]
+name = "Counselling (Office of Student Support)"
+category = "health"
+summary = "Free short-term confidential one-on-one support on Microsoft Teams or on campus, plus emergency screening and disability support."
+who = "NGU students"
+how = "Email studentsupport@ngu.edu.eg or visit Room C-G.8, Building C."
+limits = "First session 45 minutes, then 30 minutes; Sun, Tue and Wed 10:00-15:00."
+source = "https://ngu.edu.eg/ng-students/office-of-student-support/"
+checked = 2027-01-02
+found_by = "script"

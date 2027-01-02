@@ -1,0 +1,15 @@
+name = "National Taitung University"
+local_name = "國立臺東大學"
+country = "TW"
+website = "http://www.nttu.edu.tw/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 Education installable on up to 5 devices."
+who = "Enrolled NTTU students and full-time staff"
+how = "Sign in at https://portal.office.com/account/ with student_id@m365.nttu.edu.tw."
+limits = "Up to 5 devices. Not for summer master's programmes."
+source = "https://nlib.nttu.edu.tw/p/404-1006-154066.php?Lang=zh-tw"
+checked = 2027-01-02
+found_by = "script"

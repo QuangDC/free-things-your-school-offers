@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-359 offers · 297 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+361 offers · 299 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -296,6 +296,10 @@
 
 - **Universidad Iberoamericana**: [Canva for Education](https://www.unibe.edu.do/direccion-de-tecnologias-de-la-informacion-y-la-comunicacion-tic/) 🤖
 
+## Egypt · 1 school
+
+- **American University in Cairo**: [Adobe Creative Cloud by remote access](https://www.aucegypt.edu/digital-transformation/software-solutions) 🤖
+
 ## France · 1 school
 
 - **Esmod**: [Adobe Creative Cloud](https://www.esmod.com/en/schools/student-life/) 🤖
@@ -360,9 +364,10 @@
 
 - **University of Fribourg**: [Adobe Express](https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html) 🤖
 
-## Taiwan · 1 school
+## Taiwan · 2 schools
 
 - **I-Shou University**: [Adobe Firefly](https://www.isu.edu.tw/page/mQVguHhVcYD6) 🤖, [Adobe Creative Cloud](https://www.isu.edu.tw/page/mQVguHhVcYD6) 🤖
+- **National Changhua University of Education**: [MATLAB, SPSS and Adobe in the cloud](https://olis.ncue.edu.tw/ct.asp?xItem=7817&ctNode=1234&mp=1) 🤖
 
 ## Thailand · 6 schools
 

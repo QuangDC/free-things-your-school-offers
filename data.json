@@ -32112,6 +32112,94 @@
     "groups": [
      "ai-tools"
     ]
+   },
+   {
+    "name": "Microsoft 365 and Windows",
+    "category": "software",
+    "summary": "Free Microsoft 365 (full Word, Excel, PowerPoint, Teams, OneDrive), Windows 10 Education and Azure Dev Tools for Teaching.",
+    "who": "AUC students and staff",
+    "how": "Sign in to the Microsoft 365 portal using your AUC email credentials.",
+    "source": "https://www.aucegypt.edu/digital-transformation/software-solutions",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB and Simulink",
+    "category": "software",
+    "summary": "Free campus-wide MATLAB, Simulink and 88 toolboxes for installation on university and personal computers.",
+    "who": "AUC students and staff",
+    "how": "Sign in at MathWorks.com with your AUC account to download.",
+    "source": "https://www.aucegypt.edu/digital-transformation/software-solutions",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SentinelOne antivirus",
+    "category": "software",
+    "summary": "Free SentinelOne antivirus software to protect personal PCs and laptops against viruses and malware.",
+    "who": "Enrolled AUC students and staff",
+    "how": "Submit an installation request ticket on the AUC IT Self-Service portal.",
+    "source": "https://www.aucegypt.edu/digital-transformation/software-solutions",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Adobe Creative Cloud by remote access",
+    "category": "software",
+    "summary": "Use Adobe Creative Cloud on AUC lab computers from your own computer.",
+    "who": "AUC students",
+    "how": "Connect remotely to AUC lab machines via the IT software solutions page.",
+    "limits": "Remote access only.",
+    "source": "https://www.aucegypt.edu/digital-transformation/software-solutions",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "design-media"
+    ]
+   },
+   {
+    "name": "Counselling (SCS)",
+    "category": "health",
+    "summary": "Strictly confidential weekly individual and group counselling for academic, emotional, relationship and cultural adjustment concerns.",
+    "who": "AUC students",
+    "how": "Walk in, email studentwellbeing@aucegypt.edu, or book via the link on the SCS page.",
+    "limits": "Cancel if you cannot come: from the second missed appointment you pay EGP 500 to 5,000.",
+    "source": "https://www.aucegypt.edu/student-life/well-being/counseling-center",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -32142,6 +32230,227 @@
   ]
  },
  {
+  "file": "schools/EG/delta-university-for-science-and-technology.toml",
+  "name": "Delta University for Science and Technology",
+  "local_name": "جامعة الدلتا للعلوم والتكنولوجيا",
+  "country": "EG",
+  "website": "https://www.deltauniv.edu.eg",
+  "offers": [
+   {
+    "name": "Counselling and psychological support unit",
+    "category": "health",
+    "summary": "Confidential individual and group psychological counselling and support sessions for students.",
+    "who": "Delta University students",
+    "source": "https://new.deltauniv.edu.eg/EN/Page/counselling-and-psychological-support-unit/index",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/EG/egypt-university-of-informatics.toml",
+  "name": "Egypt University of Informatics",
+  "local_name": "جامعة مصر للمعلوماتية",
+  "country": "EG",
+  "website": "https://eui.edu.eg",
+  "offers": [
+   {
+    "name": "Counselling and psychological support",
+    "category": "health",
+    "summary": "Confidential one-to-one support sessions with a trained professional.",
+    "who": "EUI students",
+    "how": "Contact the EUI Department of Student Life (hotline 15702).",
+    "source": "https://eui.edu.eg/wellbeing",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/EG/future-university-in-egypt.toml",
+  "name": "Future University in Egypt",
+  "local_name": "جامعة المستقبل في مصر",
+  "country": "EG",
+  "website": "http://www.fue.edu.eg/",
+  "offers": [
+   {
+    "name": "Psychological counselling & therapy",
+    "category": "health",
+    "summary": "Confidential individual and group therapy (4–10 students, ~90 min/week), crisis support and psychological evaluations.",
+    "who": "FUE students",
+    "how": "Contact the Psychological Health & Human Development Center at 16383 (ext. 1160 or 1161).",
+    "limits": "Group therapy: about 90 minutes once a week.",
+    "source": "https://www.fue.edu.eg/facilities/psychological_center",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "University clinic",
+    "category": "health",
+    "summary": "Checkups, emergency treatment, prescriptions, ideal weight counselling, hospital referrals and daily emergency ambulance.",
+    "who": "FUE students and university members",
+    "how": "Visit the clinic on the 1st floor of the Services Building.",
+    "limits": "Open 9:30–16:30 daily, except Fridays and Saturdays; ambulance available daily.",
+    "source": "https://www.fue.edu.eg/facilities/medical_care_and_clinic",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/EG/german-university-in-cairo.toml",
+  "name": "German University in Cairo",
+  "local_name": "الجامعة الألمانية بالقاهرة",
+  "country": "EG",
+  "website": "https://guc.edu.eg/",
+  "offers": [
+   {
+    "name": "Campus health clinic",
+    "category": "health",
+    "summary": "Emergency medical treatment, advice, ideal weight counselling and nutritional workshops for the GUC community.",
+    "who": "All GUC students and staff",
+    "how": "Visit the clinic on the ground floor of B1 Building (ext. 162).",
+    "limits": "Open daily 8:30–18:00 except Fridays.",
+    "source": "https://www.guc.edu.eg/en/facilities_services/health_clinic.aspx",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/EG/misr-university-for-science-and-technology.toml",
+  "name": "Misr University for Science and Technology",
+  "local_name": "جامعة مصر للعلوم والتكنولوجيا",
+  "country": "EG",
+  "website": "http://www.must.edu.eg/",
+  "offers": [
+   {
+    "name": "Psychological support centre",
+    "category": "health",
+    "summary": "Free counselling, mental health and special needs support.",
+    "who": "MUST students (and students from other universities)",
+    "how": "Visit Mass Communication Building, 3rd floor, Room 348, call ext. 5938, or email psychological@must.edu.eg.",
+    "source": "https://must.edu.eg/students-zone/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Sexual and reproductive health service",
+    "category": "health",
+    "summary": "Free confidential sexual and reproductive health care, information and education services for students.",
+    "who": "MUST students (and students from other universities)",
+    "how": "Access through MUST student health services.",
+    "limits": "Some clinic treatments cost money.",
+    "source": "https://must.edu.eg/students-zone/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/EG/new-giza-university.toml",
+  "name": "New Giza University",
+  "local_name": "جامعة نيو جيزة",
+  "country": "EG",
+  "website": "https://ngu.edu.eg/",
+  "offers": [
+   {
+    "name": "Counselling (Office of Student Support)",
+    "category": "health",
+    "summary": "Free short-term confidential one-on-one support on Microsoft Teams or on campus, plus emergency screening and disability support.",
+    "who": "NGU students",
+    "how": "Email studentsupport@ngu.edu.eg or visit Room C-G.8, Building C.",
+    "limits": "First session 45 minutes, then 30 minutes; Sun, Tue and Wed 10:00-15:00.",
+    "source": "https://ngu.edu.eg/ng-students/office-of-student-support/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/EG/nile-university.toml",
+  "name": "Nile University",
+  "local_name": "جامعة النيل",
+  "country": "EG",
+  "website": "https://www.nu.edu.eg/index.php",
+  "offers": [
+   {
+    "name": "Campus clinic",
+    "category": "health",
+    "summary": "First-aid, emergency treatment of accidental injuries, basic medicines and hospital transfer by qualified doctors and nurses.",
+    "who": "All Nile University community members",
+    "how": "Visit the clinic on the ground floor of the UB2 Building.",
+    "limits": "Open daily 9:00–22:00, except Fridays 9:00–16:00.",
+    "source": "https://nu.edu.eg/students/services-facilities/health-service",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/EG/zewail-city-of-science-technology-and-innovation.toml",
   "name": "Zewail City of Science, Technology and Innovation",
   "local_name": "مدينة زويل للعلوم والتكنولوجيا",
@@ -32164,6 +32473,40 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "Mental health & wellness counselling",
+    "category": "health",
+    "summary": "Confidential individual and group counselling for depression, anxiety, relationships and student well-being.",
+    "who": "Zewail City students",
+    "how": "Contact the Student Wellness and Mental Health Unit on campus.",
+    "source": "https://www.zewailcity.edu.eg/mental-health-and-wellness",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Internal shuttle bus",
+    "category": "transport",
+    "summary": "Free shuttle bus operating within Zewail City premises for students and dorm residents.",
+    "who": "Zewail City students and dorm residents",
+    "how": "Board the internal shuttle within Zewail City campus/dorms.",
+    "source": "https://www.zewailcity.edu.eg/dorms",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -78071,6 +78414,32 @@
   ]
  },
  {
+  "file": "schools/PE/national-university-of-callao.toml",
+  "name": "National University of Callao",
+  "local_name": "Universidad Nacional del Callao",
+  "country": "PE",
+  "website": "http://www.unac.edu.pe/",
+  "offers": [
+   {
+    "name": "Psychology and study support (Psicología)",
+    "category": "health",
+    "summary": "Evaluations, diagnostics, counselling and psychological guidance for emotional, stress, mood and academic issues.",
+    "who": "UNAC students",
+    "how": "Visit the Psychology & Psychopedagogy service under the Directorate of University Wellbeing.",
+    "source": "https://dbu.unac.edu.pe/srvicio-de-spicologia-y-psicopedadogia/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PE/national-university-of-music.toml",
   "name": "National University of Music",
   "country": "PE",
@@ -78097,6 +78466,58 @@
   ]
  },
  {
+  "file": "schools/PE/pedro-ruiz-gallo-national-university.toml",
+  "name": "Pedro Ruiz Gallo National University",
+  "local_name": "Universidad Nacional Pedro Ruiz Gallo",
+  "country": "PE",
+  "website": "http://www.unprg.edu.pe/",
+  "offers": [
+   {
+    "name": "Dining hall (Comedor Universitario)",
+    "category": "food",
+    "summary": "Free breakfast, lunch and dinner for selected students.",
+    "who": "Students chosen because they need it most",
+    "limits": "During term only; about 756 places.",
+    "source": "https://www.unprg.edu.pe/univ/portal/noticia_2150",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "food"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PE/peruvian-university-of-applied-sciences.toml",
+  "name": "Peruvian University of Applied Sciences",
+  "local_name": "Universidad Peruana de Ciencias Aplicadas",
+  "country": "PE",
+  "website": "https://www.upc.edu.pe/",
+  "offers": [
+   {
+    "name": "Psychopedagogical guidance (Orientación Psicopedagógica)",
+    "category": "health",
+    "summary": "Free individual and group psychopedagogical guidance, vocational orientation, mental health guides and well-being workshops, in person and online.",
+    "who": "UPC students",
+    "how": "Access through UPC student wellbeing and institutional channels.",
+    "source": "https://noticias.upc.edu.pe/2026/02/09/upc-fortalece-el-bienestar-estudiantil-a-traves-de-servicios-integrales-de-orientacion-psicopedagogica/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PE/private-university-of-the-north.toml",
   "name": "Private University of the North",
   "local_name": "Universidad Privada del Norte",
@@ -78118,6 +78539,32 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PE/universidad-antonio-ruiz-de-montoya.toml",
+  "name": "Universidad Antonio Ruiz de Montoya",
+  "country": "PE",
+  "website": "http://www.uarm.edu.pe/",
+  "offers": [
+   {
+    "name": "Psychological & psychopedagogical support (SAPP)",
+    "category": "health",
+    "summary": "Individual and group counselling, triage/screening, support groups and wellbeing workshops for students.",
+    "who": "UARM students",
+    "how": "Email sapp@uarm.pe to request support from SAPP.",
+    "limits": "Mon-Fri 8:00-20:00. Long-term therapy is with partner clinics and costs a reduced fee.",
+    "source": "https://www.uarm.edu.pe/estudiantes/servicio-de-apoyo-psicologico-y-psicopedagogico-sapp/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -78242,6 +78689,31 @@
   ]
  },
  {
+  "file": "schools/PE/universidad-femenina-del-sagrado-corazon.toml",
+  "name": "Universidad Femenina del Sagrado Corazón",
+  "country": "PE",
+  "website": "http://www.unife.edu.pe/",
+  "offers": [
+   {
+    "name": "Psychological counselling (Consejería Psicológica)",
+    "category": "health",
+    "summary": "Confidential emotional support and counselling for crisis moments, family or academic difficulties.",
+    "who": "UNIFÉ students",
+    "how": "Request an appointment through the UNIFÉ Guidance Center (COE).",
+    "source": "https://unife.edu.pe/vida-universitaria/centro-de-orientacion/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/PE/universidad-maria-auxiliadora.toml",
   "name": "Universidad María Auxiliadora",
   "country": "PE",
@@ -78285,6 +78757,31 @@
     "link": {
      "result": "free",
      "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PE/universidad-nacional-de-tumbes.toml",
+  "name": "Universidad Nacional de Tumbes",
+  "country": "PE",
+  "website": "http://www.untumbes.edu.pe/",
+  "offers": [
+   {
+    "name": "Psychology and study support (Psicopedagogía)",
+    "category": "health",
+    "summary": "Free psychological and study support.",
+    "who": "UNTUMBES students",
+    "how": "Access through the Directorate of University Wellbeing.",
+    "source": "https://untumbes.edu.pe/bienestaruniversitario/view_content.php?l=17&m=253&c=846",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -78385,6 +78882,24 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Psychological counselling (Servicio de Psicología)",
+    "category": "health",
+    "summary": "Free psychological counselling service run by the Office of University Wellbeing medical center.",
+    "who": "URP students and staff",
+    "how": "Visit the Medical Department on campus (in front of the Faculty of Human Medicine).",
+    "limits": "Psychology hours: Mon 8:00–12:00, Tue & Thu 16:00–19:00.",
+    "source": "https://www.urp.edu.pe/oficinas/oficina-de-bienestar-universitario/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -78470,6 +78985,49 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Psychological counselling (Citas Psicológicas)",
+    "category": "health",
+    "summary": "One-on-one psycho-emotional counselling and guidance for emotional, vocational, social, academic and family topics.",
+    "who": "UTP students",
+    "how": "Book through the UTP Consejería Estudiantil portal.",
+    "source": "https://www.utp.edu.pe/consejeria-estudiantil",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/PE/university-of-engineering-and-technology.toml",
+  "name": "University of Engineering and Technology",
+  "local_name": "Universidad de Ingeniería y Tecnología",
+  "country": "PE",
+  "website": "http://www.utec.edu.pe/",
+  "offers": [
+   {
+    "name": "Psychological counselling (Programa Salud Integral)",
+    "category": "health",
+    "summary": "Student psychological appointments run by the Student Wellbeing team as part of the Integral Health Program.",
+    "who": "UTEC students",
+    "how": "Book an appointment via the link on the Student Wellbeing Integral Health Program page.",
+    "source": "https://bienestarestudiantil.utec.edu.pe/programa-salud-mental",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -90037,6 +90595,33 @@
   ]
  },
  {
+  "file": "schools/TW/chang-jung-christian-university.toml",
+  "name": "Chang Jung Christian University",
+  "local_name": "長榮大學",
+  "country": "TW",
+  "website": "http://www.cjcu.edu.tw",
+  "offers": [
+   {
+    "name": "Microsoft 365 online",
+    "category": "software",
+    "summary": "Free web-based Microsoft 365 including Office Online, Outlook Web App, SharePoint Online and Teams.",
+    "who": "Enrolled CJCU students and staff",
+    "how": "Sign in at https://www.office.com/ using student_id@o365.cjcu.edu.tw and your student system password.",
+    "limits": "Browser only.",
+    "source": "https://dweb.cjcu.edu.tw/center/article/3703",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TW/chung-hua-university.toml",
   "name": "Chung Hua University",
   "local_name": "中華大學",
@@ -90058,6 +90643,112 @@
     },
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "Microsoft Office and Windows",
+    "category": "software",
+    "summary": "Microsoft Office and Windows to download.",
+    "who": "CHU students and staff",
+    "how": "Sign in at download.chu.edu.tw with your student ID and campus portal password.",
+    "source": "https://lis.chu.edu.tw/p/404-1052-9211.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/chung-shan-medical-university.toml",
+  "name": "Chung Shan Medical University",
+  "local_name": "中山醫學大學",
+  "country": "TW",
+  "website": "http://www.csmu.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 suite including Word, Excel, PowerPoint, Teams, Outlook and OneDrive.",
+    "who": "All CSMU students",
+    "how": "Install the Microsoft 365 apps and sign in with your university M365 account.",
+    "source": "https://cc.csmu.edu.tw/p/412-1028-4227.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB for your own computer.",
+    "who": "CSMU students with a university email address",
+    "how": "Register on the MathWorks website using your CSMU email to download MATLAB.",
+    "source": "https://cc.csmu.edu.tw/p/412-1028-4227.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "SAS",
+    "category": "software",
+    "summary": "SAS statistics software for your own computer.",
+    "who": "CSMU students",
+    "how": "Log in to the Student Information System -> Personal Data -> Licensed Software Download -> SAS.",
+    "limits": "Does not run on Macs with an M chip.",
+    "source": "https://cc.csmu.edu.tw/p/412-1028-4227.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/chung-yuan-christian-university.toml",
+  "name": "Chung Yuan Christian University",
+  "local_name": "中原大學",
+  "country": "TW",
+  "website": "http://www.cycu.edu.tw",
+  "offers": [
+   {
+    "name": "Microsoft 365 online",
+    "category": "software",
+    "summary": "Web-based Microsoft 365 (Word, Excel, PowerPoint, Teams) and 1 TB OneDrive cloud storage.",
+    "who": "Enrolled CYCU students and staff",
+    "how": "Sign in at https://www.office.com using student_id@o365st.cycu.edu.tw.",
+    "limits": "Browser only. Ends when you leave.",
+    "source": "https://it.cycu.edu.tw/%E6%9C%8D%E5%8B%99%E9%A0%85%E7%9B%AE/%E8%B3%87%E8%A8%8A%E6%9C%8D%E5%8B%99/%E5%BE%AE%E8%BB%9Foffice365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -90137,6 +90828,67 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Psychological counselling (諮商輔導中心)",
+    "category": "health",
+    "summary": "Confidential one-on-one psychological counselling for personal, academic, family and relationship concerns.",
+    "who": "All FCU students",
+    "how": "Book an initial 15–20 minute intake online via MyFCU -> Campus Life -> Counselling Application.",
+    "source": "https://student.fcu.edu.tw/counseling-intro/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Laptop loan (筆記型電腦借用)",
+    "category": "hardware",
+    "summary": "Laptop loans for personal study under the Student Study Support program; remaining units open to other students.",
+    "who": "Students who get study support first; other students if laptops are left",
+    "how": "Apply via MyFCU -> Campus Resources -> Learning Spaces -> Equipment Loan Application.",
+    "limits": "For your own study only; you pay for loss or damage.",
+    "source": "https://student.fcu.edu.tw/assistance/%E5%AE%89%E5%AE%9A%E5%B0%B1%E5%AD%B8%E7%AD%86%E8%A8%98%E5%9E%8B%E9%9B%BB%E8%85%A6%E5%80%9F%E7%94%A8%E7%94%B3%E8%AB%8B/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/hungkuang-university.toml",
+  "name": "Hungkuang University",
+  "local_name": "弘光科技大學",
+  "country": "TW",
+  "website": "http://www.hk.edu.tw/main.php",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Campus Microsoft 365 account for web and cloud Office tools.",
+    "who": "HK students and staff",
+    "how": "Sign in at https://portal.office.com/ with student_id@uspace.hk.edu.tw and your student portal password.",
+    "source": "https://www.hk.edu.tw/%E5%BC%98%E5%85%89microsoft365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -90199,6 +90951,24 @@
     "groups": [
      "design-media"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Outlook, Access, OneNote and Publisher for computer, tablet and phone.",
+    "who": "ISU students and staff",
+    "how": "Sign in to Microsoft 365 using your student_id@cloud.isu.edu.tw account.",
+    "limits": "Up to 5 devices; go online at least every 30 days.",
+    "source": "https://olis.isu.edu.tw/page/%E8%B3%87%E8%A8%8A%E8%BB%9F%E9%AB%94-eeknS6lknBJI",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -90252,6 +91022,179 @@
     },
     "groups": [
      "writing-languages-humanities"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/ming-chi-university-of-technology.toml",
+  "name": "Ming Chi University of Technology",
+  "local_name": "明志科技大學",
+  "country": "TW",
+  "website": "http://www.mcut.edu.tw",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Outlook, OneNote, Forms and Teams for computer, phone and browser.",
+    "who": "Enrolled MCUT students and staff",
+    "how": "Sign in at https://portal.office.com/ with student_id@o365.mcut.edu.tw and your campus portal password.",
+    "limits": "Up to 5 computers; stops while you are on leave.",
+    "source": "https://lis.mcut.edu.tw/p/412-1013-7420.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-changhua-university-of-education.toml",
+  "name": "National Changhua University of Education",
+  "local_name": "國立彰化師範大學",
+  "country": "TW",
+  "website": "https://www.ncue.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps for browser, computer, tablet and phone.",
+    "who": "Enrolled NCUE students and staff",
+    "how": "Sign in with your assigned student_id@mail.ncue.edu.tw account (no separate application).",
+    "limits": "The account is deleted when you leave.",
+    "source": "https://www.ncue.edu.tw/p/404-1000-23509.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "SAS",
+    "category": "software",
+    "summary": "SAS 9.4 statistics software for your own computer.",
+    "who": "NCUE students and staff",
+    "how": "Sign in with your school Microsoft account to download it, then get the licence file from the software portal.",
+    "limits": "The licence file needs the campus network or the VPN.",
+    "source": "https://olis.ncue.edu.tw/ct.asp?xItem=7817&ctNode=1234&mp=1",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "MATLAB, SPSS and Adobe in the cloud",
+    "category": "software",
+    "summary": "Use MATLAB, SPSS 20 and older Adobe programs in your browser on the university's cloud platform.",
+    "who": "NCUE students and staff",
+    "how": "Log in at https://citrix.ncue.edu.tw/ using your student ID and course-selection password.",
+    "limits": "No download; a limited number of people at the same time. Save files to your own computer.",
+    "source": "https://olis.ncue.edu.tw/ct.asp?xItem=7817&ctNode=1234&mp=1",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "design-media",
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-cheng-kung-university.toml",
+  "name": "National Cheng Kung University",
+  "local_name": "國立成功大學",
+  "country": "TW",
+  "website": "https://www.ncku.edu.tw/",
+  "offers": [
+   {
+    "name": "Psychological counselling (心理健康與諮商輔導)",
+    "category": "health",
+    "summary": "Individual counselling and psychological consultation services at the Kuang-Fu campus.",
+    "who": "NCKU students",
+    "how": "Apply through the Office of Student Affairs counselling service system after reading the service guidelines.",
+    "limits": "Usually 6 weekly sessions of 50 minutes, once per semester.",
+    "source": "https://counseling-osa.ncku.edu.tw/p/412-1050-25525.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-chengchi-university.toml",
+  "name": "National Chengchi University",
+  "local_name": "國立政治大學",
+  "country": "TW",
+  "website": "https://www.nccu.edu.tw/index.php?Lang=en",
+  "offers": [
+   {
+    "name": "Psychological counselling (身心健康中心)",
+    "category": "health",
+    "summary": "Free 50-minute individual psychological counselling sessions at the Health and Wellness Center.",
+    "who": "Enrolled NCCU students and staff",
+    "how": "Book an intake online or visit the Health and Wellness Center counter (3F, No. 117, Sec. 2, Zhinan Rd.).",
+    "limits": "50 minutes per session.",
+    "source": "https://oic.nccu.edu.tw/Post/905",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-chi-nan-university.toml",
+  "name": "National Chi Nan University",
+  "local_name": "國立暨南國際大學",
+  "country": "TW",
+  "website": "https://www.ncnu.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 desktop and cloud apps (Word, Excel, PowerPoint), Windows 11 Education upgrade and Minecraft Education Edition.",
+    "who": "Enrolled NCNU students and faculty",
+    "how": "Register on Microsoft's site with your @ncnu.edu.tw email; the desktop apps are added within a week.",
+    "limits": "Ends when you leave.",
+    "source": "https://cc.ncnu.edu.tw/p/406-1001-20519,r44.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -90371,6 +91314,492 @@
   ]
  },
  {
+  "file": "schools/TW/national-dong-hwa-university.toml",
+  "name": "National Dong Hwa University",
+  "local_name": "國立東華大學",
+  "country": "TW",
+  "website": "https://www.ndhu.edu.tw",
+  "offers": [
+   {
+    "name": "Windows, Office and Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Windows 10/11, Office 2016/2019/2021 and online Microsoft 365 for installation on personal computers.",
+    "who": "Enrolled NDHU students and current faculty/staff",
+    "how": "Download from the Library and Information Center portal; turn on Microsoft 365 there too.",
+    "limits": "Download on campus or through the VPN. Remove the software when you leave.",
+    "source": "https://inc.ndhu.edu.tw/p/412-1009-14823.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-formosa-university.toml",
+  "name": "National Formosa University",
+  "local_name": "國立虎尾科技大學",
+  "country": "TW",
+  "website": "http://www.nfu.edu.tw/main.php",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 desktop and mobile Office apps installable on up to 5 devices (PC, laptop, Mac, iPad, phone).",
+    "who": "NFU students and staff",
+    "how": "Sign in with your university Microsoft account.",
+    "limits": "Up to 5 devices.",
+    "source": "https://cc.nfu.edu.tw/zh_tw/services/systemdev/%E8%99%8E%E5%B0%BE%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8Microsoft-365-Education-A3%E6%9C%8D%E5%8B%99%E8%AA%AA%E6%98%8E-6809124",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-kaohsiung-university-of-science-and-technology.toml",
+  "name": "National Kaohsiung University of Science and Technology",
+  "local_name": "國立高雄科技大學",
+  "country": "TW",
+  "website": "https://www.nkust.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 desktop and phone apps.",
+    "who": "Enrolled NKUST students and staff",
+    "how": "Get your account info in Campus Admin System -> Other -> Software Management System -> OFFICE 365.",
+    "limits": "Up to 5 computers and 5 phones or tablets. Ends when you leave.",
+    "source": "https://cc.nkust.edu.tw/p/412-1025-4107.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB for campus and personal computers, on and off campus.",
+    "who": "Enrolled NKUST students and staff",
+    "source": "https://cc.nkust.edu.tw/p/412-1025-3917.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Psychological counselling (個別心理諮商)",
+    "category": "health",
+    "summary": "Free confidential one-on-one counselling with psychologists, once a week for 50 minutes.",
+    "who": "NKUST students",
+    "how": "Book online via the Counselling & Guidance reservation system or visit/call the office on campus.",
+    "limits": "Once a week, 50 minutes.",
+    "source": "https://osa.nkust.edu.tw/p/412-1154-10561.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-pingtung-university-of-science-and-technology.toml",
+  "name": "National Pingtung University of Science and Technology",
+  "local_name": "國立屏東科技大學",
+  "country": "TW",
+  "website": "http://www.npust.edu.tw/",
+  "offers": [
+   {
+    "name": "Office, MATLAB, SAS and antivirus",
+    "category": "software",
+    "summary": "Microsoft Office, Microsoft 365, MATLAB, SAS, Statistica, Evercam, Windows 11 and Symantec antivirus.",
+    "who": "NPUST students and staff",
+    "how": "Download from the Computer Center software page; Microsoft 365 needs a form and proof of enrolment.",
+    "limits": "Statistica works on campus only.",
+    "source": "https://cc.npust.edu.tw/software/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data",
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-pingtung-university.toml",
+  "name": "National Pingtung University",
+  "local_name": "國立屏東大學",
+  "country": "TW",
+  "website": "http://www.nptu.edu.tw/",
+  "offers": [
+   {
+    "name": "MATLAB and Simulink",
+    "category": "software",
+    "summary": "MATLAB and Simulink with MATLAB Online, the phone app, 5 GB of MATLAB Drive and online courses.",
+    "who": "NPTU students and staff",
+    "how": "Register on MathWorks with your NPTU email and follow the Computer Center MATLAB guide.",
+    "source": "https://cnc.nptu.edu.tw/p/412-1007-13446.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-taichung-university-of-science-and-technology.toml",
+  "name": "National Taichung University of Science and Technology",
+  "local_name": "國立臺中科技大學",
+  "country": "TW",
+  "website": "http://www.nutc.edu.tw",
+  "offers": [
+   {
+    "name": "Microsoft 365 and MATLAB",
+    "category": "software",
+    "summary": "Campus-licensed Microsoft 365 and standalone MATLAB for students and faculty.",
+    "who": "NUTC students and staff",
+    "how": "Follow the installation guides on the Computer Center software page.",
+    "source": "https://cc.nutc.edu.tw/p/405-1025-80893,c11954.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data",
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-taipei-university-of-business.toml",
+  "name": "National Taipei University of Business",
+  "local_name": "國立臺北商業大學",
+  "country": "TW",
+  "website": "http://www.ntub.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft Office and Windows upgrade",
+    "category": "software",
+    "summary": "Full Microsoft Office, a Windows upgrade and Microsoft 365 in the browser.",
+    "who": "NTUB students and staff",
+    "how": "Sign in to your campus Gmail to download; activate on campus or through the VPN.",
+    "limits": "Activate again every 180 days. The Windows upgrade needs a computer that already has Windows.",
+    "source": "https://inc.ntub.edu.tw/p/404-1011-61736.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Apex One antivirus",
+    "category": "software",
+    "summary": "Apex One antivirus for your own computer.",
+    "who": "NTUB students and staff",
+    "how": "Install online from the NTUB Information & Network Center software list.",
+    "source": "https://inc.ntub.edu.tw/p/405-1011-66887.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-taipei-university-of-education.toml",
+  "name": "National Taipei University of Education",
+  "local_name": "國立臺北教育大學",
+  "country": "TW",
+  "website": "http://www.ntue.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365 with Copilot",
+    "category": "software",
+    "summary": "Microsoft 365 Education suite with Word, Excel, PowerPoint, Teams, OneNote and Copilot across web and apps.",
+    "who": "Enrolled NTUE students and current faculty/staff",
+    "how": "Sign in at https://www.office.com/ using student_id@ms.ntue.edu.tw and your iNTUE password.",
+    "limits": "5 GB OneDrive; up to 5 mobile devices. Ends when you leave.",
+    "source": "https://cc.ntue.edu.tw/p/412-1005-5008.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-taipei-university-of-nursing-and-health-science.toml",
+  "name": "National Taipei University of Nursing and Health Science",
+  "local_name": "國立臺北護理健康大學",
+  "country": "TW",
+  "website": "https://www.ntunhs.edu.tw/",
+  "offers": [
+   {
+    "name": "SPSS Statistics and Amos",
+    "category": "software",
+    "summary": "SPSS Statistics 29 and SPSS Amos 29.",
+    "who": "NTUNHS students and staff",
+    "how": "Follow the installation PDFs on the Computer Center software licensing page while on campus Wi-Fi/LAN.",
+    "limits": "Works only on the campus network. Amos does not run on a Mac.",
+    "source": "https://cc.ntunhs.edu.tw/p/404-1001-311.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-taipei-university-of-technology.toml",
+  "name": "National Taipei University of Technology",
+  "local_name": "國立臺北科技大學",
+  "country": "TW",
+  "website": "http://www.ntut.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365 online and mobile",
+    "category": "software",
+    "summary": "Web and mobile Word, Excel, PowerPoint and Teams via an automatically created Microsoft 365 Education account.",
+    "who": "All NTUT students and staff with a campus portal account",
+    "how": "Sign in to Microsoft 365 with your campus-issued account (syncs with campus portal).",
+    "limits": "Browser and phone apps only. Ends when you leave.",
+    "source": "https://cnc.ntut.edu.tw/p/406-1004-99923,r1211.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-taipei-university.toml",
+  "name": "National Taipei University",
+  "local_name": "國立臺北大學",
+  "country": "TW",
+  "website": "http://www.ntpu.edu.tw",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 with Teams and OneDrive storage.",
+    "who": "Enrolled NTPU students and staff",
+    "how": "Sign in at https://m365.cloud.microsoft/ using s+student_id@ms.ntpu.edu.tw.",
+    "limits": "Accounts close in early September after you leave.",
+    "source": "https://m365.ntpu.edu.tw/zh-tw/guide",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-taitung-university.toml",
+  "name": "National Taitung University",
+  "local_name": "國立臺東大學",
+  "country": "TW",
+  "website": "http://www.nttu.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 Education installable on up to 5 devices.",
+    "who": "Enrolled NTTU students and full-time staff",
+    "how": "Sign in at https://portal.office.com/account/ with student_id@m365.nttu.edu.tw.",
+    "limits": "Up to 5 devices. Not for summer master's programmes.",
+    "source": "https://nlib.nttu.edu.tw/p/404-1006-154066.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-taiwan-ocean-university.toml",
+  "name": "National Taiwan Ocean University",
+  "local_name": "國立臺灣海洋大學",
+  "country": "TW",
+  "website": "http://www.ntou.edu.tw/",
+  "offers": [
+   {
+    "name": "Psychological counselling (個別諮商)",
+    "category": "health",
+    "summary": "Confidential weekly 50-minute individual counselling sessions with a campus psychologist.",
+    "who": "NTOU students",
+    "how": "Book through the Office of Student Affairs Counseling & Guidance Division.",
+    "limits": "Once a week, 50 minutes.",
+    "source": "https://r022.ntou.edu.tw/p/404-1023-43913.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-taiwan-university-of-arts.toml",
+  "name": "National Taiwan University of Arts",
+  "local_name": "國立臺灣藝術大學",
+  "country": "TW",
+  "website": "https://www.ntua.edu.tw",
+  "offers": [
+   {
+    "name": "Counselling and psychological tests",
+    "category": "health",
+    "summary": "Confidential one-on-one counselling and psychological testing (personality, career interest, learning and adjustment).",
+    "who": "NTUA students",
+    "how": "Visit the Student Counselling Center to book a 30-minute intake or use the online booking system.",
+    "source": "https://osa.ntua.edu.tw/article.aspx?category=207",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-taiwan-university-of-science-and-technology.toml",
+  "name": "National Taiwan University of Science and Technology",
+  "local_name": "國立臺灣科技大學",
+  "country": "TW",
+  "website": "https://www-i.ntust.edu.tw/home.php",
+  "offers": [
+   {
+    "name": "Shuttle to the Hwa Hsia campus (交通接駁車)",
+    "category": "transport",
+    "summary": "Campus shuttle between the main campus (in front of Library) and Hwa Hsia campus (in front of Zhongzheng Hall).",
+    "who": "NTUST students and staff with valid ID",
+    "how": "Show your student or staff ID card when boarding.",
+    "limits": "Monday to Friday on class days; seats only.",
+    "source": "https://hwahsia-campus.ntust.edu.tw/p/412-1119-11723.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/national-taiwan-university.toml",
+  "name": "National Taiwan University",
+  "local_name": "國立臺灣大學",
+  "country": "TW",
+  "website": "https://www.ntu.edu.tw",
+  "offers": [
+   {
+    "name": "Counselling and psychological tests",
+    "category": "health",
+    "summary": "Individual counselling by clinical/counselling psychologists and social workers, plus personality, career, interest and aptitude tests.",
+    "who": "NTU students",
+    "how": "Book an intake interview through the myNTU counselling reservation system.",
+    "source": "https://scc_osa.ntu.edu.tw/Services",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TW/national-united-university.toml",
   "name": "National United University",
   "local_name": "國立聯合大學",
@@ -90393,6 +91822,24 @@
     },
     "groups": [
      "getting-around"
+    ]
+   },
+   {
+    "name": "MATLAB and Simulink",
+    "category": "software",
+    "summary": "MATLAB and Simulink through the university's campus licence.",
+    "who": "Enrolled NUU students and staff",
+    "how": "Sign in to the NUU campus software download page with your M365 account.",
+    "source": "https://ccenter.nuu.edu.tw/p/412-1007-404.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -90437,6 +91884,25 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB for your own computer, through the university's campus licence.",
+    "who": "NYCU students and staff with an @nycu email account",
+    "how": "Download installers from CAFTP, register on MathWorks with your @nycu email, and sign in during install.",
+    "limits": "The network version needs the university VPN off campus.",
+    "source": "https://it.nycu.edu.tw/it/ch/app/artwebsite/view?module=artwebsite&id=74&serno=1bb7421d-8196-4091-b8cf-80985a9ea785",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -90510,6 +91976,24 @@
     "groups": [
      "books-library"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Cross-platform Microsoft 365 including offline Office apps on up to 5 devices (Windows, Mac, iOS, Android).",
+    "who": "PU students and staff",
+    "how": "Sign in to Microsoft 365 with your campus Microsoft account and password.",
+    "limits": "Up to 5 devices; sign in again every 6 months.",
+    "source": "https://oits.pu.edu.tw/p/406-1002-2625,r52.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -90537,6 +92021,150 @@
     "groups": [
      "books-library"
     ]
+   },
+   {
+    "name": "Software cloud with SPSS and Microsoft apps (軟體雲)",
+    "category": "software",
+    "summary": "Use SPSS, Microsoft apps and other programs from your own device, anywhere.",
+    "who": "Taipei campus students and staff",
+    "how": "Log in to the Software Cloud from any computer, tablet or smartphone.",
+    "limits": "2 hours per session; a limited number of people at the same time.",
+    "source": "https://lis.usc.edu.tw/p/405-1004-1309,c93.php?Lang=zh-tw",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "science-maths-data",
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/southern-taiwan-university-of-science-and-technology.toml",
+  "name": "Southern Taiwan University of Science and Technology",
+  "local_name": "南臺科技大學",
+  "country": "TW",
+  "website": "https://www.stust.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 cloud collaboration suite with Office apps and SharePoint.",
+    "who": "STUST students and staff",
+    "how": "Sign in via the Library & Information Services Microsoft 365 link using student_id@office.stust.edu.tw.",
+    "limits": "The desktop apps stop when you graduate.",
+    "source": "https://net.lis.stust.edu.tw/office365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/taipei-national-university-of-the-arts.toml",
+  "name": "Taipei National University of the Arts",
+  "local_name": "國立臺北藝術大學",
+  "country": "TW",
+  "website": "https://www.tnua.edu.tw",
+  "offers": [
+   {
+    "name": "Psychological counselling (個別心理諮商)",
+    "category": "health",
+    "summary": "Free individual psychological counselling, typically 6–8 weekly 50-minute sessions per semester.",
+    "who": "TNUA students and staff",
+    "how": "Apply via iTNUA -> Student Affairs -> Counselling Reservation, or submit a form at the Counselling Center.",
+    "limits": "6 to 8 sessions of 50 minutes per semester.",
+    "source": "https://consultant.tnua.edu.tw/individual-consultation-appointment-method/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/tatung-university.toml",
+  "name": "Tatung University",
+  "local_name": "大同大學",
+  "country": "TW",
+  "website": "http://www.ttu.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 with desktop apps and 100 GB of OneDrive.",
+    "who": "Enrolled TTU students and staff",
+    "how": "Sign in through the Tatung University student Office 365 portal with your university account.",
+    "limits": "Up to 5 computers.",
+    "source": "https://cc.ttu.edu.tw/p/405-1016-20430,c675.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB and Simulink",
+    "category": "software",
+    "summary": "MATLAB and Simulink for study and research.",
+    "who": "TTU students and staff with a university email address",
+    "how": "Create a MathWorks account using your TTU email (@gm, @ms or @o365.ttu.edu.tw) to download and install.",
+    "source": "https://cc.ttu.edu.tw/p/405-1016-1647,c675.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TW/wenzao-ursuline-university-of-languages.toml",
+  "name": "Wenzao Ursuline University of Languages",
+  "local_name": "文藻外語大學",
+  "country": "TW",
+  "website": "http://www.wzu.edu.tw/",
+  "offers": [
+   {
+    "name": "Microsoft 365 online",
+    "category": "software",
+    "summary": "Free web-only Microsoft 365 Education apps with 15 GB personal cloud storage.",
+    "who": "WZU students and staff",
+    "limits": "Browser only; 15 GB of storage.",
+    "source": "https://c013.wzu.edu.tw/article/513307",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -90562,6 +92190,42 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB provided by the College of Engineering for all students, faculty and staff.",
+    "who": "Enrolled YZU students and staff",
+    "how": "Log in to https://drive.yzu.edu.tw with your university email account and password to download.",
+    "source": "https://www.yzu.edu.tw/admin/is/index.php/tw/support/softwares",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Counselling and psychological tests",
+    "category": "health",
+    "summary": "Free individual counselling (typically 6–8 weekly 50-minute sessions), psychological tests, career and psychiatric consultations.",
+    "who": "YZU students and staff",
+    "how": "Book in person at Activity Center 3F R8302 (Mon–Fri 9:00–11:30, 13:00–16:30) or by email.",
+    "limits": "Usually 6 to 8 sessions of 50 minutes.",
+    "source": "https://www.yzu.edu.tw/admin/st/index.php/tw/component/content/article/540-2016-05-20-06-42-36?Itemid=661&catid=70",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]

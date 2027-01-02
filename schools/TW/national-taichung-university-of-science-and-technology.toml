@@ -1,0 +1,14 @@
+name = "National Taichung University of Science and Technology"
+local_name = "國立臺中科技大學"
+country = "TW"
+website = "http://www.nutc.edu.tw"
+
+[[offers]]
+name = "Microsoft 365 and MATLAB"
+category = "software"
+summary = "Campus-licensed Microsoft 365 and standalone MATLAB for students and faculty."
+who = "NUTC students and staff"
+how = "Follow the installation guides on the Computer Center software page."
+source = "https://cc.nutc.edu.tw/p/405-1025-80893,c11954.php"
+checked = 2027-01-02
+found_by = "script"

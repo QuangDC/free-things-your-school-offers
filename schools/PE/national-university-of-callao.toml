@@ -1,0 +1,14 @@
+name = "National University of Callao"
+local_name = "Universidad Nacional del Callao"
+country = "PE"
+website = "http://www.unac.edu.pe/"
+
+[[offers]]
+name = "Psychology and study support (Psicología)"
+category = "health"
+summary = "Evaluations, diagnostics, counselling and psychological guidance for emotional, stress, mood and academic issues."
+who = "UNAC students"
+how = "Visit the Psychology & Psychopedagogy service under the Directorate of University Wellbeing."
+source = "https://dbu.unac.edu.pe/srvicio-de-spicologia-y-psicopedadogia/"
+checked = 2027-01-02
+found_by = "script"

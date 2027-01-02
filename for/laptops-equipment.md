@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-719 offers · 599 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+720 offers · 600 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 454 schools
 
@@ -671,6 +671,10 @@
 ## Switzerland · 1 school
 
 - **PHTG - Pädagogische Hochschule Thurgau**: [Equipment loan (Geräteausleihe)](https://phtg.ch/services/medienraeume/medienwerkstatt) 🤖
+
+## Taiwan · 1 school
+
+- **Feng Chia University**: [Laptop loan (筆記型電腦借用)](https://student.fcu.edu.tw/assistance/%E5%AE%89%E5%AE%9A%E5%B0%B1%E5%AD%B8%E7%AD%86%E8%A8%98%E5%9E%8B%E9%9B%BB%E8%85%A6%E5%80%9F%E7%94%A8%E7%94%B3%E8%AB%8B/) 🤖
 
 ## Vietnam · 1 school
 

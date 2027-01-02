@@ -32,3 +32,14 @@ how = "Sign in with your ISU account."
 source = "https://www.isu.edu.tw/page/mQVguHhVcYD6"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook, Access, OneNote and Publisher for computer, tablet and phone."
+who = "ISU students and staff"
+how = "Sign in to Microsoft 365 using your student_id@cloud.isu.edu.tw account."
+limits = "Up to 5 devices; go online at least every 30 days."
+source = "https://olis.isu.edu.tw/page/%E8%B3%87%E8%A8%8A%E8%BB%9F%E9%AB%94-eeknS6lknBJI"
+checked = 2027-01-02
+found_by = "script"

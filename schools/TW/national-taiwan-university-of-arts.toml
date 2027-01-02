@@ -1,0 +1,14 @@
+name = "National Taiwan University of Arts"
+local_name = "國立臺灣藝術大學"
+country = "TW"
+website = "https://www.ntua.edu.tw"
+
+[[offers]]
+name = "Counselling and psychological tests"
+category = "health"
+summary = "Confidential one-on-one counselling and psychological testing (personality, career interest, learning and adjustment)."
+who = "NTUA students"
+how = "Visit the Student Counselling Center to book a 30-minute intake or use the online booking system."
+source = "https://osa.ntua.edu.tw/article.aspx?category=207"
+checked = 2027-01-02
+found_by = "script"

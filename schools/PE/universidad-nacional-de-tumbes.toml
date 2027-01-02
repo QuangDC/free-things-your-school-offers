@@ -1,0 +1,13 @@
+name = "Universidad Nacional de Tumbes"
+country = "PE"
+website = "http://www.untumbes.edu.pe/"
+
+[[offers]]
+name = "Psychology and study support (Psicopedagogía)"
+category = "health"
+summary = "Free psychological and study support."
+who = "UNTUMBES students"
+how = "Access through the Directorate of University Wellbeing."
+source = "https://untumbes.edu.pe/bienestaruniversitario/view_content.php?l=17&m=253&c=846"
+checked = 2027-01-02
+found_by = "script"

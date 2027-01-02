@@ -1,0 +1,25 @@
+name = "Misr University for Science and Technology"
+local_name = "جامعة مصر للعلوم والتكنولوجيا"
+country = "EG"
+website = "http://www.must.edu.eg/"
+
+[[offers]]
+name = "Psychological support centre"
+category = "health"
+summary = "Free counselling, mental health and special needs support."
+who = "MUST students (and students from other universities)"
+how = "Visit Mass Communication Building, 3rd floor, Room 348, call ext. 5938, or email psychological@must.edu.eg."
+source = "https://must.edu.eg/students-zone/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Sexual and reproductive health service"
+category = "health"
+summary = "Free confidential sexual and reproductive health care, information and education services for students."
+who = "MUST students (and students from other universities)"
+how = "Access through MUST student health services."
+limits = "Some clinic treatments cost money."
+source = "https://must.edu.eg/students-zone/"
+checked = 2027-01-02
+found_by = "script"

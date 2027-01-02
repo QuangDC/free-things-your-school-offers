@@ -1,0 +1,15 @@
+name = "National Taiwan University of Science and Technology"
+local_name = "國立臺灣科技大學"
+country = "TW"
+website = "https://www-i.ntust.edu.tw/home.php"
+
+[[offers]]
+name = "Shuttle to the Hwa Hsia campus (交通接駁車)"
+category = "transport"
+summary = "Campus shuttle between the main campus (in front of Library) and Hwa Hsia campus (in front of Zhongzheng Hall)."
+who = "NTUST students and staff with valid ID"
+how = "Show your student or staff ID card when boarding."
+limits = "Monday to Friday on class days; seats only."
+source = "https://hwahsia-campus.ntust.edu.tw/p/412-1119-11723.php?Lang=zh-tw"
+checked = 2027-01-02
+found_by = "script"

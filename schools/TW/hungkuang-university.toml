@@ -1,0 +1,14 @@
+name = "Hungkuang University"
+local_name = "弘光科技大學"
+country = "TW"
+website = "http://www.hk.edu.tw/main.php"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Campus Microsoft 365 account for web and cloud Office tools."
+who = "HK students and staff"
+how = "Sign in at https://portal.office.com/ with student_id@uspace.hk.edu.tw and your student portal password."
+source = "https://www.hk.edu.tw/%E5%BC%98%E5%85%89microsoft365/"
+checked = 2027-01-02
+found_by = "script"

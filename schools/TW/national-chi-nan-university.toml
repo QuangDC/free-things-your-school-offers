@@ -1,0 +1,15 @@
+name = "National Chi Nan University"
+local_name = "國立暨南國際大學"
+country = "TW"
+website = "https://www.ncnu.edu.tw/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 desktop and cloud apps (Word, Excel, PowerPoint), Windows 11 Education upgrade and Minecraft Education Edition."
+who = "Enrolled NCNU students and faculty"
+how = "Register on Microsoft's site with your @ncnu.edu.tw email; the desktop apps are added within a week."
+limits = "Ends when you leave."
+source = "https://cc.ncnu.edu.tw/p/406-1001-20519,r44.php?Lang=zh-tw"
+checked = 2027-01-02
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-586 offers · 343 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+601 offers · 356 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -307,9 +307,10 @@
 
 - **Aarhus University**: [MATLAB](https://studerende.au.dk/it-support/software) 🤖, [NVivo](https://studerende.au.dk/en/it-support/software) 🤖
 
-## Egypt · 1 school
+## Egypt · 2 schools
 
 - **Alamein International University**: [MATLAB](https://aiu.edu.eg/matlab/) 🤖
+- **American University in Cairo**: [MATLAB and Simulink](https://www.aucegypt.edu/digital-transformation/software-solutions) 🤖
 
 ## Estonia · 1 school
 
@@ -470,6 +471,21 @@
 - **University of Fribourg**: [JMP](https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html) 🤖, [Mathematica](https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html) 🤖, [MATLAB](https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html) 🤖, [Stata](https://www.unifr.ch/it/fr/logiciels-pour-etudiants.html) 🤖
 - **University of Teacher Education in Special Needs (HfH)**: [SPSS Statistics](https://www.hfh.ch/studierendenportal/werkzeuge/software) 🤖
 - **Universität Luzern**: [Qualtrics](https://it-help.unilu.ch/de_DE/software-catalog) 🤖
+
+## Taiwan · 12 schools
+
+- **Chung Shan Medical University**: [MATLAB](https://cc.csmu.edu.tw/p/412-1028-4227.php) 🤖, [SAS](https://cc.csmu.edu.tw/p/412-1028-4227.php) 🤖
+- **National Changhua University of Education**: [SAS](https://olis.ncue.edu.tw/ct.asp?xItem=7817&ctNode=1234&mp=1) 🤖, [MATLAB, SPSS and Adobe in the cloud](https://olis.ncue.edu.tw/ct.asp?xItem=7817&ctNode=1234&mp=1) 🤖
+- **National Kaohsiung University of Science and Technology**: [MATLAB](https://cc.nkust.edu.tw/p/412-1025-3917.php) 🤖
+- **National Pingtung University**: [MATLAB and Simulink](https://cnc.nptu.edu.tw/p/412-1007-13446.php?Lang=zh-tw) 🤖
+- **National Pingtung University of Science and Technology**: [Office, MATLAB, SAS and antivirus](https://cc.npust.edu.tw/software/) 🤖
+- **National Taichung University of Science and Technology**: [Microsoft 365 and MATLAB](https://cc.nutc.edu.tw/p/405-1025-80893,c11954.php) 🤖
+- **National Taipei University of Nursing and Health Science**: [SPSS Statistics and Amos](https://cc.ntunhs.edu.tw/p/404-1001-311.php?Lang=zh-tw) 🤖
+- **National United University**: [MATLAB and Simulink](https://ccenter.nuu.edu.tw/p/412-1007-404.php) 🤖
+- **National Yang Ming Chiao Tung University**: [MATLAB](https://it.nycu.edu.tw/it/ch/app/artwebsite/view?module=artwebsite&id=74&serno=1bb7421d-8196-4091-b8cf-80985a9ea785) 🤖
+- **Shih Chien University**: [Software cloud with SPSS and Microsoft apps (軟體雲)](https://lis.usc.edu.tw/p/405-1004-1309,c93.php?Lang=zh-tw) 🤖
+- **Tatung University**: [MATLAB and Simulink](https://cc.ttu.edu.tw/p/405-1016-1647,c675.php) 🤖
+- **Yuan Ze University**: [MATLAB](https://www.yzu.edu.tw/admin/is/index.php/tw/support/softwares) 🤖
 
 ## Thailand · 3 schools
 

@@ -12,3 +12,24 @@ how = "Log into https://vls.yzu.edu.tw/WebHD/ with your student account and pass
 source = "https://www.yzu.edu.tw/fresh/"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB provided by the College of Engineering for all students, faculty and staff."
+who = "Enrolled YZU students and staff"
+how = "Log in to https://drive.yzu.edu.tw with your university email account and password to download."
+source = "https://www.yzu.edu.tw/admin/is/index.php/tw/support/softwares"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling and psychological tests"
+category = "health"
+summary = "Free individual counselling (typically 6–8 weekly 50-minute sessions), psychological tests, career and psychiatric consultations."
+who = "YZU students and staff"
+how = "Book in person at Activity Center 3F R8302 (Mon–Fri 9:00–11:30, 13:00–16:30) or by email."
+limits = "Usually 6 to 8 sessions of 50 minutes."
+source = "https://www.yzu.edu.tw/admin/st/index.php/tw/component/content/article/540-2016-05-20-06-42-36?Itemid=661&catid=70"
+checked = 2027-01-02
+found_by = "script"

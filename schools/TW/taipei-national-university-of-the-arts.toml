@@ -1,0 +1,15 @@
+name = "Taipei National University of the Arts"
+local_name = "國立臺北藝術大學"
+country = "TW"
+website = "https://www.tnua.edu.tw"
+
+[[offers]]
+name = "Psychological counselling (個別心理諮商)"
+category = "health"
+summary = "Free individual psychological counselling, typically 6–8 weekly 50-minute sessions per semester."
+who = "TNUA students and staff"
+how = "Apply via iTNUA -> Student Affairs -> Counselling Reservation, or submit a form at the Counselling Center."
+limits = "6 to 8 sessions of 50 minutes per semester."
+source = "https://consultant.tnua.edu.tw/individual-consultation-appointment-method/"
+checked = 2027-01-02
+found_by = "script"

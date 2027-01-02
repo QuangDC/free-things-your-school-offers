@@ -1,0 +1,15 @@
+name = "National Taipei University"
+local_name = "國立臺北大學"
+country = "TW"
+website = "http://www.ntpu.edu.tw"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 with Teams and OneDrive storage."
+who = "Enrolled NTPU students and staff"
+how = "Sign in at https://m365.cloud.microsoft/ using s+student_id@ms.ntpu.edu.tw."
+limits = "Accounts close in early September after you leave."
+source = "https://m365.ntpu.edu.tw/zh-tw/guide"
+checked = 2027-01-02
+found_by = "script"

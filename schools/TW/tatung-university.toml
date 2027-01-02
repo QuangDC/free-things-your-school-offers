@@ -1,0 +1,25 @@
+name = "Tatung University"
+local_name = "大同大學"
+country = "TW"
+website = "http://www.ttu.edu.tw/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 with desktop apps and 100 GB of OneDrive."
+who = "Enrolled TTU students and staff"
+how = "Sign in through the Tatung University student Office 365 portal with your university account."
+limits = "Up to 5 computers."
+source = "https://cc.ttu.edu.tw/p/405-1016-20430,c675.php"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "MATLAB and Simulink for study and research."
+who = "TTU students and staff with a university email address"
+how = "Create a MathWorks account using your TTU email (@gm, @ms or @o365.ttu.edu.tw) to download and install."
+source = "https://cc.ttu.edu.tw/p/405-1016-1647,c675.php"
+checked = 2027-01-02
+found_by = "script"

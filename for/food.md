@@ -3,7 +3,7 @@
 
 **Good for:** Groceries and meals when money is short.
 
-495 offers · 471 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+496 offers · 472 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 347 schools
 
@@ -523,6 +523,10 @@
 
 - **Norwegian Defence Command and Staff College**: [Meals (kosthold)](https://www.forsvaret.no/om-forsvaret/organisasjon/FHS) 🤖
 - **University of Agder**: [Student breakfast (Gratis studentfrokost)](https://www.uia.no/studier/for-studenter/arrangementer/studentfrokost-krs-12-januar.html) 🤖
+
+## Peru · 1 school
+
+- **Pedro Ruiz Gallo National University**: [Dining hall (Comedor Universitario)](https://www.unprg.edu.pe/univ/portal/noticia_2150) 🤖
 
 ## Philippines · 1 school
 

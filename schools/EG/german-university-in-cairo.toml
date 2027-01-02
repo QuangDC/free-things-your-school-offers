@@ -1,0 +1,15 @@
+name = "German University in Cairo"
+local_name = "الجامعة الألمانية بالقاهرة"
+country = "EG"
+website = "https://guc.edu.eg/"
+
+[[offers]]
+name = "Campus health clinic"
+category = "health"
+summary = "Emergency medical treatment, advice, ideal weight counselling and nutritional workshops for the GUC community."
+who = "All GUC students and staff"
+how = "Visit the clinic on the ground floor of B1 Building (ext. 162)."
+limits = "Open daily 8:30–18:00 except Fridays."
+source = "https://www.guc.edu.eg/en/facilities_services/health_clinic.aspx"
+checked = 2027-01-02
+found_by = "script"

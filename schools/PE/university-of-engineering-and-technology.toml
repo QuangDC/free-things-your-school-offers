@@ -1,0 +1,14 @@
+name = "University of Engineering and Technology"
+local_name = "Universidad de Ingeniería y Tecnología"
+country = "PE"
+website = "http://www.utec.edu.pe/"
+
+[[offers]]
+name = "Psychological counselling (Programa Salud Integral)"
+category = "health"
+summary = "Student psychological appointments run by the Student Wellbeing team as part of the Integral Health Program."
+who = "UTEC students"
+how = "Book an appointment via the link on the Student Wellbeing Integral Health Program page."
+source = "https://bienestarestudiantil.utec.edu.pe/programa-salud-mental"
+checked = 2027-01-02
+found_by = "script"

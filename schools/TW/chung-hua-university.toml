@@ -12,3 +12,13 @@ how = "Ride the university shuttle to Hsinchu Station."
 source = "https://www.chu.edu.tw/p/412-1000-522.php?Lang=zh-tw"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft Office and Windows"
+category = "software"
+summary = "Microsoft Office and Windows to download."
+who = "CHU students and staff"
+how = "Sign in at download.chu.edu.tw with your student ID and campus portal password."
+source = "https://lis.chu.edu.tw/p/404-1052-9211.php?Lang=zh-tw"
+checked = 2027-01-02
+found_by = "script"

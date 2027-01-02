@@ -9,11 +9,11 @@ Type your school, pick what you study, and see what is free for you. It works on
 
 **Your school is missing? [Add it](CONTRIBUTING.md).** It takes about five minutes in the browser, and you do not need to know how to code.
 
-**10590 offers · 3874 schools · 137 countries**
+**10662 offers · 3917 schools · 137 countries**
 
-825 offers were read and confirmed on the official page. 9765 are marked 🤖: a script found them and they still need a reader.
+825 offers were read and confirmed on the official page. 9837 are marked 🤖: a script found them and they still need a reader.
 
-Every link was last opened by a script on **2026-12-30**: 8430 pages say in so many words that the offer is free.
+Every link was last opened by a script on **2026-12-30**: 8447 pages say in so many words that the offer is free.
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -59,7 +59,7 @@ Pick a country, then your school. Inside, everything is sorted by field of study
 | **[Denmark](lists/DK.md)** | 8 | 16 |
 | **[Dominican Republic](lists/DO.md)** | 3 | 8 |
 | **[Ecuador](lists/EC.md)** | 5 | 7 |
-| **[Egypt](lists/EG.md)** | 4 | 7 |
+| **[Egypt](lists/EG.md)** | 11 | 23 |
 | **[El Salvador](lists/SV.md)** | 6 | 8 |
 | **[Estonia](lists/EE.md)** | 3 | 4 |
 | **[Eswatini](lists/SZ.md)** | 1 | 1 |
@@ -119,7 +119,7 @@ Pick a country, then your school. Inside, everything is sorted by field of study
 | **[Palestinian Territories](lists/PS.md)** | 2 | 2 |
 | **[Panama](lists/PA.md)** | 1 | 1 |
 | **[Papua New Guinea](lists/PG.md)** | 2 | 2 |
-| **[Peru](lists/PE.md)** | 15 | 19 |
+| **[Peru](lists/PE.md)** | 22 | 28 |
 | **[Philippines](lists/PH.md)** | 30 | 39 |
 | **[Poland](lists/PL.md)** | 25 | 37 |
 | **[Portugal](lists/PT.md)** | 17 | 36 |
@@ -144,7 +144,7 @@ Pick a country, then your school. Inside, everything is sorted by field of study
 | **[Sweden](lists/SE.md)** | 16 | 39 |
 | **[Switzerland](lists/CH.md)** | 25 | 67 |
 | **[Syria](lists/SY.md)** | 1 | 1 |
-| **[Taiwan](lists/TW.md)** | 12 | 24 |
+| **[Taiwan](lists/TW.md)** | 41 | 71 |
 | **[Tanzania](lists/TZ.md)** | 3 | 4 |
 | **[Thailand](lists/TH.md)** | 22 | 63 |
 | **[Trinidad & Tobago](lists/TT.md)** | 2 | 3 |
@@ -357,9 +357,9 @@ Details for each one are under its field below.
 | Field | Good for | Offers | Schools |
 |---|---|---|---|
 | **[Computing and IT](for/computing.md)** | Writing code, putting a site or app online, practising cloud and databases. | 163 | 89 |
-| **[Design, art, film and media](for/design-media.md)** | Editing photos and video, drawing screens, filming, building a portfolio. | 359 | 297 |
-| **[Engineering and architecture](for/engineering-architecture.md)** | Drawing and testing parts and buildings, making prototypes. | 330 | 242 |
-| **[Science, maths and data](for/science-maths-data.md)** | Statistics, modelling, maps, chemistry drawings, thesis data. | 586 | 343 |
+| **[Design, art, film and media](for/design-media.md)** | Editing photos and video, drawing screens, filming, building a portfolio. | 361 | 299 |
+| **[Engineering and architecture](for/engineering-architecture.md)** | Drawing and testing parts and buildings, making prototypes. | 341 | 253 |
+| **[Science, maths and data](for/science-maths-data.md)** | Statistics, modelling, maps, chemistry drawings, thesis data. | 601 | 356 |
 | **[Business, economics and marketing](for/business.md)** | Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage. | 296 | 270 |
 | **[Writing, languages, journalism and humanities](for/writing-languages-humanities.md)** | Reading the news, checking your writing, citing sources, learning a language. | 424 | 344 |
 
@@ -367,15 +367,15 @@ Details for each one are under its field below.
 
 | Need | Good for | Offers | Schools |
 |---|---|---|---|
-| **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 1626 | 1379 |
-| **[AI tools](for/ai-tools.md)** | Explaining, summarising, coding help. Check your course rules first. | 156 | 141 |
-| **[Laptops and equipment to borrow](for/laptops-equipment.md)** | When yours breaks, or you never had one. | 719 | 599 |
+| **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 1653 | 1402 |
+| **[AI tools](for/ai-tools.md)** | Explaining, summarising, coding help. Check your course rules first. | 157 | 142 |
+| **[Laptops and equipment to borrow](for/laptops-equipment.md)** | When yours breaks, or you never had one. | 720 | 600 |
 | **[Help with classes](for/help-with-classes.md)** | Someone to explain a hard subject, free courses, exam practice. | 1402 | 1210 |
 | **[Books and library](for/books-library.md)** | Textbooks, articles and databases you would otherwise pay for. | 347 | 322 |
 | **[Printing](for/printing.md)** | Paper pages, posters and 3D prints. | 312 | 309 |
-| **[Getting around](for/getting-around.md)** | Buses, trains, shuttles, bikes and safe rides home. | 517 | 491 |
-| **[Food](for/food.md)** | Groceries and meals when money is short. | 495 | 471 |
-| **[Health, counselling and gym](for/health.md)** | Someone to talk to, check-ups, a place to exercise, period products. | 2662 | 2035 |
+| **[Getting around](for/getting-around.md)** | Buses, trains, shuttles, bikes and safe rides home. | 519 | 493 |
+| **[Food](for/food.md)** | Groceries and meals when money is short. | 496 | 472 |
+| **[Health, counselling and gym](for/health.md)** | Someone to talk to, check-ups, a place to exercise, period products. | 2690 | 2060 |
 | **[Student memberships](for/memberships.md)** | Journals, courses and job boards from the professional bodies of your field. | 28 | 1 |
 | **[Finding a job](for/job-hunting.md)** | Clothes for the interview, photos, skills for your CV. | 519 | 449 |
 | **[Legal, tax and money help](for/legal-tax-money.md)** | Trouble with a landlord, a contract, a tax form or a bill. | 167 | 156 |

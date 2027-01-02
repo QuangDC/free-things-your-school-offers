@@ -1,0 +1,14 @@
+name = "Universidad Antonio Ruiz de Montoya"
+country = "PE"
+website = "http://www.uarm.edu.pe/"
+
+[[offers]]
+name = "Psychological & psychopedagogical support (SAPP)"
+category = "health"
+summary = "Individual and group counselling, triage/screening, support groups and wellbeing workshops for students."
+who = "UARM students"
+how = "Email sapp@uarm.pe to request support from SAPP."
+limits = "Mon-Fri 8:00-20:00. Long-term therapy is with partner clinics and costs a reduced fee."
+source = "https://www.uarm.edu.pe/estudiantes/servicio-de-apoyo-psicologico-y-psicopedagogico-sapp/"
+checked = 2027-01-02
+found_by = "script"

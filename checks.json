@@ -6142,6 +6142,22 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"EG/american-university-in-cairo.toml#Adobe Creative Cloud by remote access": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"EG/american-university-in-cairo.toml#Counselling (SCS)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"EG/american-university-in-cairo.toml#MATLAB and Simulink": {
+"result": "free",
+"day": "2027-01-02"
+},
+"EG/american-university-in-cairo.toml#Microsoft 365 and Windows": {
+"result": "free",
+"day": "2027-01-02"
+},
 "EG/american-university-in-cairo.toml#Microsoft Copilot Chat": {
 "result": "free",
 "day": "2027-01-01"
@@ -6150,13 +6166,61 @@
 "result": "listed",
 "day": "2027-01-01"
 },
+"EG/american-university-in-cairo.toml#SentinelOne antivirus": {
+"result": "free",
+"day": "2027-01-02"
+},
 "EG/british-university-in-egypt.toml#Disability and learning support": {
 "result": "free",
 "day": "2026-12-31"
 },
+"EG/delta-university-for-science-and-technology.toml#Counselling and psychological support unit": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"EG/egypt-university-of-informatics.toml#Counselling and psychological support": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"EG/future-university-in-egypt.toml#Psychological counselling & therapy": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"EG/future-university-in-egypt.toml#University clinic": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"EG/german-university-in-cairo.toml#Campus health clinic": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"EG/misr-university-for-science-and-technology.toml#Psychological support centre": {
+"result": "free",
+"day": "2027-01-02"
+},
+"EG/misr-university-for-science-and-technology.toml#Sexual and reproductive health service": {
+"result": "free",
+"day": "2027-01-02"
+},
+"EG/new-giza-university.toml#Counselling (Office of Student Support)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"EG/nile-university.toml#Campus clinic": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "EG/zewail-city-of-science-technology-and-innovation.toml#IThenticate": {
 "result": "listed",
 "day": "2026-12-31"
+},
+"EG/zewail-city-of-science-technology-and-innovation.toml#Internal shuttle bus": {
+"result": "free",
+"day": "2027-01-02"
+},
+"EG/zewail-city-of-science-technology-and-innovation.toml#Mental health & wellness counselling": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "ES/autonomous-university-of-barcelona.toml#Laptop loan (Préstec d'ordinadors portàtils)": {
 "result": "listed",
@@ -14620,13 +14684,29 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"PE/national-university-of-callao.toml#Psychology and study support (Psicología)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "PE/national-university-of-music.toml#Ombudsman office (Defensoría Universitaria)": {
 "result": "free",
 "day": "2026-12-31"
 },
+"PE/pedro-ruiz-gallo-national-university.toml#Dining hall (Comedor Universitario)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"PE/peruvian-university-of-applied-sciences.toml#Psychopedagogical guidance (Orientación Psicopedagógica)": {
+"result": "free",
+"day": "2027-01-02"
+},
 "PE/private-university-of-the-north.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
+},
+"PE/universidad-antonio-ruiz-de-montoya.toml#Psychological & psychopedagogical support (SAPP)": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "PE/universidad-catolica-los-angeles-de-chimbote.toml#Counselling (Servicio Psicopedagógico)": {
 "result": "free",
@@ -14648,6 +14728,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"PE/universidad-femenina-del-sagrado-corazon.toml#Psychological counselling (Consejería Psicológica)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "PE/universidad-maria-auxiliadora.toml#Counselling (Consejería Psicológica)": {
 "result": "free",
 "day": "2026-12-31"
@@ -14655,6 +14739,10 @@
 "PE/universidad-nacional-de-san-antonio-abad-del-cusco.toml#Pharmacy service (Servicio de Farmacia)": {
 "result": "free",
 "day": "2027-01-01"
+},
+"PE/universidad-nacional-de-tumbes.toml#Psychology and study support (Psicopedagogía)": {
+"result": "free",
+"day": "2027-01-02"
 },
 "PE/universidad-privada-antenor-orrego.toml#Lab tests for new students (Análisis gratuitos)": {
 "result": "free",
@@ -14672,6 +14760,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"PE/universidad-ricardo-palma.toml#Psychological counselling (Servicio de Psicología)": {
+"result": "free",
+"day": "2027-01-02"
+},
 "PE/universidad-senor-de-sipan.toml#Accident insurance (Seguro de Accidentes Personales)": {
 "result": "free",
 "day": "2026-12-31"
@@ -14687,6 +14779,14 @@
 "PE/universidad-tecnologica-del-peru.toml#Impulsa employability programme": {
 "result": "free",
 "day": "2026-12-31"
+},
+"PE/universidad-tecnologica-del-peru.toml#Psychological counselling (Citas Psicológicas)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"PE/university-of-engineering-and-technology.toml#Psychological counselling (Programa Salud Integral)": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "PG/innovative-university-of-enga.toml#Wellness Days health checks": {
 "result": "free",
@@ -16728,9 +16828,33 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"TW/chang-jung-christian-university.toml#Microsoft 365 online": {
+"result": "free",
+"day": "2027-01-02"
+},
+"TW/chung-hua-university.toml#Microsoft Office and Windows": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "TW/chung-hua-university.toml#Shuttle to Hsinchu Station (免費專車)": {
 "result": "listed",
 "day": "2026-12-31"
+},
+"TW/chung-shan-medical-university.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/chung-shan-medical-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/chung-shan-medical-university.toml#SAS": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/chung-yuan-christian-university.toml#Microsoft 365 online": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "TW/feng-chia-university.toml#Copilot Chat": {
 "result": "free",
@@ -16740,6 +16864,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"TW/feng-chia-university.toml#Laptop loan (筆記型電腦借用)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "TW/feng-chia-university.toml#Microsoft 365": {
 "result": "listed",
 "day": "2026-12-31"
@@ -16748,6 +16876,14 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"TW/feng-chia-university.toml#Psychological counselling (諮商輔導中心)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/hungkuang-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "TW/i-shou-university.toml#Adobe Creative Cloud": {
 "result": "free",
 "day": "2027-01-01"
@@ -16755,6 +16891,10 @@
 "TW/i-shou-university.toml#Adobe Firefly": {
 "result": "free",
 "day": "2027-01-01"
+},
+"TW/i-shou-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "TW/i-shou-university.toml#Microsoft Copilot": {
 "result": "free",
@@ -16767,6 +16907,34 @@
 "TW/meiho-university.toml#The New York Times": {
 "result": "free",
 "day": "2026-12-31"
+},
+"TW/ming-chi-university-of-technology.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-changhua-university-of-education.toml#MATLAB, SPSS and Adobe in the cloud": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-changhua-university-of-education.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-changhua-university-of-education.toml#SAS": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-cheng-kung-university.toml#Psychological counselling (心理健康與諮商輔導)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-chengchi-university.toml#Psychological counselling (身心健康中心)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"TW/national-chi-nan-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "TW/national-chiayi-university.toml#EBSCOhost OmniFile Full Text Select": {
 "result": "free",
@@ -16792,13 +16960,97 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"TW/national-dong-hwa-university.toml#Windows, Office and Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-formosa-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-kaohsiung-university-of-science-and-technology.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-kaohsiung-university-of-science-and-technology.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-kaohsiung-university-of-science-and-technology.toml#Psychological counselling (個別心理諮商)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"TW/national-pingtung-university-of-science-and-technology.toml#Office, MATLAB, SAS and antivirus": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-pingtung-university.toml#MATLAB and Simulink": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-taichung-university-of-science-and-technology.toml#Microsoft 365 and MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-taipei-university-of-business.toml#Apex One antivirus": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-taipei-university-of-business.toml#Microsoft Office and Windows upgrade": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-taipei-university-of-education.toml#Microsoft 365 with Copilot": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-taipei-university-of-nursing-and-health-science.toml#SPSS Statistics and Amos": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-taipei-university-of-technology.toml#Microsoft 365 online and mobile": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-taipei-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-taitung-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-taiwan-ocean-university.toml#Psychological counselling (個別諮商)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-taiwan-university-of-arts.toml#Counselling and psychological tests": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-taiwan-university-of-science-and-technology.toml#Shuttle to the Hwa Hsia campus (交通接駁車)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/national-taiwan-university.toml#Counselling and psychological tests": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "TW/national-united-university.toml#Inter-campus shuttle bus (免費接駁專車)": {
 "result": "free",
 "day": "2027-01-01"
 },
+"TW/national-united-university.toml#MATLAB and Simulink": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "TW/national-yang-ming-chiao-tung-university.toml#Google Workspace storage": {
 "result": "free",
 "day": "2027-01-01"
+},
+"TW/national-yang-ming-chiao-tung-university.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "TW/national-yang-ming-chiao-tung-university.toml#Microsoft 365": {
 "result": "free",
@@ -16816,9 +17068,45 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"TW/providence-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "TW/shih-chien-university.toml#Interlibrary borrowing service (跨校借書服務)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"TW/shih-chien-university.toml#Software cloud with SPSS and Microsoft apps (軟體雲)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/southern-taiwan-university-of-science-and-technology.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/taipei-national-university-of-the-arts.toml#Psychological counselling (個別心理諮商)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"TW/tatung-university.toml#MATLAB and Simulink": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/tatung-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TW/wenzao-ursuline-university-of-languages.toml#Microsoft 365 online": {
+"result": "free",
+"day": "2027-01-02"
+},
+"TW/yuan-ze-university.toml#Counselling and psychological tests": {
+"result": "free",
+"day": "2027-01-02"
+},
+"TW/yuan-ze-university.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "TW/yuan-ze-university.toml#Office and antivirus software": {
 "result": "free",

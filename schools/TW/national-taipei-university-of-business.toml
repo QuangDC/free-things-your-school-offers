@@ -1,0 +1,25 @@
+name = "National Taipei University of Business"
+local_name = "國立臺北商業大學"
+country = "TW"
+website = "http://www.ntub.edu.tw/"
+
+[[offers]]
+name = "Microsoft Office and Windows upgrade"
+category = "software"
+summary = "Full Microsoft Office, a Windows upgrade and Microsoft 365 in the browser."
+who = "NTUB students and staff"
+how = "Sign in to your campus Gmail to download; activate on campus or through the VPN."
+limits = "Activate again every 180 days. The Windows upgrade needs a computer that already has Windows."
+source = "https://inc.ntub.edu.tw/p/404-1011-61736.php?Lang=zh-tw"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Apex One antivirus"
+category = "software"
+summary = "Apex One antivirus for your own computer."
+who = "NTUB students and staff"
+how = "Install online from the NTUB Information & Network Center software list."
+source = "https://inc.ntub.edu.tw/p/405-1011-66887.php?Lang=zh-tw"
+checked = 2027-01-02
+found_by = "script"

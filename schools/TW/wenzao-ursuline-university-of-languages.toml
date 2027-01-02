@@ -1,0 +1,14 @@
+name = "Wenzao Ursuline University of Languages"
+local_name = "文藻外語大學"
+country = "TW"
+website = "http://www.wzu.edu.tw/"
+
+[[offers]]
+name = "Microsoft 365 online"
+category = "software"
+summary = "Free web-only Microsoft 365 Education apps with 15 GB personal cloud storage."
+who = "WZU students and staff"
+limits = "Browser only; 15 GB of storage."
+source = "https://c013.wzu.edu.tw/article/513307"
+checked = 2027-01-02
+found_by = "script"

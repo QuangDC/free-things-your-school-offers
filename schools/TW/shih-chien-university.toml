@@ -13,3 +13,14 @@ limits = "Card valid for 30 days. Borrow and return books at the partner library
 source = "https://lib.usc.edu.tw/p/412-1075-876.php?Lang=zh-tw"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Software cloud with SPSS and Microsoft apps (軟體雲)"
+category = "software"
+summary = "Use SPSS, Microsoft apps and other programs from your own device, anywhere."
+who = "Taipei campus students and staff"
+how = "Log in to the Software Cloud from any computer, tablet or smartphone."
+limits = "2 hours per session; a limited number of people at the same time."
+source = "https://lis.usc.edu.tw/p/405-1004-1309,c93.php?Lang=zh-tw"
+checked = 2027-01-02
+found_by = "script"

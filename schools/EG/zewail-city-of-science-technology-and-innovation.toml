@@ -13,3 +13,23 @@ limits = "Papers are not checked by self-service: send them to the library admin
 source = "https://www.zewailcity.edu.eg/academics/library"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Mental health & wellness counselling"
+category = "health"
+summary = "Confidential individual and group counselling for depression, anxiety, relationships and student well-being."
+who = "Zewail City students"
+how = "Contact the Student Wellness and Mental Health Unit on campus."
+source = "https://www.zewailcity.edu.eg/mental-health-and-wellness"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Internal shuttle bus"
+category = "transport"
+summary = "Free shuttle bus operating within Zewail City premises for students and dorm residents."
+who = "Zewail City students and dorm residents"
+how = "Board the internal shuttle within Zewail City campus/dorms."
+source = "https://www.zewailcity.edu.eg/dorms"
+checked = 2027-01-02
+found_by = "script"

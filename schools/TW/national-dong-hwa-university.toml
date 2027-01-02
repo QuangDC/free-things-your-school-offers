@@ -1,0 +1,15 @@
+name = "National Dong Hwa University"
+local_name = "國立東華大學"
+country = "TW"
+website = "https://www.ndhu.edu.tw"
+
+[[offers]]
+name = "Windows, Office and Microsoft 365"
+category = "software"
+summary = "Microsoft Windows 10/11, Office 2016/2019/2021 and online Microsoft 365 for installation on personal computers."
+who = "Enrolled NDHU students and current faculty/staff"
+how = "Download from the Library and Information Center portal; turn on Microsoft 365 there too."
+limits = "Download on campus or through the VPN. Remove the software when you leave."
+source = "https://inc.ndhu.edu.tw/p/412-1009-14823.php?Lang=zh-tw"
+checked = 2027-01-02
+found_by = "script"

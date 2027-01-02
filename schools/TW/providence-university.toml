@@ -13,3 +13,14 @@ limits = "Chemistry and mathematics fields only."
 source = "https://library.pu.edu.tw/p/426-1054-123.php?Lang=zh-tw"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Cross-platform Microsoft 365 including offline Office apps on up to 5 devices (Windows, Mac, iOS, Android)."
+who = "PU students and staff"
+how = "Sign in to Microsoft 365 with your campus Microsoft account and password."
+limits = "Up to 5 devices; sign in again every 6 months."
+source = "https://oits.pu.edu.tw/p/406-1002-2625,r52.php?Lang=zh-tw"
+checked = 2027-01-02
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-517 offers · 491 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+519 offers · 493 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -427,6 +427,10 @@
 - **Girne American University**: [Campus shuttle bus (ücretsiz okul servisleri)](https://yurtlar.gau.edu.tr/) 🤖
 - **Middle East Technical University Northern Cyprus Campus**: [Campus shuttle bus (free trips)](https://ncc.metu.edu.tr/campus-life/transportation) 🤖
 
+## Egypt · 1 school
+
+- **Zewail City of Science, Technology and Innovation**: [Internal shuttle bus](https://www.zewailcity.edu.eg/dorms) 🤖
+
 ## France · 1 school
 
 - **ESSEC Business School**: [Rabat campus shuttle (navettes)](https://www.essec.edu:443/fr/campus/rabat/) 🤖
@@ -591,9 +595,10 @@
 - **Linköping University**: [Campus shuttle bus (Campusbussen)](https://liu.se/utbildning/livet-som-student) 🤖
 - **Mälardalen University**: [MDU bus between Eskilstuna and Västerås campuses](https://www.mdu.se/student/under-studietiden/campus-och-lokaler/mdu-bussen) 🤖
 
-## Taiwan · 2 schools
+## Taiwan · 3 schools
 
 - **Chung Hua University**: [Shuttle to Hsinchu Station (免費專車)](https://www.chu.edu.tw/p/412-1000-522.php?Lang=zh-tw) 🤖
+- **National Taiwan University of Science and Technology**: [Shuttle to the Hwa Hsia campus (交通接駁車)](https://hwahsia-campus.ntust.edu.tw/p/412-1119-11723.php?Lang=zh-tw) 🤖
 - **National United University**: [Inter-campus shuttle bus (免費接駁專車)](https://www.nuu.edu.tw/p/412-1000-82.php?Lang=zh-tw) 🤖
 
 ## Thailand · 5 schools

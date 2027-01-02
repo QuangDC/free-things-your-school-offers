@@ -1,0 +1,35 @@
+name = "National Kaohsiung University of Science and Technology"
+local_name = "國立高雄科技大學"
+country = "TW"
+website = "https://www.nkust.edu.tw/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 desktop and phone apps."
+who = "Enrolled NKUST students and staff"
+how = "Get your account info in Campus Admin System -> Other -> Software Management System -> OFFICE 365."
+limits = "Up to 5 computers and 5 phones or tablets. Ends when you leave."
+source = "https://cc.nkust.edu.tw/p/412-1025-4107.php"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB for campus and personal computers, on and off campus."
+who = "Enrolled NKUST students and staff"
+source = "https://cc.nkust.edu.tw/p/412-1025-3917.php"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Psychological counselling (個別心理諮商)"
+category = "health"
+summary = "Free confidential one-on-one counselling with psychologists, once a week for 50 minutes."
+who = "NKUST students"
+how = "Book online via the Counselling & Guidance reservation system or visit/call the office on campus."
+limits = "Once a week, 50 minutes."
+source = "https://osa.nkust.edu.tw/p/412-1154-10561.php?Lang=zh-tw"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,35 @@
+name = "Chung Shan Medical University"
+local_name = "中山醫學大學"
+country = "TW"
+website = "http://www.csmu.edu.tw/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 suite including Word, Excel, PowerPoint, Teams, Outlook and OneDrive."
+who = "All CSMU students"
+how = "Install the Microsoft 365 apps and sign in with your university M365 account."
+source = "https://cc.csmu.edu.tw/p/412-1028-4227.php"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB for your own computer."
+who = "CSMU students with a university email address"
+how = "Register on the MathWorks website using your CSMU email to download MATLAB."
+source = "https://cc.csmu.edu.tw/p/412-1028-4227.php"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "SAS"
+category = "software"
+summary = "SAS statistics software for your own computer."
+who = "CSMU students"
+how = "Log in to the Student Information System -> Personal Data -> Licensed Software Download -> SAS."
+limits = "Does not run on Macs with an M chip."
+source = "https://cc.csmu.edu.tw/p/412-1028-4227.php"
+checked = 2027-01-02
+found_by = "script"

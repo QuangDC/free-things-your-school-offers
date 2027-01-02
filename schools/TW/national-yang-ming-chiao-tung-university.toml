@@ -23,3 +23,14 @@ limits = "15 GB while enrolled; drops to 1 GB three months after graduation."
 source = "https://it.nycu.edu.tw/it/ch/app/artwebsite/view?module=artwebsite&id=153&serno=cc697f15-2df5-4603-9450-2415e0b52e7f"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB for your own computer, through the university's campus licence."
+who = "NYCU students and staff with an @nycu email account"
+how = "Download installers from CAFTP, register on MathWorks with your @nycu email, and sign in during install."
+limits = "The network version needs the university VPN off campus."
+source = "https://it.nycu.edu.tw/it/ch/app/artwebsite/view?module=artwebsite&id=74&serno=1bb7421d-8196-4091-b8cf-80985a9ea785"
+checked = 2027-01-02
+found_by = "script"

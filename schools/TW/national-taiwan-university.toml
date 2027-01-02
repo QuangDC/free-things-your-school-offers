@@ -1,0 +1,14 @@
+name = "National Taiwan University"
+local_name = "國立臺灣大學"
+country = "TW"
+website = "https://www.ntu.edu.tw"
+
+[[offers]]
+name = "Counselling and psychological tests"
+category = "health"
+summary = "Individual counselling by clinical/counselling psychologists and social workers, plus personality, career, interest and aptitude tests."
+who = "NTU students"
+how = "Book an intake interview through the myNTU counselling reservation system."
+source = "https://scc_osa.ntu.edu.tw/Services"
+checked = 2027-01-02
+found_by = "script"
