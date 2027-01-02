@@ -9,11 +9,11 @@ Type your school, pick what you study, and see what is free for you. It works on
 
 **Your school is missing? [Add it](CONTRIBUTING.md).** It takes about five minutes in the browser, and you do not need to know how to code.
 
-**10471 offers · 3807 schools · 137 countries**
+**10505 offers · 3827 schools · 137 countries**
 
-825 offers were read and confirmed on the official page. 9646 are marked 🤖: a script found them and they still need a reader.
+825 offers were read and confirmed on the official page. 9680 are marked 🤖: a script found them and they still need a reader.
 
-Every link was last opened by a script on **2026-12-30**: 8394 pages say in so many words that the offer is free.
+Every link was last opened by a script on **2026-12-30**: 8404 pages say in so many words that the offer is free.
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -137,7 +137,7 @@ Pick a country, then your school. Inside, everything is sorted by field of study
 | **[Slovenia](lists/SI.md)** | 3 | 6 |
 | **[South Africa](lists/ZA.md)** | 8 | 13 |
 | **[South Korea](lists/KR.md)** | 34 | 60 |
-| **[Spain](lists/ES.md)** | 28 | 53 |
+| **[Spain](lists/ES.md)** | 48 | 87 |
 | **[Sri Lanka](lists/LK.md)** | 2 | 4 |
 | **[Sudan](lists/SD.md)** | 1 | 2 |
 | **[Suriname](lists/SR.md)** | 1 | 1 |
@@ -358,8 +358,8 @@ Details for each one are under its field below.
 |---|---|---|---|
 | **[Computing and IT](for/computing.md)** | Writing code, putting a site or app online, practising cloud and databases. | 163 | 89 |
 | **[Design, art, film and media](for/design-media.md)** | Editing photos and video, drawing screens, filming, building a portfolio. | 359 | 297 |
-| **[Engineering and architecture](for/engineering-architecture.md)** | Drawing and testing parts and buildings, making prototypes. | 323 | 235 |
-| **[Science, maths and data](for/science-maths-data.md)** | Statistics, modelling, maps, chemistry drawings, thesis data. | 578 | 335 |
+| **[Engineering and architecture](for/engineering-architecture.md)** | Drawing and testing parts and buildings, making prototypes. | 324 | 236 |
+| **[Science, maths and data](for/science-maths-data.md)** | Statistics, modelling, maps, chemistry drawings, thesis data. | 579 | 336 |
 | **[Business, economics and marketing](for/business.md)** | Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage. | 296 | 270 |
 | **[Writing, languages, journalism and humanities](for/writing-languages-humanities.md)** | Reading the news, checking your writing, citing sources, learning a language. | 422 | 342 |
 
@@ -367,20 +367,20 @@ Details for each one are under its field below.
 
 | Need | Good for | Offers | Schools |
 |---|---|---|---|
-| **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 1589 | 1343 |
-| **[AI tools](for/ai-tools.md)** | Explaining, summarising, coding help. Check your course rules first. | 153 | 138 |
-| **[Laptops and equipment to borrow](for/laptops-equipment.md)** | When yours breaks, or you never had one. | 700 | 580 |
+| **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 1603 | 1356 |
+| **[AI tools](for/ai-tools.md)** | Explaining, summarising, coding help. Check your course rules first. | 154 | 139 |
+| **[Laptops and equipment to borrow](for/laptops-equipment.md)** | When yours breaks, or you never had one. | 711 | 591 |
 | **[Help with classes](for/help-with-classes.md)** | Someone to explain a hard subject, free courses, exam practice. | 1401 | 1209 |
-| **[Books and library](for/books-library.md)** | Textbooks, articles and databases you would otherwise pay for. | 340 | 316 |
+| **[Books and library](for/books-library.md)** | Textbooks, articles and databases you would otherwise pay for. | 341 | 317 |
 | **[Printing](for/printing.md)** | Paper pages, posters and 3D prints. | 311 | 308 |
 | **[Getting around](for/getting-around.md)** | Buses, trains, shuttles, bikes and safe rides home. | 513 | 487 |
 | **[Food](for/food.md)** | Groceries and meals when money is short. | 493 | 469 |
-| **[Health, counselling and gym](for/health.md)** | Someone to talk to, check-ups, a place to exercise, period products. | 2624 | 1999 |
+| **[Health, counselling and gym](for/health.md)** | Someone to talk to, check-ups, a place to exercise, period products. | 2630 | 2005 |
 | **[Student memberships](for/memberships.md)** | Journals, courses and job boards from the professional bodies of your field. | 28 | 1 |
 | **[Finding a job](for/job-hunting.md)** | Clothes for the interview, photos, skills for your CV. | 517 | 447 |
 | **[Legal, tax and money help](for/legal-tax-money.md)** | Trouble with a landlord, a contract, a tax form or a bill. | 167 | 156 |
 | **[Museums, films, sport and fun](for/fun-culture.md)** | Cheap ways to have a good weekend. | 239 | 197 |
-| **[Everything else](for/other.md)** | Wi-Fi, laundry, child care and other things that fit nowhere else. | 679 | 515 |
+| **[Everything else](for/other.md)** | Wi-Fi, laundry, child care and other things that fit nowhere else. | 680 | 516 |
 
 One offer can be in several groups.
 

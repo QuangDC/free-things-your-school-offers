@@ -31266,6 +31266,77 @@
   ]
  },
  {
+  "file": "schools/ES/comillas-pontifical-university.toml",
+  "name": "Comillas Pontifical University",
+  "local_name": "Universidad Pontificia Comillas",
+  "country": "ES",
+  "website": "https://www.comillas.edu",
+  "offers": [
+   {
+    "name": "Office 365 ProPlus",
+    "category": "software",
+    "summary": "Word, PowerPoint, Excel, Outlook, Access, OneNote and Publisher with automatic updates across computers, tablets and phones.",
+    "who": "Comillas students and eligible university groups",
+    "how": "Access Microsoft 365 through the STIC portal or official app stores on mobile.",
+    "limits": "Up to 15 devices across computers (PC/Mac), tablets and mobile devices.",
+    "source": "https://www.comillas.edu/stic/recursos-guias-y-manuales/office-pro-plus/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Psychological support (Acompañamiento Psicológico)",
+    "category": "health",
+    "summary": "Individual short-term psychological accompaniment sessions (online or in person) for stress, anxiety and university adaptation.",
+    "who": "Comillas students",
+    "how": "Email the contact psychologist assigned to your campus (ICADE, ICAI, Cantoblanco, Ciempozuelos, Bormujos).",
+    "limits": "Short-term support; refers externally if ongoing therapy is needed.",
+    "source": "https://www.comillas.edu/comillas-contigo/acompanamiento-psicologico/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/cunef-universidad.toml",
+  "name": "CUNEF Universidad",
+  "country": "ES",
+  "website": "https://www.cunef.edu",
+  "offers": [
+   {
+    "name": "Bloomberg Terminals",
+    "category": "software",
+    "summary": "Real-time financial, securities market, economic and listed-company data terminals available in all campus libraries.",
+    "who": "CUNEF students and library users",
+    "how": "Use on site at Campus Almansa (Bldg C, Classroom C0-1) or Campus Pirineos (Library, Basement).",
+    "limits": "On campus only: 14 student terminals at Almansa and 1 at Pirineos.",
+    "source": "https://biblioteca.cunef.edu/en/services/bloomberg-terminals/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/ES/esade-business-law-school.toml",
   "name": "ESADE Business & Law School",
   "country": "ES",
@@ -31367,6 +31438,23 @@
     "groups": [
      "computing"
     ]
+   },
+   {
+    "name": "Student wellbeing & guidance (Orientación y Bienestar)",
+    "category": "health",
+    "summary": "Psychology and pedagogy support service for educational and socio-emotional needs.",
+    "who": "Florida Universitària students",
+    "how": "Submit the online form on the service page, email es.orientacio@florida-uni.es, call 96 122 03 80, or visit Building D.",
+    "source": "https://www.floridauniversitaria.es/conocenos/servicios/orientacion-bienestar-estudiante/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -31427,6 +31515,149 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   },
+   {
+    "name": "Perlego digital textbook library",
+    "category": "library",
+    "summary": "Unlimited free access to academic, professional and non-fiction e-books on Perlego.",
+    "who": "GBSB Global students",
+    "how": "Access Perlego through the student digital library partnership.",
+    "source": "https://www.global-business-school.org/content-type/news/get-unlimited-access-digital-library-perlego/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/jaume-i-university.toml",
+  "name": "Jaume I University",
+  "local_name": "Universitat Jaume I",
+  "country": "ES",
+  "website": "https://www.uji.es",
+  "offers": [
+   {
+    "name": "Laptop & equipment loan (Préstec d'equips)",
+    "category": "hardware",
+    "summary": "Library loan of laptops, scientific calculators, voice recorders, electronic keyboards, digital cameras and study booths.",
+    "who": "UJI university community",
+    "how": "Request and return equipment at the 1st-floor library lending desk.",
+    "limits": "Same-day loan (8:00-21:00), academic use only. Sign a form once a year. Cameras also need a teacher's permission and an ID deposit.",
+    "source": "https://www.uji.es/serveis/cd/bib/serveis/prestecs/altres/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Psychological support (Àrea Psicològica)",
+    "category": "health",
+    "summary": "Confidential, evidence-based brief psychological support and counselling of up to 6 sessions at the Health Centre.",
+    "who": "UJI students, teaching and admin staff",
+    "how": "Access through the Health Centre's Psychological Area (OPPSMA).",
+    "limits": "Up to 6 sessions of brief support; no long-term clinical therapy.",
+    "source": "https://www.uji.es/serveis/opgm/base/serveis/salut_2/centre-sanitari.psic/psicologia/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/les-roches-marbella-international-school-of-hotel-management.toml",
+  "name": "Les Roches Marbella International School of Hotel Management",
+  "local_name": "Les Roches Marbella",
+  "country": "ES",
+  "website": "https://www.lesroches.es",
+  "offers": [
+   {
+    "name": "Microsoft Office",
+    "category": "software",
+    "summary": "Free Microsoft Office suite download and installation for active Les Roches Marbella students.",
+    "who": "Active Les Roches Marbella students",
+    "how": "Download and install the MS Office suite using your Les Roches Marbella school credentials.",
+    "limits": "Valid only while an active Les Roches Marbella student.",
+    "source": "https://lesroches.edu/apply/accepted-student-information/computer-policy/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/pablo-de-olavide-university.toml",
+  "name": "Pablo de Olavide University",
+  "local_name": "Universidad Pablo de Olavide",
+  "country": "ES",
+  "website": "https://www.upo.es",
+  "offers": [
+   {
+    "name": "Laptop loan (Préstamo de portátiles)",
+    "category": "hardware",
+    "summary": "Free 4-hour library self-checkout of 33 Windows laptops for study and research, plus longer-term loans via PuntOlavide for accredited needs.",
+    "who": "UPO university community (students, faculty and staff)",
+    "how": "Borrow from the self-checkout machine next to the library lending desk; apply at PuntOlavide for longer-term accredited needs.",
+    "limits": "4-hour library self-checkout loan; academic use only; laptops wipe local data on restart.",
+    "source": "https://www.upo.es/biblioteca/servicios/prestamoyad/prestamo_portatiles/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/polytechnic-university-of-cartagena.toml",
+  "name": "Polytechnic University of Cartagena",
+  "local_name": "Universidad Politécnica de Cartagena",
+  "country": "ES",
+  "website": "https://www.upct.es",
+  "offers": [
+   {
+    "name": "Laptop loan (Préstamo de portátiles)",
+    "category": "hardware",
+    "summary": "In-library laptop loans with locks and extension cords to access academic resources and office software.",
+    "who": "Internal and affiliated UPCT library users",
+    "how": "Register on first use at a CRAI Library info/loan desk, then borrow in person or reserve via Buscador UPCT.",
+    "limits": "5-hour loan, renewable if nobody has booked it. Use inside the library only.",
+    "source": "https://www.bib.upct.es/prestamo-de-port%C3%A1tiles",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
     ]
    }
   ]
@@ -31567,6 +31798,59 @@
   ]
  },
  {
+  "file": "schools/ES/public-university-of-navarre.toml",
+  "name": "Public University of Navarre",
+  "local_name": "Universidad Pública de Navarra",
+  "country": "ES",
+  "website": "https://www.unavarra.es",
+  "offers": [
+   {
+    "name": "Microsoft Office 365",
+    "category": "software",
+    "summary": "Free Office 365 subscription including Word, Excel, PowerPoint, OneNote, Outlook, Access, Publisher, OneDrive and Office Online.",
+    "who": "UPNA students, teaching and admin staff",
+    "how": "Self-register on Microsoft's Office portal using your institutional email and follow the emailed instructions.",
+    "source": "https://www.unavarra.es/servicio-informatico/servicios/estudiantes?opcion=7",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/rovira-i-virgili-university.toml",
+  "name": "Rovira i Virgili University",
+  "local_name": "Universitat Rovira i Virgili",
+  "country": "ES",
+  "website": "https://www.urv.cat",
+  "offers": [
+   {
+    "name": "Laptop loan (Préstec d'ordinadors portàtils)",
+    "category": "hardware",
+    "summary": "3-hour laptop loans available at CRAI libraries across 8 URV campuses and sites.",
+    "who": "URV students and CRAI users",
+    "how": "Request at the information and loan desk of any participating CRAI library.",
+    "limits": "3-hour loan.",
+    "source": "https://www.crai.urv.cat/ca/serveis/prestec/prestec-portatils/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/ES/universidad-cardenal-herrera-ceu.toml",
   "name": "Universidad Cardenal Herrera-CEU",
   "country": "ES",
@@ -31605,6 +31889,50 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/universidad-carlos-iii-de-madrid.toml",
+  "name": "Universidad Carlos III de Madrid",
+  "country": "ES",
+  "website": "https://www.uc3m.es",
+  "offers": [
+   {
+    "name": "Microsoft Office 365",
+    "category": "software",
+    "summary": "Cloud and desktop Microsoft Office apps (Word, Excel, PowerPoint, Outlook, Teams) for UC3M students.",
+    "who": "UC3M students with a Microsoft UC3M account",
+    "how": "Create your Microsoft UC3M account and download Office 365 from the UC3M SDIC page.",
+    "limits": "Up to 5 desktop computers, 5 tablets and 5 mobile devices; license activates within 8 hours.",
+    "source": "https://www.uc3m.es/sdic/software/microsoft-office-365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB and Simulink (Campus-Wide)",
+    "category": "software",
+    "summary": "Unlimited use of MATLAB, Simulink and self-paced online learning tools on and off campus.",
+    "who": "UC3M students, faculty, researchers and staff",
+    "how": "Sign in to the Matlab-UC3M portal with your corporate account and validate with a MathWorks account.",
+    "source": "https://www.uc3m.es/sdic/software/matlab",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -31722,6 +32050,25 @@
      "computing",
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Microsoft 365 and Copilot Chat",
+    "category": "software",
+    "summary": "Microsoft 365 suite with Office Pro Plus desktop apps, OneDrive cloud storage, Teams, and Microsoft Copilot Chat for the UBU community.",
+    "who": "UBU university community",
+    "how": "Sign in via UBU's Microsoft 365 Copilot App portal.",
+    "limits": "Office apps on up to 5 computers, 5 tablets and 5 phones. Copilot Chat is free; Copilot agents may cost extra.",
+    "source": "https://www.ubu.es/servicio-de-informatica-y-comunicaciones/documentacion-de-ayuda/microsoft-365-copilot-app",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage",
+     "ai-tools"
+    ]
    }
   ]
  },
@@ -31763,6 +32110,24 @@
     "groups": [
      "getting-around"
     ]
+   },
+   {
+    "name": "Office 365 A1 web suite",
+    "category": "software",
+    "summary": "Free Office 365 A1 web applications under UCA's agreement with Microsoft.",
+    "who": "UCA students with an @alum.uca.es email account",
+    "how": "Sign in on Microsoft's education site using your @alum.uca.es email address.",
+    "limits": "Web version on 1 device.",
+    "source": "https://oficinadelestudiante.uca.es/office-365-universitarios/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -31790,6 +32155,41 @@
      "engineering-architecture",
      "science-maths-data",
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Microsoft 365 (cloud version)",
+    "category": "software",
+    "summary": "Cloud access to Microsoft 365 (formerly Office 365) applications for enrolled students.",
+    "who": "Enrolled ULe students",
+    "how": "Sign in at the Office Portal using your ULe user account.",
+    "limits": "Cloud version for students; Visio and Project are separate downloads.",
+    "source": "https://sic.unileon.es/software/software-de-microsoft/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Psychological support (Programa de Apoyo Psicológico)",
+    "category": "health",
+    "summary": "Free, confidential psychological support for students.",
+    "who": "ULe students",
+    "how": "Apply anonymously through the online form on the ULe website.",
+    "source": "https://www.unileon.es/noticias/la-universidad-de-leon-refuerza-el-programa-de-apoyo-psicologico-a-estudiantes-y-amplia-de",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -31872,6 +32272,24 @@
     "groups": [
      "science-maths-data"
     ]
+   },
+   {
+    "name": "Student guidance & wellbeing (Compass)",
+    "category": "health",
+    "summary": "Personalised guidance, counselling, workshops and wellbeing spaces for university life.",
+    "who": "University of Navarra students",
+    "how": "Request online, email compass@unav.es, call 699 39 34 02, or visit Edificio Central S990 (Mon-Thu 8:30-14:30/15:30-17:30, Fri 8:30-14:00).",
+    "limits": "Guidance and mentoring support only; does not provide full psychological therapy or medical/psychiatric treatment.",
+    "source": "https://www.unav.edu/web/unidad-de-orientacion-y-bienestar",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -31923,6 +32341,24 @@
     },
     "groups": [
      "books-library"
+    ]
+   },
+   {
+    "name": "Laptop loan (Préstamo de portátiles)",
+    "category": "hardware",
+    "summary": "USAL Education Library lends laptops to students for study and research.",
+    "who": "USAL university community",
+    "how": "Request at the USAL Education Faculty Library desk with your USAL university card or temporary library card.",
+    "limits": "Education Library only. 1 laptop each: 5 hours Mon-Fri (renewable), overnight or weekend. Files are wiped at shutdown.",
+    "source": "https://bibliotecaeducacion.usal.es/te-ofrecemos/servicios/prestamo-de-portatiles/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
     ]
    }
   ]
@@ -32088,6 +32524,60 @@
   ]
  },
  {
+  "file": "schools/ES/university-of-a-coruna.toml",
+  "name": "University of A Coruña",
+  "local_name": "Universidade da Coruña",
+  "country": "ES",
+  "website": "https://www.udc.gal",
+  "offers": [
+   {
+    "name": "Psychological support (Afrontemos)",
+    "category": "health",
+    "summary": "Free online or in-person psychological care and emotional wellbeing programme (individual, couple or family) for the UDC community.",
+    "who": "UDC university community (membership proof required)",
+    "how": "Call 646 102 004 or email afrontemos@udc.es (Mon-Thu 16:00-20:30, Ferrol Campus Bldg 07).",
+    "limits": "Up to 6 sessions; Mon-Thu 16:00-20:30; proof that you belong to UDC is required.",
+    "source": "https://www.udc.gal/es/afrontemos/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/university-of-alcala.toml",
+  "name": "University of Alcalá",
+  "local_name": "Universidad de Alcalá",
+  "country": "ES",
+  "website": "https://www.uah.es",
+  "offers": [
+   {
+    "name": "Laptop & tool loan (Préstamo de portátiles)",
+    "category": "hardware",
+    "summary": "7-day library laptop loans and same-day loans for calculators, chargers and other tools.",
+    "who": "All UAH library user groups",
+    "how": "Borrow at the UAH University Library lending desk.",
+    "limits": "Laptops: up to 7 days. Calculators, chargers & other tools: same-day return. Late return incurs 7-day suspension.",
+    "source": "https://biblioteca.uah.es/ayuda/autoayuda/noticias/Prestamo-de-PORTATILES-OTRAS-HERRAMIENTAS/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/ES/university-of-barcelona.toml",
   "name": "University of Barcelona",
   "local_name": "Universitat de Barcelona",
@@ -32133,6 +32623,33 @@
   ]
  },
  {
+  "file": "schools/ES/university-of-deusto.toml",
+  "name": "University of Deusto",
+  "local_name": "Universidad de Deusto",
+  "country": "ES",
+  "website": "https://www.deusto.es",
+  "offers": [
+   {
+    "name": "Microsoft Office 365",
+    "category": "software",
+    "summary": "Free downloadable Office 365 suite (Word, Excel, PowerPoint, OneNote, Outlook, Publisher, Access) for PC, Mac, tablet and phone.",
+    "who": "University of Deusto students and members",
+    "how": "Download via the Aula TIC Office 365 guide using your university account.",
+    "limits": "Up to 5 computers; Publisher and Access are Windows-only.",
+    "source": "https://estudiantes.aulatic.deusto.es/tutoriales_1/microsoft-office",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/ES/university-of-granada.toml",
   "name": "University of Granada",
   "local_name": "Universidad de Granada",
@@ -32164,6 +32681,220 @@
     "who": "UGR students, teaching and admin staff",
     "how": "Request access through CSIRC / UGR's virtual office.",
     "source": "https://csirc.ugr.es/informacion/servicios/office365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/university-of-las-palmas-de-gran-canaria.toml",
+  "name": "University of Las Palmas de Gran Canaria",
+  "local_name": "Universidad de Las Palmas de Gran Canaria",
+  "country": "ES",
+  "website": "https://www.ulpgc.es",
+  "offers": [
+   {
+    "name": "Microsoft 365 cloud services",
+    "category": "software",
+    "summary": "Microsoft 365 Education cloud apps including Word, Excel, PowerPoint, Teams, Exchange Online, OneDrive and SharePoint.",
+    "who": "ULPGC students, teaching and admin staff",
+    "how": "Sign in to ULPGC's Microsoft 365 cloud services with your institutional email.",
+    "limits": "Students get a 10 GB mailbox and 5 GB of OneDrive.",
+    "source": "https://si.ulpgc.es/servicios/servicios-en-la-nube",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Laptop loan (Préstamo de portátiles)",
+    "category": "hardware",
+    "summary": "Library laptop loan service across ULPGC libraries.",
+    "who": "ULPGC library users and students",
+    "how": "Request at any ULPGC Thematic Library desk or Central Library Mediateca with your ULPGC university card.",
+    "limits": "1 laptop each, academic use only: 4 hours (renewable), overnight or weekend; 7 days at the Central Library only.",
+    "source": "https://biblioteca.ulpgc.es/servicios/prestamo/portatiles",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/university-of-lleida.toml",
+  "name": "University of Lleida",
+  "local_name": "Universitat de Lleida",
+  "country": "ES",
+  "website": "https://www.udl.cat",
+  "offers": [
+   {
+    "name": "Tech equipment loan (Préstec de material tecnològic)",
+    "category": "hardware",
+    "summary": "Library loan of laptops, tablets, calculators, power banks, camcorders and e-readers.",
+    "who": "UdL library users and students",
+    "how": "Borrow from UdL campus libraries.",
+    "limits": "Laptops, tablets, calculators & power banks: 4 h (on campus). Camcorders: 24 h. E-readers: 1 week.",
+    "source": "https://bid.udl.cat/ca/Usa-la-biblioteca/prestec/prestec-de-material-tecnologic/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/university-of-malaga.toml",
+  "name": "University of Málaga",
+  "local_name": "Universidad de Málaga",
+  "country": "ES",
+  "website": "https://www.uma.es",
+  "offers": [
+   {
+    "name": "Microsoft 365 suite",
+    "category": "software",
+    "summary": "Free access to Microsoft 365 (formerly Office) products including Teams under UMA's agreement with Microsoft.",
+    "who": "All members of the UMA university community",
+    "how": "Follow UMA's Microsoft 365 instructions page using your institutional credentials.",
+    "limits": "Install on up to 5 devices; valid only while enrolled at UMA.",
+    "source": "https://www.uma.es/formacion/info/129185/MS365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Laptop & device loan (Préstamo de portátiles)",
+    "category": "hardware",
+    "summary": "UMA University Library lends laptops (3-hour loans) as well as Arduino and Raspberry Pi boards across campus libraries.",
+    "who": "UMA library users and students",
+    "how": "Request at any of the 14 UMA libraries with your university card or DNI; sign in via EDUROAM with UMA credentials.",
+    "limits": "Laptops: 3-hour loan.",
+    "source": "https://www.uma.es/biblioteca-universitaria-uma/info/156713/prestamo-de-portatiles-y-otros-recursos/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/university-of-murcia.toml",
+  "name": "University of Murcia",
+  "local_name": "Universidad de Murcia",
+  "country": "ES",
+  "website": "https://www.um.es",
+  "offers": [
+   {
+    "name": "Laptop loan (Préstamo de portátiles)",
+    "category": "hardware",
+    "summary": "Individual library laptop loans for UM, UPCT and incoming Erasmus/mobility students.",
+    "who": "UM, UPCT, Erasmus and mobility students",
+    "how": "Request in person at the University Library showing your UM/UPCT smart card and DNI or NIE.",
+    "limits": "Max 1 laptop per person; same-day loan on working days until 1 h before closing. Late return: 4-day suspension per day late.",
+    "source": "https://www.um.es/web/biblioteca/servicios/prestamo/prestamo-portatiles",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/university-of-seville.toml",
+  "name": "University of Seville",
+  "local_name": "Universidad de Sevilla",
+  "country": "ES",
+  "website": "https://www.us.es",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Outlook, Teams, OneDrive, SharePoint, Forms, Copilot and Microsoft 365 apps for students using their US Virtual User account.",
+    "who": "University of Seville students, teaching and admin staff",
+    "how": "Sign in at https://portal.office.com with your @alum.us.es account.",
+    "source": "https://m365.us.es/es/como-acceder",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Laptop & tablet loan (Préstamo de portátiles)",
+    "category": "hardware",
+    "summary": "University of Seville Library lends laptops and tablets across campus libraries.",
+    "who": "University of Seville students and staff (not alumni or affiliated centres)",
+    "how": "Request a laptop or tablet at your campus library lending desk.",
+    "limits": "7-day loan for laptops and tablets; no reservations or renewals; academic use only.",
+    "source": "https://bib.us.es/utiliza_la_biblioteca/prestamo/portatiles",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/university-of-the-basque-country.toml",
+  "name": "University of the Basque Country",
+  "local_name": "Universidad del País Vasco / Euskal Herriko Unibertsitatea",
+  "country": "ES",
+  "website": "https://www.ehu.eus",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 account including Outlook, Word, Excel, PowerPoint and 1 TB OneDrive cloud storage.",
+    "who": "Enrolled UPV/EHU students with LDAP credentials",
+    "how": "Sign in at www.office.com using your institutional email and LDAP credentials.",
+    "source": "https://www.ehu.eus/es/web/bilboko-ingeniaritza-eskola/alumnado/nuevo_alumnado/informacion_de_interes",
     "checked": "2027-01-02",
     "found_by": "script",
     "link": {
@@ -32235,6 +32966,60 @@
     "groups": [
      "health",
      "legal-tax-money"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/university-of-valladolid.toml",
+  "name": "University of Valladolid",
+  "local_name": "Universidad de Valladolid",
+  "country": "ES",
+  "website": "https://www.uva.es",
+  "offers": [
+   {
+    "name": "Microsoft 365 (cloud & desktop)",
+    "category": "software",
+    "summary": "Word, PowerPoint, Excel, Outlook, Teams and OneDrive cloud storage in cloud and desktop versions under UVa's Microsoft contract.",
+    "who": "UVa university community",
+    "how": "Access via UVa's Microsoft 365 service portal with your institutional account.",
+    "limits": "Up to 5 devices; 50 GB OneDrive and 100 GB mailbox for active students (A3 Student); account deactivated 6 months after studies end.",
+    "source": "https://digital.uva.es/servicio/microsoft-365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/ES/university-of-vigo.toml",
+  "name": "University of Vigo",
+  "local_name": "Universidade de Vigo",
+  "country": "ES",
+  "website": "https://www.uvigo.gal",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Office Online, desktop Office apps, OneDrive, Teams and OneNote accessible with a student @alumnado.uvigo.gal account.",
+    "who": "UVigo students, teaching and admin staff",
+    "how": "Sign in with your personal usuario@alumnado.uvigo.gal account and accept Microsoft terms on first login.",
+    "limits": "Desktop Office on up to 5 devices; personal student accounts only, not office/service accounts.",
+    "source": "https://secretaria.uvigo.gal/uv/web/axuda/faq/19?_locale=es",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]

@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-700 offers · 580 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+711 offers · 591 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 454 schools
 
@@ -633,13 +633,24 @@
 
 - **Seoul National University**: [Assistive learning equipment](https://www.snu.ac.kr/campuslife/aid/disabled) 🤖
 
-## Spain · 7 schools
+## Spain · 18 schools
 
 - **Autonomous University of Barcelona**: [Laptop loan (Préstec d'ordinadors portàtils)](https://www.uab.cat/ca/biblioteques/prestec-portatils) 🤖
+- **Jaume I University**: [Laptop & equipment loan (Préstec d'equips)](https://www.uji.es/serveis/cd/bib/serveis/prestecs/altres/) 🤖
+- **Pablo de Olavide University**: [Laptop loan (Préstamo de portátiles)](https://www.upo.es/biblioteca/servicios/prestamoyad/prestamo_portatiles/) 🤖
+- **Polytechnic University of Cartagena**: [Laptop loan (Préstamo de portátiles)](https://www.bib.upct.es/prestamo-de-port%C3%A1tiles) 🤖
 - **Polytechnic University of Catalonia**: [Hourly laptop loan (Préstec de portàtils per hores)](https://bibliotecnica.upc.edu/en/estudiants/servei-prestec-portatils-hores) 🤖
 - **Polytechnic University of Madrid**: [Laptop self-loan (Autopréstamo de portátiles)](https://www.upm.es/UPM/Bibliotecauniversitaria/bucs/portatiles/) 🤖
 - **Polytechnic University of Valencia**: [Laptop loan (Préstamo de ordenadores portátiles)](https://www.upv.es/entidades/abdc/prestamo-de-portatiles/) 🤖
+- **Rovira i Virgili University**: [Laptop loan (Préstec d'ordinadors portàtils)](https://www.crai.urv.cat/ca/serveis/prestec/prestec-portatils/) 🤖
 - **Universidad Complutense de Madrid**: [Laptop and accessory loan (Préstamo de portátiles)](https://biblioteca.ucm.es/med/portatiles) 🤖
+- **Universidad de Salamanca**: [Laptop loan (Préstamo de portátiles)](https://bibliotecaeducacion.usal.es/te-ofrecemos/servicios/prestamo-de-portatiles/) 🤖
+- **University of Alcalá**: [Laptop & tool loan (Préstamo de portátiles)](https://biblioteca.uah.es/ayuda/autoayuda/noticias/Prestamo-de-PORTATILES-OTRAS-HERRAMIENTAS/) 🤖
+- **University of Las Palmas de Gran Canaria**: [Laptop loan (Préstamo de portátiles)](https://biblioteca.ulpgc.es/servicios/prestamo/portatiles) 🤖
+- **University of Lleida**: [Tech equipment loan (Préstec de material tecnològic)](https://bid.udl.cat/ca/Usa-la-biblioteca/prestec/prestec-de-material-tecnologic/) 🤖
+- **University of Murcia**: [Laptop loan (Préstamo de portátiles)](https://www.um.es/web/biblioteca/servicios/prestamo/prestamo-portatiles) 🤖
+- **University of Málaga**: [Laptop & device loan (Préstamo de portátiles)](https://www.uma.es/biblioteca-universitaria-uma/info/156713/prestamo-de-portatiles-y-otros-recursos/) 🤖
+- **University of Seville**: [Laptop & tablet loan (Préstamo de portátiles)](https://bib.us.es/utiliza_la_biblioteca/prestamo/portatiles) 🤖
 - **University of Valencia**: [Laptop loan (Préstamo de portátiles)](https://www.uv.es/uvweb/servicio-bibliotecas-documentacion/es/servicios/prestamo/prestamo-portatiles-1285869739744.html) 🤖
 - **University of Zaragoza**: [Laptop loan (Préstamo de portátiles)](https://biblioteca.unizar.es/servicios/prestamo-de-portatiles) 🤖
 

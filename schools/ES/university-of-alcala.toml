@@ -1,0 +1,15 @@
+name = "University of Alcalá"
+local_name = "Universidad de Alcalá"
+country = "ES"
+website = "https://www.uah.es"
+
+[[offers]]
+name = "Laptop & tool loan (Préstamo de portátiles)"
+category = "hardware"
+summary = "7-day library laptop loans and same-day loans for calculators, chargers and other tools."
+who = "All UAH library user groups"
+how = "Borrow at the UAH University Library lending desk."
+limits = "Laptops: up to 7 days. Calculators, chargers & other tools: same-day return. Late return incurs 7-day suspension."
+source = "https://biblioteca.uah.es/ayuda/autoayuda/noticias/Prestamo-de-PORTATILES-OTRAS-HERRAMIENTAS/"
+checked = 2027-01-02
+found_by = "script"

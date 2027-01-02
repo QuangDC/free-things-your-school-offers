@@ -32,3 +32,13 @@ how = "Request through the Entrepreneurship Center"
 source = "https://www.global-business-school.org/entrepreneurship-center/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Perlego digital textbook library"
+category = "library"
+summary = "Unlimited free access to academic, professional and non-fiction e-books on Perlego."
+who = "GBSB Global students"
+how = "Access Perlego through the student digital library partnership."
+source = "https://www.global-business-school.org/content-type/news/get-unlimited-access-digital-library-perlego/"
+checked = 2027-01-02
+found_by = "script"

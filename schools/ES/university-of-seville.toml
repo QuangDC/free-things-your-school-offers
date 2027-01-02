@@ -1,0 +1,25 @@
+name = "University of Seville"
+local_name = "Universidad de Sevilla"
+country = "ES"
+website = "https://www.us.es"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Outlook, Teams, OneDrive, SharePoint, Forms, Copilot and Microsoft 365 apps for students using their US Virtual User account."
+who = "University of Seville students, teaching and admin staff"
+how = "Sign in at https://portal.office.com with your @alum.us.es account."
+source = "https://m365.us.es/es/como-acceder"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop & tablet loan (Préstamo de portátiles)"
+category = "hardware"
+summary = "University of Seville Library lends laptops and tablets across campus libraries."
+who = "University of Seville students and staff (not alumni or affiliated centres)"
+how = "Request a laptop or tablet at your campus library lending desk."
+limits = "7-day loan for laptops and tablets; no reservations or renewals; academic use only."
+source = "https://bib.us.es/utiliza_la_biblioteca/prestamo/portatiles"
+checked = 2027-01-02
+found_by = "script"

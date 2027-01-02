@@ -1,0 +1,26 @@
+name = "Jaume I University"
+local_name = "Universitat Jaume I"
+country = "ES"
+website = "https://www.uji.es"
+
+[[offers]]
+name = "Laptop & equipment loan (Préstec d'equips)"
+category = "hardware"
+summary = "Library loan of laptops, scientific calculators, voice recorders, electronic keyboards, digital cameras and study booths."
+who = "UJI university community"
+how = "Request and return equipment at the 1st-floor library lending desk."
+limits = "Same-day loan (8:00-21:00), academic use only. Sign a form once a year. Cameras also need a teacher's permission and an ID deposit."
+source = "https://www.uji.es/serveis/cd/bib/serveis/prestecs/altres/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Psychological support (Àrea Psicològica)"
+category = "health"
+summary = "Confidential, evidence-based brief psychological support and counselling of up to 6 sessions at the Health Centre."
+who = "UJI students, teaching and admin staff"
+how = "Access through the Health Centre's Psychological Area (OPPSMA)."
+limits = "Up to 6 sessions of brief support; no long-term clinical therapy."
+source = "https://www.uji.es/serveis/opgm/base/serveis/salut_2/centre-sanitari.psic/psicologia/"
+checked = 2027-01-02
+found_by = "script"

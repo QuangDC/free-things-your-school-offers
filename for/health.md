@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-2624 offers · 1999 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+2630 offers · 2005 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -2199,17 +2199,23 @@
 - **Sungwoon University**: [Career counselling](http://sw.ac.kr/sw/service/center.do) 🤖
 - **Tongwon College**: [Counselling (심리상담)](http://www.tw.ac.kr/contents/contents.do?ciIdx=506&menuId=1894) 🤖, [Learning counselling (학습상담)](http://www.tw.ac.kr/contents/contents.do?ciIdx=506&menuId=1894) 🤖, [Career counselling (진로상담)](http://www.tw.ac.kr/contents/contents.do?ciIdx=506&menuId=1894) 🤖
 
-## Spain · 10 schools
+## Spain · 16 schools
 
 - **CEU San Pablo University**: [Counselling (Gabinete Psicológico)](https://www.uspceu.com/conocenos/campus-e-instalaciones) 🤖
 - **Cinema and Audiovisual School of Catalonia**: [Counselling](https://escac.com/en/community/student-services-and-support/) 🤖
+- **Comillas Pontifical University**: [Psychological support (Acompañamiento Psicológico)](https://www.comillas.edu/comillas-contigo/acompanamiento-psicologico/) 🤖
 - **ESADE Business & Law School**: [Psychological counselling (PACS)](https://www.esade.edu/en/learning-innovation/psychological-and-counselling-service-pacs) 🤖, [Wellbeing Days](https://www.esade.edu/en/learning-innovation/psychological-and-counselling-service-pacs) 🤖
+- **Florida Universitaria**: [Student wellbeing & guidance (Orientación y Bienestar)](https://www.floridauniversitaria.es/conocenos/servicios/orientacion-bienestar-estudiante/) 🤖
 - **GBSB Global Business School**: [Entrepreneurship counselling sessions](https://www.global-business-school.org/entrepreneurship-center/) 🤖
+- **Jaume I University**: [Psychological support (Àrea Psicològica)](https://www.uji.es/serveis/opgm/base/serveis/salut_2/centre-sanitari.psic/psicologia/) 🤖
 - **Polytechnic University of Valencia**: [Campus sports (Deporte en la UPV)](https://www.upv.es/entidades/ad/deporte-en-la-upv-2/) 🤖
 - **Universidad Cardenal Herrera-CEU**: [Campus gym and fitness classes (Cours dirigés)](https://www.uchceu.es/fr/campus-life/sports) 🤖
 - **Universidad Complutense de Madrid**: [Psychological phone support (PsiCall UCM)](https://psicall.ucm.es/) 🤖
 - **Universidad de Cádiz**: [Psychological support (Servicio de Atención Psicológica)](https://sap.uca.es/) 🤖
+- **Universidad de León**: [Psychological support (Programa de Apoyo Psicológico)](https://www.unileon.es/noticias/la-universidad-de-leon-refuerza-el-programa-de-apoyo-psicologico-a-estudiantes-y-amplia-de) 🤖
+- **Universidad de Navarra**: [Student guidance & wellbeing (Compass)](https://www.unav.edu/web/unidad-de-orientacion-y-bienestar) 🤖
 - **Universidad San Jorge**: [Psychoeducational counselling (SOAP)](https://www.usj.es/vive-campus/atencion-personalizada/servicio-de-orientacion-y-atencion-psicoeducativa) 🤖
+- **University of A Coruña**: [Psychological support (Afrontemos)](https://www.udc.gal/es/afrontemos/) 🤖
 - **University of Valencia**: [Psychological & legal advice (Asesorías UV)](https://www.uv.es/uvweb/estudiants-uv/es/vivir-universidad/asesorias-estudiantes/asesoria-psicologica-1285852858523.html) 🤖
 
 ## Sri Lanka · 2 schools

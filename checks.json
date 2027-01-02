@@ -5998,6 +5998,18 @@
 "result": "missing",
 "day": "2026-12-31"
 },
+"ES/comillas-pontifical-university.toml#Office 365 ProPlus": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ES/comillas-pontifical-university.toml#Psychological support (Acompañamiento Psicológico)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/cunef-universidad.toml#Bloomberg Terminals": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "ES/esade-business-law-school.toml#Psychological counselling (PACS)": {
 "result": "free",
 "day": "2027-01-01"
@@ -6018,6 +6030,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"ES/florida-universitaria.toml#Student wellbeing & guidance (Orientación y Bienestar)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "ES/gbsb-global-business-school.toml#Business resources and workshops": {
 "result": "free",
 "day": "2026-12-31"
@@ -6029,6 +6045,30 @@
 "ES/gbsb-global-business-school.toml#Free 60-minute business mentoring session": {
 "result": "free",
 "day": "2026-12-31"
+},
+"ES/gbsb-global-business-school.toml#Perlego digital textbook library": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ES/jaume-i-university.toml#Laptop & equipment loan (Préstec d'equips)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/jaume-i-university.toml#Psychological support (Àrea Psicològica)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/les-roches-marbella-international-school-of-hotel-management.toml#Microsoft Office": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ES/pablo-de-olavide-university.toml#Laptop loan (Préstamo de portátiles)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ES/polytechnic-university-of-cartagena.toml#Laptop loan (Préstamo de portátiles)": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "ES/polytechnic-university-of-catalonia.toml#Hourly laptop loan (Préstec de portàtils per hores)": {
 "result": "listed",
@@ -6054,6 +6094,14 @@
 "result": "listed",
 "day": "2027-01-02"
 },
+"ES/public-university-of-navarre.toml#Microsoft Office 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ES/rovira-i-virgili-university.toml#Laptop loan (Préstec d'ordinadors portàtils)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "ES/universidad-cardenal-herrera-ceu.toml#Campus gym and fitness classes (Cours dirigés)": {
 "result": "free",
 "day": "2027-01-01"
@@ -6061,6 +6109,14 @@
 "ES/universidad-cardenal-herrera-ceu.toml#English classes (clases de inglés)": {
 "result": "free",
 "day": "2027-01-01"
+},
+"ES/universidad-carlos-iii-de-madrid.toml#MATLAB and Simulink (Campus-Wide)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/universidad-carlos-iii-de-madrid.toml#Microsoft Office 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "ES/universidad-catolica-san-antonio.toml#UCAM Apps (Google Workspace)": {
 "result": "free",
@@ -6078,6 +6134,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"ES/universidad-de-burgos.toml#Microsoft 365 and Copilot Chat": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "ES/universidad-de-burgos.toml#Microsoft Azure for Education": {
 "result": "free",
 "day": "2027-01-01"
@@ -6086,6 +6146,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"ES/universidad-de-cadiz.toml#Office 365 A1 web suite": {
+"result": "free",
+"day": "2027-01-02"
+},
 "ES/universidad-de-cadiz.toml#Psychological support (Servicio de Atención Psicológica)": {
 "result": "free",
 "day": "2026-12-31"
@@ -6093,6 +6157,14 @@
 "ES/universidad-de-leon.toml#MATLAB online training": {
 "result": "free",
 "day": "2027-01-01"
+},
+"ES/universidad-de-leon.toml#Microsoft 365 (cloud version)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/universidad-de-leon.toml#Psychological support (Programa de Apoyo Psicológico)": {
+"result": "free",
+"day": "2027-01-02"
 },
 "ES/universidad-de-navarra.toml#Creo Parametric": {
 "result": "listed",
@@ -6110,6 +6182,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"ES/universidad-de-navarra.toml#Student guidance & wellbeing (Compass)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "ES/universidad-de-oviedo.toml#Career guidance seminars (orientación laboral)": {
 "result": "free",
 "day": "2026-12-31"
@@ -6117,6 +6193,10 @@
 "ES/universidad-de-salamanca.toml#Interlibrary loan (Préstamo interbibliotecario)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"ES/universidad-de-salamanca.toml#Laptop loan (Préstamo de portátiles)": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "ES/universidad-europea-de-madrid.toml#AI Hub workshops (AI Hub esclusivo)": {
 "result": "free",
@@ -6146,6 +6226,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"ES/university-of-a-coruna.toml#Psychological support (Afrontemos)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ES/university-of-alcala.toml#Laptop & tool loan (Préstamo de portátiles)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "ES/university-of-barcelona.toml#IBM SPSS Statistics Premium": {
 "result": "listed",
 "day": "2027-01-02"
@@ -6154,11 +6242,51 @@
 "result": "free",
 "day": "2027-01-02"
 },
+"ES/university-of-deusto.toml#Microsoft Office 365": {
+"result": "free",
+"day": "2027-01-02"
+},
 "ES/university-of-granada.toml#MATLAB and Simulink": {
 "result": "free",
 "day": "2027-01-02"
 },
 "ES/university-of-granada.toml#Microsoft Office 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/university-of-las-palmas-de-gran-canaria.toml#Laptop loan (Préstamo de portátiles)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/university-of-las-palmas-de-gran-canaria.toml#Microsoft 365 cloud services": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/university-of-lleida.toml#Tech equipment loan (Préstec de material tecnològic)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/university-of-malaga.toml#Laptop & device loan (Préstamo de portátiles)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/university-of-malaga.toml#Microsoft 365 suite": {
+"result": "free",
+"day": "2027-01-02"
+},
+"ES/university-of-murcia.toml#Laptop loan (Préstamo de portátiles)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/university-of-seville.toml#Laptop & tablet loan (Préstamo de portátiles)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/university-of-seville.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/university-of-the-basque-country.toml#Microsoft 365": {
 "result": "listed",
 "day": "2027-01-02"
 },
@@ -6172,6 +6300,14 @@
 },
 "ES/university-of-valencia.toml#Psychological & legal advice (Asesorías UV)": {
 "result": "free",
+"day": "2027-01-02"
+},
+"ES/university-of-valladolid.toml#Microsoft 365 (cloud & desktop)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"ES/university-of-vigo.toml#Microsoft 365": {
+"result": "listed",
 "day": "2027-01-02"
 },
 "ES/university-of-zaragoza.toml#Laptop loan (Préstamo de portátiles)": {

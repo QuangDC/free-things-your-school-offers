@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1589 offers · 1343 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1603 offers · 1356 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1448,18 +1448,31 @@
 - **Seoul National University**: [Microsoft Office](https://www.snu.ac.kr/campuslife/aid/it) 🤖
 - **Suwon University**: [Microsoft 365](https://ici.suwon.ac.kr/index.html?menuno=341) 🤖, [OneDrive](https://ici.suwon.ac.kr/index.html?menuno=341) 🤖
 
-## Spain · 11 schools
+## Spain · 24 schools
 
 - **Autonomous University of Barcelona**: [Microsoft 365 collaboration suite](https://www.uab.cat/web/serveis-dtic/correu-i-eines-de-col-laboracio-1345826750494.html?cid=1345826750494&d=Touch&detid=1345844944092&pagename=w-DTIC%2FPage%2FTemplatePageServeiDTICDetalle_WAI) 🤖
 - **Autonomous University of Madrid**: [Microsoft 365 (Office 365)](https://www.uam.es/uam/tecnologias-informacion/servicios/office-365) 🤖
+- **Comillas Pontifical University**: [Office 365 ProPlus](https://www.comillas.edu/stic/recursos-guias-y-manuales/office-pro-plus/) 🤖
 - **Florida Universitaria**: [Microsoft 365](https://www.floridauniversitaria.es/conocenos/campus-y-vida-universitaria/ventajas/) 🤖
+- **Les Roches Marbella International School of Hotel Management**: [Microsoft Office](https://lesroches.edu/apply/accepted-student-information/computer-policy/) 🤖
 - **Polytechnic University of Madrid**: [Microsoft 365 with Copilot](https://www.upm.es/serviciosdigitales/microsoft-365) 🤖
 - **Polytechnic University of Valencia**: [Microsoft 365 Education](https://www.upv.es/entidades/asic/servicios-basados-office365/) 🤖
-- **Universidad de Burgos**: [Microsoft Azure for Education](https://www.ubu.es/servicio-de-informatica-y-comunicaciones/catalogo-de-servicios/software-tu-disposicion/software-disposicion-de-la-comunidad-universitaria) 🤖
+- **Public University of Navarre**: [Microsoft Office 365](https://www.unavarra.es/servicio-informatico/servicios/estudiantes?opcion=7) 🤖
+- **Universidad Carlos III de Madrid**: [Microsoft Office 365](https://www.uc3m.es/sdic/software/microsoft-office-365) 🤖
+- **Universidad de Burgos**: [Microsoft Azure for Education](https://www.ubu.es/servicio-de-informatica-y-comunicaciones/catalogo-de-servicios/software-tu-disposicion/software-disposicion-de-la-comunidad-universitaria) 🤖, [Microsoft 365 and Copilot Chat](https://www.ubu.es/servicio-de-informatica-y-comunicaciones/documentacion-de-ayuda/microsoft-365-copilot-app) 🤖
+- **Universidad de Cádiz**: [Office 365 A1 web suite](https://oficinadelestudiante.uca.es/office-365-universitarios/) 🤖
+- **Universidad de León**: [Microsoft 365 (cloud version)](https://sic.unileon.es/software/software-de-microsoft/) 🤖
 - **Universidad de Navarra**: [Microsoft 365](https://www.unav.edu/web/it/alumnos) 🤖
 - **Universitat Internacional de Catalunya**: [Microsoft 365](https://www.uic.es/en/university/services/advantages-and-discounts/microsoft-office-365) 🤖
+- **University of Deusto**: [Microsoft Office 365](https://estudiantes.aulatic.deusto.es/tutoriales_1/microsoft-office) 🤖
 - **University of Granada**: [Microsoft Office 365](https://csirc.ugr.es/informacion/servicios/office365) 🤖
+- **University of Las Palmas de Gran Canaria**: [Microsoft 365 cloud services](https://si.ulpgc.es/servicios/servicios-en-la-nube) 🤖
+- **University of Málaga**: [Microsoft 365 suite](https://www.uma.es/formacion/info/129185/MS365/) 🤖
+- **University of Seville**: [Microsoft 365](https://m365.us.es/es/como-acceder) 🤖
+- **University of the Basque Country**: [Microsoft 365](https://www.ehu.eus/es/web/bilboko-ingeniaritza-eskola/alumnado/nuevo_alumnado/informacion_de_interes) 🤖
 - **University of Valencia**: [Microsoft Office 365](https://www.uv.es/uvweb/servicio-informatica/es/lista-videos/office-365-uv-1285901954410/Recurs.html?id=1286047709177) 🤖
+- **University of Valladolid**: [Microsoft 365 (cloud & desktop)](https://digital.uva.es/servicio/microsoft-365/) 🤖
+- **University of Vigo**: [Microsoft 365](https://secretaria.uvigo.gal/uv/web/axuda/faq/19?_locale=es) 🤖
 - **University of Zaragoza**: [Microsoft 365 Education](https://sicuz.unizar.es/soporte-equipamiento-puesto-de-trabajo/gestion-de-software-corporativo/software-para-estudiantes) 🤖
 
 ## Sri Lanka · 1 school

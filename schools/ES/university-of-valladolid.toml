@@ -1,0 +1,15 @@
+name = "University of Valladolid"
+local_name = "Universidad de Valladolid"
+country = "ES"
+website = "https://www.uva.es"
+
+[[offers]]
+name = "Microsoft 365 (cloud & desktop)"
+category = "software"
+summary = "Word, PowerPoint, Excel, Outlook, Teams and OneDrive cloud storage in cloud and desktop versions under UVa's Microsoft contract."
+who = "UVa university community"
+how = "Access via UVa's Microsoft 365 service portal with your institutional account."
+limits = "Up to 5 devices; 50 GB OneDrive and 100 GB mailbox for active students (A3 Student); account deactivated 6 months after studies end."
+source = "https://digital.uva.es/servicio/microsoft-365/"
+checked = 2027-01-02
+found_by = "script"

@@ -33,3 +33,13 @@ limits = "For teaching and research purposes only"
 source = "https://www.floridauniversitaria.es/conocenos/campus-y-vida-universitaria/ventajas/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Student wellbeing & guidance (Orientación y Bienestar)"
+category = "health"
+summary = "Psychology and pedagogy support service for educational and socio-emotional needs."
+who = "Florida Universitària students"
+how = "Submit the online form on the service page, email es.orientacio@florida-uni.es, call 96 122 03 80, or visit Building D."
+source = "https://www.floridauniversitaria.es/conocenos/servicios/orientacion-bienestar-estudiante/"
+checked = 2027-01-02
+found_by = "script"

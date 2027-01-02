@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-340 offers · 316 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+341 offers · 317 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -447,8 +447,9 @@
 - **Catholic University of Pusan**: [Interlibrary loan & document delivery (상호대차·원문복사)](https://library.cup.ac.kr/bbs/content/100_16988) 🤖
 - **Ulsan National Institute of Science and Technology**: [Document delivery (DDS)](https://library.unist.ac.kr/libraryservice/dds/) 🤖
 
-## Spain · 1 school
+## Spain · 2 schools
 
+- **GBSB Global Business School**: [Perlego digital textbook library](https://www.global-business-school.org/content-type/news/get-unlimited-access-digital-library-perlego/) 🤖
 - **Universidad de Salamanca**: [Interlibrary loan (Préstamo interbibliotecario)](https://bibliotecas.usal.es/servicios/prestamo/interbibliotecario/) 🤖
 
 ## Switzerland · 2 schools

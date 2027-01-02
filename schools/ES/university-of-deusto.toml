@@ -1,0 +1,15 @@
+name = "University of Deusto"
+local_name = "Universidad de Deusto"
+country = "ES"
+website = "https://www.deusto.es"
+
+[[offers]]
+name = "Microsoft Office 365"
+category = "software"
+summary = "Free downloadable Office 365 suite (Word, Excel, PowerPoint, OneNote, Outlook, Publisher, Access) for PC, Mac, tablet and phone."
+who = "University of Deusto students and members"
+how = "Download via the Aula TIC Office 365 guide using your university account."
+limits = "Up to 5 computers; Publisher and Access are Windows-only."
+source = "https://estudiantes.aulatic.deusto.es/tutoriales_1/microsoft-office"
+checked = 2027-01-02
+found_by = "script"

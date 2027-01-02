@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Florida Universitaria
 
-**3 offers** · [School website](https://www.floridauniversitaria.es/) · [All schools in Spain](../ES.md) · [Edit this school](../../schools/ES/florida-universitaria.toml)
+**4 offers** · [School website](https://www.floridauniversitaria.es/) · [All schools in Spain](../ES.md) · [Edit this school](../../schools/ES/florida-universitaria.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## Getting around · 1
 
 - **[Shuttle bus to Catarroja campus](https://www.floridauniversitaria.es/conocenos/campus-y-vida-universitaria/localizacion-y-transporte/)**: A free shuttle bus linking the Torrent metro stop and Catarroja train station with the Catarroja campus. Registration is required. Register in advance using the shuttle timetable page. *For: Students of Florida Universitària.* Checked 2026-12-31 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Student wellbeing & guidance (Orientación y Bienestar)](https://www.floridauniversitaria.es/conocenos/servicios/orientacion-bienestar-estudiante/)**: Psychology and pedagogy support service for educational and socio-emotional needs. Submit the online form on the service page, email es.orientacio@florida-uni.es, call 96 122 03 80, or visit Building D. *For: Florida Universitària students.* Checked 2027-01-02 ❔ 🤖

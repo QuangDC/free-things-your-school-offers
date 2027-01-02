@@ -12,3 +12,24 @@ limits = "Teaching, academic research, and learning purposes only."
 source = "https://sic.unileon.es/software/software-matlab/"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365 (cloud version)"
+category = "software"
+summary = "Cloud access to Microsoft 365 (formerly Office 365) applications for enrolled students."
+who = "Enrolled ULe students"
+how = "Sign in at the Office Portal using your ULe user account."
+limits = "Cloud version for students; Visio and Project are separate downloads."
+source = "https://sic.unileon.es/software/software-de-microsoft/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Psychological support (Programa de Apoyo Psicológico)"
+category = "health"
+summary = "Free, confidential psychological support for students."
+who = "ULe students"
+how = "Apply anonymously through the online form on the ULe website."
+source = "https://www.unileon.es/noticias/la-universidad-de-leon-refuerza-el-programa-de-apoyo-psicologico-a-estudiantes-y-amplia-de"
+checked = 2027-01-02
+found_by = "script"

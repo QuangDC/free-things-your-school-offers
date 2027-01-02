@@ -1,0 +1,15 @@
+name = "Pablo de Olavide University"
+local_name = "Universidad Pablo de Olavide"
+country = "ES"
+website = "https://www.upo.es"
+
+[[offers]]
+name = "Laptop loan (Préstamo de portátiles)"
+category = "hardware"
+summary = "Free 4-hour library self-checkout of 33 Windows laptops for study and research, plus longer-term loans via PuntOlavide for accredited needs."
+who = "UPO university community (students, faculty and staff)"
+how = "Borrow from the self-checkout machine next to the library lending desk; apply at PuntOlavide for longer-term accredited needs."
+limits = "4-hour library self-checkout loan; academic use only; laptops wipe local data on restart."
+source = "https://www.upo.es/biblioteca/servicios/prestamoyad/prestamo_portatiles/"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "CUNEF Universidad"
+country = "ES"
+website = "https://www.cunef.edu"
+
+[[offers]]
+name = "Bloomberg Terminals"
+category = "software"
+summary = "Real-time financial, securities market, economic and listed-company data terminals available in all campus libraries."
+who = "CUNEF students and library users"
+how = "Use on site at Campus Almansa (Bldg C, Classroom C0-1) or Campus Pirineos (Library, Basement)."
+limits = "On campus only: 14 student terminals at Almansa and 1 at Pirineos."
+source = "https://biblioteca.cunef.edu/en/services/bloomberg-terminals/"
+checked = 2027-01-02
+found_by = "script"

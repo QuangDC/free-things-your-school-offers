@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-153 offers · 138 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+154 offers · 139 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -202,9 +202,10 @@
 
 - **University of the Free State**: [Grammarly](https://www.ufs.ac.za/centreforgraduatesupport/postgraduate-resources) 🤖
 
-## Spain · 2 schools
+## Spain · 3 schools
 
 - **Polytechnic University of Madrid**: [Microsoft 365 with Copilot](https://www.upm.es/serviciosdigitales/microsoft-365) 🤖
+- **Universidad de Burgos**: [Microsoft 365 and Copilot Chat](https://www.ubu.es/servicio-de-informatica-y-comunicaciones/documentacion-de-ayuda/microsoft-365-copilot-app) 🤖
 - **Universitat Oberta de Catalunya**: [Gemini](https://www.uoc.edu/en/studies/bachelors-degrees/bachelors-degree-software-development-testing) 🤖
 
 ## Sweden · 3 schools

@@ -1,0 +1,26 @@
+name = "Comillas Pontifical University"
+local_name = "Universidad Pontificia Comillas"
+country = "ES"
+website = "https://www.comillas.edu"
+
+[[offers]]
+name = "Office 365 ProPlus"
+category = "software"
+summary = "Word, PowerPoint, Excel, Outlook, Access, OneNote and Publisher with automatic updates across computers, tablets and phones."
+who = "Comillas students and eligible university groups"
+how = "Access Microsoft 365 through the STIC portal or official app stores on mobile."
+limits = "Up to 15 devices across computers (PC/Mac), tablets and mobile devices."
+source = "https://www.comillas.edu/stic/recursos-guias-y-manuales/office-pro-plus/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Psychological support (Acompañamiento Psicológico)"
+category = "health"
+summary = "Individual short-term psychological accompaniment sessions (online or in person) for stress, anxiety and university adaptation."
+who = "Comillas students"
+how = "Email the contact psychologist assigned to your campus (ICADE, ICAI, Cantoblanco, Ciempozuelos, Bormujos)."
+limits = "Short-term support; refers externally if ongoing therapy is needed."
+source = "https://www.comillas.edu/comillas-contigo/acompanamiento-psicologico/"
+checked = 2027-01-02
+found_by = "script"

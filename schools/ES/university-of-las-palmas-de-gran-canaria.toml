@@ -1,0 +1,26 @@
+name = "University of Las Palmas de Gran Canaria"
+local_name = "Universidad de Las Palmas de Gran Canaria"
+country = "ES"
+website = "https://www.ulpgc.es"
+
+[[offers]]
+name = "Microsoft 365 cloud services"
+category = "software"
+summary = "Microsoft 365 Education cloud apps including Word, Excel, PowerPoint, Teams, Exchange Online, OneDrive and SharePoint."
+who = "ULPGC students, teaching and admin staff"
+how = "Sign in to ULPGC's Microsoft 365 cloud services with your institutional email."
+limits = "Students get a 10 GB mailbox and 5 GB of OneDrive."
+source = "https://si.ulpgc.es/servicios/servicios-en-la-nube"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop loan (Préstamo de portátiles)"
+category = "hardware"
+summary = "Library laptop loan service across ULPGC libraries."
+who = "ULPGC library users and students"
+how = "Request at any ULPGC Thematic Library desk or Central Library Mediateca with your ULPGC university card."
+limits = "1 laptop each, academic use only: 4 hours (renewable), overnight or weekend; 7 days at the Central Library only."
+source = "https://biblioteca.ulpgc.es/servicios/prestamo/portatiles"
+checked = 2027-01-02
+found_by = "script"

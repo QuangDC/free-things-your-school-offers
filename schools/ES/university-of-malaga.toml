@@ -1,0 +1,26 @@
+name = "University of Málaga"
+local_name = "Universidad de Málaga"
+country = "ES"
+website = "https://www.uma.es"
+
+[[offers]]
+name = "Microsoft 365 suite"
+category = "software"
+summary = "Free access to Microsoft 365 (formerly Office) products including Teams under UMA's agreement with Microsoft."
+who = "All members of the UMA university community"
+how = "Follow UMA's Microsoft 365 instructions page using your institutional credentials."
+limits = "Install on up to 5 devices; valid only while enrolled at UMA."
+source = "https://www.uma.es/formacion/info/129185/MS365/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop & device loan (Préstamo de portátiles)"
+category = "hardware"
+summary = "UMA University Library lends laptops (3-hour loans) as well as Arduino and Raspberry Pi boards across campus libraries."
+who = "UMA library users and students"
+how = "Request at any of the 14 UMA libraries with your university card or DNI; sign in via EDUROAM with UMA credentials."
+limits = "Laptops: 3-hour loan."
+source = "https://www.uma.es/biblioteca-universitaria-uma/info/156713/prestamo-de-portatiles-y-otros-recursos/"
+checked = 2027-01-02
+found_by = "script"

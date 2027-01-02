@@ -20,3 +20,14 @@ who = "UCA university community"
 source = "https://oficinadelestudiante.uca.es"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Office 365 A1 web suite"
+category = "software"
+summary = "Free Office 365 A1 web applications under UCA's agreement with Microsoft."
+who = "UCA students with an @alum.uca.es email account"
+how = "Sign in on Microsoft's education site using your @alum.uca.es email address."
+limits = "Web version on 1 device."
+source = "https://oficinadelestudiante.uca.es/office-365-universitarios/"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,15 @@
+name = "University of Vigo"
+local_name = "Universidade de Vigo"
+country = "ES"
+website = "https://www.uvigo.gal"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office Online, desktop Office apps, OneDrive, Teams and OneNote accessible with a student @alumnado.uvigo.gal account."
+who = "UVigo students, teaching and admin staff"
+how = "Sign in with your personal usuario@alumnado.uvigo.gal account and accept Microsoft terms on first login."
+limits = "Desktop Office on up to 5 devices; personal student accounts only, not office/service accounts."
+source = "https://secretaria.uvigo.gal/uv/web/axuda/faq/19?_locale=es"
+checked = 2027-01-02
+found_by = "script"

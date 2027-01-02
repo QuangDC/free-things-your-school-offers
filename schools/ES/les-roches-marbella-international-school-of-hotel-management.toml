@@ -1,0 +1,15 @@
+name = "Les Roches Marbella International School of Hotel Management"
+local_name = "Les Roches Marbella"
+country = "ES"
+website = "https://www.lesroches.es"
+
+[[offers]]
+name = "Microsoft Office"
+category = "software"
+summary = "Free Microsoft Office suite download and installation for active Les Roches Marbella students."
+who = "Active Les Roches Marbella students"
+how = "Download and install the MS Office suite using your Les Roches Marbella school credentials."
+limits = "Valid only while an active Les Roches Marbella student."
+source = "https://lesroches.edu/apply/accepted-student-information/computer-policy/"
+checked = 2027-01-02
+found_by = "script"

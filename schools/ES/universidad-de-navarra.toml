@@ -45,3 +45,14 @@ limits = "Valid during your studies."
 source = "https://www.unav.edu/web/it/alumnos"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Student guidance & wellbeing (Compass)"
+category = "health"
+summary = "Personalised guidance, counselling, workshops and wellbeing spaces for university life."
+who = "University of Navarra students"
+how = "Request online, email compass@unav.es, call 699 39 34 02, or visit Edificio Central S990 (Mon-Thu 8:30-14:30/15:30-17:30, Fri 8:30-14:00)."
+limits = "Guidance and mentoring support only; does not provide full psychological therapy or medical/psychiatric treatment."
+source = "https://www.unav.edu/web/unidad-de-orientacion-y-bienestar"
+checked = 2027-01-02
+found_by = "script"

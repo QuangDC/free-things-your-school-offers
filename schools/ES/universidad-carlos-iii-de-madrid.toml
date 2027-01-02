@@ -1,0 +1,24 @@
+name = "Universidad Carlos III de Madrid"
+country = "ES"
+website = "https://www.uc3m.es"
+
+[[offers]]
+name = "Microsoft Office 365"
+category = "software"
+summary = "Cloud and desktop Microsoft Office apps (Word, Excel, PowerPoint, Outlook, Teams) for UC3M students."
+who = "UC3M students with a Microsoft UC3M account"
+how = "Create your Microsoft UC3M account and download Office 365 from the UC3M SDIC page."
+limits = "Up to 5 desktop computers, 5 tablets and 5 mobile devices; license activates within 8 hours."
+source = "https://www.uc3m.es/sdic/software/microsoft-office-365"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB and Simulink (Campus-Wide)"
+category = "software"
+summary = "Unlimited use of MATLAB, Simulink and self-paced online learning tools on and off campus."
+who = "UC3M students, faculty, researchers and staff"
+how = "Sign in to the Matlab-UC3M portal with your corporate account and validate with a MathWorks account."
+source = "https://www.uc3m.es/sdic/software/matlab"
+checked = 2027-01-02
+found_by = "script"

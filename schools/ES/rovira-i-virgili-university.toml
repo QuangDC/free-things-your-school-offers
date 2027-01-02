@@ -1,0 +1,15 @@
+name = "Rovira i Virgili University"
+local_name = "Universitat Rovira i Virgili"
+country = "ES"
+website = "https://www.urv.cat"
+
+[[offers]]
+name = "Laptop loan (Préstec d'ordinadors portàtils)"
+category = "hardware"
+summary = "3-hour laptop loans available at CRAI libraries across 8 URV campuses and sites."
+who = "URV students and CRAI users"
+how = "Request at the information and loan desk of any participating CRAI library."
+limits = "3-hour loan."
+source = "https://www.crai.urv.cat/ca/serveis/prestec/prestec-portatils/"
+checked = 2027-01-02
+found_by = "script"

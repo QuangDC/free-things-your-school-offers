@@ -12,3 +12,14 @@ limits = "Requires university email address."
 source = "https://www.ubu.es/servicio-de-informatica-y-comunicaciones/catalogo-de-servicios/software-tu-disposicion/software-disposicion-de-la-comunidad-universitaria"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365 and Copilot Chat"
+category = "software"
+summary = "Microsoft 365 suite with Office Pro Plus desktop apps, OneDrive cloud storage, Teams, and Microsoft Copilot Chat for the UBU community."
+who = "UBU university community"
+how = "Sign in via UBU's Microsoft 365 Copilot App portal."
+limits = "Office apps on up to 5 computers, 5 tablets and 5 phones. Copilot Chat is free; Copilot agents may cost extra."
+source = "https://www.ubu.es/servicio-de-informatica-y-comunicaciones/documentacion-de-ayuda/microsoft-365-copilot-app"
+checked = 2027-01-02
+found_by = "script"

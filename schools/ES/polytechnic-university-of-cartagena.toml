@@ -1,0 +1,15 @@
+name = "Polytechnic University of Cartagena"
+local_name = "Universidad Politécnica de Cartagena"
+country = "ES"
+website = "https://www.upct.es"
+
+[[offers]]
+name = "Laptop loan (Préstamo de portátiles)"
+category = "hardware"
+summary = "In-library laptop loans with locks and extension cords to access academic resources and office software."
+who = "Internal and affiliated UPCT library users"
+how = "Register on first use at a CRAI Library info/loan desk, then borrow in person or reserve via Buscador UPCT."
+limits = "5-hour loan, renewable if nobody has booked it. Use inside the library only."
+source = "https://www.bib.upct.es/prestamo-de-port%C3%A1tiles"
+checked = 2027-01-02
+found_by = "script"

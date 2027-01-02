@@ -12,3 +12,14 @@ limits = "For works outside USAL holdings. Some Spanish PDF copies carry fees, w
 source = "https://bibliotecas.usal.es/servicios/prestamo/interbibliotecario/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Laptop loan (Préstamo de portátiles)"
+category = "hardware"
+summary = "USAL Education Library lends laptops to students for study and research."
+who = "USAL university community"
+how = "Request at the USAL Education Faculty Library desk with your USAL university card or temporary library card."
+limits = "Education Library only. 1 laptop each: 5 hours Mon-Fri (renewable), overnight or weekend. Files are wiped at shutdown."
+source = "https://bibliotecaeducacion.usal.es/te-ofrecemos/servicios/prestamo-de-portatiles/"
+checked = 2027-01-02
+found_by = "script"

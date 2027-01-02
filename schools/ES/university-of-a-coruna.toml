@@ -1,0 +1,15 @@
+name = "University of A Coruña"
+local_name = "Universidade da Coruña"
+country = "ES"
+website = "https://www.udc.gal"
+
+[[offers]]
+name = "Psychological support (Afrontemos)"
+category = "health"
+summary = "Free online or in-person psychological care and emotional wellbeing programme (individual, couple or family) for the UDC community."
+who = "UDC university community (membership proof required)"
+how = "Call 646 102 004 or email afrontemos@udc.es (Mon-Thu 16:00-20:30, Ferrol Campus Bldg 07)."
+limits = "Up to 6 sessions; Mon-Thu 16:00-20:30; proof that you belong to UDC is required."
+source = "https://www.udc.gal/es/afrontemos/"
+checked = 2027-01-02
+found_by = "script"

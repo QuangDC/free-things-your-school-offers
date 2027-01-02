@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-679 offers · 515 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+680 offers · 516 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -640,8 +640,9 @@
 - **Sahmyook University**: [Assistive learning device rental (학습기기대여)](https://www.syu.ac.kr/school-life/guide-to-welfare/disability-student-support-center/) 🤖
 - **Seoul National University**: [Windows](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [Hancom Hangul](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [V3](https://www.snu.ac.kr/campuslife/aid/it) 🤖, [ALTools](https://www.snu.ac.kr/campuslife/aid/it) 🤖
 
-## Spain · 2 schools
+## Spain · 3 schools
 
+- **CUNEF Universidad**: [Bloomberg Terminals](https://biblioteca.cunef.edu/en/services/bloomberg-terminals/) 🤖
 - **Universidad Católica San Antonio**: [UCAM Apps (Google Workspace)](https://international.ucam.edu/services/it/apps-gooogle) 🤖
 - **Universidad Europea de Madrid**: [O'Reilly for Higher Education](https://universidadeuropea.com/tecnico-superior-sistemas-informaticos-online/) 🤖
 

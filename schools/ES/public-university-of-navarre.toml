@@ -1,0 +1,14 @@
+name = "Public University of Navarre"
+local_name = "Universidad Pública de Navarra"
+country = "ES"
+website = "https://www.unavarra.es"
+
+[[offers]]
+name = "Microsoft Office 365"
+category = "software"
+summary = "Free Office 365 subscription including Word, Excel, PowerPoint, OneNote, Outlook, Access, Publisher, OneDrive and Office Online."
+who = "UPNA students, teaching and admin staff"
+how = "Self-register on Microsoft's Office portal using your institutional email and follow the emailed instructions."
+source = "https://www.unavarra.es/servicio-informatico/servicios/estudiantes?opcion=7"
+checked = 2027-01-02
+found_by = "script"

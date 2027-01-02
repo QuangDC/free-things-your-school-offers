@@ -1,0 +1,15 @@
+name = "University of Murcia"
+local_name = "Universidad de Murcia"
+country = "ES"
+website = "https://www.um.es"
+
+[[offers]]
+name = "Laptop loan (Préstamo de portátiles)"
+category = "hardware"
+summary = "Individual library laptop loans for UM, UPCT and incoming Erasmus/mobility students."
+who = "UM, UPCT, Erasmus and mobility students"
+how = "Request in person at the University Library showing your UM/UPCT smart card and DNI or NIE."
+limits = "Max 1 laptop per person; same-day loan on working days until 1 h before closing. Late return: 4-day suspension per day late."
+source = "https://www.um.es/web/biblioteca/servicios/prestamo/prestamo-portatiles"
+checked = 2027-01-02
+found_by = "script"

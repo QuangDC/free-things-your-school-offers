@@ -1,0 +1,15 @@
+name = "University of Lleida"
+local_name = "Universitat de Lleida"
+country = "ES"
+website = "https://www.udl.cat"
+
+[[offers]]
+name = "Tech equipment loan (Préstec de material tecnològic)"
+category = "hardware"
+summary = "Library loan of laptops, tablets, calculators, power banks, camcorders and e-readers."
+who = "UdL library users and students"
+how = "Borrow from UdL campus libraries."
+limits = "Laptops, tablets, calculators & power banks: 4 h (on campus). Camcorders: 24 h. E-readers: 1 week."
+source = "https://bid.udl.cat/ca/Usa-la-biblioteca/prestec/prestec-de-material-tecnologic/"
+checked = 2027-01-02
+found_by = "script"
