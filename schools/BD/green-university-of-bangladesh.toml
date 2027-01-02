@@ -1,0 +1,13 @@
+name = "Green University of Bangladesh"
+country = "BD"
+website = "https://green.edu.bd"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 account with email, calendar and 1 TB of storage."
+who = "Green University of Bangladesh students"
+how = "Access through the Green University IT services portal."
+source = "https://green.edu.bd/it-service"
+checked = 2027-01-02
+found_by = "script"

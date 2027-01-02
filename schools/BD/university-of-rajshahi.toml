@@ -1,0 +1,14 @@
+name = "University of Rajshahi"
+local_name = "রাজশাহী বিশ্ববিদ্যালয়"
+country = "BD"
+website = "https://www.ru.ac.bd"
+
+[[offers]]
+name = "Medical Center"
+category = "health"
+summary = "Free treatment, X-ray, lab tests, ECG, nebulization and ambulance for students."
+who = "University of Rajshahi students"
+how = "Visit in the morning (8:15-12:00) or afternoon (14:30-17:30); at night and on holidays for emergencies only."
+source = "https://www.ru.ac.bd/facilities/medical-center/"
+checked = 2027-01-02
+found_by = "script"

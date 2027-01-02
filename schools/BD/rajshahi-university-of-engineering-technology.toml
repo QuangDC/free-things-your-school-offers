@@ -1,0 +1,25 @@
+name = "Rajshahi University of Engineering & Technology"
+local_name = "রাজশাহী প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয়"
+country = "BD"
+website = "https://www.ruet.ac.bd"
+
+[[offers]]
+name = "Medical Centre"
+category = "health"
+summary = "Free primary and basic health care with three MBBS doctors, plus 24-hour ambulance service."
+who = "All RUET students"
+how = "Visit Saturday to Thursday, 7:30 AM to 10:00 PM (lunch 1:30–3:00 PM)."
+limits = "Closed on Fridays, except the ambulance."
+source = "https://ruet.ac.bd/page/medical-centre"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Psychological support centre"
+category = "health"
+summary = "One-to-one and group counselling, and help in a crisis."
+who = "RUET students"
+how = "Access through the RUET Psychological Support Center."
+source = "https://ruet.ac.bd/page/psychological-support-center"
+checked = 2027-01-02
+found_by = "script"

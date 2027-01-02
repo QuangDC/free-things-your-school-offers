@@ -13,3 +13,33 @@ limits = "Non-commercial learning, teaching, and research only; after leaving Un
 source = "https://www.unife.it/it/studiare/servizi-online/microsoft-azure-dev-tools-for-teaching-e-azure-for-students"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 apps."
+who = "University of Ferrara students and staff"
+how = "Access through the UniFe Microsoft Office 365 Education page with your @edu.unife.it account."
+source = "https://www.unife.it/it/studiare/servizi-online/microsoft-office-365-education"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "MATLAB, Simulink, extra products and MathWorks online courses on any device."
+who = "Students, faculty, and researchers"
+how = "Sign in through the UniFe MATLAB portal using your university account."
+source = "https://www.unife.it/it/studiare/servizi-online/matlab"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Psychological counselling (Da soli mai)"
+category = "health"
+summary = "Free talks with experienced psychologists and psychotherapists."
+who = "University of Ferrara students"
+how = "Request an appointment through the UniFe counselling page."
+source = "https://www.unife.it/it/studiare/diritti/counseling"
+checked = 2027-01-02
+found_by = "script"

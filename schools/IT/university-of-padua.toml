@@ -1,0 +1,46 @@
+name = "University of Padua"
+local_name = "Università degli Studi di Padova"
+country = "IT"
+website = "https://www.unipd.it"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office apps for your own computers and tablets."
+who = "Enrolled students and staff with an @studenti.unipd.it or @unipd.it account"
+how = "Sign in with your university email account through the Unipd Microsoft 365 page."
+limits = "Up to 5 devices."
+source = "https://www.unipd.it/convenzioni-software"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Canva for Campus"
+category = "software"
+summary = "Canva for designs, presentations and documents, alone or together with others."
+who = "Enrolled students and staff"
+how = "Follow the access instructions linked from the Unipd software agreements page."
+source = "https://www.unipd.it/convenzioni-software"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB and its toolboxes for your own computer."
+who = "Enrolled students and staff"
+how = "Access through the campus license link on the Unipd software agreements page."
+limits = "Up to 4 computers."
+source = "https://www.unipd.it/convenzioni-software"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "LabVIEW, VeriStand and Multisim"
+category = "software"
+summary = "National Instruments programs for your own computer, plus training."
+who = "Enrolled students and staff"
+how = "Use the university National Instruments Academic Site License linked from the software agreements page."
+source = "https://www.unipd.it/convenzioni-software"
+checked = 2027-01-02
+found_by = "script"

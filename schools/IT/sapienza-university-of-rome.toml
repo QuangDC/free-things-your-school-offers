@@ -1,0 +1,25 @@
+name = "Sapienza University of Rome"
+local_name = "Sapienza Università di Roma"
+country = "IT"
+website = "https://www.uniroma1.it"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 apps."
+who = "Enrolled students and staff"
+how = "Register once with your @studenti.uniroma1.it email via the Microsoft link on the Sapienza page, then sign in at portal.office.com."
+limits = "Up to 5 devices. Ends within 2 months after you leave."
+source = "https://www.uniroma1.it/it/pagina/microsoft-office-studenti-e-personale-sapienza"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "Free access to MATLAB, Simulink, and more than 80 toolboxes for computing, robotics, simulation, and data analysis."
+who = "Students, researchers and teachers"
+how = "Download and activate via the InfoSapienza MATLAB portal with your university account."
+source = "https://infosapienza.web.uniroma1.it/it/portale-matlab-sapienza"
+checked = 2027-01-02
+found_by = "script"

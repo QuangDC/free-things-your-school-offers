@@ -3,7 +3,7 @@
 
 **Good for:** Someone to explain a hard subject, free courses, exam practice.
 
-1402 offers · 1210 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1404 offers · 1212 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1216,7 +1216,7 @@
 - **Munster Technological University**: [Academic Learning Centre (ALC)](https://www.mtu.ie/student-services/) 🤖, [Tutoring (Academic Learning Centre)](https://www.mtu.ie/student-services/) 🤖
 - **University of Limerick**: [LinkedIn Learning](https://www.ul.ie/brightspace/articles/sharing-linkedin-learning-content-on-your-brightspace-courses) 🤖, [Regional Writing Centre tutoring](https://ul.ie/regional-writing-centre/faqs) 🤖
 
-## Italy · 14 schools
+## Italy · 16 schools
 
 - **Collegio Carlo Alberto**: [Student guidance](https://www.carloalberto.org/education/student-services/) 🤖
 - **IULM University**: [SuperReading reading course (Corso SuperReading)](https://www.iulm.it/it/vivere-in-iulm/tutorato-e-counseling/studenti-disabilita) 🤖
@@ -1226,6 +1226,8 @@
 - **Politecnico di Bari**: [Language Training Labs](https://www.poliba.it/it/centro-linguistico-di-ateneo) 🤖, [Language Courses](https://www.poliba.it/it/centro-linguistico-di-ateneo) 🤖, [Soft skills training (Poliba Soft Skill Training Academy)](https://www.poliba.it/it/studenti-e-laureati) 🤖
 - **Pontifical University of Saint Thomas Aquinas**: [Writing tutoring (Tutor di scrittura)](https://angelicum.it/it/studenti/writing-tutors/) 🤖
 - **Roma Tre University**: [MathWorks online courses (Corsi di formazione online)](https://www.uniroma3.it/servizi/software-in-convenzione/mathworks-campus/) 🤖
+- **University of Bologna**: [Language courses before the language test (CLA)](https://centri.unibo.it/cla/it/corsi-di-lingua/corsi-di-preparazione-alle-idoneita-trasversali-bologna-romagna) 🤖
+- **University of Camerino**: [Altissia language courses](https://www.unicam.it/studente/didattica/competenze-linguistiche/corsi-ed-esami-di-lingua) 🤖
 - **University of Campania Luigi Vanvitelli**: [Rosetta Stone language courses](https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform) 🤖
 - **University of Catania**: [Communication training (Comunicazione e ascolto)](https://www.unict.it/it/servizi/counseling-psicologico) 🤖, [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
 - **University of Genoa**: [MATLAB online training courses](https://ict.unige.it/matlab) 🤖

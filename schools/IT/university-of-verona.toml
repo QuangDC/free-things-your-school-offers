@@ -1,0 +1,15 @@
+name = "University of Verona"
+local_name = "Università degli Studi di Verona"
+country = "IT"
+website = "https://www.univr.it"
+
+[[offers]]
+name = "Psychological support (PROBEN)"
+category = "health"
+summary = "Free sessions for exam stress, anxiety and study difficulties."
+who = "All University of Verona students including PhD candidates"
+how = "Request an appointment by email via the UniVR PROBEN page."
+limits = "Up to 10 sessions."
+source = "https://www.univr.it/it/progetto-proben"
+checked = 2027-01-02
+found_by = "script"

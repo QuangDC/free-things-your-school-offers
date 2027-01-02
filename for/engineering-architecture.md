@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-341 offers · 253 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+354 offers · 264 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -275,11 +275,22 @@
 
 - **Tel Aviv University**: [MATLAB](https://www.tau.ac.il/students/free-digital-tools) 🤖
 
-## Italy · 3 schools
+## Italy · 14 schools
 
-- **University of Genoa**: [MATLAB online training courses](https://ict.unige.it/matlab) 🤖
+- **Politecnico di Milano**: [MATLAB](https://www.software.polimi.it/en/mathworks-matlab/) 🤖
+- **Politecnico di Torino**: [MATLAB and Simulink](https://it.polito.it/en/node/72) 🤖
+- **Sapienza University of Rome**: [MATLAB and Simulink](https://infosapienza.web.uniroma1.it/it/portale-matlab-sapienza) 🤖
+- **University of Basilicata**: [MATLAB and Simulink](https://cisit.unibas.it/site/home/servizi-informatici/didattica/matlab.html) 🤖
+- **University of Cagliari**: [MATLAB](https://web.unica.it/unica/it/studenti_s08_ss09.page) 🤖
+- **University of Cassino**: [MATLAB and Simulink](https://www.unicas.it/info-personale/servizi-per-la-didattica-e-non-solo/prodotti-mathworks-per-docenti-e-studenti/) 🤖
+- **University of Ferrara**: [MATLAB and Simulink](https://www.unife.it/it/studiare/servizi-online/matlab) 🤖
+- **University of Florence**: [Microsoft 365, MATLAB, ArcGIS, Stata and more](https://www.siaf.unifi.it/vp-19-licenze-software-a-disposizione.html) 🤖
+- **University of Genoa**: [MATLAB online training courses](https://ict.unige.it/matlab) 🤖, [MATLAB](https://ict.unige.it/licenze_software_studenti) 🤖
+- **University of Padua**: [MATLAB](https://www.unipd.it/convenzioni-software) 🤖, [LabVIEW, VeriStand and Multisim](https://www.unipd.it/convenzioni-software) 🤖
+- **University of Pisa**: [MATLAB and Simulink](https://it.unipi.it/risorse/software/matlab-mathworks/) 🤖
 - **University of Salerno**: [MATLAB](https://web.unisa.it/servizi-on-line/matlab-x-unisa) 🤖, [Simulink](https://web.unisa.it/servizi-on-line/matlab-x-unisa) 🤖
 - **University of Sannio**: [MATLAB online training courses](https://www.unisannio.it/it/studente/studente-iscritto/servizi) 🤖
+- **University of Urbino**: [MATLAB and Simulink](https://www.uniurb.it/ateneo/servizi-ict/utilita/matlab) 🤖
 
 ## Japan · 9 schools
 

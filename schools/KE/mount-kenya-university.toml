@@ -1,0 +1,13 @@
+name = "Mount Kenya University"
+country = "KE"
+website = "https://www.mku.ac.ke"
+
+[[offers]]
+name = "Counselling centre"
+category = "health"
+summary = "Free counselling sessions to help students adjust to university life and cope with emotional difficulties."
+who = "Mount Kenya University students and staff"
+how = "Contact counseling@mku.ac.ke or book through the MKU Counselling Centre website."
+source = "https://counseling.mku.ac.ke/"
+checked = 2027-01-02
+found_by = "script"

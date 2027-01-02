@@ -11,3 +11,34 @@ how = "Contact the Servizio di Aiuto Psicologico a Giovani Adulti (SAP) via Unib
 source = "https://www.unibo.it/it/studiare/vivere-luniversita-e-la-citta"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Language courses before the language test (CLA)"
+category = "learning"
+summary = "Free 25-hour courses in English, French, Spanish and German that prepare you for the university language test."
+who = "Students who have a language proficiency test in their study plan"
+how = "Register online through the University Language Centre (CLA) each semester."
+limits = "Only if the language test is in your study plan."
+source = "https://centri.unibo.it/cla/it/corsi-di-lingua/corsi-di-preparazione-alle-idoneita-trasversali-bologna-romagna"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "University museums (SMA)"
+category = "culture"
+summary = "Free entry to the University Museum System (SMA) museums and collections."
+who = "University of Bologna students and staff"
+how = "Show your university badge at the entrance."
+source = "https://www.unibo.it/it/studiare/vivere-luniversita-e-la-citta/agevolazioni-per-il-tempo-libero"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Bologna city museums"
+category = "culture"
+summary = "Free entry to 12 city museums, including MAMbo, Museo Morandi and the archaeological, medieval and music museums."
+who = "University of Bologna students"
+how = "Show your university badge and this year's enrolment certificate at the entrance."
+source = "https://www.unibo.it/it/studiare/vivere-luniversita-e-la-citta/agevolazioni-per-il-tempo-libero"
+checked = 2027-01-02
+found_by = "script"

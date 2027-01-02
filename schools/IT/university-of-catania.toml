@@ -33,3 +33,14 @@ limits = "Only for students of departments that take part in the service."
 source = "https://www.unict.it/it/internazionale"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Word, Excel, PowerPoint, OneNote and 5 TB of OneDrive storage."
+who = "Enrolled University of Catania students"
+how = "Sign in through the UniCT Microsoft Office 365 page using your student account."
+limits = "Up to 5 computers or tablets."
+source = "https://www.unict.it/it/servizi/microsoft-office-365"
+checked = 2027-01-02
+found_by = "script"

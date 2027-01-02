@@ -12,3 +12,13 @@ limits = "4 to 6 sessions per personalised pathway."
 source = "https://portale.unibas.it/site/home/servizi/servizio-di-counseling-psicologico.html"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "MATLAB, Simulink and extra products for your own computer, plus MathWorks online courses."
+who = "University of Basilicata students and faculty"
+how = "Register through the CISIT MATLAB page using your university credentials."
+source = "https://cisit.unibas.it/site/home/servizi-informatici/didattica/matlab.html"
+checked = 2027-01-02
+found_by = "script"

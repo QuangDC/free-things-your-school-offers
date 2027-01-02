@@ -8258,6 +8258,84 @@
   ]
  },
  {
+  "file": "schools/BD/american-international-university-bangladesh.toml",
+  "name": "American International University-Bangladesh",
+  "country": "BD",
+  "website": "https://www.aiub.edu",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Student account with all Microsoft Office 365 apps, including Teams.",
+    "who": "Enrolled AIUB students",
+    "how": "Receive your AIUB student email on admission and registration, then sign in to Microsoft 365.",
+    "source": "https://www.aiub.edu/admission",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BD/bangladesh-agricultural-university.toml",
+  "name": "Bangladesh Agricultural University",
+  "local_name": "বাংলাদেশ কৃষি বিশ্ববিদ্যালয়",
+  "country": "BD",
+  "website": "https://www.bau.edu.bd",
+  "offers": [
+   {
+    "name": "Health Care Center",
+    "category": "health",
+    "summary": "Free health advice, treatment and medicine for students, day and night.",
+    "who": "BAU students",
+    "how": "Visit the BAU Health Care Center outpatient service.",
+    "limits": "Lab tests, X-ray and ECG cost a reduced price. Closed on the two Eid days.",
+    "source": "https://healthcare.bau.edu.bd/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BD/bangladesh-university-of-engineering-and-technology.toml",
+  "name": "Bangladesh University of Engineering and Technology",
+  "local_name": "বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয়",
+  "country": "BD",
+  "website": "https://www.buet.ac.bd",
+  "offers": [
+   {
+    "name": "BUET Medical Center",
+    "category": "health",
+    "summary": "Medical care day and night, with lab tests, X-ray, ECG, physiotherapy and medicines free of cost to students.",
+    "who": "Registered BUET students",
+    "how": "Visit the BUET Medical Center on campus (on-call 24/7).",
+    "source": "https://mcenter.buet.ac.bd/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/BD/bangladesh-university-of-professionals.toml",
   "name": "Bangladesh University of Professionals",
   "country": "BD",
@@ -8305,6 +8383,48 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Campus buses",
+    "category": "transport",
+    "summary": "Free buses on 15 routes between Dhaka, Savar, Gazipur and the campus.",
+    "who": "Eastern University students and staff",
+    "how": "Check routes and schedule on the Eastern University transport page.",
+    "source": "https://www.easternuni.edu.bd/campus/transports",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BD/green-university-of-bangladesh.toml",
+  "name": "Green University of Bangladesh",
+  "country": "BD",
+  "website": "https://green.edu.bd",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 account with email, calendar and 1 TB of storage.",
+    "who": "Green University of Bangladesh students",
+    "how": "Access through the Green University IT services portal.",
+    "source": "https://green.edu.bd/it-service",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -8347,6 +8467,32 @@
     },
     "groups": [
      "getting-around"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BD/islamic-university-bangladesh.toml",
+  "name": "Islamic University, Bangladesh",
+  "local_name": "ইসলামী বিশ্ববিদ্যালয়",
+  "country": "BD",
+  "website": "https://www.iu.ac.bd",
+  "offers": [
+   {
+    "name": "Medical Center",
+    "category": "health",
+    "summary": "Day and night care: emergencies, medicine, lab tests, ultrasound, eye, ear and dental care, counselling and ambulance.",
+    "who": "Islamic University students and staff",
+    "how": "Visit the on-campus Medical Center.",
+    "source": "https://www.iu.ac.bd/index.php/pages/view_1/MTY=/MzM3",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -8428,6 +8574,102 @@
   ]
  },
  {
+  "file": "schools/BD/rajshahi-university-of-engineering-technology.toml",
+  "name": "Rajshahi University of Engineering & Technology",
+  "local_name": "রাজশাহী প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয়",
+  "country": "BD",
+  "website": "https://www.ruet.ac.bd",
+  "offers": [
+   {
+    "name": "Medical Centre",
+    "category": "health",
+    "summary": "Free primary and basic health care with three MBBS doctors, plus 24-hour ambulance service.",
+    "who": "All RUET students",
+    "how": "Visit Saturday to Thursday, 7:30 AM to 10:00 PM (lunch 1:30–3:00 PM).",
+    "limits": "Closed on Fridays, except the ambulance.",
+    "source": "https://ruet.ac.bd/page/medical-centre",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Psychological support centre",
+    "category": "health",
+    "summary": "One-to-one and group counselling, and help in a crisis.",
+    "who": "RUET students",
+    "how": "Access through the RUET Psychological Support Center.",
+    "source": "https://ruet.ac.bd/page/psychological-support-center",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BD/university-of-chittagong.toml",
+  "name": "University of Chittagong",
+  "local_name": "চট্টগ্রাম বিশ্ববিদ্যালয়",
+  "country": "BD",
+  "website": "https://cu.ac.bd",
+  "offers": [
+   {
+    "name": "Medical Center",
+    "category": "health",
+    "summary": "Free medical service and free lab tests, day and night.",
+    "who": "University of Chittagong students and staff",
+    "how": "Visit the Medical Center near the Law Faculty Building.",
+    "source": "https://cu.ac.bd/content/index.php?menumapno=57",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BD/university-of-dhaka.toml",
+  "name": "University of Dhaka",
+  "local_name": "ঢাকা বিশ্ববিদ্যালয়",
+  "country": "BD",
+  "website": "https://www.du.ac.bd",
+  "offers": [
+   {
+    "name": "University Medical Center",
+    "category": "health",
+    "summary": "24/7 medical service, pathological examinations, and medicines free of cost for University of Dhaka students.",
+    "who": "University of Dhaka students",
+    "how": "Visit the Medical Centre near the Science Annex Building.",
+    "source": "https://www.du.ac.bd/students/MedicalCenter",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/BD/university-of-liberal-arts-bangladesh.toml",
   "name": "University of Liberal Arts Bangladesh",
   "country": "BD",
@@ -8449,6 +8691,74 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Counselling centre",
+    "category": "health",
+    "summary": "Confidential one-to-one, group and couples counselling, and workshops.",
+    "who": "ULAB students",
+    "how": "Contact the Counseling Center under the Student Affairs Office.",
+    "source": "https://sao.ulab.edu.bd/counseling-center",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BD/university-of-rajshahi.toml",
+  "name": "University of Rajshahi",
+  "local_name": "রাজশাহী বিশ্ববিদ্যালয়",
+  "country": "BD",
+  "website": "https://www.ru.ac.bd",
+  "offers": [
+   {
+    "name": "Medical Center",
+    "category": "health",
+    "summary": "Free treatment, X-ray, lab tests, ECG, nebulization and ambulance for students.",
+    "who": "University of Rajshahi students",
+    "how": "Visit in the morning (8:15-12:00) or afternoon (14:30-17:30); at night and on holidays for emergencies only.",
+    "source": "https://www.ru.ac.bd/facilities/medical-center/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BD/uttara-university.toml",
+  "name": "Uttara University",
+  "country": "BD",
+  "website": "https://www.uttarauniversity.edu.bd",
+  "offers": [
+   {
+    "name": "Mental health unit",
+    "category": "health",
+    "summary": "Confidential mental health support.",
+    "who": "Uttara University students and staff",
+    "how": "Email mentalhealth@uttarauniversity.edu.bd to contact the Mental Health Unit.",
+    "source": "https://www.uttara.ac.bd/mental-health-unit/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -50178,6 +50488,56 @@
   ]
  },
  {
+  "file": "schools/GH/ghana-communication-technology-university.toml",
+  "name": "Ghana Communication Technology University",
+  "country": "GH",
+  "website": "http://www.gctu.edu.gh/",
+  "offers": [
+   {
+    "name": "Guidance and counselling unit",
+    "category": "health",
+    "summary": "Free and confidential academic, personal, career, and psychological advisory support with walk-in, phone, or email appointments.",
+    "who": "GCTU students and staff",
+    "how": "Walk in, call, or email the unit at the Tesano Main Campus to book a private session.",
+    "source": "https://site.gctu.edu.gh/guidance-and-counseling-unit",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/GH/kwame-nkrumah-university-of-science-and-technology.toml",
+  "name": "Kwame Nkrumah University of Science and Technology",
+  "country": "GH",
+  "website": "https://www.knust.edu.gh",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Outlook and Microsoft Teams to download.",
+    "who": "KNUST students and staff",
+    "how": "Download from the KNUST helpdesk page and turn on two-step sign-in.",
+    "source": "https://helpdesk.knust.edu.gh/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/GH/lancaster-university-ghana.toml",
   "name": "Lancaster University Ghana",
   "country": "GH",
@@ -50200,6 +50560,31 @@
      "business",
      "help-with-classes",
      "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/GH/university-of-professional-studies-accra.toml",
+  "name": "University of Professional Studies, Accra",
+  "country": "GH",
+  "website": "http://www.upsa.edu.gh/",
+  "offers": [
+   {
+    "name": "Counselling unit",
+    "category": "health",
+    "summary": "Confidential academic, career, personal-social, and group counselling support for students.",
+    "who": "UPSA students",
+    "how": "Contact the Counseling Unit under Student Services.",
+    "source": "https://upsa.edu.gh/students/counseling-unit/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -59132,6 +59517,59 @@
   ]
  },
  {
+  "file": "schools/IT/bocconi-university.toml",
+  "name": "Bocconi University",
+  "local_name": "Università Commerciale Luigi Bocconi",
+  "country": "IT",
+  "website": "https://www.unibocconi.it",
+  "offers": [
+   {
+    "name": "Psychological counselling",
+    "category": "health",
+    "summary": "Free talks with professional counsellors, plus drop-in hours and group activities.",
+    "who": "All Bocconi students",
+    "how": "Book on the Bocconi Appointments platform.",
+    "source": "https://www.unibocconi.it/en/current-students/campus-life/counseling-self-empowerment-and-wellbeing/counseling",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/ca-foscari-university-of-venice.toml",
+  "name": "Ca' Foscari University of Venice",
+  "local_name": "Università Ca' Foscari Venezia",
+  "country": "IT",
+  "website": "https://www.unive.it",
+  "offers": [
+   {
+    "name": "Psychological listening service (Spazio Ascolto)",
+    "category": "health",
+    "summary": "Confidential talks with a psychologist, also in English.",
+    "who": "Ca' Foscari students, including international students",
+    "how": "Book an appointment online via the Spazio Ascolto page.",
+    "limits": "Up to 5 sessions of 45 minutes, once per degree. Not for emergencies.",
+    "source": "https://www.unive.it/pag/44280/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IT/civica-scuola-di-cinema-luchino-visconti.toml",
   "name": "Civica Scuola di Cinema «Luchino Visconti»",
   "country": "IT",
@@ -59619,6 +60057,23 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Psychological counselling",
+    "category": "health",
+    "summary": "One-to-one talks and specialist support for emotional and study problems and neurodivergence.",
+    "who": "All LIUC students",
+    "how": "Contact the Counseling and Well-Being service via the LIUC page.",
+    "source": "https://www.liuc.it/campus-ed-opportunita/campus-life/servizio-counseling-e-well-being/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -59850,6 +60305,69 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB for your own computer or on the virtual desktop.",
+    "who": "Politecnico di Milano students and staff",
+    "how": "Create a MathWorks account and download MATLAB via software.polimi.it.",
+    "limits": "Up to 4 computers.",
+    "source": "https://www.software.polimi.it/en/mathworks-matlab/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/politecnico-di-torino.toml",
+  "name": "Politecnico di Torino",
+  "country": "IT",
+  "website": "https://www.polito.it",
+  "offers": [
+   {
+    "name": "MATLAB and Simulink",
+    "category": "software",
+    "summary": "MATLAB, Simulink and all toolboxes.",
+    "who": "Students and staff",
+    "how": "Register on the MathWorks website with your @studenti.polito.it email and download the software.",
+    "source": "https://it.polito.it/en/node/72",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Psychological listening service (Spazio di ascolto)",
+    "category": "health",
+    "summary": "Free, confidential talks with a psychologist, usually online.",
+    "who": "PoliTO students and staff",
+    "how": "Fill out the online request form on the university wellbeing page.",
+    "limits": "One first talk and up to 5 sessions. Not for emergencies or psychiatric treatment.",
+    "source": "https://www.polito.it/ateneo/parita-welfare-e-inclusione/benessere-della-persona",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -59919,6 +60437,51 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/sapienza-university-of-rome.toml",
+  "name": "Sapienza University of Rome",
+  "local_name": "Sapienza Università di Roma",
+  "country": "IT",
+  "website": "https://www.uniroma1.it",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 apps.",
+    "who": "Enrolled students and staff",
+    "how": "Register once with your @studenti.uniroma1.it email via the Microsoft link on the Sapienza page, then sign in at portal.office.com.",
+    "limits": "Up to 5 devices. Ends within 2 months after you leave.",
+    "source": "https://www.uniroma1.it/it/pagina/microsoft-office-studenti-e-personale-sapienza",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB and Simulink",
+    "category": "software",
+    "summary": "Free access to MATLAB, Simulink, and more than 80 toolboxes for computing, robotics, simulation, and data analysis.",
+    "who": "Students, researchers and teachers",
+    "how": "Download and activate via the InfoSapienza MATLAB portal with your university account.",
+    "source": "https://infosapienza.web.uniroma1.it/it/portale-matlab-sapienza",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -60051,6 +60614,50 @@
   ]
  },
  {
+  "file": "schools/IT/tor-vergata-university-of-rome.toml",
+  "name": "Tor Vergata University of Rome",
+  "local_name": "Università degli Studi di Roma \"Tor Vergata\"",
+  "country": "IT",
+  "website": "https://web.uniroma2.it",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 apps for browser, computer, tablet and phone.",
+    "who": "Enrolled students",
+    "how": "Activate via the Delphi student portal and sign in with your university account.",
+    "limits": "Up to 5 computers, 5 tablets and 5 phones.",
+    "source": "https://docs.ccd.uniroma2.it/office-365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Psychological counselling",
+    "category": "health",
+    "summary": "Free assessment and listening service run by psychiatrists and psychologists of the Policlinico Tor Vergata.",
+    "who": "Tor Vergata students",
+    "how": "Book by email; the address is on the help desks page.",
+    "source": "https://sostenibile.uniroma2.it/sportelli-dedicati-dedicated-help-desks/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IT/tuscia-university.toml",
   "name": "Tuscia University",
   "local_name": "Università degli Studi della Tuscia",
@@ -60166,6 +60773,33 @@
   ]
  },
  {
+  "file": "schools/IT/university-of-bari.toml",
+  "name": "University of Bari",
+  "local_name": "Università degli Studi di Bari Aldo Moro",
+  "country": "IT",
+  "website": "https://www.uniba.it",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 apps for computer and phone.",
+    "who": "University of Bari students and staff",
+    "how": "Sign in at office.com using your @studenti.uniba.it account credentials.",
+    "limits": "Up to 5 computers.",
+    "source": "https://csi.ict.uniba.it/tutorial/microsoft",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IT/university-of-basilicata.toml",
   "name": "University of Basilicata",
   "country": "IT",
@@ -60187,6 +60821,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "MATLAB and Simulink",
+    "category": "software",
+    "summary": "MATLAB, Simulink and extra products for your own computer, plus MathWorks online courses.",
+    "who": "University of Basilicata students and faculty",
+    "how": "Register through the CISIT MATLAB page using your university credentials.",
+    "source": "https://cisit.unibas.it/site/home/servizi-informatici/didattica/matlab.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -60212,6 +60864,107 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Language courses before the language test (CLA)",
+    "category": "learning",
+    "summary": "Free 25-hour courses in English, French, Spanish and German that prepare you for the university language test.",
+    "who": "Students who have a language proficiency test in their study plan",
+    "how": "Register online through the University Language Centre (CLA) each semester.",
+    "limits": "Only if the language test is in your study plan.",
+    "source": "https://centri.unibo.it/cla/it/corsi-di-lingua/corsi-di-preparazione-alle-idoneita-trasversali-bologna-romagna",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "help-with-classes"
+    ]
+   },
+   {
+    "name": "University museums (SMA)",
+    "category": "culture",
+    "summary": "Free entry to the University Museum System (SMA) museums and collections.",
+    "who": "University of Bologna students and staff",
+    "how": "Show your university badge at the entrance.",
+    "source": "https://www.unibo.it/it/studiare/vivere-luniversita-e-la-citta/agevolazioni-per-il-tempo-libero",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "fun-culture"
+    ]
+   },
+   {
+    "name": "Bologna city museums",
+    "category": "culture",
+    "summary": "Free entry to 12 city museums, including MAMbo, Museo Morandi and the archaeological, medieval and music museums.",
+    "who": "University of Bologna students",
+    "how": "Show your university badge and this year's enrolment certificate at the entrance.",
+    "source": "https://www.unibo.it/it/studiare/vivere-luniversita-e-la-citta/agevolazioni-per-il-tempo-libero",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/university-of-cagliari.toml",
+  "name": "University of Cagliari",
+  "local_name": "Università degli Studi di Cagliari",
+  "country": "IT",
+  "website": "https://www.unica.it",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps plus 1 TB of OneDrive storage.",
+    "who": "Regularly enrolled University of Cagliari students",
+    "how": "Sign in using your Esse3 student credentials (@studenti.unica.it).",
+    "limits": "Up to 5 computers and 5 tablets or phones.",
+    "source": "https://web.unica.it/unica/it/studenti_s08_ss10.page",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB and its toolboxes for your own computer.",
+    "who": "University of Cagliari students",
+    "how": "Follow the download and activation steps on the UniCa MATLAB page.",
+    "limits": "Up to 5 computers.",
+    "source": "https://web.unica.it/unica/it/studenti_s08_ss09.page",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -60300,6 +61053,24 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Altissia language courses",
+    "category": "learning",
+    "summary": "Free online courses in 25 languages that you follow at your own pace.",
+    "who": "University of Camerino students and staff",
+    "how": "Log in at altissia.unicam.it with your UNICAM credentials and follow the instructions sent by email.",
+    "source": "https://www.unicam.it/studente/didattica/competenze-linguistiche/corsi-ed-esami-di-lingua",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "writing-languages-humanities",
+     "help-with-classes"
+    ]
    }
   ]
  },
@@ -60328,6 +61099,23 @@
      "writing-languages-humanities",
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Psychological counselling (SCUP)",
+    "category": "health",
+    "summary": "Free one-to-one talks with a clinical psychologist, in person or online.",
+    "who": "University of Campania Luigi Vanvitelli students",
+    "how": "Request a consultation via the university psychological counselling page.",
+    "source": "https://www.unicampania.it/index.php/studenti/opportunita/counseling-saps",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -60354,6 +61142,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "MATLAB and Simulink",
+    "category": "software",
+    "summary": "MATLAB, Simulink, more than 80 toolboxes and MathWorks online courses.",
+    "who": "Students and staff",
+    "how": "Create a MathWorks account with your @studentmail.unicas.it email and download MATLAB via the university MATLAB portal.",
+    "source": "https://www.unicas.it/info-personale/servizi-per-la-didattica-e-non-solo/prodotti-mathworks-per-docenti-e-studenti/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -60417,6 +61223,24 @@
      "writing-languages-humanities",
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Word, Excel, PowerPoint, OneNote and 5 TB of OneDrive storage.",
+    "who": "Enrolled University of Catania students",
+    "how": "Sign in through the UniCT Microsoft Office 365 page using your student account.",
+    "limits": "Up to 5 computers or tablets.",
+    "source": "https://www.unict.it/it/servizi/microsoft-office-365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -60443,6 +61267,86 @@
     },
     "groups": [
      "computing"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 apps.",
+    "who": "University of Ferrara students and staff",
+    "how": "Access through the UniFe Microsoft Office 365 Education page with your @edu.unife.it account.",
+    "source": "https://www.unife.it/it/studiare/servizi-online/microsoft-office-365-education",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB and Simulink",
+    "category": "software",
+    "summary": "MATLAB, Simulink, extra products and MathWorks online courses on any device.",
+    "who": "Students, faculty, and researchers",
+    "how": "Sign in through the UniFe MATLAB portal using your university account.",
+    "source": "https://www.unife.it/it/studiare/servizi-online/matlab",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Psychological counselling (Da soli mai)",
+    "category": "health",
+    "summary": "Free talks with experienced psychologists and psychotherapists.",
+    "who": "University of Ferrara students",
+    "how": "Request an appointment through the UniFe counselling page.",
+    "source": "https://www.unife.it/it/studiare/diritti/counseling",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/university-of-florence.toml",
+  "name": "University of Florence",
+  "local_name": "Università degli Studi di Firenze",
+  "country": "IT",
+  "website": "https://www.unifi.it",
+  "offers": [
+   {
+    "name": "Microsoft 365, MATLAB, ArcGIS, Stata and more",
+    "category": "software",
+    "summary": "Software for students: Microsoft 365, MATLAB, ArcGIS, StataNow SE, TerrSet and WinRAR.",
+    "who": "University of Florence students",
+    "how": "Open the page of each program in the SIAF software list.",
+    "source": "https://www.siaf.unifi.it/vp-19-licenze-software-a-disposizione.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data",
+     "office-notes-storage"
     ]
    }
   ]
@@ -60490,6 +61394,41 @@
     },
     "groups": [
      "printing"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office apps for computer and browser, plus up to 1 TB of OneDrive storage.",
+    "who": "University of Genoa students",
+    "how": "Register for Microsoft365-UniGe through the university IT services portal.",
+    "source": "https://ict.unige.it/licenze_software_studenti",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB for your own computer.",
+    "who": "Students, faculty, researchers, and staff",
+    "how": "Access via the UniGe IT software licenses page using UniGePASS credentials.",
+    "source": "https://ict.unige.it/licenze_software_studenti",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -60611,6 +61550,88 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/university-of-padua.toml",
+  "name": "University of Padua",
+  "local_name": "Università degli Studi di Padova",
+  "country": "IT",
+  "website": "https://www.unipd.it",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office apps for your own computers and tablets.",
+    "who": "Enrolled students and staff with an @studenti.unipd.it or @unipd.it account",
+    "how": "Sign in with your university email account through the Unipd Microsoft 365 page.",
+    "limits": "Up to 5 devices.",
+    "source": "https://www.unipd.it/convenzioni-software",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Canva for Campus",
+    "category": "software",
+    "summary": "Canva for designs, presentations and documents, alone or together with others.",
+    "who": "Enrolled students and staff",
+    "how": "Follow the access instructions linked from the Unipd software agreements page.",
+    "source": "https://www.unipd.it/convenzioni-software",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "design-media",
+     "business"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "MATLAB and its toolboxes for your own computer.",
+    "who": "Enrolled students and staff",
+    "how": "Access through the campus license link on the Unipd software agreements page.",
+    "limits": "Up to 4 computers.",
+    "source": "https://www.unipd.it/convenzioni-software",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "LabVIEW, VeriStand and Multisim",
+    "category": "software",
+    "summary": "National Instruments programs for your own computer, plus training.",
+    "who": "Enrolled students and staff",
+    "how": "Use the university National Instruments Academic Site License linked from the software agreements page.",
+    "source": "https://www.unipd.it/convenzioni-software",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
     ]
    }
   ]
@@ -60747,6 +61768,52 @@
   ]
  },
  {
+  "file": "schools/IT/university-of-pisa.toml",
+  "name": "University of Pisa",
+  "local_name": "Università di Pisa",
+  "country": "IT",
+  "website": "https://www.unipi.it",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps for browser and computer, plus OneDrive storage.",
+    "who": "Students and staff",
+    "how": "Sign in at office.com with your University of Pisa credentials and install apps from m365.cloud.microsoft/apps.",
+    "limits": "Up to 5 computers, 5 tablets and 5 phones; 20 GB of OneDrive for students.",
+    "source": "https://it.unipi.it/risorse/software/microsoft-365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB and Simulink",
+    "category": "software",
+    "summary": "MATLAB, Simulink, 60 toolboxes and MathWorks online courses.",
+    "who": "Students, PhD students, researchers, and staff",
+    "how": "Create a MathWorks account with your @studenti.unipi.it email and activate with the university activation key.",
+    "limits": "Up to 4 devices.",
+    "source": "https://it.unipi.it/risorse/software/matlab-mathworks/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IT/university-of-salerno.toml",
   "name": "University of Salerno",
   "country": "IT",
@@ -60856,6 +61923,32 @@
   ]
  },
  {
+  "file": "schools/IT/university-of-siena.toml",
+  "name": "University of Siena",
+  "local_name": "Università degli Studi di Siena",
+  "country": "IT",
+  "website": "https://www.unisi.it",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 in the browser and on your computer.",
+    "who": "University of Siena students",
+    "how": "Sign in at m365.cloud.microsoft with your university email and UnisiPass credentials.",
+    "source": "https://www.uet.unisi.it/microsoft-365-per-studenti/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/IT/university-of-teramo.toml",
   "name": "University of Teramo",
   "country": "IT",
@@ -60891,6 +61984,33 @@
     "link": {
      "result": "free",
      "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/university-of-udine.toml",
+  "name": "University of Udine",
+  "local_name": "Università degli Studi di Udine",
+  "country": "IT",
+  "website": "https://www.uniud.it",
+  "offers": [
+   {
+    "name": "Psychological counselling",
+    "category": "health",
+    "summary": "Free, confidential sessions with a psychologist.",
+    "who": "University of Udine students",
+    "how": "Request an appointment through the UniUD psychological counselling page.",
+    "limits": "Up to 5 sessions. No diagnoses, prescriptions or emergencies.",
+    "source": "https://www.uniud.it/it/servizi/servizi-orientamento-scuole/orientamento-e-assistenza-1/servizi-per-studenti-iscritti/benessere/psicologo",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -60935,6 +62055,51 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "MATLAB and Simulink",
+    "category": "software",
+    "summary": "MATLAB, Simulink and toolboxes for your own computer.",
+    "who": "Students and faculty",
+    "how": "Sign in through the UniUrb ICT MATLAB page with your university account.",
+    "source": "https://www.uniurb.it/ateneo/servizi-ict/utilita/matlab",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/IT/university-of-verona.toml",
+  "name": "University of Verona",
+  "local_name": "Università degli Studi di Verona",
+  "country": "IT",
+  "website": "https://www.univr.it",
+  "offers": [
+   {
+    "name": "Psychological support (PROBEN)",
+    "category": "health",
+    "summary": "Free sessions for exam stress, anxiety and study difficulties.",
+    "who": "All University of Verona students including PhD candidates",
+    "how": "Request an appointment by email via the UniVR PROBEN page.",
+    "limits": "Up to 10 sessions.",
+    "source": "https://www.univr.it/it/progetto-proben",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -70359,6 +71524,31 @@
   ]
  },
  {
+  "file": "schools/KE/kca-university.toml",
+  "name": "KCA University",
+  "country": "KE",
+  "website": "https://www.kcau.ac.ke",
+  "offers": [
+   {
+    "name": "Counselling services",
+    "category": "health",
+    "summary": "Free counselling, life skills training, peer counselor training, and referral services for students.",
+    "who": "KCA University students and staff",
+    "how": "Book an online session through the KCA University counselling page.",
+    "source": "https://www.kcau.ac.ke/counselling-services/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/KE/kenyatta-university.toml",
   "name": "Kenyatta University",
   "country": "KE",
@@ -70376,6 +71566,125 @@
     "link": {
      "result": "free",
      "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "University email account with the full Microsoft 365 suite.",
+    "who": "Kenyatta University students and staff",
+    "how": "Access through the KU Directorate of ICT services.",
+    "source": "https://www.ku.ac.ke/directorates/dir-ict",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KE/laikipia-university.toml",
+  "name": "Laikipia University",
+  "country": "KE",
+  "website": "http://laikipia.ac.ke",
+  "offers": [
+   {
+    "name": "Campus clinic (Medical Department)",
+    "category": "health",
+    "summary": "Free consultations, lab tests, medicines and observation ward for students, day and night.",
+    "who": "All Laikipia University students",
+    "how": "Visit the Medical Department on campus (regular hours weekdays 8:00 AM–5:00 PM; emergencies at night and weekends).",
+    "limits": "You pay at outside hospitals and part of the cost of special medicines for chronic illness.",
+    "source": "https://laikipia.ac.ke/medical-department",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KE/mount-kenya-university.toml",
+  "name": "Mount Kenya University",
+  "country": "KE",
+  "website": "https://www.mku.ac.ke",
+  "offers": [
+   {
+    "name": "Counselling centre",
+    "category": "health",
+    "summary": "Free counselling sessions to help students adjust to university life and cope with emotional difficulties.",
+    "who": "Mount Kenya University students and staff",
+    "how": "Contact counseling@mku.ac.ke or book through the MKU Counselling Centre website.",
+    "source": "https://counseling.mku.ac.ke/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KE/strathmore-university.toml",
+  "name": "Strathmore University",
+  "country": "KE",
+  "website": "https://strathmore.edu",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Office desktop apps, Office Online, 1 TB of OneDrive storage and Teams.",
+    "who": "Active Strathmore University students and staff",
+    "how": "Sign in at portal.office.com with your Strathmore Microsoft 365 account, or email support@strathmore.edu from your strathmore.edu address to request one.",
+    "limits": "Up to 5 devices.",
+    "source": "https://icts.strathmore.edu/microsoft-365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/KE/university-of-kabianga.toml",
+  "name": "University of Kabianga",
+  "country": "KE",
+  "website": "http://www.kabianga.ac.ke/",
+  "offers": [
+   {
+    "name": "Guidance and counselling",
+    "category": "health",
+    "summary": "Free and confidential individual, group, and career counselling for academic, social, psychological, and personal challenges.",
+    "who": "University of Kabianga students",
+    "how": "Visit the Student Affairs Office next to the Student Centre (Mon–Fri, 8:00 AM–5:00 PM) or email counselling@kabianga.ac.ke.",
+    "source": "https://www.kabianga.ac.ke/guidance-and-counseling",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"

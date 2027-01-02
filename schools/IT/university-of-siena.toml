@@ -1,0 +1,14 @@
+name = "University of Siena"
+local_name = "Università degli Studi di Siena"
+country = "IT"
+website = "https://www.unisi.it"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 in the browser and on your computer."
+who = "University of Siena students"
+how = "Sign in at m365.cloud.microsoft with your university email and UnisiPass credentials."
+source = "https://www.uet.unisi.it/microsoft-365-per-studenti/"
+checked = 2027-01-02
+found_by = "script"

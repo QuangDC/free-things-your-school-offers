@@ -24,3 +24,23 @@ limits = "€12/year credit; additional usage must be topped up via UnigeShop."
 source = "https://unige.it/studenti/unigeprint"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office apps for computer and browser, plus up to 1 TB of OneDrive storage."
+who = "University of Genoa students"
+how = "Register for Microsoft365-UniGe through the university IT services portal."
+source = "https://ict.unige.it/licenze_software_studenti"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB for your own computer."
+who = "Students, faculty, researchers, and staff"
+how = "Access via the UniGe IT software licenses page using UniGePASS credentials."
+source = "https://ict.unige.it/licenze_software_studenti"
+checked = 2027-01-02
+found_by = "script"

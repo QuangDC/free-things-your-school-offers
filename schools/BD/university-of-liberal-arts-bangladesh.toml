@@ -12,3 +12,13 @@ limits = "Only for work that needs a plagiarism check, such as a thesis, interns
 source = "https://library.ulab.edu.bd/library_a-z/helpdesk"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling centre"
+category = "health"
+summary = "Confidential one-to-one, group and couples counselling, and workshops."
+who = "ULAB students"
+how = "Contact the Counseling Center under the Student Affairs Office."
+source = "https://sao.ulab.edu.bd/counseling-center"
+checked = 2027-01-02
+found_by = "script"

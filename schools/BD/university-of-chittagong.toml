@@ -1,0 +1,14 @@
+name = "University of Chittagong"
+local_name = "চট্টগ্রাম বিশ্ববিদ্যালয়"
+country = "BD"
+website = "https://cu.ac.bd"
+
+[[offers]]
+name = "Medical Center"
+category = "health"
+summary = "Free medical service and free lab tests, day and night."
+who = "University of Chittagong students and staff"
+how = "Visit the Medical Center near the Law Faculty Building."
+source = "https://cu.ac.bd/content/index.php?menumapno=57"
+checked = 2027-01-02
+found_by = "script"

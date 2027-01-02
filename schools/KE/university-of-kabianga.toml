@@ -1,0 +1,13 @@
+name = "University of Kabianga"
+country = "KE"
+website = "http://www.kabianga.ac.ke/"
+
+[[offers]]
+name = "Guidance and counselling"
+category = "health"
+summary = "Free and confidential individual, group, and career counselling for academic, social, psychological, and personal challenges."
+who = "University of Kabianga students"
+how = "Visit the Student Affairs Office next to the Student Centre (Mon–Fri, 8:00 AM–5:00 PM) or email counselling@kabianga.ac.ke."
+source = "https://www.kabianga.ac.ke/guidance-and-counseling"
+checked = 2027-01-02
+found_by = "script"

@@ -23,3 +23,13 @@ limits = "Counselling up to 4 sessions; psychological support up to 8; no psychi
 source = "https://www.uniurb.it/studiaconnoi/futuri-studenti/orientarsi-e-scegliere/counseling-e-sostegno-psicologico"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "MATLAB, Simulink and toolboxes for your own computer."
+who = "Students and faculty"
+how = "Sign in through the UniUrb ICT MATLAB page with your university account."
+source = "https://www.uniurb.it/ateneo/servizi-ict/utilita/matlab"
+checked = 2027-01-02
+found_by = "script"

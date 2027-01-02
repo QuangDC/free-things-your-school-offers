@@ -1,0 +1,15 @@
+name = "Ca' Foscari University of Venice"
+local_name = "Università Ca' Foscari Venezia"
+country = "IT"
+website = "https://www.unive.it"
+
+[[offers]]
+name = "Psychological listening service (Spazio Ascolto)"
+category = "health"
+summary = "Confidential talks with a psychologist, also in English."
+who = "Ca' Foscari students, including international students"
+how = "Book an appointment online via the Spazio Ascolto page."
+limits = "Up to 5 sessions of 45 minutes, once per degree. Not for emergencies."
+source = "https://www.unive.it/pag/44280/"
+checked = 2027-01-02
+found_by = "script"

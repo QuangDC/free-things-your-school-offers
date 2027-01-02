@@ -1,0 +1,15 @@
+name = "Bangladesh Agricultural University"
+local_name = "বাংলাদেশ কৃষি বিশ্ববিদ্যালয়"
+country = "BD"
+website = "https://www.bau.edu.bd"
+
+[[offers]]
+name = "Health Care Center"
+category = "health"
+summary = "Free health advice, treatment and medicine for students, day and night."
+who = "BAU students"
+how = "Visit the BAU Health Care Center outpatient service."
+limits = "Lab tests, X-ray and ECG cost a reduced price. Closed on the two Eid days."
+source = "https://healthcare.bau.edu.bd/"
+checked = 2027-01-02
+found_by = "script"

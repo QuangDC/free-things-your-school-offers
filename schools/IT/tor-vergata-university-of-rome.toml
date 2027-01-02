@@ -1,0 +1,25 @@
+name = "Tor Vergata University of Rome"
+local_name = "Università degli Studi di Roma \"Tor Vergata\""
+country = "IT"
+website = "https://web.uniroma2.it"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 apps for browser, computer, tablet and phone."
+who = "Enrolled students"
+how = "Activate via the Delphi student portal and sign in with your university account."
+limits = "Up to 5 computers, 5 tablets and 5 phones."
+source = "https://docs.ccd.uniroma2.it/office-365/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Psychological counselling"
+category = "health"
+summary = "Free assessment and listening service run by psychiatrists and psychologists of the Policlinico Tor Vergata."
+who = "Tor Vergata students"
+how = "Book by email; the address is on the help desks page."
+source = "https://sostenibile.uniroma2.it/sportelli-dedicati-dedicated-help-desks/"
+checked = 2027-01-02
+found_by = "script"

@@ -12,3 +12,13 @@ limits = "Available six days a week."
 source = "https://www.easternuni.edu.bd/campus/medical"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Campus buses"
+category = "transport"
+summary = "Free buses on 15 routes between Dhaka, Savar, Gazipur and the campus."
+who = "Eastern University students and staff"
+how = "Check routes and schedule on the Eastern University transport page."
+source = "https://www.easternuni.edu.bd/campus/transports"
+checked = 2027-01-02
+found_by = "script"

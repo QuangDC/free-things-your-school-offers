@@ -3,7 +3,7 @@
 
 **Good for:** Editing photos and video, drawing screens, filming, building a portfolio.
 
-361 offers · 299 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+362 offers · 300 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -326,6 +326,10 @@
 ## Ireland · 1 school
 
 - **University of Galway**: [Camera and equipment loans](https://library.universityofgalway.ie/studying/makerspace/) 🤖
+
+## Italy · 1 school
+
+- **University of Padua**: [Canva for Campus](https://www.unipd.it/convenzioni-software) 🤖
 
 ## Japan · 20 schools
 

@@ -1,0 +1,14 @@
+name = "Laikipia University"
+country = "KE"
+website = "http://laikipia.ac.ke"
+
+[[offers]]
+name = "Campus clinic (Medical Department)"
+category = "health"
+summary = "Free consultations, lab tests, medicines and observation ward for students, day and night."
+who = "All Laikipia University students"
+how = "Visit the Medical Department on campus (regular hours weekdays 8:00 AM–5:00 PM; emergencies at night and weekends)."
+limits = "You pay at outside hospitals and part of the cost of special medicines for chronic illness."
+source = "https://laikipia.ac.ke/medical-department"
+checked = 2027-01-02
+found_by = "script"

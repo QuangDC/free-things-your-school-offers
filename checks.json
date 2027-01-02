@@ -1713,13 +1713,33 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"BD/american-international-university-bangladesh.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"BD/bangladesh-agricultural-university.toml#Health Care Center": {
+"result": "free",
+"day": "2027-01-02"
+},
+"BD/bangladesh-university-of-engineering-and-technology.toml#BUET Medical Center": {
+"result": "free",
+"day": "2027-01-02"
+},
 "BD/bangladesh-university-of-professionals.toml#Academic counselling": {
 "result": "free",
 "day": "2026-12-31"
 },
+"BD/eastern-university.toml#Campus buses": {
+"result": "free",
+"day": "2027-01-02"
+},
 "BD/eastern-university.toml#Health care": {
 "result": "free",
 "day": "2027-01-01"
+},
+"BD/green-university-of-bangladesh.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "BD/international-university-of-business-agriculture-and-technology.toml#Campus shuttle bus": {
 "result": "missing",
@@ -1728,6 +1748,10 @@
 "BD/international-university-of-business-agriculture-and-technology.toml#Student counselling (free, confidential)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"BD/islamic-university-bangladesh.toml#Medical Center": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "BD/manarat-international-university.toml#IEEE Xplore and ScienceDirect": {
 "result": "listed",
@@ -1741,9 +1765,37 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"BD/rajshahi-university-of-engineering-technology.toml#Medical Centre": {
+"result": "free",
+"day": "2027-01-02"
+},
+"BD/rajshahi-university-of-engineering-technology.toml#Psychological support centre": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"BD/university-of-chittagong.toml#Medical Center": {
+"result": "free",
+"day": "2027-01-02"
+},
+"BD/university-of-dhaka.toml#University Medical Center": {
+"result": "free",
+"day": "2027-01-02"
+},
+"BD/university-of-liberal-arts-bangladesh.toml#Counselling centre": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "BD/university-of-liberal-arts-bangladesh.toml#Drillbit": {
 "result": "free",
 "day": "2026-12-31"
+},
+"BD/university-of-rajshahi.toml#Medical Center": {
+"result": "free",
+"day": "2027-01-02"
+},
+"BD/uttara-university.toml#Mental health unit": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "BE/arts2.toml#French language courses": {
 "result": "free",
@@ -9691,9 +9743,21 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"GH/ghana-communication-technology-university.toml#Guidance and counselling unit": {
+"result": "free",
+"day": "2027-01-02"
+},
+"GH/kwame-nkrumah-university-of-science-and-technology.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "GH/lancaster-university-ghana.toml#LinkedIn Learning": {
 "result": "free",
 "day": "2027-01-01"
+},
+"GH/university-of-professional-studies-accra.toml#Counselling unit": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "GM/euclid-university.toml#Career advisor sessions": {
 "result": "free",
@@ -11271,6 +11335,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IT/bocconi-university.toml#Psychological counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"IT/ca-foscari-university-of-venice.toml#Psychological listening service (Spazio Ascolto)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "IT/civica-scuola-di-cinema-luchino-visconti.toml#Housing search help (Servizi di ricerca alloggi)": {
 "result": "free",
 "day": "2026-12-31"
@@ -11359,6 +11431,10 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"IT/liuc-universita-cattaneo.toml#Psychological counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "IT/luiss-guido-carli-university.toml#Luiss Listens to You": {
 "result": "free",
 "day": "2026-12-31"
@@ -11399,9 +11475,21 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IT/politecnico-di-milano.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "IT/politecnico-di-milano.toml#Uno spazio con te (Sportello di ascolto psicologico)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"IT/politecnico-di-torino.toml#MATLAB and Simulink": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"IT/politecnico-di-torino.toml#Psychological listening service (Spazio di ascolto)": {
+"result": "free",
+"day": "2027-01-02"
 },
 "IT/pontifical-university-of-saint-thomas-aquinas.toml#Writing tutoring (Tutor di scrittura)": {
 "result": "free",
@@ -11414,6 +11502,14 @@
 "IT/roma-tre-university.toml#MathWorks online courses (Corsi di formazione online)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"IT/sapienza-university-of-rome.toml#MATLAB and Simulink": {
+"result": "free",
+"day": "2027-01-02"
+},
+"IT/sapienza-university-of-rome.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
 },
 "IT/scuola-normale-superiore.toml#Accommodation (alloggio)": {
 "result": "free",
@@ -11439,6 +11535,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IT/tor-vergata-university-of-rome.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"IT/tor-vergata-university-of-rome.toml#Psychological counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "IT/tuscia-university.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
@@ -11459,13 +11563,41 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IT/university-of-bari.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
 "IT/university-of-basilicata.toml#Counselling (Servizio di Counseling psicologico)": {
 "result": "free",
 "day": "2027-01-01"
 },
+"IT/university-of-basilicata.toml#MATLAB and Simulink": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"IT/university-of-bologna.toml#Bologna city museums": {
+"result": "free",
+"day": "2027-01-02"
+},
+"IT/university-of-bologna.toml#Language courses before the language test (CLA)": {
+"result": "free",
+"day": "2027-01-02"
+},
 "IT/university-of-bologna.toml#Psychological support (SAP)": {
 "result": "free",
 "day": "2027-01-01"
+},
+"IT/university-of-bologna.toml#University museums (SMA)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"IT/university-of-cagliari.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"IT/university-of-cagliari.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "IT/university-of-calabria.toml#Nutrition counselling (Counseling Nutrizionale)": {
 "result": "free",
@@ -11479,13 +11611,25 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IT/university-of-camerino.toml#Altissia language courses": {
+"result": "free",
+"day": "2027-01-02"
+},
 "IT/university-of-camerino.toml#Psychological counselling (consulenza psicologica)": {
 "result": "free",
 "day": "2026-12-31"
 },
+"IT/university-of-campania-luigi-vanvitelli.toml#Psychological counselling (SCUP)": {
+"result": "free",
+"day": "2027-01-02"
+},
 "IT/university-of-campania-luigi-vanvitelli.toml#Rosetta Stone language courses": {
 "result": "free",
 "day": "2026-12-31"
+},
+"IT/university-of-cassino.toml#MATLAB and Simulink": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "IT/university-of-cassino.toml#Psychological counselling (Counseling Psicologico)": {
 "result": "free",
@@ -11499,6 +11643,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IT/university-of-catania.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
 "IT/university-of-catania.toml#Psychological counselling (counseling psicologico)": {
 "result": "free",
 "day": "2026-12-31"
@@ -11507,9 +11655,33 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"IT/university-of-ferrara.toml#MATLAB and Simulink": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"IT/university-of-ferrara.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"IT/university-of-ferrara.toml#Psychological counselling (Da soli mai)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"IT/university-of-florence.toml#Microsoft 365, MATLAB, ArcGIS, Stata and more": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"IT/university-of-genoa.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "IT/university-of-genoa.toml#MATLAB online training courses": {
 "result": "free",
 "day": "2027-01-01"
+},
+"IT/university-of-genoa.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "IT/university-of-genoa.toml#UniGe Print credit and free scanning": {
 "result": "free",
@@ -11539,6 +11711,22 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"IT/university-of-padua.toml#Canva for Campus": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"IT/university-of-padua.toml#LabVIEW, VeriStand and Multisim": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"IT/university-of-padua.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"IT/university-of-padua.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
 "IT/university-of-palermo.toml#Anti-violence desk (Sportello antiviolenza)": {
 "result": "free",
 "day": "2026-12-31"
@@ -11563,6 +11751,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"IT/university-of-pisa.toml#MATLAB and Simulink": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"IT/university-of-pisa.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "IT/university-of-salerno.toml#MATLAB": {
 "result": "listed",
 "day": "2026-12-31"
@@ -11583,6 +11779,10 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"IT/university-of-siena.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "IT/university-of-teramo.toml#Period products": {
 "result": "missing",
 "day": "2027-01-01"
@@ -11591,6 +11791,14 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"IT/university-of-udine.toml#Psychological counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"IT/university-of-urbino.toml#MATLAB and Simulink": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "IT/university-of-urbino.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
@@ -11598,6 +11806,10 @@
 "IT/university-of-urbino.toml#Psychological counselling (Sostegno Psicologico)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"IT/university-of-verona.toml#Psychological support (PROBEN)": {
+"result": "free",
+"day": "2027-01-02"
 },
 "IT/vita-salute-san-raffaele-university.toml#Canteen meal": {
 "result": "missing",
@@ -13204,9 +13416,33 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"KE/kca-university.toml#Counselling services": {
+"result": "free",
+"day": "2027-01-02"
+},
 "KE/kenyatta-university.toml#Counselling": {
 "result": "free",
 "day": "2027-01-01"
+},
+"KE/kenyatta-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"KE/laikipia-university.toml#Campus clinic (Medical Department)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"KE/mount-kenya-university.toml#Counselling centre": {
+"result": "free",
+"day": "2027-01-02"
+},
+"KE/strathmore-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"KE/university-of-kabianga.toml#Guidance and counselling": {
+"result": "free",
+"day": "2027-01-02"
 },
 "KH/royal-university-of-phnom-penh.toml#RUPP library service (no annual fee)": {
 "result": "free",

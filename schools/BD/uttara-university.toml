@@ -1,0 +1,13 @@
+name = "Uttara University"
+country = "BD"
+website = "https://www.uttarauniversity.edu.bd"
+
+[[offers]]
+name = "Mental health unit"
+category = "health"
+summary = "Confidential mental health support."
+who = "Uttara University students and staff"
+how = "Email mentalhealth@uttarauniversity.edu.bd to contact the Mental Health Unit."
+source = "https://www.uttara.ac.bd/mental-health-unit/"
+checked = 2027-01-02
+found_by = "script"

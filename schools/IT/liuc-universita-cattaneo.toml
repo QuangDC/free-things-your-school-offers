@@ -12,3 +12,13 @@ limits = "Only for undergraduate (laurea triennale) students in Economics & Mana
 source = "https://www.liuc.it/corsi-di-studio/didattica/tutorship-counseling-well-being/"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Psychological counselling"
+category = "health"
+summary = "One-to-one talks and specialist support for emotional and study problems and neurodivergence."
+who = "All LIUC students"
+how = "Contact the Counseling and Well-Being service via the LIUC page."
+source = "https://www.liuc.it/campus-ed-opportunita/campus-life/servizio-counseling-e-well-being/"
+checked = 2027-01-02
+found_by = "script"

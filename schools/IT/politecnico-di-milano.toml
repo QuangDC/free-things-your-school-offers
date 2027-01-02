@@ -10,3 +10,14 @@ who = "Students (in the university residences)"
 source = "https://www.polimi.it/en/students"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB for your own computer or on the virtual desktop."
+who = "Politecnico di Milano students and staff"
+how = "Create a MathWorks account and download MATLAB via software.polimi.it."
+limits = "Up to 4 computers."
+source = "https://www.software.polimi.it/en/mathworks-matlab/"
+checked = 2027-01-02
+found_by = "script"

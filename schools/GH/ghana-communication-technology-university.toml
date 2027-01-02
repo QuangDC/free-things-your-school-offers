@@ -1,0 +1,13 @@
+name = "Ghana Communication Technology University"
+country = "GH"
+website = "http://www.gctu.edu.gh/"
+
+[[offers]]
+name = "Guidance and counselling unit"
+category = "health"
+summary = "Free and confidential academic, personal, career, and psychological advisory support with walk-in, phone, or email appointments."
+who = "GCTU students and staff"
+how = "Walk in, call, or email the unit at the Tesano Main Campus to book a private session."
+source = "https://site.gctu.edu.gh/guidance-and-counseling-unit"
+checked = 2027-01-02
+found_by = "script"

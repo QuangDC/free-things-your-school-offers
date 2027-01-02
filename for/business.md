@@ -3,7 +3,7 @@
 
 **Good for:** Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage.
 
-296 offers · 270 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+297 offers · 271 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -304,6 +304,10 @@
 
 - **Griffith College**: [LinkedIn Learning](https://www.griffith.ie/offices/it-services/information-technology-training) 🤖
 - **University of Limerick**: [LinkedIn Learning](https://www.ul.ie/brightspace/articles/sharing-linkedin-learning-content-on-your-brightspace-courses) 🤖
+
+## Italy · 1 school
+
+- **University of Padua**: [Canva for Campus](https://www.unipd.it/convenzioni-software) 🤖
 
 ## Japan · 1 school
 

@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Urbino (Università degli Studi di Urbino Carlo Bo)
 
-**2 offers** · [School website](http://www.uniurb.it/) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/university-of-urbino.toml)
+**3 offers** · [School website](http://www.uniurb.it/) · [All schools in Italy](../IT.md) · [Edit this school](../../schools/IT/university-of-urbino.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://www.uniurb.it/ateneo/servizi-ict/utilita/office-365)
+[MATLAB and Simulink](https://www.uniurb.it/ateneo/servizi-ict/utilita/matlab), [Microsoft 365](https://www.uniurb.it/ateneo/servizi-ict/utilita/office-365)
 
 Details for each one are under its field below.
+
+## Engineering and architecture · 1
+
+- **[MATLAB and Simulink](https://www.uniurb.it/ateneo/servizi-ict/utilita/matlab)**: MATLAB, Simulink and toolboxes for your own computer. Sign in through the UniUrb ICT MATLAB page with your university account. *For: Students and faculty.* Also for: Science, maths and data. Checked 2027-01-02 ❔ 🤖
 
 ## Papers, notes and storage · 1
 

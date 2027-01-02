@@ -13,3 +13,13 @@ limits = "Maximum of 5 individual sessions"
 source = "https://www.unicas.it/servizio-di-counseling-psicologico-di-ateneo-scpa/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "MATLAB, Simulink, more than 80 toolboxes and MathWorks online courses."
+who = "Students and staff"
+how = "Create a MathWorks account with your @studentmail.unicas.it email and download MATLAB via the university MATLAB portal."
+source = "https://www.unicas.it/info-personale/servizi-per-la-didattica-e-non-solo/prodotti-mathworks-per-docenti-e-studenti/"
+checked = 2027-01-02
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Reading the news, checking your writing, citing sources, learning a language.
 
-424 offers · 344 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+428 offers · 346 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -339,11 +339,13 @@
 - **University of Galway**: [NVivo](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖, [EndNote](https://www.universityofgalway.ie/information-solutions-services/services-for-students/software/) 🤖
 - **University of Limerick**: [EndNote](https://www.ul.ie/itd/student-it-services/software-for-students) 🤖, [Regional Writing Centre tutoring](https://ul.ie/regional-writing-centre/faqs) 🤖
 
-## Italy · 5 schools
+## Italy · 7 schools
 
 - **Free Academy of Fine Arts (LABA)**: [MLOL](https://laba.edu/en/library) 🤖
 - **Istituto Superiore di Scienze Religiose Metropolitano "Don Tonino Bello"**: [Museum admission (Museo Diocesano Otranto)](https://www.issrm-dontoninobello.org/agevolazioni-e-convenzioni/) 🤖
 - **Politecnico di Bari**: [Language Training Labs](https://www.poliba.it/it/centro-linguistico-di-ateneo) 🤖, [Language Courses](https://www.poliba.it/it/centro-linguistico-di-ateneo) 🤖
+- **University of Bologna**: [Language courses before the language test (CLA)](https://centri.unibo.it/cla/it/corsi-di-lingua/corsi-di-preparazione-alle-idoneita-trasversali-bologna-romagna) 🤖, [University museums (SMA)](https://www.unibo.it/it/studiare/vivere-luniversita-e-la-citta/agevolazioni-per-il-tempo-libero) 🤖, [Bologna city museums](https://www.unibo.it/it/studiare/vivere-luniversita-e-la-citta/agevolazioni-per-il-tempo-libero) 🤖
+- **University of Camerino**: [Altissia language courses](https://www.unicam.it/studente/didattica/competenze-linguistiche/corsi-ed-esami-di-lingua) 🤖
 - **University of Campania Luigi Vanvitelli**: [Rosetta Stone language courses](https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform) 🤖
 - **University of Catania**: [Language courses (CLA)](https://www.unict.it/it/internazionale) 🤖
 

@@ -1,0 +1,26 @@
+name = "University of Pisa"
+local_name = "Università di Pisa"
+country = "IT"
+website = "https://www.unipi.it"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps for browser and computer, plus OneDrive storage."
+who = "Students and staff"
+how = "Sign in at office.com with your University of Pisa credentials and install apps from m365.cloud.microsoft/apps."
+limits = "Up to 5 computers, 5 tablets and 5 phones; 20 GB of OneDrive for students."
+source = "https://it.unipi.it/risorse/software/microsoft-365/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "MATLAB, Simulink, 60 toolboxes and MathWorks online courses."
+who = "Students, PhD students, researchers, and staff"
+how = "Create a MathWorks account with your @studenti.unipi.it email and activate with the university activation key."
+limits = "Up to 4 devices."
+source = "https://it.unipi.it/risorse/software/matlab-mathworks/"
+checked = 2027-01-02
+found_by = "script"

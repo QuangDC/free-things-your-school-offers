@@ -3,7 +3,7 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-239 offers · 197 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+241 offers · 198 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -220,9 +220,10 @@
 
 - **Universitas Pradita**: [Scientia Square Park pass](https://lookaround.pradita.ac.id/) 🤖
 
-## Italy · 3 schools
+## Italy · 4 schools
 
 - **Istituto Superiore di Scienze Religiose Metropolitano "Don Tonino Bello"**: [LeccEcclesiae](https://www.issrm-dontoninobello.org/agevolazioni-e-convenzioni/) 🤖, [Museum admission (Museo Diocesano Otranto)](https://www.issrm-dontoninobello.org/agevolazioni-e-convenzioni/) 🤖
+- **University of Bologna**: [University museums (SMA)](https://www.unibo.it/it/studiare/vivere-luniversita-e-la-citta/agevolazioni-per-il-tempo-libero) 🤖, [Bologna city museums](https://www.unibo.it/it/studiare/vivere-luniversita-e-la-citta/agevolazioni-per-il-tempo-libero) 🤖
 - **University of Italian Studies for Foreigners of Siena**: [Siena FC match tickets (Ingressi gratuiti)](https://www.unistrasi.it/1/9/Avvisi.htm) 🤖
 - **Università Campus Bio-Medico di Roma**: [University choir (Coro universitario)](https://www.unicampus.it/servizi/campus-life/coro-universitario/) 🤖, [Theatre workshop (Laboratorio Teatrale)](https://www.unicampus.it/servizi/campus-life/laboratorio-teatrale/) 🤖
 

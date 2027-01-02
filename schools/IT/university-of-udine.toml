@@ -1,0 +1,15 @@
+name = "University of Udine"
+local_name = "Università degli Studi di Udine"
+country = "IT"
+website = "https://www.uniud.it"
+
+[[offers]]
+name = "Psychological counselling"
+category = "health"
+summary = "Free, confidential sessions with a psychologist."
+who = "University of Udine students"
+how = "Request an appointment through the UniUD psychological counselling page."
+limits = "Up to 5 sessions. No diagnoses, prescriptions or emergencies."
+source = "https://www.uniud.it/it/servizi/servizi-orientamento-scuole/orientamento-e-assistenza-1/servizi-per-studenti-iscritti/benessere/psicologo"
+checked = 2027-01-02
+found_by = "script"

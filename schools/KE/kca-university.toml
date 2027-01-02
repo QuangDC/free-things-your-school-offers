@@ -1,0 +1,13 @@
+name = "KCA University"
+country = "KE"
+website = "https://www.kcau.ac.ke"
+
+[[offers]]
+name = "Counselling services"
+category = "health"
+summary = "Free counselling, life skills training, peer counselor training, and referral services for students."
+who = "KCA University students and staff"
+how = "Book an online session through the KCA University counselling page."
+source = "https://www.kcau.ac.ke/counselling-services/"
+checked = 2027-01-02
+found_by = "script"

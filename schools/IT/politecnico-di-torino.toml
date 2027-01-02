@@ -1,0 +1,24 @@
+name = "Politecnico di Torino"
+country = "IT"
+website = "https://www.polito.it"
+
+[[offers]]
+name = "MATLAB and Simulink"
+category = "software"
+summary = "MATLAB, Simulink and all toolboxes."
+who = "Students and staff"
+how = "Register on the MathWorks website with your @studenti.polito.it email and download the software."
+source = "https://it.polito.it/en/node/72"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Psychological listening service (Spazio di ascolto)"
+category = "health"
+summary = "Free, confidential talks with a psychologist, usually online."
+who = "PoliTO students and staff"
+how = "Fill out the online request form on the university wellbeing page."
+limits = "One first talk and up to 5 sessions. Not for emergencies or psychiatric treatment."
+source = "https://www.polito.it/ateneo/parita-welfare-e-inclusione/benessere-della-persona"
+checked = 2027-01-02
+found_by = "script"

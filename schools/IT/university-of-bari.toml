@@ -1,0 +1,15 @@
+name = "University of Bari"
+local_name = "Università degli Studi di Bari Aldo Moro"
+country = "IT"
+website = "https://www.uniba.it"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 apps for computer and phone."
+who = "University of Bari students and staff"
+how = "Sign in at office.com using your @studenti.uniba.it account credentials."
+limits = "Up to 5 computers."
+source = "https://csi.ict.uniba.it/tutorial/microsoft"
+checked = 2027-01-02
+found_by = "script"

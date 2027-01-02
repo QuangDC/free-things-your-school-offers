@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-519 offers · 493 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+520 offers · 494 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -379,8 +379,9 @@
 - **Universidad Nacional de Salta**: [Student bus pass (SAETA)](https://www.unsa.edu.ar/estudiantes/) 🤖
 - **Universidad Nacional del Oeste**: [Student bus trips (Boleto Estudiantil)](https://uno.edu.ar/estudiantes-uno/boleto-estudiantil.html) 🤖
 
-## Bangladesh · 1 school
+## Bangladesh · 2 schools
 
+- **Eastern University**: [Campus buses](https://www.easternuni.edu.bd/campus/transports) 🤖
 - **International University of Business Agriculture and Technology**: [Campus shuttle bus](https://iubat.edu/student/) 🤖
 
 ## Brazil · 8 schools

@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1653 offers · 1402 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1669 offers · 1418 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -916,6 +916,11 @@
 - **RCSI Medical University of Bahrain**: [Microsoft 365](https://www.rcsi.com/bahrain/student-life/life-on-campus/technology) 🤖
 - **University of Bahrain**: [Microsoft 365](https://www.uob.edu.bh/students/current-students/uob-it-resources/) 🤖, [OneDrive](https://www.uob.edu.bh/students/current-students/uob-it-resources/) 🤖
 
+## Bangladesh · 2 schools
+
+- **American International University-Bangladesh**: [Microsoft 365](https://www.aiub.edu/admission) 🤖
+- **Green University of Bangladesh**: [Microsoft 365](https://green.edu.bd/it-service) 🤖
+
 ## Belgium · 5 schools
 
 - **Brussels Management School (ICHEC)**: [Microsoft 365](https://www.ichec.be/en/teaching-and-computing-resources) 🤖
@@ -1169,6 +1174,10 @@
 - **Universität Vechta**: [Academiccloud (50 GB)](https://www.uni-vechta.de/rechenzentrum/it-dienste/) 🤖
 - **Westfälische Hochschule**: [Microsoft Azure software (Azure-Programm)](https://www.w-hs.de/win/service/softwarelizenzen/) 🤖
 
+## Ghana · 1 school
+
+- **Kwame Nkrumah University of Science and Technology**: [Microsoft 365](https://helpdesk.knust.edu.gh/) 🤖
+
 ## Greece · 4 schools
 
 - **American College of Greece**: [Microsoft 365](https://www.acg.edu/current-students/it-acg/it-services/student-software/) 🤖, [OneDrive](https://www.acg.edu/current-students/it-acg/it-services/student-software/) 🤖, [Microsoft Visio](https://www.acg.edu/current-students/it-acg/it-services/student-software/) 🤖, [Microsoft Access](https://www.acg.edu/current-students/it-acg/it-services/student-software/) 🤖
@@ -1229,13 +1238,24 @@
 - **Bezalel Academy of Art and Design**: [Microsoft 365](https://www.bezalel.ac.il/en/services/computer-labs-and-print-center/software) 🤖
 - **Tel Aviv University**: [Microsoft 365](https://www.tau.ac.il/students/free-digital-tools) 🤖
 
-## Italy · 6 schools
+## Italy · 17 schools
 
 - **American University of Rome**: [Microsoft 365](https://aur.edu/technology-services-support-tss) 🤖, [OneDrive cloud storage](https://aur.edu/technology-services-support-tss) 🤖
 - **Luiss Guido Carli University**: [Microsoft 365](https://www.luiss.it/en/university/luiss-life/enrolled-students/digital-learning) 🤖, [OneDrive](https://www.luiss.it/en/university/luiss-life/enrolled-students/digital-learning) 🤖
+- **Sapienza University of Rome**: [Microsoft 365](https://www.uniroma1.it/it/pagina/microsoft-office-studenti-e-personale-sapienza) 🤖
+- **Tor Vergata University of Rome**: [Microsoft 365](https://docs.ccd.uniroma2.it/office-365/) 🤖
 - **Tuscia University**: [Microsoft 365](https://www.unitus.it/studenti/servizicomunitastudentesca/office-365/) 🤖
+- **University of Bari**: [Microsoft 365](https://csi.ict.uniba.it/tutorial/microsoft) 🤖
+- **University of Cagliari**: [Microsoft 365](https://web.unica.it/unica/it/studenti_s08_ss10.page) 🤖
+- **University of Catania**: [Microsoft 365](https://www.unict.it/it/servizi/microsoft-office-365) 🤖
+- **University of Ferrara**: [Microsoft 365](https://www.unife.it/it/studiare/servizi-online/microsoft-office-365-education) 🤖
+- **University of Florence**: [Microsoft 365, MATLAB, ArcGIS, Stata and more](https://www.siaf.unifi.it/vp-19-licenze-software-a-disposizione.html) 🤖
+- **University of Genoa**: [Microsoft 365](https://ict.unige.it/licenze_software_studenti) 🤖
 - **University of L'Aquila**: [Microsoft 365](https://www.univaq.it/section.php?id=1808) 🤖
+- **University of Padua**: [Microsoft 365](https://www.unipd.it/convenzioni-software) 🤖
+- **University of Pisa**: [Microsoft 365](https://it.unipi.it/risorse/software/microsoft-365/) 🤖
 - **University of Salerno**: [Microsoft 365](https://web.unisa.it/servizi-on-line/office-365) 🤖
+- **University of Siena**: [Microsoft 365](https://www.uet.unisi.it/microsoft-365-per-studenti/) 🤖
 - **University of Urbino**: [Microsoft 365](https://www.uniurb.it/ateneo/servizi-ict/utilita/office-365) 🤖
 
 ## Japan · 70 schools
@@ -1310,6 +1330,11 @@
 - **Yamanashi Gakuin University**: [Microsoft 365](https://www.ygu.ac.jp/computer/office365/en/) 🤖
 - **Yamanashi University**: [Microsoft 365](https://sojo.yamanashi.ac.jp/en/services-en/software-en/microsoft-365-education-license-a3/) 🤖
 - **Yokohama National University**: [Microsoft 365](https://itsc.ynu.ac.jp/service/microsoft-office365.html) 🤖
+
+## Kenya · 2 schools
+
+- **Kenyatta University**: [Microsoft 365](https://www.ku.ac.ke/directorates/dir-ict) 🤖
+- **Strathmore University**: [Microsoft 365](https://icts.strathmore.edu/microsoft-365/) 🤖
 
 ## Malaysia · 3 schools
 

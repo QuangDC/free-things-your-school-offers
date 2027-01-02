@@ -1,0 +1,13 @@
+name = "Kwame Nkrumah University of Science and Technology"
+country = "GH"
+website = "https://www.knust.edu.gh"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook and Microsoft Teams to download."
+who = "KNUST students and staff"
+how = "Download from the KNUST helpdesk page and turn on two-step sign-in."
+source = "https://helpdesk.knust.edu.gh/"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Islamic University, Bangladesh"
+local_name = "ইসলামী বিশ্ববিদ্যালয়"
+country = "BD"
+website = "https://www.iu.ac.bd"
+
+[[offers]]
+name = "Medical Center"
+category = "health"
+summary = "Day and night care: emergencies, medicine, lab tests, ultrasound, eye, ear and dental care, counselling and ambulance."
+who = "Islamic University students and staff"
+how = "Visit the on-campus Medical Center."
+source = "https://www.iu.ac.bd/index.php/pages/view_1/MTY=/MzM3"
+checked = 2027-01-02
+found_by = "script"

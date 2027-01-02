@@ -11,3 +11,13 @@ how = "Walk in or book an appointment with the KU Counselling Centre."
 source = "https://www.ku.ac.ke/students"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "University email account with the full Microsoft 365 suite."
+who = "Kenyatta University students and staff"
+how = "Access through the KU Directorate of ICT services."
+source = "https://www.ku.ac.ke/directorates/dir-ict"
+checked = 2027-01-02
+found_by = "script"

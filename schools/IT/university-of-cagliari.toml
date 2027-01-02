@@ -1,0 +1,26 @@
+name = "University of Cagliari"
+local_name = "Università degli Studi di Cagliari"
+country = "IT"
+website = "https://www.unica.it"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps plus 1 TB of OneDrive storage."
+who = "Regularly enrolled University of Cagliari students"
+how = "Sign in using your Esse3 student credentials (@studenti.unica.it)."
+limits = "Up to 5 computers and 5 tablets or phones."
+source = "https://web.unica.it/unica/it/studenti_s08_ss10.page"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB and its toolboxes for your own computer."
+who = "University of Cagliari students"
+how = "Follow the download and activation steps on the UniCa MATLAB page."
+limits = "Up to 5 computers."
+source = "https://web.unica.it/unica/it/studenti_s08_ss09.page"
+checked = 2027-01-02
+found_by = "script"

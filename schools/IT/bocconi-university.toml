@@ -1,0 +1,14 @@
+name = "Bocconi University"
+local_name = "Università Commerciale Luigi Bocconi"
+country = "IT"
+website = "https://www.unibocconi.it"
+
+[[offers]]
+name = "Psychological counselling"
+category = "health"
+summary = "Free talks with professional counsellors, plus drop-in hours and group activities."
+who = "All Bocconi students"
+how = "Book on the Bocconi Appointments platform."
+source = "https://www.unibocconi.it/en/current-students/campus-life/counseling-self-empowerment-and-wellbeing/counseling"
+checked = 2027-01-02
+found_by = "script"

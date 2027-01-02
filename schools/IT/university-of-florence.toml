@@ -1,0 +1,14 @@
+name = "University of Florence"
+local_name = "Università degli Studi di Firenze"
+country = "IT"
+website = "https://www.unifi.it"
+
+[[offers]]
+name = "Microsoft 365, MATLAB, ArcGIS, Stata and more"
+category = "software"
+summary = "Software for students: Microsoft 365, MATLAB, ArcGIS, StataNow SE, TerrSet and WinRAR."
+who = "University of Florence students"
+how = "Open the page of each program in the SIAF software list."
+source = "https://www.siaf.unifi.it/vp-19-licenze-software-a-disposizione.html"
+checked = 2027-01-02
+found_by = "script"

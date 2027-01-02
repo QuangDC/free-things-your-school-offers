@@ -1,0 +1,14 @@
+name = "Bangladesh University of Engineering and Technology"
+local_name = "বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয়"
+country = "BD"
+website = "https://www.buet.ac.bd"
+
+[[offers]]
+name = "BUET Medical Center"
+category = "health"
+summary = "Medical care day and night, with lab tests, X-ray, ECG, physiotherapy and medicines free of cost to students."
+who = "Registered BUET students"
+how = "Visit the BUET Medical Center on campus (on-call 24/7)."
+source = "https://mcenter.buet.ac.bd/"
+checked = 2027-01-02
+found_by = "script"

@@ -13,3 +13,13 @@ limits = "Up to 5 individual sessions; active from late September to July (pause
 source = "https://www.unicam.it/studente/servizi-studenti/servizio-di-consulenza-psicologica"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Altissia language courses"
+category = "learning"
+summary = "Free online courses in 25 languages that you follow at your own pace."
+who = "University of Camerino students and staff"
+how = "Log in at altissia.unicam.it with your UNICAM credentials and follow the instructions sent by email."
+source = "https://www.unicam.it/studente/didattica/competenze-linguistiche/corsi-ed-esami-di-lingua"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "American International University-Bangladesh"
+country = "BD"
+website = "https://www.aiub.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Student account with all Microsoft Office 365 apps, including Teams."
+who = "Enrolled AIUB students"
+how = "Receive your AIUB student email on admission and registration, then sign in to Microsoft 365."
+source = "https://www.aiub.edu/admission"
+checked = 2027-01-02
+found_by = "script"

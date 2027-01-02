@@ -1,0 +1,13 @@
+name = "University of Professional Studies, Accra"
+country = "GH"
+website = "http://www.upsa.edu.gh/"
+
+[[offers]]
+name = "Counselling unit"
+category = "health"
+summary = "Confidential academic, career, personal-social, and group counselling support for students."
+who = "UPSA students"
+how = "Contact the Counseling Unit under Student Services."
+source = "https://upsa.edu.gh/students/counseling-unit/"
+checked = 2027-01-02
+found_by = "script"

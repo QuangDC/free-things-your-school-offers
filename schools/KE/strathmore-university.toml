@@ -1,0 +1,14 @@
+name = "Strathmore University"
+country = "KE"
+website = "https://strathmore.edu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office desktop apps, Office Online, 1 TB of OneDrive storage and Teams."
+who = "Active Strathmore University students and staff"
+how = "Sign in at portal.office.com with your Strathmore Microsoft 365 account, or email support@strathmore.edu from your strathmore.edu address to request one."
+limits = "Up to 5 devices."
+source = "https://icts.strathmore.edu/microsoft-365/"
+checked = 2027-01-02
+found_by = "script"

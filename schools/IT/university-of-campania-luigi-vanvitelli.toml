@@ -13,3 +13,13 @@ limits = "Choice of 24 languages"
 source = "https://unina2.it/index.php/en/international/services-for-foreign-students/language-courses-rosetta-stone-platform"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Psychological counselling (SCUP)"
+category = "health"
+summary = "Free one-to-one talks with a clinical psychologist, in person or online."
+who = "University of Campania Luigi Vanvitelli students"
+how = "Request a consultation via the university psychological counselling page."
+source = "https://www.unicampania.it/index.php/studenti/opportunita/counseling-saps"
+checked = 2027-01-02
+found_by = "script"

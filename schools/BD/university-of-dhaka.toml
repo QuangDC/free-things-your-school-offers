@@ -1,0 +1,14 @@
+name = "University of Dhaka"
+local_name = "ঢাকা বিশ্ববিদ্যালয়"
+country = "BD"
+website = "https://www.du.ac.bd"
+
+[[offers]]
+name = "University Medical Center"
+category = "health"
+summary = "24/7 medical service, pathological examinations, and medicines free of cost for University of Dhaka students."
+who = "University of Dhaka students"
+how = "Visit the Medical Centre near the Science Annex Building."
+source = "https://www.du.ac.bd/students/MedicalCenter"
+checked = 2027-01-02
+found_by = "script"
