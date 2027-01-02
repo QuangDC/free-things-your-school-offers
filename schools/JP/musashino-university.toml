@@ -1,0 +1,15 @@
+name = "Musashino University"
+local_name = "武蔵野大学"
+country = "JP"
+website = "http://www.musashino-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 (Word, Excel, PowerPoint, Teams) and 50 GB OneDrive for personal PCs, tablets, and phones."
+who = "Campus-based Musashino University students (excludes distance-learning students and auditors)"
+how = "Install and sign in with the email and password from your orientation Account Notice."
+limits = "Up to 5 PCs, 5 tablets, and 5 phones; 50 GB OneDrive; connect to the internet every 30 days."
+source = "https://www.musashino-u.ac.jp/student-life/learning/info_tech/"
+checked = 2027-01-02
+found_by = "script"

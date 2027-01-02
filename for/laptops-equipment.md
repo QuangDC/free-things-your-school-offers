@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-733 offers · 613 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+740 offers · 620 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 454 schools
 
@@ -599,9 +599,10 @@
 - **Universität Bielefeld**: [MEDiS laptop first aid (Erste Hilfe für Laptops)](https://www.uni-bielefeld.de/einrichtungen/bits/index.xml) 🤖
 - **Universität Köln**: [Laptop Loan (Laptopverleih - Computer ReUse)](https://itcc.uni-koeln.de/services/accounts-kommunikation/accounts/studierenden-account/ueberblick-angebote) 🤖
 
-## Hungary · 1 school
+## Hungary · 2 schools
 
 - **Corvinus University of Budapest**: [Student computer labs (free use)](https://www.uni-corvinus.hu/main-page/life-at-corvinus/it-services/student-services/?lang=en) 🤖
+- **Semmelweis University**: [Laptop loan](https://lib.semmelweis.hu/laptop_kolcsonzes) 🤖
 
 ## India · 1 school
 
@@ -621,20 +622,26 @@
 
 - **Academy of Fine Arts, Florence**: [C-Pen Exam Reader](https://www.accademia.firenze.it/it/studenti-2/studenti-dsa) 🤖
 
-## Japan · 13 schools
+## Japan · 19 schools
 
+- **Daito Bunka University**: [Laptop loan](https://www.daito.ac.jp/itc/support/details_00052.html) 🤖
 - **Edogawa University**: [Laptops for students (ノートパソコンの無償貸与)](https://www.edogawa-u.ac.jp/zaigakusei/network/pc/) 🤖
 - **Institute of Advanced Media Arts and Sciences**: [Laptops for students (ノートPC)](https://www.iamas.ac.jp/facility/) 🤖
+- **Japan Women's University**: [Laptop and device loan](https://www5.jwu.ac.jp/institution/mediac/04rental_service.html) 🤖
+- **Kagoshima University**: [Laptop and projector loan](https://www.lib.kagoshima-u.ac.jp/ja/service/facility-computer) 🤖
 - **Kaishi Professional University**: [Makerspace (KAISHI LAB)](https://kaishi-pu.ac.jp/kaishi-lab/) 🤖
 - **Kitami Institute of Technology**: [Laptops for students (ノートパソコン貸与)](https://www.kitami-it.ac.jp/campuslife/kyouikukatei/byod/) 🤖
 - **Kyushu Dental University**: [Laptop loan for remote classes (遠隔授業のためのパソコン無償貸与制度)](https://www.kyu-dent.ac.jp/campuslife/expenses/) 🤖
 - **Matsumoto University**: [Laptops for students](http://www.matsumoto-u.ac.jp/introduction/support/information/) 🤖
+- **Meijo University**: [Laptop loan](https://www.meijo-u.ac.jp/campus/info/pc.html) 🤖
 - **Musashino Academia Musicae**: [Instrument & practice room loan (楽器・練習室の貸し出し)](https://www.musashino-music.ac.jp/students/rental/) 🤖
 - **Nagoya Institute of Technology**: [Loan of assistive devices (Roger NeckLoop)](https://www.nitech.ac.jp/campus/counsel/all_rental.html) 🤖
 - **Nagoya University of Commerce and Business**: [MacBook Neo](https://www.nucba.ac.jp/it/it.html) 🤖
 - **Niigata University of International and Information Studies**: [Laptop for freshmen (ノートパソコン無償配布)](https://www.nuis.ac.jp/student-support/) 🤖
 - **Ochanomizu Women's University**: [Long-term Windows laptop loan](https://www.cc.ocha.ac.jp/index.html) 🤖
+- **Ritsumeikan Asia Pacific University**: [Laptop loan](https://www.apu.ac.jp/academic/system/basic_support/) 🤖
 - **Tottori University of Environmental Studies**: [Replacement laptop loan (学生用代替パソコン)](http://www.kankyo-u.ac.jp/about/media/) 🤖
+- **Tsuda University**: [Laptop loan](https://c-center.tsuda.ac.jp/user-guide/rental) 🤖
 - **Yamanashi Eiwa College**: [Laptops for students (無償貸与)](https://www.yamanashi-eiwa.ac.jp/u_graduate/support/) 🤖
 
 ## Mexico · 1 school

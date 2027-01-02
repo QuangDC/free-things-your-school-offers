@@ -1,0 +1,26 @@
+name = "Daito Bunka University"
+local_name = "大東文化大学"
+country = "JP"
+website = "https://www.daito.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Latest Word, Excel and other Microsoft apps on your own computers and tablets, free until you graduate."
+who = "Enrolled students"
+how = "Sign in at m365.cloud.microsoft/apps/ with your university account to install."
+limits = "Up to 5 devices; 300 GB OneDrive; internet check every 30 days; Chromebooks not supported."
+source = "https://www.daito.ac.jp/itc/service/details_00036.html"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop loan"
+category = "hardware"
+summary = "Short-term (up to 1 month, Windows or MacBook Pro) and same-day (Windows) laptop loans at Itabashi and Higashimatsuyama campuses."
+who = "Daito Bunka University students with student ID"
+how = "Apply at the Information Center office (Itabashi requires an application form; Higashimatsuyama needs student ID only)."
+limits = "Up to 1 month (short-term) or 1 day (same-day); in-person counter only, no phone or email booking."
+source = "https://www.daito.ac.jp/itc/support/details_00052.html"
+checked = 2027-01-02
+found_by = "script"

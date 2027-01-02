@@ -1,0 +1,15 @@
+name = "Wakayama University"
+local_name = "和歌山大学"
+country = "JP"
+website = "http://www.wakayama-u.ac.jp"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and the other Microsoft 365 apps, free while you study."
+who = "Enrolled students and staff"
+how = "Sign in to the Microsoft 365 My Account page to install."
+limits = "Up to 5 personal devices (no shared PCs); connect to the internet every 30 days."
+source = "https://www.wakayama-u.ac.jp/aic/service/365/proplus.html"
+checked = 2027-01-02
+found_by = "script"

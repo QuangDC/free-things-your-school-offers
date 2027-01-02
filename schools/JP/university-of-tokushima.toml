@@ -1,0 +1,14 @@
+name = "University of Tokushima"
+local_name = "徳島大学"
+country = "JP"
+website = "http://www.tokushima-u.ac.jp"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling by licensed psychologists at the Josanjima and Kuramoto campuses, plus a walk-in rest space."
+who = "Students and staff"
+how = "Book an appointment for counselling at the General Consultation Room (walk-in for the free space)."
+source = "https://www.tokushima-u.ac.jp/hscc/consultation/"
+checked = 2027-01-02
+found_by = "script"

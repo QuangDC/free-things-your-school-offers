@@ -1,0 +1,14 @@
+name = "Gifu University"
+local_name = "岐阜大学"
+country = "JP"
+website = "https://www.gifu-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free latest Microsoft Office to install on personal PCs for regular undergraduate and graduate students."
+who = "Regular undergraduate and graduate students"
+how = "Follow the Information and Multimedia Center guide to install with your university account."
+source = "https://www.imc.gifu-u.ac.jp/service/blanketlicense/msoffice365.html"
+checked = 2027-01-02
+found_by = "script"

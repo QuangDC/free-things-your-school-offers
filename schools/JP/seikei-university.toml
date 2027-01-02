@@ -1,0 +1,25 @@
+name = "Seikei University"
+local_name = "成蹊大学"
+country = "JP"
+website = "http://www.seikei.ac.jp/university/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Office online, Microsoft 365 Apps for personal PCs, and 1 TB OneDrive storage."
+who = "Enrolled students and staff"
+how = "Access via SEIKEI PORTAL using your university account."
+limits = "Up to 5 PCs/Macs, 5 tablets, and 5 phones; 1 TB OneDrive; Teams is staff only."
+source = "https://www.seikei.ac.jp/university/sched/guide/microsoft365/microsoft365.html"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling and campus clinic"
+category = "health"
+summary = "Student Support Center counselling plus the campus health room for first aid, health checks, health advice, and counselling by a clinical psychologist."
+who = "Seikei University students"
+how = "Visit the Student Support Center or the University Health Room."
+source = "https://www.seikei.ac.jp/university/campuslife/support.html"
+checked = 2027-01-02
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Japan
 
-**394 offers · 254 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
+**452 offers · 291 schools** · [All countries](../README.md) · [Add your school](../CONTRIBUTING.md)
 
 Press a school to see what it offers, sorted by field of study.
 
@@ -13,6 +13,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Aichi University](JP/aichi-university.md)** · 1 offer
 - **[Aichi University of Education](JP/aichi-university-of-education.md)** (愛知教育大学) · 1 offer
 - **[Akamon College of Sendai](JP/akamon-college-of-sendai.md)** (仙台赤門短期大学) · 1 offer
+- **[Akita University](JP/akita-university.md)** (秋田大学) · 1 offer
 - **[Ashikaga Institute of Technology](JP/ashikaga-institute-of-technology.md)** (足利大学) · 2 offers
 - **[Baika Women's University](JP/baika-women-s-university.md)** (梅花女子大学) · 4 offers, 3 software and subscriptions
 - **[Bunka Gakuen University](JP/bunka-gakuen-university.md)** (文化学園大学) · 1 offer
@@ -28,9 +29,11 @@ Press a school to see what it offers, sorted by field of study.
 - **[Chuo University](JP/chuo-university.md)** (中央大学) · 2 offers, 1 software and subscriptions
 - **[Daido University](JP/daido-university.md)** (大同大学) · 2 offers, 2 software and subscriptions
 - **[Daiichi Institute of Technology](JP/daiichi-institute-of-technology.md)** · 1 offer
+- **[Daito Bunka University](JP/daito-bunka-university.md)** (大東文化大学) · 2 offers, 1 software and subscriptions
 - **[Digital Hollywood University](JP/digital-hollywood-university.md)** (デジタルハリウッド大学) · 3 offers, 3 software and subscriptions
 - **[Edogawa University](JP/edogawa-university.md)** (江戸川大学) · 2 offers, 1 software and subscriptions
 - **[Ehime Prefectural University of Health Science](JP/ehime-prefectural-university-of-health-science.md)** (愛媛県立医療技術大学) · 1 offer
+- **[Ehime University](JP/ehime-university.md)** (愛媛大学) · 1 offer, 1 software and subscriptions
 - **[Fuji University](JP/fuji-university.md)** (富士大学) · 3 offers
 - **[Fuji Women's University](JP/fuji-women-s-university.md)** (藤女子大学) · 1 offer
 - **[Fukui University of Technology](JP/fukui-university-of-technology.md)** (福井工業大学) · 1 offer
@@ -44,6 +47,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Gakushuin University](JP/gakushuin-university.md)** (学習院大学) · 1 offer
 - **[Gifu College of Nursing](JP/gifu-college-of-nursing.md)** (岐阜県立看護大学) · 1 offer
 - **[Gifu Shotoku Gakuen University](JP/gifu-shotoku-gakuen-university.md)** (岐阜聖徳学園大学) · 3 offers, 1 software and subscriptions
+- **[Gifu University](JP/gifu-university.md)** (岐阜大学) · 1 offer, 1 software and subscriptions
 - **[Globiz Professional University](JP/globiz-professional-university.md)** (グローバルBiz専門職大学) · 1 offer
 - **[Gumma Paz University](JP/gumma-paz-university.md)** (群馬パース大学) · 1 offer
 - **[Gunma Mirai University](JP/gunma-mirai-university.md)** (ぐんま未来大学) · 1 offer
@@ -54,10 +58,13 @@ Press a school to see what it offers, sorted by field of study.
 - **[Hannan University](JP/hannan-university.md)** · 1 offer, 1 software and subscriptions
 - **[Health Science University](JP/health-science-university.md)** (健康科学大学) · 1 offer
 - **[Health Sciences University of Hokkaido](JP/health-sciences-university-of-hokkaido.md)** (北海道医療大学) · 1 offer
+- **[Hirosaki University](JP/hirosaki-university.md)** (弘前大学) · 1 offer
 - **[Hiroshima Bunkyo University](JP/hiroshima-bunkyo-university.md)** (広島文教大学) · 1 offer, 1 software and subscriptions
 - **[Hiroshima International University](JP/hiroshima-international-university.md)** (広島国際大学) · 3 offers, 1 software and subscriptions
+- **[Hiroshima University](JP/hiroshima-university.md)** (広島大学) · 2 offers, 2 software and subscriptions
 - **[Hiroshima University of Economics](JP/hiroshima-university-of-economics.md)** · 1 offer
 - **[Hitotsubashi University](JP/hitotsubashi-university.md)** (一橋大学) · 1 offer
+- **[Hokkaido University](JP/hokkaido-university.md)** (北海道大学) · 2 offers, 1 software and subscriptions
 - **[Hokuriku Gakuin University](JP/hokuriku-gakuin-university.md)** (北陸学院大学) · 1 offer
 - **[Hokusei Gakuen University](JP/hokusei-gakuen-university.md)** (北星学園大学) · 1 offer
 - **[Hosei University](JP/hosei-university.md)** · 2 offers
@@ -70,16 +77,21 @@ Press a school to see what it offers, sorted by field of study.
 - **[International University of Health and Welfare](JP/international-university-of-health-and-welfare.md)** (国際医療福祉大学) · 1 offer
 - **[International University of Japan](JP/international-university-of-japan.md)** (国際大学) · 2 offers
 - **[Iwate Prefectural University](JP/iwate-prefectural-university.md)** (岩手県立大学) · 2 offers, 2 software and subscriptions
+- **[Iwate University](JP/iwate-university.md)** (岩手大学) · 1 offer
 - **[J. F. Oberlin University](JP/j-f-oberlin-university.md)** (桜美林大学) · 2 offers
 - **[Japan Institute of the Moving Image](JP/japan-institute-of-the-moving-image.md)** (日本映画大学) · 1 offer
 - **[Japan Lutheran College](JP/japan-lutheran-college.md)** (ルーテル学院大学) · 1 offer
+- **[Japan Women's University](JP/japan-women-s-university.md)** (日本女子大学) · 2 offers, 1 software and subscriptions
 - **[Japanese Red Cross College of Nursing](JP/japanese-red-cross-college-of-nursing.md)** (日本赤十字看護大学) · 1 offer, 1 software and subscriptions
 - **[Jikei University School of Medicine](JP/jikei-university-school-of-medicine.md)** (東京慈恵会医科大学) · 1 offer
 - **[Jin-ai Women's College](JP/jin-ai-women-s-college.md)** (仁愛女子短期大学) · 1 offer
 - **[Jumonji University](JP/jumonji-university.md)** (十文字学園女子大学) · 1 offer, 1 software and subscriptions
+- **[Kagawa University](JP/kagawa-university.md)** (香川大学) · 2 offers, 1 software and subscriptions
+- **[Kagoshima University](JP/kagoshima-university.md)** (鹿児島大学) · 3 offers, 2 software and subscriptions
 - **[Kaishi Professional University](JP/kaishi-professional-university.md)** (開志専門職大学) · 1 offer
 - **[Kanagawa Institute of Technology](JP/kanagawa-institute-of-technology.md)** (神奈川工科大学) · 1 offer
 - **[Kanagawa University](JP/kanagawa-university.md)** (神奈川大学) · 1 offer, 1 software and subscriptions
+- **[Kanazawa University](JP/kanazawa-university.md)** (金沢大学) · 2 offers, 1 software and subscriptions
 - **[Kansai University of International Studies](JP/kansai-university-of-international-studies.md)** (関西国際大学) · 1 offer
 - **[Kansai Women's College](JP/kansai-women-s-college.md)** (関西女子短期大学) · 1 offer, 1 software and subscriptions
 - **[Kanto Gakuin University](JP/kanto-gakuin-university.md)** (関東学院大学) · 1 offer
@@ -95,11 +107,14 @@ Press a school to see what it offers, sorted by field of study.
 - **[Kobe Gakuin University](JP/kobe-gakuin-university.md)** (神戸学院大学) · 2 offers, 1 software and subscriptions
 - **[Kobe Shinwa University](JP/kobe-shinwa-university.md)** (神戸親和大学) · 1 offer, 1 software and subscriptions
 - **[Kochi Professional University of Rehabilitation](JP/kochi-professional-university-of-rehabilitation.md)** (高知リハビリテーション専門職大学) · 1 offer
+- **[Kochi University of Technology](JP/kochi-university-of-technology.md)** (高知工科大学) · 1 offer
 - **[Kogakkan University](JP/kogakkan-university.md)** (皇學館大学) · 1 offer
+- **[Kogakuin University](JP/kogakuin-university.md)** (工学院大学) · 3 offers, 2 software and subscriptions
 - **[Kokugakuin University Hokkaido Junior College](JP/kokugakuin-university-hokkaido-junior-college.md)** (國學院大學北海道短期大学部) · 1 offer
 - **[Komazawa University](JP/komazawa-university.md)** · 2 offers
 - **[Komazawa Women's University](JP/komazawa-women-s-university.md)** (駒沢女子大学) · 1 offer, 1 software and subscriptions
 - **[Konan University](JP/konan-university.md)** (甲南大学) · 2 offers, 2 software and subscriptions
+- **[Kumamoto University](JP/kumamoto-university.md)** (熊本大学) · 2 offers, 1 software and subscriptions
 - **[Kurashiki University of Science and the Arts](JP/kurashiki-university-of-science-and-the-arts.md)** (倉敷芸術科学大学) · 1 offer
 - **[Kure National College of Technology](JP/kure-national-college-of-technology.md)** (呉工業高等専門学校) · 1 offer, 1 software and subscriptions
 - **[Kwansei Gakuin University](JP/kwansei-gakuin-university.md)** · 16 offers, 9 software and subscriptions
@@ -112,6 +127,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Kyoto Prefectural University](JP/kyoto-prefectural-university.md)** (京都府立大学) · 1 offer
 - **[Kyoto Prefectural University of Medicine](JP/kyoto-prefectural-university-of-medicine.md)** (京都府立医科大学) · 1 offer
 - **[Kyoto Saga University of Arts](JP/kyoto-saga-university-of-arts.md)** (嵯峨美術大学) · 1 offer
+- **[Kyoto Sangyo University](JP/kyoto-sangyo-university.md)** (京都産業大学) · 1 offer, 1 software and subscriptions
 - **[Kyoto Seika University](JP/kyoto-seika-university.md)** (京都精華大学) · 3 offers, 2 software and subscriptions
 - **[Kyoto Tachibana University](JP/kyoto-tachibana-university.md)** (京都橘大学) · 1 offer
 - **[Kyoto University](JP/kyoto-university.md)** (京都大学) · 1 offer
@@ -119,19 +135,25 @@ Press a school to see what it offers, sorted by field of study.
 - **[Kyoto University of Foreign Studies](JP/kyoto-university-of-foreign-studies.md)** (京都外国語大学) · 2 offers
 - **[Kyushu Dental University](JP/kyushu-dental-university.md)** (九州歯科大学) · 1 offer
 - **[Kyushu International University](JP/kyushu-international-university.md)** (九州国際大学) · 1 offer
+- **[Kyushu University](JP/kyushu-university.md)** (九州大学) · 3 offers, 3 software and subscriptions
 - **[Matsumoto University](JP/matsumoto-university.md)** (松本大学) · 2 offers, 1 software and subscriptions
 - **[Meiji Pharmaceutical University](JP/meiji-pharmaceutical-university.md)** · 1 offer
 - **[Meiji University](JP/meiji-university.md)** · 5 offers, 3 software and subscriptions
 - **[Meiji University of Integrative Medicine](JP/meiji-university-of-integrative-medicine.md)** (明治国際医療大学) · 1 offer, 1 software and subscriptions
+- **[Meijo University](JP/meijo-university.md)** (名城大学) · 1 offer
 - **[Meikai University](JP/meikai-university.md)** (明海大学) · 2 offers
 - **[Meio University](JP/meio-university.md)** (名桜大学) · 1 offer
 - **[Meirin College](JP/meirin-college.md)** (明倫短期大学) · 1 offer
 - **[Mejiro University](JP/mejiro-university.md)** (目白大学) · 3 offers, 1 software and subscriptions
+- **[Mie University](JP/mie-university.md)** (三重大学) · 1 offer, 1 software and subscriptions
 - **[Mimasaka University](JP/mimasaka-university.md)** (美作大学) · 1 offer
 - **[Miyagi Gakuin Women's University](JP/miyagi-gakuin-women-s-university.md)** (宮城学院女子大学) · 1 offer
 - **[Morinomiya University of Medical Sciences](JP/morinomiya-university-of-medical-sciences.md)** (森ノ宮医療大学) · 1 offer, 1 software and subscriptions
+- **[Musashi University](JP/musashi-university.md)** (武蔵大学) · 1 offer, 1 software and subscriptions
 - **[Musashino Academia Musicae](JP/musashino-academia-musicae.md)** · 4 offers
+- **[Musashino University](JP/musashino-university.md)** (武蔵野大学) · 1 offer, 1 software and subscriptions
 - **[Nagano University](JP/nagano-university.md)** (長野大学) · 1 offer
+- **[Nagasaki University](JP/nagasaki-university.md)** (長崎大学) · 1 offer, 1 software and subscriptions
 - **[Nagoya City University](JP/nagoya-city-university.md)** (名古屋市立大学) · 3 offers, 1 software and subscriptions
 - **[Nagoya Institute of Technology](JP/nagoya-institute-of-technology.md)** (名古屋工業大学) · 3 offers
 - **[Nagoya University](JP/nagoya-university.md)** · 1 offer
@@ -140,6 +162,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Nagoya University of Economics](JP/nagoya-university-of-economics.md)** (名古屋経済大学) · 3 offers, 2 software and subscriptions
 - **[Nagoya University of Foreign Studies](JP/nagoya-university-of-foreign-studies.md)** (名古屋外国語大学) · 1 offer
 - **[Nakamura Gakuen University](JP/nakamura-gakuen-university.md)** (中村学園大学) · 2 offers
+- **[Nanzan University](JP/nanzan-university.md)** (南山大学) · 3 offers, 2 software and subscriptions
 - **[Nara Institute of Science and Technology](JP/nara-institute-of-science-and-technology.md)** (奈良先端科学技術大学院大学) · 1 offer
 - **[Nara Medical University](JP/nara-medical-university.md)** (奈良県立医科大学) · 1 offer
 - **[Naragakuen University](JP/naragakuen-university.md)** · 1 offer
@@ -177,6 +200,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Professional College of Arts and Tourism](JP/professional-college-of-arts-and-tourism.md)** (芸術文化観光専門職大学) · 1 offer
 - **[Professional University of Information and Management for Innovation](JP/professional-university-of-information-and-management-for-innovation.md)** (情報経営イノベーション専門職大学) · 1 offer
 - **[Reitaku University](JP/reitaku-university.md)** (麗澤大学) · 6 offers, 4 software and subscriptions
+- **[Ritsumeikan Asia Pacific University](JP/ritsumeikan-asia-pacific-university.md)** (立命館アジア太平洋大学) · 5 offers, 2 software and subscriptions
 - **[Saga University](JP/saga-university.md)** (佐賀大学) · 5 offers, 5 software and subscriptions
 - **[Saitama Prefectural University](JP/saitama-prefectural-university.md)** (埼玉県立大学) · 1 offer, 1 software and subscriptions
 - **[Saku University](JP/saku-university.md)** (佐久大学) · 1 offer
@@ -184,6 +208,7 @@ Press a school to see what it offers, sorted by field of study.
 - **[Sapporo Gakuin University](JP/sapporo-gakuin-university.md)** (札幌学院大学) · 1 offer
 - **[Sapporo University](JP/sapporo-university.md)** · 1 offer
 - **[Seijo University](JP/seijo-university.md)** (成城大学) · 2 offers
+- **[Seikei University](JP/seikei-university.md)** (成蹊大学) · 2 offers, 1 software and subscriptions
 - **[Seirei Christopher University](JP/seirei-christopher-university.md)** (聖隷クリストファー大学) · 1 offer, 1 software and subscriptions
 - **[Seiwa Gakuen College](JP/seiwa-gakuen-college.md)** (聖和学園短期大学) · 1 offer
 - **[Sendai Shirayuri Women's College](JP/sendai-shirayuri-women-s-college.md)** (仙台白百合女子大学) · 1 offer
@@ -192,10 +217,12 @@ Press a school to see what it offers, sorted by field of study.
 - **[Setouchi Vocational College of Tourism](JP/setouchi-vocational-college-of-tourism.md)** (せとうち観光専門職短期大学) · 2 offers
 - **[Setsunan University](JP/setsunan-university.md)** (摂南大学) · 1 offer
 - **[Shibaura Institute of Technology](JP/shibaura-institute-of-technology.md)** · 2 offers
+- **[Shiga University](JP/shiga-university.md)** (滋賀大学) · 1 offer
 - **[Shikoku University](JP/shikoku-university.md)** (四国大学) · 1 offer
 - **[Shiraume Gakuen College](JP/shiraume-gakuen-college.md)** (白梅学園大学) · 1 offer, 1 software and subscriptions
 - **[Shizuoka Eiwa Gakuin University](JP/shizuoka-eiwa-gakuin-university.md)** (静岡英和学院大学) · 2 offers
 - **[Shizuoka Sangyo University](JP/shizuoka-sangyo-university.md)** (静岡産業大学) · 1 offer, 1 software and subscriptions
+- **[Shizuoka University](JP/shizuoka-university.md)** (静岡大学) · 1 offer
 - **[Shizuoka University of Art and Culture](JP/shizuoka-university-of-art-and-culture.md)** (静岡文化芸術大学) · 1 offer
 - **[Shizuoka University of Welfare](JP/shizuoka-university-of-welfare.md)** (静岡福祉大学) · 1 offer, 1 software and subscriptions
 - **[Shohoku College](JP/shohoku-college.md)** (湘北短期大学) · 1 offer, 1 software and subscriptions
@@ -226,28 +253,38 @@ Press a school to see what it offers, sorted by field of study.
 - **[The University of Tokyo](JP/the-university-of-tokyo.md)** (東京大学) · 4 offers, 3 software and subscriptions
 - **[Toho College of Music](JP/toho-college-of-music.md)** (東邦音楽大学) · 2 offers
 - **[Tohoku Fukushi University](JP/tohoku-fukushi-university.md)** (東北福祉大学) · 1 offer
+- **[Tohoku Gakuin University](JP/tohoku-gakuin-university.md)** (東北学院大学) · 1 offer
 - **[Tohoku Seikatsu Bunka College](JP/tohoku-seikatsu-bunka-college.md)** (東北生活文化大学) · 1 offer
 - **[Tohoku University](JP/tohoku-university.md)** · 1 offer
 - **[Toin University of Yokohama](JP/toin-university-of-yokohama.md)** (桐蔭横浜大学) · 1 offer
 - **[Tokiwa University](JP/tokiwa-university.md)** (常磐大学) · 1 offer
 - **[Tokyo Ariake University of Medical and Health Sciences](JP/tokyo-ariake-university-of-medical-and-health-sciences.md)** (東京有明医療大学) · 1 offer
+- **[Tokyo City University](JP/tokyo-city-university.md)** (東京都市大学) · 1 offer, 1 software and subscriptions
 - **[Tokyo Denki University](JP/tokyo-denki-university.md)** (東京電機大学) · 1 offer, 1 software and subscriptions
 - **[Tokyo Management University](JP/tokyo-management-university.md)** (東京経営大学) · 1 offer
+- **[Tokyo Metropolitan University](JP/tokyo-metropolitan-university.md)** (東京都立大学) · 1 offer, 1 software and subscriptions
 - **[Tokyo Polytechnic University](JP/tokyo-polytechnic-university.md)** · 1 offer, 1 software and subscriptions
 - **[Tokyo Seitoku University](JP/tokyo-seitoku-university.md)** (東京成徳大学) · 1 offer
 - **[Tokyo University of Foreign Studies](JP/tokyo-university-of-foreign-studies.md)** · 1 offer
 - **[Tokyo University of Marine Science and Technology](JP/tokyo-university-of-marine-science-and-technology.md)** (東京海洋大学) · 2 offers
 - **[Tokyo University of the Arts](JP/tokyo-university-of-the-arts.md)** · 1 offer, 1 software and subscriptions
+- **[Tottori University](JP/tottori-university.md)** (鳥取大学) · 1 offer
 - **[Tottori University of Environmental Studies](JP/tottori-university-of-environmental-studies.md)** (公立鳥取環境大学) · 1 offer
 - **[Toyama National College of Technology](JP/toyama-national-college-of-technology.md)** (富山高等専門学校) · 1 offer
 - **[Toyama University of International Studies](JP/toyama-university-of-international-studies.md)** (富山国際大学) · 3 offers, 1 software and subscriptions
 - **[Toyohashi University of Technology](JP/toyohashi-university-of-technology.md)** (豊橋技術科学大学) · 1 offer
+- **[Tsuda University](JP/tsuda-university.md)** (津田塾大学) · 1 offer
 - **[Tsukuba International University](JP/tsukuba-international-university.md)** (つくば国際大学) · 1 offer
+- **[University of Aizu](JP/university-of-aizu.md)** (会津大学) · 1 offer
 - **[University of Fukui](JP/university-of-fukui.md)** (福井大学) · 1 offer
+- **[University of Miyazaki](JP/university-of-miyazaki.md)** (宮崎大学) · 2 offers, 1 software and subscriptions
 - **[University of Niigata Prefecture](JP/university-of-niigata-prefecture.md)** (新潟県立大学) · 1 offer, 1 software and subscriptions
 - **[University of the Ryukyus](JP/university-of-the-ryukyus.md)** (琉球大学) · 2 offers, 2 software and subscriptions
 - **[University of the Sacred Heart Tokyo](JP/university-of-the-sacred-heart-tokyo.md)** (聖心女子大学) · 1 offer
+- **[University of Tokushima](JP/university-of-tokushima.md)** (徳島大学) · 1 offer
+- **[University of Tsukuba](JP/university-of-tsukuba.md)** (筑波大学) · 1 offer, 1 software and subscriptions
 - **[Urawa University](JP/urawa-university.md)** (浦和大学) · 1 offer
+- **[Wakayama University](JP/wakayama-university.md)** (和歌山大学) · 1 offer, 1 software and subscriptions
 - **[Wako University](JP/wako-university.md)** · 3 offers, 2 software and subscriptions
 - **[Yamagata Prefectural Yonezawa University of Nutrition Sciences](JP/yamagata-prefectural-yonezawa-university-of-nutrition-sciences.md)** (山形県立米沢栄養大学) · 1 offer
 - **[Yamagata University](JP/yamagata-university.md)** · 2 offers

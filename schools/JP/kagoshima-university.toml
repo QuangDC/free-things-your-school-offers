@@ -1,0 +1,37 @@
+name = "Kagoshima University"
+local_name = "鹿児島大学"
+country = "JP"
+website = "https://www.kagoshima-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Apps (Word, Excel, PowerPoint, Outlook, Access/Publisher on Windows), Teams, and 100 GB OneDrive."
+who = "Enrolled students with a kadai email address"
+how = "Sign in at portal.office.com/OLS/MySoftware.aspx to download and install."
+limits = "Personal devices only; up to 5 PCs/Macs, 5 tablets, and 5 phones; 100 GB OneDrive."
+source = "https://www.cc.kagoshima-u.ac.jp/service/sw/o365/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Mathematica, ChemDraw, ArcGIS Pro and MATLAB"
+category = "software"
+summary = "Mathematica, ChemDraw Professional, ArcGIS Pro, and MATLAB available via the university software distribution service."
+who = "Students and staff"
+how = "Log in with your Kagoshima University ID on campus to apply and download via the software distribution service."
+limits = "Mathematica and ChemDraw on personal PCs (off-campus OK); ArcGIS Pro on personal Windows PCs; MATLAB on campus network only."
+source = "https://www.cc.kagoshima-u.ac.jp/service/sw/sws/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop and projector loan"
+category = "hardware"
+summary = "Borrow a laptop, projector, or screen from the library counter for in-library use with campus wired/wireless network access."
+who = "Students and staff with ID card"
+how = "Bring your student ID to the counter at Central, Sakuragaoka, or Fisheries library to borrow."
+limits = "In-library use only; cannot be taken outside"
+source = "https://www.lib.kagoshima-u.ac.jp/ja/service/facility-computer"
+checked = 2027-01-02
+found_by = "script"

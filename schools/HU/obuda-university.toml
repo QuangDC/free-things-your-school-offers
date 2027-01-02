@@ -1,0 +1,15 @@
+name = "Óbuda University"
+local_name = "Óbudai Egyetem"
+country = "HU"
+website = "https://www.uni-obuda.hu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free confidential individual counselling with university psychologists, in person or online via Microsoft Teams."
+who = "Óbuda University students"
+how = "Book directly with the university psychologists listed on the mental health counselling page."
+limits = "Up to 12 sessions of 50 minutes during studies."
+source = "https://uni-obuda.hu/mentalhigienes-tanacsadas-treningek/"
+checked = 2027-01-02
+found_by = "script"

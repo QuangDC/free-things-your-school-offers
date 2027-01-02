@@ -34,3 +34,13 @@ limits = "Only during active enrolment or employment."
 source = "https://it.uni-mate.hu/microsoft-365-application"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB, Simulink, and nearly 100 toolboxes for download or online use on university and personal computers."
+who = "All MATE students, teachers, and researchers"
+how = "Sign in through the MATE MathWorks portal using the Registration and Download tabs on it.uni-mate.hu/en/matlab."
+source = "https://it.uni-mate.hu/en/matlab"
+checked = 2027-01-02
+found_by = "script"

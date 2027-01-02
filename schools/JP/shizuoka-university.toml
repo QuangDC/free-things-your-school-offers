@@ -1,0 +1,15 @@
+name = "Shizuoka University"
+local_name = "静岡大学"
+country = "JP"
+website = "https://www.shizuoka.ac.jp/"
+
+[[offers]]
+name = "Health check"
+category = "health"
+summary = "Free periodic health checkup (X-ray, doctor exam, urine, blood pressure, liver/kidney, etc.) held annually at the Health Center."
+who = "Enrolled students"
+how = "Submit the student health checkup form to the Shizuoka or Hamamatsu Health Center office during the checkup period."
+limits = "Once a year."
+source = "https://www.suoic.shizuoka.ac.jp/international/medical-insurance/"
+checked = 2027-01-02
+found_by = "script"

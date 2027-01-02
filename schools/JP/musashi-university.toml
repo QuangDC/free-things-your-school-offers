@@ -1,0 +1,15 @@
+name = "Musashi University"
+local_name = "武蔵大学"
+country = "JP"
+website = "http://www.musashi.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and the other Microsoft 365 apps, free from the day you enrol."
+who = "Enrolled Musashi University students"
+how = "Follow the university MLC IT setup guide."
+limits = "Chromebooks not supported."
+source = "https://www.musashi.ac.jp/for_internal/MLC_info.html"
+checked = 2027-01-02
+found_by = "script"

@@ -13,3 +13,13 @@ limits = "Listed for Faculty of Humanities (BTK) students."
 source = "https://btk.kre.hu/1586-kihez-fordulhatok-uj-online-kiadvanyunk-az-ingyenes-egyetemi-tanacsadasi-es-tamogato-szolgaltatasokrol"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 web and desktop Office apps (Word, Excel, PowerPoint, OneDrive, Teams, Outlook)."
+who = "Active KRE students"
+how = "Sign in with your @kre.hu Neptun account on portal.office.com or microsoft365.com and set up MFA."
+source = "https://portal.kre.hu/hallgatoknak/moodle-teams-microsoft-eduid"
+checked = 2027-01-02
+found_by = "script"

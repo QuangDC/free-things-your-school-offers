@@ -1,0 +1,15 @@
+name = "University of Aizu"
+local_name = "会津大学"
+country = "JP"
+website = "https://u-aizu.ac.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling by qualified psychologists in person, by email, by phone, or via Zoom."
+who = "Undergraduate and graduate students (including on leave)"
+how = "Reserve by email, phone, or in person at the Student Counseling Room (walk-ins welcome if unbooked)."
+limits = "Reservation preferred; in Japanese in principle."
+source = "https://u-aizu.ac.jp/campus/support/sco/"
+checked = 2027-01-02
+found_by = "script"

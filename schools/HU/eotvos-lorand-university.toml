@@ -24,3 +24,13 @@ limits = "Confidential support."
 source = "https://www.elte.hu/en/life-management/counseling-center"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB, Simulink, and 110+ toolboxes for university and personal computers, online or offline."
+who = "All ELTE students, instructors, and researchers"
+how = "Register at ELTE MathWorks portal and download MATLAB from szoftver.elte.hu."
+source = "https://iig.elte.hu/matlab-full-suite-campus-licenc"
+checked = 2027-01-02
+found_by = "script"

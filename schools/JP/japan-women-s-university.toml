@@ -1,0 +1,25 @@
+name = "Japan Women's University"
+local_name = "日本女子大学"
+country = "JP"
+website = "https://www.jwu.ac.jp/unv/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 cloud services including Outlook, Word, Excel, PowerPoint, and OneDrive for students."
+who = "Students and staff"
+how = "Follow the Media Center Microsoft 365 student guide."
+source = "https://www3.jwu.ac.jp/fc/public/office365/manual/index_st.html"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop and device loan"
+category = "hardware"
+summary = "Borrow laptops and peripherals from the Media Center for same-day use with your student ID."
+who = "Japan Women's University students with student ID"
+how = "Apply in person on the day at the Media Center."
+limits = "Return by closing time on the same day"
+source = "https://www5.jwu.ac.jp/institution/mediac/04rental_service.html"
+checked = 2027-01-02
+found_by = "script"

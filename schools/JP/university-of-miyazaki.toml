@@ -1,0 +1,24 @@
+name = "University of Miyazaki"
+local_name = "宮崎大学"
+country = "JP"
+website = "http://www.miyazaki-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 Apps, Teams, OneDrive, and student email (15 GB) available without application using a student MID account."
+who = "Students with a MID account"
+how = "Sign in with your university MID and student email address; no application needed."
+source = "https://www.cc.miyazaki-u.ac.jp/service/microsoft365.php"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free counselling at the Safety and Health Management Center for anxiety, stress, sleep, and relationship concerns."
+who = "Students and staff"
+how = "Visit or contact the Consultation Room at Kibana or Kiyotake campus."
+source = "https://www.miyazaki-u.ac.jp/anzen/about/guide/consultation/mental/"
+checked = 2027-01-02
+found_by = "script"

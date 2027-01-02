@@ -1,0 +1,36 @@
+name = "University of Pannonia"
+local_name = "Pannon Egyetem"
+country = "HU"
+website = "http://www.uni-pannon.hu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free full Microsoft Office suite (Word, Excel, PowerPoint, Teams) and 1 TB OneDrive storage."
+who = "All University of Pannonia students"
+how = "Download and sign in on multiple devices with your university account."
+limits = "1 TB OneDrive cloud storage."
+source = "https://felveteli.uni-pannon.hu/en/digital-goodies-premium-szoftverek-es-kedvezmenyek/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MeRSZ online library"
+category = "library"
+summary = "Full access to the MeRSZ collection of Hungarian reference books and textbooks."
+who = "University of Pannonia students"
+how = "Use directly on the university network, or from home using eduID or VPN authentication."
+source = "https://felveteli.uni-pannon.hu/en/digital-goodies-premium-szoftverek-es-kedvezmenyek/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free confidential counselling in person (Veszprém, Nagykanizsa, Zalaegerszeg) or online."
+who = "University of Pannonia students"
+how = "Apply via karrierkozpont.uni-pannon.hu/pszichologiai-tanacsadas."
+limits = "Up to 6+3 sessions of 45-50 minutes during studies; 10-12 week waitlist."
+source = "https://karrierkozpont.uni-pannon.hu/pszichologiai-tanacsadas"
+checked = 2027-01-02
+found_by = "script"

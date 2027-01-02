@@ -1,0 +1,15 @@
+name = "Mie University"
+local_name = "三重大学"
+country = "JP"
+website = "https://www.mie-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Access, OneNote and Outlook, free while you study."
+who = "All enrolled Mie University students"
+how = "Sign in to the university Microsoft 365 portal with your unified account."
+limits = "Up to 5 PCs, 5 tablets, and 5 phones."
+source = "https://www.cc.mie-u.ac.jp/cc/new_student.html"
+checked = 2027-01-02
+found_by = "script"

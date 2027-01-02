@@ -1,0 +1,15 @@
+name = "Ehime University"
+local_name = "愛媛大学"
+country = "JP"
+website = "http://www.ehime-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 Apps (Word, Excel, PowerPoint, Outlook, OneNote; Access and Publisher on Windows) for personal devices."
+who = "Students with an Ehime University account"
+how = "Follow the installation instructions on the CITE Microsoft 365 Apps page."
+limits = "Up to 5 PCs, 5 tablets, and 5 smartphones"
+source = "https://www.cite.ehime-u.ac.jp/it-service/microsoft365/microsoft365apps/"
+checked = 2027-01-02
+found_by = "script"

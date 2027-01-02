@@ -1,0 +1,15 @@
+name = "Tsuda University"
+local_name = "津田塾大学"
+country = "JP"
+website = "https://www.tsuda.ac.jp/"
+
+[[offers]]
+name = "Laptop loan"
+category = "hardware"
+summary = "Borrow a Windows laptop (50 units) or MacBook (50 units) from the Computer Center desk at South Building 2F."
+who = "Tsuda University students"
+how = "Pick up and return at the Computer Center Help Desk, South Building 2F."
+limits = "Same-day return in principle; for urgent or forgotten-PC needs (repair-period loan possible with repair receipt)."
+source = "https://c-center.tsuda.ac.jp/user-guide/rental"
+checked = 2027-01-02
+found_by = "script"

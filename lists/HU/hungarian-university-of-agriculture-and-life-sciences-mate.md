@@ -1,15 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Hungarian University of Agriculture and Life Sciences (MATE) (Magyar Agrár- és Élettudományi Egyetem)
 
-**3 offers** · [School website](https://www.uni-mate.hu/) · [All schools in Hungary](../HU.md) · [Edit this school](../../schools/HU/hungarian-university-of-agriculture-and-life-sciences-mate.toml)
+**4 offers** · [School website](https://www.uni-mate.hu/) · [All schools in Hungary](../HU.md) · [Edit this school](../../schools/HU/hungarian-university-of-agriculture-and-life-sciences-mate.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
-## Software and subscriptions · 1
+## Software and subscriptions · 2
 
-[Microsoft 365](https://it.uni-mate.hu/microsoft-365-application)
+[MATLAB](https://it.uni-mate.hu/en/matlab), [Microsoft 365](https://it.uni-mate.hu/microsoft-365-application)
 
 Details for each one are under its field below.
+
+## Engineering and architecture · 1
+
+- **[MATLAB](https://it.uni-mate.hu/en/matlab)**: MATLAB, Simulink, and nearly 100 toolboxes for download or online use on university and personal computers. Sign in through the MATE MathWorks portal using the Registration and Download tabs on it.uni-mate.hu/en/matlab. *For: All MATE students, teachers, and researchers.* Also for: Science, maths and data. Checked 2027-01-02 ❔ 🤖
 
 ## Papers, notes and storage · 1
 

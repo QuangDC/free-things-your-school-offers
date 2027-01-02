@@ -23,3 +23,25 @@ limits = "Online version only; EndNote desktop requires a separate license purch
 source = "https://lib.unideb.hu/en/reference-manager-softwares"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 web apps (Office Online), Teams, SharePoint, student email, and 100 GB OneDrive cloud storage."
+who = "All active University of Debrecen students"
+how = "Enable Office 365 access in your eduID profile and sign in at mailbox.unideb.hu."
+limits = "100 GB OneDrive storage."
+source = "https://mailbox.unideb.hu/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free and anonymous mental health consultation year-round through DEMEK."
+who = "University of Debrecen students"
+how = "Book an appointment via the online form on demek.unideb.hu."
+limits = "5 sessions per round, up to twice during studies."
+source = "https://demek.unideb.hu/mentalhigienes-konzultacios-szolgalat"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,25 @@
+name = "Kumamoto University"
+local_name = "熊本大学"
+country = "JP"
+website = "https://www.kumamoto-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook, OneDrive and Teams with your university account."
+who = "Students and staff"
+how = "Sign in to the Microsoft 365 portal with your university account."
+source = "https://www.cc.kumamoto-u.ac.jp/services/ms365/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential mental health consultations with doctors and certified public psychologists at the Health Care Center."
+who = "Kumamoto University students"
+how = "Book an appointment by phone or email with the Health Care Center."
+limits = "Reservation required"
+source = "https://www.kumamoto-u.ac.jp/daigakuseikatsu/hokensenta/kokoro"
+checked = 2027-01-02
+found_by = "script"

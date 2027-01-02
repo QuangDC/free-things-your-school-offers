@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-626 offers · 373 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+633 offers · 380 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -359,6 +359,14 @@
 
 - **Hong Kong Baptist University**: [MATLAB](https://ito.hkbu.edu.hk/services/software-licensing/matlab.html) 🤖
 
+## Hungary · 5 schools
+
+- **Budapest University of Technology and Economics**: [MATLAB](https://math.bme.hu/matlab) 🤖
+- **Eötvös Loránd University**: [MATLAB](https://iig.elte.hu/matlab-full-suite-campus-licenc) 🤖
+- **Hungarian University of Agriculture and Life Sciences (MATE)**: [MATLAB](https://it.uni-mate.hu/en/matlab) 🤖
+- **John von Neumann University**: [MATLAB](https://nje.hu/szolgaltatasok/informatikai-szolgaltatasok/matlab) 🤖
+- **University of Miskolc**: [MATLAB](https://www.uni-miskolc.hu/elet-a-campuson/digitalis-szolgaltatasok/tanulast-tamogato-szoftverek/matlab/) 🤖
+
 ## India · 3 schools
 
 - **Indian Institute of Technology, Delhi**: [ChemDraw Pro](https://library.iitd.ac.in/page/allresources/) 🤖
@@ -396,13 +404,15 @@
 - **University of Sannio**: [MATLAB online training courses](https://www.unisannio.it/it/studente/studente-iscritto/servizi) 🤖
 - **University of Urbino**: [MATLAB and Simulink](https://www.uniurb.it/ateneo/servizi-ict/utilita/matlab) 🤖
 
-## Japan · 7 schools
+## Japan · 9 schools
 
+- **Kagoshima University**: [Mathematica, ChemDraw, ArcGIS Pro and MATLAB](https://www.cc.kagoshima-u.ac.jp/service/sw/sws/) 🤖
 - **Kitami Institute of Technology**: [MATLAB](https://www.kitami-it.ac.jp/campuslife/kyouikukatei/byod/) 🤖
 - **Kwansei Gakuin University**: [SPSS Statistics](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖, [SPSS Amos](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖, [Maple](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖, [MATLAB](https://ict.kwansei.ac.jp/guide/site_license/2907510/) 🤖, [Stata](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖
 - **Meiji University**: [MATLAB](https://www.meiji.ac.jp/isc/matlab/index.html) 🤖
 - **Niigata University**: [MATLAB](https://www.cais.niigata-u.ac.jp/service/software/matlab/) 🤖
 - **Reitaku University**: [Stata](https://www.reitaku-u.ac.jp/campuslife/leader-seminar/?grid=sp_mn) 🤖, [MATLAB](https://www.reitaku-u.ac.jp/campuslife/leader-seminar/?grid=sp_mn) 🤖
+- **Ritsumeikan Asia Pacific University**: [MATLAB](https://www.apu.ac.jp/academic/system/basic_support/) 🤖
 - **Saga University**: [JMP](https://www.cc.saga-u.ac.jp/software-download) 🤖, [MATLAB](https://www.cc.saga-u.ac.jp/software-download) 🤖
 - **The University of Tokyo**: [MATLAB campus-wide licence](https://utelecon.adm.u-tokyo.ac.jp/en/matlab/), [Stata/SE via Remote Windows Environment](https://utelecon.adm.u-tokyo.ac.jp/en/eccs/vdi-windows/) 🤖
 

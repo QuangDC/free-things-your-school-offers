@@ -1,0 +1,15 @@
+name = "Széchenyi István University"
+local_name = "Széchenyi István Egyetem"
+country = "HU"
+website = "http://uni.sze.hu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps, email and OneDrive cloud storage."
+who = "All Széchenyi István University students"
+how = "Register at user.sze.hu with your Neptun code and Neptun email address (SZE University Card required)."
+limits = "Up to 5 computers and 5 mobile devices; 5 GB for OneDrive and email together."
+source = "https://munkatars.sze.hu/o365-hallgatoknak"
+checked = 2027-01-02
+found_by = "script"

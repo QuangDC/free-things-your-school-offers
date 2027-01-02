@@ -1,0 +1,14 @@
+name = "Nagasaki University"
+local_name = "長崎大学"
+country = "JP"
+website = "https://www.nagasaki-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 Apps (Word, Excel, PowerPoint) and OneDrive for Business for undergraduate and graduate students."
+who = "Undergraduate and graduate students"
+how = "Sign in with your university Microsoft account and install Microsoft 365 Apps."
+source = "https://www.cc.nagasaki-u.ac.jp/service/essential_pc/office365.html"
+checked = 2027-01-02
+found_by = "script"

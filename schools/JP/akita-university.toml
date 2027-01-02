@@ -1,0 +1,15 @@
+name = "Akita University"
+local_name = "秋田大学"
+country = "JP"
+website = "http://www.akita-u.ac.jp"
+
+[[offers]]
+name = "Campus clinic and counselling"
+category = "health"
+summary = "Free access to the Health Care Center including internal medicine and psychiatric doctors and daily counselling."
+who = "All Akita University students and staff"
+how = "Visit the Health Care Center office; book in advance for counselling."
+limits = "Doctor consultations and counselling require an appointment."
+source = "https://www.akita-u.ac.jp/hkc/guide/index.html"
+checked = 2027-01-02
+found_by = "script"

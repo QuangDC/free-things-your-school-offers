@@ -1,0 +1,37 @@
+name = "Nanzan University"
+local_name = "南山大学"
+country = "JP"
+website = "http://www.nanzan-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Download and install Microsoft 365 Apps on personal PCs with an active AXIA account."
+who = "Students and staff with an active AXIA account"
+how = "Download via the Information Center student software page after AXIA authentication."
+limits = "Up to 5 personal PCs"
+source = "https://office.nanzan-u.ac.jp/ocict/axia/msoffice.html"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Antivirus software"
+category = "software"
+summary = "WithSecure Client Security Premium antivirus software provided via the Information Center."
+who = "Students with an active AXIA account"
+how = "Download via the Information Center student software page after AXIA authentication."
+limits = "For PCs used on the campus network for study or research."
+source = "https://office.nanzan-u.ac.jp/ocict/axia/fsecure.html"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential counselling and free mental health consultations with psychiatrists and counsellors at the Student Counseling Room."
+who = "Nanzan University students"
+how = "Book in person at the office or by phone (052-832-3437)."
+limits = "By appointment only; 50 minutes per session."
+source = "https://office.nanzan-u.ac.jp/student-services/health/gakuseisoudan.html"
+checked = 2027-01-02
+found_by = "script"

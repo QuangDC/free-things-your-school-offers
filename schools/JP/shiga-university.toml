@@ -1,0 +1,15 @@
+name = "Shiga University"
+local_name = "滋賀大学"
+country = "JP"
+website = "http://www.shiga-u.ac.jp/"
+
+[[offers]]
+name = "Printing quota"
+category = "printing"
+summary = "Annual point-based campus printing quota for printing lecture materials and reports from lab PCs or personal PCs."
+who = "Shiga University students"
+how = "Print from lab PCs or your own PC using the campus printing system."
+limits = "A set number of points per year; colour pages use more."
+source = "https://itc.shiga-u.ac.jp/guide-otsu/others/"
+checked = 2027-01-02
+found_by = "script"

@@ -35,3 +35,13 @@ limits = "CEU Library charges a 1,000 HUF fee for issuing a reader card and requ
 source = "https://aub.eu/bibliotheken/universitaetsbibliothek/eressourcen/"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free confidential counselling with ELTE psychologists in German, English, or Hungarian."
+who = "Andrássy University Budapest students"
+how = "Email counseling.andrassy@ppk.elte.hu to book an appointment."
+source = "https://aub.eu/hu/tanacsadas-2/elet-es-lakas-budapesten/"
+checked = 2027-01-02
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Drawing and testing parts and buildings, making prototypes.
 
-360 offers · 270 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+367 offers · 277 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -256,6 +256,14 @@
 
 - **Hong Kong Baptist University**: [MATLAB](https://ito.hkbu.edu.hk/services/software-licensing/matlab.html) 🤖
 
+## Hungary · 5 schools
+
+- **Budapest University of Technology and Economics**: [MATLAB](https://math.bme.hu/matlab) 🤖
+- **Eötvös Loránd University**: [MATLAB](https://iig.elte.hu/matlab-full-suite-campus-licenc) 🤖
+- **Hungarian University of Agriculture and Life Sciences (MATE)**: [MATLAB](https://it.uni-mate.hu/en/matlab) 🤖
+- **John von Neumann University**: [MATLAB](https://nje.hu/szolgaltatasok/informatikai-szolgaltatasok/matlab) 🤖
+- **University of Miskolc**: [MATLAB](https://www.uni-miskolc.hu/elet-a-campuson/digitalis-szolgaltatasok/tanulast-tamogato-szoftverek/matlab/) 🤖
+
 ## India · 2 schools
 
 - **Indian Institute of Technology, Kanpur**: [MATLAB and Simulink](https://www.iitk.ac.in/cc/information/matlab-campus-wide-license-at-iit-kanpur) 🤖
@@ -293,14 +301,16 @@
 - **University of Sannio**: [MATLAB online training courses](https://www.unisannio.it/it/studente/studente-iscritto/servizi) 🤖
 - **University of Urbino**: [MATLAB and Simulink](https://www.uniurb.it/ateneo/servizi-ict/utilita/matlab) 🤖
 
-## Japan · 9 schools
+## Japan · 11 schools
 
+- **Kagoshima University**: [Mathematica, ChemDraw, ArcGIS Pro and MATLAB](https://www.cc.kagoshima-u.ac.jp/service/sw/sws/) 🤖
 - **Kaishi Professional University**: [Makerspace (KAISHI LAB)](https://kaishi-pu.ac.jp/kaishi-lab/) 🤖
 - **Kitami Institute of Technology**: [MATLAB](https://www.kitami-it.ac.jp/campuslife/kyouikukatei/byod/) 🤖
 - **Kwansei Gakuin University**: [MATLAB](https://ict.kwansei.ac.jp/guide/site_license/2907510/) 🤖
 - **Meiji University**: [MATLAB](https://www.meiji.ac.jp/isc/matlab/index.html) 🤖
 - **Niigata University**: [MATLAB](https://www.cais.niigata-u.ac.jp/service/software/matlab/) 🤖
 - **Reitaku University**: [MATLAB](https://www.reitaku-u.ac.jp/campuslife/leader-seminar/?grid=sp_mn) 🤖, [SOLIDWORKS](https://www.reitaku-u.ac.jp/campuslife/leader-seminar/?grid=sp_mn) 🤖
+- **Ritsumeikan Asia Pacific University**: [MATLAB](https://www.apu.ac.jp/academic/system/basic_support/) 🤖
 - **Saga University**: [MATLAB](https://www.cc.saga-u.ac.jp/software-download) 🤖
 - **The University of Tokyo**: [MATLAB campus-wide licence](https://utelecon.adm.u-tokyo.ac.jp/en/matlab/)
 - **Yokohama National University**: [AutoCAD](https://itsc.ynu.ac.jp/class/software_list.html) 🤖

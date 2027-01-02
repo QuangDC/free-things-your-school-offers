@@ -1,0 +1,14 @@
+name = "Tottori University"
+local_name = "鳥取大学"
+country = "JP"
+website = "http://www.tottori-u.ac.jp/"
+
+[[offers]]
+name = "Campus clinic and counselling"
+category = "health"
+summary = "Free Health Care Center access with doctors, clinical psychologists, and nurses for first aid, health advice, and counselling."
+who = "Tottori University students (not families)"
+how = "Visit the Health Care Center (Tottori) or Yonago Branch on weekdays."
+source = "https://www.ciatu.tottori-u.ac.jp/ja/students-life-health"
+checked = 2027-01-02
+found_by = "script"

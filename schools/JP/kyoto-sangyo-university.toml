@@ -1,0 +1,15 @@
+name = "Kyoto Sangyo University"
+local_name = "京都産業大学"
+country = "JP"
+website = "http://www.kyoto-su.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office, Teams, Stream, and OneDrive on personal PCs, tablets, and phones."
+who = "Kyoto Sangyo University students and faculty"
+how = "Sign in with your university ID and password via the Computer Center Microsoft 365 page."
+limits = "Up to 5 PCs, 5 tablets, and 5 smartphones per person"
+source = "https://www.kyoto-su.ac.jp/ccinfo/other/office365/office365_for_univ.html"
+checked = 2027-01-02
+found_by = "script"

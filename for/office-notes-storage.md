@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1716 offers · 1463 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1750 offers · 1492 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1217,10 +1217,17 @@
 - **Hong Kong Shue Yan University**: [Microsoft 365](https://csc.hksyu.edu/general-it-services/office-365/) 🤖, [Microsoft Copilot Chat](https://csc.hksyu.edu/general-it-services/copilot-chat/) 🤖
 - **The University of Hong Kong**: [Microsoft 365](https://its.hku.hk/software/microsoft-office-365/) 🤖, [OneDrive for Business](https://its.hku.hk/software/microsoft-office-365/) 🤖
 
-## Hungary · 3 schools
+## Hungary · 10 schools
 
+- **Budapest Business University**: [Microsoft 365](https://uni-bge.hu/hu/tajekoztato-az-o365-szolgaltatasrol) 🤖
+- **Budapest University of Technology and Economics**: [Microsoft 365](https://login.bme.hu/office365/oktatasi/) 🤖
 - **Corvinus University of Budapest**: [Microsoft Azure Dev Tools](https://www.uni-corvinus.hu/fooldal/elet-a-corvinuson/informatikai-szolgaltatasok/tovabbi-szolgaltatasok/microsoft-azure-dev-tools/) 🤖, [Microsoft 365](https://www.uni-corvinus.hu/post/get-to-know-our-it-systems/?lang=en) 🤖
 - **Hungarian University of Agriculture and Life Sciences (MATE)**: [Microsoft 365](https://it.uni-mate.hu/microsoft-365-application) 🤖
+- **Károli Gáspár University of the Reformed Church in Hungary**: [Microsoft 365](https://portal.kre.hu/hallgatoknak/moodle-teams-microsoft-eduid) 🤖
+- **Széchenyi István University**: [Microsoft 365](https://munkatars.sze.hu/o365-hallgatoknak) 🤖
+- **University of Debrecen**: [Microsoft 365](https://mailbox.unideb.hu/) 🤖
+- **University of Miskolc**: [Microsoft 365](https://www.uni-miskolc.hu/elet-a-campuson/digitalis-szolgaltatasok/) 🤖
+- **University of Pannonia**: [Microsoft 365](https://felveteli.uni-pannon.hu/en/digital-goodies-premium-szoftverek-es-kedvezmenyek/) 🤖
 - **University of Pecs**: [Microsoft 365](https://it.pte.hu/hu/it/szolgaltatasok/teams) 🤖
 
 ## Iceland · 1 school
@@ -1282,7 +1289,7 @@
 - **University of Siena**: [Microsoft 365](https://www.uet.unisi.it/microsoft-365-per-studenti/) 🤖
 - **University of Urbino**: [Microsoft 365](https://www.uniurb.it/ateneo/servizi-ict/utilita/office-365) 🤖
 
-## Japan · 70 schools
+## Japan · 92 schools
 
 - **Aichi Sangyo University**: [Microsoft 365](https://www.asu.ac.jp/byod) 🤖
 - **Aichi Toho University**: [Microsoft 365](https://www.aichi-toho.ac.jp/about/institutions/learning_info) 🤖
@@ -1290,42 +1297,60 @@
 - **Chikushi Jogakuen University**: [Microsoft 365](https://www.chikushi-u.ac.jp/life/map/it/) 🤖
 - **Chuo Gakuin University**: [Microsoft 365](https://www.cgu.ac.jp/campuslife/pc/microsoft365.html) 🤖
 - **Daido University**: [Microsoft software for home use](https://www.daido-it.ac.jp/center/information/) 🤖
+- **Daito Bunka University**: [Microsoft 365](https://www.daito.ac.jp/itc/service/details_00036.html) 🤖
 - **Digital Hollywood University**: [Microsoft 365](https://www.dhw.ac.jp/life/support/) 🤖
 - **Edogawa University**: [Microsoft 365](https://www.edogawa-u.ac.jp/zaigakusei/network/microsoft_office.html) 🤖
+- **Ehime University**: [Microsoft 365](https://www.cite.ehime-u.ac.jp/it-service/microsoft365/microsoft365apps/) 🤖
 - **Fukuyama University**: [Microsoft 365](https://www.fukuyama-u.ac.jp/campuslife/campus/) 🤖
 - **Gifu Shotoku Gakuen University**: [Microsoft 365](https://www.shotoku.ac.jp/academic-resources/infocente/microsoft365/index.html) 🤖
+- **Gifu University**: [Microsoft 365](https://www.imc.gifu-u.ac.jp/service/blanketlicense/msoffice365.html) 🤖
 - **Gunma University**: [Microsoft 365](https://www.gunma-u.ac.jp/studentlife/stu002/pc_byad) 🤖
 - **Hannan University**: [Microsoft 365](https://www.hannan-u.ac.jp/support/mrrf43000001jytp.html) 🤖
 - **Hiroshima Bunkyo University**: [Microsoft 365](https://www.h-bunkyo.ac.jp/university/campuslife/about_pc/qa/) 🤖
 - **Hiroshima International University**: [Microsoft 365](https://www.hirokoku-u.ac.jp:443/profile/facility/education/pre-entrance/it-must.html) 🤖
+- **Hiroshima University**: [Microsoft 365](https://www.media.hiroshima-u.ac.jp/services/intro/intro-ms/) 🤖, [Antivirus software for Mac](https://www.media.hiroshima-u.ac.jp/services/intro/intro-ms/) 🤖
+- **Hokkaido University**: [Microsoft 365](https://www.oicte.hokudai.ac.jp/ict/contract.html) 🤖
 - **Ibaraki University**: [Microsoft 365](https://www.iims.ibaraki.ac.jp/service/hokatsu.php) 🤖
 - **International Budo University**: [Microsoft 365](http://www.budo-u.ac.jp/campuslife/library/) 🤖
 - **Iwate Prefectural University**: [Microsoft 365](https://www.iwate-pu.ac.jp/life/information/laptop) 🤖, [Antivirus software (ウイルス対策ソフト)](https://www.iwate-pu.ac.jp/life/information/laptop) 🤖
+- **Japan Women's University**: [Microsoft 365](https://www3.jwu.ac.jp/fc/public/office365/manual/index_st.html) 🤖
 - **Japanese Red Cross College of Nursing**: [Microsoft 365](https://www.redcross.ac.jp/campus-life/pc/) 🤖
 - **Jumonji University**: [Microsoft 365](https://www.jumonji-u.ac.jp/it/qanda_2016/pc/) 🤖
+- **Kagawa University**: [Microsoft 365](https://eisc.kagawa-u.ac.jp/service/ms365/office365/) 🤖
+- **Kagoshima University**: [Microsoft 365](https://www.cc.kagoshima-u.ac.jp/service/sw/o365/) 🤖
 - **Kanagawa University**: [Microsoft 365](https://mns.kanagawa-u.ac.jp/microsoft365.html) 🤖
+- **Kanazawa University**: [Microsoft 365](https://www.emi.kanazawa-u.ac.jp/mso/) 🤖
 - **Kansai Women's College**: [Microsoft 365](http://www.kwc.ac.jp/campuslife/ict.html) 🤖
 - **Kinjo Gakuin University**: [Microsoft 365](https://www.kinjo-u.ac.jp/ja/campus-life/laptop/) 🤖, [K Drive (Google Drive)](https://www.kinjo-u.ac.jp/ja/campus-life/laptop/) 🤖
 - **Kitakyushu National College of Technology**: [Microsoft 365](https://www.kct.ac.jp/facilities/it-center) 🤖
 - **Kitami Institute of Technology**: [Microsoft 365](https://www.cc.kitami-it.ac.jp/ms365edu/) 🤖, [Anti-virus software (ウイルス対策ソフト)](https://www.kitami-it.ac.jp/campuslife/kyouikukatei/byod/) 🤖, [KitCloud](https://www.kitami-it.ac.jp/campuslife/kyouikukatei/byod/) 🤖
 - **Kobe Gakuin University**: [Microsoft 365](https://www.kobegakuin.ac.jp/ipc/office365/student.html) 🤖
 - **Kobe Shinwa University**: [Microsoft 365](https://www.kobe-shinwa.ac.jp/facilities/info_center/) 🤖
+- **Kogakuin University**: [Antivirus software](https://www.kogakuin.ac.jp/admissions/notepc.html) 🤖, [Microsoft 365](https://www.kogakuin.ac.jp/admissions/notepc.html) 🤖
 - **Komazawa Women's University**: [Microsoft 365](https://www.komajo.ac.jp/uni/campuslife/specifications.html) 🤖
 - **Konan University**: [Microsoft 365](https://www.konan-u.ac.jp/system/service/m365-officeinstall) 🤖, [Trend Micro antivirus (ウイルス対策ソフト)](https://www.konan-u.ac.jp/system/service/buster0617) 🤖
+- **Kumamoto University**: [Microsoft 365](https://www.cc.kumamoto-u.ac.jp/services/ms365/) 🤖
 - **Kure National College of Technology**: [Microsoft 365](https://www.kure-nct.ac.jp/campuslife/elearning/) 🤖
 - **Kwansei Gakuin University**: [Microsoft 365](https://ict.kwansei.ac.jp/guide/site_license/1906294/) 🤖, [Adobe Acrobat Studio for Students](https://ict.kwansei.ac.jp/guide/site_license/1906292/) 🤖
 - **Kyoritsu Women's University**: [Microsoft 365](http://www.kyoritsu-wu.ac.jp/about/effort/it-support.html) 🤖
 - **Kyoto Notre Dame University**: [Microsoft 365](https://www.notredame.ac.jp/education/technology/dx/) 🤖
+- **Kyoto Sangyo University**: [Microsoft 365](https://www.kyoto-su.ac.jp/ccinfo/other/office365/office365_for_univ.html) 🤖
 - **Kyoto Seika University**: [Microsoft 365](https://www.kyoto-seika.ac.jp/campuslife/facilities/software.html) 🤖
 - **Kyoto University of Advanced Science**: [Microsoft 365](https://www.kuas.ac.jp/student-support/mail-system/) 🤖
+- **Kyushu University**: [Microsoft 365](https://byod.iii.kyushu-u.ac.jp/) 🤖, [Microsoft Copilot](https://ci.iii.kyushu-u.ac.jp/365/) 🤖, [Antivirus software](https://byod.iii.kyushu-u.ac.jp/) 🤖
 - **Matsumoto University**: [Microsoft 365](http://www.matsumoto-u.ac.jp/introduction/support/information/) 🤖
 - **Meiji University**: [OneDrive](https://www.meiji.ac.jp/isc/msca/microsoft.html) 🤖, [Microsoft 365](https://www.meiji.ac.jp/isc/msca/microsoft.html) 🤖
 - **Meiji University of Integrative Medicine**: [Microsoft 365](https://www.meiji-u.ac.jp/campuslife/study_support/) 🤖
 - **Mejiro University**: [Microsoft 365](https://www.mejiro.ac.jp/medai/) 🤖
+- **Mie University**: [Microsoft 365](https://www.cc.mie-u.ac.jp/cc/new_student.html) 🤖
 - **Morinomiya University of Medical Sciences**: [Microsoft 365](https://www.morinomiya-u.ac.jp/for_student/systemsupport.html) 🤖
+- **Musashi University**: [Microsoft 365](https://www.musashi.ac.jp/for_internal/MLC_info.html) 🤖
+- **Musashino University**: [Microsoft 365](https://www.musashino-u.ac.jp/student-life/learning/info_tech/) 🤖
+- **Nagasaki University**: [Microsoft 365](https://www.cc.nagasaki-u.ac.jp/service/essential_pc/office365.html) 🤖
 - **Nagoya City University**: [Microsoft 365](https://www.nagoya-cu.ac.jp/affiliate/ict/network/office365/) 🤖
 - **Nagoya University of Commerce and Business**: [Microsoft 365](https://www.nucba.ac.jp/it/it.html) 🤖
 - **Nagoya University of Economics**: [Microsoft 365](http://www.nagoya-ku.ac.jp/visitor/students/online/) 🤖
+- **Nanzan University**: [Microsoft 365](https://office.nanzan-u.ac.jp/ocict/axia/msoffice.html) 🤖, [Antivirus software](https://office.nanzan-u.ac.jp/ocict/axia/fsecure.html) 🤖
 - **Oita University**: [Microsoft 365](https://www.cc.oita-u.ac.jp/byod/microsoft365/) 🤖
 - **Okayama University**: [Microsoft 365](http://www.okayama-u.ac.jp/tp/life/softwareteikyo.html) 🤖
 - **Osaka Sangyo University**: [Microsoft 365](http://wr19.osaka-sandai.ac.jp/cnt/soft/MS27_EESoffice365.html) 🤖, [OneDrive](http://wr19.osaka-sandai.ac.jp/cnt/soft/MS27_EES00top.html) 🤖
@@ -1336,6 +1361,7 @@
 - **Professional University of Information and Management for Innovation**: [Startup mailbox at Sumida Campus](https://www.i-u.ac.jp/support/career-paths/) 🤖
 - **Saga University**: [OneDrive](https://www.cc.saga-u.ac.jp/use/microsoft) 🤖, [Microsoft 365](https://www.cc.saga-u.ac.jp/use/microsoft) 🤖
 - **Saitama Prefectural University**: [Microsoft 365](https://www.spu.ac.jp/student/tabid419.html) 🤖
+- **Seikei University**: [Microsoft 365](https://www.seikei.ac.jp/university/sched/guide/microsoft365/microsoft365.html) 🤖
 - **Seirei Christopher University**: [Microsoft 365](https://www.seirei.ac.jp/for-students/center/ict/office365/) 🤖
 - **Shiraume Gakuen College**: [Microsoft 365](https://ipc.shiraume.ac.jp/Office365/) 🤖
 - **Shizuoka Sangyo University**: [Microsoft 365](https://www.ssu.ac.jp/for-students/campuslife/office365/) 🤖
@@ -1346,10 +1372,13 @@
 - **Takushoku University**: [Microsoft 365](https://www.takushoku-u.ac.jp/students/post-24.html) 🤖
 - **Temple University, Japan Campus**: [Read & Write](https://www.tuj.ac.jp/services/drs/for-students/assistive-technology) 🤖
 - **The University of Tokyo**: [UTokyo Microsoft License](https://utelecon.adm.u-tokyo.ac.jp/en/oc/)
+- **Tokyo Metropolitan University**: [Microsoft 365](https://tmuner.cpark.tmu.ac.jp/ja/system/software/ms_license.html) 🤖
 - **Tokyo University of the Arts**: [Microsoft 365](https://amc.geidai.ac.jp/ict/microsoft/) 🤖
 - **Toyama University of International Studies**: [Microsoft 365](https://www.tuins.ac.jp/campuslife/insc/) 🤖
+- **University of Miyazaki**: [Microsoft 365](https://www.cc.miyazaki-u.ac.jp/service/microsoft365.php) 🤖
 - **University of Niigata Prefecture**: [Microsoft 365](https://www.unii.ac.jp/overview/facilities/base-center/) 🤖
 - **University of the Ryukyus**: [Microsoft 365](https://www.u-ryukyu.ac.jp/campuslife/curriculum/pc-hikkei/) 🤖, [Antivirus software (ウイルス対策ソフト)](https://www.u-ryukyu.ac.jp/campuslife/curriculum/pc-hikkei/) 🤖
+- **Wakayama University**: [Microsoft 365](https://www.wakayama-u.ac.jp/aic/service/365/proplus.html) 🤖
 - **Wako University**: [Microsoft 365](https://www.wako.ac.jp/library/icc/service/office365-freeoffer.html) 🤖
 - **Yamanashi Gakuin University**: [Microsoft 365](https://www.ygu.ac.jp/computer/office365/en/) 🤖
 - **Yamanashi University**: [Microsoft 365](https://sojo.yamanashi.ac.jp/en/services-en/software-en/microsoft-365-education-license-a3/) 🤖

@@ -1,0 +1,35 @@
+name = "Kogakuin University"
+local_name = "工学院大学"
+country = "JP"
+website = "https://www.kogakuin.ac.jp/"
+
+[[offers]]
+name = "Antivirus software"
+category = "software"
+summary = "ESET antivirus software for your study computer, free while you study."
+who = "Enrolled Kogakuin University students"
+how = "Follow the university learning PC setup guide."
+source = "https://www.kogakuin.ac.jp/admissions/notepc.html"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential Student Counseling Room at Shinjuku and Hachioji campuses."
+who = "Kogakuin University students"
+how = "Call or email the Shinjuku (03-3340-0163) or Hachioji (042-628-4904) Student Counseling Room."
+limits = "By appointment in principle; up to 50 minutes per session."
+source = "https://www.kogakuin.ac.jp/student/campuslife/student.html"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and the other Microsoft 365 apps for your study computer, free while you study."
+who = "Enrolled Kogakuin University students"
+how = "Follow the university learning PC setup guide."
+source = "https://www.kogakuin.ac.jp/admissions/notepc.html"
+checked = 2027-01-02
+found_by = "script"

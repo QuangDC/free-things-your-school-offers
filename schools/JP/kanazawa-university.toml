@@ -1,0 +1,26 @@
+name = "Kanazawa University"
+local_name = "金沢大学"
+country = "JP"
+website = "https://www.kanazawa-u.ac.jp/e/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 available for enrolled students to install on personal devices."
+who = "Enrolled students"
+how = "Submit the Microsoft 365 application form on the Academic Media Center page and follow the install guide."
+limits = "Up to 5 phones, 5 tablets, and 5 PCs/Macs; 1 active device at a time"
+source = "https://www.emi.kanazawa-u.ac.jp/mso/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Health check"
+category = "health"
+summary = "Annual student health checkup including urine test, health survey, and health certificates at the Health Service Center."
+who = "Enrolled Kanazawa University students"
+how = "Reserve a slot and complete the health survey via the Acanthus Portal."
+limits = "Advance reservation required; once per academic year."
+source = "https://hsc.w3.kanazawa-u.ac.jp/annual-medical-checkup/"
+checked = 2027-01-02
+found_by = "script"

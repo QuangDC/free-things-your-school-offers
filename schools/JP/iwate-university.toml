@@ -1,0 +1,15 @@
+name = "Iwate University"
+local_name = "岩手大学"
+country = "JP"
+website = "https://www.iwate-u.ac.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Counselling with clinical psychologists at Student Center Building A, 2F for academic, personal, or campus concerns."
+who = "Iwate University students"
+how = "Book by phone, email, at the Health Care Center (1F), or via the online reservation system."
+limits = "Reservation required"
+source = "https://expiwjm.adm.iwate-u.ac.jp/gaku/hoken/student.html"
+checked = 2027-01-02
+found_by = "script"

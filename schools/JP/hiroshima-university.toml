@@ -1,0 +1,25 @@
+name = "Hiroshima University"
+local_name = "広島大学"
+country = "JP"
+website = "https://www.hiroshima-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office (Word, Excel, PowerPoint) for Windows and Mac on personal computers."
+who = "Students and staff"
+how = "Download and install Microsoft 365 apps from the Microsoft 365 portal on your personal PC."
+source = "https://www.media.hiroshima-u.ac.jp/services/intro/intro-ms/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Antivirus software for Mac"
+category = "software"
+summary = "ESET for Mac antivirus software provided to students so personal Macs meet the university security rule."
+who = "Students using Mac computers"
+how = "Download from the Information Media Center antivirus page."
+limits = "Mac only. Windows already has its own protection."
+source = "https://www.media.hiroshima-u.ac.jp/services/intro/intro-ms/"
+checked = 2027-01-02
+found_by = "script"

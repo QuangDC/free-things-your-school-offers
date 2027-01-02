@@ -1,0 +1,15 @@
+name = "Kochi University of Technology"
+local_name = "高知工科大学"
+country = "JP"
+website = "http://www.kochi-tech.ac.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual confidential psychological counselling with a clinical psychologist for personal, academic, or campus concerns."
+who = "Kochi University of Technology students"
+how = "Book by phone or email with the Health Consultation Room (Kami) or Health Care Center (Eikokuji)."
+limits = "Appointment preferred; up to 50 minutes per session."
+source = "https://www.kochi-tech.ac.jp/campus_life/consultation/kobetusinrisoudan.html"
+checked = 2027-01-02
+found_by = "script"

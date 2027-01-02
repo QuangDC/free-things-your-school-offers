@@ -1,0 +1,15 @@
+name = "Tohoku Gakuin University"
+local_name = "東北学院大学"
+country = "JP"
+website = "http://www.tohoku-gakuin.ac.jp/"
+
+[[offers]]
+name = "Free printing quota"
+category = "printing"
+summary = "1,000 printing points per semester for academic work and job hunting on A4 and A3 campus printers."
+who = "Enrolled students"
+how = "Submit a print job and tap your student IC card at an Information Processing Center printer within 24 hours."
+limits = "1,000 points per semester; jobs expire after 24 hours; academic/job-hunting use only"
+source = "https://www.tohoku-gakuin.ac.jp/itc/service/printer/"
+checked = 2027-01-02
+found_by = "script"

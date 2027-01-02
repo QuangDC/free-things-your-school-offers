@@ -1,0 +1,14 @@
+name = "Tokyo Metropolitan University"
+local_name = "東京都立大学"
+country = "JP"
+website = "https://www.tmu.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps, ready to use without applying."
+who = "Tokyo Metropolitan University students and staff"
+how = "Sign in via the tmuner Microsoft 365 guide; no application required."
+source = "https://tmuner.cpark.tmu.ac.jp/ja/system/software/ms_license.html"
+checked = 2027-01-02
+found_by = "script"

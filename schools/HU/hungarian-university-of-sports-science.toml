@@ -1,0 +1,14 @@
+name = "Hungarian University of Sports Science"
+local_name = "Magyar Testnevelési és Sporttudományi Egyetem"
+country = "HU"
+website = "https://tf.hu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free confidential psychological and life counselling delivered by ELTE psychologists, in person or online."
+who = "Hungarian University of Sports Science students and staff"
+how = "Email tanacsadas.tf@ppk.elte.hu and complete the intake form."
+source = "https://tf.hu/egyetem/szervezeti-felepites/alumni-es-karrier-iroda/pszichologiai-es-eletvezetesi-tanacsadas"
+checked = 2027-01-02
+found_by = "script"

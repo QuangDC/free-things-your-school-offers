@@ -1,0 +1,15 @@
+name = "University of Tsukuba"
+local_name = "筑波大学"
+country = "JP"
+website = "https://www.tsukuba.ac.jp/"
+
+[[offers]]
+name = "Adobe Express"
+category = "software"
+summary = "Adobe Express web and mobile app with PDF editing, templates, Acrobat AI Assistant, and Firefly Boards on personal devices."
+who = "All University of Tsukuba students"
+how = "Sign in at express.adobe.com/a/u.tsukuba.ac.jp using your Microsoft 365 ID and password; no application required."
+limits = "Web app on PC (no desktop install); full Creative Cloud is not included for all students."
+source = "https://www.cc.tsukuba.ac.jp/wp/service/adobecc/students/"
+checked = 2027-01-02
+found_by = "script"

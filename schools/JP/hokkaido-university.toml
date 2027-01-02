@@ -1,0 +1,25 @@
+name = "Hokkaido University"
+local_name = "北海道大学"
+country = "JP"
+website = "https://www.global.hokudai.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 (Word, Excel, PowerPoint, Outlook, Access for Windows) and 100 GB OneDrive for personal Windows or Mac computers."
+who = "Regular Hokkaido University students (excludes non-regular and research students)"
+how = "Apply via ELMS under university software applications; activation takes 1-2 business days."
+limits = "Personal PCs only; must connect to campus network to install; 100 GB OneDrive; no Teams."
+source = "https://www.oicte.hokudai.ac.jp/ict/contract.html"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Health check and campus clinic"
+category = "health"
+summary = "Annual student health checkup plus health consultations and emergency care by doctors and counsellors at the Health Care Center."
+who = "Enrolled students"
+how = "Take the checkup during the scheduled annual period; visit the Health Care Center for consultations."
+source = "https://www.hokudai.ac.jp/gakusei/campus-life/support/health.html"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,15 @@
+name = "Meijo University"
+local_name = "名城大学"
+country = "JP"
+website = "http://www.meijo-u.ac.jp/"
+
+[[offers]]
+name = "Laptop loan"
+category = "hardware"
+summary = "Borrow a device from the Information Center for self-study during the day."
+who = "Meijo University students"
+how = "Apply on weekdays at Tower 75 5F (Tempaku), New Bldg 1 1F (Yagoto), or North Bldg 2F Learning Commons (Nagoya Dome-Mae)."
+limits = "Same-day return only; weekdays; Tempaku and Yagoto desks closed in August and February."
+source = "https://www.meijo-u.ac.jp/campus/info/pc.html"
+checked = 2027-01-02
+found_by = "script"

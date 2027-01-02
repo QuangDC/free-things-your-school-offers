@@ -3,7 +3,7 @@
 
 **Good for:** Explaining, summarising, coding help. Check your course rules first.
 
-157 offers · 142 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+159 offers · 144 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -173,10 +173,12 @@
 
 - **University of the Commonwealth Caribbean**: [Institutional AI tools](https://www.ucc.edu.jm/node/3199) 🤖
 
-## Japan · 2 schools
+## Japan · 4 schools
 
 - **Baika Women's University**: [Generative AI tools (生成AIツール)](http://www.baika.ac.jp/campuslife/support/study.html) 🤖
 - **Kwansei Gakuin University**: [Adobe Firefly](https://ict.kwansei.ac.jp/guide/site_license/3215564/) 🤖
+- **Kyushu University**: [Microsoft Copilot](https://ci.iii.kyushu-u.ac.jp/365/) 🤖
+- **Ritsumeikan Asia Pacific University**: [Adobe Express and Adobe Firefly](https://www.apu.ac.jp/academic/system/basic_support/) 🤖
 
 ## Mexico · 1 school
 

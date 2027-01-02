@@ -1,0 +1,26 @@
+name = "Kagawa University"
+local_name = "香川大学"
+country = "JP"
+website = "https://www.kagawa-u.ac.jp/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free latest Microsoft 365 desktop apps for enrolled Kagawa University students."
+who = "Enrolled students"
+how = "Sign in to the Microsoft cloud service portal with your Kagawa University ID."
+limits = "Up to 5 PCs/Macs, 5 tablets, and 5 phones; cannot be installed on family-shared home PCs."
+source = "https://eisc.kagawa-u.ac.jp/service/ms365/office365/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Psychological counselling at the Health Care Center for study, friendship, or campus life concerns."
+who = "Kagawa University students"
+how = "Book an appointment in person at the Health Care Center reception, or reserve by phone or email."
+limits = "By appointment; no counselling by email."
+source = "https://www.kagawa-u.ac.jp/health/sinri.html"
+checked = 2027-01-02
+found_by = "script"

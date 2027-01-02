@@ -1,0 +1,15 @@
+name = "Semmelweis University"
+local_name = "Semmelweis Egyetem"
+country = "HU"
+website = "https://semmelweis.hu/"
+
+[[offers]]
+name = "Laptop loan"
+category = "hardware"
+summary = "On-site laptop loan at the Mikszáth tér Central Library for active university members."
+who = "Active Semmelweis students and members with valid electronic library card"
+how = "Register in Huntéka at the Mikszáth tér Central Library desk with your SEKA electronic library card."
+limits = "1 laptop at a time, on-site use only inside the library building."
+source = "https://lib.semmelweis.hu/laptop_kolcsonzes"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,15 @@
+name = "Tokyo City University"
+local_name = "東京都市大学"
+country = "JP"
+website = "https://www.tcu.ac.jp/"
+
+[[offers]]
+name = "Adobe Creative Cloud"
+category = "software"
+summary = "Adobe apps (Acrobat, Photoshop, Illustrator, etc.) free for students on their own computers."
+who = "All Tokyo City University students"
+how = "Students enrolled from 2025 submit the online application (~30 min activation); then install Adobe Creative Cloud desktop app."
+limits = "Install on up to 2 computers, 1 active at a time; 2024 or earlier entrants need no application."
+source = "https://www.itc.tcu.ac.jp/soft/adobe-st/"
+checked = 2027-01-02
+found_by = "script"

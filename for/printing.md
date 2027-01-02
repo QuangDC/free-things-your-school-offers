@@ -3,7 +3,7 @@
 
 **Good for:** Paper pages, posters and 3D prints.
 
-312 offers · 309 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+314 offers · 311 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 235 schools
 
@@ -327,7 +327,7 @@
 - **Ghislieri College**: [Photocopying (fotocopiatrice)](https://www.ghislieri.it/la-vita-in-ghislieri/) 🤖
 - **University of Genoa**: [UniGe Print credit and free scanning](https://unige.it/studenti/unigeprint) 🤖
 
-## Japan · 10 schools
+## Japan · 12 schools
 
 - **Fuji University**: [Printing (A4)](http://www.fuji-u.ac.jp/about-ifu/campus-guide.html) 🤖
 - **Gifu Shotoku Gakuen University**: [Printing (印刷ポイント)](https://www.shotoku.ac.jp/academic-resources/infocente/print/index.html) 🤖
@@ -337,7 +337,9 @@
 - **Osaka University of Economics & Law**: [Campus printing](http://www.keiho-u.ac.jp/life/ict.html) 🤖
 - **Reitaku University**: [Printing (1,000 sheets/yr, プリントアウト無料)](https://www.reitaku-u.ac.jp/campuslife/leader-seminar/?grid=sp_mn) 🤖
 - **Saku University**: [Photocopying (資料の複写)](https://www.saku.ac.jp/library/guide/) 🤖
+- **Shiga University**: [Printing quota](https://itc.shiga-u.ac.jp/guide-otsu/others/) 🤖
 - **Tama University**: [Printing](https://mss-sgs.tama.ac.jp/) 🤖
+- **Tohoku Gakuin University**: [Free printing quota](https://www.tohoku-gakuin.ac.jp/itc/service/printer/) 🤖
 - **Wako University**: [Copies for note-taking (ノートテイク)](https://www.wako.ac.jp/campuslife/barrier-free/study.html) 🤖
 
 ## Kuwait · 1 school

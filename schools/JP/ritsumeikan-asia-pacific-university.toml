@@ -1,0 +1,56 @@
+name = "Ritsumeikan Asia Pacific University"
+local_name = "立命館アジア太平洋大学"
+country = "JP"
+website = "http://www.apu.ac.jp"
+
+[[offers]]
+name = "Adobe Express and Adobe Firefly"
+category = "ai"
+summary = "Web and mobile access to Adobe Express design tools and Adobe Firefly generative AI image creation for students."
+who = "APU students"
+how = "Sign in through the APU basic IT support instructions."
+source = "https://www.apu.ac.jp/academic/system/basic_support/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB and all toolboxes available to install on personal computers and smartphones."
+who = "APU students and staff"
+how = "Download via the MATLAB software distribution link on the APU IT support page."
+source = "https://www.apu.ac.jp/academic/system/basic_support/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop loan"
+category = "hardware"
+summary = "Borrow a laptop from the self-service locker at Building D, 3rd floor Commons when you forget yours or need one urgently."
+who = "APU students"
+how = "Borrow from the self-service laptop locker at Building D, 3rd floor Commons."
+limits = "On-campus use only; same-day return; limited number of laptops."
+source = "https://www.apu.ac.jp/academic/system/basic_support/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free confidential counselling at the APU Counseling Room in Japanese, English, or Chinese."
+who = "APU students"
+how = "Contact the APU Counseling Room."
+source = "https://www.apu.ac.jp/home/life/content29/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Annual health checkup"
+category = "health"
+summary = "Free yearly health check for every student."
+who = "All APU students"
+how = "Attend during the annual health checkup period."
+limits = "Once a year."
+source = "https://www.apu.ac.jp/home/life/content29/"
+checked = 2027-01-02
+found_by = "script"

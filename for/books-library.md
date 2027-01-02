@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-348 offers · 323 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+349 offers · 324 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -231,9 +231,10 @@
 
 - **The Hang Seng University of Hong Kong**: [Document delivery and interlibrary loan](https://library.hsu.edu.hk/document-delivery-service/) 🤖
 
-## Hungary · 1 school
+## Hungary · 2 schools
 
 - **Andrássy University Budapest**: [Domestic Interlibrary Loan (Fernleihe)](https://aub.eu/bibliotheken/universitaetsbibliothek/) 🤖, [Partner university library databases](https://aub.eu/bibliotheken/universitaetsbibliothek/eressourcen/) 🤖
+- **University of Pannonia**: [MeRSZ online library](https://felveteli.uni-pannon.hu/en/digital-goodies-premium-szoftverek-es-kedvezmenyek/) 🤖
 
 ## Iceland · 2 schools
 

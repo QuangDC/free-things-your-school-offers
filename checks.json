@@ -10315,6 +10315,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"HU/andrassy-university-budapest.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "HU/andrassy-university-budapest.toml#Dance Course (Tanzkurs)": {
 "result": "free",
 "day": "2026-12-31"
@@ -10327,13 +10331,33 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"HU/budapest-business-university.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"HU/budapest-business-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
 "HU/budapest-university-of-technology-and-economics.toml#Career counselling (önismereti és karriertanácsadás)": {
 "result": "free",
 "day": "2026-12-31"
 },
+"HU/budapest-university-of-technology-and-economics.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "HU/budapest-university-of-technology-and-economics.toml#Language courses (Nyelvtanulás)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"HU/budapest-university-of-technology-and-economics.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"HU/budapest-university-of-technology-and-economics.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "HU/budapest-university-of-technology-and-economics.toml#Műhely free university newspaper": {
 "result": "free",
@@ -10359,6 +10383,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"HU/eotvos-lorand-university.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "HU/eotvos-lorand-university.toml#Psychological counselling (Faculty of Informatics)": {
 "result": "free",
 "day": "2026-12-31"
@@ -10366,6 +10394,10 @@
 "HU/hungarian-university-of-agriculture-and-life-sciences-mate.toml#Career counselling": {
 "result": "free",
 "day": "2026-12-31"
+},
+"HU/hungarian-university-of-agriculture-and-life-sciences-mate.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "HU/hungarian-university-of-agriculture-and-life-sciences-mate.toml#Microsoft 365": {
 "result": "listed",
@@ -10375,17 +10407,77 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"HU/hungarian-university-of-sports-science.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"HU/john-von-neumann-university.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"HU/john-von-neumann-university.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "HU/karoli-gaspar-university-of-the-reformed-church-in-hungary.toml#Counselling & support (Tanácsadási szolgáltatások)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"HU/karoli-gaspar-university-of-the-reformed-church-in-hungary.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"HU/obuda-university.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"HU/semmelweis-university.toml#Laptop loan": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"HU/szechenyi-istvan-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"HU/university-of-debrecen.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
 },
 "HU/university-of-debrecen.toml#EndNote Web": {
 "result": "free",
 "day": "2026-12-31"
 },
+"HU/university-of-debrecen.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "HU/university-of-debrecen.toml#RefWorks": {
 "result": "free",
 "day": "2026-12-31"
+},
+"HU/university-of-miskolc.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"HU/university-of-miskolc.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"HU/university-of-miskolc.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"HU/university-of-pannonia.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"HU/university-of-pannonia.toml#MeRSZ online library": {
+"result": "free",
+"day": "2027-01-02"
+},
+"HU/university-of-pannonia.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
 },
 "HU/university-of-pecs.toml#Canva": {
 "result": "free",
@@ -12211,6 +12303,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/akita-university.toml#Campus clinic and counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "JP/ashikaga-institute-of-technology.toml#Counselling (学生相談室)": {
 "result": "free",
 "day": "2026-12-31"
@@ -12315,6 +12411,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/daito-bunka-university.toml#Laptop loan": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"JP/daito-bunka-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
 "JP/digital-hollywood-university.toml#Adobe Creative Cloud": {
 "result": "free",
 "day": "2026-12-31"
@@ -12338,6 +12442,10 @@
 "JP/ehime-prefectural-university-of-health-science.toml#Career services (就職斡旋)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"JP/ehime-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
 },
 "JP/fuji-university.toml#Hanamaki cultural facilities pass (花巻フリーパス)": {
 "result": "free",
@@ -12415,6 +12523,10 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"JP/gifu-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
 "JP/globiz-professional-university.toml#Qualification prep courses (課外特別講座)": {
 "result": "free",
 "day": "2026-12-31"
@@ -12459,6 +12571,10 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"JP/hirosaki-university.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "JP/hiroshima-bunkyo-university.toml#Microsoft 365": {
 "result": "free",
 "day": "2027-01-01"
@@ -12479,9 +12595,25 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/hiroshima-university.toml#Antivirus software for Mac": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"JP/hiroshima-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
 "JP/hitotsubashi-university.toml#Counselling (学生相談室)": {
 "result": "free",
 "day": "2027-01-01"
+},
+"JP/hokkaido-university.toml#Health check and campus clinic": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"JP/hokkaido-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "JP/hokuriku-gakuin-university.toml#Campus shuttle bus (スクールバス)": {
 "result": "free",
@@ -12559,6 +12691,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/iwate-university.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "JP/j-f-oberlin-university.toml#National Museum of Nature and Science (国立科学博物館)": {
 "result": "free",
 "day": "2027-01-01"
@@ -12574,6 +12710,14 @@
 "JP/japan-lutheran-college.toml#Medical article copies (文献複写)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"JP/japan-women-s-university.toml#Laptop and device loan": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"JP/japan-women-s-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "JP/japanese-red-cross-college-of-nursing.toml#Microsoft 365": {
 "result": "free",
@@ -12591,6 +12735,26 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/kagawa-university.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"JP/kagawa-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"JP/kagoshima-university.toml#Laptop and projector loan": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"JP/kagoshima-university.toml#Mathematica, ChemDraw, ArcGIS Pro and MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"JP/kagoshima-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "JP/kaishi-professional-university.toml#Makerspace (KAISHI LAB)": {
 "result": "free",
 "day": "2026-12-31"
@@ -12602,6 +12766,14 @@
 "JP/kanagawa-university.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
+},
+"JP/kanazawa-university.toml#Health check": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"JP/kanazawa-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "JP/kansai-university-of-international-studies.toml#Student counselling room (学生相談室)": {
 "result": "free",
@@ -12695,9 +12867,25 @@
 "result": "missing",
 "day": "2026-12-31"
 },
+"JP/kochi-university-of-technology.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "JP/kogakkan-university.toml#Student counselling room (学生相談室)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"JP/kogakuin-university.toml#Antivirus software": {
+"result": "free",
+"day": "2027-01-02"
+},
+"JP/kogakuin-university.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"JP/kogakuin-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
 },
 "JP/kokugakuin-university-hokkaido-junior-college.toml#Campus shuttle bus (無料スクールバス)": {
 "result": "free",
@@ -12722,6 +12910,14 @@
 "JP/konan-university.toml#Trend Micro antivirus (ウイルス対策ソフト)": {
 "result": "free",
 "day": "2027-01-01"
+},
+"JP/kumamoto-university.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"JP/kumamoto-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "JP/kurashiki-university-of-science-and-the-arts.toml#University bus (Kurashiki)": {
 "result": "listed",
@@ -12847,6 +13043,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/kyoto-sangyo-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
 "JP/kyoto-seika-university.toml#Adobe software": {
 "result": "free",
 "day": "2026-12-31"
@@ -12891,6 +13091,18 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"JP/kyushu-university.toml#Antivirus software": {
+"result": "free",
+"day": "2027-01-02"
+},
+"JP/kyushu-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"JP/kyushu-university.toml#Microsoft Copilot": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "JP/matsumoto-university.toml#Laptops for students": {
 "result": "missing",
 "day": "2026-12-31"
@@ -12927,6 +13139,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/meijo-university.toml#Laptop loan": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "JP/meikai-university.toml#National Museum of Nature and Science (国立科学博物館大学パートナーシップ)": {
 "result": "free",
 "day": "2026-12-31"
@@ -12955,6 +13171,10 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"JP/mie-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
 "JP/mimasaka-university.toml#Vegetable stand (無料野菜スタンド)": {
 "result": "free",
 "day": "2026-12-31"
@@ -12966,6 +13186,10 @@
 "JP/morinomiya-university-of-medical-sciences.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
+},
+"JP/musashi-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
 },
 "JP/musashino-academia-musicae.toml#Concerts & public lectures (演奏会、公開講座)": {
 "result": "free",
@@ -12983,9 +13207,17 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"JP/musashino-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "JP/nagano-university.toml#Student counselling (学生相談)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"JP/nagasaki-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
 },
 "JP/nagoya-city-university.toml#Microsoft 365": {
 "result": "free",
@@ -13050,6 +13282,18 @@
 "JP/nakamura-gakuen-university.toml#Psychiatric consultation (精神科の先生の相談日)": {
 "result": "free",
 "day": "2027-01-01"
+},
+"JP/nanzan-university.toml#Antivirus software": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"JP/nanzan-university.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"JP/nanzan-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "JP/nara-institute-of-science-and-technology.toml#Tennis and Basketball Courts": {
 "result": "free",
@@ -13255,6 +13499,26 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"JP/ritsumeikan-asia-pacific-university.toml#Adobe Express and Adobe Firefly": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"JP/ritsumeikan-asia-pacific-university.toml#Annual health checkup": {
+"result": "free",
+"day": "2027-01-02"
+},
+"JP/ritsumeikan-asia-pacific-university.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"JP/ritsumeikan-asia-pacific-university.toml#Laptop loan": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"JP/ritsumeikan-asia-pacific-university.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "JP/saga-university.toml#JMP": {
 "result": "listed",
 "day": "2026-12-31"
@@ -13311,6 +13575,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/seikei-university.toml#Counselling and campus clinic": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"JP/seikei-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "JP/seirei-christopher-university.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
@@ -13355,6 +13627,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/shiga-university.toml#Printing quota": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "JP/shikoku-university.toml#Campus shuttle bus (スクールバス)": {
 "result": "free",
 "day": "2027-01-01"
@@ -13382,6 +13658,10 @@
 "JP/shizuoka-university-of-welfare.toml#Antivirus software": {
 "result": "missing",
 "day": "2026-12-31"
+},
+"JP/shizuoka-university.toml#Health check": {
+"result": "free",
+"day": "2027-01-02"
 },
 "JP/shohoku-college.toml#Microsoft 365": {
 "result": "free",
@@ -13560,6 +13840,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/tohoku-gakuin-university.toml#Free printing quota": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "JP/tohoku-seikatsu-bunka-college.toml#English conversation (イングリッシュトーク)": {
 "result": "free",
 "day": "2026-12-31"
@@ -13580,6 +13864,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/tokyo-city-university.toml#Adobe Creative Cloud": {
+"result": "free",
+"day": "2027-01-02"
+},
 "JP/tokyo-denki-university.toml#Adobe Creative Cloud": {
 "result": "free",
 "day": "2027-01-01"
@@ -13591,6 +13879,10 @@
 "JP/tokyo-management-university.toml#Ohara online qualification courses (資格の大原)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"JP/tokyo-metropolitan-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "JP/tokyo-seitoku-university.toml#Period products (生理用ナプキン)": {
 "result": "free",
@@ -13616,6 +13908,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/tottori-university.toml#Campus clinic and counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "JP/toyama-national-college-of-technology.toml#Counselling (KOSEN健康相談室)": {
 "result": "free",
 "day": "2026-12-31"
@@ -13636,13 +13932,29 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/tsuda-university.toml#Laptop loan": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "JP/tsukuba-international-university.toml#Counselling (カウンセリングルーム)": {
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/university-of-aizu.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "JP/university-of-fukui.toml#Interlibrary loans from Fukui libraries": {
 "result": "missing",
 "day": "2026-12-31"
+},
+"JP/university-of-miyazaki.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"JP/university-of-miyazaki.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "JP/university-of-niigata-prefecture.toml#Microsoft 365": {
 "result": "free",
@@ -13660,9 +13972,21 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"JP/university-of-tokushima.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"JP/university-of-tsukuba.toml#Adobe Express": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "JP/urawa-university.toml#Campus shuttle bus": {
 "result": "missing",
 "day": "2026-12-31"
+},
+"JP/wakayama-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
 },
 "JP/wako-university.toml#Copies for note-taking (ノートテイク)": {
 "result": "free",

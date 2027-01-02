@@ -1,0 +1,35 @@
+name = "University of Miskolc"
+local_name = "Miskolci Egyetem"
+country = "HU"
+website = "http://www.uni-miskolc.hu"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 cloud apps (Word, Excel, Teams, SharePoint) and 1 TB OneDrive storage."
+who = "Active University of Miskolc students"
+how = "Created automatically after enrollment from Neptun data; sign in with your university M365 email."
+limits = "1 TB OneDrive storage."
+source = "https://www.uni-miskolc.hu/elet-a-campuson/digitalis-szolgaltatasok/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Unlimited access to MATLAB, Simulink, and over 100 toolboxes for students, instructors, and researchers."
+who = "All University of Miskolc students, instructors, and researchers"
+how = "Access through the University of Miskolc MATLAB portal."
+source = "https://www.uni-miskolc.hu/elet-a-campuson/digitalis-szolgaltatasok/tanulast-tamogato-szoftverek/matlab/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Life and psychological counselling for academic, crisis, stress, and communication difficulties."
+who = "University of Miskolc students and staff"
+how = "Submit the student M365 form or write to pszichologus@uni-miskolc.hu."
+source = "https://www.uni-miskolc.hu/elet-a-campuson/egeszseg/eletvezetesi-es-pszichologiai-tanacsadas/"
+checked = 2027-01-02
+found_by = "script"

@@ -31,3 +31,35 @@ who = "Students"
 source = "https://www.bme.hu/BME-s-lettem"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps with your @edu.bme.hu account."
+who = "BME students"
+how = "Set up a Microsoft Office 365 username in BME Directory (login.bme.hu) and install via aka.ms/office-install."
+source = "https://login.bme.hu/office365/oktatasi/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "MATLAB and toolboxes for BME students to install on personal computers."
+who = "BME students"
+how = "Register on mathworks.com/login with your @edu.bme.hu email and link the BME activation key."
+limits = "Up to 2 activated computers per student."
+source = "https://math.bme.hu/matlab"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free individual psychological counselling (typically 6 sessions per semester) through HSZK."
+who = "BME students"
+how = "Apply through the HSZK student counselling service."
+limits = "Once per semester, average 6 sessions; expect a 1-2 month waitlist."
+source = "https://etk.bme.hu/tanulmanyi-tajekoztato/egyetemi-szolgaltatasok/hallgatoi-tanacsadas/"
+checked = 2027-01-02
+found_by = "script"

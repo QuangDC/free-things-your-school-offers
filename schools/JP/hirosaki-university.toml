@@ -1,0 +1,15 @@
+name = "Hirosaki University"
+local_name = "弘前大学"
+country = "JP"
+website = "http://www.hirosaki-u.ac.jp/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free confidential mental health counselling at the Health Administration Center (Bunkyo-cho 2F); anonymous booking allowed."
+who = "Hirosaki University students"
+how = "Reserve by phone, email, or in person at the Health Administration Center reception (walk-ins subject to availability)."
+limits = "About 30 to 60 minutes per session."
+source = "https://hokekan.hirosaki-u.ac.jp/mental-health/"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,24 @@
+name = "John von Neumann University"
+local_name = "Neumann János Egyetem"
+country = "HU"
+website = "http://www.uni-neumann.hu"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Unlimited access to MATLAB, Simulink, and over 100 academic toolboxes on university and personal devices."
+who = "All John von Neumann University students, instructors, and researchers"
+how = "Sign in at nje.hu/szolgaltatasok/informatikai-szolgaltatasok/matlab with university credentials."
+source = "https://nje.hu/szolgaltatasok/informatikai-szolgaltatasok/matlab"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free psychological and mental health counselling for students experiencing excessive stress or difficulties."
+who = "All John von Neumann University students"
+how = "Book an appointment via the Student Services Centre counselling page."
+source = "https://hszk.nje.hu/tanacsadas/pszichologiai-es-mentalhigienes-tanacsadas"
+checked = 2027-01-02
+found_by = "script"

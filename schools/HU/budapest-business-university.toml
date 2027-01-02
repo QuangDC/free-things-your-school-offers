@@ -1,0 +1,26 @@
+name = "Budapest Business University"
+local_name = "Budapesti Gazdaságtudományi Egyetem"
+country = "HU"
+website = "https://uni-bge.hu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 Office apps (Word, Excel, PowerPoint, Outlook, Teams), 50 GB mail, and 1 TB OneDrive."
+who = "Active Budapest Business University students"
+how = "Sign in with your @unibge.hu student email at microsoft365.com/apps."
+limits = "Up to 5 PC/Mac, 5 tablets, and 5 phones; 1 TB OneDrive."
+source = "https://uni-bge.hu/hu/tajekoztato-az-o365-szolgaltatasrol"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free mental health and psychological counselling for active students."
+who = "Active Budapest Business University students"
+how = "Fill out the short intake questionnaire on the university counselling page."
+limits = "Up to 6 sessions of 50 minutes per academic year."
+source = "https://uni-bge.hu/hu/hallgatoknak/mentalhigienes-pszichologiai-tanacsadas"
+checked = 2027-01-02
+found_by = "script"

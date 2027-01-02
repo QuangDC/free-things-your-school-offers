@@ -1,0 +1,35 @@
+name = "Kyushu University"
+local_name = "九州大学"
+country = "JP"
+website = "https://www.kyushu-u.ac.jp/en/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 Apps (Word, Excel, PowerPoint, etc.) to install on personal PCs."
+who = "Kyushu University students"
+how = "Follow the installation instructions on the university BYOD and Microsoft 365 pages using your SSO-KID."
+limits = "Accounts starting with 'a' are not included."
+source = "https://byod.iii.kyushu-u.ac.jp/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Microsoft Copilot"
+category = "ai"
+summary = "Generative AI chat service Microsoft Copilot provided via the university Microsoft 365 account."
+who = "Students and staff with an SSO-KID"
+how = "Set up multi-factor authentication (MFA) and sign in to Microsoft 365 with your SSO-KID."
+source = "https://ci.iii.kyushu-u.ac.jp/365/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Antivirus software"
+category = "software"
+summary = "Trend Micro Apex One antivirus software, free for students who want it."
+who = "Kyushu University students"
+how = "Follow the BYOD setup guide on the university IT site."
+source = "https://byod.iii.kyushu-u.ac.jp/"
+checked = 2027-01-02
+found_by = "script"
