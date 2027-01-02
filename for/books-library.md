@@ -3,7 +3,7 @@
 
 **Good for:** Textbooks, articles and databases you would otherwise pay for.
 
-347 offers · 322 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+348 offers · 323 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -358,6 +358,10 @@
 - **Universidad Autónoma de Ciudad Juárez**: [Medical & legal e-library (BIVIR)](https://www.uacj.mx/bibliotecas/BIVIR/base_datos.html?undefined) 🤖
 - **Universidad Autónoma de Guerrero**: [Taylor & Francis academic resources](https://micd.uagro.mx/index.php/plataformas-servicios) 🤖
 - **Universidad Autónoma de la Ciudad de México**: [Student Library books (Biblioteca del Estudiante)](https://uacm.edu.mx/Organizacion/CoordinacionAcademica/Biblioteca_Estudiante) 🤖, [Digital library (Biblioteca Digital UACM)](https://uacm.edu.mx/academica/Recursos-electr%C3%B3nicos) 🤖
+
+## Nepal · 1 school
+
+- **Tribhuvan University**: [Remote e-library access](https://tucl.tu.edu.np/pages/eresources-1463) 🤖
 
 ## Netherlands · 3 schools
 

@@ -1,0 +1,13 @@
+name = "Cavendish University Uganda"
+country = "UG"
+website = "https://www.cavendish.ac.ug/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential one-to-one and tele-counselling through MindLyfe for academic stress, relationships, adjustment, and personal growth."
+who = "Cavendish University Uganda students and staff, including distance learners"
+how = "Sign in to the MindLyfe platform at mindlyfe.cavendish.ac.ug to choose a therapist and book a time."
+source = "https://mindlyfe.cavendish.ac.ug/"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,15 @@
+name = "Ilia State University"
+local_name = "ილიას სახელმწიფო უნივერსიტეტი"
+country = "GE"
+website = "https://iliauni.edu.ge/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual and group psychological counselling for anxiety, low mood, fears, relationship issues, and stress, in person or remotely."
+who = "Ilia State University students"
+how = "Email ispcc@iliauni.edu.ge to book an in-person or remote session."
+limits = "Usually 1 to 6 sessions."
+source = "https://iliauni.edu.ge/ge/studentebistvis/iliaunis-studentta-fsiqologiuri-konsultirebis-centri"
+checked = 2027-01-02
+found_by = "script"

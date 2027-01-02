@@ -1,0 +1,13 @@
+name = "Prime College"
+country = "NP"
+website = "https://prime.edu.np/"
+
+[[offers]]
+name = "Career and job placement service"
+category = "career"
+summary = "Job, internship, and traineeship placement services plus workplace preparation for students and graduates."
+who = "All current and former Prime College students"
+how = "Contact the Prime Career Center at Prime College."
+source = "https://prime.edu.np/career/"
+checked = 2027-01-02
+found_by = "script"

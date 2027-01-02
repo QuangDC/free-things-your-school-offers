@@ -1,0 +1,55 @@
+name = "Kathmandu University"
+local_name = "काठमाडौं विश्वविद्यालय"
+country = "NP"
+website = "https://ku.edu.np/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and OneNote in the browser, plus OneDrive cloud storage."
+who = "Kathmandu University students and faculty"
+how = "Go to the Microsoft Education Products page, sign up with your @student.ku.edu.np email, and open myapps.microsoft.com."
+limits = "Works only online in the browser."
+source = "https://isms.ku.edu.np/services.php"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Google Workspace"
+category = "cloud"
+summary = "Google Drive shared cloud storage, Docs, Sheets, Slides, Forms, and Google Meet."
+who = "Kathmandu University students and staff with an official KU email"
+how = "Sign in using your @student.ku.edu.np email address."
+source = "https://isms.ku.edu.np/services.php"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "On-campus gym at Dhulikhel with bodybuilding and cardio equipment and showers."
+who = "All Kathmandu University students"
+how = "Use the fitness centre at the Central Campus in Dhulikhel."
+source = "https://ku.edu.np/student-activities"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Campus swimming pool"
+category = "health"
+summary = "On-campus swimming pool at the Dhulikhel central campus for fitness and relaxation."
+who = "Anyone with a Kathmandu University ID card"
+how = "Show your Kathmandu University ID card at the pool."
+source = "https://ku.edu.np/student-activities"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential psychological, emotional, academic, and career guidance and counselling at Dhulikhel Central Campus."
+who = "Kathmandu University students"
+how = "Visit or contact the KU Guidance and Counseling Cell at Central Campus, Dhulikhel."
+source = "https://ku.edu.np/features/guidance-counseling-cell"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "M'hamed Bougara University of Boumerdès"
+local_name = "جامعة أمحمد بوقرة بومرداس"
+country = "DZ"
+website = "http://www.univ-boumerdes.dz/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "University psychological help centre staffed by clinical researchers and speech therapists offering counselling and referrals to students."
+who = "University of Boumerdès students"
+how = "Contact the CAPU centre by email at capu@univ-boumerdes.dz."
+source = "https://umbb.univ-boumerdes.dz/centre-dassistance-psychologique/"
+checked = 2027-01-02
+found_by = "script"

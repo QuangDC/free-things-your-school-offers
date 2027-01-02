@@ -1,0 +1,13 @@
+name = "Bugema University"
+country = "UG"
+website = "https://www.bugemauniv.ac.ug/"
+
+[[offers]]
+name = "Campus gym"
+category = "health"
+summary = "On-campus gym with modern fitness equipment for strength, wellness, and stress relief."
+who = "Bugema University students"
+how = "Visit the Bugema University gym on campus."
+source = "https://bugemauniv.ac.ug/fitness-athletics/"
+checked = 2027-01-02
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-523 offers · 453 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+524 offers · 454 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -542,6 +542,10 @@
 ## Mongolia · 1 school
 
 - **Otgontenger University**: [Job placement (үнэ төлбөргүй зуучлуулах)](https://www.otgontenger.edu.mn/mn/student/studentemployment) 🤖
+
+## Nepal · 1 school
+
+- **Prime College**: [Career and job placement service](https://prime.edu.np/career/) 🤖
 
 ## Netherlands · 2 schools
 

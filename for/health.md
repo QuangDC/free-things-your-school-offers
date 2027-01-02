@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-2798 offers · 2156 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+2811 offers · 2166 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1255,6 +1255,10 @@
 
 - **University of New York Tirana**: [Student Counseling Center](https://new.unyt.edu.al/units/student-counseling-center/) 🤖
 
+## Algeria · 1 school
+
+- **M'hamed Bougara University of Boumerdès**: [Counselling](https://umbb.univ-boumerdes.dz/centre-dassistance-psychologique/) 🤖
+
 ## Antigua & Barbuda · 1 school
 
 - **American University of Antigua**: [Campus fitness center](https://www.auamed.org/student-experience/studying-in-antigua/campus-life/) 🤖
@@ -1618,9 +1622,11 @@
 - **Villa Arson**: [Counselling](https://villa-arson.fr/en/school-of-art/organisation-of-studies/student-life/) 🤖
 - **École nationale supérieure Louis-Lumière**: [Preventive health care (Médecine préventive)](https://www.ens-louis-lumiere.fr/lecole/prevention-sante-a-lens-louis-lumiere/) 🤖
 
-## Georgia · 2 schools
+## Georgia · 4 schools
 
+- **David Aghmashenebeli University of Georgia**: [Counselling](https://sdasu.edu.ge/trening-centri/) 🤖
 - **Georgian Technical University**: [Student psychological counselling](https://www.gtu.edu.ge/en/research/scientific-research-centers/self-funded/it-konsaltingis-sametsniero-kvlevis-tsentri/) 🤖
+- **Ilia State University**: [Counselling](https://iliauni.edu.ge/ge/studentebistvis/iliaunis-studentta-fsiqologiuri-konsultirebis-centri) 🤖
 - **New Vision University**: [Counselling (Well-being Center)](https://newvision.ge/en/page/4-student/health-and-wellbeing/) 🤖
 
 ## Germany · 31 schools
@@ -2044,6 +2050,10 @@
 - **Al Akhawayn University**: [Counseling services](https://aui.ma/counseling-services) 🤖
 - **Mohamed I University**: [University health centre (Centre de santé)](https://www.ump.ma/fr/centre-dinformation-dorientation-et-de-la-vie-estudiantine-ciove/centre-de-sante-universitaire) 🤖
 
+## Nepal · 1 school
+
+- **Kathmandu University**: [Campus gym](https://ku.edu.np/student-activities) 🤖, [Campus swimming pool](https://ku.edu.np/student-activities) 🤖, [Counselling](https://ku.edu.np/features/guidance-counseling-cell) 🤖
+
 ## Netherlands · 5 schools
 
 - **Erasmus University Rotterdam**: [ROOM student wellbeing app](https://www.eur.nl/en/education/study-rotterdam/student-wellbeing/room-grow) 🤖
@@ -2403,8 +2413,9 @@
 - **Taipei National University of the Arts**: [Psychological counselling (個別心理諮商)](https://consultant.tnua.edu.tw/individual-consultation-appointment-method/) 🤖
 - **Yuan Ze University**: [Counselling and psychological tests](https://www.yzu.edu.tw/admin/st/index.php/tw/component/content/article/540-2016-05-20-06-42-36?Itemid=661&catid=70) 🤖
 
-## Tanzania · 3 schools
+## Tanzania · 4 schools
 
+- **Catholic University of Health and Allied Sciences**: [Gym and sports facilities](https://bugando.ac.tz/campuslife.php) 🤖, [Counselling](https://bugando.ac.tz/campuslife.php) 🤖
 - **Institute of Rural Development Planning - Dodoma**: [Counselling](https://irdp.ac.tz/Pages/4y1aKReQGw) 🤖
 - **Kampala International University in Tanzania**: [Counselling](https://kiut.ac.tz/students/students_life/counseling_and_guidance_services) 🤖
 - **University of Dar Es Salaam**: [Counselling Unit](http://www.udsm.ac.tz/counselling-unit) 🤖
@@ -2436,11 +2447,15 @@
 
 - **University of the Virgin Islands**: [Counseling Services](https://www.uvi.edu/student-life/student-affairs/counseling-career-svc/counseling/) 🤖, [Mental Health First Aid training](https://www.uvi.edu/student-life/student-affairs/counseling-career-svc/counseling/mental-health-awareness.html) 🤖, [QPR suicide prevention training](https://www.uvi.edu/student-life/student-affairs/counseling-career-svc/counseling/mental-health-awareness.html) 🤖
 
-## Uganda · 5 schools
+## Uganda · 9 schools
 
 - **Bishop Stuart University**: [Counselling](https://www.bsu.ac.ug/student-gateway/university-services/counselling-and-guidance/) 🤖
+- **Bugema University**: [Campus gym](https://bugemauniv.ac.ug/fitness-athletics/) 🤖
+- **Busitema University**: [Campus clinic](https://busitema.ac.ug/current-students/health-service-unit) 🤖
+- **Cavendish University Uganda**: [Counselling](https://mindlyfe.cavendish.ac.ug/) 🤖
 - **Kampala International University**: [University medical clinic](https://kiu.ac.ug/students/student-health) 🤖, [Trainings: workshops and seminars (counselling)](https://kiu.ac.ug/students/counselling) 🤖
 - **King Ceasor University**: [Counselling](https://kcu.ac.ug/students/) 🤖
+- **Kumi University**: [Counselling](https://www.kumiuniversity.ac.ug/student-life/life-on-campus) 🤖
 - **Kyambogo University**: [Guidance and counselling](https://welfare.kyu.ac.ug/) 🤖
 - **Team University**: [Counselling](http://teamuniversity.ac.ug/student-life) 🤖
 
@@ -2474,8 +2489,9 @@
 - **Sorbonne University Abu Dhabi**: [Counselling Services](https://www.sorbonne.ae/student-life-and-services/student-success-and-wellbeing) 🤖
 - **University of Dubai**: [Counselling](https://ud.ac.ae/student-life/office-of-student-counseling/) 🤖
 
-## Uzbekistan · 1 school
+## Uzbekistan · 2 schools
 
+- **New Uzbekistan University**: [Counselling](https://newuu.uz/en/student-service/mental-health-counseling) 🤖
 - **TEAM University Tashkent**: [Counselling (Wellbeing support)](https://teamuni.uz/en/student-support) 🤖
 
 ## Venezuela · 2 schools

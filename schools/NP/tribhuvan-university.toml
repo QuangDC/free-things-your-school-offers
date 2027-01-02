@@ -1,0 +1,15 @@
+name = "Tribhuvan University"
+local_name = "त्रिभुवन विश्वविद्यालय"
+country = "NP"
+website = "https://tu.edu.np/"
+
+[[offers]]
+name = "Remote e-library access"
+category = "library"
+summary = "Remote access to subscribed scholarly databases, e-books, and e-journals through MyLOFT from anywhere using a university email."
+who = "Tribhuvan University students, faculty, and staff with an official TU domain email"
+how = "Register at the TU Central Library eResources page with your official TU email address and follow the MyLOFT login email."
+limits = "Needs a university email, not a personal one."
+source = "https://tucl.tu.edu.np/pages/eresources-1463"
+checked = 2027-01-02
+found_by = "script"

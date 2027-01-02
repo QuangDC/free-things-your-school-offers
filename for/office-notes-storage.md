@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1715 offers · 1462 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1716 offers · 1463 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1393,6 +1393,10 @@
 ## Morocco · 1 school
 
 - **Mohammed V University**: [Microsoft 365 online](https://www.um5.ac.ma/services) 🤖
+
+## Nepal · 1 school
+
+- **Kathmandu University**: [Microsoft 365](https://isms.ku.edu.np/services.php) 🤖
 
 ## Netherlands · 8 schools
 

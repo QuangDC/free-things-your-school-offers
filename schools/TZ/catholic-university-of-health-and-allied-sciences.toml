@@ -1,0 +1,23 @@
+name = "Catholic University of Health and Allied Sciences"
+country = "TZ"
+website = "https://www.bugando.ac.tz/"
+
+[[offers]]
+name = "Gym and sports facilities"
+category = "health"
+summary = "Access to a campus gymnasium, football fields, basketball and tennis courts, fitness classes, and group training sessions."
+who = "Catholic University of Health and Allied Sciences students"
+how = "Use the campus sports facilities or join clubs through the Sports and Recreation office."
+source = "https://bugando.ac.tz/campuslife.php"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "On-campus counselling for study, home, family, and work-related issues through the joint Chaplaincy."
+who = "Students of all religious backgrounds"
+how = "Visit the Chaplaincy office located outside the St. Martin De Porres Chapel on the BMC premises."
+source = "https://bugando.ac.tz/campuslife.php"
+checked = 2027-01-02
+found_by = "script"

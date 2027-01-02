@@ -1,0 +1,14 @@
+name = "Busitema University"
+country = "UG"
+website = "https://www.busitema.ac.ug/"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "24/7 campus clinics at all six Busitema University campuses providing healthcare to students and staff."
+who = "Busitema University students and staff"
+how = "Visit the clinic at your campus; the Main Campus coordinates referrals."
+limits = "Services differ from campus to campus."
+source = "https://busitema.ac.ug/current-students/health-service-unit"
+checked = 2027-01-02
+found_by = "script"

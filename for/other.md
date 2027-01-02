@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-690 offers · 526 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+691 offers · 527 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -561,6 +561,10 @@
 ## Moldova · 1 school
 
 - **Bogdan Petriceicu Hasdeu State University**: [Sports clubs (Cluburi sportive)](https://www.usch.md/cluburi-sportive/) 🤖
+
+## Nepal · 1 school
+
+- **Kathmandu University**: [Google Workspace](https://isms.ku.edu.np/services.php) 🤖
 
 ## Netherlands · 3 schools
 

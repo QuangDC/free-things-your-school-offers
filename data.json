@@ -32335,6 +32335,32 @@
   ]
  },
  {
+  "file": "schools/DZ/m-hamed-bougara-university-of-boumerdes.toml",
+  "name": "M'hamed Bougara University of Boumerdès",
+  "local_name": "جامعة أمحمد بوقرة بومرداس",
+  "country": "DZ",
+  "website": "http://www.univ-boumerdes.dz/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "University psychological help centre staffed by clinical researchers and speech therapists offering counselling and referrals to students.",
+    "who": "University of Boumerdès students",
+    "how": "Contact the CAPU centre by email at capu@univ-boumerdes.dz.",
+    "source": "https://umbb.univ-boumerdes.dz/centre-dassistance-psychologique/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/EC/central-university-of-ecuador.toml",
   "name": "Central University of Ecuador",
   "local_name": "Universidad Central del Ecuador",
@@ -51917,6 +51943,32 @@
   ]
  },
  {
+  "file": "schools/GE/david-aghmashenebeli-university-of-georgia.toml",
+  "name": "David Aghmashenebeli University of Georgia",
+  "local_name": "საქართველოს დავით აღმაშენებლის სახელობის უნივერსიტეტი",
+  "country": "GE",
+  "website": "https://sdasu.edu.ge/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential psychological support for emotional well-being offered through the Career Development and Employment Center.",
+    "who": "David Aghmashenebeli University of Georgia students",
+    "how": "Contact the Career Development and Employment Center on sdasu.edu.ge.",
+    "source": "https://sdasu.edu.ge/trening-centri/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/GE/georgian-technical-university.toml",
   "name": "Georgian Technical University",
   "local_name": "საქართველოს ტექნიკური უნივერსიტეტი",
@@ -51934,6 +51986,33 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/GE/ilia-state-university.toml",
+  "name": "Ilia State University",
+  "local_name": "ილიას სახელმწიფო უნივერსიტეტი",
+  "country": "GE",
+  "website": "https://iliauni.edu.ge/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Individual and group psychological counselling for anxiety, low mood, fears, relationship issues, and stress, in person or remotely.",
+    "who": "Ilia State University students",
+    "how": "Email ispcc@iliauni.edu.ge to book an in-person or remote session.",
+    "limits": "Usually 1 to 6 sessions.",
+    "source": "https://iliauni.edu.ge/ge/studentebistvis/iliaunis-studentta-fsiqologiuri-konsultirebis-centri",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -80889,6 +80968,153 @@
   ]
  },
  {
+  "file": "schools/NP/kathmandu-university.toml",
+  "name": "Kathmandu University",
+  "local_name": "काठमाडौं विश्वविद्यालय",
+  "country": "NP",
+  "website": "https://ku.edu.np/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint and OneNote in the browser, plus OneDrive cloud storage.",
+    "who": "Kathmandu University students and faculty",
+    "how": "Go to the Microsoft Education Products page, sign up with your @student.ku.edu.np email, and open myapps.microsoft.com.",
+    "limits": "Works only online in the browser.",
+    "source": "https://isms.ku.edu.np/services.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Google Workspace",
+    "category": "cloud",
+    "summary": "Google Drive shared cloud storage, Docs, Sheets, Slides, Forms, and Google Meet.",
+    "who": "Kathmandu University students and staff with an official KU email",
+    "how": "Sign in using your @student.ku.edu.np email address.",
+    "source": "https://isms.ku.edu.np/services.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Campus gym",
+    "category": "health",
+    "summary": "On-campus gym at Dhulikhel with bodybuilding and cardio equipment and showers.",
+    "who": "All Kathmandu University students",
+    "how": "Use the fitness centre at the Central Campus in Dhulikhel.",
+    "source": "https://ku.edu.np/student-activities",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Campus swimming pool",
+    "category": "health",
+    "summary": "On-campus swimming pool at the Dhulikhel central campus for fitness and relaxation.",
+    "who": "Anyone with a Kathmandu University ID card",
+    "how": "Show your Kathmandu University ID card at the pool.",
+    "source": "https://ku.edu.np/student-activities",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential psychological, emotional, academic, and career guidance and counselling at Dhulikhel Central Campus.",
+    "who": "Kathmandu University students",
+    "how": "Visit or contact the KU Guidance and Counseling Cell at Central Campus, Dhulikhel.",
+    "source": "https://ku.edu.np/features/guidance-counseling-cell",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/NP/prime-college.toml",
+  "name": "Prime College",
+  "country": "NP",
+  "website": "https://prime.edu.np/",
+  "offers": [
+   {
+    "name": "Career and job placement service",
+    "category": "career",
+    "summary": "Job, internship, and traineeship placement services plus workplace preparation for students and graduates.",
+    "who": "All current and former Prime College students",
+    "how": "Contact the Prime Career Center at Prime College.",
+    "source": "https://prime.edu.np/career/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/NP/tribhuvan-university.toml",
+  "name": "Tribhuvan University",
+  "local_name": "त्रिभुवन विश्वविद्यालय",
+  "country": "NP",
+  "website": "https://tu.edu.np/",
+  "offers": [
+   {
+    "name": "Remote e-library access",
+    "category": "library",
+    "summary": "Remote access to subscribed scholarly databases, e-books, and e-journals through MyLOFT from anywhere using a university email.",
+    "who": "Tribhuvan University students, faculty, and staff with an official TU domain email",
+    "how": "Register at the TU Central Library eResources page with your official TU email address and follow the MyLOFT login email.",
+    "limits": "Needs a university email, not a personal one.",
+    "source": "https://tucl.tu.edu.np/pages/eresources-1463",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "books-library"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/NZ/ara-institute-of-canterbury.toml",
   "name": "Ara Institute of Canterbury",
   "country": "NZ",
@@ -96338,6 +96564,48 @@
   ]
  },
  {
+  "file": "schools/TZ/catholic-university-of-health-and-allied-sciences.toml",
+  "name": "Catholic University of Health and Allied Sciences",
+  "country": "TZ",
+  "website": "https://www.bugando.ac.tz/",
+  "offers": [
+   {
+    "name": "Gym and sports facilities",
+    "category": "health",
+    "summary": "Access to a campus gymnasium, football fields, basketball and tennis courts, fitness classes, and group training sessions.",
+    "who": "Catholic University of Health and Allied Sciences students",
+    "how": "Use the campus sports facilities or join clubs through the Sports and Recreation office.",
+    "source": "https://bugando.ac.tz/campuslife.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "On-campus counselling for study, home, family, and work-related issues through the joint Chaplaincy.",
+    "who": "Students of all religious backgrounds",
+    "how": "Visit the Chaplaincy office located outside the St. Martin De Porres Chapel on the BMC premises.",
+    "source": "https://bugando.ac.tz/campuslife.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TZ/institute-of-rural-development-planning-dodoma.toml",
   "name": "Institute of Rural Development Planning - Dodoma",
   "country": "TZ",
@@ -97472,6 +97740,82 @@
   ]
  },
  {
+  "file": "schools/UG/bugema-university.toml",
+  "name": "Bugema University",
+  "country": "UG",
+  "website": "https://www.bugemauniv.ac.ug/",
+  "offers": [
+   {
+    "name": "Campus gym",
+    "category": "health",
+    "summary": "On-campus gym with modern fitness equipment for strength, wellness, and stress relief.",
+    "who": "Bugema University students",
+    "how": "Visit the Bugema University gym on campus.",
+    "source": "https://bugemauniv.ac.ug/fitness-athletics/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/UG/busitema-university.toml",
+  "name": "Busitema University",
+  "country": "UG",
+  "website": "https://www.busitema.ac.ug/",
+  "offers": [
+   {
+    "name": "Campus clinic",
+    "category": "health",
+    "summary": "24/7 campus clinics at all six Busitema University campuses providing healthcare to students and staff.",
+    "who": "Busitema University students and staff",
+    "how": "Visit the clinic at your campus; the Main Campus coordinates referrals.",
+    "limits": "Services differ from campus to campus.",
+    "source": "https://busitema.ac.ug/current-students/health-service-unit",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/UG/cavendish-university-uganda.toml",
+  "name": "Cavendish University Uganda",
+  "country": "UG",
+  "website": "https://www.cavendish.ac.ug/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential one-to-one and tele-counselling through MindLyfe for academic stress, relationships, adjustment, and personal growth.",
+    "who": "Cavendish University Uganda students and staff, including distance learners",
+    "how": "Sign in to the MindLyfe platform at mindlyfe.cavendish.ac.ug to choose a therapist and book a time.",
+    "source": "https://mindlyfe.cavendish.ac.ug/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/UG/kampala-international-university.toml",
   "name": "Kampala International University",
   "country": "UG",
@@ -97533,6 +97877,31 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/UG/kumi-university.toml",
+  "name": "Kumi University",
+  "country": "UG",
+  "website": "https://kumiuniversity.ac.ug/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Daily walk-in counselling via the Dean of Students office plus specialized sessions with the University Counselor every Tuesday and Thursday.",
+    "who": "Kumi University students",
+    "how": "Walk in at the Dean of Students office daily or visit the University Clinic on Tuesday or Thursday.",
+    "source": "https://www.kumiuniversity.ac.ug/student-life/life-on-campus",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -217893,6 +218262,32 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/UZ/new-uzbekistan-university.toml",
+  "name": "New Uzbekistan University",
+  "local_name": "Yangi O'zbekiston universiteti",
+  "country": "UZ",
+  "website": "https://newuu.uz/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential private psychological counselling, stress and anxiety management, emotional support, and wellness workshops.",
+    "who": "New Uzbekistan University students",
+    "how": "Visit Room 214 on campus or contact Student Services at New Uzbekistan University.",
+    "source": "https://newuu.uz/en/student-service/mental-health-counseling",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]

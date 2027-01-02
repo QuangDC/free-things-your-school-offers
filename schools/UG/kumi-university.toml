@@ -1,0 +1,13 @@
+name = "Kumi University"
+country = "UG"
+website = "https://kumiuniversity.ac.ug/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Daily walk-in counselling via the Dean of Students office plus specialized sessions with the University Counselor every Tuesday and Thursday."
+who = "Kumi University students"
+how = "Walk in at the Dean of Students office daily or visit the University Clinic on Tuesday or Thursday."
+source = "https://www.kumiuniversity.ac.ug/student-life/life-on-campus"
+checked = 2027-01-02
+found_by = "script"

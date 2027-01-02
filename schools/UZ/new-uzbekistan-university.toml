@@ -1,0 +1,14 @@
+name = "New Uzbekistan University"
+local_name = "Yangi O'zbekiston universiteti"
+country = "UZ"
+website = "https://newuu.uz/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential private psychological counselling, stress and anxiety management, emotional support, and wellness workshops."
+who = "New Uzbekistan University students"
+how = "Visit Room 214 on campus or contact Student Services at New Uzbekistan University."
+source = "https://newuu.uz/en/student-service/mental-health-counseling"
+checked = 2027-01-02
+found_by = "script"

@@ -6190,6 +6190,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"DZ/m-hamed-bougara-university-of-boumerdes.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "EC/central-university-of-ecuador.toml#Counselling and learning support": {
 "result": "listed",
 "day": "2027-01-02"
@@ -10023,9 +10027,17 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"GE/david-aghmashenebeli-university-of-georgia.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "GE/georgian-technical-university.toml#Student psychological counselling": {
 "result": "free",
 "day": "2026-12-31"
+},
+"GE/ilia-state-university.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "GE/new-vision-university.toml#Counselling (Well-being Center)": {
 "result": "free",
@@ -15116,6 +15128,34 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"NP/kathmandu-university.toml#Campus gym": {
+"result": "free",
+"day": "2027-01-02"
+},
+"NP/kathmandu-university.toml#Campus swimming pool": {
+"result": "free",
+"day": "2027-01-02"
+},
+"NP/kathmandu-university.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"NP/kathmandu-university.toml#Google Workspace": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"NP/kathmandu-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"NP/prime-college.toml#Career and job placement service": {
+"result": "free",
+"day": "2027-01-02"
+},
+"NP/tribhuvan-university.toml#Remote e-library access": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "NZ/ara-institute-of-canterbury.toml#Bus, shuttle or transit rides": {
 "result": "free",
 "day": "2026-12-30"
@@ -17864,6 +17904,14 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"TZ/catholic-university-of-health-and-allied-sciences.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TZ/catholic-university-of-health-and-allied-sciences.toml#Gym and sports facilities": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "TZ/institute-of-rural-development-planning-dodoma.toml#Counselling": {
 "result": "free",
 "day": "2026-12-31"
@@ -18056,6 +18104,18 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"UG/bugema-university.toml#Campus gym": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"UG/busitema-university.toml#Campus clinic": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"UG/cavendish-university-uganda.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "UG/kampala-international-university.toml#Trainings: workshops and seminars (counselling)": {
 "result": "free",
 "day": "2026-12-31"
@@ -18067,6 +18127,10 @@
 "UG/king-ceasor-university.toml#Counselling": {
 "result": "free",
 "day": "2026-12-31"
+},
+"UG/kumi-university.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "UG/kyambogo-university.toml#Guidance and counselling": {
 "result": "free",
@@ -42476,6 +42540,10 @@
 "UZ/it-park-university.toml#Online courses": {
 "result": "free",
 "day": "2026-12-31"
+},
+"UZ/new-uzbekistan-university.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "UZ/samarkand-state-architecture-and-construction-university.toml#Microsoft 365": {
 "result": "free",

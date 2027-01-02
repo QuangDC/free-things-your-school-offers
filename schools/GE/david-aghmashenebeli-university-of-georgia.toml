@@ -1,0 +1,14 @@
+name = "David Aghmashenebeli University of Georgia"
+local_name = "საქართველოს დავით აღმაშენებლის სახელობის უნივერსიტეტი"
+country = "GE"
+website = "https://sdasu.edu.ge/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential psychological support for emotional well-being offered through the Career Development and Employment Center."
+who = "David Aghmashenebeli University of Georgia students"
+how = "Contact the Career Development and Employment Center on sdasu.edu.ge."
+source = "https://sdasu.edu.ge/trening-centri/"
+checked = 2027-01-02
+found_by = "script"
