@@ -1,0 +1,15 @@
+name = "University of Jyväskylä"
+local_name = "Jyväskylän yliopisto"
+country = "FI"
+website = "https://www.jyu.fi/"
+
+[[offers]]
+name = "Sports hall and tennis courts"
+category = "health"
+summary = "A free weekly hour in an indoor sports hall for you and your group; outdoor tennis courts and the campus field too."
+who = "University of Jyväskylä students"
+how = "Mark preferred times in the booking calendar and submit the application form; remaining spring turns are requested via HelpJYU."
+limits = "One hour per week. Bring your own rackets, balls and indoor shoes."
+source = "https://www.jyu.fi/fi/opiskelijavuorot"
+checked = 2027-01-02
+found_by = "script"

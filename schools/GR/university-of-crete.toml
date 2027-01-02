@@ -35,3 +35,13 @@ limits = "Centre operates on weekdays"
 source = "https://www.uoc.gr/KEPSYSY/en/center/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 tools and 1 TB of OneDrive storage."
+who = "University of Crete students and staff"
+how = "Sign in through the GRNET Delos 365 federated authentication portal."
+source = "https://www.csd.uoc.gr/CSD/index.jsp?custom=office365&lang=gr"
+checked = 2027-01-02
+found_by = "script"

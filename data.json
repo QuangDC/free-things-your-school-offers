@@ -1,5 +1,32 @@
 [
  {
+  "file": "schools/AE/abu-dhabi-university.toml",
+  "name": "Abu Dhabi University",
+  "local_name": "جامعة أبوظبي",
+  "country": "AE",
+  "website": "https://adu.ac.ae",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Academic Microsoft 365 suite to install on personal computers, plus 1 TB of OneDrive cloud storage and Teams.",
+    "who": "All Abu Dhabi University students",
+    "how": "Log in at my.adu.ac.ae with your StudentID@students.adu.ac.ae account.",
+    "limits": "1 TB of OneDrive storage.",
+    "source": "https://cdn.adu.ac.ae/flipbooks/pghandbook/files/basic-html/page89.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/AE/ajman-university.toml",
   "name": "Ajman University",
   "local_name": "جامعة عجمان",
@@ -19,6 +46,129 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Email with 50 GB, Microsoft apps in the browser and 1 TB of OneDrive storage.",
+    "who": "Active Ajman University students",
+    "how": "Sign in at outlook.com/ajmanuni.ac.ae with your studentid@ajmanuni.ac.ae account.",
+    "source": "https://www.ajman.ac.ae/en/student-life/student-technology-support",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AE/al-ain-university.toml",
+  "name": "Al Ain University",
+  "local_name": "جامعة العين",
+  "country": "AE",
+  "website": "http://aau.ac.ae/en/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 desktop and online subscription (Word, Excel, PowerPoint, Outlook, Teams, Access, Publisher).",
+    "who": "Al Ain University faculty, staff, and students",
+    "how": "Sign in at portal.office.com with your username@aau.ac.ae account and click Install Office.",
+    "source": "https://aau.ac.ae/en/it-services/free-microsoft-office",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AE/american-university-in-dubai.toml",
+  "name": "American University in Dubai",
+  "local_name": "الجامعة الأمريكية في دبي",
+  "country": "AE",
+  "website": "http://www.aud.edu/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential, short-term one-on-one counselling for personal growth, emotional wellbeing, and campus life challenges, plus referrals to external specialists.",
+    "who": "American University in Dubai students",
+    "how": "Book an appointment via counselor@aud.edu or +971 4 318 3138.",
+    "limits": "Short-term only.",
+    "source": "https://www.aud.edu/on-aud-campus/student-affairs/personal-counseling/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AE/american-university-of-sharjah.toml",
+  "name": "American University of Sharjah",
+  "local_name": "الجامعة الأمريكية في الشارقة",
+  "country": "AE",
+  "website": "https://www.aus.edu/",
+  "offers": [
+   {
+    "name": "Laptop loan",
+    "category": "hardware",
+    "summary": "Borrow one of 36 laptops from the library lockers; a trackball mouse and audio headset can be borrowed at the Service Desk.",
+    "who": "American University of Sharjah students",
+    "how": "Borrow a laptop from the AUS Library laptop lockers.",
+    "limits": "You pay for loss or damage.",
+    "source": "https://library.aus.edu/services/pc/information",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AE/canadian-university-dubai.toml",
+  "name": "Canadian University Dubai",
+  "local_name": "الجامعة الكندية دبي",
+  "country": "AE",
+  "website": "http://www.cud.ac.ae/",
+  "offers": [
+   {
+    "name": "Campus clinic",
+    "category": "health",
+    "summary": "Free primary healthcare, first aid, and care for minor illnesses and injuries from licensed nurses, plus doctor appointments.",
+    "who": "Canadian University Dubai students, faculty, and staff",
+    "how": "Walk in or book an appointment for a doctor's consultation at the Health Center (ground floor, CUD HUB).",
+    "source": "https://www.cud.ac.ae/student-affairs/health-centre",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -91,6 +241,33 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AE/heriot-watt-university-dubai.toml",
+  "name": "Heriot-Watt University Dubai",
+  "local_name": "جامعة هيريوت وات دبي",
+  "country": "AE",
+  "website": "http://www.hw.ac.uk/dubai",
+  "offers": [
+   {
+    "name": "Campus shuttle bus",
+    "category": "transport",
+    "summary": "Complimentary weekday shuttle bus running year-round between Dubai Internet City (DIC) Metro Station and the campus.",
+    "who": "Heriot-Watt University Dubai students",
+    "how": "Board near the roundabout between Two Seasons Hotel and Jewel Tower, or at the sports field on campus.",
+    "limits": "Weekdays only; the bus leaves when it is full.",
+    "source": "https://www.hw.ac.uk/dubai/campus/transport-and-parking",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "getting-around"
     ]
    }
   ]
@@ -255,6 +432,51 @@
     },
     "groups": [
      "other"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/AE/university-of-sharjah.toml",
+  "name": "University of Sharjah",
+  "local_name": "جامعة الشارقة",
+  "country": "AE",
+  "website": "http://www.sharjah.ac.ae/",
+  "offers": [
+   {
+    "name": "Free student bus",
+    "category": "transport",
+    "summary": "Free bus service between the University of Sharjah, Sharjah City, surrounding areas, and the Eastern Region, plus internal campus shuttles.",
+    "who": "University of Sharjah students",
+    "how": "Check bus routes and schedules via University City of Sharjah transportation (info@uc.gov.ae, +971 6 511 4111) or the mobile app.",
+    "limits": "Buses to other emirates, such as Abu Dhabi, cost money.",
+    "source": "https://www.sharjah.ac.ae/Student-Life/Transportation",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "getting-around"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Students can download and sign in to Microsoft 365 apps on up to five devices.",
+    "who": "University of Sharjah students, faculty, and staff",
+    "how": "Download and sign in to Microsoft 365 with your university account.",
+    "limits": "Up to 5 devices.",
+    "source": "https://www.sharjah.ac.ae/Services/Departments/ITC/Infrastructure-Services",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -8764,6 +8986,33 @@
   ]
  },
  {
+  "file": "schools/BE/artevelde-university-of-applied-sciences.toml",
+  "name": "Artevelde University of Applied Sciences",
+  "local_name": "Arteveldehogeschool",
+  "country": "BE",
+  "website": "https://www.arteveldehogeschool.be/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free and confidential psychosocial counselling sessions through Stuvo, with warm referrals if longer-term help is needed.",
+    "who": "Arteveldehogeschool students",
+    "how": "Talk to a Stuvo staff member on campus, who arranges the appointment.",
+    "limits": "5 sessions on average.",
+    "source": "https://www.arteveldehogeschool.be/nl/bij-ons-studeren/tijdens-je-opleiding/studentenvoorzieningen",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/BE/arts2.toml",
   "name": "Arts²",
   "country": "BE",
@@ -9029,6 +9278,41 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Laptop loan",
+    "category": "hardware",
+    "summary": "Temporary laptop loan for students without a working laptop due to loss, damage, or temporary financial shortfall.",
+    "who": "UGent degree students (27+ credits, or graduation year) without a prior master's degree",
+    "how": "Apply online through the Social Service; collect the laptop at the Studentencentrum.",
+    "limits": "At most 12 months in total during your studies.",
+    "source": "https://www.ugent.be/student/nl/welzijn-gezondheid/studiekosten/een-laptop-ontlenen-van-de-sociale-dienst",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential short-term individual counselling, workshops, and training at the Studentencentrum, Campus Sterre, Campus Merelbeke, or online.",
+    "who": "All UGent students",
+    "how": "Book in the online calendar or contact the Studentencentrum.",
+    "source": "https://www.ugent.be/student/nl/welzijn-gezondheid/mentaal-welzijn/studentenpsychologen",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -9092,6 +9376,42 @@
     "groups": [
      "writing-languages-humanities"
     ]
+   },
+   {
+    "name": "Laptop loan",
+    "category": "hardware",
+    "summary": "Students can borrow a free temporary laptop once during their studies for four months, subject to availability.",
+    "who": "Hasselt University students",
+    "how": "Complete and sign the application form from the student portal and email it as a PDF from your student email to socialedienst@uhasselt.be.",
+    "limits": "Once, for 4 months, if a laptop is available.",
+    "source": "https://www.uhasselt.be/en/info-for/current-students/guidance-and-support/financial-support",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential individual and group sessions (45–60 min) on Diepenbeek or Hasselt campus or online, with no waiting list.",
+    "who": "All Hasselt University students",
+    "how": "Book directly using the individual psychologist calendars on the UHasselt website.",
+    "limits": "PhD students can only join group sessions.",
+    "source": "https://www.uhasselt.be/en/info-for/current-students/guidance-and-support/student-psychologist",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -9117,6 +9437,67 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "Food parcels",
+    "category": "food",
+    "summary": "Solidarity food parcels (pasta, flour, sugar, eggs, etc.) available for students in need.",
+    "who": "HEPL students in financial need",
+    "how": "Check details and apply through HEPL student benefits / Social Service.",
+    "source": "https://www.hepl.be/fr/avantages-octroyes-aux-etudiants-hepl",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "food"
+    ]
+   },
+   {
+    "name": "Laptop loan",
+    "category": "hardware",
+    "summary": "Exceptional temporary laptop loan through the digital tools support service in case of breakdown or while waiting for new equipment.",
+    "who": "HEPL students meeting conditions",
+    "how": "Request via the Service d'Aide aux outils numériques.",
+    "limits": "For a short time only, not a whole school year.",
+    "source": "https://www.hepl.be/fr/avantages-octroyes-aux-etudiants-hepl",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BE/haute-ecole-leonard-de-vinci.toml",
+  "name": "Haute École Léonard de Vinci",
+  "country": "BE",
+  "website": "https://www.vinci.be/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential individual counselling with psychologists for exams, motivation, concentration, relationship, or personal difficulties.",
+    "who": "All Haute École Léonard de Vinci students",
+    "how": "Book one or more appointments online through the Casper platform.",
+    "limits": "Short-term support.",
+    "source": "https://www.vinci.be/fr/article/psychologues",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -9288,6 +9669,33 @@
   ]
  },
  {
+  "file": "schools/BE/katholieke-universiteit-leuven.toml",
+  "name": "Katholieke Universiteit Leuven",
+  "local_name": "KU Leuven",
+  "country": "BE",
+  "website": "https://www.kuleuven.be/english/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free individual and group sessions with a first-line psychologist at KU Leuven Stuvo for students who do not yet hold a master's degree.",
+    "who": "KU Leuven students in Leuven who do not yet hold a master's degree",
+    "how": "Book an appointment online via the KU Leuven Stuvo mental wellbeing pages.",
+    "limits": "Leuven campus. Longer psychotherapy and psychiatry cost money.",
+    "source": "https://www.kuleuven.be/stuvo/gezondheid/mentaal-welzijn/psycholoog/prijs",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/BE/louvain-school-of-management.toml",
   "name": "Louvain School of Management",
   "country": "BE",
@@ -9308,6 +9716,50 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BE/uc-leuven-limburg.toml",
+  "name": "UC Leuven-Limburg",
+  "local_name": "Hogeschool UCLL",
+  "country": "BE",
+  "website": "https://www.ucll.be/",
+  "offers": [
+   {
+    "name": "Microsoft Office",
+    "category": "software",
+    "summary": "Microsoft Office, free for your whole degree.",
+    "who": "UCLL students",
+    "how": "Activate through your UCLL student account.",
+    "source": "https://www.ucll.be/nl/studeren-aan-ucll/diensten-voor-studenten/laptop-en-software",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Emergency laptop loan",
+    "category": "hardware",
+    "summary": "In emergency situations, students can temporarily borrow a laptop from UCLL learning centres.",
+    "who": "UCLL students",
+    "how": "Request a temporary laptop at a UCLL learning centre.",
+    "limits": "Emergency situations only.",
+    "source": "https://www.ucll.be/nl/studeren-aan-ucll/diensten-voor-studenten/laptop-en-software",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
     ]
    }
   ]
@@ -9361,6 +9813,24 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Equipment loan",
+    "category": "hardware",
+    "summary": "Borrow headphones, calculators, computer accessories, BibLab devices, and electronics kits from campus libraries.",
+    "who": "UAntwerpen students and staff",
+    "how": "Reserve items online through Book a Thing and pick them up at the campus library desk.",
+    "limits": "At the Drie Eiken and Groenenborger campus libraries.",
+    "source": "https://www.uantwerpen.be/nl/bibliotheek/diensten/book-a-thing/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
     ]
    }
   ]
@@ -9423,6 +9893,58 @@
     "groups": [
      "writing-languages-humanities"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential individual counselling (downtown, Sart Tilman, or video call) and motivational support from Student Affairs psychologists.",
+    "who": "University of Liège students",
+    "how": "Book an appointment by email (soutienpsy@uliege.be) or phone with the Student Affairs psychologists.",
+    "source": "https://www.student.uliege.be/cms/c_11184368/fr/student-ecoute-et-soutien-psychologique",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Paid-for therapy sessions",
+    "category": "health",
+    "summary": "The university pays 5 therapy sessions at its own clinic, or up to 60 euros per session with another psychologist.",
+    "who": "University of Liège students",
+    "how": "Log in to the platform to get your coverage code/certificate and book with CPLU mentioning your student status.",
+    "limits": "5 sessions during your whole degree.",
+    "source": "https://www.student.uliege.be/cms/c_11184368/fr/student-ecoute-et-soutien-psychologique",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Psychiatrist appointments",
+    "category": "health",
+    "summary": "Free appointments with psychiatrists at the university hospital (CHU).",
+    "who": "University of Liège students",
+    "how": "Call 04 366 71 73 to book.",
+    "source": "https://www.student.uliege.be/cms/c_11184368/fr/student-ecoute-et-soutien-psychologique",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -9448,6 +9970,32 @@
     "groups": [
      "writing-languages-humanities",
      "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BE/vrije-universiteit-brussel.toml",
+  "name": "Vrije Universiteit Brussel",
+  "country": "BE",
+  "website": "https://www.vub.be/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential counselling on Etterbeek or Jette campus or via Teams for study stress, exam anxiety, procrastination, motivation, and personal issues.",
+    "who": "Enrolled VUB students (excluding PhD, postgraduate, exam-contract, and salaried MaNaMa students)",
+    "how": "Book a 50-minute first talk online, or drop in at the Study Guidance contact point.",
+    "limits": "Up to 8 sessions of 50 minutes, plus up to 10 check-ins per year.",
+    "source": "https://www.vub.be/nl/studeren-aan-de-vub/praktische-info-voor-studenten/welzijn-en-gezondheid/contacteer-een-studentenpsycholoog",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -9501,6 +10049,24 @@
     },
     "groups": [
      "books-library"
+    ]
+   },
+   {
+    "name": "Campus clinic",
+    "category": "health",
+    "summary": "On-site GP practice offering routine exams, medical consultations, immunizations, lab referrals, and health education, free for AUBG students.",
+    "who": "American University in Bulgaria students",
+    "how": "Visit the Health and Well-Being Center in Skaptopara 1 Residence Hall.",
+    "limits": "Some supplies cost extra; referrals need registration with the campus doctor.",
+    "source": "https://www.aubg.edu/student-life/campus/health-and-well-being-center/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -9586,6 +10152,32 @@
   ]
  },
  {
+  "file": "schools/BG/sofia-university-st-kliment-ohridski.toml",
+  "name": "Sofia University St. Kliment Ohridski",
+  "local_name": "Софийски университет „Св. Климент Охридски“",
+  "country": "BG",
+  "website": "https://www.uni-sofia.bg/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Outlook, Teams and OneDrive, online and as desktop apps.",
+    "who": "Sofia University students, doctoral students, and staff",
+    "how": "Activate your university email first, register at 365.uni-sofia.bg with your SUSI login, then sign in at portal.office.com.",
+    "source": "https://365.uni-sofia.bg/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/BG/technical-university-of-sofia.toml",
   "name": "Technical University of Sofia",
   "local_name": "Технически университет – София",
@@ -9631,6 +10223,32 @@
     },
     "groups": [
      "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/BG/university-of-architecture-civil-engineering-and-geodesy.toml",
+  "name": "University of Architecture, Civil Engineering and Geodesy",
+  "local_name": "Университет по архитектура, строителство и геодезия",
+  "country": "BG",
+  "website": "http://uacg.bg",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint and other Microsoft apps, free for all students.",
+    "who": "UACG students and faculty",
+    "how": "Sign in with your university email account.",
+    "source": "https://my.uacg.bg/page/elektronni-resursi-i-uslugi",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -35897,6 +36515,24 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Individual online and on-campus counselling for time management, procrastination, motivation, study stress, anxiety, burnout, and career planning.",
+    "who": "Bachelor's, master's, doctoral, and exchange students",
+    "how": "Drop in at Starting Point of Wellbeing, online or on campus, or write to the study psychologists.",
+    "limits": "Drop-in sessions are 20–30 min; individual appointments are about 45 min, usually 1–3 meetings (more if needed).",
+    "source": "https://www.aalto.fi/en/palvelut/individual-counselling-by-study-and-career-counselling-psychologists",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -35971,6 +36607,32 @@
   ]
  },
  {
+  "file": "schools/FI/arcada-university-of-applied-sciences.toml",
+  "name": "Arcada University of Applied Sciences",
+  "local_name": "Yrkeshögskolan Arcada",
+  "country": "FI",
+  "website": "http://www.arcada.fi",
+  "offers": [
+   {
+    "name": "ClaroRead Plus and SpellRight",
+    "category": "software",
+    "summary": "Text-to-speech (SV/FI/EN) and English spell-check software installed free on personal computers with a study arrangements certificate.",
+    "who": "Arcada students with a Certificate for Study Arrangements",
+    "how": "Contact it-support@arcada.fi for installation instructions.",
+    "source": "https://start.arcada.fi/en/student-support/well-being/study-counselling-and-support",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/FI/diaconia-university-of-applied-sciences.toml",
   "name": "Diaconia University of Applied Sciences",
   "local_name": "Diakonia-ammattikorkeakoulu",
@@ -36019,6 +36681,24 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential individual counselling (on Pasila campus or online) for study skills, motivation, stress, time management, and mild wellbeing issues.",
+    "who": "All Haaga-Helia degree students from any campus",
+    "how": "Book an appointment online using your Haaga-Helia login.",
+    "limits": "Usually 1 to 5 sessions.",
+    "source": "https://www.haaga-helia.fi/fi/ohjaus-ja-hyvinvointi/opintopsykologi",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -36080,6 +36760,33 @@
     },
     "groups": [
      "computing"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FI/jamk-university-of-applied-sciences.toml",
+  "name": "JAMK University of Applied Sciences",
+  "local_name": "Jyväskylän ammattikorkeakoulu",
+  "country": "FI",
+  "website": "https://www.jamk.fi/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 apps (Word, Excel, PowerPoint, Outlook, Access, Publisher, OneNote) to install on personal computers and mobile devices.",
+    "who": "JAMK students and staff",
+    "how": "Sign in at copilot.cloud.microsoft/apps with your JAMK account and click Install apps.",
+    "limits": "Up to 5 devices; web version only on Chromebook.",
+    "source": "https://help.jamk.fi/m365/fi/office-sovellukset-opiskelijoille/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -36160,6 +36867,210 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FI/lapland-university-of-applied-sciences.toml",
+  "name": "Lapland University of Applied Sciences",
+  "local_name": "Lapin ammattikorkeakoulu",
+  "country": "FI",
+  "website": "http://www.lapinamk.fi/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Individual counselling (in person or video call) for perfectionism, study stress, concentration, thesis blocks, and learning difficulties.",
+    "who": "Lapland University of Applied Sciences and University of Lapland students",
+    "how": "Referral is arranged through the university social workers; no direct booking.",
+    "limits": "About 1 to 5 sessions.",
+    "source": "https://www.luchyvinvointi.fi/opintopsykologi/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FI/lappeenranta-lahti-university-of-technology-lut.toml",
+  "name": "Lappeenranta-Lahti University of Technology LUT",
+  "local_name": "LUT-yliopisto",
+  "country": "FI",
+  "website": "https://www.lut.fi/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 desktop apps for students to install on their own computers.",
+    "who": "LUT University students",
+    "how": "Install via https://www.lut.fi/o365proplus or sign in to Microsoft 365 and select Apps > Install Apps.",
+    "source": "https://elut.lut.fi/en/student-it-guide/microsoft-365-office-365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Install MATLAB on personal computers or use MATLAB Online with your LUT account, plus access MATLAB Academy self-study courses.",
+    "who": "LUT University students",
+    "how": "Sign in to the LUT MathWorks portal with your university credentials to use MATLAB Online or download the desktop installer.",
+    "source": "https://lut-university.atlassian.net/wiki/spaces/IS/pages/128385049/Software+you+can+install+on+your+own+computer",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   },
+   {
+    "name": "Stata",
+    "category": "software",
+    "summary": "Stata/SE statistical software for installation on personal Windows, Mac, and Linux computers.",
+    "who": "LUT University students and staff",
+    "how": "Download the installer package and licence file from LUT's SharePoint download folder.",
+    "source": "https://lut-university.atlassian.net/wiki/spaces/IS/pages/128385049/Software+you+can+install+on+your+own+computer",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FI/laurea-university-of-applied-sciences.toml",
+  "name": "Laurea University of Applied Sciences",
+  "local_name": "Laurea-ammattikorkeakoulu",
+  "country": "FI",
+  "website": "http://www.laurea.fi",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential, short-term counselling on campus or via Teams for studying, wellbeing, mental health, and difficult life situations.",
+    "who": "Degree students, path students, and separate-admission students",
+    "how": "Book online with Laurea credentials for your campus psychologist; appointments are usually available within 1–2 weeks.",
+    "limits": "Not for exchange students or single-course Open UAS students.",
+    "source": "https://www.laurea.fi/opiskelijan-opas/etusivu/tukea-opiskeluun/tukea-hyvinvointiin/opintopsykologi/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Students can install Microsoft 365 desktop apps on multiple Windows and Mac devices (web version on Chromebook).",
+    "who": "Laurea students and staff",
+    "how": "Sign in with your username@laurea.fi account and select Install apps -> Microsoft 365 apps.",
+    "limits": "Chromebook: web version only.",
+    "source": "https://www.laurea.fi/opiskelijan-opas/etusivu/it-ohjeet/opiskelun-digityokalut/office-365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FI/metropolia-university-of-applied-sciences.toml",
+  "name": "Metropolia University of Applied Sciences",
+  "local_name": "Metropolia Ammattikorkeakoulu",
+  "country": "FI",
+  "website": "http://www.metropolia.fi/en/",
+  "offers": [
+   {
+    "name": "Talk to a campus chaplain",
+    "category": "health",
+    "summary": "Confidential, free short-term counselling for crisis, grief, values, and existential questions, open to everyone regardless of faith.",
+    "who": "Metropolia students and staff",
+    "how": "Contact a campus chaplain by email or phone (in-person or online meetings).",
+    "source": "https://opiskelijan.metropolia.fi/en/guidance-and-support/support-for-student-wellbeing",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Short-term counselling and guidance on campus (Myllypuro, Arabia, Myyrmäki, Karamalmi) or online for study wellbeing and coping.",
+    "who": "Metropolia students",
+    "how": "Book an appointment via the Vihta booking system.",
+    "limits": "Usually 1 to 5 sessions of 30 to 45 minutes; no therapy.",
+    "source": "https://opiskelijan.metropolia.fi/en/guidance-and-support/support-for-student-wellbeing",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FI/oulu-university-of-applied-sciences.toml",
+  "name": "Oulu University of Applied Sciences",
+  "local_name": "Oulun ammattikorkeakoulu",
+  "country": "FI",
+  "website": "https://oamk.fi/",
+  "offers": [
+   {
+    "name": "Laptop and equipment loan",
+    "category": "hardware",
+    "summary": "Self-service lockers lending student laptops, USB-C chargers, cameras, conference mics, and laser pointers across Linnanmaa and Kontinkangas campuses.",
+    "who": "University of Oulu and Oamk students and full-time staff",
+    "how": "Reserve for today or tomorrow at oma.enkora.fi/oulunyliopisto/ng/shop/home using Entra ID, then collect from the locker.",
+    "limits": "1, 4, or 8 hours; campus Eduroam area only; return to the same locker during building hours.",
+    "source": "https://ict.oulu.fi/16882/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
     ]
    }
   ]
@@ -36395,6 +37306,58 @@
   ]
  },
  {
+  "file": "schools/FI/tampere-university-of-applied-sciences.toml",
+  "name": "Tampere University of Applied Sciences",
+  "local_name": "Tampereen ammattikorkeakoulu",
+  "country": "FI",
+  "website": "http://www.tamk.fi/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Students can download and install Microsoft 365 on their personal computers free of charge for study and research.",
+    "who": "TAMK students",
+    "how": "Open the Software Catalog, filter by Usage -> Student BYOD, and follow the download link and installation instructions.",
+    "source": "https://www.tuni.fi/en/it-services/handbook/software/installing-software-your-computer",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FI/tampere-university.toml",
+  "name": "Tampere University",
+  "local_name": "Tampereen yliopisto",
+  "country": "FI",
+  "website": "https://www.tuni.fi/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Students can download and install Microsoft 365 on their personal computers free of charge for study and research.",
+    "who": "Tampere University students",
+    "how": "Open the Software Catalog, filter by Usage -> Student BYOD, and follow the download link and installation instructions.",
+    "source": "https://www.tuni.fi/en/it-services/handbook/software/installing-software-your-computer",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/FI/turku-university-of-applied-sciences.toml",
   "name": "Turku University of Applied Sciences",
   "local_name": "Turun ammattikorkeakoulu",
@@ -36417,6 +37380,85 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Counselling for study exhaustion, time management, self-regulation, unexpected adversities, and study community problems.",
+    "who": "Degree and path students at Turku UAS",
+    "how": "Email opintopsykologipalvelut@turkuamk.fi.",
+    "source": "https://www.turkuamk.fi/en/education/support-for-studies/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Talk to the campus chaplain",
+    "category": "health",
+    "summary": "Free, strictly confidential discussion support on any life topic, open to everyone regardless of personal beliefs.",
+    "who": "All members of the Turku UAS community",
+    "how": "Contact the university chaplain by phone or email.",
+    "source": "https://www.turkuamk.fi/en/education/support-for-studies/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FI/university-of-eastern-finland.toml",
+  "name": "University of Eastern Finland",
+  "local_name": "Itä-Suomen yliopisto",
+  "country": "FI",
+  "website": "https://www.uef.fi/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 in the browser and as desktop apps, plus 100 GB of OneDrive storage.",
+    "who": "University of Eastern Finland students",
+    "how": "Sign in at m365.cloud.microsoft with your UEF account and multi-factor authentication.",
+    "limits": "Up to 5 devices.",
+    "source": "https://kamu.uef.fi/tyokalut/microsoft-365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential counselling (in person or online) for study stress, anxiety, learning difficulties, motivation, and daily-life balance.",
+    "who": "University of Eastern Finland students",
+    "how": "Check booking details on the Kamu student portal.",
+    "limits": "For study problems; no medical treatment.",
+    "source": "https://kamu.uef.fi/accordions/opintopsykologit/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -36478,6 +37520,211 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential group and limited individual counselling for motivation, time management, stress, coping, anxiety, attention issues, and thesis writing.",
+    "who": "Bachelor's, master's, and doctoral students",
+    "how": "Apply for a small group each period, or book one of the few individual times.",
+    "limits": "One small group at a time; individual times are very limited.",
+    "source": "https://studies.helsinki.fi/ohjeet/artikkeli/opintopsykologien-palvelut",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FI/university-of-jyvaskyla.toml",
+  "name": "University of Jyväskylä",
+  "local_name": "Jyväskylän yliopisto",
+  "country": "FI",
+  "website": "https://www.jyu.fi/",
+  "offers": [
+   {
+    "name": "Sports hall and tennis courts",
+    "category": "health",
+    "summary": "A free weekly hour in an indoor sports hall for you and your group; outdoor tennis courts and the campus field too.",
+    "who": "University of Jyväskylä students",
+    "how": "Mark preferred times in the booking calendar and submit the application form; remaining spring turns are requested via HelpJYU.",
+    "limits": "One hour per week. Bring your own rackets, balls and indoor shoes.",
+    "source": "https://www.jyu.fi/fi/opiskelijavuorot",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FI/university-of-lapland.toml",
+  "name": "University of Lapland",
+  "local_name": "Lapin yliopisto",
+  "country": "FI",
+  "website": "https://www.ulapland.fi",
+  "offers": [
+   {
+    "name": "Study guidance drop-in",
+    "category": "other",
+    "summary": "Monthly walk-in study guidance with faculty staff and social workers on study plans, minor choices, and progress, with coffee and tea.",
+    "who": "University of Lapland students",
+    "how": "Drop in at F-Hub (F-wing, 1st floor, next to Petronella) during monthly sessions.",
+    "limits": "Once a month, Wednesdays 12:00-14:00.",
+    "source": "https://ulapland.fi/en/for-students/guidance-and-support/study-guidance/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
+    ]
+   },
+   {
+    "name": "Career counselling drop-in",
+    "category": "career",
+    "summary": "Weekly walk-in career counselling and work-life guidance with career counsellors and visiting employer partners on changing themes.",
+    "who": "University of Lapland students",
+    "how": "Drop in at room D155D Valsa.",
+    "limits": "Thursdays 12:00–14:00.",
+    "source": "https://ulapland.fi/en/for-students/guidance-and-support/study-guidance/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health",
+     "job-hunting"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FI/university-of-oulu.toml",
+  "name": "University of Oulu",
+  "local_name": "Oulun yliopisto",
+  "country": "FI",
+  "website": "https://www.oulu.fi/",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Confidential guidance and preventive counselling (~45 min) for stalled studies, time management, procrastination, stress, motivation, and concentration issues.",
+    "who": "Enrolled degree, exchange, and qualifying Open University students",
+    "how": "Book in the online calendar, or drop in at the Linnanmaa campus sessions.",
+    "limits": "1 to 5 appointments; cancel at least 24 hours ahead.",
+    "source": "https://www.oulu.fi/en/for-students/student-wellbeing-and-everyday-life/study-psychologists",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Laptop and equipment loan",
+    "category": "hardware",
+    "summary": "Self-service lockers lending student laptops, USB-C chargers, cameras, conference mics, and laser pointers across Linnanmaa and Kontinkangas campuses.",
+    "who": "University of Oulu and Oamk students and full-time staff",
+    "how": "Reserve for today or tomorrow at oma.enkora.fi/oulunyliopisto/ng/shop/home using Entra ID, then collect from the locker.",
+    "limits": "1, 4, or 8 hours; campus Eduroam area only; return to the same locker during building hours.",
+    "source": "https://ict.oulu.fi/16882/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FI/university-of-the-arts-helsinki.toml",
+  "name": "University of the Arts Helsinki",
+  "local_name": "Taideyliopisto",
+  "country": "FI",
+  "website": "http://www.uniarts.fi/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 service including desktop Office apps (Word, Excel, PowerPoint), Teams, and OneDrive cloud storage.",
+    "who": "University of the Arts Helsinki students",
+    "how": "Sign in with your Uniarts username (abc12345@uniarts.fi) via the Microsoft 365 portal.",
+    "source": "https://student.uniarts.fi/tools/microsoft-365-service/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FI/university-of-turku.toml",
+  "name": "University of Turku",
+  "local_name": "Turun yliopisto",
+  "country": "FI",
+  "website": "https://www.utu.fi/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Outlook and other Microsoft apps.",
+    "who": "University of Turku students and staff",
+    "how": "Sign in to UTUshop and select your operating system for installation details.",
+    "source": "https://utushop.utu.fi/p/3741-office365-office-365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Counselling to find solutions for studying and learning skills, thesis writing, time management, and study motivation.",
+    "who": "University of Turku students",
+    "how": "Email opintopsykologi@utu.fi to arrange an appointment.",
+    "source": "https://www.utu.fi/en/firststep",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -53092,6 +54339,42 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Online and desktop Microsoft 365 apps plus 50 GB of OneDrive cloud storage for students (300 GB for other active members).",
+    "who": "Active AUTh undergraduate, postgraduate, doctoral students, and staff",
+    "how": "Activate at myaccount.auth.gr/services/5/3?back=services, then sign in at portal.office.com as username@office365.auth.gr.",
+    "limits": "50 GB of OneDrive storage for students.",
+    "source": "https://it.auth.gr/en/service/office365-en/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free counselling and psychological support for anxiety, stress, adaptation, family/personal difficulties, and psychosomatic issues.",
+    "who": "Aristotle University of Thessaloniki students",
+    "how": "Call 2310 999888 (Mon–Fri 8:00–14:00) or visit the Lower Student Club Health Service.",
+    "limits": "Mon–Fri 8:00–14:00.",
+    "source": "https://www.auth.gr/university_unit/kesypsy/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -53226,6 +54509,32 @@
   ]
  },
  {
+  "file": "schools/GR/hellenic-mediterranean-university.toml",
+  "name": "Hellenic Mediterranean University",
+  "local_name": "Ελληνικό Μεσογειακό Πανεπιστήμιο",
+  "country": "GR",
+  "website": "https://hmu.gr",
+  "offers": [
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free, confidential psychological and counselling support from psychiatrists, psychologists, and social workers, in person or online.",
+    "who": "Hellenic Mediterranean University students",
+    "how": "Book an appointment via kesypsy@hmu.gr, 2810 379539 / 2810 379541, or morpheus.hmu.gr (Building K24 ground floor, Heraklion).",
+    "source": "https://merimna.hmu.gr/perithalpsi-koinoniki-merimna/kentro-psychologikis-symvouleftikis-ypostirixis/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/GR/international-hellenic-university.toml",
   "name": "International Hellenic University",
   "local_name": "Διεθνές Πανεπιστήμιο της Ελλάδος",
@@ -53347,6 +54656,24 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "MATLAB",
+    "category": "software",
+    "summary": "Free access to MATLAB, Simulink, MathWorks toolboxes, and MATLAB Online on university and personal devices.",
+    "who": "NTUA students, faculty, and researchers",
+    "how": "Sign in to the NTUA MathWorks Portal via NTUA central login, then create a MathWorks account using username@mail.ntua.gr.",
+    "source": "https://wiki.central.ntua.gr/software/matlab-cwl.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
    }
   ]
  },
@@ -53409,6 +54736,23 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 tools and 1 TB of OneDrive storage.",
+    "who": "University of Crete students and staff",
+    "how": "Sign in through the GRNET Delos 365 federated authentication portal.",
+    "source": "https://www.csd.uoc.gr/CSD/index.jsp?custom=office365&lang=gr",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -53479,6 +54823,68 @@
     },
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Word, Excel, PowerPoint, Teams, Access, OneNote, Publisher and OneDrive for your own devices.",
+    "who": "University of Patras students",
+    "how": "Sign in at microsoft365.com with username@upatras.gr and select Install apps -> Microsoft 365 apps.",
+    "limits": "Up to 5 devices.",
+    "source": "https://my.upatras.gr/software-cloud/m365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Counselling",
+    "category": "health",
+    "summary": "Free counselling and psychological support for students facing personal, adaptation, or academic challenges.",
+    "who": "University of Patras students",
+    "how": "Access via the KEPSYSYP website linked from my.upatras.gr.",
+    "source": "https://my.upatras.gr/%CE%BA%CE%AD%CE%BD%CF%84%CF%81%CE%BF-%CF%88%CF%85%CF%87%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CE%AE%CF%82-%CE%BA%CE%B1%CE%B9-%CF%83%CF%85%CE%BC%CE%B2%CE%BF%CF%85%CE%BB%CE%B5%CF%85%CF%84%CE%B9%CE%BA/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/GR/university-of-peloponnese.toml",
+  "name": "University of Peloponnese",
+  "local_name": "Πανεπιστήμιο Πελοποννήσου",
+  "country": "GR",
+  "website": "https://www.uop.gr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps to install on your own computers, tablets and phones.",
+    "who": "University of Peloponnese students and staff",
+    "how": "Sign in at delos365.grnet.gr with your university account, then install the Office apps.",
+    "limits": "Up to 5 computers, 5 tablets, and phones.",
+    "source": "https://digital.uop.gr/microsoft-365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]

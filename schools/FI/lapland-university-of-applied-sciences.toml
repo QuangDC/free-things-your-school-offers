@@ -1,0 +1,15 @@
+name = "Lapland University of Applied Sciences"
+local_name = "Lapin ammattikorkeakoulu"
+country = "FI"
+website = "http://www.lapinamk.fi/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual counselling (in person or video call) for perfectionism, study stress, concentration, thesis blocks, and learning difficulties."
+who = "Lapland University of Applied Sciences and University of Lapland students"
+how = "Referral is arranged through the university social workers; no direct booking."
+limits = "About 1 to 5 sessions."
+source = "https://www.luchyvinvointi.fi/opintopsykologi/"
+checked = 2027-01-02
+found_by = "script"

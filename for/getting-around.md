@@ -3,7 +3,7 @@
 
 **Good for:** Buses, trains, shuttles, bikes and safe rides home.
 
-527 offers · 501 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+529 offers · 503 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -629,8 +629,10 @@
 - **Izmir Institute of Technology**: [On-campus shuttle (ücretsiz dolmuş ve ringler)](https://iyte.edu.tr/ogrenci/kampus-hayati/) 🤖
 - **Mersin University**: [Inter-campus shuttle buses](https://www.mersin.edu.tr/en/university/life-on-campus/) 🤖
 
-## United Arab Emirates · 1 school
+## United Arab Emirates · 3 schools
 
+- **Heriot-Watt University Dubai**: [Campus shuttle bus](https://www.hw.ac.uk/dubai/campus/transport-and-parking) 🤖
+- **University of Sharjah**: [Free student bus](https://www.sharjah.ac.ae/Student-Life/Transportation) 🤖
 - **University of Wollongong in Dubai**: [Campus shuttle bus](https://www.uowdubai.ac.ae/students/transportation) 🤖
 
 ## Vietnam · 3 schools

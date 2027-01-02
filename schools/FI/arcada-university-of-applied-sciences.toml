@@ -1,0 +1,14 @@
+name = "Arcada University of Applied Sciences"
+local_name = "Yrkeshögskolan Arcada"
+country = "FI"
+website = "http://www.arcada.fi"
+
+[[offers]]
+name = "ClaroRead Plus and SpellRight"
+category = "software"
+summary = "Text-to-speech (SV/FI/EN) and English spell-check software installed free on personal computers with a study arrangements certificate."
+who = "Arcada students with a Certificate for Study Arrangements"
+how = "Contact it-support@arcada.fi for installation instructions."
+source = "https://start.arcada.fi/en/student-support/well-being/study-counselling-and-support"
+checked = 2027-01-02
+found_by = "script"

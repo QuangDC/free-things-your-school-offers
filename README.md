@@ -9,11 +9,11 @@ Type your school, pick what you study, and see what is free for you. It works on
 
 **Your school is missing? [Add it](CONTRIBUTING.md).** It takes about five minutes in the browser, and you do not need to know how to code.
 
-**11077 offers · 4119 schools · 138 countries**
+**11141 offers · 4150 schools · 138 countries**
 
-825 offers were read and confirmed on the official page. 10252 are marked 🤖: a script found them and they still need a reader.
+825 offers were read and confirmed on the official page. 10316 are marked 🤖: a script found them and they still need a reader.
 
-Every link was last opened by a script on **2026-12-30**: 8636 pages say in so many words that the offer is free.
+Every link was last opened by a script on **2026-12-30**: 8670 pages say in so many words that the offer is free.
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -37,13 +37,13 @@ Pick a country, then your school. Inside, everything is sorted by field of study
 | **[Bahrain](lists/BH.md)** | 7 | 12 |
 | **[Bangladesh](lists/BD.md)** | 17 | 21 |
 | **[Belarus](lists/BY.md)** | 2 | 2 |
-| **[Belgium](lists/BE.md)** | 17 | 31 |
+| **[Belgium](lists/BE.md)** | 22 | 47 |
 | **[Belize](lists/BZ.md)** | 1 | 1 |
 | **[Bermuda](lists/BM.md)** | 1 | 2 |
 | **[Bolivia](lists/BO.md)** | 3 | 3 |
 | **[Botswana](lists/BW.md)** | 1 | 1 |
 | **[Brazil](lists/BR.md)** | 58 | 87 |
-| **[Bulgaria](lists/BG.md)** | 8 | 8 |
+| **[Bulgaria](lists/BG.md)** | 10 | 11 |
 | **[Burkina Faso](lists/BF.md)** | 1 | 1 |
 | **[Cambodia](lists/KH.md)** | 1 | 1 |
 | **[Cameroon](lists/CM.md)** | 3 | 4 |
@@ -65,13 +65,13 @@ Pick a country, then your school. Inside, everything is sorted by field of study
 | **[Eswatini](lists/SZ.md)** | 1 | 1 |
 | **[Ethiopia](lists/ET.md)** | 1 | 1 |
 | **[Fiji](lists/FJ.md)** | 1 | 1 |
-| **[Finland](lists/FI.md)** | 15 | 29 |
+| **[Finland](lists/FI.md)** | 30 | 57 |
 | **[France](lists/FR.md)** | 95 | 212 |
 | **[Gambia](lists/GM.md)** | 1 | 1 |
 | **[Georgia](lists/GE.md)** | 5 | 5 |
 | **[Germany](lists/DE.md)** | 136 | 329 |
 | **[Ghana](lists/GH.md)** | 5 | 5 |
-| **[Greece](lists/GR.md)** | 17 | 35 |
+| **[Greece](lists/GR.md)** | 19 | 43 |
 | **[Guadeloupe](lists/GP.md)** | 1 | 1 |
 | **[Guatemala](lists/GT.md)** | 2 | 2 |
 | **[Haiti](lists/HT.md)** | 1 | 1 |
@@ -154,7 +154,7 @@ Pick a country, then your school. Inside, everything is sorted by field of study
 | **[U.S. Virgin Islands](lists/VI.md)** | 1 | 3 |
 | **[Uganda](lists/UG.md)** | 10 | 13 |
 | **[Ukraine](lists/UA.md)** | 30 | 43 |
-| **[United Arab Emirates](lists/AE.md)** | 9 | 12 |
+| **[United Arab Emirates](lists/AE.md)** | 16 | 21 |
 | **[Uruguay](lists/UY.md)** | 2 | 3 |
 | **[Uzbekistan](lists/UZ.md)** | 7 | 10 |
 | **[Venezuela](lists/VE.md)** | 3 | 3 |
@@ -359,8 +359,8 @@ Details for each one are under its field below.
 |---|---|---|---|
 | **[Computing and IT](for/computing.md)** | Writing code, putting a site or app online, practising cloud and databases. | 165 | 91 |
 | **[Design, art, film and media](for/design-media.md)** | Editing photos and video, drawing screens, filming, building a portfolio. | 365 | 303 |
-| **[Engineering and architecture](for/engineering-architecture.md)** | Drawing and testing parts and buildings, making prototypes. | 381 | 291 |
-| **[Science, maths and data](for/science-maths-data.md)** | Statistics, modelling, maps, chemistry drawings, thesis data. | 648 | 395 |
+| **[Engineering and architecture](for/engineering-architecture.md)** | Drawing and testing parts and buildings, making prototypes. | 383 | 293 |
+| **[Science, maths and data](for/science-maths-data.md)** | Statistics, modelling, maps, chemistry drawings, thesis data. | 651 | 397 |
 | **[Business, economics and marketing](for/business.md)** | Following markets and companies, learning job skills. For Excel and PowerPoint, see Papers, notes and storage. | 301 | 274 |
 | **[Writing, languages, journalism and humanities](for/writing-languages-humanities.md)** | Reading the news, checking your writing, citing sources, learning a language. | 435 | 351 |
 
@@ -368,20 +368,20 @@ Details for each one are under its field below.
 
 | Need | Good for | Offers | Schools |
 |---|---|---|---|
-| **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 1771 | 1513 |
+| **[Papers, notes and storage](for/office-notes-storage.md)** | Writing essays, making slides, keeping files safe. Useful in every field. | 1790 | 1532 |
 | **[AI tools](for/ai-tools.md)** | Explaining, summarising, coding help. Check your course rules first. | 160 | 145 |
-| **[Laptops and equipment to borrow](for/laptops-equipment.md)** | When yours breaks, or you never had one. | 740 | 620 |
+| **[Laptops and equipment to borrow](for/laptops-equipment.md)** | When yours breaks, or you never had one. | 748 | 628 |
 | **[Help with classes](for/help-with-classes.md)** | Someone to explain a hard subject, free courses, exam practice. | 1412 | 1218 |
 | **[Books and library](for/books-library.md)** | Textbooks, articles and databases you would otherwise pay for. | 349 | 324 |
 | **[Printing](for/printing.md)** | Paper pages, posters and 3D prints. | 314 | 311 |
-| **[Getting around](for/getting-around.md)** | Buses, trains, shuttles, bikes and safe rides home. | 527 | 501 |
-| **[Food](for/food.md)** | Groceries and meals when money is short. | 499 | 475 |
-| **[Health, counselling and gym](for/health.md)** | Someone to talk to, check-ups, a place to exercise, period products. | 2880 | 2228 |
+| **[Getting around](for/getting-around.md)** | Buses, trains, shuttles, bikes and safe rides home. | 529 | 503 |
+| **[Food](for/food.md)** | Groceries and meals when money is short. | 500 | 476 |
+| **[Health, counselling and gym](for/health.md)** | Someone to talk to, check-ups, a place to exercise, period products. | 2909 | 2253 |
 | **[Student memberships](for/memberships.md)** | Journals, courses and job boards from the professional bodies of your field. | 28 | 1 |
-| **[Finding a job](for/job-hunting.md)** | Clothes for the interview, photos, skills for your CV. | 525 | 455 |
+| **[Finding a job](for/job-hunting.md)** | Clothes for the interview, photos, skills for your CV. | 526 | 456 |
 | **[Legal, tax and money help](for/legal-tax-money.md)** | Trouble with a landlord, a contract, a tax form or a bill. | 167 | 156 |
 | **[Museums, films, sport and fun](for/fun-culture.md)** | Cheap ways to have a good weekend. | 243 | 200 |
-| **[Everything else](for/other.md)** | Wi-Fi, laundry, child care and other things that fit nowhere else. | 691 | 527 |
+| **[Everything else](for/other.md)** | Wi-Fi, laundry, child care and other things that fit nowhere else. | 693 | 529 |
 
 One offer can be in several groups.
 

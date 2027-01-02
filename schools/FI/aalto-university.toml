@@ -31,3 +31,14 @@ how = "Supported by Aalto IT Services; see the Zoom quick guide"
 source = "https://www.aalto.fi/en/services/it-services-for-research"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Individual online and on-campus counselling for time management, procrastination, motivation, study stress, anxiety, burnout, and career planning."
+who = "Bachelor's, master's, doctoral, and exchange students"
+how = "Drop in at Starting Point of Wellbeing, online or on campus, or write to the study psychologists."
+limits = "Drop-in sessions are 20–30 min; individual appointments are about 45 min, usually 1–3 meetings (more if needed)."
+source = "https://www.aalto.fi/en/palvelut/individual-counselling-by-study-and-career-counselling-psychologists"
+checked = 2027-01-02
+found_by = "script"

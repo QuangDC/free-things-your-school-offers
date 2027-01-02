@@ -12,3 +12,14 @@ how = "Sign in at https://m365.cloud.microsoft/apps and click Install Apps."
 source = "https://www.haaga-helia.fi/en/study/software-use-home"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential individual counselling (on Pasila campus or online) for study skills, motivation, stress, time management, and mild wellbeing issues."
+who = "All Haaga-Helia degree students from any campus"
+how = "Book an appointment online using your Haaga-Helia login."
+limits = "Usually 1 to 5 sessions."
+source = "https://www.haaga-helia.fi/fi/ohjaus-ja-hyvinvointi/opintopsykologi"
+checked = 2027-01-02
+found_by = "script"

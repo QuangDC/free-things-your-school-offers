@@ -22,3 +22,25 @@ limits = "Eligibility criteria apply."
 source = "https://www.auth.gr/services/"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Online and desktop Microsoft 365 apps plus 50 GB of OneDrive cloud storage for students (300 GB for other active members)."
+who = "Active AUTh undergraduate, postgraduate, doctoral students, and staff"
+how = "Activate at myaccount.auth.gr/services/5/3?back=services, then sign in at portal.office.com as username@office365.auth.gr."
+limits = "50 GB of OneDrive storage for students."
+source = "https://it.auth.gr/en/service/office365-en/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free counselling and psychological support for anxiety, stress, adaptation, family/personal difficulties, and psychosomatic issues."
+who = "Aristotle University of Thessaloniki students"
+how = "Call 2310 999888 (Mon–Fri 8:00–14:00) or visit the Lower Student Club Health Service."
+limits = "Mon–Fri 8:00–14:00."
+source = "https://www.auth.gr/university_unit/kesypsy/"
+checked = 2027-01-02
+found_by = "script"

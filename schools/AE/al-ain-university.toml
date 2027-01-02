@@ -1,0 +1,14 @@
+name = "Al Ain University"
+local_name = "جامعة العين"
+country = "AE"
+website = "http://aau.ac.ae/en/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 desktop and online subscription (Word, Excel, PowerPoint, Outlook, Teams, Access, Publisher)."
+who = "Al Ain University faculty, staff, and students"
+how = "Sign in at portal.office.com with your username@aau.ac.ae account and click Install Office."
+source = "https://aau.ac.ae/en/it-services/free-microsoft-office"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,15 @@
+name = "Artevelde University of Applied Sciences"
+local_name = "Arteveldehogeschool"
+country = "BE"
+website = "https://www.arteveldehogeschool.be/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free and confidential psychosocial counselling sessions through Stuvo, with warm referrals if longer-term help is needed."
+who = "Arteveldehogeschool students"
+how = "Talk to a Stuvo staff member on campus, who arranges the appointment."
+limits = "5 sessions on average."
+source = "https://www.arteveldehogeschool.be/nl/bij-ons-studeren/tijdens-je-opleiding/studentenvoorzieningen"
+checked = 2027-01-02
+found_by = "script"

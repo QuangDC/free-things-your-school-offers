@@ -1,0 +1,14 @@
+name = "Hellenic Mediterranean University"
+local_name = "Ελληνικό Μεσογειακό Πανεπιστήμιο"
+country = "GR"
+website = "https://hmu.gr"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential psychological and counselling support from psychiatrists, psychologists, and social workers, in person or online."
+who = "Hellenic Mediterranean University students"
+how = "Book an appointment via kesypsy@hmu.gr, 2810 379539 / 2810 379541, or morpheus.hmu.gr (Building K24 ground floor, Heraklion)."
+source = "https://merimna.hmu.gr/perithalpsi-koinoniki-merimna/kentro-psychologikis-symvouleftikis-ypostirixis/"
+checked = 2027-01-02
+found_by = "script"

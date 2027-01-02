@@ -1,0 +1,14 @@
+name = "Vrije Universiteit Brussel"
+country = "BE"
+website = "https://www.vub.be/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential counselling on Etterbeek or Jette campus or via Teams for study stress, exam anxiety, procrastination, motivation, and personal issues."
+who = "Enrolled VUB students (excluding PhD, postgraduate, exam-contract, and salaried MaNaMa students)"
+how = "Book a 50-minute first talk online, or drop in at the Study Guidance contact point."
+limits = "Up to 8 sessions of 50 minutes, plus up to 10 check-ins per year."
+source = "https://www.vub.be/nl/studeren-aan-de-vub/praktische-info-voor-studenten/welzijn-en-gezondheid/contacteer-een-studentenpsycholoog"
+checked = 2027-01-02
+found_by = "script"

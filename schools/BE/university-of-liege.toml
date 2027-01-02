@@ -33,3 +33,34 @@ how = "Access via the ULiège Library catalogue."
 source = "https://www.student.uliege.be/cms/c_20325397/fr/accedez-gratuitement-a-la-presse-belge-et-internationale-avec-europress"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential individual counselling (downtown, Sart Tilman, or video call) and motivational support from Student Affairs psychologists."
+who = "University of Liège students"
+how = "Book an appointment by email (soutienpsy@uliege.be) or phone with the Student Affairs psychologists."
+source = "https://www.student.uliege.be/cms/c_11184368/fr/student-ecoute-et-soutien-psychologique"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Paid-for therapy sessions"
+category = "health"
+summary = "The university pays 5 therapy sessions at its own clinic, or up to 60 euros per session with another psychologist."
+who = "University of Liège students"
+how = "Log in to the platform to get your coverage code/certificate and book with CPLU mentioning your student status."
+limits = "5 sessions during your whole degree."
+source = "https://www.student.uliege.be/cms/c_11184368/fr/student-ecoute-et-soutien-psychologique"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Psychiatrist appointments"
+category = "health"
+summary = "Free appointments with psychiatrists at the university hospital (CHU)."
+who = "University of Liège students"
+how = "Call 04 366 71 73 to book."
+source = "https://www.student.uliege.be/cms/c_11184368/fr/student-ecoute-et-soutien-psychologique"
+checked = 2027-01-02
+found_by = "script"

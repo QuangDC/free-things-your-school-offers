@@ -1,0 +1,15 @@
+name = "Abu Dhabi University"
+local_name = "جامعة أبوظبي"
+country = "AE"
+website = "https://adu.ac.ae"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Academic Microsoft 365 suite to install on personal computers, plus 1 TB of OneDrive cloud storage and Teams."
+who = "All Abu Dhabi University students"
+how = "Log in at my.adu.ac.ae with your StudentID@students.adu.ac.ae account."
+limits = "1 TB of OneDrive storage."
+source = "https://cdn.adu.ac.ae/flipbooks/pghandbook/files/basic-html/page89.html"
+checked = 2027-01-02
+found_by = "script"

@@ -1,9 +1,33 @@
 {
 "opened": "2026-12-30",
 "offers": {
+"AE/abu-dhabi-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "AE/ajman-university.toml#Counselling Unit support": {
 "result": "free",
 "day": "2026-12-31"
+},
+"AE/ajman-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"AE/al-ain-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"AE/american-university-in-dubai.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"AE/american-university-of-sharjah.toml#Laptop loan": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"AE/canadian-university-dubai.toml#Campus clinic": {
+"result": "free",
+"day": "2027-01-02"
 },
 "AE/city-university-ajman.toml#Campus medical clinic": {
 "result": "free",
@@ -16,6 +40,10 @@
 "AE/gulf-medical-university.toml#Counseling and psychological support": {
 "result": "free",
 "day": "2026-12-31"
+},
+"AE/heriot-watt-university-dubai.toml#Campus shuttle bus": {
+"result": "free",
+"day": "2027-01-02"
 },
 "AE/murdoch-university-dubai.toml#Online peer and therapy support": {
 "result": "free",
@@ -44,6 +72,14 @@
 "AE/university-of-khorfakkan.toml#Campus sports complex": {
 "result": "free",
 "day": "2026-12-31"
+},
+"AE/university-of-sharjah.toml#Free student bus": {
+"result": "free",
+"day": "2027-01-02"
+},
+"AE/university-of-sharjah.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "AE/university-of-wollongong-in-dubai.toml#Campus shuttle bus": {
 "result": "free",
@@ -1797,6 +1833,10 @@
 "result": "listed",
 "day": "2027-01-02"
 },
+"BE/artevelde-university-of-applied-sciences.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "BE/arts2.toml#French language courses": {
 "result": "free",
 "day": "2026-12-31"
@@ -1845,9 +1885,25 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"BE/ghent-university.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"BE/ghent-university.toml#Laptop loan": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"BE/hasselt-university.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "BE/hasselt-university.toml#EndNote": {
 "result": "free",
 "day": "2027-01-01"
+},
+"BE/hasselt-university.toml#Laptop loan": {
+"result": "free",
+"day": "2027-01-02"
 },
 "BE/hasselt-university.toml#Microsoft 365": {
 "result": "free",
@@ -1857,9 +1913,21 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"BE/haute-ecole-de-la-province-de-liege.toml#Food parcels": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"BE/haute-ecole-de-la-province-de-liege.toml#Laptop loan": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "BE/haute-ecole-de-la-province-de-liege.toml#Sports activities (HEPL Sports)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"BE/haute-ecole-leonard-de-vinci.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
 },
 "BE/hogeschool-gent.toml#Interlibrary loan (Interbibliothecair leenverkeer)": {
 "result": "free",
@@ -1893,17 +1961,37 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"BE/katholieke-universiteit-leuven.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "BE/louvain-school-of-management.toml#Counselling": {
 "result": "missing",
 "day": "2026-12-31"
+},
+"BE/uc-leuven-limburg.toml#Emergency laptop loan": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"BE/uc-leuven-limburg.toml#Microsoft Office": {
+"result": "free",
+"day": "2027-01-02"
 },
 "BE/universite-libre-de-bruxelles.toml#French language courses (cours de français gratuits)": {
 "result": "free",
 "day": "2026-12-31"
 },
+"BE/university-of-antwerp.toml#Equipment loan": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "BE/university-of-antwerp.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
+},
+"BE/university-of-liege.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
 },
 "BE/university-of-liege.toml#Europresse": {
 "result": "free",
@@ -1917,13 +2005,29 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"BE/university-of-liege.toml#Paid-for therapy sessions": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"BE/university-of-liege.toml#Psychiatrist appointments": {
+"result": "free",
+"day": "2027-01-02"
+},
 "BE/university-of-mons.toml#MUMONS museum and activities": {
 "result": "listed",
 "day": "2026-12-31"
 },
+"BE/vrije-universiteit-brussel.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "BF/virtual-university-of-burkina-faso.toml#Student SIM card (Carte SIM étudiante)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"BG/american-university-in-bulgaria.toml#Campus clinic": {
+"result": "free",
+"day": "2027-01-02"
 },
 "BG/american-university-in-bulgaria.toml#Interlibrary loan (limited free requests)": {
 "result": "free",
@@ -1941,6 +2045,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"BG/sofia-university-st-kliment-ohridski.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "BG/technical-university-of-sofia.toml#Psychological counselling (Психологическо консултиране)": {
 "result": "free",
 "day": "2026-12-31"
@@ -1948,6 +2056,10 @@
 "BG/todor-kableshkov-higher-school-of-transport.toml#Career services (Кариерният център)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"BG/university-of-architecture-civil-engineering-and-geodesy.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
 },
 "BG/university-of-ruse-angel-kanchev.toml#Microsoft 365": {
 "result": "free",
@@ -6818,6 +6930,10 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"FI/aalto-university.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "FI/aalto-university.toml#MATLAB": {
 "result": "free",
 "day": "2026-12-31"
@@ -6842,9 +6958,17 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"FI/arcada-university-of-applied-sciences.toml#ClaroRead Plus and SpellRight": {
+"result": "free",
+"day": "2027-01-02"
+},
 "FI/diaconia-university-of-applied-sciences.toml#Microsoft 365": {
 "result": "free",
 "day": "2027-01-01"
+},
+"FI/haaga-helia-university-of-applied-sciences.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
 },
 "FI/haaga-helia-university-of-applied-sciences.toml#Microsoft 365": {
 "result": "free",
@@ -6862,6 +6986,10 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"FI/jamk-university-of-applied-sciences.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
 "FI/kajaani-university-of-applied-sciences.toml#City sports facilities": {
 "result": "free",
 "day": "2026-12-31"
@@ -6873,6 +7001,42 @@
 "FI/lab-university-of-applied-sciences.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
+},
+"FI/lapland-university-of-applied-sciences.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FI/lappeenranta-lahti-university-of-technology-lut.toml#MATLAB": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FI/lappeenranta-lahti-university-of-technology-lut.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"FI/lappeenranta-lahti-university-of-technology-lut.toml#Stata": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FI/laurea-university-of-applied-sciences.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"FI/laurea-university-of-applied-sciences.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FI/metropolia-university-of-applied-sciences.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"FI/metropolia-university-of-applied-sciences.toml#Talk to a campus chaplain": {
+"result": "free",
+"day": "2027-01-02"
+},
+"FI/oulu-university-of-applied-sciences.toml#Laptop and equipment loan": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "FI/satakunta-university-of-applied-sciences.toml#Microsoft 365": {
 "result": "free",
@@ -6918,9 +7082,37 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"FI/tampere-university-of-applied-sciences.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"FI/tampere-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"FI/turku-university-of-applied-sciences.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "FI/turku-university-of-applied-sciences.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
+},
+"FI/turku-university-of-applied-sciences.toml#Talk to the campus chaplain": {
+"result": "free",
+"day": "2027-01-02"
+},
+"FI/university-of-eastern-finland.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"FI/university-of-eastern-finland.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FI/university-of-helsinki.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "FI/university-of-helsinki.toml#Finnish language courses": {
 "result": "free",
@@ -6933,6 +7125,38 @@
 "FI/university-of-helsinki.toml#Microsoft 365 Apps for your own devices": {
 "result": "free",
 "day": "2026-12-30"
+},
+"FI/university-of-jyvaskyla.toml#Sports hall and tennis courts": {
+"result": "free",
+"day": "2027-01-02"
+},
+"FI/university-of-lapland.toml#Career counselling drop-in": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FI/university-of-lapland.toml#Study guidance drop-in": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FI/university-of-oulu.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FI/university-of-oulu.toml#Laptop and equipment loan": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FI/university-of-the-arts-helsinki.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"FI/university-of-turku.toml#Counselling": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FI/university-of-turku.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "FJ/fiji-national-university.toml#Counselling Services": {
 "result": "free",
@@ -10231,6 +10455,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"GR/aristotle-university-of-thessaloniki.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"GR/aristotle-university-of-thessaloniki.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "GR/aristotle-university-of-thessaloniki.toml#Student dormitories (Φοιτητικές Εστίες)": {
 "result": "free",
 "day": "2027-01-01"
@@ -10263,6 +10495,10 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"GR/hellenic-mediterranean-university.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
 "GR/international-hellenic-university.toml#Microsoft Azure Dev Tools for Teaching": {
 "result": "free",
 "day": "2027-01-01"
@@ -10279,6 +10515,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"GR/national-technical-university-of-athens.toml#MATLAB": {
+"result": "free",
+"day": "2027-01-02"
+},
 "GR/national-technical-university-of-athens.toml#Meals card (campus restaurant)": {
 "result": "free",
 "day": "2026-12-31"
@@ -10286,6 +10526,10 @@
 "GR/university-of-crete.toml#Gallos campus gym (Rethymno)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"GR/university-of-crete.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
 },
 "GR/university-of-crete.toml#Music in education (Η Τέχνη του ρυθμού στην εκπαίδευση)": {
 "result": "free",
@@ -10303,9 +10547,21 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"GR/university-of-patras.toml#Counselling": {
+"result": "free",
+"day": "2027-01-02"
+},
+"GR/university-of-patras.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "GR/university-of-patras.toml#Student meals (Δωρεάν σίτιση)": {
 "result": "free",
 "day": "2027-01-01"
+},
+"GR/university-of-peloponnese.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "GR/university-of-thessaly.toml#Career Counselling (Πυξίδα Καριέρας)": {
 "result": "free",

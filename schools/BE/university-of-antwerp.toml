@@ -12,3 +12,14 @@ how = "Check the software section under 'ICT' in the student portal."
 source = "https://www.uantwerpen.be/en/life-in-antwerp/starting-uantwerp/computers-and-software/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Equipment loan"
+category = "hardware"
+summary = "Borrow headphones, calculators, computer accessories, BibLab devices, and electronics kits from campus libraries."
+who = "UAntwerpen students and staff"
+how = "Reserve items online through Book a Thing and pick them up at the campus library desk."
+limits = "At the Drie Eiken and Groenenborger campus libraries."
+source = "https://www.uantwerpen.be/nl/bibliotheek/diensten/book-a-thing/"
+checked = 2027-01-02
+found_by = "script"

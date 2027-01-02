@@ -1,0 +1,26 @@
+name = "University of Oulu"
+local_name = "Oulun yliopisto"
+country = "FI"
+website = "https://www.oulu.fi/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential guidance and preventive counselling (~45 min) for stalled studies, time management, procrastination, stress, motivation, and concentration issues."
+who = "Enrolled degree, exchange, and qualifying Open University students"
+how = "Book in the online calendar, or drop in at the Linnanmaa campus sessions."
+limits = "1 to 5 appointments; cancel at least 24 hours ahead."
+source = "https://www.oulu.fi/en/for-students/student-wellbeing-and-everyday-life/study-psychologists"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop and equipment loan"
+category = "hardware"
+summary = "Self-service lockers lending student laptops, USB-C chargers, cameras, conference mics, and laser pointers across Linnanmaa and Kontinkangas campuses."
+who = "University of Oulu and Oamk students and full-time staff"
+how = "Reserve for today or tomorrow at oma.enkora.fi/oulunyliopisto/ng/shop/home using Entra ID, then collect from the locker."
+limits = "1, 4, or 8 hours; campus Eduroam area only; return to the same locker during building hours."
+source = "https://ict.oulu.fi/16882/"
+checked = 2027-01-02
+found_by = "script"

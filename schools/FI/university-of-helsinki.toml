@@ -32,3 +32,14 @@ limits = "Availability and delivery method may vary from term to term."
 source = "https://www.helsinki.fi/en/helsinki-university-library/using-collections/courses-and-workshops/reference-management-software"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential group and limited individual counselling for motivation, time management, stress, coping, anxiety, attention issues, and thesis writing."
+who = "Bachelor's, master's, and doctoral students"
+how = "Apply for a small group each period, or book one of the few individual times."
+limits = "One small group at a time; individual times are very limited."
+source = "https://studies.helsinki.fi/ohjeet/artikkeli/opintopsykologien-palvelut"
+checked = 2027-01-02
+found_by = "script"

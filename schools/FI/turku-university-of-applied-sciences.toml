@@ -13,3 +13,23 @@ limits = "Additional course-specific software may need to be purchased separatel
 source = "https://www.turkuamk.fi/en/about-us/contact-us/it-services/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Counselling for study exhaustion, time management, self-regulation, unexpected adversities, and study community problems."
+who = "Degree and path students at Turku UAS"
+how = "Email opintopsykologipalvelut@turkuamk.fi."
+source = "https://www.turkuamk.fi/en/education/support-for-studies/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Talk to the campus chaplain"
+category = "health"
+summary = "Free, strictly confidential discussion support on any life topic, open to everyone regardless of personal beliefs."
+who = "All members of the Turku UAS community"
+how = "Contact the university chaplain by phone or email."
+source = "https://www.turkuamk.fi/en/education/support-for-studies/"
+checked = 2027-01-02
+found_by = "script"

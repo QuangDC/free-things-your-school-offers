@@ -1,0 +1,14 @@
+name = "Haute École Léonard de Vinci"
+country = "BE"
+website = "https://www.vinci.be/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential individual counselling with psychologists for exams, motivation, concentration, relationship, or personal difficulties."
+who = "All Haute École Léonard de Vinci students"
+how = "Book one or more appointments online through the Casper platform."
+limits = "Short-term support."
+source = "https://www.vinci.be/fr/article/psychologues"
+checked = 2027-01-02
+found_by = "script"

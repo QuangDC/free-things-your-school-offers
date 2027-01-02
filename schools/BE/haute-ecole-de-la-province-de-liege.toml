@@ -12,3 +12,24 @@ limits = "Registration is required."
 source = "https://www.hepl.be/fr/avantages-octroyes-aux-etudiants-hepl"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Food parcels"
+category = "food"
+summary = "Solidarity food parcels (pasta, flour, sugar, eggs, etc.) available for students in need."
+who = "HEPL students in financial need"
+how = "Check details and apply through HEPL student benefits / Social Service."
+source = "https://www.hepl.be/fr/avantages-octroyes-aux-etudiants-hepl"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop loan"
+category = "hardware"
+summary = "Exceptional temporary laptop loan through the digital tools support service in case of breakdown or while waiting for new equipment."
+who = "HEPL students meeting conditions"
+how = "Request via the Service d'Aide aux outils numériques."
+limits = "For a short time only, not a whole school year."
+source = "https://www.hepl.be/fr/avantages-octroyes-aux-etudiants-hepl"
+checked = 2027-01-02
+found_by = "script"

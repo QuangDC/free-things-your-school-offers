@@ -1,0 +1,24 @@
+name = "University of Turku"
+local_name = "Turun yliopisto"
+country = "FI"
+website = "https://www.utu.fi/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook and other Microsoft apps."
+who = "University of Turku students and staff"
+how = "Sign in to UTUshop and select your operating system for installation details."
+source = "https://utushop.utu.fi/p/3741-office365-office-365/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Counselling to find solutions for studying and learning skills, thesis writing, time management, and study motivation."
+who = "University of Turku students"
+how = "Email opintopsykologi@utu.fi to arrange an appointment."
+source = "https://www.utu.fi/en/firststep"
+checked = 2027-01-02
+found_by = "script"

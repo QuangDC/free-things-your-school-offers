@@ -1,0 +1,14 @@
+name = "Tampere University"
+local_name = "Tampereen yliopisto"
+country = "FI"
+website = "https://www.tuni.fi/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Students can download and install Microsoft 365 on their personal computers free of charge for study and research."
+who = "Tampere University students"
+how = "Open the Software Catalog, filter by Usage -> Student BYOD, and follow the download link and installation instructions."
+source = "https://www.tuni.fi/en/it-services/handbook/software/installing-software-your-computer"
+checked = 2027-01-02
+found_by = "script"

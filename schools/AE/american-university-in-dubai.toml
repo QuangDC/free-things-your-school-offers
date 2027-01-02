@@ -1,0 +1,15 @@
+name = "American University in Dubai"
+local_name = "الجامعة الأمريكية في دبي"
+country = "AE"
+website = "http://www.aud.edu/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Confidential, short-term one-on-one counselling for personal growth, emotional wellbeing, and campus life challenges, plus referrals to external specialists."
+who = "American University in Dubai students"
+how = "Book an appointment via counselor@aud.edu or +971 4 318 3138."
+limits = "Short-term only."
+source = "https://www.aud.edu/on-aud-campus/student-affairs/personal-counseling/"
+checked = 2027-01-02
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-691 offers · 527 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+693 offers · 529 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -371,11 +371,13 @@
 
 - **Zewail City of Science, Technology and Innovation**: [IThenticate](https://www.zewailcity.edu.eg/academics/library) 🤖
 
-## Finland · 3 schools
+## Finland · 5 schools
 
 - **Aalto University**: [Zoom](https://www.aalto.fi/en/services/it-services-for-research) 🤖
+- **Arcada University of Applied Sciences**: [ClaroRead Plus and SpellRight](https://start.arcada.fi/en/student-support/well-being/study-counselling-and-support) 🤖
 - **Häme University of Applied Sciences**: [Webropol](https://www.hamk.fi/opiskelijalle/palvelut-opiskelijalle/opiskelijan-it-palvelut/opiskelijan-it-ohjeet/) 🤖
 - **Kajaani University of Applied Sciences**: [City sports facilities](https://kamk.fi/en/study-at-kamk/studying-at-kamk/sports-and-studies/) 🤖
+- **University of Lapland**: [Study guidance drop-in](https://ulapland.fi/en/for-students/guidance-and-support/study-guidance/) 🤖
 
 ## France · 17 schools
 

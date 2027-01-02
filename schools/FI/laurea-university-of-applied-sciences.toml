@@ -1,0 +1,26 @@
+name = "Laurea University of Applied Sciences"
+local_name = "Laurea-ammattikorkeakoulu"
+country = "FI"
+website = "http://www.laurea.fi"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential, short-term counselling on campus or via Teams for studying, wellbeing, mental health, and difficult life situations."
+who = "Degree students, path students, and separate-admission students"
+how = "Book online with Laurea credentials for your campus psychologist; appointments are usually available within 1–2 weeks."
+limits = "Not for exchange students or single-course Open UAS students."
+source = "https://www.laurea.fi/opiskelijan-opas/etusivu/tukea-opiskeluun/tukea-hyvinvointiin/opintopsykologi/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Students can install Microsoft 365 desktop apps on multiple Windows and Mac devices (web version on Chromebook)."
+who = "Laurea students and staff"
+how = "Sign in with your username@laurea.fi account and select Install apps -> Microsoft 365 apps."
+limits = "Chromebook: web version only."
+source = "https://www.laurea.fi/opiskelijan-opas/etusivu/it-ohjeet/opiskelun-digityokalut/office-365/"
+checked = 2027-01-02
+found_by = "script"

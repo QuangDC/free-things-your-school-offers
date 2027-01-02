@@ -1,0 +1,34 @@
+name = "Lappeenranta-Lahti University of Technology LUT"
+local_name = "LUT-yliopisto"
+country = "FI"
+website = "https://www.lut.fi/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 desktop apps for students to install on their own computers."
+who = "LUT University students"
+how = "Install via https://www.lut.fi/o365proplus or sign in to Microsoft 365 and select Apps > Install Apps."
+source = "https://elut.lut.fi/en/student-it-guide/microsoft-365-office-365"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Install MATLAB on personal computers or use MATLAB Online with your LUT account, plus access MATLAB Academy self-study courses."
+who = "LUT University students"
+how = "Sign in to the LUT MathWorks portal with your university credentials to use MATLAB Online or download the desktop installer."
+source = "https://lut-university.atlassian.net/wiki/spaces/IS/pages/128385049/Software+you+can+install+on+your+own+computer"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Stata"
+category = "software"
+summary = "Stata/SE statistical software for installation on personal Windows, Mac, and Linux computers."
+who = "LUT University students and staff"
+how = "Download the installer package and licence file from LUT's SharePoint download folder."
+source = "https://lut-university.atlassian.net/wiki/spaces/IS/pages/128385049/Software+you+can+install+on+your+own+computer"
+checked = 2027-01-02
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Groceries and meals when money is short.
 
-499 offers · 475 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+500 offers · 476 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 347 schools
 
@@ -413,8 +413,9 @@
 
 - **Universidad Nacional de La Plata**: [University canteen meals (Comedor Universitario)](https://unlp.edu.ar/estudiantes/) 🤖
 
-## Belgium · 1 school
+## Belgium · 2 schools
 
+- **Haute École de la Province de Liège**: [Food parcels](https://www.hepl.be/fr/avantages-octroyes-aux-etudiants-hepl) 🤖
 - **Katholieke Universiteit Leuven, Campus Kortrijk**: [Hot drinks (warme chocomelk, koffie of thee)](https://kulak.kuleuven.be/nl/studeren/studentenvoorzieningen/ontspannen-blok) 🤖, [Fruit (gratis stuk fruit)](https://kulak.kuleuven.be/nl/studeren/studentenvoorzieningen/ontspannen-blok) 🤖
 
 ## Bolivia · 1 school

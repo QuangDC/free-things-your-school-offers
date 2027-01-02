@@ -1,0 +1,26 @@
+name = "University of Eastern Finland"
+local_name = "Itä-Suomen yliopisto"
+country = "FI"
+website = "https://www.uef.fi/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 in the browser and as desktop apps, plus 100 GB of OneDrive storage."
+who = "University of Eastern Finland students"
+how = "Sign in at m365.cloud.microsoft with your UEF account and multi-factor authentication."
+limits = "Up to 5 devices."
+source = "https://kamu.uef.fi/tyokalut/microsoft-365/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential counselling (in person or online) for study stress, anxiety, learning difficulties, motivation, and daily-life balance."
+who = "University of Eastern Finland students"
+how = "Check booking details on the Kamu student portal."
+limits = "For study problems; no medical treatment."
+source = "https://kamu.uef.fi/accordions/opintopsykologit/"
+checked = 2027-01-02
+found_by = "script"

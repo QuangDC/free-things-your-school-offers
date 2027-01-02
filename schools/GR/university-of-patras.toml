@@ -13,3 +13,24 @@ limits = "Subject to applicable eligibility provisions."
 source = "https://www.upatras.gr/upatras/administrative-services/general-directorate-of-financial-and-student-care-services/diefthynsi-foititikis-merimnas/"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Teams, Access, OneNote, Publisher and OneDrive for your own devices."
+who = "University of Patras students"
+how = "Sign in at microsoft365.com with username@upatras.gr and select Install apps -> Microsoft 365 apps."
+limits = "Up to 5 devices."
+source = "https://my.upatras.gr/software-cloud/m365/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free counselling and psychological support for students facing personal, adaptation, or academic challenges."
+who = "University of Patras students"
+how = "Access via the KEPSYSYP website linked from my.upatras.gr."
+source = "https://my.upatras.gr/%CE%BA%CE%AD%CE%BD%CF%84%CF%81%CE%BF-%CF%88%CF%85%CF%87%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CE%AE%CF%82-%CE%BA%CE%B1%CE%B9-%CF%83%CF%85%CE%BC%CE%B2%CE%BF%CF%85%CE%BB%CE%B5%CF%85%CF%84%CE%B9%CE%BA/"
+checked = 2027-01-02
+found_by = "script"

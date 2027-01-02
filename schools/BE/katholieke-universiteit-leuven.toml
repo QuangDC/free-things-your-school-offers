@@ -1,0 +1,15 @@
+name = "Katholieke Universiteit Leuven"
+local_name = "KU Leuven"
+country = "BE"
+website = "https://www.kuleuven.be/english/"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free individual and group sessions with a first-line psychologist at KU Leuven Stuvo for students who do not yet hold a master's degree."
+who = "KU Leuven students in Leuven who do not yet hold a master's degree"
+how = "Book an appointment online via the KU Leuven Stuvo mental wellbeing pages."
+limits = "Leuven campus. Longer psychotherapy and psychiatry cost money."
+source = "https://www.kuleuven.be/stuvo/gezondheid/mentaal-welzijn/psycholoog/prijs"
+checked = 2027-01-02
+found_by = "script"

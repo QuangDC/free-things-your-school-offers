@@ -1,0 +1,26 @@
+name = "University of Sharjah"
+local_name = "جامعة الشارقة"
+country = "AE"
+website = "http://www.sharjah.ac.ae/"
+
+[[offers]]
+name = "Free student bus"
+category = "transport"
+summary = "Free bus service between the University of Sharjah, Sharjah City, surrounding areas, and the Eastern Region, plus internal campus shuttles."
+who = "University of Sharjah students"
+how = "Check bus routes and schedules via University City of Sharjah transportation (info@uc.gov.ae, +971 6 511 4111) or the mobile app."
+limits = "Buses to other emirates, such as Abu Dhabi, cost money."
+source = "https://www.sharjah.ac.ae/Student-Life/Transportation"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Students can download and sign in to Microsoft 365 apps on up to five devices."
+who = "University of Sharjah students, faculty, and staff"
+how = "Download and sign in to Microsoft 365 with your university account."
+limits = "Up to 5 devices."
+source = "https://www.sharjah.ac.ae/Services/Departments/ITC/Infrastructure-Services"
+checked = 2027-01-02
+found_by = "script"

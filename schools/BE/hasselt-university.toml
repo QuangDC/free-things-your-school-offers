@@ -34,3 +34,25 @@ limits = "Must be used only for studies and for the duration of study at UHassel
 source = "https://www.uhasselt.be/en/university-library/finding-and-using-scholarly-information/alerts-and-bibliographical-software"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Laptop loan"
+category = "hardware"
+summary = "Students can borrow a free temporary laptop once during their studies for four months, subject to availability."
+who = "Hasselt University students"
+how = "Complete and sign the application form from the student portal and email it as a PDF from your student email to socialedienst@uhasselt.be."
+limits = "Once, for 4 months, if a laptop is available."
+source = "https://www.uhasselt.be/en/info-for/current-students/guidance-and-support/financial-support"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential individual and group sessions (45–60 min) on Diepenbeek or Hasselt campus or online, with no waiting list."
+who = "All Hasselt University students"
+how = "Book directly using the individual psychologist calendars on the UHasselt website."
+limits = "PhD students can only join group sessions."
+source = "https://www.uhasselt.be/en/info-for/current-students/guidance-and-support/student-psychologist"
+checked = 2027-01-02
+found_by = "script"

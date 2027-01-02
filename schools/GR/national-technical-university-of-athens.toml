@@ -13,3 +13,13 @@ limits = "Three meals per day at the campus restaurant."
 source = "https://erasmus.ntua.gr/en/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "MATLAB"
+category = "software"
+summary = "Free access to MATLAB, Simulink, MathWorks toolboxes, and MATLAB Online on university and personal devices."
+who = "NTUA students, faculty, and researchers"
+how = "Sign in to the NTUA MathWorks Portal via NTUA central login, then create a MathWorks account using username@mail.ntua.gr."
+source = "https://wiki.central.ntua.gr/software/matlab-cwl.html"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Canadian University Dubai"
+local_name = "الجامعة الكندية دبي"
+country = "AE"
+website = "http://www.cud.ac.ae/"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "Free primary healthcare, first aid, and care for minor illnesses and injuries from licensed nurses, plus doctor appointments."
+who = "Canadian University Dubai students, faculty, and staff"
+how = "Walk in or book an appointment for a doctor's consultation at the Health Center (ground floor, CUD HUB)."
+source = "https://www.cud.ac.ae/student-affairs/health-centre"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,15 @@
+name = "Oulu University of Applied Sciences"
+local_name = "Oulun ammattikorkeakoulu"
+country = "FI"
+website = "https://oamk.fi/"
+
+[[offers]]
+name = "Laptop and equipment loan"
+category = "hardware"
+summary = "Self-service lockers lending student laptops, USB-C chargers, cameras, conference mics, and laser pointers across Linnanmaa and Kontinkangas campuses."
+who = "University of Oulu and Oamk students and full-time staff"
+how = "Reserve for today or tomorrow at oma.enkora.fi/oulunyliopisto/ng/shop/home using Entra ID, then collect from the locker."
+limits = "1, 4, or 8 hours; campus Eduroam area only; return to the same locker during building hours."
+source = "https://ict.oulu.fi/16882/"
+checked = 2027-01-02
+found_by = "script"

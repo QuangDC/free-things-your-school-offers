@@ -1,0 +1,15 @@
+name = "American University of Sharjah"
+local_name = "الجامعة الأمريكية في الشارقة"
+country = "AE"
+website = "https://www.aus.edu/"
+
+[[offers]]
+name = "Laptop loan"
+category = "hardware"
+summary = "Borrow one of 36 laptops from the library lockers; a trackball mouse and audio headset can be borrowed at the Service Desk."
+who = "American University of Sharjah students"
+how = "Borrow a laptop from the AUS Library laptop lockers."
+limits = "You pay for loss or damage."
+source = "https://library.aus.edu/services/pc/information"
+checked = 2027-01-02
+found_by = "script"

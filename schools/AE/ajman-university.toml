@@ -13,3 +13,13 @@ limits = "Not an emergency service"
 source = "https://www.ajman.ac.ae/en/student-life/counseling-unit"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Email with 50 GB, Microsoft apps in the browser and 1 TB of OneDrive storage."
+who = "Active Ajman University students"
+how = "Sign in at outlook.com/ajmanuni.ac.ae with your studentid@ajmanuni.ac.ae account."
+source = "https://www.ajman.ac.ae/en/student-life/student-technology-support"
+checked = 2027-01-02
+found_by = "script"

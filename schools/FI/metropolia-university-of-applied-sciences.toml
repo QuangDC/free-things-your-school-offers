@@ -1,0 +1,25 @@
+name = "Metropolia University of Applied Sciences"
+local_name = "Metropolia Ammattikorkeakoulu"
+country = "FI"
+website = "http://www.metropolia.fi/en/"
+
+[[offers]]
+name = "Talk to a campus chaplain"
+category = "health"
+summary = "Confidential, free short-term counselling for crisis, grief, values, and existential questions, open to everyone regardless of faith."
+who = "Metropolia students and staff"
+how = "Contact a campus chaplain by email or phone (in-person or online meetings)."
+source = "https://opiskelijan.metropolia.fi/en/guidance-and-support/support-for-student-wellbeing"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Short-term counselling and guidance on campus (Myllypuro, Arabia, Myyrmäki, Karamalmi) or online for study wellbeing and coping."
+who = "Metropolia students"
+how = "Book an appointment via the Vihta booking system."
+limits = "Usually 1 to 5 sessions of 30 to 45 minutes; no therapy."
+source = "https://opiskelijan.metropolia.fi/en/guidance-and-support/support-for-student-wellbeing"
+checked = 2027-01-02
+found_by = "script"

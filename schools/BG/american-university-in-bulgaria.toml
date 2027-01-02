@@ -13,3 +13,14 @@ limits = "Faculty up to 5 items and senior students up to 3 items per academic y
 source = "https://www.aubg.edu/panitza-library/policies/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus clinic"
+category = "health"
+summary = "On-site GP practice offering routine exams, medical consultations, immunizations, lab referrals, and health education, free for AUBG students."
+who = "American University in Bulgaria students"
+how = "Visit the Health and Well-Being Center in Skaptopara 1 Residence Hall."
+limits = "Some supplies cost extra; referrals need registration with the campus doctor."
+source = "https://www.aubg.edu/student-life/campus/health-and-well-being-center/"
+checked = 2027-01-02
+found_by = "script"

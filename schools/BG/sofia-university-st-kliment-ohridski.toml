@@ -1,0 +1,14 @@
+name = "Sofia University St. Kliment Ohridski"
+local_name = "Софийски университет „Св. Климент Охридски“"
+country = "BG"
+website = "https://www.uni-sofia.bg/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint, Outlook, Teams and OneDrive, online and as desktop apps."
+who = "Sofia University students, doctoral students, and staff"
+how = "Activate your university email first, register at 365.uni-sofia.bg with your SUSI login, then sign in at portal.office.com."
+source = "https://365.uni-sofia.bg/"
+checked = 2027-01-02
+found_by = "script"

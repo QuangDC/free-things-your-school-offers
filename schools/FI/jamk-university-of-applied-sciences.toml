@@ -1,0 +1,15 @@
+name = "JAMK University of Applied Sciences"
+local_name = "Jyväskylän ammattikorkeakoulu"
+country = "FI"
+website = "https://www.jamk.fi/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 apps (Word, Excel, PowerPoint, Outlook, Access, Publisher, OneNote) to install on personal computers and mobile devices."
+who = "JAMK students and staff"
+how = "Sign in at copilot.cloud.microsoft/apps with your JAMK account and click Install apps."
+limits = "Up to 5 devices; web version only on Chromebook."
+source = "https://help.jamk.fi/m365/fi/office-sovellukset-opiskelijoille/"
+checked = 2027-01-02
+found_by = "script"

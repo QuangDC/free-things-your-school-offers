@@ -1,0 +1,26 @@
+name = "University of Lapland"
+local_name = "Lapin yliopisto"
+country = "FI"
+website = "https://www.ulapland.fi"
+
+[[offers]]
+name = "Study guidance drop-in"
+category = "other"
+summary = "Monthly walk-in study guidance with faculty staff and social workers on study plans, minor choices, and progress, with coffee and tea."
+who = "University of Lapland students"
+how = "Drop in at F-Hub (F-wing, 1st floor, next to Petronella) during monthly sessions."
+limits = "Once a month, Wednesdays 12:00-14:00."
+source = "https://ulapland.fi/en/for-students/guidance-and-support/study-guidance/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Career counselling drop-in"
+category = "career"
+summary = "Weekly walk-in career counselling and work-life guidance with career counsellors and visiting employer partners on changing themes."
+who = "University of Lapland students"
+how = "Drop in at room D155D Valsa."
+limits = "Thursdays 12:00–14:00."
+source = "https://ulapland.fi/en/for-students/guidance-and-support/study-guidance/"
+checked = 2027-01-02
+found_by = "script"

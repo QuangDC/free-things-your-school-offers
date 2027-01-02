@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Crete (Πανεπιστήμιο Κρήτης)
 
-**3 offers** · [School website](https://www.uoc.gr/) · [All schools in Greece](../GR.md) · [Edit this school](../../schools/GR/university-of-crete.toml)
+**4 offers** · [School website](https://www.uoc.gr/) · [All schools in Greece](../GR.md) · [Edit this school](../../schools/GR/university-of-crete.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://www.csd.uoc.gr/CSD/index.jsp?custom=office365&lang=gr)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://www.csd.uoc.gr/CSD/index.jsp?custom=office365&lang=gr)**: Microsoft 365 tools and 1 TB of OneDrive storage. Sign in through the GRNET Delos 365 federated authentication portal. *For: University of Crete students and staff.* Checked 2027-01-02 ✅ 🤖
 
 ## Health, counselling and gym · 2
 

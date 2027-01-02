@@ -1,0 +1,25 @@
+name = "UC Leuven-Limburg"
+local_name = "Hogeschool UCLL"
+country = "BE"
+website = "https://www.ucll.be/"
+
+[[offers]]
+name = "Microsoft Office"
+category = "software"
+summary = "Microsoft Office, free for your whole degree."
+who = "UCLL students"
+how = "Activate through your UCLL student account."
+source = "https://www.ucll.be/nl/studeren-aan-ucll/diensten-voor-studenten/laptop-en-software"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Emergency laptop loan"
+category = "hardware"
+summary = "In emergency situations, students can temporarily borrow a laptop from UCLL learning centres."
+who = "UCLL students"
+how = "Request a temporary laptop at a UCLL learning centre."
+limits = "Emergency situations only."
+source = "https://www.ucll.be/nl/studeren-aan-ucll/diensten-voor-studenten/laptop-en-software"
+checked = 2027-01-02
+found_by = "script"

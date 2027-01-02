@@ -12,3 +12,24 @@ limits = "Only titles under 'My software' are centrally funded and free; 'Add so
 source = "https://www.ugent.be/student/en/ict/software-platforms/academic-software"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Laptop loan"
+category = "hardware"
+summary = "Temporary laptop loan for students without a working laptop due to loss, damage, or temporary financial shortfall."
+who = "UGent degree students (27+ credits, or graduation year) without a prior master's degree"
+how = "Apply online through the Social Service; collect the laptop at the Studentencentrum."
+limits = "At most 12 months in total during your studies."
+source = "https://www.ugent.be/student/nl/welzijn-gezondheid/studiekosten/een-laptop-ontlenen-van-de-sociale-dienst"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Counselling"
+category = "health"
+summary = "Free, confidential short-term individual counselling, workshops, and training at the Studentencentrum, Campus Sterre, Campus Merelbeke, or online."
+who = "All UGent students"
+how = "Book in the online calendar or contact the Studentencentrum."
+source = "https://www.ugent.be/student/nl/welzijn-gezondheid/mentaal-welzijn/studentenpsychologen"
+checked = 2027-01-02
+found_by = "script"

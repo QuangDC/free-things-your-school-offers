@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-648 offers · 395 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+651 offers · 397 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -325,9 +325,10 @@
 
 - **Tallinn University**: [IBM SPSS Statistics](https://www.tlu.ee/en/spss-licence) 🤖
 
-## Finland · 2 schools
+## Finland · 3 schools
 
 - **Aalto University**: [MATLAB](https://www.aalto.fi/en/services/free-software-for-home-computers) 🤖
+- **Lappeenranta-Lahti University of Technology LUT**: [MATLAB](https://lut-university.atlassian.net/wiki/spaces/IS/pages/128385049/Software+you+can+install+on+your+own+computer) 🤖, [Stata](https://lut-university.atlassian.net/wiki/spaces/IS/pages/128385049/Software+you+can+install+on+your+own+computer) 🤖
 - **South Eastern Finland University of Applied Sciences**: [IBM SPSS](https://www.xamk.fi/koulutus/opiskelijalle/uusi-opiskelija/oman-tietokoneen-laitesuositus/) 🤖
 
 ## Germany · 31 schools
@@ -363,6 +364,10 @@
 - **Universität Siegen**: [MATLAB](https://www.uni-siegen.de/en/nt/licenses) 🤖
 - **Universität Stuttgart**: [ChemDraw](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/) 🤖, [ArcGIS Pro](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/) 🤖, [SPSS Statistics](https://www.tik.uni-stuttgart.de/dienste-a-z/software-und-lizenzen-fuer-studierende/) 🤖, [MATLAB](https://www.tik.uni-stuttgart.de/en/services-a-z/software-for-students/) 🤖
 - **Universität Vechta**: [SPSS](https://www.uni-vechta.de/rechenzentrum/it-dienste/statistik-software-spss/) 🤖
+
+## Greece · 1 school
+
+- **National Technical University of Athens**: [MATLAB](https://wiki.central.ntua.gr/software/matlab-cwl.html) 🤖
 
 ## Hong Kong · 1 school
 

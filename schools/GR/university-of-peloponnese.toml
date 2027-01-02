@@ -1,0 +1,15 @@
+name = "University of Peloponnese"
+local_name = "Πανεπιστήμιο Πελοποννήσου"
+country = "GR"
+website = "https://www.uop.gr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps to install on your own computers, tablets and phones."
+who = "University of Peloponnese students and staff"
+how = "Sign in at delos365.grnet.gr with your university account, then install the Office apps."
+limits = "Up to 5 computers, 5 tablets, and phones."
+source = "https://digital.uop.gr/microsoft-365"
+checked = 2027-01-02
+found_by = "script"

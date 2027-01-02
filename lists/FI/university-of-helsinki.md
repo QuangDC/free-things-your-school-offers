@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # University of Helsinki (Helsingin yliopisto)
 
-**3 offers** · [School website](https://www.helsinki.fi) · [All schools in Finland](../FI.md) · [Edit this school](../../schools/FI/university-of-helsinki.toml)
+**4 offers** · [School website](https://www.helsinki.fi) · [All schools in Finland](../FI.md) · [Edit this school](../../schools/FI/university-of-helsinki.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -22,3 +22,7 @@ Details for each one are under its field below.
 ## Help with classes · 1
 
 - **[Library courses and workshops](https://www.helsinki.fi/en/helsinki-university-library/using-collections/courses-and-workshops/reference-management-software)**: On-campus and online library training courses, including reference management and information seeking. Availability and delivery method may vary from term to term. *For: University of Helsinki students (including Open University) and staff.* Checked 2027-01-01 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Counselling](https://studies.helsinki.fi/ohjeet/artikkeli/opintopsykologien-palvelut)**: Confidential group and limited individual counselling for motivation, time management, stress, coping, anxiety, attention issues, and thesis writing. One small group at a time; individual times are very limited. Apply for a small group each period, or book one of the few individual times. *For: Bachelor's, master's, and doctoral students.* Checked 2027-01-02 ❔ 🤖

@@ -1,0 +1,14 @@
+name = "University of the Arts Helsinki"
+local_name = "Taideyliopisto"
+country = "FI"
+website = "http://www.uniarts.fi/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 service including desktop Office apps (Word, Excel, PowerPoint), Teams, and OneDrive cloud storage."
+who = "University of the Arts Helsinki students"
+how = "Sign in with your Uniarts username (abc12345@uniarts.fi) via the Microsoft 365 portal."
+source = "https://student.uniarts.fi/tools/microsoft-365-service/"
+checked = 2027-01-02
+found_by = "script"

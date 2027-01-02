@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-740 offers · 620 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+748 offers · 628 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 454 schools
 
@@ -532,9 +532,14 @@
 
 - **RCSI Medical University of Bahrain**: [Personal laptop loan](https://www.rcsi.com/bahrain/student-life/life-on-campus/technology) 🤖
 
-## Belgium · 1 school
+## Belgium · 6 schools
 
+- **Ghent University**: [Laptop loan](https://www.ugent.be/student/nl/welzijn-gezondheid/studiekosten/een-laptop-ontlenen-van-de-sociale-dienst) 🤖
+- **Hasselt University**: [Laptop loan](https://www.uhasselt.be/en/info-for/current-students/guidance-and-support/financial-support) 🤖
+- **Haute École de la Province de Liège**: [Laptop loan](https://www.hepl.be/fr/avantages-octroyes-aux-etudiants-hepl) 🤖
 - **Katholieke Universiteit Leuven, Campus Kortrijk**: [Sports equipment loan (uitleendienst sportmateriaal)](https://kulak.kuleuven.be/nl/studeren/studentenvoorzieningen/Studentenleven/sportcultuur) 🤖
+- **UC Leuven-Limburg**: [Emergency laptop loan](https://www.ucll.be/nl/studeren-aan-ucll/diensten-voor-studenten/laptop-en-software) 🤖
+- **University of Antwerp**: [Equipment loan](https://www.uantwerpen.be/nl/bibliotheek/diensten/book-a-thing/) 🤖
 
 ## Brazil · 3 schools
 
@@ -572,6 +577,11 @@
 - **Escuela Colombiana de Ingeniería**: [Laptop loan (Préstamo de portátiles)](https://www.escuelaing.edu.co/es/campus/tipo-de-servicios/) 🤖
 - **Tecnológico de Antioquia**: [Laptop loan (Préstamo de portátiles)](https://tdea.edu.co/biblioteca/) 🤖
 - **University of La Sabana**: [Tech equipment loan (Préstamo de equipos)](https://www.unisabana.edu.co/biblioteca/servicios/prestamo-de-equipos) 🤖
+
+## Finland · 2 schools
+
+- **Oulu University of Applied Sciences**: [Laptop and equipment loan](https://ict.oulu.fi/16882/) 🤖
+- **University of Oulu**: [Laptop and equipment loan](https://ict.oulu.fi/16882/) 🤖
 
 ## France · 14 schools
 
@@ -698,6 +708,10 @@
 ## Taiwan · 1 school
 
 - **Feng Chia University**: [Laptop loan (筆記型電腦借用)](https://student.fcu.edu.tw/assistance/%E5%AE%89%E5%AE%9A%E5%B0%B1%E5%AD%B8%E7%AD%86%E8%A8%98%E5%9E%8B%E9%9B%BB%E8%85%A6%E5%80%9F%E7%94%A8%E7%94%B3%E8%AB%8B/) 🤖
+
+## United Arab Emirates · 1 school
+
+- **American University of Sharjah**: [Laptop loan](https://library.aus.edu/services/pc/information) 🤖
 
 ## Vietnam · 1 school
 

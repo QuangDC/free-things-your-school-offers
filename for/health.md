@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-2880 offers · 2228 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+2909 offers · 2253 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1317,9 +1317,16 @@
 - **University of Rajshahi**: [Medical Center](https://www.ru.ac.bd/facilities/medical-center/) 🤖
 - **Uttara University**: [Mental health unit](https://www.uttara.ac.bd/mental-health-unit/) 🤖
 
-## Belgium · 3 schools
+## Belgium · 10 schools
 
+- **Artevelde University of Applied Sciences**: [Counselling](https://www.arteveldehogeschool.be/nl/bij-ons-studeren/tijdens-je-opleiding/studentenvoorzieningen) 🤖
+- **Ghent University**: [Counselling](https://www.ugent.be/student/nl/welzijn-gezondheid/mentaal-welzijn/studentenpsychologen) 🤖
+- **Hasselt University**: [Counselling](https://www.uhasselt.be/en/info-for/current-students/guidance-and-support/student-psychologist) 🤖
+- **Haute École Léonard de Vinci**: [Counselling](https://www.vinci.be/fr/article/psychologues) 🤖
+- **Katholieke Universiteit Leuven**: [Counselling](https://www.kuleuven.be/stuvo/gezondheid/mentaal-welzijn/psycholoog/prijs) 🤖
 - **Louvain School of Management**: [Counselling](https://uclouvain.be/fr/vie-des-campus/aides) 🤖
+- **University of Liège**: [Counselling](https://www.student.uliege.be/cms/c_11184368/fr/student-ecoute-et-soutien-psychologique) 🤖, [Paid-for therapy sessions](https://www.student.uliege.be/cms/c_11184368/fr/student-ecoute-et-soutien-psychologique) 🤖, [Psychiatrist appointments](https://www.student.uliege.be/cms/c_11184368/fr/student-ecoute-et-soutien-psychologique) 🤖
+- **Vrije Universiteit Brussel**: [Counselling](https://www.vub.be/nl/studeren-aan-de-vub/praktische-info-voor-studenten/welzijn-en-gezondheid/contacteer-een-studentenpsycholoog) 🤖
 - **École nationale supérieure des arts visuels de La Cambre**: [Counselling (soutien psychologique)](http://www.lacambre.be/fr/informations/services-aux-etudiant-e-x-s/soutien-psychologique) 🤖, [Health care (Service médical)](http://www.lacambre.be/fr/informations/services-aux-etudiant-e-x-s/service-medical-via-ulb) 🤖
 - **École Supérieure des Arts de l'Image Le 75**: [Counselling (soutien psychologique)](https://www.leseptantecinq.be/vie-etudiante/aide-aux-etudiant-es/ressources-externes-2) 🤖, [Health advice (Permanence médicale)](https://www.leseptantecinq.be/vie-etudiante/aide-aux-etudiant-es/ressources-internes) 🤖, [Counselling (Permanence psychologique)](https://www.leseptantecinq.be/vie-etudiante/aide-aux-etudiant-es/ressources-internes) 🤖
 
@@ -1353,8 +1360,9 @@
 - **Universidade Tecnológica Federal do Paraná**: [Psychological and social support (ASSAE)](https://www.utfpr.edu.br/alunos/assistencia-estudantil/apoio) 🤖
 - **University of Campinas**: [Psychological and psychiatric support (SAPPE)](https://deape.unicamp.br/permanencia/saude-mental/sobre/) 🤖
 
-## Bulgaria · 1 school
+## Bulgaria · 2 schools
 
+- **American University in Bulgaria**: [Campus clinic](https://www.aubg.edu/student-life/campus/health-and-well-being-center/) 🤖
 - **Technical University of Sofia**: [Psychological counselling (Психологическо консултиране)](https://tu-sofia.bg/bg/careers-and-alumni) 🤖
 
 ## Cameroon · 1 school
@@ -1567,11 +1575,23 @@
 
 - **Fiji National University**: [Counselling Services](https://www.fnu.ac.fj/study/student-support/academic-counselling/) 🤖
 
-## Finland · 4 schools
+## Finland · 16 schools
 
+- **Aalto University**: [Counselling](https://www.aalto.fi/en/palvelut/individual-counselling-by-study-and-career-counselling-psychologists) 🤖
+- **Haaga-Helia University of Applied Sciences**: [Counselling](https://www.haaga-helia.fi/fi/ohjaus-ja-hyvinvointi/opintopsykologi) 🤖
+- **Lapland University of Applied Sciences**: [Counselling](https://www.luchyvinvointi.fi/opintopsykologi/) 🤖
+- **Laurea University of Applied Sciences**: [Counselling](https://www.laurea.fi/opiskelijan-opas/etusivu/tukea-opiskeluun/tukea-hyvinvointiin/opintopsykologi/) 🤖
+- **Metropolia University of Applied Sciences**: [Talk to a campus chaplain](https://opiskelijan.metropolia.fi/en/guidance-and-support/support-for-student-wellbeing) 🤖, [Counselling](https://opiskelijan.metropolia.fi/en/guidance-and-support/support-for-student-wellbeing) 🤖
 - **Satakunta University of Applied Sciences**: [Required vaccinations (maksuttomia)](https://www.samk.fi/opiskelijalle/uudet-tutkinto-opiskelijat/) 🤖
 - **Savonia University of Applied Sciences**: [Exercise counselling (Liikuntaneuvonta)](https://www.savonia.fi/opiskele-tutkinto/tietoa-opiskelusta/ohjeita-uudelle-opiskelijalle/terveys-hyvinvointi-ja-liikuntapalvelut/) 🤖, [Chaplain counselling (Oppilaitospastorit)](https://www.savonia.fi/opiskele-tutkinto/tietoa-opiskelusta/hyvinvointipalvelut/) 🤖
 - **Seinäjoki University of Applied Sciences**: [Counselling (Opintopsykologi & tukipalvelut)](https://www.seamk.fi/opiskelijalle/tietoa-uusille-opiskelijoille/) 🤖
+- **Turku University of Applied Sciences**: [Counselling](https://www.turkuamk.fi/en/education/support-for-studies/) 🤖, [Talk to the campus chaplain](https://www.turkuamk.fi/en/education/support-for-studies/) 🤖
+- **University of Eastern Finland**: [Counselling](https://kamu.uef.fi/accordions/opintopsykologit/) 🤖
+- **University of Helsinki**: [Counselling](https://studies.helsinki.fi/ohjeet/artikkeli/opintopsykologien-palvelut) 🤖
+- **University of Jyväskylä**: [Sports hall and tennis courts](https://www.jyu.fi/fi/opiskelijavuorot) 🤖
+- **University of Lapland**: [Career counselling drop-in](https://ulapland.fi/en/for-students/guidance-and-support/study-guidance/) 🤖
+- **University of Oulu**: [Counselling](https://www.oulu.fi/en/for-students/student-wellbeing-and-everyday-life/study-psychologists) 🤖
+- **University of Turku**: [Counselling](https://www.utu.fi/en/firststep) 🤖
 - **Åbo Akademi University**: [Counselling (kostnadsfri korttidsterapi)](https://www.abo.fi/studera-hos-oss/kostnadsfri-psykologisk-behandling/) 🤖
 
 ## France · 58 schools
@@ -1682,13 +1702,16 @@
 - **Ghana Communication Technology University**: [Guidance and counselling unit](https://site.gctu.edu.gh/guidance-and-counseling-unit) 🤖
 - **University of Professional Studies, Accra**: [Counselling unit](https://upsa.edu.gh/students/counseling-unit/) 🤖
 
-## Greece · 6 schools
+## Greece · 9 schools
 
+- **Aristotle University of Thessaloniki**: [Counselling](https://www.auth.gr/university_unit/kesypsy/) 🤖
 - **CITY College, University of York Europe Campus**: [Counselling](https://york.citycollege.eu/frontend/articles.php?cid=20&t=Student-support-services) 🤖
+- **Hellenic Mediterranean University**: [Counselling](https://merimna.hmu.gr/perithalpsi-koinoniki-merimna/kentro-psychologikis-symvouleftikis-ypostirixis/) 🤖
 - **International Hellenic University**: [Psychological counselling (Συμβουλευτική)](https://kepsysy.ihu.gr/) 🤖
 - **Metropolitan College**: [Campus gym](https://www.mitropolitiko.edu.gr/en/international-students/student-life/) 🤖
 - **University of Crete**: [Gallos campus gym (Rethymno)](https://www.uoc.gr/en/campus-life-2/) 🤖, [Psychological and counselling support](https://www.uoc.gr/KEPSYSY/en/center/) 🤖
 - **University of Ioannina**: [Counselling (Centre de Conseil - SKEPI)](https://uoi.gr/fr/services-de-soutien-aux-etudiants/) 🤖
+- **University of Patras**: [Counselling](https://my.upatras.gr/%CE%BA%CE%AD%CE%BD%CF%84%CF%81%CE%BF-%CF%88%CF%85%CF%87%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CE%AE%CF%82-%CE%BA%CE%B1%CE%B9-%CF%83%CF%85%CE%BC%CE%B2%CE%BF%CF%85%CE%BB%CE%B5%CF%85%CF%84%CE%B9%CE%BA/) 🤖
 - **University of Thessaly**: [Career Counselling (Πυξίδα Καριέρας)](https://www.uth.gr/zoi/diasyndesi/grafeio-diasyndesis) 🤖, [Psychological Counselling Service](https://www.uth.gr/en/life/support/counselling) 🤖
 
 ## Guadeloupe · 1 school
@@ -2542,9 +2565,11 @@
 - **Yaroslav Mudryi National Law University**: [Counselling (Психологічна служба)](https://nlu.edu.ua/instytuty-fakultety/poltavskyj-fahovyj-koledzh/informacziya-dlya-studentiv/psyhologichna-sluzhba/) 🤖
 - **Yuriy Fedkovych Chernivtsi National University**: [Social and psychological centre](https://www.chnu.edu.ua/universytet/pry-universyteti/sotsialno-psykholohichnyi-tsentr/) 🤖
 
-## United Arab Emirates · 6 schools
+## United Arab Emirates · 8 schools
 
 - **Ajman University**: [Counselling Unit support](https://www.ajman.ac.ae/en/student-life/counseling-unit) 🤖
+- **American University in Dubai**: [Counselling](https://www.aud.edu/on-aud-campus/student-affairs/personal-counseling/) 🤖
+- **Canadian University Dubai**: [Campus clinic](https://www.cud.ac.ae/student-affairs/health-centre) 🤖
 - **City University Ajman**: [Campus medical clinic](https://cu.ac.ae/life-at-cua/health-wellness/) 🤖, [Counselling](https://cu.ac.ae/life-at-cua/health-wellness/) 🤖
 - **Gulf Medical University**: [Counseling and psychological support](https://gmu.ac.ae/students-wellbeing-center/swc-services/) 🤖
 - **Murdoch University Dubai**: [Online peer and therapy support](https://www.murdochuniversitydubai.com/explore/student-life/student-wellbeing/) 🤖

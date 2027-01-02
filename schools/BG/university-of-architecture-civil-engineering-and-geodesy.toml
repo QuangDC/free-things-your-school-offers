@@ -1,0 +1,14 @@
+name = "University of Architecture, Civil Engineering and Geodesy"
+local_name = "Университет по архитектура, строителство и геодезия"
+country = "BG"
+website = "http://uacg.bg"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Word, Excel, PowerPoint and other Microsoft apps, free for all students."
+who = "UACG students and faculty"
+how = "Sign in with your university email account."
+source = "https://my.uacg.bg/page/elektronni-resursi-i-uslugi"
+checked = 2027-01-02
+found_by = "script"

@@ -3,7 +3,7 @@
 
 **Good for:** Clothes for the interview, photos, skills for your CV.
 
-525 offers · 455 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+526 offers · 456 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -432,6 +432,10 @@
 
 - **Aarhus University**: [Career Center services (Aarhus BSS)](https://bss.au.dk/en/programmes/study-environment-and-student-life/future-and-career) 🤖
 - **University of Southern Denmark**: [SDU Startup Station](https://www.sdu.dk/en/students) 🤖
+
+## Finland · 1 school
+
+- **University of Lapland**: [Career counselling drop-in](https://ulapland.fi/en/for-students/guidance-and-support/study-guidance/) 🤖
 
 ## France · 5 schools
 

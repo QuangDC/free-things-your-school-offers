@@ -1,0 +1,15 @@
+name = "Heriot-Watt University Dubai"
+local_name = "جامعة هيريوت وات دبي"
+country = "AE"
+website = "http://www.hw.ac.uk/dubai"
+
+[[offers]]
+name = "Campus shuttle bus"
+category = "transport"
+summary = "Complimentary weekday shuttle bus running year-round between Dubai Internet City (DIC) Metro Station and the campus."
+who = "Heriot-Watt University Dubai students"
+how = "Board near the roundabout between Two Seasons Hotel and Jewel Tower, or at the sports field on campus."
+limits = "Weekdays only; the bus leaves when it is full."
+source = "https://www.hw.ac.uk/dubai/campus/transport-and-parking"
+checked = 2027-01-02
+found_by = "script"
