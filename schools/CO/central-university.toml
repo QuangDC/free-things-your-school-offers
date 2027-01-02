@@ -1,0 +1,14 @@
+name = "Central University"
+local_name = "Universidad Central"
+country = "CO"
+website = "https://www.ucentral.edu.co"
+
+[[offers]]
+name = "Psychological & health support (Bienestar)"
+category = "health"
+summary = "Psychological support plus medical and nursing advice at a distance for students."
+who = "Universidad Central students"
+how = "Access through the Student Welfare office (Bienestar Estudiantil)."
+source = "https://www.ucentral.edu.co/bienestar/asesoria-acompanamiento"
+checked = 2027-01-02
+found_by = "script"

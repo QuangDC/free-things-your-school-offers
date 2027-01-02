@@ -1,0 +1,13 @@
+name = "Universidad Industrial de Santander"
+country = "CO"
+website = "https://www.uis.edu.co"
+
+[[offers]]
+name = "MATLAB and Simulink (Campus-Wide)"
+category = "software"
+summary = "Free campus-wide access to MATLAB and Simulink for numerical analysis, modelling and simulation."
+who = "UIS students, professors and researchers"
+how = "Register on MathWorks using your institutional UIS email address."
+source = "https://comunicaciones.uis.edu.co/uis-ofrece-acceso-gratuito-a-matlab-y-simulink-para-toda-la-comunidad-universitaria/"
+checked = 2027-01-02
+found_by = "script"

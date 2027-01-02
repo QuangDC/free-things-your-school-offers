@@ -1,0 +1,15 @@
+name = "Institución Universitaria Politécnico Grancolombiano"
+local_name = "Politécnico Grancolombiano"
+country = "CO"
+website = "https://www.poli.edu.co"
+
+[[offers]]
+name = "Emotional support centre (CALma)"
+category = "health"
+summary = "Free, confidential emotional support and listening, in person in Bogotá or online for virtual and Medellín students."
+who = "POLI students in Bogotá, Medellín and online programmes"
+how = "Book via the online form on the Psychology Center page, email saludmental@poligran.edu.co, or visit Bogotá Campus Principal, Block B, 2nd floor."
+limits = "Online: up to 4 sessions of about 45 minutes. No clinical therapy."
+source = "https://www.poli.edu.co/centros/centro-de-psicologia"
+checked = 2027-01-02
+found_by = "script"

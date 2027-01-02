@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-711 offers · 591 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+715 offers · 595 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 454 schools
 
@@ -559,6 +559,13 @@
 - **University of Toronto**: [Laptops for students](https://library.utoronto.ca/use/service/technology-loans) 🤖
 - **University of Victoria**: [Laptop and equipment loans](https://www.uvic.ca/library/find-borrow/borrowing/index.php) 🤖, [Camera and equipment loans](https://www.uvic.ca/library/find-borrow/borrowing/index.php) 🤖
 - **École des Hautes Études Commerciales**: [Laptops for students](https://www.hec.ca/en/library/services/borrowing-ill) 🤖
+
+## Colombia · 4 schools
+
+- **El Bosque University**: [Laptop loan (Préstamo de portátiles)](https://biblioteca.unbosque.edu.co/servicios-para-la-experiencia-del-usuario/uso-de-espacios-y-dispositivos) 🤖
+- **Escuela Colombiana de Ingeniería**: [Laptop loan (Préstamo de portátiles)](https://www.escuelaing.edu.co/es/campus/tipo-de-servicios/) 🤖
+- **Tecnológico de Antioquia**: [Laptop loan (Préstamo de portátiles)](https://tdea.edu.co/biblioteca/) 🤖
+- **University of La Sabana**: [Tech equipment loan (Préstamo de equipos)](https://www.unisabana.edu.co/biblioteca/servicios/prestamo-de-equipos) 🤖
 
 ## France · 2 schools
 

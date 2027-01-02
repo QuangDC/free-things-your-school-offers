@@ -12,3 +12,25 @@ limits = "Some programmes or activities may have a minimal cost."
 source = "https://www.unilibre.edu.co/bienestar-universitario/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Office 365 with desktop apps, Office Online, Outlook, Teams and OneDrive."
+who = "Active Unilibre students; staff get Office 365 too"
+how = "Sign in at outlook.office.com with your @unilibre.edu.co account and turn on two-step sign-in."
+limits = "Up to 5 computers, 5 GB OneDrive, 10 GB mailbox. Academic use only."
+source = "https://www.unilibre.edu.co/servicios-tic/mi-correo-unilibrista/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Psychological consultation (Consulta psicológica)"
+category = "health"
+summary = "Consultations with a psychologist and brief psychotherapy for the university community."
+who = "All members of the Unilibre university community"
+how = "Book an appointment at the medical service or psychology office, or email your campus psychologist listed on the page."
+limits = "Hours differ by campus. The page calls it free for the Cúcuta campus."
+source = "https://www.unilibre.edu.co/bienestar-universitario/area-de-desarrollo-humano/"
+checked = 2027-01-02
+found_by = "script"

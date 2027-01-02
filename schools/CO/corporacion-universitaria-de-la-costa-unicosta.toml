@@ -11,3 +11,13 @@ how = "Scan the Microsoft Bookings QR code on the CUC tutoring page to schedule 
 source = "https://www.cuc.edu.co/noticias-principales/date-un-plus-con-nuestras-tutorias-individuales-o-grupales-que-la-cuc-te-ofrece-gratis"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Psychological care (IPS CUC)"
+category = "health"
+summary = "Free psychological care at IPS CUC, the university's own clinic."
+who = "Undergraduate and graduate students and staff"
+how = "Access through IPS CUC psychological consultation offices."
+source = "https://www.cuc.edu.co/noticias-principales/universidad-de-la-costa-inaugura-la-ips-cuc-para-fortalecer-la-formacion-y-el-bienestar-en-salud-mental"
+checked = 2027-01-02
+found_by = "script"

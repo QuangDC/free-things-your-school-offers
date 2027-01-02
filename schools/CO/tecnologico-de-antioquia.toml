@@ -12,3 +12,14 @@ limits = "Appointment within a maximum of 5 business days."
 source = "https://tdea.edu.co/micrositios/bienestar-universitario/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Laptop loan (Préstamo de portátiles)"
+category = "hardware"
+summary = "Library laptop loan service for students."
+who = "TdeA students and teachers"
+how = "Ask at the library (Biblioteca Humberto Saldarriaga Carmona), Mon-Fri 7:00-19:00, Sat 7:00-13:00."
+limits = "Use on campus only; return 15 minutes before the library closes."
+source = "https://tdea.edu.co/biblioteca/"
+checked = 2027-01-02
+found_by = "script"

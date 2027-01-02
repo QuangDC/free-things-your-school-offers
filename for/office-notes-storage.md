@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1603 offers · 1356 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1605 offers · 1358 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1018,6 +1018,11 @@
 - **Yunnan University**: [Microsoft Office Pro Plus & Visio Pro](http://www.itc.ynu.edu.cn/info/1066/1356.htm) 🤖, [360 endpoint antivirus (官方终端杀毒防护软件360)](http://www.itc.ynu.edu.cn/info/1068/1358.htm) 🤖
 - **Zhejiang Chinese Medical University**: [Microsoft Windows](https://itc.zcmu.edu.cn/info/10061/86579.htm) 🤖, [Microsoft Office](https://itc.zcmu.edu.cn/info/10061/86579.htm) 🤖
 - **Zhejiang University**: [Licensed software: Microsoft, Adobe, MATLAB (正版软件)](https://itc.zju.edu.cn/zbhrj/list.htm) 🤖
+
+## Colombia · 2 schools
+
+- **Technological University of Pereira**: [Microsoft 365](https://crie.utp.edu.co/instructivos/) 🤖
+- **Universidad Libre de Colombia**: [Microsoft 365](https://www.unilibre.edu.co/servicios-tic/mi-correo-unilibrista/) 🤖
 
 ## Costa Rica · 1 school
 

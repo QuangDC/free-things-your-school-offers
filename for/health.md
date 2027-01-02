@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-2630 offers · 2005 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+2636 offers · 2011 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1422,10 +1422,16 @@
 - **ShanghaiTech University**: [Psychological counselling, 8 sessions (心理咨询)](https://life.shanghaitech.edu.cn/xlzx/list.htm) 🤖
 - **University of Science and Technology of China**: [Psychological counselling (心理咨询)](http://smile.ustc.edu.cn/index/lists/001) 🤖
 
-## Colombia · 3 schools
+## Colombia · 9 schools
 
+- **Central University**: [Psychological & health support (Bienestar)](https://www.ucentral.edu.co/bienestar/asesoria-acompanamiento) 🤖
+- **Corporación Universitaria de la Costa (UNICOSTA)**: [Psychological care (IPS CUC)](https://www.cuc.edu.co/noticias-principales/universidad-de-la-costa-inaugura-la-ips-cuc-para-fortalecer-la-formacion-y-el-bienestar-en-salud-mental) 🤖
+- **Escuela Colombiana de Ingeniería**: [Psychological guidance & crisis care](https://www.escuelaing.edu.co/es/campus/desarrollo-humano/) 🤖
+- **Institución Universitaria Politécnico Grancolombiano**: [Emotional support centre (CALma)](https://www.poli.edu.co/centros/centro-de-psicologia) 🤖
+- **National University of Colombia**: [Psychological and social work support](https://bienestar.bogota.unal.edu.co/acompanamiento.php) 🤖
 - **Tecnológico de Antioquia**: [Counselling](https://tdea.edu.co/micrositios/bienestar-universitario/) 🤖
 - **Universidad del Sinú**: [Psychological counselling (Asesorías Psicológicas)](https://unisinucartagena.edu.co/atencion-virtual-bienestar/) 🤖
+- **Universidad Libre de Colombia**: [Psychological consultation (Consulta psicológica)](https://www.unilibre.edu.co/bienestar-universitario/area-de-desarrollo-humano/) 🤖
 - **Universidad Pontificia Bolivariana**: [Psychological advice (Asesoría psicológica)](https://upb.edu.co/apoyo-financiero/acompanamiento-psicosocial-para-estudiantes) 🤖
 
 ## Congo - Brazzaville · 1 school

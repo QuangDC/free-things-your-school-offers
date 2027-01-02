@@ -3,7 +3,7 @@
 
 **Good for:** Statistics, modelling, maps, chemistry drawings, thesis data.
 
-579 offers · 336 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+580 offers · 337 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -288,9 +288,10 @@
 - **Xi'an Jiaotong University**: [MATLAB](https://nic.xjtu.edu.cn/xxhjs/jcyyfw/xyzbhfwpt.htm) 🤖
 - **Zhejiang University**: [Licensed software: Microsoft, Adobe, MATLAB (正版软件)](https://itc.zju.edu.cn/zbhrj/list.htm) 🤖
 
-## Colombia · 1 school
+## Colombia · 2 schools
 
 - **Universidad de San Buenaventura**: [MATLAB training](https://www.usbbog.edu.co/matlab/) 🤖
+- **Universidad Industrial de Santander**: [MATLAB and Simulink (Campus-Wide)](https://comunicaciones.uis.edu.co/uis-ofrece-acceso-gratuito-a-matlab-y-simulink-para-toda-la-comunidad-universitaria/) 🤖
 
 ## Costa Rica · 1 school
 

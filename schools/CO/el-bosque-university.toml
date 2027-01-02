@@ -1,0 +1,15 @@
+name = "El Bosque University"
+local_name = "Universidad El Bosque"
+country = "CO"
+website = "https://www.unbosque.edu.co"
+
+[[offers]]
+name = "Laptop loan (Préstamo de portátiles)"
+category = "hardware"
+summary = "Free-use laptops at library study tables plus 2-hour internal library laptop loans."
+who = "El Bosque university community"
+how = "Use laptops on study tables or request a 2-hour internal loan at the library."
+limits = "Use inside the library only; 2-hour loan."
+source = "https://biblioteca.unbosque.edu.co/servicios-para-la-experiencia-del-usuario/uso-de-espacios-y-dispositivos"
+checked = 2027-01-02
+found_by = "script"

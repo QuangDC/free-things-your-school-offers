@@ -22027,6 +22027,32 @@
   ]
  },
  {
+  "file": "schools/CO/central-university.toml",
+  "name": "Central University",
+  "local_name": "Universidad Central",
+  "country": "CO",
+  "website": "https://www.ucentral.edu.co",
+  "offers": [
+   {
+    "name": "Psychological & health support (Bienestar)",
+    "category": "health",
+    "summary": "Psychological support plus medical and nursing advice at a distance for students.",
+    "who": "Universidad Central students",
+    "how": "Access through the Student Welfare office (Bienestar Estudiantil).",
+    "source": "https://www.ucentral.edu.co/bienestar/asesoria-acompanamiento",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CO/corporacion-universitaria-de-la-costa-unicosta.toml",
   "name": "Corporación Universitaria de la Costa (UNICOSTA)",
   "country": "CO",
@@ -22047,6 +22073,175 @@
     },
     "groups": [
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Psychological care (IPS CUC)",
+    "category": "health",
+    "summary": "Free psychological care at IPS CUC, the university's own clinic.",
+    "who": "Undergraduate and graduate students and staff",
+    "how": "Access through IPS CUC psychological consultation offices.",
+    "source": "https://www.cuc.edu.co/noticias-principales/universidad-de-la-costa-inaugura-la-ips-cuc-para-fortalecer-la-formacion-y-el-bienestar-en-salud-mental",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CO/el-bosque-university.toml",
+  "name": "El Bosque University",
+  "local_name": "Universidad El Bosque",
+  "country": "CO",
+  "website": "https://www.unbosque.edu.co",
+  "offers": [
+   {
+    "name": "Laptop loan (Préstamo de portátiles)",
+    "category": "hardware",
+    "summary": "Free-use laptops at library study tables plus 2-hour internal library laptop loans.",
+    "who": "El Bosque university community",
+    "how": "Use laptops on study tables or request a 2-hour internal loan at the library.",
+    "limits": "Use inside the library only; 2-hour loan.",
+    "source": "https://biblioteca.unbosque.edu.co/servicios-para-la-experiencia-del-usuario/uso-de-espacios-y-dispositivos",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CO/escuela-colombiana-de-ingenieria.toml",
+  "name": "Escuela Colombiana de Ingeniería",
+  "local_name": "Escuela Colombiana de Ingeniería Julio Garavito",
+  "country": "CO",
+  "website": "https://www.escuelaing.edu.co",
+  "offers": [
+   {
+    "name": "Laptop loan (Préstamo de portátiles)",
+    "category": "hardware",
+    "summary": "Library laptop loans for academic use.",
+    "who": "Students and library users",
+    "how": "Ask at the library (Biblioteca Jorge Álvarez Lleras).",
+    "limits": "Academic use only.",
+    "source": "https://www.escuelaing.edu.co/es/campus/tipo-de-servicios/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Psychological guidance & crisis care",
+    "category": "health",
+    "summary": "Individual and group psycho-orientation plus immediate psychological first aid for crises on campus.",
+    "who": "Students",
+    "how": "Access through the Human Development office (Desarrollo Humano).",
+    "source": "https://www.escuelaing.edu.co/es/campus/desarrollo-humano/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CO/institucion-universitaria-politecnico-grancolombiano.toml",
+  "name": "Institución Universitaria Politécnico Grancolombiano",
+  "local_name": "Politécnico Grancolombiano",
+  "country": "CO",
+  "website": "https://www.poli.edu.co",
+  "offers": [
+   {
+    "name": "Emotional support centre (CALma)",
+    "category": "health",
+    "summary": "Free, confidential emotional support and listening, in person in Bogotá or online for virtual and Medellín students.",
+    "who": "POLI students in Bogotá, Medellín and online programmes",
+    "how": "Book via the online form on the Psychology Center page, email saludmental@poligran.edu.co, or visit Bogotá Campus Principal, Block B, 2nd floor.",
+    "limits": "Online: up to 4 sessions of about 45 minutes. No clinical therapy.",
+    "source": "https://www.poli.edu.co/centros/centro-de-psicologia",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CO/national-university-of-colombia.toml",
+  "name": "National University of Colombia",
+  "local_name": "Universidad Nacional de Colombia",
+  "country": "CO",
+  "website": "https://unal.edu.co",
+  "offers": [
+   {
+    "name": "Psychological and social work support",
+    "category": "health",
+    "summary": "Psychological and social work support, active listening and crisis care for Bogotá campus students, with referrals to the Health Area.",
+    "who": "UNAL Bogotá campus students (and their families for emotional crisis support)",
+    "how": "Contact the División de Acompañamiento Integral (Building 103, 2nd floor, Polideportivo) or book through SINSU.",
+    "limits": "Bogotá campus only.",
+    "source": "https://bienestar.bogota.unal.edu.co/acompanamiento.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CO/technological-university-of-pereira.toml",
+  "name": "Technological University of Pereira",
+  "local_name": "Universidad Tecnológica de Pereira",
+  "country": "CO",
+  "website": "https://www.utp.edu.co",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 productivity and collaboration suite with 10 GB email storage and OneDrive.",
+    "who": "UTP university community",
+    "how": "Install Office 365 and Microsoft OneDrive on your computer using your institutional UTP account.",
+    "limits": "10 GB mailbox.",
+    "source": "https://crie.utp.edu.co/instructivos/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -22073,6 +22268,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Laptop loan (Préstamo de portátiles)",
+    "category": "hardware",
+    "summary": "Library laptop loan service for students.",
+    "who": "TdeA students and teachers",
+    "how": "Ask at the library (Biblioteca Humberto Saldarriaga Carmona), Mon-Fri 7:00-19:00, Sat 7:00-13:00.",
+    "limits": "Use on campus only; return 15 minutes before the library closes.",
+    "source": "https://tdea.edu.co/biblioteca/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
     ]
    }
   ]
@@ -22181,6 +22394,32 @@
   ]
  },
  {
+  "file": "schools/CO/universidad-industrial-de-santander.toml",
+  "name": "Universidad Industrial de Santander",
+  "country": "CO",
+  "website": "https://www.uis.edu.co",
+  "offers": [
+   {
+    "name": "MATLAB and Simulink (Campus-Wide)",
+    "category": "software",
+    "summary": "Free campus-wide access to MATLAB and Simulink for numerical analysis, modelling and simulation.",
+    "who": "UIS students, professors and researchers",
+    "how": "Register on MathWorks using your institutional UIS email address.",
+    "source": "https://comunicaciones.uis.edu.co/uis-ofrece-acceso-gratuito-a-matlab-y-simulink-para-toda-la-comunidad-universitaria/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "engineering-architecture",
+     "science-maths-data"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/CO/universidad-libre-de-colombia.toml",
   "name": "Universidad Libre de Colombia",
   "country": "CO",
@@ -22202,6 +22441,42 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Office 365 with desktop apps, Office Online, Outlook, Teams and OneDrive.",
+    "who": "Active Unilibre students; staff get Office 365 too",
+    "how": "Sign in at outlook.office.com with your @unilibre.edu.co account and turn on two-step sign-in.",
+    "limits": "Up to 5 computers, 5 GB OneDrive, 10 GB mailbox. Academic use only.",
+    "source": "https://www.unilibre.edu.co/servicios-tic/mi-correo-unilibrista/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Psychological consultation (Consulta psicológica)",
+    "category": "health",
+    "summary": "Consultations with a psychologist and brief psychotherapy for the university community.",
+    "who": "All members of the Unilibre university community",
+    "how": "Book an appointment at the medical service or psychology office, or email your campus psychologist listed on the page.",
+    "limits": "Hours differ by campus. The page calls it free for the Cúcuta campus.",
+    "source": "https://www.unilibre.edu.co/bienestar-universitario/area-de-desarrollo-humano/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -22255,6 +22530,33 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/CO/university-of-la-sabana.toml",
+  "name": "University of La Sabana",
+  "local_name": "Universidad de La Sabana",
+  "country": "CO",
+  "website": "https://www.unisabana.edu.co",
+  "offers": [
+   {
+    "name": "Tech equipment loan (Préstamo de equipos)",
+    "category": "hardware",
+    "summary": "Library loans of laptops, mice, headphones and calculators for undergraduate and graduate students.",
+    "who": "Undergraduate and graduate students",
+    "how": "Request with your digital ID at Punto Tec (Library 1st floor, Mon–Fri 9:00–16:00) or the 1st-floor desk outside those hours.",
+    "limits": "4-hour loan, academic use only. Only calculators may leave the library. Late return costs COP 2,200 per hour.",
+    "source": "https://www.unisabana.edu.co/biblioteca/servicios/prestamo-de-equipos",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
     ]
    }
   ]

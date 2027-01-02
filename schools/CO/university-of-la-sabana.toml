@@ -1,0 +1,15 @@
+name = "University of La Sabana"
+local_name = "Universidad de La Sabana"
+country = "CO"
+website = "https://www.unisabana.edu.co"
+
+[[offers]]
+name = "Tech equipment loan (Préstamo de equipos)"
+category = "hardware"
+summary = "Library loans of laptops, mice, headphones and calculators for undergraduate and graduate students."
+who = "Undergraduate and graduate students"
+how = "Request with your digital ID at Punto Tec (Library 1st floor, Mon–Fri 9:00–16:00) or the 1st-floor desk outside those hours."
+limits = "4-hour loan, academic use only. Only calculators may leave the library. Late return costs COP 2,200 per hour."
+source = "https://www.unisabana.edu.co/biblioteca/servicios/prestamo-de-equipos"
+checked = 2027-01-02
+found_by = "script"

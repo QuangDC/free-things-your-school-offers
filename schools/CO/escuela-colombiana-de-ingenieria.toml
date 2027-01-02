@@ -1,0 +1,25 @@
+name = "Escuela Colombiana de Ingeniería"
+local_name = "Escuela Colombiana de Ingeniería Julio Garavito"
+country = "CO"
+website = "https://www.escuelaing.edu.co"
+
+[[offers]]
+name = "Laptop loan (Préstamo de portátiles)"
+category = "hardware"
+summary = "Library laptop loans for academic use."
+who = "Students and library users"
+how = "Ask at the library (Biblioteca Jorge Álvarez Lleras)."
+limits = "Academic use only."
+source = "https://www.escuelaing.edu.co/es/campus/tipo-de-servicios/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Psychological guidance & crisis care"
+category = "health"
+summary = "Individual and group psycho-orientation plus immediate psychological first aid for crises on campus."
+who = "Students"
+how = "Access through the Human Development office (Desarrollo Humano)."
+source = "https://www.escuelaing.edu.co/es/campus/desarrollo-humano/"
+checked = 2027-01-02
+found_by = "script"

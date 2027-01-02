@@ -1,0 +1,15 @@
+name = "Technological University of Pereira"
+local_name = "Universidad Tecnológica de Pereira"
+country = "CO"
+website = "https://www.utp.edu.co"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 productivity and collaboration suite with 10 GB email storage and OneDrive."
+who = "UTP university community"
+how = "Install Office 365 and Microsoft OneDrive on your computer using your institutional UTP account."
+limits = "10 GB mailbox."
+source = "https://crie.utp.edu.co/instructivos/"
+checked = 2027-01-02
+found_by = "script"

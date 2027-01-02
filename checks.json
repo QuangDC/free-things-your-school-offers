@@ -4278,13 +4278,49 @@
 "result": "listed",
 "day": "2027-01-01"
 },
+"CO/central-university.toml#Psychological & health support (Bienestar)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "CO/corporacion-universitaria-de-la-costa-unicosta.toml#Individual and group tutoring (tutorías)": {
 "result": "free",
 "day": "2026-12-31"
 },
+"CO/corporacion-universitaria-de-la-costa-unicosta.toml#Psychological care (IPS CUC)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"CO/el-bosque-university.toml#Laptop loan (Préstamo de portátiles)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"CO/escuela-colombiana-de-ingenieria.toml#Laptop loan (Préstamo de portátiles)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"CO/escuela-colombiana-de-ingenieria.toml#Psychological guidance & crisis care": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"CO/institucion-universitaria-politecnico-grancolombiano.toml#Emotional support centre (CALma)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"CO/national-university-of-colombia.toml#Psychological and social work support": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"CO/technological-university-of-pereira.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "CO/tecnologico-de-antioquia.toml#Counselling": {
 "result": "missing",
 "day": "2026-12-31"
+},
+"CO/tecnologico-de-antioquia.toml#Laptop loan (Préstamo de portátiles)": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "CO/universidad-catolica-del-norte.toml#Azure Dev Tools for Teaching": {
 "result": "free",
@@ -4302,6 +4338,18 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"CO/universidad-industrial-de-santander.toml#MATLAB and Simulink (Campus-Wide)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"CO/universidad-libre-de-colombia.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"CO/universidad-libre-de-colombia.toml#Psychological consultation (Consulta psicológica)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "CO/universidad-libre-de-colombia.toml#Welfare services (Bienestar Universitario)": {
 "result": "free",
 "day": "2026-12-31"
@@ -4313,6 +4361,10 @@
 "CO/universidad-pontificia-bolivariana.toml#Psychological advice (Asesoría psicológica)": {
 "result": "listed",
 "day": "2026-12-31"
+},
+"CO/university-of-la-sabana.toml#Tech equipment loan (Préstamo de equipos)": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "CR/universidad-de-costa-rica.toml#Statistical consulting (USES)": {
 "result": "free",
