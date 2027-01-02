@@ -1,0 +1,25 @@
+name = "Kharkiv National University of Radioelectronics"
+local_name = "Харківський національний університет радіоелектроніки"
+country = "UA"
+website = "https://nure.ua/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft Office 365 ProPlus apps on up to 5 PCs/Macs, 5 tablets, and phones."
+who = "NURE students"
+how = "Sign in at portal.office.com with your name.surname@nure.ua account."
+limits = "Up to 5 computers, 5 tablets and 5 phones."
+source = "https://nure.ua/universytet/it-prostir-nure/programne-zabezpechennja/produkti-microsoft-dlja-studentiv-hnure"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Microsoft software (Azure Dev Tools)"
+category = "software"
+summary = "Free Microsoft developer tools, operating systems and training."
+who = "NURE students"
+how = "Sign in using your name.surname@nure.ua email account."
+source = "https://nure.ua/universytet/it-prostir-nure/programne-zabezpechennja/produkti-microsoft-dlja-studentiv-hnure"
+checked = 2027-01-02
+found_by = "script"

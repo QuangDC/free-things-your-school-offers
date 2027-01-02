@@ -22,3 +22,24 @@ how = "Use the free dispensers installed across campus buildings."
 source = "https://www.univ-lyon3.fr/take-care-des-produits-dhygiene-gratuits-pour-les-etudiants"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Student health service (SSE)"
+category = "health"
+summary = "Free, confidential health care, also without a Carte Vitale."
+who = "All Lyon 3 students"
+how = "Visit or contact the student health service on campus."
+source = "https://www.univ-lyon3.fr/sante-1"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop loan (prêt de PC portable)"
+category = "hardware"
+summary = "Free laptops to use inside two libraries, and free loans for a full year for students in need."
+who = "Lyon 3 students"
+how = "Show your student or reader card at the library welcome desk."
+limits = "The full-year loan is at the Manufacture library, by appointment, and depends on stock."
+source = "https://bu.univ-lyon3.fr/emprunter-un-pc-portable-2"
+checked = 2027-01-02
+found_by = "script"

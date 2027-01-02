@@ -1,0 +1,14 @@
+name = "University of Kairouan"
+local_name = "جامعة القيروان"
+country = "TN"
+website = "https://www.univ-k.rnu.tn/"
+
+[[offers]]
+name = "Online psychologists (Bureau d'Écoute)"
+category = "health"
+summary = "Confidential individual online psychological consultations for students."
+who = "Students of University of Kairouan"
+how = "Submit an online consultation request through the Bureau d'Écoute page."
+source = "https://univ-k.rnu.tn/fr/article/1292/bureau-decoute-et-daide-psychologique"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,26 @@
+name = "University of Tours"
+local_name = "Université de Tours"
+country = "FR"
+website = "https://www.univ-tours.fr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps for browser and computer."
+who = "Enrolled students of University of Tours"
+how = "Sign in to the Office 365 portal with your ENT credentials and click Install Office."
+limits = "Go online at least every 30 days."
+source = "https://www.univ-tours.fr/office-365-a-luniversite-de-tours"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Campus sports (SUAPS)"
+category = "other"
+summary = "One free sports course per semester."
+who = "All University of Tours students who paid the CVEC"
+how = "Register on the SUAPS site."
+limits = "More courses need the paid Pack'Sport."
+source = "https://suaps.univ-tours.fr/inscriptions/texte_suaps/infoinscriptions.php"
+checked = 2027-01-02
+found_by = "script"

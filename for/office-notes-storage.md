@@ -3,7 +3,7 @@
 
 **Good for:** Writing essays, making slides, keeping files safe. Useful in every field.
 
-1669 offers · 1418 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+1690 offers · 1438 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1096,20 +1096,33 @@
 - **Turku University of Applied Sciences**: [Microsoft 365](https://www.turkuamk.fi/en/about-us/contact-us/it-services/) 🤖
 - **University of Helsinki**: [Microsoft 365 Apps for your own devices](https://helpdesk.it.helsinki.fi/en/information-security-and-cloud-services/cloud-services/microsoft-365-services)
 
-## France · 12 schools
+## France · 25 schools
 
 - **American Business School of Paris**: [Microsoft 365](https://www.american-business-college-paris.com/student-life/student-services) 🤖
 - **American University of Paris**: [OneDrive](https://www.aup.edu/it-services/get-started/student) 🤖, [Microsoft 365](https://www.aup.edu/it-services/get-started/student) 🤖
+- **EDHEC Business School**: [Microsoft 365](https://support.online.edhec.edu/article/27-installer-pack-office) 🤖
 - **Esmod**: [Microsoft 365](https://www.esmod.com/en/schools/student-life/) 🤖, [OneDrive](https://www.esmod.com/en/schools/student-life/) 🤖
+- **ESSEC Business School**: [Microsoft 365](https://ernest.essec.edu/fr/support/solutions/articles/7000058495-licence-pack-office-gratuite-pour-%C3%A9tudiants-essec) 🤖
+- **Paris Cité University**: [Microsoft 365](https://u-paris.fr/la-suite-microsoft-office-offerte-a-tous-les-etudiants/) 🤖
+- **Paris Dauphine University**: [Microsoft 365](https://dauphine.psl.eu/vie-de-campus/ressources-numeriques) 🤖
+- **University of Caen Normandy**: [Microsoft 365](https://faq-etu.unicaen.fr/licences-office-365-pour-la-maison) 🤖
+- **University of Clermont Auvergne**: [Microsoft 365](https://dsi.uca.fr/catalogue-de-services/beneficier-doffice-365-education-gratuitement) 🤖
+- **University of Tours**: [Microsoft 365](https://www.univ-tours.fr/office-365-a-luniversite-de-tours) 🤖
+- **Université d'Angers**: [Microsoft 365](https://www.univ-angers.fr/fr/vie-des-campus/numerique/pages-d-aide/office-365.html) 🤖
 - **Université d'Orléans**: [Microsoft 365](https://www.univ-orleans.fr/fr/numerique/assistance/etudiant) 🤖
+- **Université de La Rochelle**: [Microsoft 365 online](https://services-numeriques.univ-larochelle.fr/office-365) 🤖
+- **Université de Lorraine**: [Microsoft 365](https://arche.univ-lorraine.fr/mod/page/view.php?id=890892) 🤖
 - **Université de Montpellier**: [Microsoft 365](https://www.umontpellier.fr/campus/sante-social-et-handicap/accompagnement-social-et-financier-des-etudiants) 🤖
+- **Université de Nimes**: [Microsoft 365](https://services-numeriques.unimes.fr/microsoft-365/) 🤖
 - **Université de Pau et des Pays de l'Adour**: [Microsoft 365](https://formation.univ-pau.fr/fr/vie-etudiante/outils-numeriques-adresse-mail-etudiante/suite-office-365-gratuite.html) 🤖
 - **Université de Toulon**: [Microsoft 365](https://ent.univ-tln.fr/compte-et-services-numeriques-pour-les-etudiants/) 🤖
 - **Université de Versailles Saint-Quentin-en-Yvelines**: [Microsoft 365](https://www.uvsq.fr/office-365) 🤖
+- **Université du Littoral Côte d'Opale**: [Microsoft 365 online](https://scosi.univ-littoral.fr/office-365/) 🤖
 - **Université Jean Monnet**: [Microsoft software downloads (logiciels Microsoft)](https://www.univ-st-etienne.fr/fr/liens-haut-de-page/vous-etes/nouveaux-etudiants.html) 🤖
 - **Université Paris-Est Créteil**: [Microsoft 365](https://www.u-pec.fr/fr/etudiant-e/services-numeriques/l-environnement-office-365) 🤖
 - **Université Paris-Saclay**: [Microsoft 365](https://www.universite-paris-saclay.fr/vie-de-campus/services-numeriques) 🤖, [OneDrive](https://www.universite-paris-saclay.fr/vie-de-campus/services-numeriques) 🤖
 - **École des hautes études internationales et politiques**: [Microsoft 365](https://www.heip.fr/lecole/les-bons-plans-et-avantages-etudiants-a-heip/) 🤖
+- **École Polytechnique**: [Microsoft 365](https://portail.polytechnique.edu/dsi/eleve/microsoft365) 🤖
 
 ## Germany · 60 schools
 
@@ -1362,6 +1375,10 @@
 
 - **Moldova State University**: [Microsoft 365](https://microsoft365.usm.md/) 🤖
 
+## Morocco · 1 school
+
+- **Mohammed V University**: [Microsoft 365 online](https://www.um5.ac.ma/services) 🤖
+
 ## Netherlands · 8 schools
 
 - **Delft University of Technology**: [Microsoft 365](https://www.tudelft.nl/studenten/mijn-studie-ik/studietools/software) 🤖
@@ -1597,6 +1614,10 @@
 - **Suan Dusit Rajabhat University**: [Microsoft Azure Dev Tools for Teaching](https://arit.dusit.ac.th/azuredev.html) 🤖, [Microsoft 365](https://www.dusit.ac.th/home/student) 🤖, [OneDrive](https://arit.dusit.ac.th/it.html) 🤖
 - **University of Phayao**: [Microsoft Office 365](http://noc.citcoms.up.ac.th/office365/) 🤖
 
+## Tunisia · 1 school
+
+- **Université Paris-Dauphine Tunis**: [Microsoft 365](https://tunis.dauphine.psl.eu/presentation/culture-digitale) 🤖
+
 ## Türkiye · 9 schools
 
 - **Bartın University**: [Microsoft 365](https://bim.bartin.edu.tr/lisans/yazilimlar.html) 🤖
@@ -1609,12 +1630,17 @@
 - **Tobb Economics and Technology University**: [Microsoft 365](https://www.etu.edu.tr/tr/btm/yazilimlar/windows) 🤖
 - **Uludag University**: [Microsoft 365](https://www.uludag.edu.tr/bilgiislem/microsoft-office-365-hesabi-olusturma-7526) 🤖
 
-## Ukraine · 4 schools
+## Ukraine · 9 schools
 
+- **Borys Grinchenko Kyiv Metropolitan University**: [Microsoft 365](https://ms.kubg.edu.ua/office365home.html) 🤖
+- **Igor Sikorsky Kyiv Polytechnic Institute**: [Microsoft software (Azure Dev Tools)](https://edu.kpi.ua/free-microsoft-licenses/) 🤖
+- **Kharkiv National University of Radioelectronics**: [Microsoft 365](https://nure.ua/universytet/it-prostir-nure/programne-zabezpechennja/produkti-microsoft-dlja-studentiv-hnure) 🤖, [Microsoft software (Azure Dev Tools)](https://nure.ua/universytet/it-prostir-nure/programne-zabezpechennja/produkti-microsoft-dlja-studentiv-hnure) 🤖
 - **KROK Economics and Law University**: [Microsoft 365](https://www.krok.edu.ua/ua/office-365) 🤖, [OneDrive](https://www.krok.edu.ua/ua/office-365) 🤖
 - **Kyiv National Economic University named after Vadym Hetman**: [Microsoft 365](https://kneu.edu.ua/ua/information_for/students/office365/dostup_365) 🤖
+- **Lutsk National Technical University**: [Microsoft 365](https://e.lntu.edu.ua/files/software/m365.html) 🤖
 - **Uzhhorod National University**: [Microsoft 365](https://uzhnu.edu.ua/en/novyny/microsoft-365-dlya-koristuvachiv-uzhnu) 🤖
 - **Vasyl' Stus Donetsk National University**: [Microsoft 365](http://365.donnu.edu.ua) 🤖
+- **Yuriy Fedkovych Chernivtsi National University**: [Microsoft 365](https://nnibhb.chnu.edu.ua/novyny/studentski-novyny/bezkoshtovnyi-microsoft-office-365-dlia-kozhnoho-studenta/) 🤖
 
 ## Uruguay · 1 school
 

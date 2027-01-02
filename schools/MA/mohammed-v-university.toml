@@ -1,0 +1,14 @@
+name = "Mohammed V University"
+local_name = "جامعة محمد الخامس بالرباط"
+country = "MA"
+website = "https://www.um5.ac.ma/"
+
+[[offers]]
+name = "Microsoft 365 online"
+category = "software"
+summary = "Microsoft 365 in the browser, Outlook email and OneDrive storage."
+who = "Students of Mohammed V University"
+how = "Access Microsoft 365 and OneDrive through your UM5R institutional email account."
+source = "https://www.um5.ac.ma/services"
+checked = 2027-01-02
+found_by = "script"

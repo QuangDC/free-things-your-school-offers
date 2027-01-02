@@ -1,0 +1,25 @@
+name = "Sorbonne University"
+local_name = "Sorbonne Université"
+country = "FR"
+website = "https://www.sorbonne-universite.fr/"
+
+[[offers]]
+name = "Student health service (SSE)"
+category = "health"
+summary = "Free doctor visits, contraception, gynaecology, vaccinations, nutrition, speech therapy and psychologists."
+who = "Enrolled students of Sorbonne University"
+how = "Book on Doctolib or call 01 44 27 89 00. Psychologist without appointment: Mon-Fri 15:00-16:00 at Cordeliers."
+source = "https://www.sorbonne-universite.fr/formation-et-vie-etudiante/vie-etudiante/sante-et-handicap"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Campus sports (DAPS)"
+category = "other"
+summary = "Free sports activities run by DAPS or the sports service of the Faculty of Letters."
+who = "Sorbonne University students"
+how = "Register online."
+limits = "Sports of the ASSUSIM association cost 50 euros."
+source = "https://sante.sorbonne-universite.fr/vie-de-campus/vie-etudiante/les-activites-sportives"
+checked = 2027-01-02
+found_by = "script"

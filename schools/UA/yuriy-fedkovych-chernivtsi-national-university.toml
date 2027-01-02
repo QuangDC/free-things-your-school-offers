@@ -1,0 +1,24 @@
+name = "Yuriy Fedkovych Chernivtsi National University"
+local_name = "Чернівецький національний університет імені Юрія Федьковича"
+country = "UA"
+website = "https://www.chnu.edu.ua/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free access to the full Microsoft Office 365 suite (Word, Excel, PowerPoint, OneNote, OneDrive, Outlook)."
+who = "All students and teachers of the university"
+how = "Sign in to Microsoft 365 with your @chnu.edu.ua university account."
+source = "https://nnibhb.chnu.edu.ua/novyny/studentski-novyny/bezkoshtovnyi-microsoft-office-365-dlia-kozhnoho-studenta/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Social and psychological centre"
+category = "health"
+summary = "Psychological support, diagnostics, and group training to support student wellbeing."
+who = "Students and staff of Chernivtsi National University"
+how = "Contact the Socio-Psychological Center through the university website."
+source = "https://www.chnu.edu.ua/universytet/pry-universyteti/sotsialno-psykholohichnyi-tsentr/"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,13 @@
+name = "EDHEC Business School"
+country = "FR"
+website = "https://www.edhec.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 apps through your school account."
+who = "EDHEC students"
+how = "Sign in at office.com with your EDHEC account and click Install Office."
+source = "https://support.online.edhec.edu/article/27-installer-pack-office"
+checked = 2027-01-02
+found_by = "script"

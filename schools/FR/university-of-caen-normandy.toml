@@ -1,0 +1,14 @@
+name = "University of Caen Normandy"
+local_name = "Université de Caen Normandie"
+country = "FR"
+website = "https://www.unicaen.fr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 in the browser, Teams and the Office apps for your computer."
+who = "Enrolled students of University of Caen Normandy"
+how = "Follow the steps in the student FAQ."
+source = "https://faq-etu.unicaen.fr/licences-office-365-pour-la-maison"
+checked = 2027-01-02
+found_by = "script"

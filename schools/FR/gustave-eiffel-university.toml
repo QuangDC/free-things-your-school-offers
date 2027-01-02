@@ -12,3 +12,14 @@ how = "Contact or enroll through the Pôle FLE at Université Gustave Eiffel."
 source = "https://www.univ-gustave-eiffel.fr/international/etudiants-internationaux"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus sports (SUAPS)"
+category = "other"
+summary = "Free sports courses outside class hours, already covered by the CVEC."
+who = "All Gustave Eiffel University students"
+how = "Register for leisure sports activities through SUAPS."
+limits = "Competitions between universities cost 35 euros."
+source = "https://www.univ-gustave-eiffel.fr/vie-de-campus/sport"
+checked = 2027-01-02
+found_by = "script"

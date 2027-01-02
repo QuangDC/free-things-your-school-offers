@@ -11,3 +11,13 @@ how = "Log in to MyUJM étudiant with the credentials sent after enrolment."
 source = "https://www.univ-st-etienne.fr/fr/liens-haut-de-page/vous-etes/nouveaux-etudiants.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Student health service (SSE)"
+category = "health"
+summary = "Free medical, preventive, vaccination, contraception, STI screening, nutrition, and psychological consultations."
+who = "Students of Université Jean Monnet and partner schools"
+how = "Book with the SSE. Evening talks with a psychologist every second Wednesday, 18:00-21:00."
+source = "https://www.univ-st-etienne.fr/fr/service-de-sante-etudiante.html"
+checked = 2027-01-02
+found_by = "script"

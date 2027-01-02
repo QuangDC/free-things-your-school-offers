@@ -33,3 +33,23 @@ how = "Check the BULCO events programme."
 source = "https://www.univ-littoral.fr/campus/vie-etudiante/bulco-bibliotheques-universitaires/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365 online"
+category = "software"
+summary = "Microsoft 365 in the browser plus 1 TB of cloud storage."
+who = "Students and staff of ULCO"
+how = "Sign in to Microsoft Office 365 with your ULCO account."
+source = "https://scosi.univ-littoral.fr/office-365/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Student health service (SSE)"
+category = "health"
+summary = "Free, confidential visits with nurses, psychologists and social workers."
+who = "Students of ULCO"
+how = "Book on Doctolib (Dunkerque, Saint-Omer) or apsytude.com (Calais, Boulogne-sur-Mer)."
+source = "https://www.univ-littoral.fr/campus/campus-pour-tous-egalite-sante/sante/"
+checked = 2027-01-02
+found_by = "script"

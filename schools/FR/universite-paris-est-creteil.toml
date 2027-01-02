@@ -23,3 +23,13 @@ limits = "Held every other Monday."
 source = "https://www.u-pec.fr/fr/vie-de-campus/social/permanence-juridique-de-lupec-consultation-gratuite-et-anonyme"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Psychologists (SSU)"
+category = "health"
+summary = "Free, confidential talks with a psychologist, in person or by video."
+who = "Students of UPEC"
+how = "Book an in-person or video appointment with the SSU psychologists."
+source = "https://www.u-pec.fr/fr/vie-de-campus/sante"
+checked = 2027-01-02
+found_by = "script"

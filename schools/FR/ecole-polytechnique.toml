@@ -1,0 +1,14 @@
+name = "École Polytechnique"
+country = "FR"
+website = "https://www.polytechnique.edu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps, Teams and OneDrive storage."
+who = "Engineering, bachelor, and master students at École Polytechnique"
+how = "Sign in on Microsoft's site using your school email account."
+limits = "Up to 5 computers, 5 tablets and 5 phones. Not for PhD students."
+source = "https://portail.polytechnique.edu/dsi/eleve/microsoft365"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,26 @@
+name = "Grenoble Alpes University"
+local_name = "Université Grenoble Alpes"
+country = "FR"
+website = "https://www.univ-grenoble-alpes.fr/"
+
+[[offers]]
+name = "Laptop loan (Étuprêt)"
+category = "hardware"
+summary = "Laptops lent to students with little money; the loan can last more than one year."
+who = "Students in Grenoble and Valence with financial need"
+how = "Fill in the online form; pick up the laptop after you get the approval email."
+limits = "Depends on stock."
+source = "https://etudiant.univ-grenoble-alpes.fr/quotidien/gerer-votre-budget/aides-financieres/aides-pour-les-etudes/materiel-informatique/aides-pour-le-materiel-informatique-1368577.kjsp"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Student health service (SSE)"
+category = "health"
+summary = "Care, prevention and health advice with no upfront payment."
+who = "Enrolled students of Grenoble Alpes University"
+how = "Book an appointment at the Saint-Martin-d'Hères or Presqu'île site."
+limits = "Closed on public holidays and during university holidays."
+source = "https://etudiant.univ-grenoble-alpes.fr/le-service-de-sante-etudiante-de-grenoble-1379754.kjsp"
+checked = 2027-01-02
+found_by = "script"

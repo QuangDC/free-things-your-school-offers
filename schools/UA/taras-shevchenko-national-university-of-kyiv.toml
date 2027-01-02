@@ -1,0 +1,14 @@
+name = "Taras Shevchenko National University of Kyiv"
+local_name = "Київський національний університет імені Тараса Шевченка"
+country = "UA"
+website = "https://knu.ua/"
+
+[[offers]]
+name = "Psychological support service"
+category = "health"
+summary = "Psychological support department helping students adapt to university life and cope with stress."
+who = "KNU students"
+how = "Contact the Psychological Service Development Department of the Center for Youth and Social Development."
+source = "https://knu.ua/ua/departments/cysd/psd-department/"
+checked = 2027-01-02
+found_by = "script"

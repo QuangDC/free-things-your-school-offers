@@ -1,13 +1,17 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Université Le Havre Normandie
 
-**6 offers** · [School website](http://www.univ-lehavre.fr/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/universite-le-havre-normandie.toml)
+**7 offers** · [School website](http://www.univ-lehavre.fr/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/universite-le-havre-normandie.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
 ## Writing, languages, journalism and humanities · 1
 
 - **[French as a foreign language courses (FLE)](https://www.univ-lehavre.fr/fr/international/venir-au-havre/etudiants-internationaux/)**: Free French language courses at all levels, 3 to 6 hours a week, worth 5 ECTS per semester. Only for exchange students. Register with the International Relations Directorate at dri@univ-lehavre.fr. *For: Exchange students (Erasmus+, EUNICoast, ISEP, bilateral).* Also for: Help with classes. Checked 2026-12-31 ✅ 🤖
+
+## Laptops and equipment to borrow · 1
+
+- **[Laptop loan (prêt de PC)](https://bu.univ-lehavre.fr/services/services-sur-place/emprunter-un-pc/)**: Laptops lent for a semester by the central library. One semester. Book on the Affluences app at the start of each semester. *For: Enrolled students with no overdue library items.* Checked 2027-01-02 ❔ 🤖
 
 ## Help with classes · 1
 

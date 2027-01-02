@@ -1,0 +1,14 @@
+name = "Ivan Franko National University of Lviv"
+local_name = "Львівський національний університет імені Івана Франка"
+country = "UA"
+website = "https://lnu.edu.ua/"
+
+[[offers]]
+name = "Psychological service"
+category = "health"
+summary = "One-to-one counselling, support groups and art therapy workshops."
+who = "LNU students and staff"
+how = "Contact the Psychological Service at LNU."
+source = "https://psychological-service.lnu.edu.ua/areas-of-work/"
+checked = 2027-01-02
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Université de Pau et des Pays de l'Adour
 
-**4 offers** · [School website](http://www.univ-pau.fr/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/universite-de-pau-et-des-pays-de-l-adour.toml)
+**5 offers** · [School website](http://www.univ-pau.fr/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/universite-de-pau-et-des-pays-de-l-adour.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -19,8 +19,9 @@ Details for each one are under its field below.
 
 - **[Vegetable baskets (paniers de légumes frais)](https://www.univ-pau.fr/fr/agenda/uppa-solidarite/archives2025-26/ve-2025-10-14-distribution-gratuite-de-legumes-frais-a-mont-de-marsan.html)**: Free fresh vegetable baskets distributed to enrolled UPPA students on campuses (UPPA Solidarité). Limited number of baskets; reservation required. Reserve your basket in advance and bring a bag to pick up at the designated campus point. *For: Enrolled UPPA students.* Checked 2027-01-01 ✅ 🤖
 
-## Health, counselling and gym · 1
+## Health, counselling and gym · 2
 
+- **[Free period products](https://formation.univ-pau.fr/fr/vie-etudiante/sante-social-et-handicap/lutte-contre-la-precarite-menstruelle.html)**: Free organic pads and tampons from 36 dispensers on all 5 campuses. Take them from the dispensers in the women's toilets. *For: UPPA students.* Checked 2027-01-02 ✅ 🤖
 - **[Sophrology sessions (séances de sophrologie)](https://formation.univ-pau.fr/fr/vie-etudiante/sante-social-et-handicap/espace-sante-etudiant.html)**: Free sophrology workshops on the Anglet, Bayonne and Pau campuses to help with stress, anxiety, pain and sleep. Offered on the Anglet, Bayonne and Pau campuses. Book a session through the sophrology booking link on the student health page. *For: Students.* Checked 2026-12-31 ✅ 🤖
 
 ## Museums, films, sport and fun · 1

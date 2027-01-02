@@ -1,0 +1,14 @@
+name = "Cherkasy State Technological University"
+local_name = "Черкаський державний технологічний університет"
+country = "UA"
+website = "https://chdtu.edu.ua/"
+
+[[offers]]
+name = "Psychological support"
+category = "health"
+summary = "Free talks with the university psychologist."
+who = "ChDTU students and staff"
+how = "Call or message on Viber using the contact number on the page."
+source = "https://ftbrp.chdtu.edu.ua/psyhologichna-pidtrymka/"
+checked = 2027-01-02
+found_by = "script"

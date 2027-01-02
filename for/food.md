@@ -3,7 +3,7 @@
 
 **Good for:** Groceries and meals when money is short.
 
-496 offers · 472 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+497 offers · 473 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 347 schools
 
@@ -453,9 +453,10 @@
 
 - **Cyprus University of Technology**: [Daily meals](https://www.cut.ac.cy/students/student-welfare-and-support/free-meals/?languageId=1) 🤖
 
-## France · 5 schools
+## France · 6 schools
 
 - **CY Cergy Paris University**: [Food pantry (Distributions alimentaires)](https://www.cyu.fr/en/campus-life/accommodation) 🤖
+- **Nantes Université**: [Free food pantry (Ma'Yonnaise épicerie)](https://polelrsy.univ-nantes.fr/vivre-sur-le-campus/epicerie-solidaire-du-campus) 🤖
 - **Université de Montpellier**: [Weekly food distribution (distributions alimentaires)](https://www.umontpellier.fr/campus/vie-etudiante/vie-quotidienne) 🤖
 - **Université de Pau et des Pays de l'Adour**: [Vegetable baskets (paniers de légumes frais)](https://www.univ-pau.fr/fr/agenda/uppa-solidarite/archives2025-26/ve-2025-10-14-distribution-gratuite-de-legumes-frais-a-mont-de-marsan.html) 🤖
 - **Université de Rennes 2**: [Grocery pantry (L'épicerie gratuite)](https://www.univ-rennes2.fr/formation/validation-engagements-etudiantes-vee) 🤖

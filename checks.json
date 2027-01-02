@@ -6770,6 +6770,10 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"FR/avignon-universite.toml#City pools and golf practice range (SUAPS)": {
+"result": "free",
+"day": "2027-01-02"
+},
 "FR/catholic-university-of-lyon.toml#Social service": {
 "result": "free",
 "day": "2026-12-31"
@@ -6801,6 +6805,10 @@
 "FR/cy-cergy-paris-university.toml#Health care (Service de santé étudiante)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"FR/ecole-centrale-de-lyon.toml#Campus doctor and psychologist": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "FR/ecole-centrale-de-lyon.toml#Saint-Étienne library network borrowing": {
 "result": "free",
@@ -6890,9 +6898,17 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"FR/ecole-polytechnique.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "FR/ecole-superieure-d-ingenieurs-en-genie-electrique.toml#Preventive medicine service (médecine préventive)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"FR/edhec-business-school.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
 },
 "FR/ensai.toml#French as a Foreign Language (FLE)": {
 "result": "free",
@@ -6926,6 +6942,14 @@
 "result": "listed",
 "day": "2026-12-31"
 },
+"FR/essec-business-school.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"FR/essec-business-school.toml#Psychologists": {
+"result": "free",
+"day": "2027-01-02"
+},
 "FR/essec-business-school.toml#Rabat campus shuttle (navettes)": {
 "result": "free",
 "day": "2026-12-31"
@@ -6933,6 +6957,18 @@
 "FR/essec-business-school.toml#Science tutoring (ESSEC Club of Sciences)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"FR/grenoble-alpes-university.toml#Laptop loan (Étuprêt)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FR/grenoble-alpes-university.toml#Student health service (SSE)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FR/gustave-eiffel-university.toml#Campus sports (SUAPS)": {
+"result": "free",
+"day": "2027-01-02"
 },
 "FR/gustave-eiffel-university.toml#French language courses (FLE / FLS)": {
 "result": "free",
@@ -6953,6 +6989,10 @@
 "FR/institut-d-etudes-politiques-de-saint-germain-en-laye.toml#Osteopathy (consultations d’ostéopathie)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"FR/institut-national-universitaire-champollion.toml#Laptop loan (prêt d'ordinateur portable)": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "FR/institut-national-universitaire-champollion.toml#Psychological counselling (SIMPPS)": {
 "result": "free",
@@ -6978,6 +7018,18 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"FR/lumiere-university-lyon-2.toml#Annual laptop loan (prêt annuel d'ordinateur)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FR/lumiere-university-lyon-2.toml#Free condoms and period products": {
+"result": "free",
+"day": "2027-01-02"
+},
+"FR/nantes-universite.toml#Free food pantry (Ma'Yonnaise épicerie)": {
+"result": "free",
+"day": "2027-01-02"
+},
 "FR/nantes-universite.toml#Health care": {
 "result": "free",
 "day": "2026-12-31"
@@ -6998,13 +7050,45 @@
 "result": "missing",
 "day": "2026-12-31"
 },
+"FR/paris-cite-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"FR/paris-cite-university.toml#Student health service (SSE)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "FR/paris-cite-university.toml#University sports (Service des sports)": {
 "result": "listed",
 "day": "2026-12-31"
 },
+"FR/paris-dauphine-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FR/sciences-po-lille.toml#Library of things and board games": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FR/sciences-po-lille.toml#Psychological support": {
+"result": "free",
+"day": "2027-01-02"
+},
+"FR/sciences-po-rennes.toml#Psychologist on campus": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "FR/sciences-po.toml#Health centre consultations (pôle santé)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"FR/sorbonne-university.toml#Campus sports (DAPS)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"FR/sorbonne-university.toml#Student health service (SSE)": {
+"result": "free",
+"day": "2027-01-02"
 },
 "FR/toulouse-school-of-economics.toml#Counselling (soutien psychologique)": {
 "result": "free",
@@ -7050,6 +7134,14 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"FR/universite-d-angers.toml#Laptop loan (PrécaNum)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FR/universite-d-angers.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "FR/universite-d-artois.toml#Student Health Service (Service de Santé Étudiante)": {
 "result": "free",
 "day": "2026-12-31"
@@ -7057,6 +7149,14 @@
 "FR/universite-d-artois.toml#University sports activities": {
 "result": "listed",
 "day": "2026-12-31"
+},
+"FR/universite-d-orleans.toml#Free period products": {
+"result": "free",
+"day": "2027-01-02"
+},
+"FR/universite-d-orleans.toml#Laptop loan (PRESTO)": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "FR/universite-d-orleans.toml#Microsoft 365": {
 "result": "listed",
@@ -7078,9 +7178,29 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"FR/universite-de-la-rochelle.toml#Laptop loan (prêt d'ordinateur)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FR/universite-de-la-rochelle.toml#Microsoft 365 online": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FR/universite-de-la-rochelle.toml#Student health service (SSU)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"FR/universite-de-lorraine.toml#Free period products": {
+"result": "free",
+"day": "2027-01-02"
+},
 "FR/universite-de-lorraine.toml#Health care (SUMPPS)": {
 "result": "free",
 "day": "2027-01-01"
+},
+"FR/universite-de-lorraine.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
 },
 "FR/universite-de-lorraine.toml#STI screening (SUMPPS)": {
 "result": "free",
@@ -7110,6 +7230,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"FR/universite-de-nimes.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "FR/universite-de-nimes.toml#Period products (protections hygiéniques)": {
 "result": "free",
 "day": "2026-12-31"
@@ -7117,6 +7241,10 @@
 "FR/universite-de-pau-et-des-pays-de-l-adour.toml#Cinema tickets (places de cinéma gratuites)": {
 "result": "free",
 "day": "2027-01-01"
+},
+"FR/universite-de-pau-et-des-pays-de-l-adour.toml#Free period products": {
+"result": "free",
+"day": "2027-01-02"
 },
 "FR/universite-de-pau-et-des-pays-de-l-adour.toml#Microsoft 365": {
 "result": "free",
@@ -7138,6 +7266,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"FR/universite-de-rennes-2.toml#Laptop loan (prêt d'ordinateur)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "FR/universite-de-rouen-normandie.toml#Period underwear (culottes menstruelles)": {
 "result": "free",
 "day": "2026-12-31"
@@ -7153,6 +7285,10 @@
 "FR/universite-de-strasbourg.toml#Self-access French learning (Pangloss language centre)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"FR/universite-de-strasbourg.toml#Student health service (SSE)": {
+"result": "free",
+"day": "2027-01-02"
 },
 "FR/universite-de-toulon.toml#Counselling (BAPU83)": {
 "result": "free",
@@ -7178,6 +7314,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"FR/universite-de-versailles-saint-quentin-en-yvelines.toml#Free period products": {
+"result": "free",
+"day": "2027-01-02"
+},
 "FR/universite-de-versailles-saint-quentin-en-yvelines.toml#Microsoft 365": {
 "result": "free",
 "day": "2026-12-31"
@@ -7194,17 +7334,37 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"FR/universite-du-littoral-cote-d-opale.toml#Microsoft 365 online": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FR/universite-du-littoral-cote-d-opale.toml#Student health service (SSE)": {
+"result": "free",
+"day": "2027-01-02"
+},
 "FR/universite-jean-monnet.toml#Microsoft software downloads (logiciels Microsoft)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"FR/universite-jean-monnet.toml#Student health service (SSE)": {
+"result": "free",
+"day": "2027-01-02"
 },
 "FR/universite-jean-moulin-lyon-iii.toml#Hygiene products dispenser (Take Care)": {
 "result": "free",
 "day": "2026-12-31"
 },
+"FR/universite-jean-moulin-lyon-iii.toml#Laptop loan (prêt de PC portable)": {
+"result": "free",
+"day": "2027-01-02"
+},
 "FR/universite-jean-moulin-lyon-iii.toml#Period products dispensers (protections périodiques)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"FR/universite-jean-moulin-lyon-iii.toml#Student health service (SSE)": {
+"result": "free",
+"day": "2027-01-02"
 },
 "FR/universite-le-havre-normandie.toml#Arts workshops at lunchtime": {
 "result": "free",
@@ -7221,6 +7381,10 @@
 "FR/universite-le-havre-normandie.toml#French support tutoring (Tutorat de soutien en français)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"FR/universite-le-havre-normandie.toml#Laptop loan (prêt de PC)": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "FR/universite-le-havre-normandie.toml#Music rehearsal studio": {
 "result": "free",
@@ -7282,6 +7446,10 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"FR/universite-paris-est-creteil.toml#Psychologists (SSU)": {
+"result": "free",
+"day": "2027-01-02"
+},
 "FR/universite-paris-saclay.toml#Food distributions (distributions alimentaires)": {
 "result": "free",
 "day": "2026-12-31"
@@ -7298,6 +7466,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"FR/universite-paris-saclay.toml#Student health service (SSE)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "FR/universite-polytechnique-hauts-de-france.toml#Cultural outings (Salidas culturales)": {
 "result": "free",
 "day": "2026-12-31"
@@ -7305,6 +7477,14 @@
 "FR/universite-polytechnique-hauts-de-france.toml#Sport activities at UPHF": {
 "result": "free",
 "day": "2026-12-31"
+},
+"FR/universite-psl.toml#Online doctor visits (Qare)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FR/universite-psl.toml#Student health service and psychologists (SSE)": {
+"result": "free",
+"day": "2027-01-02"
 },
 "FR/universite-savoie-mont-blanc.toml#Educational software (logiciels gratuits)": {
 "result": "free",
@@ -7358,9 +7538,29 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"FR/universite-toulouse-jean-jaures.toml#Laptop loan (prêt d'ordinateur portable)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "FR/universite-toulouse-jean-jaures.toml#Photocopies (photocopies gratuites)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"FR/university-of-bordeaux.toml#Student health service (Espace Santé Étudiants)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FR/university-of-caen-normandy.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FR/university-of-clermont-auvergne.toml#Laptop loan (prêt d'ordinateurs portables)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"FR/university-of-clermont-auvergne.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
 },
 "FR/university-of-cote-d-azur.toml#Language Resource Centers (Centres de Ressources en Langues)": {
 "result": "free",
@@ -7370,9 +7570,25 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"FR/university-of-lille.toml#Student health service (SSE)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "FR/university-of-paris-1-pantheon-sorbonne.toml#Counselling (Psychologues)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"FR/university-of-southern-brittany.toml#Student health service (SSE)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"FR/university-of-tours.toml#Campus sports (SUAPS)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"FR/university-of-tours.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "FR/villa-arson.toml#Counselling": {
 "result": "missing",
@@ -13892,6 +14108,14 @@
 "result": "free",
 "day": "2027-01-01"
 },
+"MA/mohamed-i-university.toml#University health centre (Centre de santé)": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"MA/mohammed-v-university.toml#Microsoft 365 online": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "MD/bogdan-petriceicu-hasdeu-state-university.toml#Sports clubs (Cluburi sportive)": {
 "result": "free",
 "day": "2026-12-31"
@@ -16880,6 +17104,18 @@
 "result": "listed",
 "day": "2027-01-02"
 },
+"TN/manouba-university.toml#Psychologists": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TN/universite-paris-dauphine-tunis.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"TN/university-of-kairouan.toml#Online psychologists (Bureau d'Écoute)": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "TN/upsat.toml#Counselling (Cellule d’Ecoute et d’Aide Psychologique)": {
 "result": "free",
 "day": "2026-12-31"
@@ -17364,13 +17600,45 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"UA/borys-grinchenko-kyiv-metropolitan-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"UA/borys-grinchenko-kyiv-metropolitan-university.toml#Psychological support": {
+"result": "free",
+"day": "2027-01-02"
+},
+"UA/cherkasy-state-technological-university.toml#Psychological support": {
+"result": "free",
+"day": "2027-01-02"
+},
+"UA/chernihiv-polytechnic-national-university.toml#Psychological service": {
+"result": "free",
+"day": "2027-01-02"
+},
+"UA/igor-sikorsky-kyiv-polytechnic-institute.toml#Microsoft software (Azure Dev Tools)": {
+"result": "free",
+"day": "2027-01-02"
+},
+"UA/igor-sikorsky-kyiv-polytechnic-institute.toml#Psychological consultations": {
+"result": "free",
+"day": "2027-01-02"
+},
 "UA/international-european-university.toml#Counselling (Зустрічі з психологом)": {
 "result": "free",
 "day": "2026-12-31"
 },
+"UA/ivan-franko-national-university-of-lviv.toml#Psychological service": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "UA/ivano-frankivsk-national-university-of-oil-and-gas.toml#Emergency cash aid (грошова допомога)": {
 "result": "listed",
 "day": "2026-12-31"
+},
+"UA/ivano-frankivsk-national-university-of-oil-and-gas.toml#Psychological service": {
+"result": "free",
+"day": "2027-01-02"
 },
 "UA/kharkiv-national-automobile-and-highway-university.toml#Counselling (консультації з психологом)": {
 "result": "free",
@@ -17379,6 +17647,14 @@
 "UA/kharkiv-national-university-of-economics.toml#Electronic document delivery (ЕДД)": {
 "result": "free",
 "day": "2026-12-31"
+},
+"UA/kharkiv-national-university-of-radioelectronics.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
+"UA/kharkiv-national-university-of-radioelectronics.toml#Microsoft software (Azure Dev Tools)": {
+"result": "free",
+"day": "2027-01-02"
 },
 "UA/kharkiv-national-university.toml#Psychological support": {
 "result": "free",
@@ -17416,6 +17692,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"UA/lutsk-national-technical-university.toml#Microsoft 365": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "UA/national-university-of-food-technologies.toml#Campus gym": {
 "result": "free",
 "day": "2026-12-31"
@@ -17432,6 +17712,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"UA/national-university-yuri-kondratyuk-poltava-polytechnic.toml#Sports facilities": {
+"result": "free",
+"day": "2027-01-02"
+},
 "UA/nizhyn-gogol-state-university.toml#Counselling (Психологічна служба)": {
 "result": "free",
 "day": "2026-12-31"
@@ -17444,6 +17728,10 @@
 "result": "free",
 "day": "2026-12-31"
 },
+"UA/pavlo-tychyna-uman-state-pedagogical-university.toml#University psychologist": {
+"result": "listed",
+"day": "2027-01-02"
+},
 "UA/polissia-national-university.toml#Psychological support groups (Safe Space)": {
 "result": "listed",
 "day": "2026-12-31"
@@ -17455,6 +17743,10 @@
 "UA/sumy-state-university.toml#Counselling (Психологічна служба)": {
 "result": "free",
 "day": "2027-01-01"
+},
+"UA/taras-shevchenko-national-university-of-kyiv.toml#Psychological support service": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "UA/uzhhorod-national-university.toml#Microsoft 365": {
 "result": "listed",
@@ -17471,6 +17763,14 @@
 "UA/yaroslav-mudryi-national-law-university.toml#Counselling (Психологічна служба)": {
 "result": "listed",
 "day": "2027-01-01"
+},
+"UA/yuriy-fedkovych-chernivtsi-national-university.toml#Microsoft 365": {
+"result": "free",
+"day": "2027-01-02"
+},
+"UA/yuriy-fedkovych-chernivtsi-national-university.toml#Social and psychological centre": {
+"result": "listed",
+"day": "2027-01-02"
 },
 "UG/bishop-stuart-university.toml#Counselling": {
 "result": "free",

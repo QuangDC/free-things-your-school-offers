@@ -13,3 +13,14 @@ limits = "Subject to means and availability; loan lasts until the end of the aca
 source = "https://www.univ-lille.fr/en/campus-life/benefit-from-assistance-and-resources/grants-financial-and-material-support"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Student health service (SSE)"
+category = "health"
+summary = "Doctors, nurses, psychologists, psychiatrists and social workers on five sites, with no upfront payment."
+who = "Enrolled students of University of Lille"
+how = "Book an appointment."
+limits = "Bring your student card and Carte Vitale (or insurance certificate)."
+source = "https://www.univ-lille.fr/vie-des-campus/prendre-soin-de-sa-sante/centre-de-sante-etudiant"
+checked = 2027-01-02
+found_by = "script"

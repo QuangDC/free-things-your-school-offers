@@ -22,3 +22,23 @@ limits = "Metz: by appointment; free anonymous screening on Tuesdays 13:30-16:00
 source = "https://www.univ-lorraine.fr/en/campus-life/health/"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office 365 apps while you study."
+who = "Enrolled students of Université de Lorraine"
+how = "Download from Microsoft's website and activate with your long university ID (e.g. e12345u@etu.univ-lorraine.fr)."
+source = "https://arche.univ-lorraine.fr/mod/page/view.php?id=890892"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Free period products"
+category = "health"
+summary = "Free pads and tampons from dispensers in Crous residences, canteens and Nancy campus buildings."
+who = "Students of Université de Lorraine"
+how = "Take them from the dispensers."
+source = "https://arche.univ-lorraine.fr/mod/page/view.php?id=1161093&forceview=1"
+checked = 2027-01-02
+found_by = "script"

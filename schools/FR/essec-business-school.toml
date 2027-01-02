@@ -22,3 +22,23 @@ how = "Join or contact the ESSEC Club of Sciences student association."
 source = "https://www.essec.edu:443/fr/pages/associations-etudiantes/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office apps from the start of classes."
+who = "Students of the ESSEC Group"
+how = "Open the Office 365 offer at the bottom of the MyEssec home page."
+source = "https://ernest.essec.edu/fr/support/solutions/articles/7000058495-licence-pack-office-gratuite-pour-%C3%A9tudiants-essec"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Psychologists"
+category = "health"
+summary = "Free talks with a psychologist in Cergy, in Paris or by video."
+who = "Students of ESSEC Business School"
+how = "Contact one of the psychologists on the page and say you are an ESSEC student."
+source = "https://ernest.essec.edu/fr/support/solutions/articles/7000038235-infirmi%C3%A8re-m%C3%A9decin-psychologues-handicap"
+checked = 2027-01-02
+found_by = "script"

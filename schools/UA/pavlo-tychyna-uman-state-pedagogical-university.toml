@@ -1,0 +1,14 @@
+name = "Pavlo Tychyna Uman State Pedagogical University"
+local_name = "Уманський державний педагогічний університет імені Павла Тичини"
+country = "UA"
+website = "https://udpu.edu.ua/"
+
+[[offers]]
+name = "University psychologist"
+category = "health"
+summary = "One-to-one and group talks, also by Viber, Google Meet or Zoom."
+who = "Students of the university"
+how = "Book a session using the contact details and schedule on the page."
+source = "https://fspofk.unu.edu.ua/psyholog-universytetu/"
+checked = 2027-01-02
+found_by = "script"

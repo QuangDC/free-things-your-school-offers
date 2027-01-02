@@ -22,3 +22,14 @@ how = "Register through SUAPS on the university sports page."
 source = "https://www.univ-jfc.fr/vie-campus/sport"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Laptop loan (prêt d'ordinateur portable)"
+category = "hardware"
+summary = "Laptops lent by the university library for up to one academic year."
+who = "Students of INU Champollion"
+how = "Email bu-pret-pc@listes.univ-jfc.fr to ask about stock and book an appointment."
+limits = "You pay for loss or damage."
+source = "https://scd.univ-jfc.fr/services/emprunter-un-pc-une-clef-4g"
+checked = 2027-01-02
+found_by = "script"

@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Université d'Orléans
 
-**3 offers** · [School website](http://www.univ-orleans.fr/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/universite-d-orleans.toml)
+**5 offers** · [School website](http://www.univ-orleans.fr/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/universite-d-orleans.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -14,6 +14,14 @@ Details for each one are under its field below.
 ## Papers, notes and storage · 1
 
 - **[Microsoft 365](https://www.univ-orleans.fr/fr/numerique/assistance/etudiant)**: Office apps (Word, PowerPoint, OneNote) and Teams in one Microsoft account. Activate your account from the ENT home page using the student activation link. *For: Students (account offered by the university).* Checked 2026-12-31 ❔ 🤖
+
+## Laptops and equipment to borrow · 1
+
+- **[Laptop loan (PRESTO)](https://www.univ-orleans.fr/fr/numerique/offre-numerique/presto)**: A laptop or Chromebook lent for one academic year. Apply at the AIDE desk; pick it up at the LLSH library after you get an email. *For: Students without a working computer.* Checked 2027-01-02 ❔ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Free period products](https://www.univ-orleans.fr/fr/univ/vie-des-campus/sante-et-accompagnement/protections-periodiques)**: Free organic cotton period products from campus dispensers. Take them on the Orléans, Chartres, Bourges, Tours, Châteauroux and Blois campuses. *For: Students of Université d'Orléans.* Checked 2027-01-02 ✅ 🤖
 
 ## Museums, films, sport and fun · 1
 

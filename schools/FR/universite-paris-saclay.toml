@@ -45,3 +45,13 @@ limits = "The university does not back up data stored in Office 365 cloud spaces
 source = "https://www.universite-paris-saclay.fr/vie-de-campus/services-numeriques"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Student health service (SSE)"
+category = "health"
+summary = "Confidential preventive medical consultations with no upfront payment, including vaccinations, psychologist visits, and contraception."
+who = "Students of Université Paris-Saclay with a student card"
+how = "Show your student card at one of the SSE sites."
+source = "https://www.universite-paris-saclay.fr/campus-life/consultation-medicale-de-prevention"
+checked = 2027-01-02
+found_by = "script"

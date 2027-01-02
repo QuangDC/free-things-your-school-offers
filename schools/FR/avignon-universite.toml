@@ -1,0 +1,14 @@
+name = "Avignon Université"
+country = "FR"
+website = "https://www.univ-avignon.fr/"
+
+[[offers]]
+name = "City pools and golf practice range (SUAPS)"
+category = "other"
+summary = "Free entry to the Avignon swimming pools and the Châteaublanc golf practice range."
+who = "Students of Avignon Université"
+how = "Pick up a ticket at the SUAPS desk once a week."
+limits = "One ticket a week."
+source = "https://marentree.univ-avignon.fr/sport/"
+checked = 2027-01-02
+found_by = "script"

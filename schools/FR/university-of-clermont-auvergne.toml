@@ -1,0 +1,26 @@
+name = "University of Clermont Auvergne"
+local_name = "Université Clermont Auvergne"
+country = "FR"
+website = "https://www.uca.fr/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 apps for browser and computer, plus 1 TB of OneDrive."
+who = "UCA students and staff"
+how = "Sign in to ENT and go to Outils collaboratifs > Microsoft Office 365 to activate."
+limits = "Up to 5 devices."
+source = "https://dsi.uca.fr/catalogue-de-services/beneficier-doffice-365-education-gratuitement"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop loan (prêt d'ordinateurs portables)"
+category = "hardware"
+summary = "Laptops lent by the libraries for 14 days or for a full year."
+who = "UCA students; the full-year loan is for students who meet UCA's criteria"
+how = "Reserve short-term laptops online in the BU catalogue; pick up at the library."
+limits = "The 14-day loan cannot be renewed."
+source = "https://bu.uca.fr/services/emprunter-reserver-des-documents/pret-dordinateurs-portables"
+checked = 2027-01-02
+found_by = "script"

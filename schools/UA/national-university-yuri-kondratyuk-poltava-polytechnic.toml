@@ -24,3 +24,12 @@ limits = "Usually 45–60 minutes. Confidential unless there is a threat to life
 source = "https://nupp.edu.ua/page/psiholog.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Sports facilities"
+category = "other"
+summary = "Free use of the campus sports facilities for many kinds of sport."
+who = "Students of Poltava Polytechnic"
+source = "https://nupp.edu.ua/page/vstup.html"
+checked = 2027-01-02
+found_by = "script"

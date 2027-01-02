@@ -1,9 +1,19 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Université de Nimes
 
-**2 offers** · [School website](http://www.unimes.fr/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/universite-de-nimes.toml)
+**3 offers** · [School website](http://www.unimes.fr/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/universite-de-nimes.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
+
+## Software and subscriptions · 1
+
+[Microsoft 365](https://services-numeriques.unimes.fr/microsoft-365/)
+
+Details for each one are under its field below.
+
+## Papers, notes and storage · 1
+
+- **[Microsoft 365](https://services-numeriques.unimes.fr/microsoft-365/)**: Cloud access to Teams, Word, Excel, PowerPoint, Outlook, and OneDrive with an active Unîmes account. Sign in through the Microsoft 365 link on the Unîmes digital services page. *For: Nîmes students and staff.* Checked 2027-01-02 ❔ 🤖
 
 ## Health, counselling and gym · 2
 

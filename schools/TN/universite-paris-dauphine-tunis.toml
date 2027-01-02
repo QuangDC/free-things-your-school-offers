@@ -1,0 +1,14 @@
+name = "Université Paris-Dauphine Tunis"
+country = "TN"
+website = "https://tunis.dauphine.psl.eu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps for browser and computer, plus 1 TB of cloud storage."
+who = "All students of the Tunis campus"
+how = "Sign in with your Dauphine Tunis Office 365 account."
+limits = "Up to 5 computers and 5 tablets."
+source = "https://tunis.dauphine.psl.eu/presentation/culture-digitale"
+checked = 2027-01-02
+found_by = "script"

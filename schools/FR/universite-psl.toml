@@ -1,0 +1,25 @@
+name = "Université PSL"
+local_name = "Université Paris Sciences & Lettres"
+country = "FR"
+website = "https://www.psl.eu/"
+
+[[offers]]
+name = "Student health service and psychologists (SSE)"
+category = "health"
+summary = "Free, confidential preventive medical checkups and psychological consultations for PSL students."
+who = "All PSL students"
+how = "Book an appointment through the PSL student health service."
+source = "https://www.psl.eu/vie-etudiante/services-etudiants/le-service-sante-etudiante/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Online doctor visits (Qare)"
+category = "health"
+summary = "Video visits with doctors and more than 40 kinds of specialists, with no upfront payment."
+who = "PSL students"
+how = "Use the email from Qare that you get after enrolment."
+limits = "Every day 7:00-23:00. You need a Carte Vitale."
+source = "https://www.psl.eu/vie-etudiante/services-etudiants/le-service-sante-etudiante/"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "University of Bordeaux"
+local_name = "Université de Bordeaux"
+country = "FR"
+website = "https://www.u-bordeaux.fr/"
+
+[[offers]]
+name = "Student health service (Espace Santé Étudiants)"
+category = "health"
+summary = "Doctors, nurses, sexual health, psychologists, vaccinations and sports certificates with no upfront payment."
+who = "Enrolled students of University of Bordeaux"
+how = "Book on Doctolib, call 05 33 51 42 00, or walk in at 22 avenue Pey-Berland, Pessac."
+source = "https://jechoisis.u-bordeaux.fr/decouvrir/sante"
+checked = 2027-01-02
+found_by = "script"

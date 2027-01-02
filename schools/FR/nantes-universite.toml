@@ -32,3 +32,14 @@ how = "Visit or contact the Student Health Center."
 source = "https://www.univ-nantes.fr/vie-de-campus/sante/service-de-sante-des-etudiants"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Free food pantry (Ma'Yonnaise épicerie)"
+category = "food"
+summary = "Free groceries at the La Roche-sur-Yon campus."
+who = "La Roche-sur-Yon students who live on less than 1,014 euros a month"
+how = "Book on HelloAsso a week before; bring your student card and bags."
+limits = "Every second Thursday, not in the holidays."
+source = "https://polelrsy.univ-nantes.fr/vivre-sur-le-campus/epicerie-solidaire-du-campus"
+checked = 2027-01-02
+found_by = "script"

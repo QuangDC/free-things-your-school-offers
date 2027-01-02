@@ -13,3 +13,13 @@ limits = "Only for union members, who pay regular membership dues."
 source = "https://nung.edu.ua/department/student-union/01-osnovna-informaciya"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Psychological service"
+category = "health"
+summary = "Free psychological consultations, training and personality tests."
+who = "Students and staff of IFNTUOG"
+how = "Contact the Psychological Service in Building 8 (NTB) or by email/phone on the page."
+source = "https://nung.edu.ua/department/psikhologichna-sluzhba"
+checked = 2027-01-02
+found_by = "script"

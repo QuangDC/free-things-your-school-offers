@@ -1,0 +1,25 @@
+name = "Igor Sikorsky Kyiv Polytechnic Institute"
+local_name = "Національний технічний університет України «Київський політехнічний інститут імені Ігоря Сікорського»"
+country = "UA"
+website = "https://kpi.ua/"
+
+[[offers]]
+name = "Microsoft software (Azure Dev Tools)"
+category = "software"
+summary = "Free Windows, Visual Studio and other Microsoft software."
+who = "KPI students and staff in STEM faculties"
+how = "Your group monitor sends the list of names to the support address on the page."
+limits = "Not for the faculties FMM, FSP, FL and VPI."
+source = "https://edu.kpi.ua/free-microsoft-licenses/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Psychological consultations"
+category = "health"
+summary = "Free individual psychological consultations for students experiencing emotional distress or needing support."
+who = "Students of Igor Sikorsky KPI"
+how = "Book an appointment online with one of the department psychologists on sss.kpi.ua."
+source = "https://sss.kpi.ua/psy-consult/"
+checked = 2027-01-02
+found_by = "script"

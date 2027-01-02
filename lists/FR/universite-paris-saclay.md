@@ -1,7 +1,7 @@
 <!-- Made by build.py. Edit intro.md or the files in schools/ instead. -->
 # Université Paris-Saclay
 
-**4 offers** · [School website](https://www.universite-paris-saclay.fr/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/universite-paris-saclay.toml)
+**5 offers** · [School website](https://www.universite-paris-saclay.fr/) · [All schools in France](../FR.md) · [Edit this school](../../schools/FR/universite-paris-saclay.toml)
 
 ✅ = the page says it is free · ❔ = the page names it but does not clearly say it is free · ⚠️ = the link needs a look · 🤖 = found by a script, not read closely yet
 
@@ -23,3 +23,7 @@ Details for each one are under its field below.
 ## Food · 1
 
 - **[Food distributions (distributions alimentaires)](https://www.universite-paris-saclay.fr/en/campus-life/student-support)**: Free food distributions held on several Université Paris-Saclay campuses for students. Times and locations differ by campus. Check times and locations on the student support page. *For: Students.* Checked 2026-12-31 ✅ 🤖
+
+## Health, counselling and gym · 1
+
+- **[Student health service (SSE)](https://www.universite-paris-saclay.fr/campus-life/consultation-medicale-de-prevention)**: Confidential preventive medical consultations with no upfront payment, including vaccinations, psychologist visits, and contraception. Show your student card at one of the SSE sites. *For: Students of Université Paris-Saclay with a student card.* Checked 2027-01-02 ❔ 🤖

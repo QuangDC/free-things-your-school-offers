@@ -3,7 +3,7 @@
 
 **Good for:** Someone to talk to, check-ups, a place to exercise, period products.
 
-2715 offers · 2084 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+2751 offers · 2114 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -1547,11 +1547,12 @@
 - **Seinäjoki University of Applied Sciences**: [Counselling (Opintopsykologi & tukipalvelut)](https://www.seamk.fi/opiskelijalle/tietoa-uusille-opiskelijoille/) 🤖
 - **Åbo Akademi University**: [Counselling (kostnadsfri korttidsterapi)](https://www.abo.fi/studera-hos-oss/kostnadsfri-psykologisk-behandling/) 🤖
 
-## France · 40 schools
+## France · 58 schools
 
 - **Aix-Marseille Université**: [Student health service (Service de santé étudiante)](https://www.univ-amu.fr/fr/mobilisations-etudiantes?utm_source=mme) 🤖
 - **CentraleSupélec**: [Student health service (Santé étudiante)](https://www.centralesupelec.fr/sante-etudiante) 🤖
 - **CY Cergy Paris University**: [Health care (Service de santé étudiante)](https://www.cyu.fr/en/campus-life/healthcare) 🤖
+- **Ecole Centrale de Lyon**: [Campus doctor and psychologist](https://www.ec-lyon.fr/campus/campus-lyon-ecully/sante-et-prevention-centrale-lyon) 🤖
 - **Ecole Nationale d'Ingénieurs de Metz**: [Health consultations (consultations gratuites)](https://www.enim.fr/vie-du-campus/vie-etudiante) 🤖
 - **Ecole Nationale Supérieure des Mines de St-Etienne**: [Medical teleconsultation (Qare)](https://www.mines-stetienne.fr/programmes/ingenieur-systemes-microelectronique-et-informatique-ismin/ismin-vie-etudiante/ismin-accompagnement-et-bien-etre) 🤖, [Period products (protections menstruelles)](https://www.mines-stetienne.fr/programmes/ingenieur-systemes-microelectronique-et-informatique-ismin/ismin-vie-etudiante/ismin-accompagnement-et-bien-etre) 🤖, [Psychological support (cellule d'écoute)](https://www.mines-stetienne.fr/programmes/ingenieur-systemes-microelectronique-et-informatique-ismin/ismin-vie-etudiante/ismin-accompagnement-et-bien-etre) 🤖
 - **Ecole Nationale Vétérinaire de Toulouse**: [SIMPPS health and support services](https://envt.fr/decouvrir-campus/) 🤖
@@ -1559,31 +1560,48 @@
 - **ESIEA**: [Counselling (Soutien psychologique)](https://www.esiea.fr/vie-sur-campus/) 🤖
 - **ESIEE**: [Counselling and psychologist appointments](https://www.esiee.fr/en/campus-life/student-services/health) 🤖
 - **Esmod**: [Counselling](https://www.esmod.com/en/schools/student-life/) 🤖, [Group sophrology workshops](https://www.esmod.com/en/schools/student-life/) 🤖
+- **ESSEC Business School**: [Psychologists](https://ernest.essec.edu/fr/support/solutions/articles/7000038235-infirmi%C3%A8re-m%C3%A9decin-psychologues-handicap) 🤖
+- **Grenoble Alpes University**: [Student health service (SSE)](https://etudiant.univ-grenoble-alpes.fr/le-service-de-sante-etudiante-de-grenoble-1379754.kjsp) 🤖
 - **Institut d'études politiques de Saint-Germain-en-Laye**: [Health care (service de santé étudiante)](https://www.sciencespo-saintgermainenlaye.fr/vie-etudiante/prevention-et-accompagnement/) 🤖, [Osteopathy (consultations d’ostéopathie)](https://www.sciencespo-saintgermainenlaye.fr/vie-etudiante/prevention-et-accompagnement/) 🤖, [Counselling (consultations psychologiques)](https://www.sciencespo-saintgermainenlaye.fr/vie-etudiante/prevention-et-accompagnement/) 🤖
 - **Institut national universitaire Champollion**: [Psychological counselling (SIMPPS)](https://www.univ-jfc.fr/vie-campus/aides-sociales-sante/beneficier-dune-aide-psychologique) 🤖
 - **Institut polytechnique des sciences avancees**: [Counselling (IPSA'Ensemble)](https://www.ipsa.fr/vie-etudiante/sante-prevention-handicap/) 🤖
+- **Lumière University Lyon 2**: [Free condoms and period products](https://www.univ-lyon2.fr/vie-des-campus/sse) 🤖
 - **Nantes Université**: [Period products (protections périodiques)](https://fondation.univ-nantes.fr/les-projets-et-thematiques-de-la-fondation/vie-etudiante) 🤖, [Health care](https://www.univ-nantes.fr/vie-de-campus/sante/service-de-sante-des-etudiants) 🤖
 - **Panthéon-Assas University Paris**: [Menstrual products](https://www.assas-universite.fr/fr/campus/cvec) 🤖
+- **Paris Cité University**: [Student health service (SSE)](https://u-paris.fr/le-service-de-sante-etudiante-sse/) 🤖
 - **Sciences Po**: [Health centre consultations (pôle santé)](https://www.sciencespo.fr/students/fr/arriver/etudiants-internationaux/) 🤖
+- **Sciences Po Lille**: [Psychological support](https://sciencespo-lille.eu/vie-du-campus/sante/) 🤖
+- **Sciences Po Rennes**: [Psychologist on campus](https://www.sciencespo-rennes.fr/vivre-sciences-po-rennes/vie-etudiante/sante-etudiante-prevention) 🤖
+- **Sorbonne University**: [Student health service (SSE)](https://www.sorbonne-universite.fr/formation-et-vie-etudiante/vie-etudiante/sante-et-handicap) 🤖
 - **Toulouse School of Economics**: [Health care (Médecine générale)](https://www.tse-fr.eu/fr/sante-bien-etre) 🤖, [Counselling (soutien psychologique)](https://www.tse-fr.eu/fr/sante-bien-etre) 🤖
+- **University of Bordeaux**: [Student health service (Espace Santé Étudiants)](https://jechoisis.u-bordeaux.fr/decouvrir/sante) 🤖
+- **University of Lille**: [Student health service (SSE)](https://www.univ-lille.fr/vie-des-campus/prendre-soin-de-sa-sante/centre-de-sante-etudiant) 🤖
 - **University of Paris 1 Pantheon-Sorbonne**: [Counselling (Psychologues)](https://www.pantheonsorbonne.fr/vie-etudiante/sante) 🤖
+- **University of Southern Brittany**: [Student health service (SSE)](https://www.univ-ubs.fr/fr/vie-des-campus/sante/medecine-preventive.html) 🤖
 - **Université Bourgogne Europe**: [Wellbeing workshops (Cellule Bien-être)](https://www.ube.fr/espace-etudiant/cellule-bien-etre/) 🤖, [Pad dispensers (Distributeurs de protections)](https://www.ube.fr/espace-etudiant/centre-de-solidarite-etudiante/) 🤖
 - **Université d'Artois**: [Student Health Service (Service de Santé Étudiante)](https://www.univ-artois.fr/vie-etudiante/sante) 🤖
+- **Université d'Orléans**: [Free period products](https://www.univ-orleans.fr/fr/univ/vie-des-campus/sante-et-accompagnement/protections-periodiques) 🤖
 - **Université de Bretagne Occidentale**: [Period products](https://www.univ-brest.fr/vie-etudiante/fr/page/des-distributeurs-de-protections-periodiques-gratuites) 🤖
-- **Université de Lorraine**: [Health care (SUMPPS)](https://www.univ-lorraine.fr/en/campus-life/health/) 🤖, [STI screening (SUMPPS)](https://www.univ-lorraine.fr/en/campus-life/health/) 🤖
+- **Université de La Rochelle**: [Student health service (SSU)](https://www.univ-larochelle.fr/vie-etudiante/social-et-sante/service-social-de-sante/) 🤖
+- **Université de Lorraine**: [Health care (SUMPPS)](https://www.univ-lorraine.fr/en/campus-life/health/) 🤖, [STI screening (SUMPPS)](https://www.univ-lorraine.fr/en/campus-life/health/) 🤖, [Free period products](https://arche.univ-lorraine.fr/mod/page/view.php?id=1161093&forceview=1) 🤖
 - **Université de Montpellier Paul-Valéry**: [SUMPPS health drop-in](https://www.umpv.fr/en/campus-life/healthcare/student-healthcare) 🤖
 - **Université de Nimes**: [Hygiene products (Distr'HYb)](https://www.unimes.fr/fr/vie-de-campus/lutte-contre-la-precarite-etudiante/le-distr-hyb-un-distributeur-de-produits-d-hygiene-gratuits.html) 🤖, [Period products (protections hygiéniques)](https://www.unimes.fr/fr/vie-de-campus/associations_etudiantes/fsdie.html) 🤖
-- **Université de Pau et des Pays de l'Adour**: [Sophrology sessions (séances de sophrologie)](https://formation.univ-pau.fr/fr/vie-etudiante/sante-social-et-handicap/espace-sante-etudiant.html) 🤖
+- **Université de Pau et des Pays de l'Adour**: [Sophrology sessions (séances de sophrologie)](https://formation.univ-pau.fr/fr/vie-etudiante/sante-social-et-handicap/espace-sante-etudiant.html) 🤖, [Free period products](https://formation.univ-pau.fr/fr/vie-etudiante/sante-social-et-handicap/lutte-contre-la-precarite-menstruelle.html) 🤖
 - **Université de Rouen Normandie**: [Period underwear (culottes menstruelles)](https://www.univ-rouen.fr/vie-des-campus/la-contribution-vie-etudiante-et-de-campus-cvec/) 🤖
-- **Université de Strasbourg**: [Period products (protections gratuites)](https://savoirs.unistra.fr/campus/53-distributeurs-de-protections-gratuites-pour-lutter-contre-la-precarite-menstruelle) 🤖
+- **Université de Strasbourg**: [Period products (protections gratuites)](https://savoirs.unistra.fr/campus/53-distributeurs-de-protections-gratuites-pour-lutter-contre-la-precarite-menstruelle) 🤖, [Student health service (SSE)](https://sante.unistra.fr/fr) 🤖
 - **Université de Toulon**: [Counselling (BAPU83)](https://www.univ-tln.fr/service-de-sante-etudiante-sse/) 🤖
 - **Université de Toulouse**: [Osteopathy consultations (Consultations d'ostéopathie)](https://www.utoulouse.fr/campus/consultations-gratuites-dosteopathie) 🤖, [Osteopathy (Consultations gratuites d'ostéopathie)](https://www.utoulouse.fr/campus/consultations-gratuites-dosteopathie) 🤖
-- **Université du Littoral Côte d'Opale**: [Cnaé student listening platform](https://www.univ-littoral.fr/campus/aides-et-ressources/etudiants-les-dispositifs-de-soutien-durgence/) 🤖
-- **Université Jean Moulin (Lyon III)**: [Period products dispensers (protections périodiques)](https://www.univ-lyon3.fr/take-care-des-produits-dhygiene-gratuits-pour-les-etudiants) 🤖
+- **Université de Versailles Saint-Quentin-en-Yvelines**: [Free period products](https://www.uvsq.fr/de-nouveaux-distributeurs-de-protections-periodiques-gratuites-sur-les-campus) 🤖
+- **Université du Littoral Côte d'Opale**: [Cnaé student listening platform](https://www.univ-littoral.fr/campus/aides-et-ressources/etudiants-les-dispositifs-de-soutien-durgence/) 🤖, [Student health service (SSE)](https://www.univ-littoral.fr/campus/campus-pour-tous-egalite-sante/sante/) 🤖
+- **Université Jean Monnet**: [Student health service (SSE)](https://www.univ-st-etienne.fr/fr/service-de-sante-etudiante.html) 🤖
+- **Université Jean Moulin (Lyon III)**: [Period products dispensers (protections périodiques)](https://www.univ-lyon3.fr/take-care-des-produits-dhygiene-gratuits-pour-les-etudiants) 🤖, [Student health service (SSE)](https://www.univ-lyon3.fr/sante-1) 🤖
 - **Université Le Havre Normandie**: [Student health service (Service de santé étudiante)](https://www.univ-lehavre.fr/fr/vie-de-campus/sante-handicap/sante-medecine-preventive/) 🤖
 - **Université Marie et Louis Pasteur**: [Student health service (Service de santé étudiante)](https://www.umlp.fr/vie-etudiante/ma-sante) 🤖, [Washable period underwear (culotte menstruelle)](https://www.umlp.fr/vie-etudiante/ma-sante) 🤖
 - **Université Paris 8 Vincennes-Saint-Denis**: [Student health service (SSE) consultations](https://www.univ-paris8.fr/Service-de-Sante-Etudiante-SSE) 🤖, [CAPSULE psychology consultations](https://www.univ-paris8.fr/sante-mentale-etudiante) 🤖
+- **Université Paris-Est Créteil**: [Psychologists (SSU)](https://www.u-pec.fr/fr/vie-de-campus/sante) 🤖
+- **Université Paris-Saclay**: [Student health service (SSE)](https://www.universite-paris-saclay.fr/campus-life/consultation-medicale-de-prevention) 🤖
 - **Université Polytechnique Hauts-de-France**: [Sport activities at UPHF](https://www.uphf.fr/formation/candidatures-inscriptions/etudiants-internationaux-en-echange-international) 🤖
+- **Université PSL**: [Student health service and psychologists (SSE)](https://www.psl.eu/vie-etudiante/services-etudiants/le-service-sante-etudiante/) 🤖, [Online doctor visits (Qare)](https://www.psl.eu/vie-etudiante/services-etudiants/le-service-sante-etudiante/) 🤖
 - **Université Savoie Mont Blanc**: [Student health service (service de santé étudiant)](https://www.univ-smb.fr/vie-etudiante-campus/) 🤖
 - **Université Sorbonne Nouvelle**: [Crous psychological support line](https://www.sorbonne-nouvelle.fr/dispositifs-d-aide-aux-etudiants--950293.kjsp?RH=ACCUEIL) 🤖, [Counselling (BAPU)](https://www.sorbonne-nouvelle.fr/dispositifs-d-aide-aux-etudiants--950293.kjsp?RH=ACCUEIL) 🤖, [Listening sessions (APASO)](https://www.sorbonne-nouvelle.fr/dispositifs-d-aide-aux-etudiants--950293.kjsp?RH=ACCUEIL) 🤖, [12 free psychologist sessions (santepsy)](https://www.sorbonne-nouvelle.fr/dispositifs-d-aide-aux-etudiants--950293.kjsp?RH=ACCUEIL) 🤖
 - **Université Sorbonne Paris Nord**: [Health care (Service de Santé Étudiante)](https://www.univ-spn.fr/service-de-sante-etudiante-sse/) 🤖, [Period products and condoms (SSE)](https://www.univ-spn.fr/service-de-sante-etudiante-sse/) 🤖, [Counselling (soutien psychologique)](https://www.univ-spn.fr/service-de-sante-etudiante-sse/) 🤖, [Nutrition advice (Consultations diététiques)](https://www.univ-spn.fr/service-de-sante-etudiante-sse/) 🤖
@@ -1999,9 +2017,10 @@
 - **Universidad Tecnológica de México**: [Counselling (CADE Orientación)](https://www.unitec.mx/comunidad/apoyo-al-desarrollo-estudiantil/) 🤖
 - **Universidad Tecnológica Emiliano Zapata**: [Reproductive health and contraceptives](https://www.utez.edu.mx/servicios-medicos/) 🤖
 
-## Morocco · 1 school
+## Morocco · 2 schools
 
 - **Al Akhawayn University**: [Counseling services](https://aui.ma/counseling-services) 🤖
+- **Mohamed I University**: [University health centre (Centre de santé)](https://www.ump.ma/fr/centre-dinformation-dorientation-et-de-la-vie-estudiantine-ciove/centre-de-sante-universitaire) 🤖
 
 ## Netherlands · 5 schools
 
@@ -2353,8 +2372,10 @@
 - **Srinakharinwirot University**: [Mental health counseling (SWU SMILE)](https://swusmile.swu.ac.th/) 🤖
 - **Sripatum University**: [University Infirmary (SPU Health Centre)](https://spuic.spu.ac.th/community/student-services/) 🤖, [Psychologist consultation (Counseling Center)](https://spuic.spu.ac.th/community/student-services/) 🤖
 
-## Tunisia · 1 school
+## Tunisia · 3 schools
 
+- **Manouba University**: [Psychologists](https://uma.rnu.tn/fr/article/102/nos-psy) 🤖
+- **University of Kairouan**: [Online psychologists (Bureau d'Écoute)](https://univ-k.rnu.tn/fr/article/1292/bureau-decoute-et-daide-psychologique) 🤖
 - **UPSAT**: [Counselling (Cellule d’Ecoute et d’Aide Psychologique)](https://upsat.tn/cellules-ecoutes/) 🤖
 
 ## Türkiye · 6 schools
@@ -2378,17 +2399,26 @@
 - **Kyambogo University**: [Guidance and counselling](https://welfare.kyu.ac.ug/) 🤖
 - **Team University**: [Counselling](http://teamuniversity.ac.ug/student-life) 🤖
 
-## Ukraine · 9 schools
+## Ukraine · 18 schools
 
+- **Borys Grinchenko Kyiv Metropolitan University**: [Psychological support](https://fsm.kubg.edu.ua/struktura/sotsialno-psykholohichna-pidtrymka.html) 🤖
+- **Cherkasy State Technological University**: [Psychological support](https://ftbrp.chdtu.edu.ua/psyhologichna-pidtrymka/) 🤖
+- **Chernihiv Polytechnic National University**: [Psychological service](https://stu.cn.ua/en/the-university/university-structure/psychological-service-of-the-university/) 🤖
+- **Igor Sikorsky Kyiv Polytechnic Institute**: [Psychological consultations](https://sss.kpi.ua/psy-consult/) 🤖
 - **International European University**: [Counselling (Зустрічі з психологом)](https://ieu.edu.ua/navchannia/pidtrymka-studentiv/psykholohichna-pidtrymka) 🤖
+- **Ivan Franko National University of Lviv**: [Psychological service](https://psychological-service.lnu.edu.ua/areas-of-work/) 🤖
+- **Ivano-Frankivsk National University of Oil and Gas**: [Psychological service](https://nung.edu.ua/department/psikhologichna-sluzhba) 🤖
 - **Kharkiv National Automobile and Highway University**: [Counselling (консультації з психологом)](https://www.khadi.kharkov.ua/students/20-poliklinika-medichnii-centr/psikhologichnii-suprovid-studentiv-u-vnz/) 🤖
 - **Kharkiv National University**: [Psychological support](https://karazin.ua/en/universitet/structure/strukturni-pidrozdily/upravlinnia-sotsialnykh-osvitnikh-initsiatyv-ta-rozvytku-spi/psykholohichna-pidtrymka-studentiv-karazinskoho/) 🤖
 - **National University of Food Technologies**: [Campus gym](https://nuft.edu.ua/en/) 🤖
 - **National University «Yuri Kondratyuk Poltava Polytechnic»**: [Counselling](https://nupp.edu.ua/page/psiholog.html) 🤖
 - **Nizhyn Gogol State University**: [Counselling (Психологічна служба)](https://www.ndu.edu.ua/index.php/ua/psikhologichna-sluzhba/pro-nas-ps-sluzba) 🤖
+- **Pavlo Tychyna Uman State Pedagogical University**: [University psychologist](https://fspofk.unu.edu.ua/psyholog-universytetu/) 🤖
 - **Polissia National University**: [Psychological support groups (Safe Space)](https://polissiauniver.edu.ua/%d0%bf%d1%81%d0%b8%d1%85%d0%be%d0%bb%d0%be%d0%b3%d1%96%d1%87%d0%bd%d0%b8%d0%b9-%d1%85%d0%b0%d0%b1-safe_space/) 🤖
 - **Sumy State University**: [Counselling (Психологічна служба)](https://sumdu.edu.ua/info_stud/) 🤖
+- **Taras Shevchenko National University of Kyiv**: [Psychological support service](https://knu.ua/ua/departments/cysd/psd-department/) 🤖
 - **Yaroslav Mudryi National Law University**: [Counselling (Психологічна служба)](https://nlu.edu.ua/instytuty-fakultety/poltavskyj-fahovyj-koledzh/informacziya-dlya-studentiv/psyhologichna-sluzhba/) 🤖
+- **Yuriy Fedkovych Chernivtsi National University**: [Social and psychological centre](https://www.chnu.edu.ua/universytet/pry-universyteti/sotsialno-psykholohichnyi-tsentr/) 🤖
 
 ## United Arab Emirates · 6 schools
 

@@ -12,3 +12,13 @@ limits = "Applies to libraries in the Saint-Étienne network"
 source = "https://enise.ec-lyon.fr/en/campus/library"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Campus doctor and psychologist"
+category = "health"
+summary = "Preventive visits with a doctor every week, and a psychologist if the campus nurse refers you."
+who = "Students of Ecole Centrale de Lyon"
+how = "Ask the campus nurse."
+source = "https://www.ec-lyon.fr/campus/campus-lyon-ecully/sante-et-prevention-centrale-lyon"
+checked = 2027-01-02
+found_by = "script"

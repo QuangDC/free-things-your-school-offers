@@ -3,7 +3,7 @@
 
 **Good for:** Writing code, putting a site or app online, practising cloud and databases.
 
-163 offers · 89 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+165 offers · 91 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -266,3 +266,8 @@
 
 - **Beykent University**: [Microsoft Azure](https://www.beykent.edu.tr/e-hizmetler/microsoft-azure) 🤖
 - **Istanbul Arel University**: [Microsoft programs via Azure for Education](https://arel.edu.tr/en/azure-microsoft-for-education/) 🤖
+
+## Ukraine · 2 schools
+
+- **Igor Sikorsky Kyiv Polytechnic Institute**: [Microsoft software (Azure Dev Tools)](https://edu.kpi.ua/free-microsoft-licenses/) 🤖
+- **Kharkiv National University of Radioelectronics**: [Microsoft software (Azure Dev Tools)](https://nure.ua/universytet/it-prostir-nure/programne-zabezpechennja/produkti-microsoft-dlja-studentiv-hnure) 🤖

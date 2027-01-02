@@ -11,3 +11,34 @@ how = "Participate through Espace Culture at Maison de l'étudiant"
 source = "https://www.univ-larochelle.fr/vie-etudiante/culture/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365 online"
+category = "software"
+summary = "Microsoft 365 in the browser plus 1 TB of cloud storage."
+who = "La Rochelle Université students and staff"
+how = "Sign in to Microsoft Office 365 with your university account."
+source = "https://services-numeriques.univ-larochelle.fr/office-365"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop loan (prêt d'ordinateur)"
+category = "hardware"
+summary = "Laptops lent by the university library."
+who = "Students of La Rochelle Université"
+how = "Go to the laptop desk on the ground floor of the library with your student card and proof of address."
+limits = "8 days, plus 4 more if you renew."
+source = "https://services-numeriques.univ-larochelle.fr/Pret-d-ordinateur"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Student health service (SSU)"
+category = "health"
+summary = "Free health consultations, vaccinations, STI screening, contraception support, and psychologists."
+who = "Students of La Rochelle Université"
+how = "Book an appointment at the health service desk or on Doctolib and bring your student card."
+source = "https://www.univ-larochelle.fr/vie-etudiante/social-et-sante/service-social-de-sante/"
+checked = 2027-01-02
+found_by = "script"

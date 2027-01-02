@@ -23,3 +23,25 @@ limits = "Strictly for coursework in eligible STEM programmes; no personal or co
 source = "https://www.univ-angers.fr/fr/vie-des-campus/numerique/materiels-et-logiciels.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 in the browser and as apps on your own devices."
+who = "Université d'Angers students and staff"
+how = "Sign in on Microsoft's site with your university account and install."
+limits = "Up to 5 devices."
+source = "https://www.univ-angers.fr/fr/vie-des-campus/numerique/pages-d-aide/office-365.html"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Laptop loan (PrécaNum)"
+category = "hardware"
+summary = "Refurbished laptops lent for up to a year, and laptops to use in the library for a day."
+who = "Students of Université d'Angers"
+how = "Email assistance-num-etud@univ-angers.fr for the long loan, or ask at the Saint-Serge or Belle-Beille library."
+limits = "The long loan depends on stock."
+source = "https://www.univ-angers.fr/fr/vie-des-campus/numerique/pret-d-ordinateur.html"
+checked = 2027-01-02
+found_by = "script"

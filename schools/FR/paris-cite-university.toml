@@ -13,3 +13,24 @@ limits = "Requires proof of enrolment and prior CVEC payment."
 source = "https://u-paris.fr/faire-du-sport/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft Office apps for your own computer, tablet and phone."
+who = "All enrolled students of Paris Cité University"
+how = "Access and install through the university agreement with Microsoft."
+source = "https://u-paris.fr/la-suite-microsoft-office-offerte-a-tous-les-etudiants/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Student health service (SSE)"
+category = "health"
+summary = "Doctor, gynaecologist, dentist, nurse, sexologist, psychologist and midwife visits with no upfront payment."
+who = "Paris Cité University students"
+how = "Book on Appfine."
+limits = "Bring your student card and Carte Vitale (or insurance certificate)."
+source = "https://u-paris.fr/le-service-de-sante-etudiante-sse/"
+checked = 2027-01-02
+found_by = "script"

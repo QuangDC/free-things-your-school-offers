@@ -1,0 +1,14 @@
+name = "Lutsk National Technical University"
+local_name = "Луцький національний технічний університет"
+country = "UA"
+website = "https://lntu.edu.ua/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps, Teams and 1 TB of OneDrive storage."
+who = "LNTU students and staff"
+how = "Send a request from your @lntu.edu.ua email to the IT contact on the page, then sign in at office.com."
+source = "https://e.lntu.edu.ua/files/software/m365.html"
+checked = 2027-01-02
+found_by = "script"

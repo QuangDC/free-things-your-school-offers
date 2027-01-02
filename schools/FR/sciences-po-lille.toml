@@ -1,0 +1,24 @@
+name = "Sciences Po Lille"
+country = "FR"
+website = "https://sciencespo-lille.eu/"
+
+[[offers]]
+name = "Psychological support"
+category = "health"
+summary = "Free consultations with a psychologist at the school or online."
+who = "Students of Sciences Po Lille"
+how = "Book an appointment in person at the school or online."
+source = "https://sciencespo-lille.eu/vie-du-campus/sante/"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Library of things and board games"
+category = "hardware"
+summary = "Borrow things for cooking, repairs, travel and camping, and board games."
+who = "Everyone registered at the library"
+how = "Borrow at the library welcome desk with your student card."
+limits = "Things: 1 or 7 days. Board games: 28 days."
+source = "https://sciencespo-lille.eu/bibliotheque/services/emprunter-et-reserver-des-objets/"
+checked = 2027-01-02
+found_by = "script"

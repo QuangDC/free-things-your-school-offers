@@ -1,0 +1,14 @@
+name = "University of Southern Brittany"
+local_name = "Université Bretagne Sud"
+country = "FR"
+website = "https://www.univ-ubs.fr/"
+
+[[offers]]
+name = "Student health service (SSE)"
+category = "health"
+summary = "Free, confidential medical, nursing, vaccination, and psychological support consultations."
+who = "Students of University of Southern Brittany"
+how = "Book an appointment on the Lorient-Pontivy or Vannes campus."
+source = "https://www.univ-ubs.fr/fr/vie-des-campus/sante/medecine-preventive.html"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,25 @@
+name = "Borys Grinchenko Kyiv Metropolitan University"
+local_name = "Київський столичний університет імені Бориса Грінченка"
+country = "UA"
+website = "https://kubg.edu.ua/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Free Microsoft 365 apps for your own devices, plus OneDrive storage."
+who = "Grinchenko University students and staff"
+how = "Complete the registration form on the university Office 365 page and sign in at portal.office.com."
+limits = "Up to 5 devices."
+source = "https://ms.kubg.edu.ua/office365home.html"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Psychological support"
+category = "health"
+summary = "Free, confidential talks with a psychologist, online or in person."
+who = "Grinchenko University students and staff"
+how = "Contact the socio-psychological support service on the university website."
+source = "https://fsm.kubg.edu.ua/struktura/sotsialno-psykholohichna-pidtrymka.html"
+checked = 2027-01-02
+found_by = "script"

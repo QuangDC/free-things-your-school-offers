@@ -22,3 +22,13 @@ how = "Take them from the dispensers on campus."
 source = "https://www.unimes.fr/fr/vie-de-campus/associations_etudiantes/fsdie.html"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Cloud access to Teams, Word, Excel, PowerPoint, Outlook, and OneDrive with an active Unîmes account."
+who = "Nîmes students and staff"
+how = "Sign in through the Microsoft 365 link on the Unîmes digital services page."
+source = "https://services-numeriques.unimes.fr/microsoft-365/"
+checked = 2027-01-02
+found_by = "script"

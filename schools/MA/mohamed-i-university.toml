@@ -1,0 +1,14 @@
+name = "Mohamed I University"
+local_name = "جامعة محمد الأول"
+country = "MA"
+website = "https://www.ump.ma/"
+
+[[offers]]
+name = "University health centre (Centre de santé)"
+category = "health"
+summary = "Two medical centers offering checkups, on-demand consultations, and specialist referrals."
+who = "Enrolled UMP students"
+how = "Go to the centre between the Faculties of Letters and Sciences, or the one at the university residence."
+source = "https://www.ump.ma/fr/centre-dinformation-dorientation-et-de-la-vie-estudiantine-ciove/centre-de-sante-universitaire"
+checked = 2027-01-02
+found_by = "script"

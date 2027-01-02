@@ -3,7 +3,7 @@
 
 **Good for:** When yours breaks, or you never had one.
 
-720 offers · 600 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+732 offers · 612 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## United States · 454 schools
 
@@ -573,10 +573,22 @@
 - **Tecnológico de Antioquia**: [Laptop loan (Préstamo de portátiles)](https://tdea.edu.co/biblioteca/) 🤖
 - **University of La Sabana**: [Tech equipment loan (Préstamo de equipos)](https://www.unisabana.edu.co/biblioteca/servicios/prestamo-de-equipos) 🤖
 
-## France · 2 schools
+## France · 14 schools
 
 - **Cifacom**: [Equipment loans (matériel)](https://www.cifacom.com/etudiants-cifacom-avantages) 🤖
+- **Grenoble Alpes University**: [Laptop loan (Étuprêt)](https://etudiant.univ-grenoble-alpes.fr/quotidien/gerer-votre-budget/aides-financieres/aides-pour-les-etudes/materiel-informatique/aides-pour-le-materiel-informatique-1368577.kjsp) 🤖
+- **Institut national universitaire Champollion**: [Laptop loan (prêt d'ordinateur portable)](https://scd.univ-jfc.fr/services/emprunter-un-pc-une-clef-4g) 🤖
+- **Lumière University Lyon 2**: [Annual laptop loan (prêt annuel d'ordinateur)](https://www.univ-lyon2.fr/vie-des-campus/pret-ordinateur-longue-duree) 🤖
+- **Sciences Po Lille**: [Library of things and board games](https://sciencespo-lille.eu/bibliotheque/services/emprunter-et-reserver-des-objets/) 🤖
+- **University of Clermont Auvergne**: [Laptop loan (prêt d'ordinateurs portables)](https://bu.uca.fr/services/emprunter-reserver-des-documents/pret-dordinateurs-portables) 🤖
 - **University of Lille**: [Laptops for students](https://www.univ-lille.fr/en/campus-life/benefit-from-assistance-and-resources/grants-financial-and-material-support) 🤖
+- **Université d'Angers**: [Laptop loan (PrécaNum)](https://www.univ-angers.fr/fr/vie-des-campus/numerique/pret-d-ordinateur.html) 🤖
+- **Université d'Orléans**: [Laptop loan (PRESTO)](https://www.univ-orleans.fr/fr/numerique/offre-numerique/presto) 🤖
+- **Université de La Rochelle**: [Laptop loan (prêt d'ordinateur)](https://services-numeriques.univ-larochelle.fr/Pret-d-ordinateur) 🤖
+- **Université de Rennes 2**: [Laptop loan (prêt d'ordinateur)](https://www.bu.univ-rennes2.fr/article/pret-dordinateur-point-dinformation) 🤖
+- **Université Jean Moulin (Lyon III)**: [Laptop loan (prêt de PC portable)](https://bu.univ-lyon3.fr/emprunter-un-pc-portable-2) 🤖
+- **Université Le Havre Normandie**: [Laptop loan (prêt de PC)](https://bu.univ-lehavre.fr/services/services-sur-place/emprunter-un-pc/) 🤖
+- **Université Toulouse - Jean Jaurès**: [Laptop loan (prêt d'ordinateur portable)](https://www.univ-tlse2.fr/accueil/vie-campus/services-numeriques/pret-materiel-informatique-dsi) 🤖
 
 ## Germany · 6 schools
 

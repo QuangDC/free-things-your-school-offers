@@ -1,0 +1,25 @@
+name = "Lumière University Lyon 2"
+local_name = "Université Lumière Lyon 2"
+country = "FR"
+website = "https://www.univ-lyon2.fr/"
+
+[[offers]]
+name = "Annual laptop loan (prêt annuel d'ordinateur)"
+category = "hardware"
+summary = "Laptops lent for a year to students who cannot afford one."
+who = "Bachelor's and master's students with a scholarship, asylum status or a social worker's approval"
+how = "Apply on the student intranet."
+limits = "One academic year; depends on stock."
+source = "https://www.univ-lyon2.fr/vie-des-campus/pret-ordinateur-longue-duree"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Free condoms and period products"
+category = "health"
+summary = "Free male and female condoms and menstrual products distributed at the student health service."
+who = "Students of Lumière University Lyon 2"
+how = "Pick them up at the SSE offices on campus."
+source = "https://www.univ-lyon2.fr/vie-des-campus/sse"
+checked = 2027-01-02
+found_by = "script"

@@ -12,3 +12,13 @@ limits = "Installable on up to 5 PCs, 5 tablets, and 5 mobile devices."
 source = "https://www.uvsq.fr/office-365"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Free period products"
+category = "health"
+summary = "Free period products from 21 dispensers in campus buildings."
+who = "Students of UVSQ"
+how = "Take them from the Marguerite & Cie dispensers."
+source = "https://www.uvsq.fr/de-nouveaux-distributeurs-de-protections-periodiques-gratuites-sur-les-campus"
+checked = 2027-01-02
+found_by = "script"

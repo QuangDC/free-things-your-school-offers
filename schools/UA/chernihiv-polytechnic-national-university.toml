@@ -1,0 +1,14 @@
+name = "Chernihiv Polytechnic National University"
+local_name = "Національний університет «Чернігівська політехніка»"
+country = "UA"
+website = "https://stu.cn.ua/"
+
+[[offers]]
+name = "Psychological service"
+category = "health"
+summary = "Free, confidential psychological support for students, teachers, and staff."
+who = "Chernihiv Polytechnic students and staff"
+how = "Contact the Psychological Service by phone or email on the university page."
+source = "https://stu.cn.ua/en/the-university/university-structure/psychological-service-of-the-university/"
+checked = 2027-01-02
+found_by = "script"

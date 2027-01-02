@@ -33,3 +33,23 @@ how = "Activate your account from the ENT home page using the student activation
 source = "https://www.univ-orleans.fr/fr/numerique/assistance/etudiant"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Laptop loan (PRESTO)"
+category = "hardware"
+summary = "A laptop or Chromebook lent for one academic year."
+who = "Students without a working computer"
+how = "Apply at the AIDE desk; pick it up at the LLSH library after you get an email."
+source = "https://www.univ-orleans.fr/fr/numerique/offre-numerique/presto"
+checked = 2027-01-02
+found_by = "script"
+
+[[offers]]
+name = "Free period products"
+category = "health"
+summary = "Free organic cotton period products from campus dispensers."
+who = "Students of Université d'Orléans"
+how = "Take them on the Orléans, Chartres, Bourges, Tours, Châteauroux and Blois campuses."
+source = "https://www.univ-orleans.fr/fr/univ/vie-des-campus/sante-et-accompagnement/protections-periodiques"
+checked = 2027-01-02
+found_by = "script"

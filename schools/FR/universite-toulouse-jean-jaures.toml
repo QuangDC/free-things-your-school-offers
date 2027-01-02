@@ -12,3 +12,14 @@ limits = "Provided only as part of the disability arrangements set up by the uni
 source = "https://www.univ-tlse2.fr/accueil/universite/organisation/pole-etudiant-situation-handicap"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Laptop loan (prêt d'ordinateur portable)"
+category = "hardware"
+summary = "Laptops lent for one semester by the IT department."
+who = "Students of Université Toulouse - Jean Jaurès (max 1 per student)"
+how = "Fill in the loan form, get it stamped by your department and signed by a teacher, then take it to the DSI."
+limits = "One semester; one laptop per student."
+source = "https://www.univ-tlse2.fr/accueil/vie-campus/services-numeriques/pret-materiel-informatique-dsi"
+checked = 2027-01-02
+found_by = "script"

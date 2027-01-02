@@ -45,3 +45,13 @@ limits = "Limited number of baskets; reservation required."
 source = "https://www.univ-pau.fr/fr/agenda/uppa-solidarite/archives2025-26/ve-2025-10-14-distribution-gratuite-de-legumes-frais-a-mont-de-marsan.html"
 checked = 2027-01-01
 found_by = "script"
+
+[[offers]]
+name = "Free period products"
+category = "health"
+summary = "Free organic pads and tampons from 36 dispensers on all 5 campuses."
+who = "UPPA students"
+how = "Take them from the dispensers in the women's toilets."
+source = "https://formation.univ-pau.fr/fr/vie-etudiante/sante-social-et-handicap/lutte-contre-la-precarite-menstruelle.html"
+checked = 2027-01-02
+found_by = "script"

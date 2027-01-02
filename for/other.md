@@ -3,7 +3,7 @@
 
 **Good for:** Wi-Fi, laundry, child care and other things that fit nowhere else.
 
-683 offers · 519 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+688 offers · 524 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -377,15 +377,19 @@
 - **Häme University of Applied Sciences**: [Webropol](https://www.hamk.fi/opiskelijalle/palvelut-opiskelijalle/opiskelijan-it-palvelut/opiskelijan-it-ohjeet/) 🤖
 - **Kajaani University of Applied Sciences**: [City sports facilities](https://kamk.fi/en/study-at-kamk/studying-at-kamk/sports-and-studies/) 🤖
 
-## France · 13 schools
+## France · 17 schools
 
+- **Avignon Université**: [City pools and golf practice range (SUAPS)](https://marentree.univ-avignon.fr/sport/) 🤖
 - **Catholic University of Lyon**: [Social service](https://www.ucly.fr/en/student-life/campus-life/social-service/) 🤖
 - **CY Cergy Paris University**: [Campus sport (SUAPS)](https://www.cyu.fr/en/campus-life/sport) 🤖
 - **Ecole Nationale Supérieure de Chimie de Rennes**: [Sanitary products (protections hygiéniques)](http://www.ensc-rennes.fr/chimie-solidaire) 🤖
 - **Ecole Polytechnique Universitaire de Lille**: [Sports classes (activités gratuites)](https://www.polytech-lille.fr/campus-de-villeneuve-dascq/) 🤖
+- **Gustave Eiffel University**: [Campus sports (SUAPS)](https://www.univ-gustave-eiffel.fr/vie-de-campus/sport) 🤖
 - **Institut national universitaire Champollion**: [University sports (SUAPS)](https://www.univ-jfc.fr/vie-campus/sport) 🤖
 - **Paris Cité University**: [University sports (Service des sports)](https://u-paris.fr/faire-du-sport/) 🤖
+- **Sorbonne University**: [Campus sports (DAPS)](https://sante.sorbonne-universite.fr/vie-de-campus/vie-etudiante/les-activites-sportives) 🤖
 - **Toulouse School of Economics**: [Social support (accompagnement social)](https://www.tse-fr.eu/fr/sante-bien-etre) 🤖
+- **University of Tours**: [Campus sports (SUAPS)](https://suaps.univ-tours.fr/inscriptions/texte_suaps/infoinscriptions.php) 🤖
 - **Université d'Artois**: [University sports activities](https://www.univ-artois.fr/vie-etudiante/sport) 🤖
 - **Université d'Orléans**: [SUAPSE sports activities](https://www.univ-orleans.fr/en/univ/campus-life/student-life-and-campus-contribution-cvec) 🤖
 - **Université Jean Moulin (Lyon III)**: [Hygiene products dispenser (Take Care)](https://www.univ-lyon3.fr/take-care-le-distributeur-de-produits-dhygiene-gratuits-pour-les-etudiants) 🤖
@@ -692,11 +696,12 @@
 
 - **Victoria University Uganda**: [Education data](https://vu.ac.ug/students) 🤖
 
-## Ukraine · 4 schools
+## Ukraine · 5 schools
 
 - **Ivano-Frankivsk National University of Oil and Gas**: [Emergency cash aid (грошова допомога)](https://nung.edu.ua/department/student-union/01-osnovna-informaciya) 🤖
 - **Kyiv National University of Culture and Arts**: [Sports clubs (Спортивні гуртки)](https://knukim.edu.ua/sport/) 🤖
 - **National University of Food Technologies**: [Campus swimming pool](https://nuft.edu.ua/en/) 🤖
+- **National University «Yuri Kondratyuk Poltava Polytechnic»**: [Sports facilities](https://nupp.edu.ua/page/vstup.html) 🤖
 - **Uzhhorod National University**: [Power BI](https://uzhnu.edu.ua/en/novyny/microsoft-365-dlya-koristuvachiv-uzhnu) 🤖
 
 ## United Arab Emirates · 1 school

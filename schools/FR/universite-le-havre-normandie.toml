@@ -66,3 +66,14 @@ limits = "Only occasionally"
 source = "https://www.univ-lehavre.fr/en/campus-life/cultural-life/culture-card/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Laptop loan (prêt de PC)"
+category = "hardware"
+summary = "Laptops lent for a semester by the central library."
+who = "Enrolled students with no overdue library items"
+how = "Book on the Affluences app at the start of each semester."
+limits = "One semester."
+source = "https://bu.univ-lehavre.fr/services/services-sur-place/emprunter-un-pc/"
+checked = 2027-01-02
+found_by = "script"

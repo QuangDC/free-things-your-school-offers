@@ -1,0 +1,14 @@
+name = "Paris Dauphine University"
+local_name = "Université Paris Dauphine-PSL"
+country = "FR"
+website = "https://dauphine.psl.eu/"
+
+[[offers]]
+name = "Microsoft 365"
+category = "software"
+summary = "Microsoft 365 apps for browser, computer and phone, plus cloud storage."
+who = "Enrolled students of Paris Dauphine University"
+how = "Sign in with your Dauphine Office 365 account."
+source = "https://dauphine.psl.eu/vie-de-campus/ressources-numeriques"
+checked = 2027-01-02
+found_by = "script"

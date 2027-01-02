@@ -33,3 +33,13 @@ limits = "Afternoons only, except Saturday and Sunday."
 source = "https://fle-iief.unistra.fr/formations/fle-en-licence-et-master/"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Student health service (SSE)"
+category = "health"
+summary = "Free general medicine, gynecology, contraception, STI screening, vaccinations, psychology, nutrition, and smoking cessation."
+who = "Students of Université de Strasbourg (including international students)"
+how = "Book an appointment with the SSE team."
+source = "https://sante.unistra.fr/fr"
+checked = 2027-01-02
+found_by = "script"

@@ -1,0 +1,14 @@
+name = "Sciences Po Rennes"
+country = "FR"
+website = "https://www.sciencespo-rennes.fr/"
+
+[[offers]]
+name = "Psychologist on campus"
+category = "health"
+summary = "Talks with a clinical psychologist on campus."
+who = "Students of Sciences Po Rennes"
+how = "Book by email; the address is on the health page."
+limits = "Every second Thursday afternoon."
+source = "https://www.sciencespo-rennes.fr/vivre-sciences-po-rennes/vie-etudiante/sante-etudiante-prevention"
+checked = 2027-01-02
+found_by = "script"

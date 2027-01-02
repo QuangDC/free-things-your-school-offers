@@ -1,0 +1,14 @@
+name = "Manouba University"
+local_name = "جامعة منوبة"
+country = "TN"
+website = "https://www.uma.rnu.tn/"
+
+[[offers]]
+name = "Psychologists"
+category = "health"
+summary = "Four university psychologists for students."
+who = "Students of Manouba University"
+how = "Contact one of the psychologists on the page."
+source = "https://uma.rnu.tn/fr/article/102/nos-psy"
+checked = 2027-01-02
+found_by = "script"

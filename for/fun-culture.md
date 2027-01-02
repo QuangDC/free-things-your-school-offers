@@ -3,7 +3,7 @@
 
 **Good for:** Cheap ways to have a good weekend.
 
-241 offers · 198 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
+242 offers · 199 schools · [All groups](../README.md) · 🤖 = found by a script, not read yet
 
 ## Open to students of any eligible school
 
@@ -170,12 +170,13 @@
 
 - **Universidad Salvadorena "Alberto Masferrer"**: [Arts workshops (espacios formativos gratuitos)](https://www.usam.edu.sv/experiencia) 🤖
 
-## France · 16 schools
+## France · 17 schools
 
 - **Conservatoire National des Arts et Métiers**: [Arts et Métiers museum (Musée des Arts et Métiers)](https://culture.cnam.fr/) 🤖
 - **Ecole des Ingénieurs de la Ville de Paris**: [Theatre and museum outings (sorties gratuites)](http://www.eivp-paris.fr/campus-eivp/vie-etudiante-et-associative) 🤖
 - **Ecole Nationale de l'Aviation Civile**: [Cultural Events (Association Léonard de Vinci)](https://www.enac.fr/fr/la-vie-associative) 🤖
 - **Institut Supérieure d'Electronique de Paris**: [DJ training with Wayout (formations gratuites)](https://www.isep.fr/vie-associative-etudiante/vie-associative/) 🤖
+- **Sciences Po Lille**: [Library of things and board games](https://sciencespo-lille.eu/bibliotheque/services/emprunter-et-reserver-des-objets/) 🤖
 - **Université Claude Bernard Lyon 1**: [Cultural season at Astrée theatre (saison culturelle)](https://www.univ-lyon1.fr/campus/vie-etudiante) 🤖
 - **Université d'Orléans**: [Shows at the Bouillon](https://www.univ-orleans.fr/en/univ/campus-life/student-life-and-campus-contribution-cvec) 🤖
 - **Université de La Rochelle**: [Artistic and Cultural Workshops (Ateliers artistiques)](https://www.univ-larochelle.fr/vie-etudiante/culture/) 🤖

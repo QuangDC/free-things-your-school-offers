@@ -12,3 +12,14 @@ limits = "Three scheduled time slots per week."
 source = "https://www.univ-rennes2.fr/formation/validation-engagements-etudiantes-vee"
 checked = 2026-12-31
 found_by = "script"
+
+[[offers]]
+name = "Laptop loan (prêt d'ordinateur)"
+category = "hardware"
+summary = "Laptops lent to students who cannot afford one."
+who = "Rennes 2 students with little money"
+how = "Apply at the student life service (SVE); pick it up at the central library by appointment."
+limits = "Apply in September."
+source = "https://www.bu.univ-rennes2.fr/article/pret-dordinateur-point-dinformation"
+checked = 2027-01-02
+found_by = "script"

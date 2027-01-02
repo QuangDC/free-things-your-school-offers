@@ -35606,6 +35606,32 @@
   ]
  },
  {
+  "file": "schools/FR/avignon-universite.toml",
+  "name": "Avignon Université",
+  "country": "FR",
+  "website": "https://www.univ-avignon.fr/",
+  "offers": [
+   {
+    "name": "City pools and golf practice range (SUAPS)",
+    "category": "other",
+    "summary": "Free entry to the Avignon swimming pools and the Châteaublanc golf practice range.",
+    "who": "Students of Avignon Université",
+    "how": "Pick up a ticket at the SUAPS desk once a week.",
+    "limits": "One ticket a week.",
+    "source": "https://marentree.univ-avignon.fr/sport/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/FR/catholic-university-of-lyon.toml",
   "name": "Catholic University of Lyon",
   "local_name": "Université catholique de Lyon",
@@ -35807,6 +35833,23 @@
     },
     "groups": [
      "books-library"
+    ]
+   },
+   {
+    "name": "Campus doctor and psychologist",
+    "category": "health",
+    "summary": "Preventive visits with a doctor every week, and a psychologist if the campus nurse refers you.",
+    "who": "Students of Ecole Centrale de Lyon",
+    "how": "Ask the campus nurse.",
+    "source": "https://www.ec-lyon.fr/campus/campus-lyon-ecully/sante-et-prevention-centrale-lyon",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -36289,6 +36332,32 @@
   ]
  },
  {
+  "file": "schools/FR/ecole-polytechnique.toml",
+  "name": "École Polytechnique",
+  "country": "FR",
+  "website": "https://www.polytechnique.edu/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps, Teams and OneDrive storage.",
+    "who": "Engineering, bachelor, and master students at École Polytechnique",
+    "how": "Sign in on Microsoft's site using your school email account.",
+    "limits": "Up to 5 computers, 5 tablets and 5 phones. Not for PhD students.",
+    "source": "https://portail.polytechnique.edu/dsi/eleve/microsoft365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/FR/ecole-superieure-d-ingenieurs-en-genie-electrique.toml",
   "name": "Ecole Supérieure d'Ingénieurs en Génie Electrique",
   "country": "FR",
@@ -36309,6 +36378,31 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FR/edhec-business-school.toml",
+  "name": "EDHEC Business School",
+  "country": "FR",
+  "website": "https://www.edhec.edu/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 apps through your school account.",
+    "who": "EDHEC students",
+    "how": "Sign in at office.com with your EDHEC account and click Install Office.",
+    "source": "https://support.online.edhec.edu/article/27-installer-pack-office",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
     ]
    }
   ]
@@ -36516,6 +36610,85 @@
     "groups": [
      "help-with-classes"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office apps from the start of classes.",
+    "who": "Students of the ESSEC Group",
+    "how": "Open the Office 365 offer at the bottom of the MyEssec home page.",
+    "source": "https://ernest.essec.edu/fr/support/solutions/articles/7000058495-licence-pack-office-gratuite-pour-%C3%A9tudiants-essec",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Psychologists",
+    "category": "health",
+    "summary": "Free talks with a psychologist in Cergy, in Paris or by video.",
+    "who": "Students of ESSEC Business School",
+    "how": "Contact one of the psychologists on the page and say you are an ESSEC student.",
+    "source": "https://ernest.essec.edu/fr/support/solutions/articles/7000038235-infirmi%C3%A8re-m%C3%A9decin-psychologues-handicap",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FR/grenoble-alpes-university.toml",
+  "name": "Grenoble Alpes University",
+  "local_name": "Université Grenoble Alpes",
+  "country": "FR",
+  "website": "https://www.univ-grenoble-alpes.fr/",
+  "offers": [
+   {
+    "name": "Laptop loan (Étuprêt)",
+    "category": "hardware",
+    "summary": "Laptops lent to students with little money; the loan can last more than one year.",
+    "who": "Students in Grenoble and Valence with financial need",
+    "how": "Fill in the online form; pick up the laptop after you get the approval email.",
+    "limits": "Depends on stock.",
+    "source": "https://etudiant.univ-grenoble-alpes.fr/quotidien/gerer-votre-budget/aides-financieres/aides-pour-les-etudes/materiel-informatique/aides-pour-le-materiel-informatique-1368577.kjsp",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Student health service (SSE)",
+    "category": "health",
+    "summary": "Care, prevention and health advice with no upfront payment.",
+    "who": "Enrolled students of Grenoble Alpes University",
+    "how": "Book an appointment at the Saint-Martin-d'Hères or Presqu'île site.",
+    "limits": "Closed on public holidays and during university holidays.",
+    "source": "https://etudiant.univ-grenoble-alpes.fr/le-service-de-sante-etudiante-de-grenoble-1379754.kjsp",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -36542,6 +36715,24 @@
     "groups": [
      "writing-languages-humanities",
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Campus sports (SUAPS)",
+    "category": "other",
+    "summary": "Free sports courses outside class hours, already covered by the CVEC.",
+    "who": "All Gustave Eiffel University students",
+    "how": "Register for leisure sports activities through SUAPS.",
+    "limits": "Competitions between universities cost 35 euros.",
+    "source": "https://www.univ-gustave-eiffel.fr/vie-de-campus/sport",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -36673,6 +36864,24 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Laptop loan (prêt d'ordinateur portable)",
+    "category": "hardware",
+    "summary": "Laptops lent by the university library for up to one academic year.",
+    "who": "Students of INU Champollion",
+    "how": "Email bu-pret-pc@listes.univ-jfc.fr to ask about stock and book an appointment.",
+    "limits": "You pay for loss or damage.",
+    "source": "https://scd.univ-jfc.fr/services/emprunter-un-pc-une-clef-4g",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
    }
   ]
  },
@@ -36780,6 +36989,50 @@
   ]
  },
  {
+  "file": "schools/FR/lumiere-university-lyon-2.toml",
+  "name": "Lumière University Lyon 2",
+  "local_name": "Université Lumière Lyon 2",
+  "country": "FR",
+  "website": "https://www.univ-lyon2.fr/",
+  "offers": [
+   {
+    "name": "Annual laptop loan (prêt annuel d'ordinateur)",
+    "category": "hardware",
+    "summary": "Laptops lent for a year to students who cannot afford one.",
+    "who": "Bachelor's and master's students with a scholarship, asylum status or a social worker's approval",
+    "how": "Apply on the student intranet.",
+    "limits": "One academic year; depends on stock.",
+    "source": "https://www.univ-lyon2.fr/vie-des-campus/pret-ordinateur-longue-duree",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Free condoms and period products",
+    "category": "health",
+    "summary": "Free male and female condoms and menstrual products distributed at the student health service.",
+    "who": "Students of Lumière University Lyon 2",
+    "how": "Pick them up at the SSE offices on campus.",
+    "source": "https://www.univ-lyon2.fr/vie-des-campus/sse",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/FR/nantes-universite.toml",
   "name": "Nantes Université",
   "country": "FR",
@@ -36835,6 +37088,24 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Free food pantry (Ma'Yonnaise épicerie)",
+    "category": "food",
+    "summary": "Free groceries at the La Roche-sur-Yon campus.",
+    "who": "La Roche-sur-Yon students who live on less than 1,014 euros a month",
+    "how": "Book on HelloAsso a week before; bring your student card and bags.",
+    "limits": "Every second Thursday, not in the holidays.",
+    "source": "https://polelrsy.univ-nantes.fr/vivre-sur-le-campus/epicerie-solidaire-du-campus",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "food"
     ]
    }
   ]
@@ -36913,6 +37184,137 @@
     "groups": [
      "other"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office apps for your own computer, tablet and phone.",
+    "who": "All enrolled students of Paris Cité University",
+    "how": "Access and install through the university agreement with Microsoft.",
+    "source": "https://u-paris.fr/la-suite-microsoft-office-offerte-a-tous-les-etudiants/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Student health service (SSE)",
+    "category": "health",
+    "summary": "Doctor, gynaecologist, dentist, nurse, sexologist, psychologist and midwife visits with no upfront payment.",
+    "who": "Paris Cité University students",
+    "how": "Book on Appfine.",
+    "limits": "Bring your student card and Carte Vitale (or insurance certificate).",
+    "source": "https://u-paris.fr/le-service-de-sante-etudiante-sse/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FR/paris-dauphine-university.toml",
+  "name": "Paris Dauphine University",
+  "local_name": "Université Paris Dauphine-PSL",
+  "country": "FR",
+  "website": "https://dauphine.psl.eu/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps for browser, computer and phone, plus cloud storage.",
+    "who": "Enrolled students of Paris Dauphine University",
+    "how": "Sign in with your Dauphine Office 365 account.",
+    "source": "https://dauphine.psl.eu/vie-de-campus/ressources-numeriques",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FR/sciences-po-lille.toml",
+  "name": "Sciences Po Lille",
+  "country": "FR",
+  "website": "https://sciencespo-lille.eu/",
+  "offers": [
+   {
+    "name": "Psychological support",
+    "category": "health",
+    "summary": "Free consultations with a psychologist at the school or online.",
+    "who": "Students of Sciences Po Lille",
+    "how": "Book an appointment in person at the school or online.",
+    "source": "https://sciencespo-lille.eu/vie-du-campus/sante/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Library of things and board games",
+    "category": "hardware",
+    "summary": "Borrow things for cooking, repairs, travel and camping, and board games.",
+    "who": "Everyone registered at the library",
+    "how": "Borrow at the library welcome desk with your student card.",
+    "limits": "Things: 1 or 7 days. Board games: 28 days.",
+    "source": "https://sciencespo-lille.eu/bibliotheque/services/emprunter-et-reserver-des-objets/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment",
+     "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FR/sciences-po-rennes.toml",
+  "name": "Sciences Po Rennes",
+  "country": "FR",
+  "website": "https://www.sciencespo-rennes.fr/",
+  "offers": [
+   {
+    "name": "Psychologist on campus",
+    "category": "health",
+    "summary": "Talks with a clinical psychologist on campus.",
+    "who": "Students of Sciences Po Rennes",
+    "how": "Book by email; the address is on the health page.",
+    "limits": "Every second Thursday afternoon.",
+    "source": "https://www.sciencespo-rennes.fr/vivre-sciences-po-rennes/vie-etudiante/sante-etudiante-prevention",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -36938,6 +37340,50 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FR/sorbonne-university.toml",
+  "name": "Sorbonne University",
+  "local_name": "Sorbonne Université",
+  "country": "FR",
+  "website": "https://www.sorbonne-universite.fr/",
+  "offers": [
+   {
+    "name": "Student health service (SSE)",
+    "category": "health",
+    "summary": "Free doctor visits, contraception, gynaecology, vaccinations, nutrition, speech therapy and psychologists.",
+    "who": "Enrolled students of Sorbonne University",
+    "how": "Book on Doctolib or call 01 44 27 89 00. Psychologist without appointment: Mon-Fri 15:00-16:00 at Cordeliers.",
+    "source": "https://www.sorbonne-universite.fr/formation-et-vie-etudiante/vie-etudiante/sante-et-handicap",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Campus sports (DAPS)",
+    "category": "other",
+    "summary": "Free sports activities run by DAPS or the sports service of the Faculty of Letters.",
+    "who": "Sorbonne University students",
+    "how": "Register online.",
+    "limits": "Sports of the ASSUSIM association cost 50 euros.",
+    "source": "https://sante.sorbonne-universite.fr/vie-de-campus/vie-etudiante/les-activites-sportives",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -37170,6 +37616,42 @@
     "groups": [
      "computing"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 in the browser and as apps on your own devices.",
+    "who": "Université d'Angers students and staff",
+    "how": "Sign in on Microsoft's site with your university account and install.",
+    "limits": "Up to 5 devices.",
+    "source": "https://www.univ-angers.fr/fr/vie-des-campus/numerique/pages-d-aide/office-365.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Laptop loan (PrécaNum)",
+    "category": "hardware",
+    "summary": "Refurbished laptops lent for up to a year, and laptops to use in the library for a day.",
+    "who": "Students of Université d'Angers",
+    "how": "Email assistance-num-etud@univ-angers.fr for the long loan, or ask at the Saint-Serge or Belle-Beille library.",
+    "limits": "The long loan depends on stock.",
+    "source": "https://www.univ-angers.fr/fr/vie-des-campus/numerique/pret-d-ordinateur.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
    }
   ]
  },
@@ -37274,6 +37756,40 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Laptop loan (PRESTO)",
+    "category": "hardware",
+    "summary": "A laptop or Chromebook lent for one academic year.",
+    "who": "Students without a working computer",
+    "how": "Apply at the AIDE desk; pick it up at the LLSH library after you get an email.",
+    "source": "https://www.univ-orleans.fr/fr/numerique/offre-numerique/presto",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Free period products",
+    "category": "health",
+    "summary": "Free organic cotton period products from campus dispensers.",
+    "who": "Students of Université d'Orléans",
+    "how": "Take them on the Orléans, Chartres, Bourges, Tours, Châteauroux and Blois campuses.",
+    "source": "https://www.univ-orleans.fr/fr/univ/vie-des-campus/sante-et-accompagnement/protections-periodiques",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -37324,6 +37840,58 @@
     "groups": [
      "fun-culture"
     ]
+   },
+   {
+    "name": "Microsoft 365 online",
+    "category": "software",
+    "summary": "Microsoft 365 in the browser plus 1 TB of cloud storage.",
+    "who": "La Rochelle Université students and staff",
+    "how": "Sign in to Microsoft Office 365 with your university account.",
+    "source": "https://services-numeriques.univ-larochelle.fr/office-365",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Laptop loan (prêt d'ordinateur)",
+    "category": "hardware",
+    "summary": "Laptops lent by the university library.",
+    "who": "Students of La Rochelle Université",
+    "how": "Go to the laptop desk on the ground floor of the library with your student card and proof of address.",
+    "limits": "8 days, plus 4 more if you renew.",
+    "source": "https://services-numeriques.univ-larochelle.fr/Pret-d-ordinateur",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   },
+   {
+    "name": "Student health service (SSU)",
+    "category": "health",
+    "summary": "Free health consultations, vaccinations, STI screening, contraception support, and psychologists.",
+    "who": "Students of La Rochelle Université",
+    "how": "Book an appointment at the health service desk or on Doctolib and bring your student card.",
+    "source": "https://www.univ-larochelle.fr/vie-etudiante/social-et-sante/service-social-de-sante/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -37363,6 +37931,40 @@
     "link": {
      "result": "free",
      "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft Office 365 apps while you study.",
+    "who": "Enrolled students of Université de Lorraine",
+    "how": "Download from Microsoft's website and activate with your long university ID (e.g. e12345u@etu.univ-lorraine.fr).",
+    "source": "https://arche.univ-lorraine.fr/mod/page/view.php?id=890892",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Free period products",
+    "category": "health",
+    "summary": "Free pads and tampons from dispensers in Crous residences, canteens and Nancy campus buildings.",
+    "who": "Students of Université de Lorraine",
+    "how": "Take them from the dispensers.",
+    "source": "https://arche.univ-lorraine.fr/mod/page/view.php?id=1161093&forceview=1",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -37513,6 +38115,23 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Cloud access to Teams, Word, Excel, PowerPoint, Outlook, and OneDrive with an active Unîmes account.",
+    "who": "Nîmes students and staff",
+    "how": "Sign in through the Microsoft 365 link on the Unîmes digital services page.",
+    "source": "https://services-numeriques.unimes.fr/microsoft-365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
    }
   ]
  },
@@ -37593,6 +38212,23 @@
     "groups": [
      "food"
     ]
+   },
+   {
+    "name": "Free period products",
+    "category": "health",
+    "summary": "Free organic pads and tampons from 36 dispensers on all 5 campuses.",
+    "who": "UPPA students",
+    "how": "Take them from the dispensers in the women's toilets.",
+    "source": "https://formation.univ-pau.fr/fr/vie-etudiante/sante-social-et-handicap/lutte-contre-la-precarite-menstruelle.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -37644,6 +38280,24 @@
     },
     "groups": [
      "food"
+    ]
+   },
+   {
+    "name": "Laptop loan (prêt d'ordinateur)",
+    "category": "hardware",
+    "summary": "Laptops lent to students who cannot afford one.",
+    "who": "Rennes 2 students with little money",
+    "how": "Apply at the student life service (SVE); pick it up at the central library by appointment.",
+    "limits": "Apply in September.",
+    "source": "https://www.bu.univ-rennes2.fr/article/pret-dordinateur-point-dinformation",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
     ]
    }
   ]
@@ -37732,6 +38386,23 @@
     "groups": [
      "writing-languages-humanities",
      "help-with-classes"
+    ]
+   },
+   {
+    "name": "Student health service (SSE)",
+    "category": "health",
+    "summary": "Free general medicine, gynecology, contraception, STI screening, vaccinations, psychology, nutrition, and smoking cessation.",
+    "who": "Students of Université de Strasbourg (including international students)",
+    "how": "Book an appointment with the SSE team.",
+    "source": "https://sante.unistra.fr/fr",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -37882,6 +38553,23 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Free period products",
+    "category": "health",
+    "summary": "Free period products from 21 dispensers in campus buildings.",
+    "who": "Students of UVSQ",
+    "how": "Take them from the Marguerite & Cie dispensers.",
+    "source": "https://www.uvsq.fr/de-nouveaux-distributeurs-de-protections-periodiques-gratuites-sur-les-campus",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -37943,6 +38631,40 @@
     "groups": [
      "fun-culture"
     ]
+   },
+   {
+    "name": "Microsoft 365 online",
+    "category": "software",
+    "summary": "Microsoft 365 in the browser plus 1 TB of cloud storage.",
+    "who": "Students and staff of ULCO",
+    "how": "Sign in to Microsoft Office 365 with your ULCO account.",
+    "source": "https://scosi.univ-littoral.fr/office-365/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Student health service (SSE)",
+    "category": "health",
+    "summary": "Free, confidential visits with nurses, psychologists and social workers.",
+    "who": "Students of ULCO",
+    "how": "Book on Doctolib (Dunkerque, Saint-Omer) or apsytude.com (Calais, Boulogne-sur-Mer).",
+    "source": "https://www.univ-littoral.fr/campus/campus-pour-tous-egalite-sante/sante/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -37967,6 +38689,23 @@
     },
     "groups": [
      "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Student health service (SSE)",
+    "category": "health",
+    "summary": "Free medical, preventive, vaccination, contraception, STI screening, nutrition, and psychological consultations.",
+    "who": "Students of Université Jean Monnet and partner schools",
+    "how": "Book with the SSE. Evening talks with a psychologist every second Wednesday, 18:00-21:00.",
+    "source": "https://www.univ-st-etienne.fr/fr/service-de-sante-etudiante.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -38010,6 +38749,41 @@
     },
     "groups": [
      "health"
+    ]
+   },
+   {
+    "name": "Student health service (SSE)",
+    "category": "health",
+    "summary": "Free, confidential health care, also without a Carte Vitale.",
+    "who": "All Lyon 3 students",
+    "how": "Visit or contact the student health service on campus.",
+    "source": "https://www.univ-lyon3.fr/sante-1",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Laptop loan (prêt de PC portable)",
+    "category": "hardware",
+    "summary": "Free laptops to use inside two libraries, and free loans for a full year for students in need.",
+    "who": "Lyon 3 students",
+    "how": "Show your student or reader card at the library welcome desk.",
+    "limits": "The full-year loan is at the Manufacture library, by appointment, and depends on stock.",
+    "source": "https://bu.univ-lyon3.fr/emprunter-un-pc-portable-2",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
     ]
    }
   ]
@@ -38126,6 +38900,24 @@
     },
     "groups": [
      "fun-culture"
+    ]
+   },
+   {
+    "name": "Laptop loan (prêt de PC)",
+    "category": "hardware",
+    "summary": "Laptops lent for a semester by the central library.",
+    "who": "Enrolled students with no overdue library items",
+    "how": "Book on the Affluences app at the start of each semester.",
+    "limits": "One semester.",
+    "source": "https://bu.univ-lehavre.fr/services/services-sur-place/emprunter-un-pc/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
     ]
    }
   ]
@@ -38375,6 +39167,23 @@
     "groups": [
      "legal-tax-money"
     ]
+   },
+   {
+    "name": "Psychologists (SSU)",
+    "category": "health",
+    "summary": "Free, confidential talks with a psychologist, in person or by video.",
+    "who": "Students of UPEC",
+    "how": "Book an in-person or video appointment with the SSU psychologists.",
+    "source": "https://www.u-pec.fr/fr/vie-de-campus/sante",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -38455,6 +39264,23 @@
     "groups": [
      "office-notes-storage"
     ]
+   },
+   {
+    "name": "Student health service (SSE)",
+    "category": "health",
+    "summary": "Confidential preventive medical consultations with no upfront payment, including vaccinations, psychologist visits, and contraception.",
+    "who": "Students of Université Paris-Saclay with a student card",
+    "how": "Show your student card at one of the SSE sites.",
+    "source": "https://www.universite-paris-saclay.fr/campus-life/consultation-medicale-de-prevention",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -38498,6 +39324,50 @@
     },
     "groups": [
      "fun-culture"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FR/universite-psl.toml",
+  "name": "Université PSL",
+  "local_name": "Université Paris Sciences & Lettres",
+  "country": "FR",
+  "website": "https://www.psl.eu/",
+  "offers": [
+   {
+    "name": "Student health service and psychologists (SSE)",
+    "category": "health",
+    "summary": "Free, confidential preventive medical checkups and psychological consultations for PSL students.",
+    "who": "All PSL students",
+    "how": "Book an appointment through the PSL student health service.",
+    "source": "https://www.psl.eu/vie-etudiante/services-etudiants/le-service-sante-etudiante/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   },
+   {
+    "name": "Online doctor visits (Qare)",
+    "category": "health",
+    "summary": "Video visits with doctors and more than 40 kinds of specialists, with no upfront payment.",
+    "who": "PSL students",
+    "how": "Use the email from Qare that you get after enrolment.",
+    "limits": "Every day 7:00-23:00. You need a Carte Vitale.",
+    "source": "https://www.psl.eu/vie-etudiante/services-etudiants/le-service-sante-etudiante/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -38777,6 +39647,121 @@
     "groups": [
      "printing"
     ]
+   },
+   {
+    "name": "Laptop loan (prêt d'ordinateur portable)",
+    "category": "hardware",
+    "summary": "Laptops lent for one semester by the IT department.",
+    "who": "Students of Université Toulouse - Jean Jaurès (max 1 per student)",
+    "how": "Fill in the loan form, get it stamped by your department and signed by a teacher, then take it to the DSI.",
+    "limits": "One semester; one laptop per student.",
+    "source": "https://www.univ-tlse2.fr/accueil/vie-campus/services-numeriques/pret-materiel-informatique-dsi",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FR/university-of-bordeaux.toml",
+  "name": "University of Bordeaux",
+  "local_name": "Université de Bordeaux",
+  "country": "FR",
+  "website": "https://www.u-bordeaux.fr/",
+  "offers": [
+   {
+    "name": "Student health service (Espace Santé Étudiants)",
+    "category": "health",
+    "summary": "Doctors, nurses, sexual health, psychologists, vaccinations and sports certificates with no upfront payment.",
+    "who": "Enrolled students of University of Bordeaux",
+    "how": "Book on Doctolib, call 05 33 51 42 00, or walk in at 22 avenue Pey-Berland, Pessac.",
+    "source": "https://jechoisis.u-bordeaux.fr/decouvrir/sante",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FR/university-of-caen-normandy.toml",
+  "name": "University of Caen Normandy",
+  "local_name": "Université de Caen Normandie",
+  "country": "FR",
+  "website": "https://www.unicaen.fr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 in the browser, Teams and the Office apps for your computer.",
+    "who": "Enrolled students of University of Caen Normandy",
+    "how": "Follow the steps in the student FAQ.",
+    "source": "https://faq-etu.unicaen.fr/licences-office-365-pour-la-maison",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FR/university-of-clermont-auvergne.toml",
+  "name": "University of Clermont Auvergne",
+  "local_name": "Université Clermont Auvergne",
+  "country": "FR",
+  "website": "https://www.uca.fr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 apps for browser and computer, plus 1 TB of OneDrive.",
+    "who": "UCA students and staff",
+    "how": "Sign in to ENT and go to Outils collaboratifs > Microsoft Office 365 to activate.",
+    "limits": "Up to 5 devices.",
+    "source": "https://dsi.uca.fr/catalogue-de-services/beneficier-doffice-365-education-gratuitement",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Laptop loan (prêt d'ordinateurs portables)",
+    "category": "hardware",
+    "summary": "Laptops lent by the libraries for 14 days or for a full year.",
+    "who": "UCA students; the full-year loan is for students who meet UCA's criteria",
+    "how": "Reserve short-term laptops online in the BU catalogue; pick up at the library.",
+    "limits": "The 14-day loan cannot be renewed.",
+    "source": "https://bu.uca.fr/services/emprunter-reserver-des-documents/pret-dordinateurs-portables",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "laptops-equipment"
+    ]
    }
   ]
  },
@@ -38831,6 +39816,24 @@
     "groups": [
      "laptops-equipment"
     ]
+   },
+   {
+    "name": "Student health service (SSE)",
+    "category": "health",
+    "summary": "Doctors, nurses, psychologists, psychiatrists and social workers on five sites, with no upfront payment.",
+    "who": "Enrolled students of University of Lille",
+    "how": "Book an appointment.",
+    "limits": "Bring your student card and Carte Vitale (or insurance certificate).",
+    "source": "https://www.univ-lille.fr/vie-des-campus/prendre-soin-de-sa-sante/centre-de-sante-etudiant",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
    }
   ]
  },
@@ -38856,6 +39859,77 @@
     },
     "groups": [
      "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FR/university-of-southern-brittany.toml",
+  "name": "University of Southern Brittany",
+  "local_name": "Université Bretagne Sud",
+  "country": "FR",
+  "website": "https://www.univ-ubs.fr/",
+  "offers": [
+   {
+    "name": "Student health service (SSE)",
+    "category": "health",
+    "summary": "Free, confidential medical, nursing, vaccination, and psychological support consultations.",
+    "who": "Students of University of Southern Brittany",
+    "how": "Book an appointment on the Lorient-Pontivy or Vannes campus.",
+    "source": "https://www.univ-ubs.fr/fr/vie-des-campus/sante/medecine-preventive.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/FR/university-of-tours.toml",
+  "name": "University of Tours",
+  "local_name": "Université de Tours",
+  "country": "FR",
+  "website": "https://www.univ-tours.fr/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps for browser and computer.",
+    "who": "Enrolled students of University of Tours",
+    "how": "Sign in to the Office 365 portal with your ENT credentials and click Install Office.",
+    "limits": "Go online at least every 30 days.",
+    "source": "https://www.univ-tours.fr/office-365-a-luniversite-de-tours",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Campus sports (SUAPS)",
+    "category": "other",
+    "summary": "One free sports course per semester.",
+    "who": "All University of Tours students who paid the CVEC",
+    "how": "Register on the SUAPS site.",
+    "limits": "More courses need the paid Pack'Sport.",
+    "source": "https://suaps.univ-tours.fr/inscriptions/texte_suaps/infoinscriptions.php",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
     ]
    }
   ]
@@ -74246,6 +75320,58 @@
   ]
  },
  {
+  "file": "schools/MA/mohamed-i-university.toml",
+  "name": "Mohamed I University",
+  "local_name": "جامعة محمد الأول",
+  "country": "MA",
+  "website": "https://www.ump.ma/",
+  "offers": [
+   {
+    "name": "University health centre (Centre de santé)",
+    "category": "health",
+    "summary": "Two medical centers offering checkups, on-demand consultations, and specialist referrals.",
+    "who": "Enrolled UMP students",
+    "how": "Go to the centre between the Faculties of Letters and Sciences, or the one at the university residence.",
+    "source": "https://www.ump.ma/fr/centre-dinformation-dorientation-et-de-la-vie-estudiantine-ciove/centre-de-sante-universitaire",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/MA/mohammed-v-university.toml",
+  "name": "Mohammed V University",
+  "local_name": "جامعة محمد الخامس بالرباط",
+  "country": "MA",
+  "website": "https://www.um5.ac.ma/",
+  "offers": [
+   {
+    "name": "Microsoft 365 online",
+    "category": "software",
+    "summary": "Microsoft 365 in the browser, Outlook email and OneDrive storage.",
+    "who": "Students of Mohammed V University",
+    "how": "Access Microsoft 365 and OneDrive through your UM5R institutional email account.",
+    "source": "https://www.um5.ac.ma/services",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/MD/bogdan-petriceicu-hasdeu-state-university.toml",
   "name": "Bogdan Petriceicu Hasdeu State University",
   "country": "MD",
@@ -90825,6 +91951,84 @@
   ]
  },
  {
+  "file": "schools/TN/manouba-university.toml",
+  "name": "Manouba University",
+  "local_name": "جامعة منوبة",
+  "country": "TN",
+  "website": "https://www.uma.rnu.tn/",
+  "offers": [
+   {
+    "name": "Psychologists",
+    "category": "health",
+    "summary": "Four university psychologists for students.",
+    "who": "Students of Manouba University",
+    "how": "Contact one of the psychologists on the page.",
+    "source": "https://uma.rnu.tn/fr/article/102/nos-psy",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TN/universite-paris-dauphine-tunis.toml",
+  "name": "Université Paris-Dauphine Tunis",
+  "country": "TN",
+  "website": "https://tunis.dauphine.psl.eu/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps for browser and computer, plus 1 TB of cloud storage.",
+    "who": "All students of the Tunis campus",
+    "how": "Sign in with your Dauphine Tunis Office 365 account.",
+    "limits": "Up to 5 computers and 5 tablets.",
+    "source": "https://tunis.dauphine.psl.eu/presentation/culture-digitale",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/TN/university-of-kairouan.toml",
+  "name": "University of Kairouan",
+  "local_name": "جامعة القيروان",
+  "country": "TN",
+  "website": "https://www.univ-k.rnu.tn/",
+  "offers": [
+   {
+    "name": "Online psychologists (Bureau d'Écoute)",
+    "category": "health",
+    "summary": "Confidential individual online psychological consultations for students.",
+    "who": "Students of University of Kairouan",
+    "how": "Submit an online consultation request through the Bureau d'Écoute page.",
+    "source": "https://univ-k.rnu.tn/fr/article/1292/bureau-decoute-et-daide-psychologique",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/TN/upsat.toml",
   "name": "UPSAT",
   "country": "TN",
@@ -93633,6 +94837,147 @@
   ]
  },
  {
+  "file": "schools/UA/borys-grinchenko-kyiv-metropolitan-university.toml",
+  "name": "Borys Grinchenko Kyiv Metropolitan University",
+  "local_name": "Київський столичний університет імені Бориса Грінченка",
+  "country": "UA",
+  "website": "https://kubg.edu.ua/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free Microsoft 365 apps for your own devices, plus OneDrive storage.",
+    "who": "Grinchenko University students and staff",
+    "how": "Complete the registration form on the university Office 365 page and sign in at portal.office.com.",
+    "limits": "Up to 5 devices.",
+    "source": "https://ms.kubg.edu.ua/office365home.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Psychological support",
+    "category": "health",
+    "summary": "Free, confidential talks with a psychologist, online or in person.",
+    "who": "Grinchenko University students and staff",
+    "how": "Contact the socio-psychological support service on the university website.",
+    "source": "https://fsm.kubg.edu.ua/struktura/sotsialno-psykholohichna-pidtrymka.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/UA/cherkasy-state-technological-university.toml",
+  "name": "Cherkasy State Technological University",
+  "local_name": "Черкаський державний технологічний університет",
+  "country": "UA",
+  "website": "https://chdtu.edu.ua/",
+  "offers": [
+   {
+    "name": "Psychological support",
+    "category": "health",
+    "summary": "Free talks with the university psychologist.",
+    "who": "ChDTU students and staff",
+    "how": "Call or message on Viber using the contact number on the page.",
+    "source": "https://ftbrp.chdtu.edu.ua/psyhologichna-pidtrymka/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/UA/chernihiv-polytechnic-national-university.toml",
+  "name": "Chernihiv Polytechnic National University",
+  "local_name": "Національний університет «Чернігівська політехніка»",
+  "country": "UA",
+  "website": "https://stu.cn.ua/",
+  "offers": [
+   {
+    "name": "Psychological service",
+    "category": "health",
+    "summary": "Free, confidential psychological support for students, teachers, and staff.",
+    "who": "Chernihiv Polytechnic students and staff",
+    "how": "Contact the Psychological Service by phone or email on the university page.",
+    "source": "https://stu.cn.ua/en/the-university/university-structure/psychological-service-of-the-university/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/UA/igor-sikorsky-kyiv-polytechnic-institute.toml",
+  "name": "Igor Sikorsky Kyiv Polytechnic Institute",
+  "local_name": "Національний технічний університет України «Київський політехнічний інститут імені Ігоря Сікорського»",
+  "country": "UA",
+  "website": "https://kpi.ua/",
+  "offers": [
+   {
+    "name": "Microsoft software (Azure Dev Tools)",
+    "category": "software",
+    "summary": "Free Windows, Visual Studio and other Microsoft software.",
+    "who": "KPI students and staff in STEM faculties",
+    "how": "Your group monitor sends the list of names to the support address on the page.",
+    "limits": "Not for the faculties FMM, FSP, FL and VPI.",
+    "source": "https://edu.kpi.ua/free-microsoft-licenses/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "computing",
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Psychological consultations",
+    "category": "health",
+    "summary": "Free individual psychological consultations for students experiencing emotional distress or needing support.",
+    "who": "Students of Igor Sikorsky KPI",
+    "how": "Book an appointment online with one of the department psychologists on sss.kpi.ua.",
+    "source": "https://sss.kpi.ua/psy-consult/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/UA/international-european-university.toml",
   "name": "International European University",
   "local_name": "Міжнародний Європейський Університет",
@@ -93651,6 +94996,32 @@
     "link": {
      "result": "free",
      "day": "2026-12-31"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/UA/ivan-franko-national-university-of-lviv.toml",
+  "name": "Ivan Franko National University of Lviv",
+  "local_name": "Львівський національний університет імені Івана Франка",
+  "country": "UA",
+  "website": "https://lnu.edu.ua/",
+  "offers": [
+   {
+    "name": "Psychological service",
+    "category": "health",
+    "summary": "One-to-one counselling, support groups and art therapy workshops.",
+    "who": "LNU students and staff",
+    "how": "Contact the Psychological Service at LNU.",
+    "source": "https://psychological-service.lnu.edu.ua/areas-of-work/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -93681,6 +95052,23 @@
     },
     "groups": [
      "other"
+    ]
+   },
+   {
+    "name": "Psychological service",
+    "category": "health",
+    "summary": "Free psychological consultations, training and personality tests.",
+    "who": "Students and staff of IFNTUOG",
+    "how": "Contact the Psychological Service in Building 8 (NTB) or by email/phone on the page.",
+    "source": "https://nung.edu.ua/department/psikhologichna-sluzhba",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -93733,6 +95121,51 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/UA/kharkiv-national-university-of-radioelectronics.toml",
+  "name": "Kharkiv National University of Radioelectronics",
+  "local_name": "Харківський національний університет радіоелектроніки",
+  "country": "UA",
+  "website": "https://nure.ua/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft Office 365 ProPlus apps on up to 5 PCs/Macs, 5 tablets, and phones.",
+    "who": "NURE students",
+    "how": "Sign in at portal.office.com with your name.surname@nure.ua account.",
+    "limits": "Up to 5 computers, 5 tablets and 5 phones.",
+    "source": "https://nure.ua/universytet/it-prostir-nure/programne-zabezpechennja/produkti-microsoft-dlja-studentiv-hnure",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Microsoft software (Azure Dev Tools)",
+    "category": "software",
+    "summary": "Free Microsoft developer tools, operating systems and training.",
+    "who": "NURE students",
+    "how": "Sign in using your name.surname@nure.ua email account.",
+    "source": "https://nure.ua/universytet/it-prostir-nure/programne-zabezpechennja/produkti-microsoft-dlja-studentiv-hnure",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "computing",
+     "office-notes-storage"
     ]
    }
   ]
@@ -93952,6 +95385,32 @@
   ]
  },
  {
+  "file": "schools/UA/lutsk-national-technical-university.toml",
+  "name": "Lutsk National Technical University",
+  "local_name": "Луцький національний технічний університет",
+  "country": "UA",
+  "website": "https://lntu.edu.ua/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Microsoft 365 apps, Teams and 1 TB of OneDrive storage.",
+    "who": "LNTU students and staff",
+    "how": "Send a request from your @lntu.edu.ua email to the IT contact on the page, then sign in at office.com.",
+    "source": "https://e.lntu.edu.ua/files/software/m365.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   }
+  ]
+ },
+ {
   "file": "schools/UA/national-university-of-food-technologies.toml",
   "name": "National University of Food Technologies",
   "local_name": "Національний університет харчових технологій",
@@ -94036,6 +95495,22 @@
     "groups": [
      "health"
     ]
+   },
+   {
+    "name": "Sports facilities",
+    "category": "other",
+    "summary": "Free use of the campus sports facilities for many kinds of sport.",
+    "who": "Students of Poltava Polytechnic",
+    "source": "https://nupp.edu.ua/page/vstup.html",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "other"
+    ]
    }
   ]
  },
@@ -94103,6 +95578,32 @@
     },
     "groups": [
      "books-library"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/UA/pavlo-tychyna-uman-state-pedagogical-university.toml",
+  "name": "Pavlo Tychyna Uman State Pedagogical University",
+  "local_name": "Уманський державний педагогічний університет імені Павла Тичини",
+  "country": "UA",
+  "website": "https://udpu.edu.ua/",
+  "offers": [
+   {
+    "name": "University psychologist",
+    "category": "health",
+    "summary": "One-to-one and group talks, also by Viber, Google Meet or Zoom.",
+    "who": "Students of the university",
+    "how": "Book a session using the contact details and schedule on the page.",
+    "source": "https://fspofk.unu.edu.ua/psyholog-universytetu/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "health"
     ]
    }
   ]
@@ -94179,6 +95680,32 @@
     "link": {
      "result": "free",
      "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/UA/taras-shevchenko-national-university-of-kyiv.toml",
+  "name": "Taras Shevchenko National University of Kyiv",
+  "local_name": "Київський національний університет імені Тараса Шевченка",
+  "country": "UA",
+  "website": "https://knu.ua/",
+  "offers": [
+   {
+    "name": "Psychological support service",
+    "category": "health",
+    "summary": "Psychological support department helping students adapt to university life and cope with stress.",
+    "who": "KNU students",
+    "how": "Contact the Psychological Service Development Department of the Center for Youth and Social Development.",
+    "source": "https://knu.ua/ua/departments/cysd/psd-department/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
@@ -94275,6 +95802,49 @@
     "link": {
      "result": "listed",
      "day": "2027-01-01"
+    },
+    "groups": [
+     "health"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "schools/UA/yuriy-fedkovych-chernivtsi-national-university.toml",
+  "name": "Yuriy Fedkovych Chernivtsi National University",
+  "local_name": "Чернівецький національний університет імені Юрія Федьковича",
+  "country": "UA",
+  "website": "https://www.chnu.edu.ua/",
+  "offers": [
+   {
+    "name": "Microsoft 365",
+    "category": "software",
+    "summary": "Free access to the full Microsoft Office 365 suite (Word, Excel, PowerPoint, OneNote, OneDrive, Outlook).",
+    "who": "All students and teachers of the university",
+    "how": "Sign in to Microsoft 365 with your @chnu.edu.ua university account.",
+    "source": "https://nnibhb.chnu.edu.ua/novyny/studentski-novyny/bezkoshtovnyi-microsoft-office-365-dlia-kozhnoho-studenta/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "free",
+     "day": "2027-01-02"
+    },
+    "groups": [
+     "office-notes-storage"
+    ]
+   },
+   {
+    "name": "Social and psychological centre",
+    "category": "health",
+    "summary": "Psychological support, diagnostics, and group training to support student wellbeing.",
+    "who": "Students and staff of Chernivtsi National University",
+    "how": "Contact the Socio-Psychological Center through the university website.",
+    "source": "https://www.chnu.edu.ua/universytet/pry-universyteti/sotsialno-psykholohichnyi-tsentr/",
+    "checked": "2027-01-02",
+    "found_by": "script",
+    "link": {
+     "result": "listed",
+     "day": "2027-01-02"
     },
     "groups": [
      "health"
